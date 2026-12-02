@@ -1,0 +1,158 @@
+// ReadingHisWord.com: small enhancements on top of the pre-built pages.
+// Every page works without this script except email sign-up, confirm and unsubscribe,
+// which talk to the Apps Script backend (window.RHW_API, set in config.js).
+(function () {
+  'use strict';
+
+  var API = window.RHW_API;
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  document.documentElement.classList.add('js');
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function prettyDate(ymd, short) {
+    if (!ymd) return '';
+    var p = ymd.split('-');
+    var m = MONTHS[Number(p[1]) - 1];
+    return (short ? m.slice(0, 3) : m) + ' ' + Number(p[2]) + ', ' + p[0];
+  }
+  function api(params) {
+    var qs = Object.keys(params).map(function (k) { return encodeURIComponent(k) + '=' + encodeURIComponent(params[k]); }).join('&');
+    return fetch(API + '?' + qs, { redirect: 'follow' }).then(function (r) {
+      if (!r.ok) throw new Error('Network error');
+      return r.json();
+    });
+  }
+  function param(name) {
+    var m = new RegExp('[?&]' + name + '=([^&#]*)').exec(location.search);
+    return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : '';
+  }
+
+  var indexPromise = null;
+  function lessonIndex() {
+    if (!indexPromise) {
+      indexPromise = fetch('/search.json').then(function (r) { return r.json(); })
+        .catch(function (e) { indexPromise = null; throw e; });
+    }
+    return indexPromise;
+  }
+
+  /* ---------- old #/ links from the previous version of the site ---------- */
+  function redirectOldHash() {
+    var h = location.hash.replace(/^#\/?/, '');
+    if (!location.hash || location.hash.indexOf('#/') !== 0) return false;
+    var parts = h.split('/');
+    var a = parts[0], b = parts[1] || '';
+    var go = function (to) { location.replace(to); };
+    switch (a) {
+      case '': go('/'); return true;
+      case 'about': go('/about/'); return true;
+      case 'series': go(b ? '/series/' + encodeURIComponent(b) + '/' : '/'); return true;
+      case 'resource': go(b ? '/resources/' + encodeURIComponent(b) + '/' : '/'); return true;
+      case 'subscribe': go('/subscribe/' + (b ? '?start=' + encodeURIComponent(b) : '')); return true;
+      case 'confirm': go('/confirm/?t=' + encodeURIComponent(b)); return true;
+      case 'unsubscribe': go('/unsubscribe/?t=' + encodeURIComponent(b)); return true;
+      case 'lesson':
+        if (!b) { go('/'); return true; }
+        lessonIndex().then(function (all) {
+          var l = all.filter(function (x) { return x.id === b; })[0];
+          go(l ? l.u : '/');
+        }).catch(function () { go('/l/' + encodeURIComponent(b) + '/'); });
+        return true;
+    }
+    return false;
+  }
+  if (redirectOldHash()) return;
+
+  /* ---------- print buttons ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (b) {
+    b.addEventListener('click', function () { window.print(); });
+  });
+
+  /* ---------- search on the home page ---------- */
+  var q = document.getElementById('q');
+  if (q) {
+    var results = document.getElementById('results');
+    var grid = document.getElementById('series-grid');
+    q.closest('label').hidden = false;
+    var run = function () {
+      var term = q.value.trim().toLowerCase();
+      if (!term) { results.innerHTML = ''; grid.style.display = ''; return; }
+      lessonIndex().then(function (all) {
+        if (q.value.trim().toLowerCase() !== term) return;
+        var words = term.split(/\s+/);
+        var hits = all.filter(function (l) {
+          var hay = (l.p + ' ' + l.h + ' ' + l.s + ' ' + prettyDate(l.d)).toLowerCase();
+          return words.every(function (w) { return hay.indexOf(w) >= 0; });
+        }).slice(0, 80);
+        grid.style.display = 'none';
+        results.innerHTML = hits.length
+          ? '<ul class="card lesson-list" style="margin-bottom:10px">' + hits.map(function (l) {
+            return '<li><a class="lesson-row" href="' + esc(l.u) + '"><span class="date">' + esc(prettyDate(l.d, true)) + '</span>' +
+              '<span class="title"><span class="series-name">' + esc(l.s) + '</span><strong>' + esc(l.p) + '</strong>' +
+              (l.h && l.h !== l.p ? ' <span>— ' + esc(l.h) + '</span>' : '') + '</span><span class="arrow" aria-hidden="true">→</span></a></li>';
+          }).join('') + '</ul>'
+          : '<div class="card empty">No lessons match “' + esc(q.value) + '”.</div>';
+      }).catch(function () { results.innerHTML = '<div class="card empty">Search isn’t available right now.</div>'; });
+    };
+    q.addEventListener('input', run);
+    if (q.value) run();
+  }
+
+  /* ---------- reading-plan sign-up ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.sub-form'), function (form) {
+    var start = param('start');
+    if (start && form.start) {
+      var opt = Array.prototype.filter.call(form.start.options, function (o) { return o.value === start; })[0];
+      if (opt) opt.selected = true;
+      else {
+        lessonIndex().then(function (all) {
+          var l = all.filter(function (x) { return x.id === start; })[0];
+          if (!l) return;
+          var o = document.createElement('option');
+          o.value = l.id;
+          o.textContent = 'From this lesson: ' + l.p + ' (' + l.s + ')';
+          o.selected = true;
+          form.start.insertBefore(o, form.start.firstChild);
+        }).catch(function () {});
+      }
+      if (form.email) form.email.focus();
+    }
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var msg = form.querySelector('.form-msg');
+      var btn = form.querySelector('button');
+      var email = form.email.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.className = 'form-msg err'; msg.textContent = 'Please enter a valid email address.'; return; }
+      btn.disabled = true; btn.textContent = 'Sending…'; msg.textContent = '';
+      api({ action: 'subscribe', email: email, frequency: form.querySelector('input[name=frequency]:checked').value, start: form.start ? form.start.value : '', website: form.website.value })
+        .then(function (d) {
+          msg.className = 'form-msg ' + (d.ok ? 'ok' : 'err');
+          msg.textContent = d.ok ? d.message : d.error;
+          if (d.ok) form.email.value = '';
+        })
+        .catch(function () { msg.className = 'form-msg err'; msg.textContent = 'Couldn’t reach the server. Please try again.'; })
+        .then(function () { btn.disabled = false; btn.textContent = 'Start my reading plan'; });
+    });
+  });
+
+  /* ---------- confirm / unsubscribe links from emails ---------- */
+  var tokenCard = document.querySelector('[data-token-action]');
+  if (tokenCard) {
+    var action = tokenCard.getAttribute('data-token-action');
+    var h1 = tokenCard.querySelector('h1');
+    var out = tokenCard.querySelector('.token-msg');
+    var token = param('t');
+    if (!token) { h1.textContent = 'Hmm, that didn’t work'; out.textContent = 'That link is incomplete. Please use the link from your email.'; }
+    else {
+      api({ action: action, token: token }).then(function (d) {
+        h1.textContent = d.ok ? (action === 'confirm' ? 'You’re subscribed' : 'Unsubscribed') : 'Hmm, that didn’t work';
+        out.textContent = d.ok ? d.message : d.error;
+      }).catch(function () {
+        h1.textContent = 'Hmm, that didn’t work';
+        out.textContent = 'Couldn’t reach the server. Please try the link again in a moment.';
+      });
+    }
+  }
+})();

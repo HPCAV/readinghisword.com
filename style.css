@@ -247,3 +247,7 @@ main.wrap { min-height: 60vh; padding-top: 36px; padding-bottom: 56px; }
   .rulers tr { break-inside: avoid; }
   .verdict, .rulers.parallel th, .kingdom h3, .rulers td.era { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* ---------- static build helpers ---------- */
+[hidden] { display: none !important; }
+html:not(.js) .js-only { display: none !important; }
