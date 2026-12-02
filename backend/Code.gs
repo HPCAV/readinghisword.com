@@ -3,7 +3,8 @@
  *
  * Runs in Dick's Google account. It:
  *   1. Indexes the Sunday School Lessons folder in Drive (hourly).
- *   2. Serves the library and rendered lesson outlines to the website as JSON.
+ *   2. Serves the library and rendered lesson outlines as JSON to the site build
+ *      (GitHub Actions pre-renders every page from it; see build/build.mjs).
  *      Only documents inside the lessons folder can ever be served.
  *   3. Handles email sign-up (double opt-in), confirmation and unsubscribe.
  *   4. Sends each subscriber the next outline in their chosen series, daily or weekly, and invites
@@ -193,7 +194,7 @@ function libraryPayload_() {
       bySeries[key] = { order: Number(r.seriesOrder), title: r.series, slug: slug_(r.series), lessons: [] };
       list.push(bySeries[key]);
     }
-    bySeries[key].lessons.push([r.id, r.date, r.passage, r.heading]);
+    bySeries[key].lessons.push([r.id, r.date, r.passage, r.heading, String(r.modified || '')]);
   });
   list.sort(function (a, b) { return a.order - b.order; });
   return { ok: true, updated: new Date().toISOString(), series: list };
@@ -455,7 +456,7 @@ function subscribe_(p) {
     row.lastConfirmSent = now.toISOString();
     writeRow_(sh, row);
 
-    const link = CONFIG.SITE_URL + '/#/confirm/' + row.token;
+    const link = CONFIG.SITE_URL + '/confirm/?t=' + row.token;
     const what = (freq === 'daily' ? 'one outline a day' : 'one outline a week') + ' through <strong>' + escapeHtml_(start.series) + '</strong>, starting with ' + escapeHtml_(start.passage);
     const html = emailShell_(
       '<p style="margin:0 0 16px">Please confirm your ' + CONFIG.SITE_NAME + ' reading plan: ' + what + '.</p>' +
@@ -642,11 +643,11 @@ function sendCompletion_(row, finishedSeries, rows) {
     '<p style="margin:0 0 14px;font-size:22px;color:#1f3a5f">You’ve finished ' + escapeHtml_(finishedSeries) + '.</p>' +
     '<p style="margin:0 0 20px">Well done. Every lesson in the series has come your way' + (done ? ', all ' + done.count : '') + '. Would you like to keep going with another series?</p>';
   if (suggestion) {
-    html += '<p style="margin:0 0 24px">' + btn(CONFIG.SITE_URL + '/#/subscribe/' + slug_(suggestion.title), 'Start ' + escapeHtml_(suggestion.title)) + '</p>';
+    html += '<p style="margin:0 0 24px">' + btn(CONFIG.SITE_URL + '/subscribe/?start=' + slug_(suggestion.title), 'Start ' + escapeHtml_(suggestion.title)) + '</p>';
   }
   html += '<p style="margin:0 0 8px">Or choose any series:</p><ul style="margin:0 0 20px;padding-left:20px">' +
     others.map(function (x) {
-      return '<li style="margin:4px 0"><a href="' + CONFIG.SITE_URL + '/#/subscribe/' + slug_(x.title) + '" style="color:#1f3a5f">' + escapeHtml_(x.title) + '</a> <span style="color:#6b6358">(' + x.count + ' lessons)</span></li>';
+      return '<li style="margin:4px 0"><a href="' + CONFIG.SITE_URL + '/subscribe/?start=' + slug_(x.title) + '" style="color:#1f3a5f">' + escapeHtml_(x.title) + '</a> <span style="color:#6b6358">(' + x.count + ' lessons)</span></li>';
     }).join('') + '</ul>' +
     '<p style="margin:0;color:#6b6358;font-size:14px">If you’d rather stop here, there’s nothing to do. No more emails will come unless you start a new plan.</p>';
 
@@ -656,8 +657,8 @@ function sendCompletion_(row, finishedSeries, rows) {
 
 function planFooter_(row) {
   return 'You’re getting one outline ' + (row.frequency === 'daily' ? 'a day' : 'a week') + '. ' +
-    '<a href="' + CONFIG.SITE_URL + '/#/subscribe" style="color:#6b6358">Change your plan</a> · ' +
-    '<a href="' + CONFIG.SITE_URL + '/#/unsubscribe/' + row.token + '" style="color:#6b6358">Unsubscribe</a>';
+    '<a href="' + CONFIG.SITE_URL + '/subscribe/" style="color:#6b6358">Change your plan</a> · ' +
+    '<a href="' + CONFIG.SITE_URL + '/unsubscribe/?t=' + row.token + '" style="color:#6b6358">Unsubscribe</a>';
 }
 
 function emailShell_(inner, footer) {
@@ -731,7 +732,7 @@ function prettyDate_(ymd) {
   return Utilities.formatDate(new Date(ymd + 'T12:00:00Z'), 'UTC', 'MMMM d, yyyy');
 }
 
-function lessonUrl_(id) { return CONFIG.SITE_URL + '/#/lesson/' + id; }
+function lessonUrl_(id) { return CONFIG.SITE_URL + '/l/' + id + '/'; } // redirects to the lesson's page
 function slug_(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
 function escapeHtml_(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
