@@ -251,3 +251,9 @@ main.wrap { min-height: 60vh; padding-top: 36px; padding-bottom: 56px; }
 /* ---------- static build helpers ---------- */
 [hidden] { display: none !important; }
 html:not(.js) .js-only { display: none !important; }
+.series-strip { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 16px; padding: 16px 20px; text-decoration: none; color: inherit; transition: box-shadow .15s ease, border-color .15s; }
+.series-strip:hover { box-shadow: 0 10px 24px rgba(31, 58, 95, .10); border-color: #d8c9ad; }
+.series-strip strong { display: block; font-family: var(--serif); font-size: 19px; color: var(--navy); font-weight: 600; }
+.series-strip .meta { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.series-strip span .meta { white-space: normal; }
+@media (max-width: 560px) { .series-strip { flex-direction: column; align-items: flex-start; gap: 6px; } }
