@@ -235,21 +235,31 @@ function homePage(lib, all) {
     '<label class="search" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>' +
     '<input type="search" id="q" placeholder="Search lessons, books, passages…" aria-label="Search lessons"></label></div>' +
     '<div id="results" aria-live="polite"></div>';
-  body += '<div class="grid" id="series-grid">' + lib.series.map((s) => {
+  const yearRange = (s) => {
     const d = s.lessons.filter((l) => l.date);
-    const range = d.length ? d[0].date.slice(0, 4) + (d[d.length - 1].date.slice(0, 4) !== d[0].date.slice(0, 4) ? '–' + d[d.length - 1].date.slice(0, 4) : '') : '';
+    return d.length ? d[0].date.slice(0, 4) + (d[d.length - 1].date.slice(0, 4) !== d[0].date.slice(0, 4) ? '–' + d[d.length - 1].date.slice(0, 4) : '') : '';
+  };
+  const numbered = lib.series.filter((s) => s.order < 900);
+  const extras = lib.series.filter((s) => s.order >= 900);
+  body += '<div id="series-grid"><div class="grid">' + numbered.map((s) => {
+    const range = yearRange(s);
     return `<a class="card series-card" href="/series/${esc(s.slug)}/">` +
       (s === current ? '<span class="badge">Current</span>' : '') +
-      `<div class="num">${s.order < 900 ? esc(s.order) : '•'}</div>` +
+      `<div class="num">${esc(s.order)}</div>` +
       `<h3>${esc(s.title)}</h3>` +
       `<div class="meta">${s.lessons.length} lesson${s.lessons.length === 1 ? '' : 's'}${range ? ' · ' + range : ''}</div></a>`;
-  }).join('') + '</div>';
+  }).join('') + '</div>' +
+    // Unnumbered groups (e.g. "Other Lessons") sit below the series as a slim strip.
+    extras.map((s) => `<a class="card series-strip" href="/series/${esc(s.slug)}/">` +
+      `<span><strong>${esc(s.title)}</strong><span class="meta">Stand-alone lessons outside the numbered series</span></span>` +
+      `<span class="meta">${s.lessons.length} lesson${s.lessons.length === 1 ? '' : 's'}${yearRange(s) ? ' · ' + yearRange(s) : ''} <span aria-hidden="true">→</span></span></a>`).join('') +
+    '</div>';
   body += subscribeBlock(lib);
   return layout({ path: '/', title: '', nav: 'home', body });
 }
 
 function seriesPage(s) {
-  const body = `<div class="page-head"><div class="crumbs"><a href="/">Library</a> › Series ${esc(s.order < 900 ? s.order : '')}</div>` +
+  const body = `<div class="page-head"><div class="crumbs"><a href="/">Library</a>${s.order < 900 ? ' › Series ' + esc(s.order) : ''}</div>` +
     `<h1>${esc(s.title)}</h1><p>${s.lessons.length} lesson${s.lessons.length === 1 ? '' : 's'}</p></div>` +
     resourceLinks(s.slug, 'Study resources') +
     (s.lessons.length ? '<ul class="card lesson-list">' + s.lessons.map((l) => lessonRow(l, false)).join('') + '</ul>' : '<div class="card empty">No lessons yet.</div>');
