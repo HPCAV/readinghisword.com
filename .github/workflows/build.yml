@@ -1,0 +1,90 @@
+# Builds ReadingHisWord.com as static pages and publishes them to GitHub Pages.
+# Runs on every push, every hour (to pick up new or edited outlines in Drive),
+# and on demand from the Actions tab ("Run workflow").
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      changed: ${{ steps.diff.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Restore outline cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: outlines-${{ github.run_id }}
+          restore-keys: outlines-
+
+      - name: Build pages
+        run: node build/build.mjs
+
+      - name: Check for changes
+        id: diff
+        run: |
+          hash=$(find _site -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-16)
+          prev=$(cat .cache/last-deployed 2>/dev/null || true)
+          echo "Site hash $hash (last deployed: ${prev:-none})"
+          if [ "$hash" = "$prev" ] && [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "$hash" > .cache/last-deployed
+          fi
+
+      - name: Save outline cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache
+          key: outlines-${{ github.run_id }}
+
+      - name: Upload site
+        if: steps.diff.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      # GitHub pauses scheduled workflows after 60 days without repository activity.
+      # Re-enabling the workflow on each run keeps the hourly rebuild going.
+      - name: Keep schedule active
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/build.yml/enable"
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
