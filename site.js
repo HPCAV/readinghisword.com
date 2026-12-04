@@ -38,6 +38,14 @@
     return indexPromise;
   }
 
+  /* ---------- one app for the whole site: the service worker at /sw.js (scope /) ----------
+     It keeps pages and lessons you've opened for offline reading. The pages work fine without it. */
+  if ('serviceWorker' in navigator && location.protocol === 'https:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+    window.addEventListener('load', function () {
+      if (navigator.serviceWorker) navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {});
+    });
+  }
+
   /* ---------- old #/ links from the previous version of the site ---------- */
   function redirectOldHash() {
     var h = location.hash.replace(/^#\/?/, '');

@@ -1,0 +1,29 @@
+{
+  "id": "/",
+  "name": "Reading His Word",
+  "short_name": "His Word",
+  "description": "Free, public-domain Bible study tools and Sunday School lessons: parallel translations, Hebrew and Greek, commentaries, word studies and Dick Clark's verse-by-verse outlines, with reading plans and notes that stay on your device.",
+  "lang": "en-US",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "theme_color": "#1f3a5f",
+  "background_color": "#f6f1e7",
+  "categories": ["books", "education", "lifestyle"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Study Tools", "short_name": "Study", "description": "Back to the passage you were reading", "url": "/study/", "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96", "type": "image/png" }] },
+    { "name": "Today's lesson", "short_name": "Today", "description": "Your reading plan's lesson for today", "url": "/study/#/app/today", "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96", "type": "image/png" }] },
+    { "name": "Continue reading", "short_name": "Continue", "description": "Pick up where you left off", "url": "/study/#/app/continue", "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96", "type": "image/png" }] },
+    { "name": "Lessons", "short_name": "Lessons", "description": "Sunday School lesson outlines", "url": "/lessons/", "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96", "type": "image/png" }] }
+  ]
+}

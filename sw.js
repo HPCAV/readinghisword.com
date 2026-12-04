@@ -1,0 +1,161 @@
+/* Reading His Word: the one service worker for the whole site (/, /lessons/, /series/, /study/ …).
+ * Public domain (CC0). build/build.mjs copies this file to the site root and fills in VERSION and the
+ * outline pages' asset list, so every build that changes them installs a new worker.
+ *
+ * Caches
+ *   rhw-shell-<VERSION>  home, Lessons, the outline site's CSS/JS and icons; the Study Tools' page and scripts
+ *   rhw-data-v1          Bible chapter, word-study and index JSON from /study/data/ (opened or saved)
+ *   rhw-lessons-v1       lesson, series and resource pages, search.json, series.json
+ *   rhw-pages-v1         other pages (about, commentators, verse.php answers, figures)
+ *   rhw-fonts-v1         Google Fonts
+ *
+ * NEVER CACHED: api.php (licensed translations: NIV, ESV, NASB, NLT) and the publishers' own servers. Their
+ * terms forbid storing the text, so those requests are not even routed through this worker.
+ *
+ * Pages and scripts are network-first (a fresh copy whenever the network answers within a few seconds,
+ * the saved copy otherwise), so a new deploy of /study/ shows up on the next visit with no version bump.
+ * The outline site's CSS/JS carry a content hash (?v=…) and are cache-first.
+ */
+const VERSION = '__VERSION__';
+const SHELL = 'rhw-shell-' + VERSION;
+const DATA = 'rhw-data-v1';
+const LESSONS = 'rhw-lessons-v1';
+const PAGES = 'rhw-pages-v1';
+const FONTS = 'rhw-fonts-v1';
+const KEEP = [SHELL, DATA, LESSONS, PAGES, FONTS];
+
+// Outline site: pages and hashed assets (filled in by the build)
+const OUTLINE_SHELL = __OUTLINE_SHELL__;
+// Study Tools (deployed separately to /study/): precached when present; a missing file doesn't stop the install
+const STUDY_SHELL = ['/study/', '/study/app.js', '/study/ref.js', '/study/pwa.js', '/study/style.css', '/study/pwa.css',
+  '/study/commentary.html', '/study/commentary.js', '/study/icons/favicon.svg', '/study/icons/apple-touch-icon.png'];
+const STUDY_DATA = ['/study/data/meta.json', '/study/data/dick-index.json', '/study/data/dick-figures.json', '/study/data/sizes.json'];
+const LESSON_INDEX = ['/search.json', '/series.json'];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil((async () => {
+    const shell = await caches.open(SHELL);
+    await shell.addAll(OUTLINE_SHELL.map((u) => new Request(u, { cache: 'reload' })));
+    const soft = (cache, list) => Promise.all(list.map((u) => cache.add(new Request(u, { cache: 'reload' })).catch(() => {})));
+    await soft(shell, STUDY_SHELL);
+    await soft(await caches.open(DATA), STUDY_DATA);
+    await soft(await caches.open(LESSONS), LESSON_INDEX);
+    // The first install takes over at once; later versions wait for the reader's "Update" (or the next visit).
+  })());
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    const names = await caches.keys();
+    await Promise.all(names.filter((n) => n.startsWith('rhw-') && KEEP.indexOf(n) < 0).map((n) => caches.delete(n)));
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('message', (event) => {
+  const msg = event.data || {};
+  if (msg.type === 'SKIP_WAITING') self.skipWaiting();
+  if (msg.type === 'VERSION' && event.ports[0]) event.ports[0].postMessage({ version: VERSION });
+});
+
+function isLicensed(url) {
+  return /\/api\.php$/i.test(url.pathname) || url.hostname === 'cdn.scripture.api.bible' || url.hostname.endsWith('api.bible') ||
+    url.hostname === 'api.esv.org';
+}
+
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (isLicensed(url)) return;                       // straight to the network, never stored
+  if (url.protocol !== 'https:' && url.protocol !== 'http:') return;
+
+  if (url.origin === self.location.origin) {
+    const p = url.pathname;
+    if (p === '/sw.js') return;
+    if (p.startsWith('/study/data/')) { event.respondWith(staleWhileRevalidate(req, DATA, true)); return; }
+    if (/^\/(lessons|series|resources|l)\//.test(p) || p === '/search.json' || p === '/series.json') {
+      event.respondWith(networkFirst(req, LESSONS, 5000)); return;
+    }
+    // the outline site's hashed assets never change under the same URL; the Study Tools' ?v= stamps aren't hashes
+    if (!p.startsWith('/study/') && req.mode !== 'navigate' && /\.(css|js|png|svg|ico|jpg)$/.test(p) && url.search) { event.respondWith(cacheFirst(req, SHELL)); return; }
+    const inShell = OUTLINE_SHELL.indexOf(p) >= 0 || STUDY_SHELL.indexOf(p) >= 0 || (p === '/study/index.html');
+    event.respondWith(networkFirst(req, inShell ? SHELL : PAGES, req.mode === 'navigate' ? 4000 : 3000, inShell));
+    return;
+  }
+  if (url.hostname === 'fonts.googleapis.com') { event.respondWith(staleWhileRevalidate(req, FONTS)); return; }
+  if (url.hostname === 'fonts.gstatic.com') { event.respondWith(cacheFirst(req, FONTS)); return; }
+  // Anything else (third-party): leave it to the browser.
+});
+
+/* ---------- strategies ---------- */
+function storable(res) {
+  // Only full, readable answers; opaque (no-cors) responses can't be checked and cost quota in some browsers.
+  return res && res.ok && res.status === 200 && (res.type === 'basic' || res.type === 'cors' || res.type === 'default');
+}
+function shellKey(req) {   // the Study Tools page and scripts are saved under their plain path (no ?v=)
+  const u = new URL(req.url);
+  return u.pathname === '/study/index.html' ? '/study/' : u.pathname;
+}
+
+async function cacheFirst(req, name) {
+  const cache = await caches.open(name);
+  const hit = await cache.match(req) || await caches.match(req);
+  if (hit) return hit;
+  const res = await fetch(req);
+  if (storable(res)) cache.put(req, res.clone());
+  return res;
+}
+
+async function staleWhileRevalidate(req, name, ignoreSearch) {
+  const cache = await caches.open(name);
+  const hit = await cache.match(req, { ignoreSearch: !!ignoreSearch });
+  const net = fetch(req).then((res) => {
+    if (storable(res)) cache.put(req, res.clone()).catch(() => {});
+    return res;
+  });
+  if (hit) { net.catch(() => {}); return hit; }
+  try { return await net; } catch (e) { return offlineResponse(req); }
+}
+
+async function networkFirst(req, name, timeoutMs, byPath) {
+  const cache = await caches.open(name);
+  const key = byPath ? shellKey(req) : req;
+  const lookup = async () => (await cache.match(key, { ignoreSearch: !!byPath })) || (await caches.match(req, { ignoreVary: true })) ||
+    (byPath ? await caches.match(key, { ignoreSearch: true }) : undefined);
+  const net = fetch(req).then((res) => {
+    if (storable(res)) cache.put(key, res.clone()).catch(() => {});
+    return res;
+  });
+  let timer;
+  const timeout = new Promise((resolve) => { timer = setTimeout(resolve, timeoutMs, null); });
+  try {
+    const res = await Promise.race([net, timeout]);
+    if (res) { clearTimeout(timer); return res; }
+    return (await lookup()) || await net;            // slow network: use the saved copy if there is one
+  } catch (e) {
+    clearTimeout(timer);
+    return (await lookup()) || offlinePage(req);
+  }
+}
+
+async function offlinePage(req) {
+  if (req.mode === 'navigate') {
+    const p = new URL(req.url).pathname;
+    // the Study Tools page reads any passage it has saved; elsewhere, offer the home page if it's saved
+    const fallback = p.startsWith('/study/') ? await caches.match('/study/', { ignoreSearch: true }) : null;
+    if (fallback) return fallback;
+  }
+  return offlineResponse(req);
+}
+
+function offlineResponse(req) {
+  if (req.mode === 'navigate') {
+    return new Response('<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+      '<title>Offline — Reading His Word</title><body style="font:17px/1.6 Georgia,serif;background:#f6f1e7;color:#23211d;padding:2rem;max-width:40rem;margin:auto">' +
+      '<h1 style="color:#1f3a5f">You’re offline</h1><p>This page hasn’t been saved on this device yet.</p>' +
+      '<p><a href="/study/">Open the Study Tools</a> to read the books and lessons you’ve saved, or <a href="/">go to the home page</a>.</p>',
+      { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+  }
+  return new Response('{"error":"offline"}', { status: 503, headers: { 'Content-Type': 'application/json' } });
+}
