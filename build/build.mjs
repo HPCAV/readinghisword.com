@@ -145,6 +145,7 @@ function layout({ path, title, description, nav = '', body, type = 'website', no
       </a>
       <nav class="nav">
         ${navLink('/', 'Library', 'home')}
+        ${navLink('https://study.readinghisword.com/', 'Study', 'study')}
         ${navLink('/subscribe/', 'Subscribe', 'subscribe')}
         ${navLink('/about/', 'About', 'about')}
       </nav>
