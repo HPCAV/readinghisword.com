@@ -1,0 +1,52 @@
+# Reading His Word: Apache / LiteSpeed settings for the readinghisword.com docroot (Namecheap).
+# build/build.mjs writes this file to _site/.htaccess. Public domain (CC0).
+# Everything sits inside <IfModule> so a host without a module ignores those lines instead of failing.
+
+Options -Indexes
+DirectoryIndex index.html index.php
+ErrorDocument 404 /404.html
+
+AddType application/manifest+json .webmanifest
+AddType application/json .json
+AddType image/svg+xml .svg
+AddDefaultCharset utf-8
+AddCharset utf-8 .html .css .js .json .svg .txt .xml
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # One address: https, without www (keeps the path and query; browsers keep the #fragment).
+  RewriteCond %{HTTP_HOST} ^www\.readinghisword\.com$ [NC]
+  RewriteRule ^ https://readinghisword.com%{REQUEST_URI} [R=301,L]
+  RewriteCond %{HTTP_HOST} ^readinghisword\.com$ [NC]
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://readinghisword.com%{REQUEST_URI} [R=301,L]
+  # The old outline-site manifest name, for pages someone saved before the move
+  RewriteRule ^site\.webmanifest$ /manifest.json [R=301,L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript text/javascript application/json application/manifest+json image/svg+xml
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Pages, the service worker and the manifest: always check for a newer copy (cheap 304s when unchanged).
+  <FilesMatch "\.(html|xml|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "^(sw\.js|manifest\.json|search\.json|series\.json)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # The outline site's CSS and JS are loaded with a content hash (?v=…), so they can be cached for a year.
+  <FilesMatch "^(style\.css|site\.js|config\.js)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(png|jpg|jpeg|svg|ico|woff2)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# /study/data/ and /study/figures/ get their own long-cache .htaccess files (deployed with the Study Tools),
+# and /study/ files without a content hash (app.js, style.css …) fall under the rules above only by type.
