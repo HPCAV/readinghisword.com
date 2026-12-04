@@ -1,6 +1,11 @@
-# Builds ReadingHisWord.com as static pages and publishes them to GitHub Pages.
-# Runs on every push, every hour (to pick up new or edited outlines in Drive),
-# and on demand from the Actions tab ("Run workflow").
+# Builds ReadingHisWord.com as static pages and publishes them to the Namecheap docroot by FTPS
+# (and, for now, to GitHub Pages as well). Runs on every push, every hour (to pick up new or edited
+# outlines in Drive), and on demand from the Actions tab ("Run workflow").
+#
+# The FTP upload only adds and replaces the files this build makes (and deletes ones it made before
+# and no longer makes). It never touches /study/ (the Study Tools, deployed by hand) or anything else
+# it didn't upload. Secrets: FTP_SERVER, FTP_USERNAME, FTP_PASSWORD. If the FTP account's home folder
+# isn't the docroot, set the repository variable FTP_SERVER_DIR (e.g. public_html/).
 name: Build and deploy site
 
 on:
@@ -26,6 +31,8 @@ jobs:
     timeout-minutes: 30
     outputs:
       changed: ${{ steps.diff.outputs.changed }}
+    env:
+      FTP_SERVER: ${{ secrets.FTP_SERVER }}   # lets the FTP step skip itself until the secret exists
     steps:
       - uses: actions/checkout@v4
 
@@ -63,7 +70,27 @@ jobs:
           path: .cache
           key: outlines-${{ github.run_id }}
 
-      - name: Upload site
+      - name: Deploy to Namecheap (FTPS)
+        if: steps.diff.outputs.changed == 'true' && env.FTP_SERVER != ''
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./_site/
+          server-dir: ${{ vars.FTP_SERVER_DIR || './' }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            study/**
+            .well-known/**
+            cgi-bin/**
+            CNAME
+
+      # ---- GitHub Pages (old host). Harmless while it lasts; to retire it, delete this step and the
+      # ---- whole "deploy" job below, and remove the pages/id-token permissions.
+      - name: Upload site for GitHub Pages
         if: steps.diff.outputs.changed == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
@@ -78,6 +105,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/build.yml/enable"
 
+  # GitHub Pages deploy (old host): delete this job to retire Pages.
   deploy:
     needs: build
     if: needs.build.outputs.changed == 'true'
