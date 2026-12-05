@@ -6,6 +6,10 @@
 
   var API = window.RHW_API;
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var LANG = document.documentElement.lang || 'en';
+  // Interface text for pages in other languages (set by the page; English otherwise)
+  var T = window.RHW_T || {};
+  function tr(k, en) { return T[k] || en; }
   document.documentElement.classList.add('js');
 
   function esc(s) {
@@ -14,6 +18,12 @@
   function prettyDate(ymd, short) {
     if (!ymd) return '';
     var p = ymd.split('-');
+    if (LANG !== 'en' && window.Intl) {
+      try {
+        return new Intl.DateTimeFormat(LANG, { year: 'numeric', month: short ? 'short' : 'long', day: 'numeric', timeZone: 'UTC' })
+          .format(new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])));
+      } catch (e) { /* fall through to English */ }
+    }
     var m = MONTHS[Number(p[1]) - 1];
     return (short ? m.slice(0, 3) : m) + ' ' + Number(p[2]) + ', ' + p[0];
   }
@@ -73,6 +83,49 @@
   }
   if (redirectOldHash()) return;
 
+  /* ---------- language menu: remember the choice (shared with the Study Tools as rhw.lang) ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-setlang]'), function (a) {
+    a.addEventListener('click', function () {
+      try { localStorage.setItem('rhw.lang', JSON.stringify(a.getAttribute('data-setlang'))); } catch (e) { /* private mode */ }
+    });
+  });
+  document.addEventListener('click', function (e) {
+    Array.prototype.forEach.call(document.querySelectorAll('details.lang-menu[open]'), function (d) { if (!d.contains(e.target)) d.removeAttribute('open'); });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    Array.prototype.forEach.call(document.querySelectorAll('details.lang-menu[open]'), function (d) { d.removeAttribute('open'); d.querySelector('summary').focus(); });
+  });
+
+  /* ---------- copy outline (with its formatting, for Word or Google Docs) ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function (b) {
+    var label = b.textContent;
+    b.addEventListener('click', function () {
+      var el = document.querySelector(b.getAttribute('data-copy'));
+      if (!el) return;
+      var done = function (ok) {
+        b.textContent = ok ? 'Copied ✓' : 'Select the outline and copy it';
+        setTimeout(function () { b.textContent = label; }, 2500);
+      };
+      var html = el.innerHTML, text = el.innerText;
+      if (navigator.clipboard && window.ClipboardItem) {
+        navigator.clipboard.write([new ClipboardItem({
+          'text/html': new Blob([html], { type: 'text/html' }),
+          'text/plain': new Blob([text], { type: 'text/plain' })
+        })]).then(function () { done(true); }, function () {
+          navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+        });
+      } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+      } else {
+        var r = document.createRange(); r.selectNodeContents(el);
+        var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+        var ok = false; try { ok = document.execCommand('copy'); } catch (e) { /* unsupported */ }
+        sel.removeAllRanges(); done(ok);
+      }
+    });
+  });
+
   /* ---------- print buttons ---------- */
   Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (b) {
     b.addEventListener('click', function () { window.print(); });
@@ -101,8 +154,8 @@
               '<span class="title"><span class="series-name">' + esc(l.s) + '</span><strong>' + esc(l.p) + '</strong>' +
               (l.h && l.h !== l.p ? ' <span>— ' + esc(l.h) + '</span>' : '') + '</span><span class="arrow" aria-hidden="true">→</span></a></li>';
           }).join('') + '</ul>'
-          : '<div class="card empty">No lessons match “' + esc(q.value) + '”.</div>';
-      }).catch(function () { results.innerHTML = '<div class="card empty">Search isn’t available right now.</div>'; });
+          : '<div class="card empty">' + esc(tr('noMatch', 'No lessons match “{0}”.')).replace('{0}', esc(q.value)) + '</div>';
+      }).catch(function () { results.innerHTML = '<div class="card empty">' + esc(tr('searchDown', 'Search isn’t available right now.')) + '</div>'; });
     };
     q.addEventListener('input', run);
     if (q.value) run();
@@ -120,7 +173,7 @@
           if (!l) return;
           var o = document.createElement('option');
           o.value = l.id;
-          o.textContent = 'From this lesson: ' + l.p + ' (' + l.s + ')';
+          o.textContent = tr('from', 'From this lesson: {0}').replace('{0}', l.p + ' (' + l.s + ')');
           o.selected = true;
           form.start.insertBefore(o, form.start.firstChild);
         }).catch(function () {});
@@ -132,16 +185,16 @@
       var msg = form.querySelector('.form-msg');
       var btn = form.querySelector('button');
       var email = form.email.value.trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.className = 'form-msg err'; msg.textContent = 'Please enter a valid email address.'; return; }
-      btn.disabled = true; btn.textContent = 'Sending…'; msg.textContent = '';
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.className = 'form-msg err'; msg.textContent = tr('invalid', 'Please enter a valid email address.'); return; }
+      btn.disabled = true; btn.textContent = tr('sending', 'Sending…'); msg.textContent = '';
       api({ action: 'subscribe', email: email, frequency: form.querySelector('input[name=frequency]:checked').value, start: form.start ? form.start.value : '', website: form.website.value })
         .then(function (d) {
           msg.className = 'form-msg ' + (d.ok ? 'ok' : 'err');
           msg.textContent = d.ok ? d.message : d.error;
           if (d.ok) form.email.value = '';
         })
-        .catch(function () { msg.className = 'form-msg err'; msg.textContent = 'Couldn’t reach the server. Please try again.'; })
-        .then(function () { btn.disabled = false; btn.textContent = 'Start my reading plan'; });
+        .catch(function () { msg.className = 'form-msg err'; msg.textContent = tr('net', 'Couldn’t reach the server. Please try again.'); })
+        .then(function () { btn.disabled = false; btn.textContent = tr('btn', 'Start my reading plan'); });
     });
   });
 

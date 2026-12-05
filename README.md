@@ -8,9 +8,14 @@ A public-domain library of Sunday School lesson outlines, pre-built as static pa
   - on every push to `main`
   - every hour at :23, to pick up new or edited outlines
   - on demand from Actions › Build and deploy site › Run workflow
-  - Pages source is set to "GitHub Actions".
-- **Static files** are `style.css`, `site.js` (search, sign-up, print, and redirects for old `#/` links), `config.js` (backend URL), the icons, `dick-clark.jpg`, `LICENSE` and `CNAME`. They're copied as-is. CSS/JS cache-busting is automatic.
+  - The site is uploaded by FTPS to Namecheap (public_html). GitHub Pages was retired Dec 5, 2026.
+- **Static files** are `style.css`, `site.js` (search, sign-up, print, and redirects for old `#/` links), `config.js` (backend URL), the icons, `dick-clark.jpg` and `LICENSE`. They're copied as-is. CSS/JS cache-busting is automatic.
 - **Study resources** (for example, the Rulers of Israel chart) are defined in `build/resources.mjs`.
+
+- **Languages:** the home, Lessons, Reading plan and About pages are built in every interface language the Study Tools offer (`build/i18n.mjs`, `build/langs.json`), at `/`, `/es/`, `/fr/` … `/pt-pt/`. Lessons, series and emails stay in English. A reader's choice is shared with the Study Tools (`rhw.lang`).
+- **Share images** (`/og/*.png`) are drawn by `build/og.mjs` with headless Chrome and cached in `.cache/og`.
+- **Plain-text outlines:** every lesson also has `outline.txt` (the "Download as text" button).
+- **Study Tools source** is in `study/` (see `study/README.md`); `node scripts/check-study.mjs` checks it.
 
 Build locally: `node build/build.mjs`, then serve `_site/` (for example, `python3 -m http.server -d _site`).
 
