@@ -416,6 +416,9 @@
   },
   "rashi": {
    "caption": "Phần mở đầu bộ giải kinh Torah của Rashi trong bản in tại Reggio di Calabria năm 1475, cuốn sách tiếng Hê-bơ-rơ in có ghi niên đại đầu tiên."
+  },
+  "rieger": {
+   "caption": "Trang bìa sách <cite>Kurze Betrachtungen über die Psalmen</cite> của Rieger (Stuttgart, 1835), xuất bản sau khi ông qua đời; bản của Thư viện Quốc gia Bavaria. Không tìm thấy chân dung nào của Rieger."
   }
  },
  "portraits": {
@@ -475,6 +478,11 @@
   ],
   "kant": [
    {
+    "alt": "Chân dung khắc của Johannes Bogerman",
+    "caption": "Johannes Bogerman (1576–1637), chủ tọa Giáo nghị hội Dort và trưởng nhóm dịch Cựu Ước của bản Statenvertaling; tranh khắc, 1619 (Rijksmuseum).",
+    "label": "Hình ảnh trên Wikimedia Commons"
+   },
+   {
     "alt": "Trang nhan đề của bản Statenvertaling, 1637",
     "caption": "Trang nhan đề của ấn bản đầu tiên bản Statenvertaling (Leiden, 1637), do Paulus Aertsz. van Ravesteyn in theo lệnh của Quốc hội (Staten-Generaal).",
     "label": "Hình ảnh trên Wikimedia Commons"
@@ -498,6 +506,13 @@
    {
     "alt": "Tranh vẽ Thomas Aquinas",
     "caption": "Thánh Thomas Aquinas, tấm tranh của Carlo Crivelli trong bàn thờ Demidoff (1476; Phòng trưng bày Quốc gia, Luân Đôn).",
+    "label": "Hình ảnh trên Wikimedia Commons"
+   }
+  ],
+  "scofield": [
+   {
+    "alt": "Ảnh chụp C. I. Scofield",
+    "caption": "C. I. Scofield, ảnh chụp, khoảng năm 1920.",
     "label": "Hình ảnh trên Wikimedia Commons"
    }
   ]

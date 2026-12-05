@@ -53,7 +53,14 @@
   "enOnly": "Các sách giải nghĩa đều bằng tiếng Anh.",
   "brand": "Đọc Lời Ngài",
   "badge": "Học",
-  "plainNote": "Chỉ có bản văn: chương này chưa được lưu trên thiết bị, nên được hiển thị từ các bản Kinh Thánh bạn đã tải về. Hãy lưu sách này ở trang Ngoại tuyến để có bản đối chiếu nguyên văn và các sách giải nghĩa."
+  "plainNote": "Chỉ có bản văn: chương này chưa được lưu trên thiết bị, nên được hiển thị từ các bản Kinh Thánh bạn đã tải về. Hãy lưu sách này ở trang Ngoại tuyến để có bản đối chiếu nguyên văn và các sách giải nghĩa.",
+  "helpBtn": "Đây là gì?",
+  "helpLex": "Từ điển: nghĩa của từ này. Có nhiều từ điển; chạm vào tên để mở hoặc đóng mục từ. Mục đầu tiên đang mở.",
+  "helpConc": "Bảng tra từ: mọi chỗ trong Kinh Thánh có dùng từ này, kèm câu Kinh Thánh. Đọc chung với nhau sẽ thấy từ được dùng thế nào.",
+  "helpEty": "Nguồn gốc và cách dùng: gốc của từ này, các từ khác cùng gốc, và cách các bản dịch dịch từ này.",
+  "helpXref": "Câu tham chiếu: các câu khác cùng chủ đề với câu này. Chạm vào để đọc.",
+  "helpSpeak": "Nút loa đọc to từ này.",
+  "helpComm": "Giải nghĩa: ghi chú về đoạn này của nhà giải kinh chọn trong danh sách. ✕ ẩn khung này; ô Giải nghĩa ở trên cùng sẽ hiện lại."
  },
  "books": {
   "Gen": "Sáng-thế Ký",

@@ -53,7 +53,14 @@
   "enOnly": "Les commentaires sont en anglais.",
   "brand": "Lire Sa Parole",
   "badge": "Étude",
-  "plainNote": "Texte seul : ce chapitre n’est pas enregistré sur cet appareil ; il est affiché à partir des versions de la Bible que vous avez téléchargées. Enregistrez le livre sur la page Hors ligne pour avoir l’interlinéaire et les commentaires."
+  "plainNote": "Texte seul : ce chapitre n’est pas enregistré sur cet appareil ; il est affiché à partir des versions de la Bible que vous avez téléchargées. Enregistrez le livre sur la page Hors ligne pour avoir l’interlinéaire et les commentaires.",
+  "helpBtn": "Qu’est-ce que c’est ?",
+  "helpLex": "Lexique : ce que signifie ce mot. Plusieurs dictionnaires sont proposés ; touchez un nom pour ouvrir ou fermer son article. Le premier est ouvert.",
+  "helpConc": "Concordance : tous les endroits de la Bible où ce mot apparaît, avec chaque verset. Les lire ensemble montre comment le mot est employé.",
+  "helpEty": "Étymologie et usage : la racine d’où vient ce mot, les autres mots formés sur la même racine et la façon dont les traductions le rendent.",
+  "helpXref": "Références croisées : d’autres versets sur le même sujet que celui-ci. Touchez-en un pour le lire.",
+  "helpSpeak": "Le bouton haut-parleur prononce le mot à voix haute.",
+  "helpComm": "Commentaire : notes sur ce passage par le commentateur choisi dans le menu. ✕ masque ce panneau ; la case Commentaire en haut le fait réapparaître."
  },
  "books": {
   "Gen": "Genèse",

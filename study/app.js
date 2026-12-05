@@ -1015,6 +1015,7 @@
     cs.addEventListener("change", function () { state.comm = cs.value; store.set("comm", state.comm); updateBioLink(); renderCommentary(); renderPrintComm(); });
     var co = $("commOn");
     if (co) { co.checked = state.commOn; co.addEventListener("change", function () { state.commOn = co.checked; store.set("commOn", state.commOn); buildCommSelect(); renderCommentary(); renderPrintComm(); }); }
+    wireHelp($("commHelp"), $("commHelpBox"), function () { return T("helpComm"); });
     var cx = $("commClose");
     if (cx && co) cx.addEventListener("click", function () { co.checked = false; co.dispatchEvent(new Event("change")); co.focus(); hiddenNote(T("commHidden"), function () { co.checked = true; co.dispatchEvent(new Event("change")); }); });
     // the word study panel lives in the sidebar too: bring the sidebar back while it's open
@@ -1432,7 +1433,9 @@
     if (st.nt) sub.push(st.nt + "× in the NT" + (bookCount(st, curBook().id) ? ", " + bookCount(st, curBook().id) + "× in " + esc(curName()) : ""));
     var html = '<div class="wp-head"><div><h2 class="wp-lemma" translate="no" id="wpTitle" lang="' + wordLang(s) + '"' + (wordLang(s) === "he" ? ' dir="rtl"' : "") + ' tabindex="-1">' + esc(lemma) + "</h2>" + speakBtn(lemma, tr, wordLang(s), false, s) +
       '<p class="wp-sub">' + sub.join(" · ") + (t.g && t.g !== lemma ? ' · in ' + esc(curName()) + " " + state.c + ":" + state.v + ': <span lang="' + wordLang(s) + '">' + esc(t.g) + "</span>" + speakBtn(t.g, t.tr, wordLang(s), true) : "") + "</p></div>" +
-      '<button type="button" class="btn small wp-close" id="wpClose">Close <span aria-hidden="true">✕</span></button></div>';
+      '<button type="button" class="help-q" id="wpHelp" aria-expanded="false" aria-controls="wpHelpBox" aria-label="' + esc(T("helpBtn")) + '" title="' + esc(T("helpBtn")) + '">?</button>' +
+      '<button type="button" class="btn small wp-close" id="wpClose">Close <span aria-hidden="true">✕</span></button></div>' +
+      '<p class="help-box" id="wpHelpBox" hidden></p>';
     html += '<div class="tabs" role="tablist" aria-label="Word study">' + TABS.map(function (tb) {
       var on = tb[0] === state.wordTab;
       return '<button type="button" role="tab" class="tab" id="tab-' + tb[0] + '" data-tab="' + tb[0] + '" aria-controls="tp" aria-selected="' + on + '" tabindex="' + (on ? 0 : -1) + '"><span class="long">' + tb[1] + '</span><span class="short" aria-hidden="true">' + tb[2] + "</span></button>";
@@ -1441,6 +1444,7 @@
     panel.innerHTML = html;
     if (!wordData) panel.querySelector(".wp-sub").insertAdjacentHTML("afterend", '<p class="note">Full word-study data for ' + esc(s) + " is not available yet.</p>");
     $("wpClose").addEventListener("click", function () { closeWord(false); });
+    wireHelp($("wpHelp"), $("wpHelpBox"), wordHelpText);
     var tabs = panel.querySelector(".tabs");
     tabs.addEventListener("click", function (e) { var b = e.target.closest(".tab"); if (b) selectTab(b.dataset.tab, false); });
     tabs.addEventListener("keydown", function (e) {
@@ -1458,12 +1462,25 @@
       if (r.top < 0 || r.top > window.innerHeight - 80) resetSidebar(true);
     } else { panel.scrollTop = 0; }
   }
+  /* Help icons (Dick, Dec 5, 2026): a faded "?" beside the panel's close button opens a few plain lines on what the
+     panel is for. In the word panel the text follows the open tab. */
+  var HELPKEY = { lex: "helpLex", conc: "helpConc", ety: "helpEty", xref: "helpXref" };
+  function wordHelpText() { return T(HELPKEY[state.wordTab] || "helpLex") + " " + T("helpSpeak"); }
+  function wireHelp(btn, box, textFn) {
+    if (!btn || !box) return;
+    btn.title = T("helpBtn"); btn.setAttribute("aria-label", T("helpBtn"));
+    var show = function (on) { box.hidden = !on; btn.setAttribute("aria-expanded", on ? "true" : "false"); if (on) box.textContent = textFn(); };
+    btn.addEventListener("click", function () { show(box.hidden); });
+    btn.addEventListener("keydown", function (e) { if (e.key === "Escape" && !box.hidden) { e.preventDefault(); show(false); } });
+    box.refresh = function () { if (!box.hidden) box.textContent = textFn(); };
+  }
   function selectTab(id, focus) {
     state.wordTab = id; store.set("wordTab", id);
     document.querySelectorAll("#wordPanel .tab").forEach(function (b) {
       var on = b.dataset.tab === id; b.setAttribute("aria-selected", on); b.tabIndex = on ? 0 : -1; if (on && focus) b.focus();
     });
     $("tp").setAttribute("aria-labelledby", "tab-" + id);
+    var hb = $("wpHelpBox"); if (hb && hb.refresh) hb.refresh();
     renderTab();
   }
   function renderTab() {
@@ -1481,7 +1498,7 @@
     var lex = (wordData && wordData.lex) || {};
     // Dick, Dec 4, 2026: Strong's first (and the one opened), then BDB, then Gesenius, then the STEPBible brief lexicon.
     // Greek follows the same pattern: Strong's, Abbott-Smith, LSJ, then TBESG.
-    var PREF = ["strongs", "bdb", "gesenius", "abbott", "lsj", "tbesh", "tbesg"];
+    var PREF = ["strongs", "bdb", "gesenius", "thayer", "abbott", "lsj", "tbesh", "tbesg"];
     var order = lexList().map(function (l) { return l.id; }).sort(function (a, b) {
       var x = PREF.indexOf(a), y = PREF.indexOf(b); return (x < 0 ? 99 : x) - (y < 0 ? 99 : y);
     });

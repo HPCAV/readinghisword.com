@@ -53,7 +53,14 @@
   "enOnly": "Komentarze są w języku angielskim.",
   "brand": "Czytając Jego Słowo",
   "badge": "Studium",
-  "plainNote": "Tylko tekst: ten rozdział nie jest zapisany na tym urządzeniu, więc pokazano go z pobranych przekładów Biblii. Zapisz księgę na stronie Offline, aby mieć przekład interlinearny i komentarze."
+  "plainNote": "Tylko tekst: ten rozdział nie jest zapisany na tym urządzeniu, więc pokazano go z pobranych przekładów Biblii. Zapisz księgę na stronie Offline, aby mieć przekład interlinearny i komentarze.",
+  "helpBtn": "Co to jest?",
+  "helpLex": "Słownik: co oznacza to słowo. Podano kilka słowników; dotknij nazwy, aby otworzyć lub zamknąć hasło. Pierwsze jest otwarte.",
+  "helpConc": "Konkordancja: każde miejsce w Biblii, gdzie występuje to słowo, z wersetem. Czytane razem pokazują, jak słowo jest używane.",
+  "helpEty": "Etymologia i użycie: rdzeń, od którego pochodzi to słowo, inne słowa z tego samego rdzenia i sposób, w jaki oddają je przekłady.",
+  "helpXref": "Odnośniki: inne wersety na ten sam temat co ten werset. Dotknij, aby przeczytać.",
+  "helpSpeak": "Przycisk głośnika wymawia słowo na głos.",
+  "helpComm": "Komentarz: uwagi do tego fragmentu autora wybranego w menu. ✕ ukrywa ten panel; pole Komentarz u góry przywraca go."
  },
  "books": {
   "Gen": "1 Mojżeszowa",

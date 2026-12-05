@@ -53,7 +53,14 @@
   "enOnly": "Os comentários estão em inglês.",
   "brand": "Lendo a Sua Palavra",
   "badge": "Estudo",
-  "plainNote": "Só o texto: este capítulo não está salvo neste aparelho, por isso é mostrado a partir das versões da Bíblia que você baixou. Salve o livro na página Sem conexão para ter o interlinear e os comentários."
+  "plainNote": "Só o texto: este capítulo não está salvo neste aparelho, por isso é mostrado a partir das versões da Bíblia que você baixou. Salve o livro na página Sem conexão para ter o interlinear e os comentários.",
+  "helpBtn": "O que é isto?",
+  "helpLex": "Léxico: o que esta palavra significa. Há vários dicionários; toque num nome para abrir ou fechar o verbete. O primeiro está aberto.",
+  "helpConc": "Concordância: todos os lugares da Bíblia onde esta palavra aparece, com cada versículo. Lê-los juntos mostra como a palavra é usada.",
+  "helpEty": "Etimologia e uso: a raiz de onde vem esta palavra, outras palavras formadas da mesma raiz e como as traduções a vertem.",
+  "helpXref": "Referências cruzadas: outros versículos sobre o mesmo assunto deste. Toque num para lê-lo.",
+  "helpSpeak": "O botão do alto-falante pronuncia a palavra em voz alta.",
+  "helpComm": "Comentário: notas sobre esta passagem do comentarista escolhido no menu. ✕ esconde este painel; a caixa Comentário no alto o mostra de novo."
  },
  "books": {
   "Gen": "Gênesis",

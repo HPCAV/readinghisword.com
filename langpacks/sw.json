@@ -53,7 +53,14 @@
   "enOnly": "Ufafanuzi wote uko kwa Kiingereza.",
   "brand": "Kusoma Neno Lake",
   "badge": "Mafunzo",
-  "plainNote": "Maandiko tu: sura hii haijahifadhiwa kwenye kifaa hiki, kwa hiyo inaonyeshwa kutoka kwa matoleo ya Biblia uliyopakua. Hifadhi kitabu kwenye ukurasa wa Nje ya mtandao ili upate tafsiri ya neno kwa neno na maelezo."
+  "plainNote": "Maandiko tu: sura hii haijahifadhiwa kwenye kifaa hiki, kwa hiyo inaonyeshwa kutoka kwa matoleo ya Biblia uliyopakua. Hifadhi kitabu kwenye ukurasa wa Nje ya mtandao ili upate tafsiri ya neno kwa neno na maelezo.",
+  "helpBtn": "Hii ni nini?",
+  "helpLex": "Kamusi: maana ya neno hili. Kamusi kadhaa zimeorodheshwa; gusa jina kufungua au kufunga maelezo yake. Ya kwanza iko wazi.",
+  "helpConc": "Itifaki ya maneno: kila mahali katika Biblia neno hili limetumika, pamoja na mstari wake. Kuyasoma pamoja kunaonyesha jinsi neno linavyotumika.",
+  "helpEty": "Asili na matumizi: mzizi wa neno hili, maneno mengine yenye mzizi huo, na jinsi tafsiri zinavyolitafsiri.",
+  "helpXref": "Marejeo mtambuka: mistari mingine yenye somo sawa na mstari huu. Gusa mmoja kuusoma.",
+  "helpSpeak": "Kitufe cha spika hutamka neno kwa sauti.",
+  "helpComm": "Maelezo: maelezo juu ya kifungu hiki ya mfafanuzi aliyechaguliwa kwenye orodha. ✕ huficha sehemu hii; kisanduku cha Maelezo juu huirudisha."
  },
  "books": {
   "Gen": "Mwanzo",

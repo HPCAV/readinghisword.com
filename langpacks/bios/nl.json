@@ -416,6 +416,9 @@
   },
   "rashi": {
    "caption": "Het begin van Rasji’s Torahcommentaar zoals gedrukt in Reggio di Calabria in 1475, het eerste gedateerde gedrukte Hebreeuwse boek."
+  },
+  "rieger": {
+   "caption": "Titelpagina van Riegers <cite>Kurze Betrachtungen über die Psalmen</cite> (Stuttgart, 1835), na zijn dood uitgegeven; exemplaar van de Beierse Staatsbibliotheek. Er is geen portret van Rieger gevonden."
   }
  },
  "portraits": {
@@ -475,6 +478,11 @@
   ],
   "kant": [
    {
+    "alt": "Gegraveerd portret van Johannes Bogerman",
+    "caption": "Johannes Bogerman (1576–1637), voorzitter van de Synode van Dordrecht en leider van de oudtestamentische vertalers van de Statenvertaling; gravure, 1619 (Rijksmuseum).",
+    "label": "Afbeelding op Wikimedia Commons"
+   },
+   {
     "alt": "Titelpagina van de Statenvertaling, 1637",
     "caption": "Titelpagina van de eerste uitgave van de Statenvertaling (Leiden, 1637), gedrukt door Paulus Aertsz. van Ravesteyn in opdracht van de Staten-Generaal.",
     "label": "Afbeelding op Wikimedia Commons"
@@ -498,6 +506,13 @@
    {
     "alt": "Schilderij van Thomas van Aquino",
     "caption": "De heilige Thomas van Aquino, paneel van Carlo Crivelli uit het Demidoff-altaarstuk (1476; National Gallery, Londen).",
+    "label": "Afbeelding op Wikimedia Commons"
+   }
+  ],
+  "scofield": [
+   {
+    "alt": "Foto van C. I. Scofield",
+    "caption": "C. I. Scofield, foto, omstreeks 1920.",
     "label": "Afbeelding op Wikimedia Commons"
    }
   ]

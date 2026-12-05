@@ -53,7 +53,14 @@
   "enOnly": "Kòmantè yo an anglè.",
   "brand": "Li Pawòl Li",
   "badge": "Etid",
-  "plainNote": "Tèks sèlman: chapit sa a pa sove sou aparèy sa a, kidonk li parèt nan vèsyon Bib ou te telechaje yo. Sove liv la nan paj San koneksyon an pou w jwenn tèks entèlineyè a ak kòmantè yo."
+  "plainNote": "Tèks sèlman: chapit sa a pa sove sou aparèy sa a, kidonk li parèt nan vèsyon Bib ou te telechaje yo. Sove liv la nan paj San koneksyon an pou w jwenn tèks entèlineyè a ak kòmantè yo.",
+  "helpBtn": "Kisa sa ye?",
+  "helpLex": "Diksyonè: sa mo sa a vle di. Gen plizyè diksyonè; tape sou yon non pou louvri oswa fèmen atik la. Premye a louvri.",
+  "helpConc": "Konkòdans: chak kote nan Bib la mo sa a parèt, ak vèsè a. Lè w li yo ansanm, ou wè kijan yo itilize mo a.",
+  "helpEty": "Orijin ak itilizasyon: rasin mo sa a soti, lòt mo ki fèt ak menm rasin nan, ak kijan tradiksyon yo tradui l.",
+  "helpXref": "Referans kwaze: lòt vèsè ki pale sou menm sijè ak vèsè sa a. Tape sou youn pou li l.",
+  "helpSpeak": "Bouton opalè a di mo a byen fò.",
+  "helpComm": "Kòmantè: nòt sou pasaj sa a pa kòmantatè ou chwazi nan meni an. ✕ kache pano sa a; bwat Kòmantè anlè a fè l parèt ankò."
  },
  "books": {
   "Gen": "Jenèz",

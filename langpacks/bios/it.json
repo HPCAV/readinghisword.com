@@ -416,6 +416,9 @@
   },
   "rashi": {
    "caption": "L’inizio del commento di Rashi alla Torah come fu stampato a Reggio Calabria nel 1475, il primo libro ebraico a stampa datato."
+  },
+  "rieger": {
+   "caption": "Frontespizio delle <cite>Kurze Betrachtungen über die Psalmen</cite> di Rieger (Stoccarda, 1835), pubblicate dopo la sua morte; copia della Biblioteca di Stato bavarese. Non è stato trovato alcun ritratto di Rieger."
   }
  },
  "portraits": {
@@ -475,6 +478,11 @@
   ],
   "kant": [
    {
+    "alt": "Ritratto inciso di Johannes Bogerman",
+    "caption": "Johannes Bogerman (1576–1637), presidente del Sinodo di Dordrecht e capo dei traduttori dell’Antico Testamento della Statenvertaling; incisione, 1619 (Rijksmuseum).",
+    "label": "Immagine su Wikimedia Commons"
+   },
+   {
     "alt": "Frontespizio della Statenvertaling, 1637",
     "caption": "Frontespizio della prima edizione della Statenvertaling (Leida, 1637), stampata da Paulus Aertsz. van Ravesteyn per ordine degli Stati Generali.",
     "label": "Immagine su Wikimedia Commons"
@@ -498,6 +506,13 @@
    {
     "alt": "Dipinto di Tommaso d’Aquino",
     "caption": "San Tommaso d’Aquino, pannello di Carlo Crivelli dal polittico Demidoff (1476; National Gallery, Londra).",
+    "label": "Immagine su Wikimedia Commons"
+   }
+  ],
+  "scofield": [
+   {
+    "alt": "Fotografia di C. I. Scofield",
+    "caption": "C. I. Scofield, fotografia, intorno al 1920.",
     "label": "Immagine su Wikimedia Commons"
    }
   ]

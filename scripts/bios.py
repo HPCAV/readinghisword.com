@@ -211,11 +211,12 @@ TITLE_PAGES = {
  'scofield': ('scofield-title.jpg', 'Title page of <cite>The Scofield Reference Bible</cite>, new and improved edition (New York: Oxford University Press, 1917).', 'scofieldreferenc00unse', 966),
  'kd': ('kd-title.jpg', 'Title page of Keil and Delitzsch’s <cite>Biblical Commentary on the Old Testament</cite>, vol. 1, The Pentateuch (Edinburgh: T. &amp; T. Clark, 1869).', 'biblicalcomm01keiluoft', 1144),
  'barnes': ('barnes-title.jpg', 'Title page of Albert Barnes’s <cite>Notes, Explanatory and Practical, on the Acts of the Apostles</cite>, 10th edition (New York, 1849).', 'notesexplanatory1849barn', 1002),
+ 'rieger': ('rieger-title.jpg', 'Title page of Rieger’s <cite>Kurze Betrachtungen über die Psalmen</cite> (Stuttgart, 1835), published after his death; Bavarian State Library copy. No portrait of Rieger has been found.', '10269398bsb', 894),
  'rashi': ('rashi-title.jpg', 'The opening of Rashi’s commentary on the Torah as printed at Reggio di Calabria in 1475, the first dated printed Hebrew book.', 'perushrashialhat00rash', 839),
 }
 
 # Engraved portraits from frontispieces of 18th–19th-century books (Internet Archive scans, public domain).
-# Only engravings, lithographs, paintings and drawings are used; no photographs of real people.
+# Engravings, lithographs, paintings and drawings first; photographs are fine too (Dick, Dec 5, 2026).
 IA = 'https://archive.org/details/'
 CM = 'https://commons.wikimedia.org/wiki/File:'
 # id: (file, alt, caption, source link, source label, width, height)
@@ -228,8 +229,9 @@ PORTRAITS = {
         ('kd-delitzsch.jpg', 'Painted portrait of Franz Delitzsch', 'Franz Delitzsch, oil portrait, about 1890 (Institutum Judaicum Delitzschianum, Münster).', CM + 'Portrait_of_Franz_Delitzsch_-_painting_-_circa_1890_-_Institutum_Judaicum_Delitzschianum_Münster,_Wilmergasse.jpg', 'Image at Wikimedia Commons', 480, 488)],
  'jfb': ('jfb-portrait.jpg', 'Engraved portrait of David Brown', 'David Brown of Aberdeen, about 1860, engraving. No engraved or painted portraits of Robert Jamieson or A. R. Fausset have been found.', CM + 'Rev_David_Brown_c.1860.png', 'Image at Wikimedia Commons', 354, 486),
  'calvin': ('calvin-portrait.jpg', 'Engraved portrait of John Calvin', 'John Calvin at fifty-three, engraving by René Boyvin (1562).', CM + 'Calvin_1562.jpg', 'Image at Wikimedia Commons', 500, 672),
- 'kant': ('kant-title.jpg', 'Title page of the Statenvertaling, 1637', 'Title page of the first edition of the Statenvertaling (Leiden, 1637), printed by Paulus Aertsz. van Ravesteyn by order of the States-General.', CM + 'Statenvertaling_title_page.jpg', 'Image at Wikimedia Commons', 500, 816),
- 'burkitt': ('burkitt-portrait.jpg', 'Engraved portrait of William Burkitt', 'William Burkitt, engraving by Gerard Vandergucht, about 1700 (National Library of Wales).', CM + 'Portrait_of_Gulielmus_Burkitt_A.M_(4671314).jpg', 'Image at Wikimedia Commons', 430, 680),
+ 'kant': [('kant-bogerman.jpg', 'Engraved portrait of Johannes Bogerman', 'Johannes Bogerman (1576–1637), president of the Synod of Dort and leader of the Old Testament translators of the Statenvertaling; engraving, 1619 (Rijksmuseum).', CM + 'Portret_van_Johannes_Bogerman,_RP-P-OB-2428.jpg', 'Image at Wikimedia Commons', 500, 679),
+          ('kant-title.jpg', 'Title page of the Statenvertaling, 1637', 'Title page of the first edition of the Statenvertaling (Leiden, 1637), printed by Paulus Aertsz. van Ravesteyn by order of the States-General.', CM + 'Statenvertaling_title_page.jpg', 'Image at Wikimedia Commons', 500, 816)],
+ 'scofield': ('scofield-portrait.jpg', 'Photograph of C. I. Scofield', 'C. I. Scofield, photograph, about 1920.', CM + 'ScofieldCI.jpg', 'Image at Wikimedia Commons', 500, 653), 'burkitt': ('burkitt-portrait.jpg', 'Engraved portrait of William Burkitt', 'William Burkitt, engraving by Gerard Vandergucht, about 1700 (National Library of Wales).', CM + 'Portrait_of_Gulielmus_Burkitt_A.M_(4671314).jpg', 'Image at Wikimedia Commons', 430, 680),
  'catena': ('catena-portrait.jpg', 'Painting of Thomas Aquinas', 'Saint Thomas Aquinas, panel by Carlo Crivelli from the Demidoff Altarpiece (1476; National Gallery, London).', CM + 'Carlo_Crivelli_007.jpg', 'Image at Wikimedia Commons', 500, 777),
  'rashi': ('rashi-portrait.jpg', 'Illustration of Rashi reading at a desk', 'Rashi as imagined by Meir Kunstadt on a Rosh Hashanah postcard, early 1900s. No portrait from Rashi’s own lifetime survives.', CM + 'Postcard_portrait_of_Rashi_by_Meir_Kunstadt,_early_1900s.jpg', 'Image at Wikimedia Commons', 480, 752),
 }
@@ -291,7 +293,7 @@ def page_in(lang, title, body, desc, path, alts):
 <link rel="apple-touch-icon" href="/study/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/study/fonts/fonts.css">
-<link rel="stylesheet" href="/study/style.css?v=20261205e1">
+<link rel="stylesheet" href="/study/style.css?v=20261205h1">
 </head>
 <body>
 <header class="masthead">
