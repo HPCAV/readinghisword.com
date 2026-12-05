@@ -291,3 +291,18 @@ html:not(.js) .js-only { display: none !important; }
   .passage-row input { font-size: 16px; }
 }
 @media print { .passage-form, .home-app { display: none; } }
+
+/* home passage box, dressed like the Study Tools masthead */
+.passage-form { background: var(--navy); border: 0; border-bottom: 3px solid #d4a94e; color: #e8eef6; box-shadow: 0 8px 28px rgba(31,58,95,.22); padding: 18px 22px 14px; }
+.pf-brand { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; }
+.pf-brand img { width: 40px; height: 40px; border-radius: 9px; border: 1px solid rgba(255,255,255,.28); }
+.pf-wordmark { font: 700 28px/1 var(--display); color: #fff; letter-spacing: .01em; }
+.pf-badge { display: inline-block; padding: 3px 8px 2px; border: 1px solid #d4a94e; border-radius: 999px; font: 600 11px/1 Inter, system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #d4a94e; }
+.passage-form label { color: #fff; }
+.passage-row input { border-color: transparent; }
+.passage-row input:focus { outline-color: #d4a94e; border-color: #d4a94e; }
+.passage-form .btn { background: #d4a94e; border-color: #d4a94e; color: var(--navy); font-weight: 700; }
+.passage-form .btn:hover { background: #e2bb64; border-color: #e2bb64; }
+.passage-form .muted { color: #c3cfdf; }
+.passage-form .small a { color: #f0d38f; }
+@media (max-width: 560px) { .pf-wordmark { font-size: 23px; } .pf-brand img { width: 34px; height: 34px; } }
