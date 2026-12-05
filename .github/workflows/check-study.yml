@@ -1,0 +1,28 @@
+# Checks the Study Tools source (study/) on every push that changes it: every script and PHP file
+# parses, the files the pages load exist, the language packs are complete, and no API key is committed.
+# The Study Tools are still deployed to Namecheap by hand; run `node scripts/check-study.mjs` before
+# each deploy too. Public domain (CC0).
+name: Check Study Tools
+
+on:
+  push:
+    branches: [main]
+    paths: ['study/**', 'scripts/**', '.github/workflows/check-study.yml']
+  pull_request:
+    paths: ['study/**', 'scripts/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the Study Tools
+        run: node scripts/check-study.mjs
