@@ -20,6 +20,7 @@ const CONFIG = {
   SITE_NAME: 'Reading His Word',
   TIMEZONE: 'America/Chicago',      // Southview Baptist Church, Lincoln NE
   SEND_HOUR: 6,                     // emails go out at or after 6 a.m. local time
+  WEEKLY_DAY: 0,                    // weekly plans go out on Sundays (0 = Sunday … 6 = Saturday)
   MAX_CONFIRMATIONS_PER_DAY: 40,    // protects the 100-recipient/day Gmail quota from sign-up abuse
   INDEX_TIME_BUDGET_MS: 4.5 * 60 * 1000,
 };
@@ -554,10 +555,13 @@ function sendScheduled_() {
   const hour = Number(Utilities.formatDate(new Date(), CONFIG.TIMEZONE, 'H'));
   if (hour < CONFIG.SEND_HOUR) return;
   const today = today_();
+  const weeklyDayToday = isWeeklyDay_(today);
   const sh = subscribersSheet_();
   const rendered = {};
   readRows_(sh).forEach(function (row) {
-    if (row.status !== 'active' || !row.nextDue || row.nextDue > today) return;
+    if (row.status !== 'active' || !row.nextDue) return;
+    if (row.frequency === 'daily') { if (row.nextDue > today) return; }
+    else if (!weeklyDayToday || weeklyDayOnOrBefore_(row.nextDue) > today) return; // weekly: Sundays only, new lessons included
     if (MailApp.getRemainingDailyQuota() < 1) return; // the rest go out next hour / tomorrow
     sendNext_(sh, row, rendered);
   });
@@ -623,7 +627,7 @@ function sendNext_(sh, row, renderedCache) {
 
   row.lastLessonId = lesson.id;
   row.sentCount = String(n);
-  row.nextDue = addDays_(today_(), row.frequency === 'daily' ? 1 : 7);
+  row.nextDue = row.frequency === 'daily' ? addDays_(today_(), 1) : weeklyDayAfter_(today_());
   writeRow_(sh, row);
   return true;
 }
@@ -729,6 +733,14 @@ function addDays_(ymd, n) {
   d.setUTCDate(d.getUTCDate() + n);
   return Utilities.formatDate(d, 'UTC', 'yyyy-MM-dd');
 }
+
+/** Weekly plans go out on CONFIG.WEEKLY_DAY (Sunday). Dates are 'yyyy-MM-dd'. */
+function isWeeklyDay_(ymd) { return new Date(ymd + 'T12:00:00Z').getUTCDay() === CONFIG.WEEKLY_DAY; }
+function weeklyDayOnOrBefore_(ymd) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd)) return ymd;
+  return addDays_(ymd, -((new Date(ymd + 'T12:00:00Z').getUTCDay() - CONFIG.WEEKLY_DAY + 7) % 7));
+}
+function weeklyDayAfter_(ymd) { return addDays_(weeklyDayOnOrBefore_(ymd), 7); }
 
 function prettyDate_(ymd) {
   if (!ymd) return '';

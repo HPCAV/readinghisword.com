@@ -65,7 +65,7 @@ function socialHourly_() {
   // 2. Daily verse.
   if (hour >= SOCIAL.VERSE_HOUR) {
     const v = verseFor_(today);
-    postEverywhere_(log, state, 'verse', 'verse:' + today, verseText_(v), studyLink_(v[0]));
+    postEverywhere_(log, state, 'verse', 'verse:' + today, verseText_(v), SITE_(studyLink_(v[0])));
   }
 
   // 3. Weekly: an older lesson, and a Study Tools feature.
@@ -175,7 +175,7 @@ function verseText_(v) {
   return full.length + 24 <= 280 ? full : q;
 }
 
-function studyLink_(ref) { return '/study/?ref=' + encodeURIComponent(ref).replace(/%20/g, '+'); }
+function studyLink_(ref) { return '/study/?ref=' + encodeURIComponent(ref).replace(/%20/g, '+').replace(/%3A/g, ':'); }
 
 function weekNumber_(ymd) { return Math.floor(new Date(ymd + 'T12:00:00Z').getTime() / (7 * 86400000)); }
 
