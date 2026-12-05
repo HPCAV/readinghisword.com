@@ -259,6 +259,85 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "calvin",
+   "name": "Jean Calvin",
+   "dates": "1509–1564",
+   "lede": "Nhà Cải Chánh người Pháp và mục sư tại Genève, có các sách giải nghĩa bao quát phần lớn Kinh Thánh.",
+   "body": [
+    "Jean Calvin (Jean Cauvin) sinh tại Noyon, vùng Picardie, miền bắc nước Pháp. Ông học ở Paris, rồi học luật tại Orléans và Bourges. Khoảng năm 1533 ông theo phong trào Cải Chánh, và chẳng bao lâu phải rời nước Pháp. Năm 1536, tại Basel, ông xuất bản ấn bản đầu tiên của cuốn <cite>Institutio Christianae Religionis</cite> (Các nguyên lý của đạo Cơ Đốc), tác phẩm mà ông tiếp tục sửa chữa và bổ sung suốt phần đời còn lại.",
+    "Khi đi ngang qua Genève cùng năm đó, ông được Guillaume Farel thuyết phục ở lại để giúp cải cách hội thánh tại đó. Bị trục xuất năm 1538, ông sống ba năm ở Strasbourg làm mục sư cho một hội chúng người Pháp tị nạn, và tại đó ông cưới Idelette de Bure. Năm 1541 Genève mời ông trở lại, và ông phục vụ ở đó với tư cách mục sư và giáo sư cho đến khi qua đời năm 1564.",
+    "Calvin giảng đạo và giảng dạy lần lượt hết sách này đến sách khác trong Kinh Thánh, và các sách giải nghĩa của ông ra đời từ công việc ấy, bắt đầu với sách Rô-ma năm 1540. Ông giải nghĩa mọi sách trong Tân Ước, trừ 2 và 3 Giăng và Khải Huyền, cùng phần lớn Cựu Ước, gồm các sách của Môi-se (sắp xếp thành một bản hòa hợp), Giô-suê, Thi Thiên, các sách Tiên tri và Đa-ni-ên. Ông nhắm đến điều ông gọi là “sự ngắn gọn sáng sủa”: giải thích ý nghĩa đơn sơ của bản văn và dành những đoạn bàn rộng dài cho cuốn <cite>Institutio</cite>.",
+    "Bản văn tiếng Anh trên trang này là bản dịch do Calvin Translation Society xuất bản tại Edinburgh từ năm 1843 đến năm 1855. Khi một ghi chú bắt đầu bằng đoạn Kinh Thánh mà nó giải thích, phần bản văn Kinh Thánh ấy được lược bỏ ở đây, vì đã có sẵn trên màn hình."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Cải Chánh"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "Các sách giải nghĩa của Calvin, ấn bản tiếng Anh của Calvin Translation Society (1843–1855)"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "rieger",
+   "name": "Carl Heinrich Rieger",
+   "dates": "1726–1791",
+   "lede": "Mục sư giảng đạo tại triều đình Stuttgart và là người theo phái Kiền tín (Pietism), có các bài suy gẫm về Tân Ước được đọc trong các gia đình Đức qua nhiều thế hệ.",
+   "body": [
+    "Carl Heinrich Rieger sinh tại Stuttgart, là con trai thứ của Georg Konrad Rieger, một nhà giảng đạo nổi tiếng thuộc phái Kiền tín của hội thánh Lutheran xứ Württemberg. Ông học thần học tại Tübingen và trọn đời làm chức vụ ở Stuttgart, nơi ông trở thành mục sư giảng đạo của triều đình (<em>Hofprediger</em>). Ông qua đời tại đó năm 1791.",
+    "Ông thuộc phong trào Kiền tín ở Württemberg, mà vào thời ông chịu ảnh hưởng sâu đậm của Johann Albrecht Bengel. Phong trào này kết hợp việc nghiên cứu Kinh Thánh cẩn thận với sự nhấn mạnh đến sự hoán cải, sự cầu nguyện và đời sống thánh khiết, và các tác phẩm của Rieger cũng mang chính sự ấm áp ấy.",
+    "Cuốn <cite>Betrachtungen über das Neue Testament</cite> (Suy gẫm về Tân Ước) của ông được xuất bản sau khi ông qua đời, cùng với những bài suy gẫm ngắn về Thi Thiên và mười hai sách Tiên tri nhỏ. Các bài này được viết để giúp người đọc tấn tới “trong ân điển và trong sự thông biết Chúa và Cứu Chúa chúng ta là Đức Chúa Jêsus Christ” (2 Phi-e-rơ 3:18), chứ không dành cho giới học giả. Bản văn ở đây theo các ấn bản Stuttgart năm 1833 và 1835, bằng tiếng Đức và cách viết chính tả nguyên gốc."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Lutheran (phái Kiền tín Württemberg)"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "<cite>Betrachtungen über das Neue Testament</cite> và <cite>Kurze Betrachtungen über die Psalmen und die zwölf kleinen Propheten</cite>, bằng tiếng Đức"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "kant",
+   "name": "Kanttekeningen (ghi chú lề của bản Statenvertaling)",
+   "dates": "1637",
+   "lede": "Những ghi chú bên lề của Bản dịch Quốc hội (Statenvertaling) tiếng Hà Lan, do các dịch giả được Giáo hội nghị Dort chỉ định soạn ra.",
+   "body": [
+    "Năm 1618–1619, Giáo hội nghị Dort, một cuộc họp của các hội thánh Cải Chánh từ Hà Lan và nước ngoài, quyết định dịch mới Kinh Thánh sang tiếng Hà Lan từ tiếng Hê-bơ-rơ và tiếng Hy Lạp. Quốc hội (Staten-Generaal) của Cộng hòa Hà Lan chi trả cho công trình này, vì thế bản dịch được gọi là <em>Statenvertaling</em>, tức Bản dịch Quốc hội. Một nhóm nhỏ dịch giả thực hiện công việc, phần Cựu Ước do Johannes Bogerman, chủ tọa giáo hội nghị, dẫn dắt, và bản thảo của họ được các nhà hiệu đính do từng tỉnh chọn ra kiểm tra.",
+    "Bản dịch được xuất bản tại Leiden năm 1637. Bên cạnh bản văn, các dịch giả in hàng ngàn ghi chú, gọi là <em>kanttekeningen</em> (ghi chú bên lề): chúng cho biết nghĩa đen của một từ Hê-bơ-rơ hay Hy Lạp, những cách dịch khác có thể có, lời giải thích về tên người, phong tục và địa danh, các câu tham chiếu, và những lời bình ngắn về giáo lý theo truyền thống Cải Chánh.",
+    "Bản Statenvertaling đã định hình tiếng Hà Lan gần giống như bản King James đã định hình tiếng Anh, và các ghi chú của nó được đọc cùng với bản dịch trong các gia đình và hội thánh Hà Lan suốt ba thế kỷ. Trên trang này, mỗi ghi chú xuất hiện bên cạnh câu Kinh Thánh mà nó giải thích, được đánh số như trong nguyên bản, bằng tiếng Hà Lan nguyên gốc; bản văn Statenvertaling cũng có trong số các bản dịch Kinh Thánh."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Cải Chánh Hà Lan"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "Các <em>kanttekeningen</em> của bản Statenvertaling (1637), bằng tiếng Hà Lan"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -332,6 +411,20 @@
    {
     "alt": "Chân dung khắc của David Brown",
     "caption": "David Brown ở Aberdeen, khoảng năm 1860, tranh khắc. Chưa tìm thấy chân dung khắc hay sơn nào của Robert Jamieson hoặc A. R. Fausset.",
+    "label": "Hình ảnh trên Wikimedia Commons"
+   }
+  ],
+  "calvin": [
+   {
+    "alt": "Chân dung khắc của Jean Calvin",
+    "caption": "Jean Calvin ở tuổi năm mươi ba, tranh khắc của René Boyvin (1562).",
+    "label": "Hình ảnh trên Wikimedia Commons"
+   }
+  ],
+  "kant": [
+   {
+    "alt": "Trang nhan đề của bản Statenvertaling, 1637",
+    "caption": "Trang nhan đề của ấn bản đầu tiên bản Statenvertaling (Leiden, 1637), do Paulus Aertsz. van Ravesteyn in theo lệnh của Quốc hội (Staten-Generaal).",
     "label": "Hình ảnh trên Wikimedia Commons"
    }
   ],

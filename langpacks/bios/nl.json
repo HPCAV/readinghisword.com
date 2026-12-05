@@ -259,6 +259,85 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "calvin",
+   "name": "Johannes Calvijn",
+   "dates": "1509–1564",
+   "lede": "Franse reformator en predikant van Genève, wiens commentaren het grootste deel van de Bijbel beslaan.",
+   "body": [
+    "Johannes Calvijn (Jean Cauvin) werd geboren in Noyon in Picardië, in het noorden van Frankrijk. Hij studeerde in Parijs en daarna rechten in Orléans en Bourges. Rond 1533 koos hij voor de Reformatie, en al spoedig moest hij Frankrijk verlaten. In 1536 publiceerde hij in Bazel de eerste uitgave van zijn <cite>Institutio Christianae Religionis</cite> (Onderwijzing in de christelijke godsdienst), die hij de rest van zijn leven bleef herzien en uitbreiden.",
+    "Toen hij datzelfde jaar door Genève reisde, haalde Guillaume Farel hem over te blijven en te helpen de kerk daar te hervormen. Na zijn verbanning in 1538 was hij drie jaar in Straatsburg predikant van een gemeente van Franse vluchtelingen, en daar trouwde hij met Idelette de Bure. Genève riep hem in 1541 terug, en hij diende er als predikant en leraar tot zijn dood in 1564.",
+    "Calvijn preekte en doceerde het ene Bijbelboek na het andere, en zijn commentaren kwamen uit dat werk voort, te beginnen met Romeinen in 1540. Hij schreef commentaar op alle boeken van het Nieuwe Testament behalve 2 en 3 Johannes en Openbaring, en op een groot deel van het Oude Testament, waaronder de boeken van Mozes (geordend als een harmonie), Jozua, de Psalmen, de Profeten en Daniël. Hij streefde naar wat hij ‘heldere beknoptheid’ noemde: de eenvoudige betekenis van de tekst uitleggen en lange uitweidingen aan de <cite>Institutio</cite> overlaten.",
+    "De Engelse tekst op deze website is de vertaling die de Calvin Translation Society tussen 1843 en 1855 in Edinburgh uitgaf. Waar een aantekening begint met de passage die zij uitlegt, is de Bijbeltekst zelf hier weggelaten, omdat die al op het scherm staat."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Gereformeerd"
+    ],
+    [
+     "Werk op deze website",
+     "Calvijns commentaren, Engelse uitgave van de Calvin Translation Society (1843–1855)"
+    ],
+    [
+     "Licentie",
+     "Publiek domein"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "rieger",
+   "name": "Carl Heinrich Rieger",
+   "dates": "1726–1791",
+   "lede": "Hofprediker in Stuttgart en piëtist, wiens stichtelijke aantekeningen bij het Nieuwe Testament generaties lang in Duitse gezinnen werden gelezen.",
+   "body": [
+    "Carl Heinrich Rieger werd geboren in Stuttgart als jongere zoon van Georg Konrad Rieger, een bekende piëtistische prediker van de lutherse kerk van Württemberg. Hij studeerde theologie in Tübingen en bracht zijn leven door in het ambt in Stuttgart, waar hij hofprediker (<em>Hofprediger</em>) werd. Hij overleed daar in 1791.",
+    "Hij behoorde tot het Württembergse piëtisme, dat in zijn tijd werd gestempeld door Johann Albrecht Bengel. Die beweging verbond zorgvuldige bestudering van de Bijbel met nadruk op bekering, gebed en een heilig leven, en Riegers geschriften hebben diezelfde warmte.",
+    "Zijn <cite>Betrachtungen über das Neue Testament</cite> (Overdenkingen over het Nieuwe Testament) verschenen na zijn dood, samen met korte overdenkingen over de Psalmen en de twaalf kleine profeten. Ze zijn geschreven om op te wassen ‘in de genade en kennis onzes Heeren en Zaligmakers Jezus Christus’ (2 Petrus 3:18), niet voor geleerden. De tekst hier volgt de Stuttgartse uitgaven van 1833 en 1835, in het oorspronkelijke Duits en de oorspronkelijke spelling."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Luthers (Württembergs piëtisme)"
+    ],
+    [
+     "Werk op deze website",
+     "<cite>Betrachtungen über das Neue Testament</cite> en <cite>Kurze Betrachtungen über die Psalmen und die zwölf kleinen Propheten</cite>, in het Duits"
+    ],
+    [
+     "Licentie",
+     "Publiek domein"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "kant",
+   "name": "Kanttekeningen bij de Statenvertaling",
+   "dates": "1637",
+   "lede": "De kanttekeningen bij de Nederlandse Statenvertaling, gemaakt door de vertalers die de Synode van Dordrecht had aangesteld.",
+   "body": [
+    "In 1618–1619 besloot de Synode van Dordrecht, een vergadering van gereformeerde kerken uit de Nederlanden en het buitenland, dat de Bijbel opnieuw uit het Hebreeuws en Grieks in het Nederlands vertaald moest worden. De Staten-Generaal van de Republiek betaalden het werk, en daarom heet ze de <em>Statenvertaling</em>. Een klein team van vertalers voerde het werk uit, voor het Oude Testament geleid door Johannes Bogerman, de voorzitter van de synode, en hun ontwerpen werden nagezien door revisoren die uit elke provincie waren gekozen.",
+    "De vertaling verscheen in 1637 te Leiden. Naast de tekst drukten de vertalers duizenden aantekeningen af, de <em>kanttekeningen</em>: ze geven de letterlijke betekenis van een Hebreeuws of Grieks woord, andere mogelijke vertalingen, uitleg van namen, gebruiken en plaatsen, verwijzingen naar andere teksten en korte leerstellige opmerkingen in de gereformeerde traditie.",
+    "De Statenvertaling heeft het Nederlands gevormd zoals de King James Version het Engels heeft gevormd, en haar kanttekeningen werden drie eeuwen lang met haar gelezen in Nederlandse huizen en kerken. Op deze website staat elke kanttekening naast het vers dat ze uitlegt, genummerd als in het origineel en in het oorspronkelijke Nederlands; de tekst van de Statenvertaling zelf staat bij de Bijbelvertalingen."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Nederlands gereformeerd"
+    ],
+    [
+     "Werk op deze website",
+     "De <em>kanttekeningen</em> bij de Statenvertaling (1637), in het Nederlands"
+    ],
+    [
+     "Licentie",
+     "Publiek domein"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -332,6 +411,20 @@
    {
     "alt": "Gegraveerd portret van David Brown",
     "caption": "David Brown uit Aberdeen, circa 1860, gravure. Er zijn geen gegraveerde of geschilderde portretten van Robert Jamieson of A. R. Fausset gevonden.",
+    "label": "Afbeelding op Wikimedia Commons"
+   }
+  ],
+  "calvin": [
+   {
+    "alt": "Gegraveerd portret van Johannes Calvijn",
+    "caption": "Johannes Calvijn op drieënvijftigjarige leeftijd, gravure door René Boyvin (1562).",
+    "label": "Afbeelding op Wikimedia Commons"
+   }
+  ],
+  "kant": [
+   {
+    "alt": "Titelpagina van de Statenvertaling, 1637",
+    "caption": "Titelpagina van de eerste uitgave van de Statenvertaling (Leiden, 1637), gedrukt door Paulus Aertsz. van Ravesteyn in opdracht van de Staten-Generaal.",
     "label": "Afbeelding op Wikimedia Commons"
    }
   ],
