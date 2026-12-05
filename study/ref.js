@@ -102,8 +102,11 @@
   var NUM_WORDS = { "1": 1, "2": 2, "3": 3, "4": 4, "5": 5, i: 1, ii: 2, iii: 3, "1st": 1, "2nd": 2, "3rd": 3, first: 1, second: 2, third: 3 };
 
   var index = null, indexFor = null;
-  function fold(s) { s = String(s || "").replace(/[łŁ]/g, "l").replace(/[øØ]/g, "o").replace(/[đĐ]/g, "d"); return s.normalize ? s.normalize("NFD").replace(/[\u0300-\u036f]/g, "") : s; }
-  function key(s) { return fold(s).toLowerCase().replace(/[^\p{L}\p{N}]/gu, ""); }   // any alphabet (Latin, Cyrillic, Devanagari, Arabic…)
+  function fold(s) {   // drop Latin/Cyrillic accents and Arabic vowel marks, hamza marks and tatweel (Devanagari signs stay)
+    s = String(s || "").replace(/[łŁ]/g, "l").replace(/[øØ]/g, "o").replace(/[đĐ]/g, "d");
+    return (s.normalize ? s.normalize("NFD") : s).replace(/[\u0300-\u036f\u064B-\u0652\u0670\u0654\u0655\u0640]/g, "");
+  }
+  function key(s) { return fold(s).toLowerCase().replace(/[^\p{L}\p{M}\p{N}]/gu, ""); }   // any alphabet (Latin, Cyrillic, Devanagari, Arabic…)
   function build(books) {
     if (indexFor === books && index) return index;
     var byId = {}, plain = {}, numbered = {};
@@ -188,7 +191,11 @@
     return parse(en + (m[2] ? " " + m[2] : ""), books);
   }
   function parse(text, books) {
-    var raw = String(text || "").trim();
+    var raw = String(text || "").trim()
+      .replace(/[\u0966-\u096F]/g, function (d) { return String(d.charCodeAt(0) - 0x0966); })   // Devanagari digits
+      .replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); })   // Arabic-Indic digits
+      .replace(/[\u06F0-\u06F9]/g, function (d) { return String(d.charCodeAt(0) - 0x06F0); })
+      .replace(/\u060C/g, ",").replace(/\u061B/g, ";");   // Arabic comma, semicolon
     if (CJK_RE.test(raw)) { var cj = parseCJK(raw, books); if (cj) return cj; }
     raw = raw.replace(/^j[óò](?=[\s.\d]|$)/i, "Job");   // Portuguese "Jó" = Job; "Jo" = João (John)
     if (!raw) return { ok: false, msg: "Type a passage, like John 3:16." };

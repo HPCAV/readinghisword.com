@@ -41,9 +41,14 @@ $BIBLE = ['NIV'=>'78a9f6124f344018-01', 'NASB'=>'b8ee27bcd1cae43a-01', 'CSB'=>'a
   'UBG'=>'1c9761e0230da6e0-01',
   'ONPU'=>'6c696cd1d82e2723-03',
   'VI1934'=>'1b878de073afef07-01',
-  'OVCB'=>'5cc7093967a0a392-01'];
+  'OVCB'=>'5cc7093967a0a392-01',
+  'ONEN'=>'611f8eb23aec8f13-01',
+  'BSA'=>'496cafdffc23197b-01',
+  'IRV'=>'1e8ab327edbce67f-01',
+  'HCV'=>'2133003bb8b5e62b-01',
+  'ONAV'=>'b17e246951402e50-01'];
 
-$LOCAL = ['SV' => 'sv', 'ALM1911' => 'alm', 'KP1905' => 'kp', 'LSG' => 'lsg', 'OST' => 'ost', 'PGR' => 'pgr', 'SBL' => 'sbl', 'CUVS' => 'cuvs', 'CUVT' => 'cuvt', 'WCB' => 'wcb', 'RIV' => 'riv', 'OGI' => 'ogi', 'UFB' => 'ufb', 'TKW' => 'tkw', 'OV' => 'ov', 'BPM' => 'bpm', 'BES' => 'bes', 'BLM' => 'blm', 'BLL' => 'bll'];
+$LOCAL = ['SV' => 'sv', 'ALM1911' => 'alm', 'KP1905' => 'kp', 'LSG' => 'lsg', 'OST' => 'ost', 'PGR' => 'pgr', 'SBL' => 'sbl', 'CUVS' => 'cuvs', 'CUVT' => 'cuvt', 'WCB' => 'wcb', 'RIV' => 'riv', 'OGI' => 'ogi', 'UFB' => 'ufb', 'TKW' => 'tkw', 'OV' => 'ov', 'BPM' => 'bpm', 'BES' => 'bes', 'BLM' => 'blm', 'BLL' => 'bll', 'BIBLA' => 'bibla', 'AVD' => 'avd'];
 // The Biblica Ukrainian translation numbers the Psalms the Orthodox (Septuagint) way, so its Psalm 23 is our 24: New Testament only.
 if ($t === 'ONPU' && $b === 'Psa') { http_response_code(404); echo '{"error":"not in this translation"}'; exit; }
 

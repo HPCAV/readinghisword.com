@@ -159,7 +159,7 @@ function layout({ path, title, description, nav = '', body, type = 'website', no
     invalid: S.msgInvalid, sending: S.msgSending, net: S.msgNet, btn: S.subBtn, from: S.fromLesson, noMatch: S.noMatch, searchDown: S.searchDown,
   }).replace(/</g, '\\u003c')}</script>\n  `;
   return `<!DOCTYPE html>
-<html lang="${htmlLang(lang)}">
+<html lang="${htmlLang(lang)}"${lang === 'ar' ? ' dir="rtl"' : ''}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">

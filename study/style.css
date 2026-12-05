@@ -493,3 +493,8 @@ button.speak.playing { background: var(--navy); color: #fff; border-color: var(-
 #trList .tr-group + .tr-group { padding-top: 2px; }
 #trList .tr-lang { margin: 6px 0 2px; font: 700 .72rem/1.2 var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--gold-ink, #8a6a1f); border-bottom: 1px solid var(--line); padding-bottom: 3px; }
 #trList .tr-group:first-of-type .tr-lang { color: var(--navy); }
+
+/* Right-to-left interface (Arabic, Dec 5, 2026): Bible cells pick their own direction (dir=auto); Arabic text gets an
+   Arabic-friendly face and a little more size and leading for its vowel marks; English commentary keeps its own direction. */
+.pcell:dir(rtl), .t:dir(rtl) { font-family: "Noto Naskh Arabic", "Amiri", "Traditional Arabic", "Geeza Pro", "Times New Roman", serif; font-size: 1.12em; line-height: 1.95; }
+[dir="rtl"] .comm-body p, [dir="rtl"] .comm-body li, [dir="rtl"] .pc-item p, [dir="rtl"] .wp-body p { unicode-bidi: plaintext; text-align: start; }

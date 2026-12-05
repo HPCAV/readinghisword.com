@@ -106,7 +106,7 @@
   function isOT() { return curBook().t === "ot" || (state.chapter && state.chapter.lang === "he"); }
   function textLang() { return state.chapter && state.chapter.lang === "he" ? "he" : "grc"; }
   function wordLang(s) { return /^H/.test(s || "") ? "he" : "grc"; }
-  function ilAttrs() { return textLang() === "he" ? ' lang="he" dir="rtl"' : ' lang="grc"'; }
+  function ilAttrs() { return textLang() === "he" ? ' lang="he" dir="rtl"' : ' lang="grc" dir="ltr"'; }
   // Commentaries offered for the current chapter: only those with something to say on it
   // (a chapter introduction or at least one verse note). Dick Clark's outlines come last,
   // wherever one of his lessons covers the chapter.
@@ -764,12 +764,19 @@
     { id: "BPM", name: "Bíblia Portuguesa Mundial (Portuguese)", live: true, lang: "pt", notice: "Bíblia Portuguesa Mundial (eBible.org): domínio público (public domain)." },
     { id: "BES", name: "La Biblia en Español Sencillo (Spanish)", live: true, lang: "es", notice: "La Biblia en Español Sencillo (eBible.org): dominio público (public domain)." },
     { id: "BLM", name: "Santa Biblia libre para el mundo (Spanish)", live: true, lang: "es", notice: "Santa Biblia libre para el mundo (eBible.org): dominio público (public domain)." },
-    { id: "BLL", name: "Santa Biblia libre Latinoamericana (Spanish)", live: true, lang: "es", notice: "Santa Biblia libre Latinoamericana (eBible.org): dominio público (public domain)." }
+    { id: "BLL", name: "Santa Biblia libre Latinoamericana (Spanish)", live: true, lang: "es", notice: "Santa Biblia libre Latinoamericana (eBible.org): dominio público (public domain)." },
+    { id: "ONEN", name: "Neno: Biblia Takatifu (Swahili)", live: true, lang: "sw", notice: "Biblica® Open Kiswahili Contemporary Version (Neno) © Biblica, Inc. Used with permission." },
+    { id: "BIBLA", name: "Bib La 1985 (Haitian Creole)", live: true, lang: "ht", notice: "Bib La (1985): domèn piblik (public domain)." },
+    { id: "BSA", name: "Bib Sen An (Haitian Creole)", live: true, lang: "ht", notice: "Bib Sen An, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
+    { id: "IRV", name: "इंडियन रिवाइज्ड वर्जन (Hindi IRV)", live: true, lang: "hi", notice: "Indian Revised Version (Hindi) © Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
+    { id: "HCV", name: "सरल हिन्दी बाइबल (Hindi Contemporary Version)", live: true, lang: "hi", notice: "Biblica® Open Hindi Contemporary Version™ © Biblica, Inc. Used with permission." },
+    { id: "AVD", name: "ترجمة فاندايك (Smith–Van Dyck, Arabic)", live: true, lang: "ar", notice: "ترجمة سميث وفاندايك (1865): ملك عام (public domain)." },
+    { id: "ONAV", name: "كتاب الحياة (Arabic Contemporary Version)", live: true, lang: "ar", notice: "Biblica® Open New Arabic Version (Ketab El Hayat) © Biblica, Inc. Used with permission." }
   ];
   // Live translations need the server-side api.php (on the real site), not the private preview.
   var LIVE_OK = !/claude|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname);
   function trShort(id) { return id === "NASB20" ? "NASB 2020" : id === "RVR1995" ? "RVR 1995" : id === "RVR1909" ? "RVR 1909" : id === "JND" ? "Darby (FR)" : id === "LUT1912" ? "Luther 1912" : id === "ELB1905" ? "Elberfelder" : id === "OCCB" ? "当代译本" : id === "OCCBT" ? "當代譯本" : id === "BLT" ? "Bíblia Livre" : id === "DB1885" ? "Diodati" : id === "PCV1939" ? "Canisius 1939" : id === "SV" ? "Statenvertaling" : id === "UBG" ? "Biblia Gdańska" : id === "ALM1911" ? "Almeida 1911" : id === "KP1905" ? "Куліш–Пулюй" : id === "ONPU" ? "НПУ 2022" : id === "VI1934" ? "KT 1934" : id === "OVCB" ? "Hiện Đại" : (TR_SHORT[id] || id); }
-  var TR_SHORT = {"LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA"};
+  var TR_SHORT = {"LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
   function isLive(id) { return LIVE.some(function (t) { return t.id === id; }); }
   function ensureLive() {
     var ch = state.chapter, b = curBook();
@@ -1045,7 +1052,7 @@
       html.push('<a class="vnum" href="' + hashFor(xc, x.v) + '" aria-label="Select ' + esc(curName()) + " " + xc + ":" + x.v + '">' + (cross ? xc + ":" : "") + x.v + "</a>");
       ids.forEach(function (id) {
         var t = x.texts && x.texts[id];
-        html.push('<div class="pcell' + (t ? "" : " missing") + '" role="cell"><span class="tl">' + esc(trShort(id)) + "</span>" +
+        html.push('<div class="pcell' + (t ? "" : " missing") + '" role="cell" dir="auto"><span class="tl">' + esc(trShort(id)) + "</span>" +
           (t ? esc(t) : "not available") + "</div>");
       });
       if (state.allIL) {
@@ -1097,7 +1104,7 @@
     setRefBox();   /* [MODES] "Read all of …" links */
     var ids = trList();
     $("curTexts").innerHTML = vo ? ids.filter(function (id) { return vo.texts && vo.texts[id]; }).map(function (id) {
-      return '<span class="t"><span class="tlabel">' + esc(trShort(id)) + trX(id, ids) + "</span>" + esc(vo.texts[id]) + "</span>";
+      return '<span class="t" dir="auto"><span class="tlabel">' + esc(trShort(id)) + trX(id, ids) + "</span>" + esc(vo.texts[id]) + "</span>";
     }).join("") : "";
     var ws = wordsFor(vo);
     var edName = ($("edSel").selectedOptions[0] || {}).text || state.ed;
