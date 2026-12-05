@@ -361,8 +361,8 @@ function aboutPage() {
     '<p>To study along, <a href="/subscribe/">start a reading plan</a>: choose a series, and its outlines come to your inbox one at a time, daily or weekly. When you finish, you’ll be invited to choose another.</p>' +
     '<h2 class="about-h">About the author</h2>' +
     '<div class="author"><img src="/dick-clark.jpg" alt="Dick Clark" width="220" height="220">' +
-    '<div><p><strong>Dick Clark</strong> taught the adult Sunday School class at Southview Baptist Church in Lincoln, Nebraska, where these outlines come from, and he continues to write them each week.</p>' +
-    '<p><a href="/study/commentators/dick-clark.html">Read his full biography</a> on the Bible study site, alongside the other commentators offered there.</p></div></div>' +
+    '<div><p><strong>Dick Clark</strong></p>' +
+    '<p><a href="/study/commentators/dick-clark.html">Read his biography</a></p></div></div>' +
     '<h2 class="about-h">Public domain</h2>' +
     '<p>Everything on this site, including every lesson outline and the site itself, is released into the public domain. You are free to use, copy, print, adapt, translate and distribute it, for any purpose, without asking permission or giving credit. Where a public-domain dedication isn’t legally recognized, the <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0 Universal</a> waiver applies.</p>' +
     '</article>';
