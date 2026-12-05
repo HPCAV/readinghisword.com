@@ -139,17 +139,19 @@ main.wrap { min-height: 60vh; padding-top: 36px; padding-bottom: 56px; }
 .subscribe { padding: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: center; margin-top: 48px; background: linear-gradient(180deg, #fffdf8, #fbf5e9); }
 .subscribe h2 { font-family: var(--display); font-size: 32px; margin: 4px 0 8px; color: var(--navy); font-weight: 600; }
 .subscribe p { margin: 0; color: #4a4238; font-family: var(--serif); font-size: 17px; }
-.sub-form { display: grid; gap: 12px; }
+.sub-form { display: grid; gap: 12px; min-width: 0; }
+.subscribe > * { min-width: 0; } /* long series names in the select must not widen the card on phones */
 .sub-form input[type=email] { padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; font: inherit; background: #fff; }
 .sub-form input[type=email]:focus { outline: 2px solid var(--navy-2); outline-offset: 1px; }
 .field { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
-.field select { padding: 11px 12px; border: 1px solid var(--line); border-radius: 8px; font: 15px var(--sans); color: var(--ink); background: #fff; }
+.field select { width: 100%; max-width: 100%; min-width: 0; padding: 11px 12px; border: 1px solid var(--line); border-radius: 8px; font: 15px var(--sans); color: var(--ink); background: #fff; }
 .freq { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .freq label { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; cursor: pointer; background: #fff; font-size: 14px; }
 .freq label:has(input:checked) { border-color: var(--navy-2); box-shadow: inset 0 0 0 1px var(--navy-2); }
-.freq input { margin-right: 6px; accent-color: var(--navy); }
+.freq input { margin-inline-end: 6px; accent-color: var(--navy); }
 .freq small { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }
-.hp { position: absolute; left: -9999px; }
+/* Spam trap field: hidden from people without pushing it off-screen (a large negative offset widens right-to-left pages). */
+.hp { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; opacity: 0; pointer-events: none; }
 .form-msg { font-size: 14px; min-height: 1.2em; }
 .form-msg.err { color: #9b2c2c; }
 .form-msg.ok { color: #276749; }
