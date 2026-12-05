@@ -179,6 +179,12 @@ main.wrap { min-height: 60vh; padding-top: 36px; padding-bottom: 56px; }
   .nav { gap: 16px; }
 }
 
+/* Printed outlines: "Page 2 of 5" at the foot of each page (Dick, Dec 4, 2026). Chrome and Edge draw it;
+   other browsers can use their own "headers and footers" print option. */
+@page {
+  margin: 0.7in 0.75in 0.75in;
+  @bottom-center { content: "Page " counter(page) " of " counter(pages); font: 9pt "Inter", Arial, sans-serif; color: #666; }
+}
 @media print {
   .site-header, .site-footer, .side, .crumbs, .subscribe { display: none !important; }
   body { background: #fff; }
