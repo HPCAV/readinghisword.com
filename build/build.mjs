@@ -16,6 +16,7 @@ import { RESOURCES, resourcesFor } from './resources.mjs';
 import { LANGS, strings, prefix, htmlLang, countLessons, fmt, dateIn, exampleRefs } from './i18n.mjs';
 import { outlineText } from './outline-text.mjs';
 import { buildOgImages } from './og.mjs';
+import { loadBible, bibleIndexPage, bibleBookPage, bibleChapterPage } from './bible.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, '_site');
@@ -420,7 +421,7 @@ function lessonDescription(l) {
 const textName = (l) => `${(l.date || '').replace(/-/g, '')} ${l.passage}${l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? ' - ' + l.heading : ''}`
   .replace(/[–—]/g, '-').replace(/[^\p{L}\p{N} ._-]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 120) + '.txt';
 
-function lessonPage(l, prev, next) {
+function lessonPage(l, prev, next, chapters = []) {
   let pn = '';
   if (prev) pn += `<a href="${prev.url}"><small>← Previous</small>${esc(prev.passage)}</a>`;
   if (next) pn += `<a href="${next.url}"><small>Next →</small>${esc(next.passage)}</a>`;
@@ -434,6 +435,7 @@ function lessonPage(l, prev, next) {
     resourceLinks(l.seriesSlug, 'Study resource') +
     '<div class="card use"><h4>Use this lesson</h4>' +
     `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(ref)}&amp;comm=dick">Study ${esc(ref)}</a>` +
+    chapters.slice(0, 4).map((x) => `<a class="btn ghost block" href="${x.url}">Read ${esc(x.name)}</a>`).join('') +
     '<button class="btn ghost block js-only" type="button" data-print>Print outline</button>' +
     '<button class="btn ghost block js-only" type="button" data-copy="#outline">Copy outline</button>' +
     `<a class="btn ghost block" href="${l.url}outline.txt" download="${esc(textName(l))}">Download as text</a>` +
@@ -572,16 +574,46 @@ async function main() {
   await write('/unsubscribe/', tokenPage('unsubscribe'));
   await write('/404.html', notFoundPage());
 
+  // Bible chapter data (see build/bible.mjs), loaded before the lesson pages so they can link to their chapters.
+  const bible = process.env.SKIP_BIBLE === '1' ? null : await loadBible(join(ROOT, '.cache'));
+  const chaptersOf = {};
+  if (bible) {
+    for (const [key, urls] of Object.entries(bible.lessonIndex)) {
+      const [slug, c] = key.split('/');
+      const b = bible.meta.books.find((x) => x.slug === slug);
+      if (!b || !bible.chapters[key]) continue;
+      for (const u of urls) (chaptersOf[u] = chaptersOf[u] || []).push({ url: `/bible/${slug}/${c}/`, name: `${slug === 'psalms' ? 'Psalm' : b.name} ${c}` });
+    }
+  }
+
   for (const s of lib.series) {
     await write(`/series/${s.slug}/`, seriesPage(s));
     for (let i = 0; i < s.lessons.length; i++) {
       const l = s.lessons[i];
-      await write(l.url, lessonPage(l, s.lessons[i - 1], s.lessons[i + 1]));
+      await write(l.url, lessonPage(l, s.lessons[i - 1], s.lessons[i + 1], chaptersOf[l.url] || []));
       await write(l.url + 'outline.txt', lessonTextFile(l));
       await write(`/l/${l.id}/`, redirectPage(l.url));
     }
   }
   for (const [id, r] of Object.entries(RESOURCES)) await write(`/resources/${id}/`, resourcePage(id, r, lib));
+
+  // Bible chapter pages (/bible/…), plain HTML for readers without JavaScript and for search engines.
+  const bibleUrls = [];
+  if (bible) {
+    const byUrl = Object.fromEntries(all.map((l) => [l.url, l]));
+    const page = (path, p) => write(path, layout({ path, nav: 'study', ...p }));
+    await page('/bible/', bibleIndexPage(bible));
+    bibleUrls.push('/bible/');
+    for (const b of bible.meta.books) {
+      await page(`/bible/${b.slug}/`, bibleBookPage(bible, b));
+      bibleUrls.push(`/bible/${b.slug}/`);
+      for (let c = 1; c <= b.chapters; c++) {
+        if (!bible.chapters[`${b.slug}/${c}`]) continue;
+        await page(`/bible/${b.slug}/${c}/`, { type: 'article', ...bibleChapterPage(bible, b, c, byUrl) });
+        bibleUrls.push(`/bible/${b.slug}/${c}/`);
+      }
+    }
+  }
 
   // Search index and old-link lookup (used by site.js).
   // Series list for the Study Tools app (/study/): order, title, size, and which
@@ -601,7 +633,8 @@ async function main() {
     .concat([['/study/']])
     .concat(lib.series.map((s) => [`/series/${s.slug}/`, s.lessons.map(lastmod).filter(Boolean).sort().pop()]))
     .concat(all.map((l) => [l.url, lastmod(l)]))
-    .concat(Object.keys(RESOURCES).map((id) => [`/resources/${id}/`]));
+    .concat(Object.keys(RESOURCES).map((id) => [`/resources/${id}/`]))
+    .concat(bibleUrls.map((u) => [u]));
   await write('/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls.map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n');
   // api.php fetches the licensed translations (NIV, ESV, NASB, CSB …) for readers. Crawlers that run the
