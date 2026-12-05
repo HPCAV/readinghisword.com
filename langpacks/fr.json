@@ -1,0 +1,390 @@
+{
+ "code": "fr",
+ "name": "Français",
+ "strings": {
+  "langLabel": "Langue",
+  "home": "Accueil",
+  "studyTools": "Outils d’étude",
+  "lessons": "Leçons",
+  "about": "À propos",
+  "passage": "Passage",
+  "readingPlan": "Plan de lecture",
+  "myNotes": "Mes notes",
+  "offline": "Hors ligne",
+  "search": "Rechercher",
+  "getApp": "Obtenir l’application",
+  "go": "Aller",
+  "readAll": "Tout lire",
+  "translations": "Traductions",
+  "show1to4": "Affichez de 1 à 4 traductions",
+  "greekText": "Texte grec",
+  "ilChapter": "Interlinéaire dans le chapitre",
+  "commentary": "Commentaire",
+  "print": "Imprimer",
+  "interlinear": "Interlinéaire",
+  "prevCh": "Chapitre précédent",
+  "nextCh": "Chapitre suivant",
+  "prevV": "Verset précédent",
+  "nextV": "Verset suivant",
+  "refPh": "Jean 3:16, Gn 1, Rm 8:28–39",
+  "aboutComm": "À propos des commentateurs",
+  "readAlone": "Lire ce commentaire seul",
+  "hideComm": "Masquer le commentaire",
+  "tStudy": "Étude",
+  "tPlan": "Plan",
+  "tNotes": "Notes",
+  "tMore": "Plus",
+  "psalm": "« Ta parole est une lampe à mon pied, et une lumière à mon sentier. »",
+  "psalmCite": "Psaume 119:105 (Darby)",
+  "cc0": "Le code et les textes propres à ce site sont dédiés au domaine public sous <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Copiez, imprimez et partagez librement.",
+  "appLinks": "<a href=\"/lessons/\">Leçons d’école du dimanche</a> (en anglais) · <a href=\"/subscribe/\">Recevoir les plans par courriel</a> · <a href=\"#/app/install\">Obtenir l’application</a>",
+  "aboutX": "À propos de {0}",
+  "readXOn": "Lire {0} sur {1} seul",
+  "thisComm": "ce commentaire",
+  "readOutline": "Lire le plan de la leçon seul (en anglais)",
+  "readOutlines": "Lire les plans des leçons seuls (en anglais)",
+  "readAllOf": "Lire tout {0}",
+  "studyAlone": "Étudier {0} seul →",
+  "jumpNote": "Aller à la note du verset {0}",
+  "commHidden": "Commentaire masqué. Cochez « Commentaire » en haut pour le réafficher.",
+  "undo": "Annuler",
+  "hasChapters": "{0} compte {1} chapitres ; affichage du chapitre {1}.",
+  "hasChapter": "{0} compte {1} chapitre ; affichage du chapitre {1}.",
+  "enOnly": "Les commentaires sont en anglais.",
+  "brand": "Lire Sa Parole",
+  "badge": "Étude"
+ },
+ "books": {
+  "Gen": "Genèse",
+  "Exo": "Exode",
+  "Lev": "Lévitique",
+  "Num": "Nombres",
+  "Deu": "Deutéronome",
+  "Jos": "Josué",
+  "Jdg": "Juges",
+  "Rut": "Ruth",
+  "1Sa": "1 Samuel",
+  "2Sa": "2 Samuel",
+  "1Ki": "1 Rois",
+  "2Ki": "2 Rois",
+  "1Ch": "1 Chroniques",
+  "2Ch": "2 Chroniques",
+  "Ezr": "Esdras",
+  "Neh": "Néhémie",
+  "Est": "Esther",
+  "Job": "Job",
+  "Psa": "Psaumes",
+  "Pro": "Proverbes",
+  "Ecc": "Ecclésiaste",
+  "Sng": "Cantique des cantiques",
+  "Isa": "Ésaïe",
+  "Jer": "Jérémie",
+  "Lam": "Lamentations",
+  "Ezk": "Ézéchiel",
+  "Dan": "Daniel",
+  "Hos": "Osée",
+  "Jol": "Joël",
+  "Amo": "Amos",
+  "Oba": "Abdias",
+  "Jon": "Jonas",
+  "Mic": "Michée",
+  "Nam": "Nahum",
+  "Hab": "Habakuk",
+  "Zep": "Sophonie",
+  "Hag": "Aggée",
+  "Zec": "Zacharie",
+  "Mal": "Malachie",
+  "Mat": "Matthieu",
+  "Mrk": "Marc",
+  "Luk": "Luc",
+  "Jhn": "Jean",
+  "Act": "Actes",
+  "Rom": "Romains",
+  "1Co": "1 Corinthiens",
+  "2Co": "2 Corinthiens",
+  "Gal": "Galates",
+  "Eph": "Éphésiens",
+  "Php": "Philippiens",
+  "Col": "Colossiens",
+  "1Th": "1 Thessaloniciens",
+  "2Th": "2 Thessaloniciens",
+  "1Ti": "1 Timothée",
+  "2Ti": "2 Timothée",
+  "Tit": "Tite",
+  "Phm": "Philémon",
+  "Heb": "Hébreux",
+  "Jas": "Jacques",
+  "1Pe": "1 Pierre",
+  "2Pe": "2 Pierre",
+  "1Jn": "1 Jean",
+  "2Jn": "2 Jean",
+  "3Jn": "3 Jean",
+  "Jud": "Jude",
+  "Rev": "Apocalypse"
+ },
+ "psalm": "Psaume",
+ "aliases": {
+  "Gen": [
+   "genese",
+   "gn",
+   "gen"
+  ],
+  "Exo": [
+   "exode",
+   "ex"
+  ],
+  "Lev": [
+   "levitique",
+   "lv"
+  ],
+  "Num": [
+   "nombres",
+   "nb",
+   "nomb"
+  ],
+  "Deu": [
+   "deuteronome",
+   "dt"
+  ],
+  "Jos": [
+   "josue",
+   "js"
+  ],
+  "Jdg": [
+   "juges",
+   "jg"
+  ],
+  "Rut": [
+   "ruth",
+   "rt"
+  ],
+  "Ezr": [
+   "esdras",
+   "esd"
+  ],
+  "Neh": [
+   "nehemie",
+   "ne"
+  ],
+  "Est": [
+   "esther",
+   "est"
+  ],
+  "Job": [
+   "job",
+   "jb"
+  ],
+  "Psa": [
+   "psaumes",
+   "psaume",
+   "ps"
+  ],
+  "Pro": [
+   "proverbes",
+   "pr",
+   "prov"
+  ],
+  "Ecc": [
+   "ecclesiaste",
+   "ecc",
+   "qo",
+   "qohelet"
+  ],
+  "Sng": [
+   "cantiquedescantiques",
+   "cantique",
+   "ct",
+   "cant"
+  ],
+  "Isa": [
+   "esaie",
+   "isaie",
+   "is"
+  ],
+  "Jer": [
+   "jeremie",
+   "jr"
+  ],
+  "Lam": [
+   "lamentations",
+   "lm"
+  ],
+  "Ezk": [
+   "ezechiel",
+   "ez"
+  ],
+  "Dan": [
+   "daniel",
+   "dn"
+  ],
+  "Hos": [
+   "osee",
+   "os"
+  ],
+  "Jol": [
+   "joel",
+   "jl"
+  ],
+  "Amo": [
+   "amos",
+   "am"
+  ],
+  "Oba": [
+   "abdias",
+   "ab"
+  ],
+  "Jon": [
+   "jonas",
+   "jon"
+  ],
+  "Mic": [
+   "michee",
+   "mi"
+  ],
+  "Nam": [
+   "nahum",
+   "na"
+  ],
+  "Hab": [
+   "habakuk",
+   "habacuc",
+   "ha"
+  ],
+  "Zep": [
+   "sophonie",
+   "soph"
+  ],
+  "Hag": [
+   "aggee",
+   "ag"
+  ],
+  "Zec": [
+   "zacharie",
+   "za"
+  ],
+  "Mal": [
+   "malachie",
+   "ml"
+  ],
+  "Mat": [
+   "matthieu",
+   "mt"
+  ],
+  "Mrk": [
+   "marc",
+   "mc"
+  ],
+  "Luk": [
+   "luc",
+   "lc"
+  ],
+  "Jhn": [
+   "jean",
+   "jn"
+  ],
+  "Act": [
+   "actes",
+   "ac"
+  ],
+  "Rom": [
+   "romains",
+   "rm",
+   "rom"
+  ],
+  "Gal": [
+   "galates",
+   "ga"
+  ],
+  "Eph": [
+   "ephesiens",
+   "ep"
+  ],
+  "Php": [
+   "philippiens",
+   "ph"
+  ],
+  "Col": [
+   "colossiens",
+   "col"
+  ],
+  "Tit": [
+   "tite",
+   "tt"
+  ],
+  "Phm": [
+   "philemon",
+   "phm"
+  ],
+  "Heb": [
+   "hebreux",
+   "he"
+  ],
+  "Jas": [
+   "jacques",
+   "jac"
+  ],
+  "Jud": [
+   "jude",
+   "jude"
+  ],
+  "Rev": [
+   "apocalypse",
+   "ap"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "samuel",
+   "s",
+   "sm"
+  ],
+  "kings": [
+   "rois",
+   "r",
+   "ro"
+  ],
+  "chronicles": [
+   "chroniques",
+   "ch",
+   "chr"
+  ],
+  "corinthians": [
+   "corinthiens",
+   "co",
+   "cor"
+  ],
+  "thessalonians": [
+   "thessaloniciens",
+   "th",
+   "thes"
+  ],
+  "timothy": [
+   "timothee",
+   "tm",
+   "tim"
+  ],
+  "peter": [
+   "pierre",
+   "p",
+   "pi"
+  ],
+  "john": [
+   "jean",
+   "jn"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "a93a92589195411f-01",
+   "short": "JND",
+   "name": "Bible J.N. Darby (French)",
+   "notice": "Bible J.N. Darby (1885; texte libre de droits)."
+  }
+ ],
+ "defaultTr": [
+  "LSG",
+  "JND",
+  "OST",
+  "PGR"
+ ]
+}

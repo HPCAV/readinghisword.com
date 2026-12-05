@@ -1,0 +1,200 @@
+[
+ {
+  "id": "LSG",
+  "lang": "fr",
+  "dir": "fraLSG",
+  "name": "Louis Segond 1910",
+  "short": "LSG",
+  "source": "eBible fraLSG, public domain",
+  "verses": 31096,
+  "numbering": "KJV (aligned)",
+  "note": "default #1 for French"
+ },
+ {
+  "id": "OST",
+  "lang": "fr",
+  "dir": "fra_fob",
+  "name": "Bible Ostervald (1877 revision)",
+  "short": "OST",
+  "source": "eBible fra_fob, public domain",
+  "verses": 31101,
+  "numbering": "KJV (aligned)",
+  "note": ""
+ },
+ {
+  "id": "PGR",
+  "lang": "fr",
+  "dir": "FrePGR",
+  "name": "Perret-Gentil et Rilliet (1847/1858)",
+  "short": "PGR",
+  "source": "CrossWire FrePGR, public domain",
+  "verses": 31102,
+  "numbering": "KJV (aligned)",
+  "note": "headings joined to text were re-spaced"
+ },
+ {
+  "id": "SBL",
+  "lang": "fr",
+  "dir": "frasbl",
+  "name": "Sainte Bible libre pour le monde",
+  "short": "SBL",
+  "source": "eBible frasbl, public domain (modern)",
+  "verses": 31098,
+  "numbering": "KJV (aligned)",
+  "note": ""
+ },
+ {
+  "id": "CUVS",
+  "lang": "zh",
+  "dir": "ChiUns",
+  "name": "和合本（简体）Chinese Union Version, Simplified",
+  "short": "和合本",
+  "source": "CrossWire ChiUns, public domain",
+  "verses": 31101,
+  "numbering": "KJV (aligned)",
+  "note": "default #1 for zh-CN; keeps the space before 神"
+ },
+ {
+  "id": "CUVT",
+  "lang": "zh-Hant",
+  "dir": "ChiUn",
+  "name": "和合本（繁體）Chinese Union Version, Traditional",
+  "short": "和合本",
+  "source": "CrossWire ChiUn, public domain",
+  "verses": 31101,
+  "numbering": "KJV (aligned)",
+  "note": "default #1 for zh-TW / zh-HK"
+ },
+ {
+  "id": "WCB",
+  "lang": "zh",
+  "dir": "cmnswcb",
+  "name": "世界中文圣经 World Chinese Bible",
+  "short": "WCB",
+  "source": "eBible cmnswcb, public domain (modern)",
+  "verses": 31091,
+  "numbering": "KJV (aligned)",
+  "note": ""
+ },
+ {
+  "id": "RIV",
+  "lang": "it",
+  "dir": "ita1927",
+  "name": "Riveduta 1927 (Luzzi)",
+  "short": "Riveduta",
+  "source": "eBible ita1927, public domain",
+  "verses": 31102,
+  "numbering": "KJV (aligned)",
+  "note": "pair with Diodati (live)"
+ },
+ {
+  "id": "OGI",
+  "lang": "uk",
+  "dir": "UkrOgienko",
+  "name": "Переклад Івана Огієнка",
+  "short": "Огієнко",
+  "source": "CrossWire UkrOgienko, public domain",
+  "verses": 30959,
+  "numbering": "KJV (aligned)",
+  "note": "default #1 for Ukrainian; section headings removed; Psalms remapped from Synodal; Ps 116 hand-fixed"
+ },
+ {
+  "id": "UFB",
+  "lang": "uk",
+  "dir": "ukrfb",
+  "name": "Біблія свободи (Ukrainian Freedom Bible)",
+  "short": "UFB",
+  "source": "eBible ukrfb, public domain",
+  "verses": 31068,
+  "numbering": "KJV (aligned)",
+  "note": ""
+ },
+ {
+  "id": "TKW",
+  "lang": "de",
+  "dir": "deutkw",
+  "name": "Textbibel (Kautzsch/Weizsäcker 1899)",
+  "short": "Textbibel",
+  "source": "eBible deutkw, public domain",
+  "verses": 31010,
+  "numbering": "KJV (aligned)",
+  "note": "92 empty verses (critical text omissions)"
+ },
+ {
+  "id": "OV",
+  "lang": "nl",
+  "dir": "nldov",
+  "name": "OpenVertaling",
+  "short": "OV",
+  "source": "eBible nldov, public domain (modern)",
+  "verses": 31094,
+  "numbering": "KJV (aligned)",
+  "note": "remapped from Hebrew numbering"
+ },
+ {
+  "id": "BPM",
+  "lang": "pt",
+  "dir": "porbrbsl",
+  "name": "Bíblia Portuguesa Mundial",
+  "short": "BPM",
+  "source": "eBible porbrbsl, public domain (modern, Brazilian)",
+  "verses": 31098,
+  "numbering": "KJV (aligned)",
+  "note": ""
+ },
+ {
+  "id": "BES",
+  "lang": "es",
+  "dir": "spabes",
+  "name": "La Biblia en Español Sencillo",
+  "short": "BES",
+  "source": "eBible spabes, public domain (modern)",
+  "verses": 31102,
+  "numbering": "KJV (aligned)",
+  "note": ""
+ },
+ {
+  "id": "BLM",
+  "lang": "es",
+  "dir": "spablm",
+  "name": "Santa Biblia libre para el mundo",
+  "short": "BLM",
+  "source": "eBible spablm, public domain (modern)",
+  "verses": 31098,
+  "numbering": "KJV (aligned)",
+  "note": ""
+ },
+ {
+  "id": "BLL",
+  "lang": "es",
+  "dir": "spabll",
+  "name": "Santa Biblia libre Latinoamericana",
+  "short": "BLL",
+  "source": "eBible spabll, public domain (modern)",
+  "verses": 31098,
+  "numbering": "KJV (aligned)",
+  "note": ""
+ },
+ {
+  "id": "BIBLA",
+  "lang": "ht",
+  "dir": "hat",
+  "name": "Bib La (1985)",
+  "short": "Bib La",
+  "source": "eBible hat, public domain",
+  "verses": 31102,
+  "numbering": "KJV (aligned)",
+  "note": "default #1 for Kreyòl"
+ },
+ {
+  "id": "AVD",
+  "lang": "ar",
+  "dir": "avd",
+  "name": "ترجمة فان دايك Smith–Van Dyck",
+  "short": "فان دايك",
+  "source": "eBible arb-vd, public domain",
+  "verses": 31104,
+  "numbering": "KJV (aligned)",
+  "note": "default #1 for Arabic; fully vocalized"
+ }
+]

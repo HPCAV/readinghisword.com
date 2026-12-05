@@ -1,0 +1,436 @@
+{
+ "code": "hi",
+ "name": "हिन्दी",
+ "strings": {
+  "langLabel": "भाषा",
+  "home": "मुखपृष्ठ",
+  "studyTools": "अध्ययन साधन",
+  "lessons": "पाठ",
+  "about": "परिचय",
+  "passage": "बाइबल अंश",
+  "readingPlan": "पठन योजना",
+  "myNotes": "मेरे नोट्स",
+  "offline": "ऑफ़लाइन",
+  "search": "खोजें",
+  "getApp": "ऐप पाएँ",
+  "go": "जाएँ",
+  "readAll": "पूरा पढ़ें",
+  "translations": "अनुवाद",
+  "show1to4": "1 से 4 अनुवाद दिखाएँ",
+  "greekText": "यूनानी मूलपाठ",
+  "ilChapter": "पूरे अध्याय का अंतर्रेखीय पाठ",
+  "commentary": "टीका",
+  "print": "प्रिंट करें",
+  "interlinear": "अंतर्रेखीय पाठ",
+  "prevCh": "पिछला अध्याय",
+  "nextCh": "अगला अध्याय",
+  "prevV": "पिछला पद",
+  "nextV": "अगला पद",
+  "refPh": "यूहन्ना 3:16, उत्प 1, रोमि 8:28–39",
+  "aboutComm": "टीकाकारों के बारे में",
+  "readAlone": "यह टीका अलग से पढ़ें",
+  "hideComm": "टीका छिपाएँ",
+  "tStudy": "अध्ययन",
+  "tPlan": "योजना",
+  "tNotes": "नोट्स",
+  "tMore": "और",
+  "psalm": "“तेरा वचन मेरे पाँव के लिये दीपक, और मेरे मार्ग के लिये उजियाला है।”",
+  "psalmCite": "भजन संहिता 119:105 (IRV 2019)",
+  "cc0": "इस साइट का अपना कोड और लेखन <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a> के अंतर्गत सार्वजनिक डोमेन को समर्पित है। इसे स्वतंत्र रूप से कॉपी करें, छापें और बाँटें।",
+  "appLinks": "<a href=\"/lessons/\">संडे स्कूल के पाठ</a> (अंग्रेज़ी में) · <a href=\"/subscribe/\">रूपरेखाएँ ईमेल से पाएँ</a> · <a href=\"#/app/install\">ऐप पाएँ</a>",
+  "aboutX": "{0} के बारे में",
+  "readXOn": "{1} पर {0} अलग से पढ़ें",
+  "thisComm": "यह टीका",
+  "readOutline": "पाठ की रूपरेखा अलग से पढ़ें (अंग्रेज़ी में)",
+  "readOutlines": "पाठों की रूपरेखाएँ अलग से पढ़ें (अंग्रेज़ी में)",
+  "readAllOf": "{0} पूरा पढ़ें",
+  "studyAlone": "केवल {0} का अध्ययन करें →",
+  "jumpNote": "पद {0} की टिप्पणी पर जाएँ",
+  "commHidden": "टीका छिपा दी गई है। इसे फिर से दिखाने के लिए ऊपर “टीका” पर सही का निशान लगाएँ।",
+  "undo": "पूर्ववत करें",
+  "hasChapters": "{0} में {1} अध्याय हैं; अध्याय {1} दिखाया जा रहा है।",
+  "hasChapter": "{0} में {1} अध्याय है; अध्याय {1} दिखाया जा रहा है।",
+  "enOnly": "टीकाएँ अंग्रेज़ी में हैं।",
+  "brand": "उसका वचन पढ़ना",
+  "badge": "अध्ययन"
+ },
+ "books": {
+  "Gen": "उत्पत्ति",
+  "Exo": "निर्गमन",
+  "Lev": "लैव्यव्यवस्था",
+  "Num": "गिनती",
+  "Deu": "व्यवस्थाविवरण",
+  "Jos": "यहोशू",
+  "Jdg": "न्यायियों",
+  "Rut": "रूत",
+  "1Sa": "1 शमूएल",
+  "2Sa": "2 शमूएल",
+  "1Ki": "1 राजाओं",
+  "2Ki": "2 राजाओं",
+  "1Ch": "1 इतिहास",
+  "2Ch": "2 इतिहास",
+  "Ezr": "एज्रा",
+  "Neh": "नहेम्याह",
+  "Est": "एस्तेर",
+  "Job": "अय्यूब",
+  "Psa": "भजन संहिता",
+  "Pro": "नीतिवचन",
+  "Ecc": "सभोपदेशक",
+  "Sng": "श्रेष्ठगीत",
+  "Isa": "यशायाह",
+  "Jer": "यिर्मयाह",
+  "Lam": "विलापगीत",
+  "Ezk": "यहेजकेल",
+  "Dan": "दानिय्येल",
+  "Hos": "होशे",
+  "Jol": "योएल",
+  "Amo": "आमोस",
+  "Oba": "ओबद्याह",
+  "Jon": "योना",
+  "Mic": "मीका",
+  "Nam": "नहूम",
+  "Hab": "हबक्कूक",
+  "Zep": "सपन्याह",
+  "Hag": "हाग्गै",
+  "Zec": "जकर्याह",
+  "Mal": "मलाकी",
+  "Mat": "मत्ती",
+  "Mrk": "मरकुस",
+  "Luk": "लूका",
+  "Jhn": "यूहन्ना",
+  "Act": "प्रेरितों के काम",
+  "Rom": "रोमियों",
+  "1Co": "1 कुरिन्थियों",
+  "2Co": "2 कुरिन्थियों",
+  "Gal": "गलातियों",
+  "Eph": "इफिसियों",
+  "Php": "फिलिप्पियों",
+  "Col": "कुलुस्सियों",
+  "1Th": "1 थिस्सलुनीकियों",
+  "2Th": "2 थिस्सलुनीकियों",
+  "1Ti": "1 तीमुथियुस",
+  "2Ti": "2 तीमुथियुस",
+  "Tit": "तीतुस",
+  "Phm": "फिलेमोन",
+  "Heb": "इब्रानियों",
+  "Jas": "याकूब",
+  "1Pe": "1 पतरस",
+  "2Pe": "2 पतरस",
+  "1Jn": "1 यूहन्ना",
+  "2Jn": "2 यूहन्ना",
+  "3Jn": "3 यूहन्ना",
+  "Jud": "यहूदा",
+  "Rev": "प्रकाशितवाक्य"
+ },
+ "psalm": "भजन",
+ "aliases": {
+  "Gen": [
+   "उत्पत्ति",
+   "उत्प",
+   "utpatti"
+  ],
+  "Exo": [
+   "निर्गमन",
+   "निर्ग",
+   "nirgaman"
+  ],
+  "Lev": [
+   "लैव्यव्यवस्था",
+   "लैव्य",
+   "laivyavyavastha"
+  ],
+  "Num": [
+   "गिनती",
+   "गिन",
+   "ginti"
+  ],
+  "Deu": [
+   "व्यवस्थाविवरण",
+   "व्यव",
+   "व्यवस्था",
+   "vyavasthavivaran"
+  ],
+  "Jos": [
+   "यहोशू",
+   "यहोश",
+   "yahoshu"
+  ],
+  "Jdg": [
+   "न्यायियों",
+   "न्यायी",
+   "न्याय",
+   "nyayiyon"
+  ],
+  "Rut": [
+   "रूत"
+  ],
+  "Ezr": [
+   "एज्रा",
+   "एज्"
+  ],
+  "Neh": [
+   "नहेम्याह",
+   "नहेम्या",
+   "nahemyah"
+  ],
+  "Est": [
+   "एस्तेर",
+   "एस्ते",
+   "एस्त"
+  ],
+  "Job": [
+   "अय्यूब",
+   "अय्यू",
+   "ayyub"
+  ],
+  "Psa": [
+   "भजनसंहिता",
+   "भजन",
+   "भज",
+   "bhajan",
+   "bhajansanhita",
+   "bhajansamhita"
+  ],
+  "Pro": [
+   "नीतिवचन",
+   "नीति",
+   "nitivachan"
+  ],
+  "Ecc": [
+   "सभोपदेशक",
+   "सभो",
+   "sabhopdeshak"
+  ],
+  "Sng": [
+   "श्रेष्ठगीत",
+   "श्रेष्ठ",
+   "shreshthgeet"
+  ],
+  "Isa": [
+   "यशायाह",
+   "यशा",
+   "yashayah"
+  ],
+  "Jer": [
+   "यिर्मयाह",
+   "यिर्म",
+   "yirmayah"
+  ],
+  "Lam": [
+   "विलापगीत",
+   "विलाप",
+   "विला",
+   "vilapgeet"
+  ],
+  "Ezk": [
+   "यहेजकेल",
+   "यहेज",
+   "yahejkel"
+  ],
+  "Dan": [
+   "दानिय्येल",
+   "दानि",
+   "daniyyel"
+  ],
+  "Hos": [
+   "होशे",
+   "hoshe"
+  ],
+  "Jol": [
+   "योएल",
+   "योए",
+   "yoel"
+  ],
+  "Amo": [
+   "आमोस",
+   "आमो"
+  ],
+  "Oba": [
+   "ओबद्याह",
+   "ओबद्",
+   "ओब",
+   "obadyah"
+  ],
+  "Jon": [
+   "योना",
+   "yona"
+  ],
+  "Mic": [
+   "मीका",
+   "mika"
+  ],
+  "Nam": [
+   "नहूम"
+  ],
+  "Hab": [
+   "हबक्कूक",
+   "हब"
+  ],
+  "Zep": [
+   "सपन्याह",
+   "सप",
+   "sapanyah"
+  ],
+  "Hag": [
+   "हाग्गै",
+   "हाग्"
+  ],
+  "Zec": [
+   "जकर्याह",
+   "जक",
+   "jakaryah"
+  ],
+  "Mal": [
+   "मलाकी",
+   "मला",
+   "malaki"
+  ],
+  "Mat": [
+   "मत्ती",
+   "मत्",
+   "matti"
+  ],
+  "Mrk": [
+   "मरकुस",
+   "मर",
+   "markus"
+  ],
+  "Luk": [
+   "लूका",
+   "लू",
+   "luka"
+  ],
+  "Jhn": [
+   "यूहन्ना",
+   "यूहन",
+   "yuhanna"
+  ],
+  "Act": [
+   "प्रेरितोंकेकाम",
+   "प्रेरितों",
+   "प्रेरित",
+   "प्रेरि",
+   "preriton",
+   "preritonkekam"
+  ],
+  "Rom": [
+   "रोमियों",
+   "रोमि",
+   "रोम",
+   "romiyon"
+  ],
+  "Gal": [
+   "गलातियों",
+   "गला",
+   "galatiyon"
+  ],
+  "Eph": [
+   "इफिसियों",
+   "इफि",
+   "iphisiyon"
+  ],
+  "Php": [
+   "फिलिप्पियों",
+   "फिलिप्पी",
+   "फिलिप्",
+   "philippiyon"
+  ],
+  "Col": [
+   "कुलुस्सियों",
+   "कुलु",
+   "kulussiyon"
+  ],
+  "Tit": [
+   "तीतुस",
+   "तीतु"
+  ],
+  "Phm": [
+   "फिलेमोन",
+   "फिलेम"
+  ],
+  "Heb": [
+   "इब्रानियों",
+   "इब्रा",
+   "ibraniyon"
+  ],
+  "Jas": [
+   "याकूब",
+   "याकू",
+   "yakub"
+  ],
+  "Jud": [
+   "यहूदा",
+   "यहूद",
+   "yahuda"
+  ],
+  "Rev": [
+   "प्रकाशितवाक्य",
+   "प्रकाश",
+   "प्रका",
+   "prakashitvakya"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "शमूएल",
+   "शमू",
+   "shamuel"
+  ],
+  "kings": [
+   "राजाओं",
+   "राजा",
+   "rajaon",
+   "raja"
+  ],
+  "chronicles": [
+   "इतिहास",
+   "इति",
+   "itihas"
+  ],
+  "corinthians": [
+   "कुरिन्थियों",
+   "कुरिन्थि",
+   "कुरि",
+   "kurinthiyon"
+  ],
+  "thessalonians": [
+   "थिस्सलुनीकियों",
+   "थिस्स",
+   "thissalunikiyon"
+  ],
+  "timothy": [
+   "तीमुथियुस",
+   "तीमु",
+   "timuthiyus"
+  ],
+  "peter": [
+   "पतरस",
+   "पत",
+   "patras"
+  ],
+  "john": [
+   "यूहन्ना",
+   "यूहन",
+   "yuhanna"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "1e8ab327edbce67f-01",
+   "short": "IRV",
+   "name": "इंडियन रिवाइज्ड वर्जन (IRV) हिंदी 2019",
+   "why": "Full Bible. A light revision of the traditional Hindi O.V. (the Bible Society of India 'Pavitra Bible' most Hindi-speaking Protestants and Baptists grew up with): same book names, same formal, literal wording (Ps 119:105 is word-for-word the O.V.), with spelling and some archaic Urdu/Persian words updated. Open licence (Bridge Connectivity Solutions, CC BY-SA 4.0). Closest to what readers know, so it comes first."
+  },
+  {
+   "apiId": "2133003bb8b5e62b-01",
+   "short": "HCV",
+   "name": "हिंदी समकालीन संस्करण (Biblica, 2019)",
+   "why": "Full Bible. Biblica's (NIV publisher) Hindi Contemporary Version: modern, clear, evangelical; meaning-based like the NIV, not a paraphrase. Easier for younger readers and new believers; good second column next to the IRV."
+  }
+ ],
+ "defaultTr": [
+  "IRV",
+  "HCV"
+ ],
+ "notes": "Bibles: both candidates are Protestant full Bibles. IRV 2019 (Indian Revised Version) is a revision of the Hindi O.V. (Old Version, Bible Society of India), so it is the closer of the two to the traditional Hindi Bible and is listed first; HCV 2019 (Biblica) is a modern meaning-based translation (NIV-like, not a paraphrase). defaultTr = IRV, HCV (Hindi only, per the revised rule).\nPsalm 119:105: I could not confirm a public-domain (pre-1929) Hindi text available to quote verbatim. The O.V. that is online (BSI 'OV Re-edited') is a copyrighted Bible Society of India edition, so it was not used. The footer therefore quotes the IRV 2019 (CC BY-SA 4.0, so quoting it with attribution is allowed; it is not CC0/public domain): “तेरा वचन मेरे पाँव के लिये दीपक, और मेरे मार्ग के लिये उजियाला है।” (checked against bible.com, version IRVHIN). This wording is identical to the O.V. If Dick wants a strictly public-domain quote, a pre-1929 Hindi Bible scan (e.g. Allahabad/North India Bible Society editions on archive.org) would need to be checked by someone who reads Hindi.\nBook names: Hindi O.V./IRV table of contents (उत्पत्ति … भजन संहिता … प्रेरितों के काम … प्रकाशितवाक्य). Numbered books are written with the digit first (\"1 शमूएल\", \"1 राजाओं\", \"1 कुरिन्थियों\", \"1 यूहन्ना\"), which the parser handles. Hindi Bibles normally use ASCII digits in references, but some readers type Devanagari digits (१ शमूएल ३:१६); the parser only accepts 0–9, so those will not parse — a small code change (map ०-९ to 0-9 in parse(), like the existing full-width-digit mapping) would fix it. Chapter:verse uses \":\" as in English.\nIMPORTANT for the passage box: the site's key() keeps only \\p{L}\\p{N}, so it strips ALL Devanagari vowel signs, virama, anusvara and nukta (they are \\p{M}), not just U+0300–036F. Matching still works because aliases and typed input are both folded the same way (aliases are stored here in normal Devanagari spelling; addAliases runs key() on them), but abbreviations collapse to their consonants: यहो (Joshua), यूह (John), यहे (Ezekiel) and यहू (Jude) all become \"यह\", नहे/नहू become \"नह\", फिलि/फिले become \"फल\". I therefore left out those ambiguous two-letter forms; typing them gives the site's \"Which book did you mean\" list. Use 3-consonant forms instead: यहोश, यूहन (1 यूह also works by prefix), यहेज, यहूद, नहेम्या, फिलिप्, फिलेम. A useful side effect: spelling variants like पांव/पाँव or ं/ँ fold together.\nAliases: full names without spaces plus the usual Hindi study-Bible abbreviations (उत्प, निर्ग, लैव्य, गिन, व्यव, न्याय, शमू, राजा, इति, नहेम्या, एस्ते, अय्यू, भज, नीति, सभो, श्रेष्ठ, यशा, यिर्म, विला, यहेज, दानि, योए, आमो, ओब, सप, जक, मला, मत्, मर, लू, प्रेरि, रोमि, कुरि, गला, इफि, कुलु, थिस्स, तीमु, तीतु, इब्रा, याकू, पत, प्रका). Romanized (Hinglish) full names are included for common books (utpatti, bhajan, bhajansanhita, nitivachan, matti, yuhanna, preriton, romiyon, prakashitvakya, shamuel, rajaon, kurinthiyon, patras…) because readers searching on phones often type them; no romanized short abbreviations were added. English names already work.\nStrings use the polite आप imperative (पढ़ें, जाएँ, दिखाएँ). Commentary = टीका (feminine); verse = पद and chapter = अध्याय, as in Hindi Bibles. 'brand' = \"उसका वचन पढ़ना\" (Reading His Word); 'badge' = \"अध्ययन\"."
+}

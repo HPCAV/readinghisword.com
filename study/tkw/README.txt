@@ -1,0 +1,1 @@
+Textbibel (Kautzsch/Weizsäcker 1899), public domain, from eBible deutkw. Aligned to KJV verse numbers by scripts/sword_export.py. One JSON per book: {chapter: {verse: text}}. Served through api.php as translation TKW.

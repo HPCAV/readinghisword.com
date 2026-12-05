@@ -748,11 +748,28 @@
     { id: "KP1905", name: "Біблія Куліша–Пулюя 1905 (Ukrainian)", live: true, lang: "uk", notice: "Біблія в перекладі П. Куліша та І. Пулюя (1905): суспільне надбання (public domain)." },
     { id: "ONPU", name: "Відкритий новий переклад українською 2022 (Ukrainian; New Testament only)", live: true, lang: "uk", notice: "Biblica® Open New Ukrainian Translation 2022, © Biblica, Inc., CC BY-SA 4.0 (an exception to this site's CC0 dedication)." },
     { id: "VI1934", name: "Kinh Thánh 1934 (Vietnamese)", live: true, lang: "vi", notice: "Kinh Thánh, Bản Truyền Thống 1925/1934: public domain." },
-    { id: "OVCB", name: "Kinh Thánh Hiện Đại (Vietnamese Contemporary Bible)", live: true, lang: "vi", notice: "Biblica® Open Vietnamese Contemporary Bible™ © 1982, 1987, 1994, 2005, 2015 Biblica, Inc. Used with permission." }
+    { id: "OVCB", name: "Kinh Thánh Hiện Đại (Vietnamese Contemporary Bible)", live: true, lang: "vi", notice: "Biblica® Open Vietnamese Contemporary Bible™ © 1982, 1987, 1994, 2005, 2015 Biblica, Inc. Used with permission." },
+    { id: "LSG", name: "Louis Segond 1910 (French)", live: true, lang: "fr", notice: "Bible Louis Segond (1910) : domaine public (public domain)." },
+    { id: "OST", name: "Ostervald 1877 (French)", live: true, lang: "fr", notice: "Bible Ostervald (révision de 1877) : domaine public (public domain)." },
+    { id: "PGR", name: "Perret-Gentil et Rilliet (French)", live: true, lang: "fr", notice: "Bible Perret-Gentil (AT, 1847) et Rilliet (NT, 1858) : domaine public (public domain)." },
+    { id: "SBL", name: "Sainte Bible libre pour le monde (French)", live: true, lang: "fr", notice: "Sainte Bible libre pour le monde (eBible.org) : domaine public (public domain)." },
+    { id: "CUVS", name: "和合本 Chinese Union Version (Simplified)", live: true, lang: "zh", notice: "和合本 Chinese Union Version (1919): public domain." },
+    { id: "CUVT", name: "和合本 Chinese Union Version (Traditional)", live: true, lang: "zh", notice: "和合本 Chinese Union Version (1919): public domain." },
+    { id: "WCB", name: "世界中文圣经 World Chinese Bible", live: true, lang: "zh", notice: "世界中文圣经 World Chinese Bible (eBible.org): public domain." },
+    { id: "RIV", name: "Riveduta 1927 (Italian)", live: true, lang: "it", notice: "Bibbia Riveduta (Luzzi, 1927): pubblico dominio (public domain)." },
+    { id: "OGI", name: "Біблія Огієнка (Ukrainian)", live: true, lang: "uk", notice: "Біблія в перекладі Івана Огієнка: суспільне надбання (public domain)." },
+    { id: "UFB", name: "Біблія свободи (Ukrainian Freedom Bible)", live: true, lang: "uk", notice: "Біблія свободи (eBible.org): суспільне надбання (public domain)." },
+    { id: "TKW", name: "Textbibel 1899 (German)", live: true, lang: "de", notice: "Textbibel von Kautzsch und Weizsäcker (1899): gemeinfrei (public domain)." },
+    { id: "OV", name: "OpenVertaling (Dutch)", live: true, lang: "nl", notice: "OpenVertaling (eBible.org): publiek domein (public domain)." },
+    { id: "BPM", name: "Bíblia Portuguesa Mundial (Portuguese)", live: true, lang: "pt", notice: "Bíblia Portuguesa Mundial (eBible.org): domínio público (public domain)." },
+    { id: "BES", name: "La Biblia en Español Sencillo (Spanish)", live: true, lang: "es", notice: "La Biblia en Español Sencillo (eBible.org): dominio público (public domain)." },
+    { id: "BLM", name: "Santa Biblia libre para el mundo (Spanish)", live: true, lang: "es", notice: "Santa Biblia libre para el mundo (eBible.org): dominio público (public domain)." },
+    { id: "BLL", name: "Santa Biblia libre Latinoamericana (Spanish)", live: true, lang: "es", notice: "Santa Biblia libre Latinoamericana (eBible.org): dominio público (public domain)." }
   ];
   // Live translations need the server-side api.php (on the real site), not the private preview.
   var LIVE_OK = !/claude|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname);
-  function trShort(id) { return id === "NASB20" ? "NASB 2020" : id === "RVR1995" ? "RVR 1995" : id === "RVR1909" ? "RVR 1909" : id === "JND" ? "Darby (FR)" : id === "LUT1912" ? "Luther 1912" : id === "ELB1905" ? "Elberfelder" : id === "OCCB" ? "当代译本" : id === "OCCBT" ? "當代譯本" : id === "BLT" ? "Bíblia Livre" : id === "DB1885" ? "Diodati" : id === "PCV1939" ? "Canisius 1939" : id === "SV" ? "Statenvertaling" : id === "UBG" ? "Biblia Gdańska" : id === "ALM1911" ? "Almeida 1911" : id === "KP1905" ? "Куліш–Пулюй" : id === "ONPU" ? "НПУ 2022" : id === "VI1934" ? "KT 1934" : id === "OVCB" ? "Hiện Đại" : id; }
+  function trShort(id) { return id === "NASB20" ? "NASB 2020" : id === "RVR1995" ? "RVR 1995" : id === "RVR1909" ? "RVR 1909" : id === "JND" ? "Darby (FR)" : id === "LUT1912" ? "Luther 1912" : id === "ELB1905" ? "Elberfelder" : id === "OCCB" ? "当代译本" : id === "OCCBT" ? "當代譯本" : id === "BLT" ? "Bíblia Livre" : id === "DB1885" ? "Diodati" : id === "PCV1939" ? "Canisius 1939" : id === "SV" ? "Statenvertaling" : id === "UBG" ? "Biblia Gdańska" : id === "ALM1911" ? "Almeida 1911" : id === "KP1905" ? "Куліш–Пулюй" : id === "ONPU" ? "НПУ 2022" : id === "VI1934" ? "KT 1934" : id === "OVCB" ? "Hiện Đại" : (TR_SHORT[id] || id); }
+  var TR_SHORT = {"LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA"};
   function isLive(id) { return LIVE.some(function (t) { return t.id === id; }); }
   function ensureLive() {
     var ch = state.chapter, b = curBook();

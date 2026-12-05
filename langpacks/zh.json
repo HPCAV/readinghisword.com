@@ -1,0 +1,592 @@
+{
+ "code": "zh",
+ "name": "中文",
+ "strings": {
+  "langLabel": "语言",
+  "home": "首页",
+  "studyTools": "研经工具",
+  "lessons": "课程",
+  "about": "关于本站",
+  "passage": "经文",
+  "readingPlan": "读经计划",
+  "myNotes": "我的笔记",
+  "offline": "离线",
+  "search": "搜索",
+  "getApp": "获取应用",
+  "go": "前往",
+  "readAll": "阅读全部",
+  "translations": "译本",
+  "show1to4": "显示 1 至 4 个译本",
+  "greekText": "希腊文原文",
+  "ilChapter": "本章原文逐字对照",
+  "commentary": "注释",
+  "print": "打印",
+  "interlinear": "原文逐字对照",
+  "prevCh": "上一章",
+  "nextCh": "下一章",
+  "prevV": "上一节",
+  "nextV": "下一节",
+  "refPh": "约翰福音 3:16, 创 1, 罗 8:28–39",
+  "aboutComm": "关于注释作者",
+  "readAlone": "单独阅读此注释",
+  "hideComm": "隐藏注释",
+  "tStudy": "研读",
+  "tPlan": "计划",
+  "tNotes": "笔记",
+  "tMore": "更多",
+  "psalm": "“你的话是我脚前的灯，是我路上的光。”",
+  "psalmCite": "诗篇 119:105（和合本 1919）",
+  "cc0": "本站自有的代码和文字依据 <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a> 贡献给公有领域。欢迎自由复制、打印和分享。",
+  "appLinks": "<a href=\"/lessons/\">主日学课程</a>（英文） · <a href=\"/subscribe/\">通过电子邮件接收大纲</a> · <a href=\"#/app/install\">获取应用</a>",
+  "aboutX": "关于{0}",
+  "readXOn": "单独阅读{0}中关于{1}的部分",
+  "thisComm": "此注释",
+  "readOutline": "单独阅读本课大纲（英文）",
+  "readOutlines": "单独阅读各课大纲（英文）",
+  "readAllOf": "阅读{0}全文",
+  "studyAlone": "单独研读{0} →",
+  "jumpNote": "跳到第 {0} 节的注释",
+  "commHidden": "注释已隐藏。勾选顶部的“注释”即可重新显示。",
+  "undo": "撤销",
+  "hasChapters": "{0}共有 {1} 章；现显示第 {1} 章。",
+  "hasChapter": "{0}只有 {1} 章；现显示第 {1} 章。",
+  "enOnly": "注释内容为英文。",
+  "brand": "读祂的话语",
+  "badge": "研经"
+ },
+ "books": {
+  "Gen": "创世记",
+  "Exo": "出埃及记",
+  "Lev": "利未记",
+  "Num": "民数记",
+  "Deu": "申命记",
+  "Jos": "约书亚记",
+  "Jdg": "士师记",
+  "Rut": "路得记",
+  "1Sa": "撒母耳记上",
+  "2Sa": "撒母耳记下",
+  "1Ki": "列王纪上",
+  "2Ki": "列王纪下",
+  "1Ch": "历代志上",
+  "2Ch": "历代志下",
+  "Ezr": "以斯拉记",
+  "Neh": "尼希米记",
+  "Est": "以斯帖记",
+  "Job": "约伯记",
+  "Psa": "诗篇",
+  "Pro": "箴言",
+  "Ecc": "传道书",
+  "Sng": "雅歌",
+  "Isa": "以赛亚书",
+  "Jer": "耶利米书",
+  "Lam": "耶利米哀歌",
+  "Ezk": "以西结书",
+  "Dan": "但以理书",
+  "Hos": "何西阿书",
+  "Jol": "约珥书",
+  "Amo": "阿摩司书",
+  "Oba": "俄巴底亚书",
+  "Jon": "约拿书",
+  "Mic": "弥迦书",
+  "Nam": "那鸿书",
+  "Hab": "哈巴谷书",
+  "Zep": "西番雅书",
+  "Hag": "哈该书",
+  "Zec": "撒迦利亚书",
+  "Mal": "玛拉基书",
+  "Mat": "马太福音",
+  "Mrk": "马可福音",
+  "Luk": "路加福音",
+  "Jhn": "约翰福音",
+  "Act": "使徒行传",
+  "Rom": "罗马书",
+  "1Co": "哥林多前书",
+  "2Co": "哥林多后书",
+  "Gal": "加拉太书",
+  "Eph": "以弗所书",
+  "Php": "腓立比书",
+  "Col": "歌罗西书",
+  "1Th": "帖撒罗尼迦前书",
+  "2Th": "帖撒罗尼迦后书",
+  "1Ti": "提摩太前书",
+  "2Ti": "提摩太后书",
+  "Tit": "提多书",
+  "Phm": "腓利门书",
+  "Heb": "希伯来书",
+  "Jas": "雅各书",
+  "1Pe": "彼得前书",
+  "2Pe": "彼得后书",
+  "1Jn": "约翰一书",
+  "2Jn": "约翰二书",
+  "3Jn": "约翰三书",
+  "Jud": "犹大书",
+  "Rev": "启示录"
+ },
+ "booksAlt": {
+  "Gen": "創世記",
+  "Exo": "出埃及記",
+  "Lev": "利未記",
+  "Num": "民數記",
+  "Deu": "申命記",
+  "Jos": "約書亞記",
+  "Jdg": "士師記",
+  "Rut": "路得記",
+  "1Sa": "撒母耳記上",
+  "2Sa": "撒母耳記下",
+  "1Ki": "列王紀上",
+  "2Ki": "列王紀下",
+  "1Ch": "歷代志上",
+  "2Ch": "歷代志下",
+  "Ezr": "以斯拉記",
+  "Neh": "尼希米記",
+  "Est": "以斯帖記",
+  "Job": "約伯記",
+  "Psa": "詩篇",
+  "Pro": "箴言",
+  "Ecc": "傳道書",
+  "Sng": "雅歌",
+  "Isa": "以賽亞書",
+  "Jer": "耶利米書",
+  "Lam": "耶利米哀歌",
+  "Ezk": "以西結書",
+  "Dan": "但以理書",
+  "Hos": "何西阿書",
+  "Jol": "約珥書",
+  "Amo": "阿摩司書",
+  "Oba": "俄巴底亞書",
+  "Jon": "約拿書",
+  "Mic": "彌迦書",
+  "Nam": "那鴻書",
+  "Hab": "哈巴谷書",
+  "Zep": "西番雅書",
+  "Hag": "哈該書",
+  "Zec": "撒迦利亞書",
+  "Mal": "瑪拉基書",
+  "Mat": "馬太福音",
+  "Mrk": "馬可福音",
+  "Luk": "路加福音",
+  "Jhn": "約翰福音",
+  "Act": "使徒行傳",
+  "Rom": "羅馬書",
+  "1Co": "哥林多前書",
+  "2Co": "哥林多後書",
+  "Gal": "加拉太書",
+  "Eph": "以弗所書",
+  "Php": "腓立比書",
+  "Col": "歌羅西書",
+  "1Th": "帖撒羅尼迦前書",
+  "2Th": "帖撒羅尼迦後書",
+  "1Ti": "提摩太前書",
+  "2Ti": "提摩太後書",
+  "Tit": "提多書",
+  "Phm": "腓利門書",
+  "Heb": "希伯來書",
+  "Jas": "雅各書",
+  "1Pe": "彼得前書",
+  "2Pe": "彼得後書",
+  "1Jn": "約翰一書",
+  "2Jn": "約翰二書",
+  "3Jn": "約翰三書",
+  "Jud": "猶大書",
+  "Rev": "啟示錄"
+ },
+ "psalm": "诗篇",
+ "aliases": {
+  "Gen": [
+   "创世记",
+   "創世記",
+   "创",
+   "創",
+   "创世",
+   "創世",
+   "创世纪",
+   "創世紀"
+  ],
+  "Exo": [
+   "出埃及记",
+   "出埃及記",
+   "出",
+   "出埃及"
+  ],
+  "Lev": [
+   "利未记",
+   "利未記",
+   "利",
+   "利未"
+  ],
+  "Num": [
+   "民数记",
+   "民數記",
+   "民",
+   "民数",
+   "民數"
+  ],
+  "Deu": [
+   "申命记",
+   "申命記",
+   "申",
+   "申命"
+  ],
+  "Jos": [
+   "约书亚记",
+   "約書亞記",
+   "书",
+   "書",
+   "约书亚",
+   "約書亞"
+  ],
+  "Jdg": [
+   "士师记",
+   "士師記",
+   "士",
+   "士师",
+   "士師"
+  ],
+  "Rut": [
+   "路得记",
+   "路得記",
+   "得",
+   "路得"
+  ],
+  "Ezr": [
+   "以斯拉记",
+   "以斯拉記",
+   "拉",
+   "以斯拉"
+  ],
+  "Neh": [
+   "尼希米记",
+   "尼希米記",
+   "尼",
+   "尼希米"
+  ],
+  "Est": [
+   "以斯帖记",
+   "以斯帖記",
+   "斯",
+   "以斯帖"
+  ],
+  "Job": [
+   "约伯记",
+   "約伯記",
+   "伯",
+   "约伯",
+   "約伯"
+  ],
+  "Psa": [
+   "诗篇",
+   "詩篇",
+   "诗",
+   "詩"
+  ],
+  "Pro": [
+   "箴言",
+   "箴"
+  ],
+  "Ecc": [
+   "传道书",
+   "傳道書",
+   "传",
+   "傳",
+   "传道",
+   "傳道"
+  ],
+  "Sng": [
+   "雅歌",
+   "歌"
+  ],
+  "Isa": [
+   "以赛亚书",
+   "以賽亞書",
+   "赛",
+   "賽",
+   "以赛亚",
+   "以賽亞"
+  ],
+  "Jer": [
+   "耶利米书",
+   "耶利米書",
+   "耶",
+   "耶利米"
+  ],
+  "Lam": [
+   "耶利米哀歌",
+   "哀",
+   "哀歌"
+  ],
+  "Ezk": [
+   "以西结书",
+   "以西結書",
+   "结",
+   "結",
+   "以西结",
+   "以西結"
+  ],
+  "Dan": [
+   "但以理书",
+   "但以理書",
+   "但",
+   "但以理"
+  ],
+  "Hos": [
+   "何西阿书",
+   "何西阿書",
+   "何",
+   "何西阿"
+  ],
+  "Jol": [
+   "约珥书",
+   "約珥書",
+   "珥",
+   "约珥",
+   "約珥"
+  ],
+  "Amo": [
+   "阿摩司书",
+   "阿摩司書",
+   "摩",
+   "阿摩司"
+  ],
+  "Oba": [
+   "俄巴底亚书",
+   "俄巴底亞書",
+   "俄",
+   "俄巴底亚",
+   "俄巴底亞"
+  ],
+  "Jon": [
+   "约拿书",
+   "約拿書",
+   "拿",
+   "约拿",
+   "約拿"
+  ],
+  "Mic": [
+   "弥迦书",
+   "彌迦書",
+   "弥",
+   "彌",
+   "弥迦",
+   "彌迦"
+  ],
+  "Nam": [
+   "那鸿书",
+   "那鴻書",
+   "鸿",
+   "鴻",
+   "那鸿",
+   "那鴻"
+  ],
+  "Hab": [
+   "哈巴谷书",
+   "哈巴谷書",
+   "哈",
+   "哈巴谷"
+  ],
+  "Zep": [
+   "西番雅书",
+   "西番雅書",
+   "番",
+   "西番雅"
+  ],
+  "Hag": [
+   "哈该书",
+   "哈該書",
+   "该",
+   "該",
+   "哈该",
+   "哈該"
+  ],
+  "Zec": [
+   "撒迦利亚书",
+   "撒迦利亞書",
+   "亚",
+   "亞",
+   "撒迦利亚",
+   "撒迦利亞"
+  ],
+  "Mal": [
+   "玛拉基书",
+   "瑪拉基書",
+   "玛",
+   "瑪",
+   "玛拉基",
+   "瑪拉基"
+  ],
+  "Mat": [
+   "马太福音",
+   "馬太福音",
+   "太",
+   "马太",
+   "馬太"
+  ],
+  "Mrk": [
+   "马可福音",
+   "馬可福音",
+   "可",
+   "马可",
+   "馬可"
+  ],
+  "Luk": [
+   "路加福音",
+   "路",
+   "路加"
+  ],
+  "Jhn": [
+   "约翰福音",
+   "約翰福音",
+   "约",
+   "約",
+   "约翰",
+   "約翰"
+  ],
+  "Act": [
+   "使徒行传",
+   "使徒行傳",
+   "徒",
+   "使徒"
+  ],
+  "Rom": [
+   "罗马书",
+   "羅馬書",
+   "罗",
+   "羅",
+   "罗马",
+   "羅馬"
+  ],
+  "Gal": [
+   "加拉太书",
+   "加拉太書",
+   "加",
+   "加拉太"
+  ],
+  "Eph": [
+   "以弗所书",
+   "以弗所書",
+   "弗",
+   "以弗所"
+  ],
+  "Php": [
+   "腓立比书",
+   "腓立比書",
+   "腓",
+   "腓立比"
+  ],
+  "Col": [
+   "歌罗西书",
+   "歌羅西書",
+   "西",
+   "歌罗西",
+   "歌羅西"
+  ],
+  "Tit": [
+   "提多书",
+   "提多書",
+   "多",
+   "提多"
+  ],
+  "Phm": [
+   "腓利门书",
+   "腓利門書",
+   "门",
+   "門",
+   "腓利门",
+   "腓利門"
+  ],
+  "Heb": [
+   "希伯来书",
+   "希伯來書",
+   "来",
+   "來",
+   "希伯来",
+   "希伯來"
+  ],
+  "Jas": [
+   "雅各书",
+   "雅各書",
+   "雅",
+   "雅各"
+  ],
+  "Jud": [
+   "犹大书",
+   "猶大書",
+   "犹",
+   "猶",
+   "犹大",
+   "猶大"
+  ],
+  "Rev": [
+   "启示录",
+   "啟示錄",
+   "启",
+   "啟",
+   "啓",
+   "启示",
+   "啟示",
+   "啓示錄"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "撒母耳记",
+   "撒母耳記",
+   "撒母耳",
+   "撒"
+  ],
+  "kings": [
+   "列王纪",
+   "列王紀",
+   "列王记",
+   "列王記",
+   "王"
+  ],
+  "chronicles": [
+   "历代志",
+   "歷代志",
+   "代"
+  ],
+  "corinthians": [
+   "哥林多",
+   "林"
+  ],
+  "thessalonians": [
+   "帖撒罗尼迦",
+   "帖撒羅尼迦",
+   "帖"
+  ],
+  "timothy": [
+   "提摩太",
+   "提"
+  ],
+  "peter": [
+   "彼得",
+   "彼"
+  ],
+  "john": [
+   "约翰",
+   "約翰",
+   "约",
+   "約"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "7ea794434e9ea7ee-01",
+   "short": "OCCB",
+   "name": "当代译本（简体） Chinese Contemporary Bible (Simplified)",
+   "why": "The only Simplified-script Protestant full Bible among the licensed candidates; Biblica (publisher of the NIV) translation, widely used in mainland and overseas Chinese churches. Meaning-based (dynamic equivalence), so less formal than the 和合本, but not a paraphrase."
+  },
+  {
+   "apiId": "a6e06d2c5b90ad89-01",
+   "short": "OCCBT",
+   "name": "當代譯本（繁體） Chinese Contemporary Bible (Traditional)",
+   "why": "Same translation in Traditional characters, for readers in Taiwan, Hong Kong and older overseas communities."
+  }
+ ],
+ "defaultTr": [
+  "CUVS",
+  "OCCB",
+  "WCB"
+ ],
+ "notes": "BIBLE: The Chinese Union Version (和合本), the standard Protestant Chinese Bible, is NOT among the licensed API.Bible candidates, so the default is Biblica's Open Chinese Contemporary Bible (当代译本), Simplified, with the Traditional edition offered as a second choice. It is Protestant but meaning-based, so its wording often differs from the 和合本 most Chinese church members know. The CUV text itself is public domain; if Dick ever wants it, a PD CUV text (e.g. from eBible.org) would have to be added outside API.Bible. The third candidate, 免费的易读圣经 (Free Easy-to-read Bible), was left out: it is a simplified-language easy-to-read version, closer to a paraphrase. BOOK NAMES: 和合本 (CUV) Protestant names, not the Catholic 思高本 names (创世纪, 出谷纪, 若苏厄书, 玛窦福音, 若望福音, etc.). The Contemporary Bible uses the same book names. booksAlt gives the Traditional forms (啟示錄; 啓示錄 is accepted as an alias). Aliases include the standard CUV one-character abbreviations (创 出 利 … 太 可 路 约 徒 罗 … 启) in both scripts, two-character short forms, and 创世纪 (the Catholic spelling, also a very common popular misspelling of 创世记; it cannot point to any other book) and 列王记 for 列王纪; no pinyin aliases (Chinese readers type through a character IME, and the English aliases already cover Latin input). NUMBERED BOOKS: Chinese puts the number AFTER the stem, not before: 撒母耳记上/下 (撒上, 撒下), 列王纪上/下 (王上, 王下), 历代志上/下 (代上, 代下), 哥林多前书/后书 (林前, 林后), 帖撒罗尼迦前/后书 (帖前, 帖后), 提摩太前/后书 (提前, 提后), 彼得前/后书 (彼前, 彼后), 约翰一/二/三书 (约一, 约二, 约三; also written 约壹/约贰/约叁). The 'numbered' stems are given as requested, but the parser adaptation must accept these suffixes (上/下 for 1/2 Sam, Kings, Chron; 前/后/後 for 1/2 Cor, Thess, Tim, Pet; 一/二/三, 壹/贰/叁 (貳/參) for 1-3 John, plus optional 书/書) as well as a leading digit ('1约'). The bare stem 约/約 means the Gospel of John when no number is present, matching how the English 'john' stem works. Also: Chinese has no plural, so hasChapters and hasChapter differ only in wording (共有 vs 只有). The psalm line is the 1919 和合本 text shown in simplified characters (a script conversion of the PD original, which was printed in traditional characters). The strings use neutral, impersonal phrasing (no 你/您 needed), which is the normal polite register for Chinese website UI. Interface strings were checked against placeholder and link-target rules."
+}

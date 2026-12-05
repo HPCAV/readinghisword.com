@@ -1,0 +1,4 @@
+# /study/figures/: maps and charts placed in Dick Clark's outlines. Public domain (CC0).
+<IfModule mod_headers.c>
+  Header set Cache-Control "public, max-age=2592000"
+</IfModule>

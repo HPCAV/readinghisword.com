@@ -1,0 +1,365 @@
+{
+ "code": "vi",
+ "name": "Tiếng Việt",
+ "strings": {
+  "langLabel": "Ngôn ngữ",
+  "home": "Trang chủ",
+  "studyTools": "Công cụ học Kinh Thánh",
+  "lessons": "Bài học",
+  "about": "Giới thiệu",
+  "passage": "Phân đoạn",
+  "readingPlan": "Chương trình đọc Kinh Thánh",
+  "myNotes": "Ghi chú của tôi",
+  "offline": "Ngoại tuyến",
+  "search": "Tìm kiếm",
+  "getApp": "Tải ứng dụng",
+  "go": "Đi",
+  "readAll": "Đọc hết",
+  "translations": "Bản dịch",
+  "show1to4": "Hiển thị từ 1 đến 4 bản dịch",
+  "greekText": "Bản văn Hy Lạp",
+  "ilChapter": "Song ngữ đối chiếu cả chương",
+  "commentary": "Giải nghĩa",
+  "print": "In",
+  "interlinear": "Song ngữ đối chiếu",
+  "prevCh": "Chương trước",
+  "nextCh": "Chương sau",
+  "prevV": "Câu trước",
+  "nextV": "Câu sau",
+  "refPh": "Giăng 3:16, Sáng 1, Rô-ma 8:28–39",
+  "aboutComm": "Về các nhà giải nghĩa",
+  "readAlone": "Đọc riêng sách giải nghĩa này",
+  "hideComm": "Ẩn phần giải nghĩa",
+  "tStudy": "Học",
+  "tPlan": "Chương trình",
+  "tNotes": "Ghi chú",
+  "tMore": "Thêm",
+  "psalm": "“Lời Chúa là ngọn đèn cho chân tôi, ánh sáng cho đường lối tôi.”",
+  "psalmCite": "Thi-thiên 119:105 (Kinh Thánh 1934)",
+  "cc0": "Mã nguồn và các bài viết riêng của trang web này được hiến tặng cho phạm vi công cộng theo <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Quý vị được tự do sao chép, in và chia sẻ.",
+  "appLinks": "<a href=\"/lessons/\">Bài học Trường Chúa Nhật</a> (bằng tiếng Anh) · <a href=\"/subscribe/\">Nhận dàn bài qua email</a> · <a href=\"#/app/install\">Tải ứng dụng</a>",
+  "aboutX": "Về {0}",
+  "readXOn": "Đọc riêng {0} về {1}",
+  "thisComm": "sách giải nghĩa này",
+  "readOutline": "Đọc riêng dàn bài của bài học (bằng tiếng Anh)",
+  "readOutlines": "Đọc riêng các dàn bài của bài học (bằng tiếng Anh)",
+  "readAllOf": "Đọc hết {0}",
+  "studyAlone": "Học riêng {0} →",
+  "jumpNote": "Đi đến ghi chú cho câu {0}",
+  "commHidden": "Phần giải nghĩa đã được ẩn. Đánh dấu “Giải nghĩa” ở phía trên để hiện lại.",
+  "undo": "Hoàn tác",
+  "hasChapters": "{0} có {1} chương; đang hiển thị chương {1}.",
+  "hasChapter": "{0} có {1} chương; đang hiển thị chương {1}.",
+  "enOnly": "Các sách giải nghĩa đều bằng tiếng Anh.",
+  "brand": "Đọc Lời Ngài",
+  "badge": "Học"
+ },
+ "books": {
+  "Gen": "Sáng-thế Ký",
+  "Exo": "Xuất Ê-díp-tô Ký",
+  "Lev": "Lê-vi Ký",
+  "Num": "Dân-số Ký",
+  "Deu": "Phục-truyền Luật-lệ Ký",
+  "Jos": "Giô-suê",
+  "Jdg": "Các Quan Xét",
+  "Rut": "Ru-tơ",
+  "1Sa": "1 Sa-mu-ên",
+  "2Sa": "2 Sa-mu-ên",
+  "1Ki": "1 Các Vua",
+  "2Ki": "2 Các Vua",
+  "1Ch": "1 Sử-ký",
+  "2Ch": "2 Sử-ký",
+  "Ezr": "E-xơ-ra",
+  "Neh": "Nê-hê-mi",
+  "Est": "Ê-xơ-tê",
+  "Job": "Gióp",
+  "Psa": "Thi-thiên",
+  "Pro": "Châm-ngôn",
+  "Ecc": "Truyền-đạo",
+  "Sng": "Nhã-ca",
+  "Isa": "Ê-sai",
+  "Jer": "Giê-rê-mi",
+  "Lam": "Ca-thương",
+  "Ezk": "Ê-xê-chi-ên",
+  "Dan": "Đa-ni-ên",
+  "Hos": "Ô-sê",
+  "Jol": "Giô-ên",
+  "Amo": "A-mốt",
+  "Oba": "Áp-đia",
+  "Jon": "Giô-na",
+  "Mic": "Mi-chê",
+  "Nam": "Na-hum",
+  "Hab": "Ha-ba-cúc",
+  "Zep": "Sô-phô-ni",
+  "Hag": "A-ghê",
+  "Zec": "Xa-cha-ri",
+  "Mal": "Ma-la-chi",
+  "Mat": "Ma-thi-ơ",
+  "Mrk": "Mác",
+  "Luk": "Lu-ca",
+  "Jhn": "Giăng",
+  "Act": "Công-vụ các Sứ-đồ",
+  "Rom": "Rô-ma",
+  "1Co": "1 Cô-rinh-tô",
+  "2Co": "2 Cô-rinh-tô",
+  "Gal": "Ga-la-ti",
+  "Eph": "Ê-phê-sô",
+  "Php": "Phi-líp",
+  "Col": "Cô-lô-se",
+  "1Th": "1 Tê-sa-lô-ni-ca",
+  "2Th": "2 Tê-sa-lô-ni-ca",
+  "1Ti": "1 Ti-mô-thê",
+  "2Ti": "2 Ti-mô-thê",
+  "Tit": "Tít",
+  "Phm": "Phi-lê-môn",
+  "Heb": "Hê-bơ-rơ",
+  "Jas": "Gia-cơ",
+  "1Pe": "1 Phi-e-rơ",
+  "2Pe": "2 Phi-e-rơ",
+  "1Jn": "1 Giăng",
+  "2Jn": "2 Giăng",
+  "3Jn": "3 Giăng",
+  "Jud": "Giu-đe",
+  "Rev": "Khải-huyền"
+ },
+ "psalm": "Thi-thiên",
+ "aliases": {
+  "Gen": [
+   "sangtheky",
+   "sangthe",
+   "sang",
+   "st"
+  ],
+  "Exo": [
+   "xuatediptoky",
+   "xuataicapky",
+   "xuat",
+   "xu"
+  ],
+  "Lev": [
+   "leviky",
+   "levi"
+  ],
+  "Num": [
+   "dansoky",
+   "danso",
+   "ds"
+  ],
+  "Deu": [
+   "phuctruyenluatleky",
+   "phuctruyen",
+   "phuc"
+  ],
+  "Jos": [
+   "giosue",
+   "gs"
+  ],
+  "Jdg": [
+   "cacquanxet",
+   "quanxet",
+   "qx",
+   "cac"
+  ],
+  "Rut": [
+   "ruto"
+  ],
+  "Ezr": [
+   "exora",
+   "exr"
+  ],
+  "Neh": [
+   "nehemi",
+   "nehe"
+  ],
+  "Est": [
+   "exote",
+   "ext"
+  ],
+  "Job": [
+   "giop"
+  ],
+  "Psa": [
+   "thithien",
+   "thi"
+  ],
+  "Pro": [
+   "chamngon",
+   "cham",
+   "cn"
+  ],
+  "Ecc": [
+   "truyendao",
+   "truyen",
+   "td"
+  ],
+  "Sng": [
+   "nhaca",
+   "nha",
+   "nc"
+  ],
+  "Isa": [
+   "esai"
+  ],
+  "Jer": [
+   "gieremi",
+   "giere"
+  ],
+  "Lam": [
+   "cathuong"
+  ],
+  "Ezk": [
+   "exechien",
+   "exe"
+  ],
+  "Dan": [
+   "danien"
+  ],
+  "Hos": [
+   "ose"
+  ],
+  "Jol": [
+   "gioen"
+  ],
+  "Amo": [
+   "amot"
+  ],
+  "Oba": [
+   "apdia",
+   "apd"
+  ],
+  "Jon": [
+   "giona"
+  ],
+  "Mic": [
+   "miche"
+  ],
+  "Nam": [],
+  "Hab": [],
+  "Zep": [
+   "sophoni",
+   "sph"
+  ],
+  "Hag": [
+   "aghe",
+   "ag"
+  ],
+  "Zec": [
+   "xachari",
+   "xa"
+  ],
+  "Mal": [],
+  "Mat": [
+   "mathio",
+   "mathi"
+  ],
+  "Mrk": [
+   "mac"
+  ],
+  "Luk": [
+   "luca",
+   "lu"
+  ],
+  "Jhn": [
+   "giang",
+   "gi"
+  ],
+  "Act": [
+   "congvucacsudo",
+   "congvu",
+   "cong",
+   "cv"
+  ],
+  "Rom": [
+   "roma"
+  ],
+  "Gal": [
+   "galati"
+  ],
+  "Eph": [
+   "epheso",
+   "ephe"
+  ],
+  "Php": [
+   "phi"
+  ],
+  "Col": [
+   "colose"
+  ],
+  "Tit": [],
+  "Phm": [
+   "phile"
+  ],
+  "Heb": [
+   "heboro",
+   "he"
+  ],
+  "Jas": [
+   "giaco",
+   "gia"
+  ],
+  "Jud": [
+   "giude",
+   "giu"
+  ],
+  "Rev": [
+   "khaihuyen",
+   "khai",
+   "kh"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "samuen"
+  ],
+  "kings": [
+   "cacvua",
+   "vua",
+   "v"
+  ],
+  "chronicles": [
+   "suky",
+   "su",
+   "sk"
+  ],
+  "corinthians": [
+   "corinhto",
+   "corinh"
+  ],
+  "thessalonians": [
+   "tesalonica",
+   "te"
+  ],
+  "timothy": [
+   "timothe"
+  ],
+  "peter": [
+   "phiero",
+   "phie",
+   "phi"
+  ],
+  "john": [
+   "giang",
+   "gi"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "1b878de073afef07-01",
+   "short": "VI1934",
+   "name": "Kinh Thánh 1934 (Bản Truyền Thống)",
+   "why": "The traditional Vietnamese Protestant Bible (Cadman/Christian and Missionary Alliance; NT 1923, full Bible 1926, revised 1934), still the standard text read in Vietnamese Evangelical churches. Formal, literal translation; public domain. Its archaic wording is familiar to church readers."
+  },
+  {
+   "apiId": "5cc7093967a0a392-01",
+   "short": "OVCB",
+   "name": "Kinh Thánh Hiện Đại (Biblica, 2015)",
+   "why": "Biblica's (NIV publisher) Vietnamese Contemporary Bible: evangelical, modern and easy to read. Meaning-based (dynamic) rather than formal, so a good companion to the 1934 text but not a word-for-word study Bible. Open licence."
+  }
+ ],
+ "defaultTr": [
+  "VI1934",
+  "OVCB"
+ ],
+ "notes": "Book names follow the 1926/1934 Protestant Bible (Bản Truyền Thống), with its hyphenated spellings (Sáng-thế Ký, Thi-thiên, Giăng). The 1934 Bible writes numbered books with Roman numerals before the name (I Sa-mu-ên, II Các Vua, III Giăng); modern Vietnamese Protestant usage writes 1 Sa-mu-ên, so the pack uses Arabic numerals. Readers may type either: the passage box already accepts I/II/III before the name. ACTION NEEDED (site code, not changed by me): ref.js splitInput does not allow a hyphen inside a book name, so typing a standard name such as \"Thi-thiên 23\", \"Rô-ma 8:28\" or \"Sáng-thế Ký 1\" fails (\"Start with a book name\"), and so would the site's own suggestions, which are built from the display names. Typing without hyphens (\"Thi 23\", \"Ro ma 8\", \"Sang the ky 1\") works. One-line fix, tested in a scratch copy: in splitInput, before the dashes line, add .replace(/(\\p{L}\\p{M}*)[-‐‑‒–—―−](?=\\p{L})/gu, \"$1\") (drops a hyphen between two letters; chapter/verse ranges like 8:28-39 are unaffected). With it, every Vietnamese book name and alias parses to the right book and English input still works. Bibles: two API.Bible IDs exist for vie1934 (1b878de073afef07-01 and -02) with identical metadata; I could not check which is the complete 66-book Bible without an API key, so I picked -01. Please confirm (e.g. fetch /bibles/<id>/books for both) and switch to -02 if -01 lacks books. OVCB is a full Bible but a meaning-based modern translation, not formal. Psalm 119:105 is quoted from the public-domain 1934 Bible (eBible.org text; its 'Aùnh' is an old encoding error for 'Ánh'). Aliases: Na-hum, Ha-ba-cúc, Ma-la-chi and Tít have no extra aliases because their folded forms (nahum, habacuc, malachi, tit) already exist as English/Spanish aliases for the same books. Dropped ca, gc and tt because they clash with Italian/French/Polish/Portuguese aliases; Lamentations is still found by 'Ca-thương'/'cathuong' and by prefix. 'Phi' alone means Philippians (the usual Vietnamese abbreviation); '1 Phi' means 1 Peter. 'Gi' means John. Strings use the polite 'Quý vị' where a pronoun is needed; 'Đọc Lời Ngài' = 'Reading His Word'; 'Trường Chúa Nhật' = Sunday School.",
+ "flag": "<svg viewBox=\"0 0 30 20\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"30\" height=\"20\" fill=\"#ffcd00\"/><rect y=\"6.67\" width=\"30\" height=\"1.33\" fill=\"#da251d\"/><rect y=\"9.33\" width=\"30\" height=\"1.33\" fill=\"#da251d\"/><rect y=\"12\" width=\"30\" height=\"1.33\" fill=\"#da251d\"/></svg>"
+}

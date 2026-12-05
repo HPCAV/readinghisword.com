@@ -1,0 +1,503 @@
+{
+ "code": "uk",
+ "name": "Українська",
+ "strings": {
+  "langLabel": "Мова",
+  "home": "Головна",
+  "studyTools": "Інструменти для вивчення",
+  "lessons": "Уроки",
+  "about": "Про сайт",
+  "passage": "Уривок",
+  "readingPlan": "План читання",
+  "myNotes": "Мої нотатки",
+  "offline": "Офлайн",
+  "search": "Пошук",
+  "getApp": "Встановити застосунок",
+  "go": "Перейти",
+  "readAll": "Читати повністю",
+  "translations": "Переклади",
+  "show1to4": "Показати від 1 до 4 перекладів",
+  "greekText": "Грецький текст",
+  "ilChapter": "Міжрядковий переклад усього розділу",
+  "commentary": "Коментар",
+  "print": "Друк",
+  "interlinear": "Міжрядковий переклад",
+  "prevCh": "Попередній розділ",
+  "nextCh": "Наступний розділ",
+  "prevV": "Попередній вірш",
+  "nextV": "Наступний вірш",
+  "refPh": "Івана 3:16, Бут 1, Рим 8:28–39",
+  "aboutComm": "Про коментаторів",
+  "readAlone": "Читати цей коментар окремо",
+  "hideComm": "Сховати коментар",
+  "tStudy": "Вивчення",
+  "tPlan": "План",
+  "tNotes": "Нотатки",
+  "tMore": "Більше",
+  "psalm": "«Слово твоє сьвітильник перед ногами моїми, і сьвітло на стежцї моїй.»",
+  "psalmCite": "Псалом 119:105 (Біблія Куліша–Пулюя, 1905)",
+  "cc0": "Власний код і тексти цього сайту передано в суспільне надбання за ліцензією <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Копіюйте, друкуйте й поширюйте вільно.",
+  "appLinks": "<a href=\"/lessons/\">Уроки недільної школи</a> (англійською) · <a href=\"/subscribe/\">Отримуйте конспекти електронною поштою</a> · <a href=\"#/app/install\">Встановити застосунок</a>",
+  "aboutX": "Про {0}",
+  "readXOn": "Читати окремо: {0} — {1}",
+  "thisComm": "цей коментар",
+  "readOutline": "Читати конспект уроку окремо (англійською)",
+  "readOutlines": "Читати конспекти уроків окремо (англійською)",
+  "readAllOf": "Читати повністю: {0}",
+  "studyAlone": "Вивчати окремо: {0} →",
+  "jumpNote": "Перейти до примітки до вірша {0}",
+  "commHidden": "Коментар приховано. Щоб повернути його, позначте «Коментар» угорі.",
+  "undo": "Скасувати",
+  "hasChapters": "{0}: розділів — {1}; показано розділ {1}.",
+  "hasChapter": "{0}: лише {1} розділ; показано розділ {1}.",
+  "enOnly": "Коментарі — англійською мовою.",
+  "brand": "Читаючи Його Слово",
+  "badge": "Вивчення"
+ },
+ "books": {
+  "Gen": "Буття",
+  "Exo": "Вихід",
+  "Lev": "Левит",
+  "Num": "Числа",
+  "Deu": "Повторення Закону",
+  "Jos": "Ісус Навин",
+  "Jdg": "Суддів",
+  "Rut": "Рут",
+  "1Sa": "1 Самуїлова",
+  "2Sa": "2 Самуїлова",
+  "1Ki": "1 Царів",
+  "2Ki": "2 Царів",
+  "1Ch": "1 Хроніки",
+  "2Ch": "2 Хроніки",
+  "Ezr": "Ездра",
+  "Neh": "Неемія",
+  "Est": "Естер",
+  "Job": "Йов",
+  "Psa": "Псалми",
+  "Pro": "Приповісті",
+  "Ecc": "Екклезіяст",
+  "Sng": "Пісня над піснями",
+  "Isa": "Ісая",
+  "Jer": "Єремія",
+  "Lam": "Плач Єремії",
+  "Ezk": "Єзекіїль",
+  "Dan": "Даниїл",
+  "Hos": "Осія",
+  "Jol": "Йоіл",
+  "Amo": "Амос",
+  "Oba": "Овдій",
+  "Jon": "Йона",
+  "Mic": "Михей",
+  "Nam": "Наум",
+  "Hab": "Авакум",
+  "Zep": "Софонія",
+  "Hag": "Огій",
+  "Zec": "Захарія",
+  "Mal": "Малахія",
+  "Mat": "Від Матвія",
+  "Mrk": "Від Марка",
+  "Luk": "Від Луки",
+  "Jhn": "Від Івана",
+  "Act": "Дії",
+  "Rom": "До римлян",
+  "1Co": "1 до коринтян",
+  "2Co": "2 до коринтян",
+  "Gal": "До галатів",
+  "Eph": "До ефесян",
+  "Php": "До филип’ян",
+  "Col": "До колоссян",
+  "1Th": "1 до солунян",
+  "2Th": "2 до солунян",
+  "1Ti": "1 до Тимофія",
+  "2Ti": "2 до Тимофія",
+  "Tit": "До Тита",
+  "Phm": "До Филимона",
+  "Heb": "До євреїв",
+  "Jas": "Якова",
+  "1Pe": "1 Петра",
+  "2Pe": "2 Петра",
+  "1Jn": "1 Івана",
+  "2Jn": "2 Івана",
+  "3Jn": "3 Івана",
+  "Jud": "Юди",
+  "Rev": "Об’явлення"
+ },
+ "psalm": "Псалом",
+ "aliases": {
+  "Gen": [
+   "буття",
+   "бут",
+   "бт"
+  ],
+  "Exo": [
+   "вихід",
+   "вих",
+   "вх"
+  ],
+  "Lev": [
+   "левит",
+   "лев",
+   "лв"
+  ],
+  "Num": [
+   "числа",
+   "чис",
+   "чс"
+  ],
+  "Deu": [
+   "повтореннязакону",
+   "повторення",
+   "повт",
+   "второзаконня",
+   "втор"
+  ],
+  "Jos": [
+   "ісуснавин",
+   "ісусанавина",
+   "навин",
+   "існ",
+   "нав"
+  ],
+  "Jdg": [
+   "суддів",
+   "судді",
+   "суд",
+   "сд"
+  ],
+  "Rut": [
+   "рут",
+   "руф"
+  ],
+  "Ezr": [
+   "ездра",
+   "ездри",
+   "ездр",
+   "езд"
+  ],
+  "Neh": [
+   "неемія",
+   "нееміі",
+   "неем"
+  ],
+  "Est": [
+   "естер",
+   "есфір",
+   "ест",
+   "есф"
+  ],
+  "Job": [
+   "иов",
+   "іов"
+  ],
+  "Psa": [
+   "псалми",
+   "псалом",
+   "псалтир",
+   "псал",
+   "пс"
+  ],
+  "Pro": [
+   "приповісті",
+   "приповістеи",
+   "прип",
+   "притчі",
+   "прит",
+   "пр"
+  ],
+  "Ecc": [
+   "екклезіяст",
+   "екклезіаст",
+   "еклезіяст",
+   "еклезіаст",
+   "еккл",
+   "екл"
+  ],
+  "Sng": [
+   "піснянадпіснями",
+   "пісняпісень",
+   "пісня",
+   "пісн",
+   "пп",
+   "пнп"
+  ],
+  "Isa": [
+   "ісая",
+   "ісаі",
+   "ісаія",
+   "іс"
+  ],
+  "Jer": [
+   "єремія",
+   "єреміі",
+   "єрем",
+   "єр"
+  ],
+  "Lam": [
+   "плачєреміі",
+   "плач",
+   "пл"
+  ],
+  "Ezk": [
+   "єзекііль",
+   "єзекііля",
+   "єзек",
+   "єз"
+  ],
+  "Dan": [
+   "даниіл",
+   "даниіла",
+   "дан",
+   "дн"
+  ],
+  "Hos": [
+   "осія",
+   "осіі",
+   "ос"
+  ],
+  "Jol": [
+   "иоіл",
+   "іоіл",
+   "иоіла",
+   "ил"
+  ],
+  "Amo": [
+   "амос",
+   "амоса",
+   "ам"
+  ],
+  "Oba": [
+   "овдіи",
+   "овдія",
+   "овд",
+   "авдіи",
+   "авд"
+  ],
+  "Jon": [
+   "иона",
+   "иони",
+   "іона",
+   "ион"
+  ],
+  "Mic": [
+   "михеи",
+   "михея",
+   "мих"
+  ],
+  "Nam": [
+   "наум",
+   "наума",
+   "нм"
+  ],
+  "Hab": [
+   "авакум",
+   "авакума",
+   "авв",
+   "ав"
+  ],
+  "Zep": [
+   "софонія",
+   "софоніі",
+   "соф"
+  ],
+  "Hag": [
+   "огіи",
+   "огія",
+   "ог",
+   "аггеи",
+   "агг"
+  ],
+  "Zec": [
+   "захарія",
+   "захаріі",
+   "зах",
+   "зх"
+  ],
+  "Mal": [
+   "малахія",
+   "малахіі",
+   "мал",
+   "млх"
+  ],
+  "Mat": [
+   "відматвія",
+   "матвія",
+   "матвіи",
+   "матв",
+   "мт",
+   "мф"
+  ],
+  "Mrk": [
+   "відмарка",
+   "марка",
+   "марко",
+   "мар",
+   "мк",
+   "мр"
+  ],
+  "Luk": [
+   "відлуки",
+   "луки",
+   "лука",
+   "лук",
+   "лк"
+  ],
+  "Jhn": [
+   "відівана",
+   "івана",
+   "іван",
+   "ів",
+   "ін",
+   "іоанна"
+  ],
+  "Act": [
+   "діі",
+   "дііапостолів",
+   "діянняапостолів",
+   "діяння",
+   "дап"
+  ],
+  "Rom": [
+   "доримлян",
+   "римлян",
+   "римлянам",
+   "рим",
+   "рм"
+  ],
+  "Gal": [
+   "догалатів",
+   "галатів",
+   "галатам",
+   "гал"
+  ],
+  "Eph": [
+   "доефесян",
+   "ефесян",
+   "ефесянам",
+   "еф"
+  ],
+  "Php": [
+   "дофилипян",
+   "филипян",
+   "філіпян",
+   "филипіиців",
+   "филип",
+   "флп",
+   "фил"
+  ],
+  "Col": [
+   "доколоссян",
+   "колоссян",
+   "колосян",
+   "кол"
+  ],
+  "Tit": [
+   "дотита",
+   "тита",
+   "тит",
+   "тт"
+  ],
+  "Phm": [
+   "дофилимона",
+   "филимона",
+   "филимон",
+   "філемона",
+   "филим",
+   "флм"
+  ],
+  "Heb": [
+   "доєвреів",
+   "євреів",
+   "євреям",
+   "євр"
+  ],
+  "Jas": [
+   "якова",
+   "яків",
+   "якв",
+   "як"
+  ],
+  "Jud": [
+   "юди",
+   "юда",
+   "юд"
+  ],
+  "Rev": [
+   "обявлення",
+   "обявленняівана",
+   "одкровення",
+   "апокаліпсис",
+   "об"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "самуілова",
+   "самуіла",
+   "самуіл",
+   "сам"
+  ],
+  "kings": [
+   "царів",
+   "цар",
+   "цр"
+  ],
+  "chronicles": [
+   "хроніки",
+   "хронік",
+   "хрон",
+   "хр"
+  ],
+  "corinthians": [
+   "докоринтян",
+   "коринтян",
+   "коринтянам",
+   "кор"
+  ],
+  "thessalonians": [
+   "досолунян",
+   "солунян",
+   "солунянам",
+   "фессалонікіиців",
+   "сол",
+   "фес"
+  ],
+  "timothy": [
+   "дотимофія",
+   "тимофія",
+   "тимофію",
+   "тим"
+  ],
+  "peter": [
+   "петра",
+   "петро",
+   "пет",
+   "пт"
+  ],
+  "john": [
+   "івана",
+   "іоанна",
+   "ів",
+   "ін"
+  ],
+  "mose": [
+   "моисеєва",
+   "книгамоисеєва",
+   "моис"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "6c696cd1d82e2723-04",
+   "short": "ONPU",
+   "name": "Новий Переклад Українською (Biblica, 2022)",
+   "why": "The only Ukrainian Bible licensed for the site. Biblica's (NIV publisher) New Ukrainian Translation: modern, clear, evangelical/Protestant, meaning-based (between formal and dynamic), not a paraphrase. Open licence CC BY-SA 4.0. Covers the New Testament and Psalms only (no other Old Testament books)."
+  }
+ ],
+ "defaultTr": [
+  "OGI",
+  "KP1905",
+  "ONPU",
+  "UFB"
+ ],
+ "notes": "Bible: the only Ukrainian candidate is Biblica's Open New Ukrainian Translation 2022 (ONPU, \"Новий Переклад Українською\"). It is NOT a full Bible: eBible.org and Bibleserver both list it as New Testament + Psalms only, so Old Testament passages other than Psalms will show an empty column (there is no full-Bible Ukrainian option among the candidates). Two API.Bible IDs exist (-03 and -04) with identical names; I could not query API.Bible from here to see which carries more books, so I chose -04 as the higher (presumably newer) revision. Dick should check GET /v1/bibles/6c696cd1d82e2723-03/books and -04/books and switch to whichever includes Psalms (if they differ). ONPU is a modern, evangelical, meaning-based translation (not a paraphrase), licensed CC BY-SA 4.0 (Biblica's trademark must be dropped from modified copies). It is not the Bible Ukrainian Baptists mostly read: that is the Ohienko Bible (1962), followed by Kulish–Puluj (1903/1905) and the newer Turkonyak/Khomenko versions; none of those is among the licensed candidates. If Ohienko or Kulish–Puluj can be added later (e.g. from another source), they should come first in defaultTr. Book names follow the Ohienko table of contents in the short form used by Ukrainian Protestant apps (YouVersion UBIO): Буття, Вихід, Левит, Числа, Повторення Закону, Ісус Навин, Суддів, 1–2 Самуїлова, 1–2 Царів, 1–2 Хроніки, Ездра, Неемія, Естер, Йов, Псалми, Приповісті, Екклезіяст, Пісня над піснями, … Огій, … Від Матвія/Марка/Луки/Івана, Дії, До римлян, 1–2 до коринтян, … До филип’ян, До колоссян, 1–2 до солунян, 1–2 до Тимофія, До Тита, До Филимона, До євреїв, Якова, 1–2 Петра, 1–3 Івана, Юди, Об’явлення. Ohienko's 1–2 Samuel = \"Самуїлова\" and 1–2 Kings = \"Царів\" (unlike the Russian Synodal, where 1–4 Царств covers Samuel+Kings); I deliberately left out \"царств\" to avoid sending Synodal-style \"3 Царств\" to the wrong book. Aliases are Cyrillic, lowercase, folded the way ref.js folds them (NFD strips the breve and diaeresis, so й -> и and ї -> і: \"йов\" is stored as \"иов\", \"дії\" as \"діі\"); apostrophes are dropped (об’явлення -> обявлення). The book names use the typographic apostrophe ’ (U+2019), not ʼ (U+02BC), because U+02BC counts as a letter and would not be stripped. Aliases include the Ohienko abbreviations (Бут, Вих, Лев, Чис, Повт, ІсН, Суд, 1 Сам, 1 Цар, 1 Хр, Езд, Неем, Ест, Пс, Прип, Екл, Пісн, Іс, Єр, Плач, Єз, Дан, Ос, Ам, Овд, Мих, Ав, Соф, Ог, Зах, Мал, Мт, Мк, Лк, Ів, Рим, 1 Кор, Гал, Еф, Флп, Кол, 1 Сол, 1 Тим, Тит, Флм, Євр, Як, 1 Пет, 1 Ів, Юд, Об) plus common Synodal-derived forms Ukrainian readers also type (Мф, Ін, Іоанна, Притчі, Есфір, Руф, Аггей, Второзаконня, Одкровення, Апокаліпсис). Numbers: Ukrainian writes the number before the name (\"1 Самуїлова\", \"1 до коринтян\", \"1 Ів\"), which the parser handles; the numbered stems include the \"до …\" forms (докоринтян, досолунян, дотимофія) because the book names contain \"до\". Written-out ordinals (\"Перше послання до коринтян\", \"Перша книга Мойсеєва\") are not handled; only \"N Мойсеєва\" / \"N Мойс\" (the 'mose' group) for Genesis–Deuteronomy, as in Ohienko's headings. Chapter:verse uses \":\" (Ів 3:16), sometimes \",\" — both accepted. psalmCite: Kulish–Puluj Bible (complete Bible published 1903 by the British and Foreign Bible Society, 1905 edition; translators Kulish d. 1897, Puluj d. 1918, Nechuy-Levytsky d. 1918) is public domain; quoted verbatim in its original 'kulishivka' spelling as given by bible.net.ua (ubkp): \"Слово твоє сьвітильник перед ногами моїми, і сьвітло на стежцї моїй.\" The old letters сьв-/-цї are authentic to that edition; if Dick prefers modern spelling it would read \"Слово твоє світильник перед ногами моїми, і світло на стежці моїй.\" Ohienko 1962 was not used because it is not clearly public domain (Ohienko died 1972). Strings use the polite/impersonal register (позначте, Копіюйте…); labels with {0}/{1} use \"label: {0}\" layouts so Ukrainian case endings and plural forms (розділ/розділи/розділів) are never wrong. 'brand' = \"Читаючи Його Слово\"; 'badge' = \"Вивчення\"."
+}

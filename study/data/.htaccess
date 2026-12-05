@@ -1,0 +1,7 @@
+# /study/data/: the Bible text, interlinear, commentary and word-study files. Public domain (CC0).
+# Cached for a day, then revalidated. Raise max-age (e.g. to 2592000, 30 days) once the data stops changing.
+<IfModule mod_headers.c>
+  <FilesMatch "\.json$">
+    Header set Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
+  </FilesMatch>
+</IfModule>

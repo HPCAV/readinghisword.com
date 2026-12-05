@@ -1,0 +1,366 @@
+{
+ "code": "pt",
+ "name": "Português (Brasil)",
+ "strings": {
+  "langLabel": "Idioma",
+  "home": "Início",
+  "studyTools": "Ferramentas de estudo",
+  "lessons": "Lições",
+  "about": "Sobre",
+  "passage": "Passagem",
+  "readingPlan": "Plano de leitura",
+  "myNotes": "Minhas anotações",
+  "offline": "Sem conexão",
+  "search": "Pesquisar",
+  "getApp": "Baixar o app",
+  "go": "Ir",
+  "readAll": "Ler tudo",
+  "translations": "Traduções",
+  "show1to4": "Mostre de 1 a 4 traduções",
+  "greekText": "Texto grego",
+  "ilChapter": "Interlinear no capítulo",
+  "commentary": "Comentário",
+  "print": "Imprimir",
+  "interlinear": "Interlinear",
+  "prevCh": "Capítulo anterior",
+  "nextCh": "Próximo capítulo",
+  "prevV": "Versículo anterior",
+  "nextV": "Próximo versículo",
+  "refPh": "João 3:16, Gn 1, Rm 8:28–39",
+  "aboutComm": "Sobre os comentaristas",
+  "readAlone": "Ler este comentário separadamente",
+  "hideComm": "Ocultar o comentário",
+  "tStudy": "Estudo",
+  "tPlan": "Plano",
+  "tNotes": "Notas",
+  "tMore": "Mais",
+  "psalm": "“Lâmpada para os meus pés é a tua palavra, e luz para a minha vereda.”",
+  "psalmCite": "Salmo 119:105 (Tradução Brasileira, 1917)",
+  "cc0": "O código e os textos próprios deste site estão em domínio público sob <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Copie, imprima e compartilhe livremente.",
+  "appLinks": "<a href=\"/lessons/\">Lições da Escola Dominical</a> (em inglês) · <a href=\"/subscribe/\">Receba os esboços por e-mail</a> · <a href=\"#/app/install\">Baixar o app</a>",
+  "aboutX": "Sobre {0}",
+  "readXOn": "Ler {0} sobre {1} separadamente",
+  "thisComm": "este comentário",
+  "readOutline": "Ler o esboço da lição separadamente (em inglês)",
+  "readOutlines": "Ler os esboços das lições separadamente (em inglês)",
+  "readAllOf": "Ler {0} inteiro",
+  "studyAlone": "Estudar {0} separadamente →",
+  "jumpNote": "Ir para a nota do versículo {0}",
+  "commHidden": "Comentário oculto. Marque “Comentário” no alto da página para exibi-lo novamente.",
+  "undo": "Desfazer",
+  "hasChapters": "{0} tem {1} capítulos; exibindo o capítulo {1}.",
+  "hasChapter": "{0} tem {1} capítulo; exibindo o capítulo {1}.",
+  "enOnly": "Os comentários estão em inglês.",
+  "brand": "Lendo a Sua Palavra",
+  "badge": "Estudo"
+ },
+ "books": {
+  "Gen": "Gênesis",
+  "Exo": "Êxodo",
+  "Lev": "Levítico",
+  "Num": "Números",
+  "Deu": "Deuteronômio",
+  "Jos": "Josué",
+  "Jdg": "Juízes",
+  "Rut": "Rute",
+  "1Sa": "1 Samuel",
+  "2Sa": "2 Samuel",
+  "1Ki": "1 Reis",
+  "2Ki": "2 Reis",
+  "1Ch": "1 Crônicas",
+  "2Ch": "2 Crônicas",
+  "Ezr": "Esdras",
+  "Neh": "Neemias",
+  "Est": "Ester",
+  "Job": "Jó",
+  "Psa": "Salmos",
+  "Pro": "Provérbios",
+  "Ecc": "Eclesiastes",
+  "Sng": "Cântico dos Cânticos",
+  "Isa": "Isaías",
+  "Jer": "Jeremias",
+  "Lam": "Lamentações",
+  "Ezk": "Ezequiel",
+  "Dan": "Daniel",
+  "Hos": "Oseias",
+  "Jol": "Joel",
+  "Amo": "Amós",
+  "Oba": "Obadias",
+  "Jon": "Jonas",
+  "Mic": "Miqueias",
+  "Nam": "Naum",
+  "Hab": "Habacuque",
+  "Zep": "Sofonias",
+  "Hag": "Ageu",
+  "Zec": "Zacarias",
+  "Mal": "Malaquias",
+  "Mat": "Mateus",
+  "Mrk": "Marcos",
+  "Luk": "Lucas",
+  "Jhn": "João",
+  "Act": "Atos",
+  "Rom": "Romanos",
+  "1Co": "1 Coríntios",
+  "2Co": "2 Coríntios",
+  "Gal": "Gálatas",
+  "Eph": "Efésios",
+  "Php": "Filipenses",
+  "Col": "Colossenses",
+  "1Th": "1 Tessalonicenses",
+  "2Th": "2 Tessalonicenses",
+  "1Ti": "1 Timóteo",
+  "2Ti": "2 Timóteo",
+  "Tit": "Tito",
+  "Phm": "Filemom",
+  "Heb": "Hebreus",
+  "Jas": "Tiago",
+  "1Pe": "1 Pedro",
+  "2Pe": "2 Pedro",
+  "1Jn": "1 João",
+  "2Jn": "2 João",
+  "3Jn": "3 João",
+  "Jud": "Judas",
+  "Rev": "Apocalipse"
+ },
+ "psalm": "Salmo",
+ "aliases": {
+  "Gen": [
+   "genesis"
+  ],
+  "Exo": [
+   "exodo"
+  ],
+  "Lev": [
+   "levitico"
+  ],
+  "Num": [
+   "numeros"
+  ],
+  "Deu": [
+   "deuteronomio"
+  ],
+  "Jos": [
+   "josue",
+   "js"
+  ],
+  "Jdg": [
+   "juizes",
+   "jz",
+   "juiz"
+  ],
+  "Rut": [
+   "rute",
+   "rt"
+  ],
+  "Ezr": [
+   "esdras",
+   "ed",
+   "esd"
+  ],
+  "Neh": [
+   "neemias"
+  ],
+  "Est": [
+   "ester",
+   "et"
+  ],
+  "Psa": [
+   "salmos",
+   "salmo",
+   "sl"
+  ],
+  "Pro": [
+   "proverbios",
+   "pv"
+  ],
+  "Ecc": [
+   "eclesiastes",
+   "ecl"
+  ],
+  "Sng": [
+   "canticodoscanticos",
+   "canticos",
+   "cantico",
+   "cantares",
+   "cantaresdesalomao",
+   "ct",
+   "cnt"
+  ],
+  "Isa": [
+   "isaias"
+  ],
+  "Jer": [
+   "jeremias"
+  ],
+  "Lam": [
+   "lamentacoes",
+   "lm"
+  ],
+  "Ezk": [
+   "ezequiel",
+   "ez"
+  ],
+  "Dan": [
+   "daniel"
+  ],
+  "Hos": [
+   "oseias",
+   "os"
+  ],
+  "Jol": [
+   "joel"
+  ],
+  "Amo": [
+   "amos"
+  ],
+  "Oba": [
+   "obadias",
+   "obd"
+  ],
+  "Jon": [
+   "jonas"
+  ],
+  "Mic": [
+   "miqueias",
+   "mq"
+  ],
+  "Nam": [
+   "naum"
+  ],
+  "Hab": [
+   "habacuque",
+   "hc"
+  ],
+  "Zep": [
+   "sofonias",
+   "sf",
+   "sof"
+  ],
+  "Hag": [
+   "ageu",
+   "ag"
+  ],
+  "Zec": [
+   "zacarias"
+  ],
+  "Mal": [
+   "malaquias"
+  ],
+  "Mat": [
+   "mateus"
+  ],
+  "Mrk": [
+   "marcos",
+   "mc"
+  ],
+  "Luk": [
+   "lucas",
+   "lc"
+  ],
+  "Jhn": [
+   "joao",
+   "jo"
+  ],
+  "Act": [
+   "atos",
+   "at"
+  ],
+  "Rom": [
+   "romanos"
+  ],
+  "Gal": [
+   "galatas",
+   "gl"
+  ],
+  "Eph": [
+   "efesios",
+   "ef"
+  ],
+  "Php": [
+   "filipenses",
+   "fp"
+  ],
+  "Col": [
+   "colossenses",
+   "cl"
+  ],
+  "Tit": [
+   "tito",
+   "tt"
+  ],
+  "Phm": [
+   "filemom",
+   "fm",
+   "flm"
+  ],
+  "Heb": [
+   "hebreus"
+  ],
+  "Jas": [
+   "tiago",
+   "tg"
+  ],
+  "Jud": [
+   "judas"
+  ],
+  "Rev": [
+   "apocalipse",
+   "ap"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "samuel",
+   "sm",
+   "sam"
+  ],
+  "kings": [
+   "reis",
+   "rs",
+   "re"
+  ],
+  "chronicles": [
+   "cronicas",
+   "cr",
+   "cron"
+  ],
+  "corinthians": [
+   "corintios",
+   "co",
+   "cor"
+  ],
+  "thessalonians": [
+   "tessalonicenses",
+   "ts",
+   "tes"
+  ],
+  "timothy": [
+   "timoteo",
+   "tm",
+   "tim"
+  ],
+  "peter": [
+   "pedro",
+   "pe",
+   "ped"
+  ],
+  "john": [
+   "joao",
+   "jo"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "d63894c8d9a7a503-01",
+   "short": "BLT",
+   "name": "Bíblia Livre Para Todos (Portuguese)",
+   "why": "The only real church-style Portuguese Bible among the candidates: Brazilian Portuguese, Protestant canon, translated by Brazilian evangelicals from the Hebrew/Greek (Textus Receptus in the NT) in a fairly literal, Almeida-like style, and openly licensed."
+  }
+ ],
+ "defaultTr": [
+  "BLT",
+  "ALM1911",
+  "BPM"
+ ],
+ "notes": "Bible: Bíblia Livre Para Todos (BLT) is the only usable choice. It is a Brazilian Protestant translation (Bíblia Livre project), fairly literal and Almeida-like in style, openly licensed, but little known compared with Almeida ARC/ARA/NAA or NVI, which are not available. Left out: 'Translation for Translators in Brazilian Portuguese' (TfTP), a very expanded, explanatory rendering made as a drafting aid for Bible translators, closer to a paraphrase than a church Bible. Psalm 119:105: I could not confirm the wording of a pre-1929 Almeida edition (online 'Almeida' texts don't state their edition year; modern ARC/ARA/NAA are copyrighted), so the footer quotes the Tradução Brasileira (1917), a Protestant Bible-society translation made in Brazil and public domain, as shown at bibliaonline.com.br (text from eBible.org). Book names follow the usual Brazilian Protestant table of contents (Almeida/NAA style, current spelling): Oseias and Miqueias without accents, Filemom, Habacuque, 'Cântico dos Cânticos' (ARC says 'Cantares'; aliases accept cantares, canticos). Abbreviations follow the standard Brazilian set (Gn, Êx, Jz, Sl, Pv, Ct, Mq, Hc, Sf, Jo, At, Fp, Cl, Tg, 1Rs, 1Cr, 1Ts, 1Tm, 1Pe, 1Jo, etc.); duplicates of English aliases were left out. Dropped because of a clash: 'hb' (standard Portuguese for Hebreus, but English uses it for Habakkuk). PARSER ISSUE to fix in ref.js: Portuguese 'Jó' (Job) folds to 'jo', and 'Jo' is also the standard abbreviation for João (John). I gave 'jo' to John only and gave Job no Portuguese alias (Job is still found by the English alias 'job'). But build() indexes every full book name after the aliases, so with the Portuguese book names loaded 'jo' (and 'Jo 3,16') would resolve to Job. Either let explicit aliases win over full names, or keep 'Jó' out of the full-name index; otherwise the commonest Portuguese reference abbreviation breaks. Also 'jn' (Portuguese for Jonas) was not added because English uses it for John. The refPh placeholder uses colons; Brazilian readers also write 'Jo 3,16' and '1º Reis', which the parser now accepts."
+}

@@ -1,0 +1,1 @@
+和合本（简体）Chinese Union Version, Simplified, public domain, from CrossWire ChiUns. Aligned to KJV verse numbers by scripts/sword_export.py. One JSON per book: {chapter: {verse: text}}. Served through api.php as translation CUVS.

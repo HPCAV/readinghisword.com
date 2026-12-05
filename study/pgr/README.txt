@@ -1,0 +1,1 @@
+Perret-Gentil et Rilliet (1847/1858), public domain, from CrossWire FrePGR. Aligned to KJV verse numbers by scripts/sword_export.py. One JSON per book: {chapter: {verse: text}}. Served through api.php as translation PGR.

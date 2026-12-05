@@ -1,0 +1,355 @@
+{
+ "code": "nl",
+ "name": "Nederlands",
+ "strings": {
+  "langLabel": "Taal",
+  "home": "Startpagina",
+  "studyTools": "Studiehulpmiddelen",
+  "lessons": "Lessen",
+  "about": "Over deze site",
+  "passage": "Bijbelgedeelte",
+  "readingPlan": "Leesrooster",
+  "myNotes": "Mijn aantekeningen",
+  "offline": "Offline",
+  "search": "Zoeken",
+  "getApp": "App installeren",
+  "go": "Ga",
+  "readAll": "Alles lezen",
+  "translations": "Vertalingen",
+  "show1to4": "Toon 1 tot 4 vertalingen",
+  "greekText": "Griekse tekst",
+  "ilChapter": "Interlineair in het hele hoofdstuk",
+  "commentary": "Commentaar",
+  "print": "Afdrukken",
+  "interlinear": "Interlineair",
+  "prevCh": "Vorig hoofdstuk",
+  "nextCh": "Volgend hoofdstuk",
+  "prevV": "Vorig vers",
+  "nextV": "Volgend vers",
+  "refPh": "Joh 3:16, Gen 1, Rom 8:28–39",
+  "aboutComm": "Over de commentatoren",
+  "readAlone": "Lees dit commentaar afzonderlijk",
+  "hideComm": "Commentaar verbergen",
+  "tStudy": "Studie",
+  "tPlan": "Rooster",
+  "tNotes": "Notities",
+  "tMore": "Meer",
+  "psalm": "„Uw woord is een lamp voor mijn voet, en een licht voor mijn pad.”",
+  "psalmCite": "Psalm 119:105 (Statenvertaling)",
+  "cc0": "De eigen code en teksten van deze site zijn vrijgegeven in het publieke domein onder <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. U mag ze vrij kopiëren, afdrukken en delen.",
+  "appLinks": "<a href=\"/lessons/\">Zondagsschoollessen</a> (in het Engels) · <a href=\"/subscribe/\">Ontvang de schetsen per e-mail</a> · <a href=\"#/app/install\">App installeren</a>",
+  "aboutX": "Over {0}",
+  "readXOn": "Lees {0} over {1} afzonderlijk",
+  "thisComm": "dit commentaar",
+  "readOutline": "Lees de lesschets afzonderlijk (in het Engels)",
+  "readOutlines": "Lees de lesschetsen afzonderlijk (in het Engels)",
+  "readAllOf": "Lees heel {0}",
+  "studyAlone": "Bestudeer {0} afzonderlijk →",
+  "jumpNote": "Ga naar de aantekening bij vers {0}",
+  "commHidden": "Commentaar verborgen. Vink bovenaan „Commentaar” aan om het weer te tonen.",
+  "undo": "Ongedaan maken",
+  "hasChapters": "{0} heeft {1} hoofdstukken; hoofdstuk {1} wordt getoond.",
+  "hasChapter": "{0} heeft {1} hoofdstuk; hoofdstuk {1} wordt getoond.",
+  "enOnly": "De commentaren zijn in het Engels.",
+  "brand": "Zijn Woord lezen",
+  "badge": "Studie"
+ },
+ "books": {
+  "Gen": "Genesis",
+  "Exo": "Exodus",
+  "Lev": "Leviticus",
+  "Num": "Numeri",
+  "Deu": "Deuteronomium",
+  "Jos": "Jozua",
+  "Jdg": "Richteren",
+  "Rut": "Ruth",
+  "1Sa": "1 Samuël",
+  "2Sa": "2 Samuël",
+  "1Ki": "1 Koningen",
+  "2Ki": "2 Koningen",
+  "1Ch": "1 Kronieken",
+  "2Ch": "2 Kronieken",
+  "Ezr": "Ezra",
+  "Neh": "Nehemia",
+  "Est": "Esther",
+  "Job": "Job",
+  "Psa": "Psalmen",
+  "Pro": "Spreuken",
+  "Ecc": "Prediker",
+  "Sng": "Hooglied",
+  "Isa": "Jesaja",
+  "Jer": "Jeremia",
+  "Lam": "Klaagliederen",
+  "Ezk": "Ezechiël",
+  "Dan": "Daniël",
+  "Hos": "Hosea",
+  "Jol": "Joël",
+  "Amo": "Amos",
+  "Oba": "Obadja",
+  "Jon": "Jona",
+  "Mic": "Micha",
+  "Nam": "Nahum",
+  "Hab": "Habakuk",
+  "Zep": "Sefanja",
+  "Hag": "Haggai",
+  "Zec": "Zacharia",
+  "Mal": "Maleachi",
+  "Mat": "Mattheüs",
+  "Mrk": "Marcus",
+  "Luk": "Lucas",
+  "Jhn": "Johannes",
+  "Act": "Handelingen",
+  "Rom": "Romeinen",
+  "1Co": "1 Korintiërs",
+  "2Co": "2 Korintiërs",
+  "Gal": "Galaten",
+  "Eph": "Efeziërs",
+  "Php": "Filippenzen",
+  "Col": "Kolossenzen",
+  "1Th": "1 Tessalonicenzen",
+  "2Th": "2 Tessalonicenzen",
+  "1Ti": "1 Timoteüs",
+  "2Ti": "2 Timoteüs",
+  "Tit": "Titus",
+  "Phm": "Filemon",
+  "Heb": "Hebreeën",
+  "Jas": "Jakobus",
+  "1Pe": "1 Petrus",
+  "2Pe": "2 Petrus",
+  "1Jn": "1 Johannes",
+  "2Jn": "2 Johannes",
+  "3Jn": "3 Johannes",
+  "Jud": "Judas",
+  "Rev": "Openbaring"
+ },
+ "psalm": "Psalm",
+ "aliases": {
+  "Gen": [],
+  "Exo": [],
+  "Lev": [],
+  "Num": [
+   "numeri"
+  ],
+  "Deu": [
+   "deuteronomium"
+  ],
+  "Jos": [
+   "jozua",
+   "joz"
+  ],
+  "Jdg": [
+   "richteren",
+   "richt",
+   "ri",
+   "rechters",
+   "recht"
+  ],
+  "Rut": [],
+  "Ezr": [],
+  "Neh": [
+   "nehemia"
+  ],
+  "Est": [],
+  "Job": [],
+  "Psa": [
+   "psalmen"
+  ],
+  "Pro": [
+   "spreuken",
+   "spr"
+  ],
+  "Ecc": [
+   "prediker",
+   "pred",
+   "kohelet",
+   "koh"
+  ],
+  "Sng": [
+   "hooglied",
+   "hoogl",
+   "hgl"
+  ],
+  "Isa": [
+   "jesaja",
+   "jes"
+  ],
+  "Jer": [
+   "jeremia"
+  ],
+  "Lam": [
+   "klaagliederen",
+   "klaagl",
+   "kl"
+  ],
+  "Ezk": [
+   "ezechiel",
+   "ezech"
+  ],
+  "Dan": [],
+  "Hos": [],
+  "Jol": [],
+  "Amo": [],
+  "Oba": [
+   "obadja"
+  ],
+  "Jon": [
+   "jona",
+   "jonas"
+  ],
+  "Mic": [
+   "micha"
+  ],
+  "Nam": [],
+  "Hab": [
+   "habakuk"
+  ],
+  "Zep": [
+   "sefanja",
+   "zefanja",
+   "sef",
+   "zef"
+  ],
+  "Hag": [],
+  "Zec": [
+   "zacharia",
+   "zacharias",
+   "zach"
+  ],
+  "Mal": [
+   "maleachi"
+  ],
+  "Mat": [
+   "mattheus",
+   "matteus",
+   "matth"
+  ],
+  "Mrk": [
+   "marcus",
+   "markus",
+   "marc"
+  ],
+  "Luk": [
+   "lucas",
+   "lukas",
+   "luc"
+  ],
+  "Jhn": [
+   "johannes"
+  ],
+  "Act": [
+   "handelingen",
+   "hand",
+   "hnd",
+   "handelingenderapostelen",
+   "handelingenvandeapostelen"
+  ],
+  "Rom": [
+   "romeinen"
+  ],
+  "Gal": [
+   "galaten"
+  ],
+  "Eph": [
+   "efeziers",
+   "efeze",
+   "efez",
+   "ef"
+  ],
+  "Php": [
+   "filippenzen",
+   "filippensen",
+   "fil",
+   "flp"
+  ],
+  "Col": [
+   "kolossenzen",
+   "kolossensen",
+   "kol"
+  ],
+  "Tit": [],
+  "Phm": [
+   "filemon",
+   "filem",
+   "flm"
+  ],
+  "Heb": [
+   "hebreeen",
+   "hebr"
+  ],
+  "Jas": [
+   "jakobus",
+   "jacobus",
+   "jak",
+   "jac"
+  ],
+  "Jud": [
+   "judas"
+  ],
+  "Rev": [
+   "openbaring",
+   "openb",
+   "opb",
+   "op",
+   "apokalyps"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "samuel",
+   "sam",
+   "sm"
+  ],
+  "kings": [
+   "koningen",
+   "kon",
+   "kn"
+  ],
+  "chronicles": [
+   "kronieken",
+   "kron",
+   "kr"
+  ],
+  "corinthians": [
+   "korintiers",
+   "korinthiers",
+   "korinthe",
+   "kor"
+  ],
+  "thessalonians": [
+   "tessalonicenzen",
+   "thessalonicenzen",
+   "thessalonicensen",
+   "thess",
+   "tess",
+   "th"
+  ],
+  "timothy": [
+   "timoteus",
+   "timotheus",
+   "tim"
+  ],
+  "peter": [
+   "petrus",
+   "petr",
+   "pe"
+  ],
+  "john": [
+   "johannes",
+   "joh"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "ead7b4cc5007389c-01",
+   "short": "PCV1939",
+   "name": "Petrus Canisiusvertaling 1939 (Dutch)",
+   "why": "The only Dutch Bible licensed for the site. Public domain, careful and fairly formal, but it is a Roman Catholic translation (includes the deuterocanonical books and uses Catholic book names), not a Protestant one."
+  }
+ ],
+ "defaultTr": [
+  "SV",
+  "PCV1939",
+  "OV"
+ ],
+ "notes": "Bibles: the ONLY Dutch Bible in apibible-candidates.json is the Petrus Canisius translation (1939), which is a ROMAN CATHOLIC Bible: it includes the deuterocanonical books (Tobit, Judit, Wijsheid, Jezus Sirach, Baruch, 1-2 Makkabeeën) and uses Catholic book names (Rechters, Jonas, Zacharias, Matteus, Jacobus, Apokalyps). eBible.org lists it as public domain. It is a careful, reasonably formal translation, but it is not what Dutch Protestants read. The Protestant texts (Statenvertaling, NBG 1951, HSV, NBV21) are not in the candidate list; if Dick wants a Protestant default, the public-domain Statenvertaling would need to be licensed/added on API.Bible (check whether it is available there). Until then, I put the Canisius Bible first and filled with NIV, KJV, ESV per Dick's rule. psalmCite: Psalm 119:105 is quoted from the Statenvertaling (1637, public domain) in its standard modernized-spelling text, not from any copyrighted version; it is not quoted from the Canisius Bible, so the footer stays Protestant. Book names follow the NBG 1951 (Protestant) table of contents: Richteren, Esther, Prediker, Hooglied, Sefanja, Mattheüs, Marcus, Lucas, Korintiërs, Tessalonicenzen, Timoteüs, Efeziërs, Openbaring. Spellings vary between editions (Statenvertaling/HSV: Markus, Lukas, Zefanja, Korinthe, Efeze, Thessalonicenzen, Timotheüs; NBV: Rechters, Matteüs, Tessalonicenzen); aliases accept all of these and the Canisius forms. Numbering: Dutch writes the number before the name with a space ('1 Samuël', '2 Kor'), which the parser already accepts. Older Bibles (incl. the Statenvertaling headings) use Roman numerals ('I Samuël', 'II Korintiërs') or words ('Het eerste boek van Samuël'); readers rarely type these, but Roman numerals I/II/III would need parser support if wanted. Dutch normally separates chapter and verse with ':' (Joh. 3:16), so no parser change is needed. Aliases: diacritics fold (Ezechiël -> ezechiel, Hebreeën -> hebreeen); English/Spanish/German aliases that already cover Dutch forms (genesis, exodus, ruth, ezra, ester, job, daniel, hosea, joel, amos, nahum, haggai, titus, rom, joh, ps, gen) were not repeated."
+}

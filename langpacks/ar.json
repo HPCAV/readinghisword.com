@@ -1,0 +1,443 @@
+{
+ "code": "ar",
+ "name": "العربية",
+ "strings": {
+  "langLabel": "اللغة",
+  "home": "الرئيسية",
+  "studyTools": "أدوات الدراسة",
+  "lessons": "الدروس",
+  "about": "عن الموقع",
+  "passage": "المقطع",
+  "readingPlan": "خطة القراءة",
+  "myNotes": "ملاحظاتي",
+  "offline": "دون اتصال",
+  "search": "بحث",
+  "getApp": "تنزيل التطبيق",
+  "go": "اذهب",
+  "readAll": "قراءة الكل",
+  "translations": "الترجمات",
+  "show1to4": "عرض من ترجمة واحدة إلى 4 ترجمات",
+  "greekText": "النص اليوناني",
+  "ilChapter": "النص بين السطور للأصحاح كله",
+  "commentary": "التفسير",
+  "print": "طباعة",
+  "interlinear": "بين السطور",
+  "prevCh": "الأصحاح السابق",
+  "nextCh": "الأصحاح التالي",
+  "prevV": "الآية السابقة",
+  "nextV": "الآية التالية",
+  "refPh": "يوحنا 3:16، تك 1، رو 8:28–39",
+  "aboutComm": "عن المفسرين",
+  "readAlone": "قراءة هذا التفسير بشكل منفصل",
+  "hideComm": "إخفاء التفسير",
+  "tStudy": "دراسة",
+  "tPlan": "الخطة",
+  "tNotes": "ملاحظات",
+  "tMore": "المزيد",
+  "psalm": "«سراج لرجلي كلامك ونور لسبيلي.»",
+  "psalmCite": "مزمور 119:105 (فاندايك)",
+  "cc0": "الشيفرة البرمجية والنصوص الخاصة بهذا الموقع مُهداة إلى الملكية العامة بموجب <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. يمكنكم نسخها وطباعتها ومشاركتها بحرية.",
+  "appLinks": "<a href=\"/lessons/\">دروس مدرسة الأحد</a> (بالإنجليزية) · <a href=\"/subscribe/\">استلام المخططات بالبريد الإلكتروني</a> · <a href=\"#/app/install\">تنزيل التطبيق</a>",
+  "aboutX": "عن {0}",
+  "readXOn": "قراءة {0} في {1} بشكل منفصل",
+  "thisComm": "هذا التفسير",
+  "readOutline": "قراءة مخطط الدرس بشكل منفصل (بالإنجليزية)",
+  "readOutlines": "قراءة مخططات الدروس بشكل منفصل (بالإنجليزية)",
+  "readAllOf": "قراءة {0} كاملًا",
+  "studyAlone": "دراسة {0} وحده ←",
+  "jumpNote": "الانتقال إلى التعليق على الآية {0}",
+  "commHidden": "التفسير مخفي. يُرجى تحديد خانة «التفسير» في الأعلى لإظهاره من جديد.",
+  "undo": "تراجع",
+  "hasChapters": "عدد أصحاحات {0}: {1}؛ يُعرض الأصحاح {1}.",
+  "hasChapter": "عدد أصحاحات {0}: {1} فقط؛ يُعرض الأصحاح {1}.",
+  "enOnly": "التفاسير باللغة الإنجليزية.",
+  "brand": "قراءة كلمته",
+  "badge": "دراسة"
+ },
+ "books": {
+  "Gen": "التكوين",
+  "Exo": "الخروج",
+  "Lev": "اللاويين",
+  "Num": "العدد",
+  "Deu": "التثنية",
+  "Jos": "يشوع",
+  "Jdg": "القضاة",
+  "Rut": "راعوث",
+  "1Sa": "صموئيل الأول",
+  "2Sa": "صموئيل الثاني",
+  "1Ki": "الملوك الأول",
+  "2Ki": "الملوك الثاني",
+  "1Ch": "أخبار الأيام الأول",
+  "2Ch": "أخبار الأيام الثاني",
+  "Ezr": "عزرا",
+  "Neh": "نحميا",
+  "Est": "أستير",
+  "Job": "أيوب",
+  "Psa": "المزامير",
+  "Pro": "الأمثال",
+  "Ecc": "الجامعة",
+  "Sng": "نشيد الأنشاد",
+  "Isa": "إشعياء",
+  "Jer": "إرميا",
+  "Lam": "مراثي إرميا",
+  "Ezk": "حزقيال",
+  "Dan": "دانيال",
+  "Hos": "هوشع",
+  "Jol": "يوئيل",
+  "Amo": "عاموس",
+  "Oba": "عوبديا",
+  "Jon": "يونان",
+  "Mic": "ميخا",
+  "Nam": "ناحوم",
+  "Hab": "حبقوق",
+  "Zep": "صفنيا",
+  "Hag": "حجي",
+  "Zec": "زكريا",
+  "Mal": "ملاخي",
+  "Mat": "متى",
+  "Mrk": "مرقس",
+  "Luk": "لوقا",
+  "Jhn": "يوحنا",
+  "Act": "أعمال الرسل",
+  "Rom": "رومية",
+  "1Co": "كورنثوس الأولى",
+  "2Co": "كورنثوس الثانية",
+  "Gal": "غلاطية",
+  "Eph": "أفسس",
+  "Php": "فيلبي",
+  "Col": "كولوسي",
+  "1Th": "تسالونيكي الأولى",
+  "2Th": "تسالونيكي الثانية",
+  "1Ti": "تيموثاوس الأولى",
+  "2Ti": "تيموثاوس الثانية",
+  "Tit": "تيطس",
+  "Phm": "فليمون",
+  "Heb": "العبرانيين",
+  "Jas": "يعقوب",
+  "1Pe": "بطرس الأولى",
+  "2Pe": "بطرس الثانية",
+  "1Jn": "يوحنا الأولى",
+  "2Jn": "يوحنا الثانية",
+  "3Jn": "يوحنا الثالثة",
+  "Jud": "يهوذا",
+  "Rev": "رؤيا يوحنا"
+ },
+ "psalm": "مزمور",
+ "aliases": {
+  "Gen": [
+   "التكوين",
+   "تكوين",
+   "تك"
+  ],
+  "Exo": [
+   "الخروج",
+   "خروج",
+   "خر"
+  ],
+  "Lev": [
+   "اللاويين",
+   "لاويين",
+   "اللاويون",
+   "لاو",
+   "لا"
+  ],
+  "Num": [
+   "العدد",
+   "عدد",
+   "عد"
+  ],
+  "Deu": [
+   "التثنية",
+   "تثنية",
+   "التثنيه",
+   "تثنيه",
+   "تث"
+  ],
+  "Jos": [
+   "يشوع",
+   "يش"
+  ],
+  "Jdg": [
+   "القضاة",
+   "قضاة",
+   "القضاه",
+   "قضاه",
+   "قض"
+  ],
+  "Rut": [
+   "راعوث",
+   "را"
+  ],
+  "Ezr": [
+   "عزرا",
+   "عز"
+  ],
+  "Neh": [
+   "نحميا",
+   "نح"
+  ],
+  "Est": [
+   "أستير",
+   "استير",
+   "أس",
+   "اس"
+  ],
+  "Job": [
+   "أيوب",
+   "ايوب",
+   "أي",
+   "اي"
+  ],
+  "Psa": [
+   "المزامير",
+   "مزامير",
+   "المزمور",
+   "مزمور",
+   "مز"
+  ],
+  "Pro": [
+   "الأمثال",
+   "الامثال",
+   "أمثال",
+   "امثال",
+   "أم",
+   "ام"
+  ],
+  "Ecc": [
+   "الجامعة",
+   "جامعة",
+   "الجامعه",
+   "جامعه",
+   "جا"
+  ],
+  "Sng": [
+   "نشيدالأنشاد",
+   "نشيدالانشاد",
+   "نشيد",
+   "نش"
+  ],
+  "Isa": [
+   "إشعياء",
+   "اشعياء",
+   "إشعيا",
+   "اشعيا",
+   "إش",
+   "اش"
+  ],
+  "Jer": [
+   "إرميا",
+   "ارميا",
+   "إرمياء",
+   "ارمياء",
+   "إر",
+   "ار"
+  ],
+  "Lam": [
+   "مراثيإرميا",
+   "مراثيارميا",
+   "مراثىارميا",
+   "مراثي",
+   "مراثى",
+   "المراثي",
+   "مرا"
+  ],
+  "Ezk": [
+   "حزقيال",
+   "حز"
+  ],
+  "Dan": [
+   "دانيال",
+   "دا"
+  ],
+  "Hos": [
+   "هوشع",
+   "هو"
+  ],
+  "Jol": [
+   "يوئيل",
+   "يويل",
+   "يوئ"
+  ],
+  "Amo": [
+   "عاموس",
+   "عا"
+  ],
+  "Oba": [
+   "عوبديا",
+   "عو"
+  ],
+  "Jon": [
+   "يونان",
+   "يون"
+  ],
+  "Mic": [
+   "ميخا",
+   "مي"
+  ],
+  "Nam": [
+   "ناحوم",
+   "نا"
+  ],
+  "Hab": [
+   "حبقوق",
+   "حب"
+  ],
+  "Zep": [
+   "صفنيا",
+   "صف"
+  ],
+  "Hag": [
+   "حجي",
+   "حجى",
+   "حج"
+  ],
+  "Zec": [
+   "زكريا",
+   "زكرياء",
+   "زك"
+  ],
+  "Mal": [
+   "ملاخي",
+   "ملاخى",
+   "ملا"
+  ],
+  "Mat": [
+   "متى",
+   "متي",
+   "مت"
+  ],
+  "Mrk": [
+   "مرقس",
+   "مر"
+  ],
+  "Luk": [
+   "لوقا",
+   "لو"
+  ],
+  "Jhn": [
+   "يوحنا",
+   "يو"
+  ],
+  "Act": [
+   "أعمالالرسل",
+   "اعمالالرسل",
+   "الأعمال",
+   "الاعمال",
+   "أعمال",
+   "اعمال",
+   "أع",
+   "اع"
+  ],
+  "Rom": [
+   "رومية",
+   "روميه",
+   "رو"
+  ],
+  "Gal": [
+   "غلاطية",
+   "غلاطيه",
+   "غل"
+  ],
+  "Eph": [
+   "أفسس",
+   "افسس",
+   "أف",
+   "اف"
+  ],
+  "Php": [
+   "فيلبي",
+   "فيلبى",
+   "في"
+  ],
+  "Col": [
+   "كولوسي",
+   "كولوسى",
+   "كو"
+  ],
+  "Tit": [
+   "تيطس",
+   "تي"
+  ],
+  "Phm": [
+   "فليمون",
+   "فل"
+  ],
+  "Heb": [
+   "العبرانيين",
+   "عبرانيين",
+   "العبرانيون",
+   "عب"
+  ],
+  "Jas": [
+   "يعقوب",
+   "يع"
+  ],
+  "Jud": [
+   "يهوذا",
+   "يه"
+  ],
+  "Rev": [
+   "رؤيايوحنا",
+   "رؤيا",
+   "رويا",
+   "الرؤيا",
+   "الرويا",
+   "سفرالرؤيا"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "صموئيل",
+   "صموييل",
+   "صم"
+  ],
+  "kings": [
+   "الملوك",
+   "ملوك",
+   "مل"
+  ],
+  "chronicles": [
+   "أخبارالأيام",
+   "اخبارالايام",
+   "أخبار",
+   "اخبار",
+   "أخ",
+   "اخ"
+  ],
+  "corinthians": [
+   "كورنثوس",
+   "كو"
+  ],
+  "thessalonians": [
+   "تسالونيكي",
+   "تسالونيكى",
+   "تس"
+  ],
+  "timothy": [
+   "تيموثاوس",
+   "تيموثاس",
+   "تي"
+  ],
+  "peter": [
+   "بطرس",
+   "بط"
+  ],
+  "john": [
+   "يوحنا",
+   "يو"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "b17e246951402e50-01",
+   "short": "ONAV",
+   "name": "كتاب الحياة – الترجمة العربية الجديدة (Biblica، 2012)",
+   "why": "The only Arabic Bible among the licensed candidates. Full Bible, Protestant/evangelical (Biblica, publisher of the NIV; the 'Ketab El Hayat' / New Arabic Version line). Modern Standard Arabic, meaning-based like the NIV rather than word-for-word; clear and widely read, especially by younger readers and new believers, though not a paraphrase in the Living Bible sense despite the name 'Book of Life'."
+  }
+ ],
+ "defaultTr": [
+  "AVD",
+  "ONAV"
+ ],
+ "notes": "Bible: ONAV (Biblica Open New Arabic Version 2012, \"كتاب الحياة\") is the only Arabic candidate, so defaultTr = [\"ONAV\"]. It is a Protestant/evangelical, modern meaning-based translation (NIV-like), not the traditional Smith–Van Dyck (SVD, 1865) that most Arabic-speaking Protestants and Baptists use in church. SVD is public domain; if Dick wants it, it could be self-hosted like the Haitian Bib La (langpacks/bibles → study/, api.php $LOCAL) and put first in defaultTr. Book names below follow SVD; ONAV's own book headings may differ slightly (e.g. it may write \"إشعياء\"/\"أشعياء\"), which does not matter for the menus.\nFooter verse: Psalm 119:105 quoted from Smith–Van Dyck (1865, public domain), written without vowel marks for readability in the footer: «سراج لرجلي كلامك ونور لسبيلي.» — fully vocalized SVD form, if preferred: «سِرَاجٌ لِرِجْلِي كَلاَمُكَ وَنُورٌ لِسَبِيلِي.» Cited as \"مزمور 119:105 (فاندايك)\".\nTerminology: chapter = أصحاح and Psalm = مزمور, as in SVD; verse = آية (SVD's own word \"عدد\" is avoided because it is also the name of Numbers and means \"number\"). Commentary = تفسير; outline = مخطط. Strings avoid gendered \"you\" by using verbal nouns for buttons (قراءة، طباعة، بحث) and polite plural forms in sentences (يمكنكم، يُرجى). hasChapters/hasChapter are phrased \"عدد أصحاحات {0}: {1}\" to avoid Arabic number–noun agreement (which changes for 1, 2, 3–10 and 11+). Quotation marks are « » (bidi-mirrored, so they display correctly in RTL).\nNUMBERED BOOKS — how Arabic writes the number: SVD puts an ordinal word AFTER the name: \"صموئيل الأول / الثاني\", \"الملوك الأول\", \"أخبار الأيام الأول\", \"كورنثوس الأولى / الثانية\", \"يوحنا الأولى / الثانية / الثالثة\" (masculine الأول/الثاني for OT books, feminine الأولى/الثانية/الثالثة for epistles, رسالة being feminine). The \"books\" field uses these forms. Typing the full form works already (key() of the display name goes into the plain index, e.g. \"كورنثوس الاولى 13\"). Typing digit-first also works through the numbered stems: \"1 صم 3\"، \"1صم 3\"، \"2 مل\"، \"1 أخ\"، \"1 كو 13\"، \"2 تي\"، \"1 يو\" (this is the common study-Bible/abbreviation style). NOT handled without code changes: (a) ordinal after an abbreviation (\"صم الأول\", \"كو الثانية\") or a digit after the name (\"صم1\", \"كورنثوس 1\" — the latter would be read as chapter 1 of an ambiguous book); (b) ordinal words before the name (\"الأولى كورنثوس\"); (c) spelling variants of the ordinal in the full name: \"الاولي\" (Egyptian final ي for ى) and \"الثانيه\" (ه for ة) don't match \"الأولى\"/\"الثانية\". A small ref.js change could map trailing ordinal words (الاول|الاولى|الاولي → 1, الثاني|الثانية|الثانيه → 2, الثالثة|الثالثه → 3) to the number before lookup. Note: the pack format can't carry these as aliases, because addAliases ignores numbered ids (ALIASES[id] doesn't exist for 1Sa etc.).\nAbbreviations are the standard SVD cross-reference set: تك خر لا عد تث يش قض را صم مل أخ عز نح أس أي مز أم جا نش إش إر مرا حز دا هو يوئ عا عو يون مي نا حب صف حج زك ملا مت مر لو يو أع رو كو غل أف في كو تس تي تي فل عب يع بط يو يه رؤيا. As in English \"john\", \"كو\" alone = Colossians and \"1 كو\" = 1 Corinthians; \"تي\" alone = Titus and \"1 تي\" = 1 Timothy; \"يو\" alone = John and \"1 يو\" = 1 John.\nHARAKAT/HAMZA TEST: key() decomposes (NFD) and drops all \\p{M}, so besides the harakat it also strips the hamza on أ إ آ ؤ ئ (they become ا ا ا و ي). I tested every alias that way: no two books collide inside Arabic, and alias_check.py reports no clashes with any other language. Two traditional SVD abbreviations had to be dropped because they collapse onto other books: \"يؤ\" (Joel) folds to \"يو\" (John) — use \"يوئ\" or \"يوئيل\"; \"رؤ\" (Revelation) folds to \"رو\" (Romans) — use \"رؤيا\". Readers who type \"رؤ 1\" will get Romans 1 and \"يؤ 2\" John 2. Side benefit: hamza spelling variants (أعمال/اعمال, إشعياء/اشعياء) match either way. Aliases are written without tashkeel; where the hamza matters, both spellings are listed (أعمال and اعمال, أيوب and ايوب, …) so they keep working if key() is changed to keep \\p{M} (the planned Hindi fix) — NOTE: if that fix is made, NFD would leave U+0654/U+0655 on أ إ ؤ ئ, so for Arabic it would be best to also strip U+0654–U+0655 and the harakat U+064B–U+0652, U+0670 and tatweel U+0640 in key(), or input typed with vowel marks/hamza variants will stop matching. Also listed: final ي/ى and ة/ه variants common in Egyptian typing (متى/متي، ملاخي/ملاخى، رومية/روميه، التثنية/التثنيه).\nNot covered: names typed with the prefix \"سفر\" (\"سفر التكوين\") or \"رسالة … إلى أهل …\" (only \"سفر الرؤيا\" is included). No Latin transliterations (Arabic readers don't type them).\nDIGITS AND PUNCTUATION in the passage box: Arabic users often type Arabic-Indic digits (١٢٣, U+0660–0669; Persian-style ۱۲۳ U+06F0–06F9) and the Arabic comma \"،\" — the parser currently accepts only 0–9 and \": . ,\", so map those first (already on INTEGRATION-TODO). Chapter:verse uses \":\" in SVD-style references, as in English.\nRTL: the site needs dir=\"rtl\" lang=\"ar\" on <html> (mirrored toolbar/columns, menu on the left) and an Arabic-capable font fallback (Cormorant/Source Serif/Inter have no Arabic; e.g. add \"Noto Naskh Arabic\"/\"Amiri\" for text and \"Noto Sans Arabic\" for UI, or rely on system fonts). Things in the strings that read oddly in RTL: (1) studyAlone — the English \"→\" points backward in RTL; I already used \"←\" (\"دراسة {0} وحده ←\"). Any arrows or chevrons built into the code (→ ← ‹ › › » used as \"next/previous\" or \"more\") should be flipped for RTL: next = ‹ or ←, previous = › or → (‹ › « » and parentheses are bidi-mirrored characters, so typed in logical order they flip automatically, but arrows → ← do NOT, nor do CSS-drawn or SVG chevrons — use transform: scaleX(-1) under [dir=rtl]). (2) Placeholders filled with Latin text (commentator names like \"Matthew Henry\", English book titles) inside Arabic sentences (aboutX, readXOn, readAllOf, hasChapters) can jump to the wrong side next to punctuation; wrap {0}/{1} in <bdi> or use dir=\"auto\" spans when substituting. (3) refPh and references with ranges: \"8:28–39\" shows as 39–8:28 left-to-right, which an Arabic reader correctly reads right-to-left as 8:28 to 39; that is normal Arabic behaviour, so leave it. (4) The \"·\" separators and \"(بالإنجليزية)\" in appLinks are fine. (5) \"CC0 1.0\" stays LTR inside the sentence, fine. (6) Interlinear/Greek and English Bible columns must keep dir=\"ltr\" inside the RTL page. | Manager: Smith–Van Dyck (eBible \"arb-vd\", public domain, fully vocalized) prepared as server-hosted data in langpacks/bibles/avd (id AVD, served like SV/ALM1911/KP1905); default Van Dyck first, ONAV second."
+}

@@ -1,0 +1,1 @@
+Bíblia Portuguesa Mundial, public domain, from eBible porbrbsl. Aligned to KJV verse numbers by scripts/sword_export.py. One JSON per book: {chapter: {verse: text}}. Served through api.php as translation BPM.

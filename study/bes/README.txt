@@ -1,0 +1,1 @@
+La Biblia en Español Sencillo, public domain, from eBible spabes. Aligned to KJV verse numbers by scripts/sword_export.py. One JSON per book: {chapter: {verse: text}}. Served through api.php as translation BES.

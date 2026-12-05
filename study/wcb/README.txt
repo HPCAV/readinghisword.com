@@ -1,0 +1,1 @@
+世界中文圣经 World Chinese Bible, public domain, from eBible cmnswcb. Aligned to KJV verse numbers by scripts/sword_export.py. One JSON per book: {chapter: {verse: text}}. Served through api.php as translation WCB.

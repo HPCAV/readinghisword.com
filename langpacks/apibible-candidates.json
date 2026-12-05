@@ -1,0 +1,100 @@
+[
+ {
+  "lang": "Arabic, Standard",
+  "abbr": "ONAV",
+  "name": "Biblica® Open New Arabic Version 2012",
+  "nameLocal": "كتاب الحياة مجانى",
+  "id": "b17e246951402e50-01"
+ },
+ {
+  "lang": "Haitian",
+  "abbr": "hatbsa",
+  "name": "Haitian Bible",
+  "nameLocal": "Bib Sen An: Kreyòl Ayisyen",
+  "id": "496cafdffc23197b-01"
+ },
+ {
+  "lang": "Hindi",
+  "abbr": "HCV",
+  "name": "Hindi Contemporary Version 2019",
+  "nameLocal": "हिंदी समकालीन संस्करण",
+  "id": "2133003bb8b5e62b-01"
+ },
+ {
+  "lang": "Hindi",
+  "abbr": "IRVHin",
+  "name": "Indian Revised Version(IRV) Hindi - 2019",
+  "nameLocal": "इंडियन रिवाइज्ड वर्जन (IRV) हिंदी - 2019",
+  "id": "1e8ab327edbce67f-01"
+ },
+ {
+  "lang": "Italian",
+  "abbr": "DB1885",
+  "name": "Diodati Bible 1885",
+  "nameLocal": "Diodati Bibbia 1885",
+  "id": "41f25b97f468e10b-01"
+ },
+ {
+  "lang": "Dutch",
+  "abbr": "nld1939",
+  "name": "Dutch Bible 1939",
+  "nameLocal": "De Heilige Schrift, Petrus Canisiusvertaling, 1939",
+  "id": "ead7b4cc5007389c-01"
+ },
+ {
+  "lang": "Polish",
+  "abbr": "OPLNT",
+  "name": "Biblica® Open Polish Living New Testament 2016",
+  "nameLocal": "Biblica® Słowo Życia, otwarty dostęp 2016",
+  "id": "fbb8b0e1943b417c-01"
+ },
+ {
+  "lang": "Polish",
+  "abbr": "polUBG",
+  "name": "Updated Gdansk Bible",
+  "nameLocal": "UWSPÓŁCZEŚNIONA BIBLIA GDAŃSKA",
+  "id": "1c9761e0230da6e0-01"
+ },
+ {
+  "lang": "Swahili",
+  "abbr": "ONEN",
+  "name": "Biblica® Open Kiswahili Contemporary Version (Neno) 2015",
+  "nameLocal": "Biblica® Toleo Wazi la Neno: Biblia Takatifu",
+  "id": "611f8eb23aec8f13-01"
+ },
+ {
+  "lang": "Ukrainian",
+  "abbr": "ONPU",
+  "name": "Biblica® Open New Ukrainian Translation 2022",
+  "nameLocal": "Бібліка ® Відкрита Новий Переклад Українською 2022",
+  "id": "6c696cd1d82e2723-03"
+ },
+ {
+  "lang": "Ukrainian",
+  "abbr": "ONPU",
+  "name": "Biblica® Open New Ukrainian Translation 2022",
+  "nameLocal": "Бібліка ® Відкрита Новий Переклад Українською 2022",
+  "id": "6c696cd1d82e2723-04"
+ },
+ {
+  "lang": "Vietnamese",
+  "abbr": "OVCB",
+  "name": "Biblica® Open Vietnamese Contemporary Bible 2015",
+  "nameLocal": "Biblica® Thiên Ban Kinh Thánh Hiện Đại",
+  "id": "5cc7093967a0a392-01"
+ },
+ {
+  "lang": "Vietnamese",
+  "abbr": "vie1934",
+  "name": "Vietnamese Bible (1934)",
+  "nameLocal": "Kinh Thánh",
+  "id": "1b878de073afef07-01"
+ },
+ {
+  "lang": "Vietnamese",
+  "abbr": "vie1934",
+  "name": "Vietnamese Bible (1934)",
+  "nameLocal": "Kinh Thánh",
+  "id": "1b878de073afef07-02"
+ }
+]

@@ -1,0 +1,374 @@
+{
+ "code": "ht",
+ "name": "Kreyòl ayisyen",
+ "strings": {
+  "langLabel": "Lang",
+  "home": "Akèy",
+  "studyTools": "Zouti pou etidye",
+  "lessons": "Leson",
+  "about": "Apwopo",
+  "passage": "Pasaj",
+  "readingPlan": "Plan lekti",
+  "myNotes": "Nòt mwen",
+  "offline": "San entènèt",
+  "search": "Chèche",
+  "getApp": "Telechaje aplikasyon an",
+  "go": "Ale",
+  "readAll": "Li tout",
+  "translations": "Tradiksyon",
+  "show1to4": "Montre 1 a 4 tradiksyon",
+  "greekText": "Tèks grèk",
+  "ilChapter": "Entèlineyè nan chapit la",
+  "commentary": "Kòmantè",
+  "print": "Enprime",
+  "interlinear": "Entèlineyè",
+  "prevCh": "Chapit anvan an",
+  "nextCh": "Chapit apre a",
+  "prevV": "Vèsè anvan an",
+  "nextV": "Vèsè apre a",
+  "refPh": "Jan 3:16, Jen 1, Ròm 8:28–39",
+  "aboutComm": "Apwopo kòmantatè yo",
+  "readAlone": "Li kòmantè sa a apa",
+  "hideComm": "Kache kòmantè a",
+  "tStudy": "Etid",
+  "tPlan": "Plan",
+  "tNotes": "Nòt",
+  "tMore": "Plis",
+  "psalm": "«Pawòl ou se yon chandèl ki fè m' wè kote m'ap mete pye m', se yon limyè k'ap klere chemen mwen.»",
+  "psalmCite": "Sòm 119:105 (Bib la)",
+  "cc0": "Kòd ak tèks pwòp sit sa a nan domèn piblik dapre <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Ou mèt kopye yo, enprime yo epi pataje yo lib.",
+  "appLinks": "<a href=\"/lessons/\">Leson lekòl di dimanch</a> (an anglè) · <a href=\"/subscribe/\">Resevwa plan leson yo pa imèl</a> · <a href=\"#/app/install\">Telechaje aplikasyon an</a>",
+  "aboutX": "Apwopo {0}",
+  "readXOn": "Li {0} sou {1} apa",
+  "thisComm": "kòmantè sa a",
+  "readOutline": "Li plan leson an apa (an anglè)",
+  "readOutlines": "Li plan leson yo apa (an anglè)",
+  "readAllOf": "Li tout {0}",
+  "studyAlone": "Etidye {0} apa →",
+  "jumpNote": "Ale nan nòt sou vèsè {0} an",
+  "commHidden": "Kòmantè a kache. Make «Kòmantè» anwo a pou l parèt ankò.",
+  "undo": "Anile",
+  "hasChapters": "{0} gen {1} chapit; n ap montre chapit {1}.",
+  "hasChapter": "{0} gen {1} chapit; n ap montre chapit {1}.",
+  "enOnly": "Kòmantè yo an anglè.",
+  "brand": "Li Pawòl Li",
+  "badge": "Etid"
+ },
+ "books": {
+  "Gen": "Jenèz",
+  "Exo": "Egzòd",
+  "Lev": "Levitik",
+  "Num": "Resansman",
+  "Deu": "Deteronòm",
+  "Jos": "Jozye",
+  "Jdg": "Jij",
+  "Rut": "Rit",
+  "1Sa": "1 Samyèl",
+  "2Sa": "2 Samyèl",
+  "1Ki": "1 Wa",
+  "2Ki": "2 Wa",
+  "1Ch": "1 Istwa",
+  "2Ch": "2 Istwa",
+  "Ezr": "Esdras",
+  "Neh": "Neemi",
+  "Est": "Estè",
+  "Job": "Jòb",
+  "Psa": "Sòm",
+  "Pro": "Pwovèb",
+  "Ecc": "Eklezyas",
+  "Sng": "Chante Salomon",
+  "Isa": "Ezayi",
+  "Jer": "Jeremi",
+  "Lam": "Plenn",
+  "Ezk": "Ezekyèl",
+  "Dan": "Danyèl",
+  "Hos": "Oze",
+  "Jol": "Jowèl",
+  "Amo": "Amòs",
+  "Oba": "Abdias",
+  "Jon": "Jonas",
+  "Mic": "Miche",
+  "Nam": "Nawoun",
+  "Hab": "Abakouk",
+  "Zep": "Sofoni",
+  "Hag": "Aje",
+  "Zec": "Zakari",
+  "Mal": "Malachi",
+  "Mat": "Matye",
+  "Mrk": "Mak",
+  "Luk": "Lik",
+  "Jhn": "Jan",
+  "Act": "Travay",
+  "Rom": "Ròm",
+  "1Co": "1 Korint",
+  "2Co": "2 Korint",
+  "Gal": "Galasi",
+  "Eph": "Efèz",
+  "Php": "Filip",
+  "Col": "Kolòs",
+  "1Th": "1 Tesalonik",
+  "2Th": "2 Tesalonik",
+  "1Ti": "1 Timote",
+  "2Ti": "2 Timote",
+  "Tit": "Tit",
+  "Phm": "Filemon",
+  "Heb": "Ebre",
+  "Jas": "Jak",
+  "1Pe": "1 Piè",
+  "2Pe": "2 Piè",
+  "1Jn": "1 Jan",
+  "2Jn": "2 Jan",
+  "3Jn": "3 Jan",
+  "Jud": "Jid",
+  "Rev": "Revelasyon"
+ },
+ "psalm": "Sòm",
+ "aliases": {
+  "Gen": [
+   "jenez",
+   "jen"
+  ],
+  "Exo": [
+   "egzod",
+   "egz"
+  ],
+  "Lev": [
+   "levitik",
+   "levitikyo"
+  ],
+  "Num": [
+   "resansman",
+   "res",
+   "nonb"
+  ],
+  "Deu": [
+   "deteronom",
+   "detewonom",
+   "det"
+  ],
+  "Jos": [
+   "jozye",
+   "joz"
+  ],
+  "Jdg": [
+   "jij",
+   "jijyo"
+  ],
+  "Rut": [
+   "rit"
+  ],
+  "Ezr": [
+   "esdras",
+   "esd"
+  ],
+  "Neh": [
+   "neemi",
+   "neyemi",
+   "neem"
+  ],
+  "Est": [
+   "este"
+  ],
+  "Job": [
+   "jop"
+  ],
+  "Psa": [
+   "som",
+   "somyo"
+  ],
+  "Pro": [
+   "pwoveb",
+   "pwovebyo",
+   "pwov"
+  ],
+  "Ecc": [
+   "eklezyas",
+   "ekl"
+  ],
+  "Sng": [
+   "chantesalomon",
+   "chante",
+   "chan",
+   "kantikakantikyo"
+  ],
+  "Isa": [
+   "ezayi",
+   "eza"
+  ],
+  "Jer": [
+   "jeremi"
+  ],
+  "Lam": [
+   "plenn",
+   "plen",
+   "lamantasyon",
+   "lamantasyonyo"
+  ],
+  "Ezk": [
+   "ezekyel"
+  ],
+  "Dan": [
+   "danyel"
+  ],
+  "Hos": [
+   "oze"
+  ],
+  "Jol": [
+   "jowel",
+   "jow"
+  ],
+  "Amo": [
+   "amos"
+  ],
+  "Oba": [
+   "abdias",
+   "abdyas",
+   "abd"
+  ],
+  "Jon": [
+   "jonas"
+  ],
+  "Mic": [
+   "miche"
+  ],
+  "Nam": [
+   "nawoun",
+   "nawoum",
+   "naw"
+  ],
+  "Hab": [
+   "abakouk",
+   "abak"
+  ],
+  "Zep": [
+   "sofoni",
+   "sof"
+  ],
+  "Hag": [
+   "aje"
+  ],
+  "Zec": [
+   "zakari",
+   "zak"
+  ],
+  "Mal": [
+   "malachi"
+  ],
+  "Mat": [
+   "matye"
+  ],
+  "Mrk": [
+   "mak"
+  ],
+  "Luk": [
+   "lik"
+  ],
+  "Jhn": [
+   "jan"
+  ],
+  "Act": [
+   "travay",
+   "trav"
+  ],
+  "Rom": [
+   "wom",
+   "women",
+   "womenyo"
+  ],
+  "Gal": [
+   "galasi",
+   "galat",
+   "galatyo"
+  ],
+  "Eph": [
+   "efez",
+   "efezyen",
+   "efezyenyo"
+  ],
+  "Php": [
+   "filip",
+   "filipyen",
+   "filipyenyo"
+  ],
+  "Col": [
+   "kolos",
+   "kolosyen",
+   "kolosyenyo",
+   "kol"
+  ],
+  "Tit": [
+   "tit"
+  ],
+  "Phm": [
+   "filemon",
+   "filem"
+  ],
+  "Heb": [
+   "ebre",
+   "ebreyo",
+   "eb"
+  ],
+  "Jas": [
+   "jak"
+  ],
+  "Jud": [
+   "jid"
+  ],
+  "Rev": [
+   "revelasyon"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "samyel",
+   "sam"
+  ],
+  "kings": [
+   "wa",
+   "wayo"
+  ],
+  "chronicles": [
+   "istwa",
+   "ist",
+   "kwonik",
+   "kwonikyo"
+  ],
+  "corinthians": [
+   "korint",
+   "korentyen",
+   "korentyenyo",
+   "kor"
+  ],
+  "thessalonians": [
+   "tesalonik",
+   "tesalonisyen",
+   "tesalonisyenyo",
+   "tes"
+  ],
+  "timothy": [
+   "timote",
+   "tim"
+  ],
+  "peter": [
+   "pie",
+   "pye",
+   "pi"
+  ],
+  "john": [
+   "jan"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "496cafdffc23197b-01",
+   "short": "BSA",
+   "name": "Bib Sen An (Kreyòl Ayisyen, 2023)",
+   "why": "The only Haitian Creole Bible among the licensed candidates. Protestant, fairly literal modern translation by Ron Smith (2017–2023, CC BY-SA 4.0). It is not the Société Biblique Haïtienne 'Bib la' most Haitian churches use, and its book headings mix Creole with French spellings and Roman numerals."
+  }
+ ],
+ "defaultTr": [
+  "BIBLA",
+  "BSA"
+ ],
+ "notes": "BOOK NAMES: display names follow the table of contents of Bib la (Société Biblique Haïtienne, 1985), the standard Protestant Creole Bible (Jenèz, Egzòd ... 1 Istwa, Plenn, Travay, Ròm, 1 Korint, Galasi, Efèz ... Revelasyon), checked against the eBible.org 'hat' edition. Bib la's TOC spells Romans 'Ròm' (older orthography); modern spelling 'Wòm' is accepted as an alias. Newer Creole Bibles (and the chosen Bib Sen An) use different short names, accepted as aliases: Nonb, Detewonòm, Kwonik, Lamantasyon, Women, Korentyen, Tesalonisyen, Galat, Efezyen, Filipyen, Kolosyen, and '... Yo' forms (Sòm Yo, Pwovèb Yo). Not added as aliases: Bib Sen An's French-spelled headings (Josué, Néhémie, Ésaïe, Matthieu, Jacques, etc.) because the French pack already maps them to the same books. Abbreviations 'mi' (Micah), 'am' (Amos), 'aj' (Haggai) were left out as too short or already English. Aliases identical to existing English ones (est, ezk, amos, malachi, mat, rom, tit, rev) were omitted because English already covers them, except the full names amos, malachi and tit, kept so every book has its Creole name listed. NUMBERS: Bib la writes the digit before the name ('1 Samyèl', '2 Wa', '3 Jan'), which the passage box accepts. Bib Sen An writes ROMAN numerals before the name ('I Samuel', 'II Wa Yo', 'III Jean'); its book headings will display that way if the site shows API.Bible's names, and readers copying them will type 'II Wa' — the passage box needs Roman-numeral support (I/II/III before the name) to accept that. In speech and Bib la's full titles the number is an ordinal word before 'liv' (book): 'Premye liv Samyèl', 'Dezyèm liv Wa yo'; epistles: 'Premye lèt Pòl voye bay moun Korint yo', 'Premye lèt Jan'. Premye=1, Dezyèm=2, Twazyèm=3. Not supported without a code change. BIBLE: the only Haitian candidate is Bib Sen An (hatbsa, Ron Smith, 2017–2023, CC BY-SA 4.0), a recent independent translation, not the Société Biblique Haïtienne's Bib la that most Haitian Protestant churches read. It is fine for reading but less familiar to churchgoers; attribution and share-alike apply to its text. Bib la (1985) itself is on eBible.org marked Public Domain (published without a copyright notice and not registered) but is not among the API.Bible candidates; if Dick wants it on the site, it would need a separate source. PSALM: the verse is quoted from Bib la (1985), Sòm 119:105, which eBible.org states is public domain (US: published 1985 without notice, not registered in time). It is not pre-1929; the PD status rests on eBible's US-law reasoning, so treat it as 'explicitly PD per eBible', not as a centuries-old text. Bib Sen An's wording ('Pawòl Ou se yon lanp pou pye m, e yon limyè nan pa pye mwen') is CC BY-SA, so it was not used. STRINGS: Creole has no formal 'you'; strings use 'ou' and plain imperatives, the norm on Haitian church sites. Brand 'Li Pawòl Li' = 'Read His Word' (a deliberate play: li = read, li = his); alternative 'Lekti Pawòl Li' if Dick prefers less wordplay. Quotation marks are « » as in Haitian print. | Manager: Bib La 1985 (eBible \"hat\", public domain) prepared as server-hosted data in langpacks/bibles/hat (id BIBLA, to be served like SV/ALM1911/KP1905); default is Bib La first, Bib Sen An second. Roman-numeral book numbers (I/II/III) already work in the passage box."
+}

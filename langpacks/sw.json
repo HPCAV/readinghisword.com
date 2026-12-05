@@ -1,0 +1,351 @@
+{
+ "code": "sw",
+ "name": "Kiswahili",
+ "strings": {
+  "langLabel": "Lugha",
+  "home": "Nyumbani",
+  "studyTools": "Zana za Kujifunza Biblia",
+  "lessons": "Masomo",
+  "about": "Kuhusu",
+  "passage": "Kifungu",
+  "readingPlan": "Mpango wa kusoma",
+  "myNotes": "Madokezo yangu",
+  "offline": "Nje ya mtandao",
+  "search": "Tafuta",
+  "getApp": "Pata programu",
+  "go": "Nenda",
+  "readAll": "Soma yote",
+  "translations": "Tafsiri",
+  "show1to4": "Onyesha tafsiri 1 hadi 4",
+  "greekText": "Maandishi ya Kigiriki",
+  "ilChapter": "Neno kwa neno katika sura nzima",
+  "commentary": "Ufafanuzi",
+  "print": "Chapisha",
+  "interlinear": "Neno kwa neno",
+  "prevCh": "Sura iliyotangulia",
+  "nextCh": "Sura inayofuata",
+  "prevV": "Mstari uliotangulia",
+  "nextV": "Mstari unaofuata",
+  "refPh": "Yohana 3:16, Mwa 1, Rum 8:28–39",
+  "aboutComm": "Kuhusu wafafanuzi",
+  "readAlone": "Soma ufafanuzi huu peke yake",
+  "hideComm": "Ficha ufafanuzi",
+  "tStudy": "Jifunze",
+  "tPlan": "Mpango",
+  "tNotes": "Madokezo",
+  "tMore": "Zaidi",
+  "psalm": "“Neno lako ni taa ya miguu yangu na mwanga katika njia yangu.”",
+  "psalmCite": "Zaburi 119:105 (Neno 2015, © Biblica)",
+  "cc0": "Msimbo na maandishi ya tovuti hii yenyewe yamewekwa katika kikoa cha umma chini ya <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Karibu kunakili, kuchapisha na kushiriki kwa uhuru.",
+  "appLinks": "<a href=\"/lessons/\">Masomo ya Shule ya Jumapili</a> (kwa Kiingereza) · <a href=\"/subscribe/\">Pokea mihtasari kwa barua pepe</a> · <a href=\"#/app/install\">Pata programu</a>",
+  "aboutX": "Kuhusu {0}",
+  "readXOn": "Soma {0} kuhusu {1} peke yake",
+  "thisComm": "ufafanuzi huu",
+  "readOutline": "Soma muhtasari wa somo peke yake (kwa Kiingereza)",
+  "readOutlines": "Soma mihtasari ya masomo peke yake (kwa Kiingereza)",
+  "readAllOf": "Soma {0} kwa ukamilifu",
+  "studyAlone": "Jifunze {0} peke yake →",
+  "jumpNote": "Nenda kwenye maelezo ya mstari {0}",
+  "commHidden": "Ufafanuzi umefichwa. Weka alama kwenye “Ufafanuzi” hapo juu ili uurudishe.",
+  "undo": "Tendua",
+  "hasChapters": "Kitabu cha {0} kina sura {1}; sura ya {1} inaonyeshwa.",
+  "hasChapter": "Kitabu cha {0} kina sura {1} tu; sura ya {1} inaonyeshwa.",
+  "enOnly": "Ufafanuzi wote uko kwa Kiingereza.",
+  "brand": "Kusoma Neno Lake",
+  "badge": "Mafunzo"
+ },
+ "books": {
+  "Gen": "Mwanzo",
+  "Exo": "Kutoka",
+  "Lev": "Mambo ya Walawi",
+  "Num": "Hesabu",
+  "Deu": "Kumbukumbu la Torati",
+  "Jos": "Yoshua",
+  "Jdg": "Waamuzi",
+  "Rut": "Ruthu",
+  "1Sa": "1 Samweli",
+  "2Sa": "2 Samweli",
+  "1Ki": "1 Wafalme",
+  "2Ki": "2 Wafalme",
+  "1Ch": "1 Mambo ya Nyakati",
+  "2Ch": "2 Mambo ya Nyakati",
+  "Ezr": "Ezra",
+  "Neh": "Nehemia",
+  "Est": "Esta",
+  "Job": "Ayubu",
+  "Psa": "Zaburi",
+  "Pro": "Mithali",
+  "Ecc": "Mhubiri",
+  "Sng": "Wimbo Ulio Bora",
+  "Isa": "Isaya",
+  "Jer": "Yeremia",
+  "Lam": "Maombolezo",
+  "Ezk": "Ezekieli",
+  "Dan": "Danieli",
+  "Hos": "Hosea",
+  "Jol": "Yoeli",
+  "Amo": "Amosi",
+  "Oba": "Obadia",
+  "Jon": "Yona",
+  "Mic": "Mika",
+  "Nam": "Nahumu",
+  "Hab": "Habakuki",
+  "Zep": "Sefania",
+  "Hag": "Hagai",
+  "Zec": "Zekaria",
+  "Mal": "Malaki",
+  "Mat": "Mathayo",
+  "Mrk": "Marko",
+  "Luk": "Luka",
+  "Jhn": "Yohana",
+  "Act": "Matendo ya Mitume",
+  "Rom": "Warumi",
+  "1Co": "1 Wakorintho",
+  "2Co": "2 Wakorintho",
+  "Gal": "Wagalatia",
+  "Eph": "Waefeso",
+  "Php": "Wafilipi",
+  "Col": "Wakolosai",
+  "1Th": "1 Wathesalonike",
+  "2Th": "2 Wathesalonike",
+  "1Ti": "1 Timotheo",
+  "2Ti": "2 Timotheo",
+  "Tit": "Tito",
+  "Phm": "Filemoni",
+  "Heb": "Waebrania",
+  "Jas": "Yakobo",
+  "1Pe": "1 Petro",
+  "2Pe": "2 Petro",
+  "1Jn": "1 Yohana",
+  "2Jn": "2 Yohana",
+  "3Jn": "3 Yohana",
+  "Jud": "Yuda",
+  "Rev": "Ufunuo wa Yohana"
+ },
+ "psalm": "Zaburi",
+ "aliases": {
+  "Gen": [
+   "mwanzo",
+   "mwa"
+  ],
+  "Exo": [
+   "kutoka",
+   "kut"
+  ],
+  "Lev": [
+   "mamboyawalawi",
+   "walawi",
+   "law"
+  ],
+  "Num": [
+   "hesabu"
+  ],
+  "Deu": [
+   "kumbukumbulatorati",
+   "kumbukumbu",
+   "torati",
+   "kum"
+  ],
+  "Jos": [
+   "yoshua",
+   "yos"
+  ],
+  "Jdg": [
+   "waamuzi",
+   "amu"
+  ],
+  "Rut": [
+   "ruthu"
+  ],
+  "Ezr": [],
+  "Neh": [
+   "nehemia"
+  ],
+  "Est": [
+   "esta"
+  ],
+  "Job": [
+   "ayubu",
+   "ayu"
+  ],
+  "Psa": [
+   "zaburi",
+   "zab"
+  ],
+  "Pro": [
+   "mithali",
+   "methali",
+   "mit"
+  ],
+  "Ecc": [
+   "mhubiri",
+   "mhu"
+  ],
+  "Sng": [
+   "wimbouliobora",
+   "wimbo",
+   "wim"
+  ],
+  "Isa": [
+   "isaya"
+  ],
+  "Jer": [
+   "yeremia",
+   "yer"
+  ],
+  "Lam": [
+   "maombolezo",
+   "omb"
+  ],
+  "Ezk": [
+   "ezekieli"
+  ],
+  "Dan": [
+   "danieli"
+  ],
+  "Hos": [],
+  "Jol": [
+   "yoeli",
+   "yoe"
+  ],
+  "Amo": [
+   "amosi"
+  ],
+  "Oba": [
+   "obadia"
+  ],
+  "Jon": [
+   "yona"
+  ],
+  "Mic": [
+   "mika"
+  ],
+  "Nam": [
+   "nahumu"
+  ],
+  "Hab": [
+   "habakuki"
+  ],
+  "Zep": [
+   "sefania",
+   "sef"
+  ],
+  "Hag": [
+   "hagai"
+  ],
+  "Zec": [
+   "zekaria",
+   "zek"
+  ],
+  "Mal": [
+   "malaki"
+  ],
+  "Mat": [
+   "mathayo"
+  ],
+  "Mrk": [
+   "marko"
+  ],
+  "Luk": [
+   "luka"
+  ],
+  "Jhn": [
+   "yohana",
+   "yoh",
+   "yn"
+  ],
+  "Act": [
+   "matendoyamitume",
+   "matendo",
+   "mdo"
+  ],
+  "Rom": [
+   "warumi",
+   "rum"
+  ],
+  "Gal": [
+   "wagalatia"
+  ],
+  "Eph": [
+   "waefeso",
+   "efe"
+  ],
+  "Php": [
+   "wafilipi",
+   "flp"
+  ],
+  "Col": [
+   "wakolosai",
+   "kol"
+  ],
+  "Tit": [
+   "tito"
+  ],
+  "Phm": [
+   "filemoni",
+   "flm"
+  ],
+  "Heb": [
+   "waebrania",
+   "ebr"
+  ],
+  "Jas": [
+   "yakobo",
+   "yak"
+  ],
+  "Jud": [
+   "yuda"
+  ],
+  "Rev": [
+   "ufunuowayohana",
+   "ufunuo",
+   "ufu"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "samweli"
+  ],
+  "kings": [
+   "wafalme",
+   "fal"
+  ],
+  "chronicles": [
+   "mamboyanyakati",
+   "nyakati",
+   "nya"
+  ],
+  "corinthians": [
+   "wakorintho",
+   "kor"
+  ],
+  "thessalonians": [
+   "wathesalonike",
+   "wathes"
+  ],
+  "timothy": [
+   "timotheo"
+  ],
+  "peter": [
+   "petro",
+   "pet"
+  ],
+  "john": [
+   "yohana",
+   "yoh",
+   "yn"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "611f8eb23aec8f13-01",
+   "short": "ONEN",
+   "name": "Neno: Biblia Takatifu (Biblica, 2015)",
+   "why": "The only Swahili Bible in the licensed candidates. Biblica's (NIV publisher) Kiswahili Contemporary Version: evangelical, Protestant, modern standard Swahili, open licence. Meaning-based (dynamic) rather than word-for-word, so it is not the Union Version most East African Protestant churches read from the pulpit."
+  }
+ ],
+ "defaultTr": [
+  "ONEN"
+ ],
+ "notes": "Book names and abbreviations follow the Swahili Union Version (Biblia Takatifu, SUV) table of contents used by East African Protestant churches (Mwa, Kut, Law, Hes, Kum ... Mdo, Rum, Ufu); Biblia Habari Njema uses the same names except it shortens Revelation to 'Ufunuo' (accepted as an alias). Display names may differ slightly from Neno's own headings. Dropped alias 'hes' (Numbers) because it clashes with German 'hes' (Ezekiel); readers can type 'hesabu'. Ezra and Hosea need no Swahili alias (same as English). NUMBERS: printed Bibles write the digit before the name ('1 Samweli', '2 Wafalme', '3 Yohana'), which the passage box accepts. In speech and some church materials the number comes AFTER the name as an ordinal word: 'Samweli wa Kwanza', 'Wafalme wa Pili', 'Yohana wa Tatu' (kwanza=1, pili=2, tatu=3), sometimes 'Kitabu cha Kwanza cha Samweli'. The passage box does not accept that form; supporting it would need a site-code change (strip 'wa kwanza/pili/tatu' after the name and treat it as 1/2/3). BIBLE: the only Swahili candidate is Biblica's Neno 2015 (ONEN), an evangelical, meaning-based contemporary translation. Most Protestant churches read the Union Version (SUV, 1952) or Biblia Habari Njema (BHN, a common-language version, also used by Catholics in its DC edition); neither is among the licensed candidates. PSALM (DECISION NEEDED): the quoted wording 'Neno lako ni taa ya miguu yangu, Na mwanga wa njia yangu' is the SUV wording. I could NOT confirm the 1952 Union Version is public domain (it is held by the Bible Societies of Kenya and Tanzania and is probably still protected), so the cite does not say 'Union Version'. The same wording appears in the CrossWire SWORD 'Swahili' module, which is labelled public domain but names no source edition (levangile.com labels the same text '1868', which looks wrong, since the first complete Swahili Bible was 1891). The only clearly public-domain Swahili text I found is Krapf's 1850 New Testament portions (eBible swh1850), which has no Psalms, and I could not find the verse text of the pre-1929 Zanzibar (1891) or Mombasa (1914) Bibles online. The cite therefore reads 'Zaburi 119:105 (Biblia Takatifu)'. If Dick wants it to be strictly pre-1929, someone needs to check a scan of the 1891 Zanzibar or 1914 Mombasa Bible and replace the verse. Otherwise he could accept the CrossWire public-domain label. Strings use neutral imperatives and the singular 'you' ('Karibu kunakili...'), the usual style for Swahili church websites. 'Home' is 'Nyumbani' (not 'Mwanzo', which is also Genesis). Brand: 'Kusoma Neno Lake' (Reading His Word). Badge: 'Mafunzo'."
+}

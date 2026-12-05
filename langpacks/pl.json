@@ -1,0 +1,415 @@
+{
+ "code": "pl",
+ "name": "Polski",
+ "strings": {
+  "langLabel": "Język",
+  "home": "Strona główna",
+  "studyTools": "Narzędzia do studium",
+  "lessons": "Lekcje",
+  "about": "O stronie",
+  "passage": "Fragment",
+  "readingPlan": "Plan czytania",
+  "myNotes": "Moje notatki",
+  "offline": "Offline",
+  "search": "Szukaj",
+  "getApp": "Pobierz aplikację",
+  "go": "Przejdź",
+  "readAll": "Czytaj całość",
+  "translations": "Przekłady",
+  "show1to4": "Pokaż od 1 do 4 przekładów",
+  "greekText": "Tekst grecki",
+  "ilChapter": "Przekład interlinearny całego rozdziału",
+  "commentary": "Komentarz",
+  "print": "Drukuj",
+  "interlinear": "Przekład interlinearny",
+  "prevCh": "Poprzedni rozdział",
+  "nextCh": "Następny rozdział",
+  "prevV": "Poprzedni werset",
+  "nextV": "Następny werset",
+  "refPh": "Jana 3:16, 1 Mojż 1, Rzym 8:28–39",
+  "aboutComm": "O komentatorach",
+  "readAlone": "Czytaj ten komentarz osobno",
+  "hideComm": "Ukryj komentarz",
+  "tStudy": "Studium",
+  "tPlan": "Plan",
+  "tNotes": "Notatki",
+  "tMore": "Więcej",
+  "psalm": "„Słowo twe jest pochodnią nogom moim, a światłością ścieżce mojej.”",
+  "psalmCite": "Psalm 119:105 (Biblia Gdańska 1632)",
+  "cc0": "Własny kod i teksty tej strony przekazano do domeny publicznej na zasadach <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Można je swobodnie kopiować, drukować i udostępniać.",
+  "appLinks": "<a href=\"/lessons/\">Lekcje szkoły niedzielnej</a> (w języku angielskim) · <a href=\"/subscribe/\">Konspekty pocztą e-mail</a> · <a href=\"#/app/install\">Pobierz aplikację</a>",
+  "aboutX": "{0} – informacje",
+  "readXOn": "Czytaj osobno: {0} – {1}",
+  "thisComm": "ten komentarz",
+  "readOutline": "Czytaj osobno konspekt lekcji (w języku angielskim)",
+  "readOutlines": "Czytaj osobno konspekty lekcji (w języku angielskim)",
+  "readAllOf": "Czytaj całość: {0}",
+  "studyAlone": "Studiuj osobno: {0} →",
+  "jumpNote": "Przejdź do komentarza do wersetu {0}",
+  "commHidden": "Komentarz ukryty. Aby go przywrócić, proszę zaznaczyć „Komentarz” u góry.",
+  "undo": "Cofnij",
+  "hasChapters": "{0}: liczba rozdziałów – {1}; wyświetlany jest rozdział {1}.",
+  "hasChapter": "{0} ma {1} rozdział; wyświetlany jest rozdział {1}.",
+  "enOnly": "Komentarze są w języku angielskim.",
+  "brand": "Czytając Jego Słowo",
+  "badge": "Studium"
+ },
+ "books": {
+  "Gen": "1 Mojżeszowa",
+  "Exo": "2 Mojżeszowa",
+  "Lev": "3 Mojżeszowa",
+  "Num": "4 Mojżeszowa",
+  "Deu": "5 Mojżeszowa",
+  "Jos": "Jozuego",
+  "Jdg": "Sędziów",
+  "Rut": "Rut",
+  "1Sa": "1 Samuela",
+  "2Sa": "2 Samuela",
+  "1Ki": "1 Królewska",
+  "2Ki": "2 Królewska",
+  "1Ch": "1 Kronik",
+  "2Ch": "2 Kronik",
+  "Ezr": "Ezdrasza",
+  "Neh": "Nehemiasza",
+  "Est": "Estery",
+  "Job": "Hioba",
+  "Psa": "Psalmy",
+  "Pro": "Przysłów",
+  "Ecc": "Kaznodziei",
+  "Sng": "Pieśń nad pieśniami",
+  "Isa": "Izajasza",
+  "Jer": "Jeremiasza",
+  "Lam": "Lamentacje",
+  "Ezk": "Ezechiela",
+  "Dan": "Daniela",
+  "Hos": "Ozeasza",
+  "Jol": "Joela",
+  "Amo": "Amosa",
+  "Oba": "Abdiasza",
+  "Jon": "Jonasza",
+  "Mic": "Micheasza",
+  "Nam": "Nahuma",
+  "Hab": "Habakuka",
+  "Zep": "Sofoniasza",
+  "Hag": "Aggeusza",
+  "Zec": "Zachariasza",
+  "Mal": "Malachiasza",
+  "Mat": "Mateusza",
+  "Mrk": "Marka",
+  "Luk": "Łukasza",
+  "Jhn": "Jana",
+  "Act": "Dzieje Apostolskie",
+  "Rom": "Rzymian",
+  "1Co": "1 Koryntian",
+  "2Co": "2 Koryntian",
+  "Gal": "Galacjan",
+  "Eph": "Efezjan",
+  "Php": "Filipian",
+  "Col": "Kolosan",
+  "1Th": "1 Tesaloniczan",
+  "2Th": "2 Tesaloniczan",
+  "1Ti": "1 Tymoteusza",
+  "2Ti": "2 Tymoteusza",
+  "Tit": "Tytusa",
+  "Phm": "Filemona",
+  "Heb": "Hebrajczyków",
+  "Jas": "Jakuba",
+  "1Pe": "1 Piotra",
+  "2Pe": "2 Piotra",
+  "1Jn": "1 Jana",
+  "2Jn": "2 Jana",
+  "3Jn": "3 Jana",
+  "Jud": "Judy",
+  "Rev": "Objawienie"
+ },
+ "psalm": "Psalm",
+ "aliases": {
+  "Gen": [
+   "rodzaju",
+   "ksiegarodzaju",
+   "rdz"
+  ],
+  "Exo": [
+   "wyjscia",
+   "ksiegawyjscia",
+   "wj"
+  ],
+  "Lev": [
+   "kaplanska",
+   "kapłanska",
+   "ksiegakaplanska",
+   "kpl",
+   "kpł"
+  ],
+  "Num": [
+   "liczb",
+   "ksiegaliczb",
+   "lb"
+  ],
+  "Deu": [
+   "powtorzonegoprawa",
+   "powtorzonego",
+   "pwt"
+  ],
+  "Jos": [
+   "jozuego",
+   "jozue",
+   "joz"
+  ],
+  "Jdg": [
+   "sedziow",
+   "sedz",
+   "sdz"
+  ],
+  "Rut": [],
+  "Ezr": [
+   "ezdrasza",
+   "ezdrasz",
+   "ezd"
+  ],
+  "Neh": [
+   "nehemiasza",
+   "nehemiasz"
+  ],
+  "Est": [
+   "estery",
+   "estera"
+  ],
+  "Job": [
+   "hioba",
+   "hiob",
+   "ijoba",
+   "ijob",
+   "hi"
+  ],
+  "Psa": [
+   "psalmy",
+   "psalmow"
+  ],
+  "Pro": [
+   "przyslow",
+   "przypowiesci",
+   "przypowiescisalomona",
+   "przyp",
+   "prz"
+  ],
+  "Ecc": [
+   "kaznodziei",
+   "kaznodzieja",
+   "kazn",
+   "koheleta",
+   "kohelet",
+   "koh"
+  ],
+  "Sng": [
+   "piesnnadpiesniami",
+   "piesnpiesni",
+   "piesn",
+   "pnp"
+  ],
+  "Isa": [
+   "izajasza",
+   "izajasz",
+   "iz"
+  ],
+  "Jer": [
+   "jeremiasza",
+   "jeremiasz"
+  ],
+  "Lam": [
+   "lamentacje",
+   "lamentacjejeremiasza",
+   "treny",
+   "tr"
+  ],
+  "Ezk": [
+   "ezechiela",
+   "ezechiel"
+  ],
+  "Dan": [
+   "daniela"
+  ],
+  "Hos": [
+   "ozeasza",
+   "ozeasz",
+   "oz"
+  ],
+  "Jol": [
+   "joela"
+  ],
+  "Amo": [
+   "amosa"
+  ],
+  "Oba": [
+   "abdiasza",
+   "abdiasz",
+   "ab"
+  ],
+  "Jon": [
+   "jonasza",
+   "jonasz"
+  ],
+  "Mic": [
+   "micheasza",
+   "micheasz",
+   "mich"
+  ],
+  "Nam": [
+   "nahuma"
+  ],
+  "Hab": [
+   "habakuka",
+   "habakuk",
+   "ha"
+  ],
+  "Zep": [
+   "sofoniasza",
+   "sofoniasz"
+  ],
+  "Hag": [
+   "aggeusza",
+   "aggeusz",
+   "ag"
+  ],
+  "Zec": [
+   "zachariasza",
+   "zachariasz",
+   "zach",
+   "za"
+  ],
+  "Mal": [
+   "malachiasza",
+   "malachiasz"
+  ],
+  "Mat": [
+   "mateusza",
+   "mateusz"
+  ],
+  "Mrk": [
+   "marka",
+   "marek"
+  ],
+  "Luk": [
+   "lukasza",
+   "łukasza",
+   "lukasz",
+   "łukasz",
+   "łuk",
+   "łk"
+  ],
+  "Jhn": [
+   "jana",
+   "jan",
+   "j"
+  ],
+  "Act": [
+   "dziejeapostolskie",
+   "dzieje",
+   "dziejeapostolow",
+   "dz"
+  ],
+  "Rom": [
+   "rzymian",
+   "rzym",
+   "rz"
+  ],
+  "Gal": [
+   "galacjan"
+  ],
+  "Eph": [
+   "efezjan"
+  ],
+  "Php": [
+   "filipian"
+  ],
+  "Col": [
+   "kolosan",
+   "kol"
+  ],
+  "Tit": [
+   "tytusa",
+   "tytus",
+   "tyt",
+   "tt"
+  ],
+  "Phm": [
+   "filemona"
+  ],
+  "Heb": [
+   "hebrajczykow",
+   "hebr",
+   "hbr"
+  ],
+  "Jas": [
+   "jakuba",
+   "jakub",
+   "jak",
+   "jk"
+  ],
+  "Jud": [
+   "judy",
+   "juda"
+  ],
+  "Rev": [
+   "objawienie",
+   "objawieniejana",
+   "obj",
+   "apokalipsa"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "samuela"
+  ],
+  "kings": [
+   "krolewska",
+   "krolow",
+   "krol",
+   "krl"
+  ],
+  "chronicles": [
+   "kronik",
+   "kron",
+   "krn"
+  ],
+  "corinthians": [
+   "koryntian",
+   "kor"
+  ],
+  "thessalonians": [
+   "tesaloniczan"
+  ],
+  "timothy": [
+   "tymoteusza",
+   "tym"
+  ],
+  "peter": [
+   "piotra",
+   "piotr"
+  ],
+  "john": [
+   "jana",
+   "jan",
+   "j"
+  ],
+  "mose": [
+   "mojzeszowa",
+   "ksiegamojzeszowa",
+   "mojzesza",
+   "mojz",
+   "moj"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "1c9761e0230da6e0-01",
+   "short": "UBG",
+   "name": "Uwspółcześniona Biblia Gdańska (Polish)",
+   "why": "The modern-language update (2017) of the Biblia Gdańska (1632), the historic Bible of Polish Protestants. Formal and literal, follows the Textus Receptus in the NT, like the KJV; widely used in Polish evangelical and Baptist churches. Licensed CC BY-ND 4.0 (Fundacja Wrota Nadziei)."
+  }
+ ],
+ "defaultTr": [
+  "UBG"
+ ],
+ "notes": "Bible: Uwspółcześniona Biblia Gdańska (UBG, 2017; polUBG on API.Bible) is the default: Protestant, formal and literal, the modern-language update of the 1632 Biblia Gdańska that Polish evangelicals and Baptists grew up with, NT from the Textus Receptus. License is CC BY-ND 4.0 (Fundacja Wrota Nadziei), so the text must be shown unaltered with attribution. Left out: OPLNT, Biblica 'Słowo Życia' (2016). It is New Testament only (Old Testament passages would show an empty column) and is a 'Living'-style thought-for-thought paraphrase. If Dick wants a second, easier Polish NT, it can be added as the second Bible; per the defaultTr rule it would then come right after UBG. Book names follow the short Protestant (UBG / Biblia Warszawska) forms, which are genitives as Polish uses them in references: 1–5 Mojżeszowa, Jozuego, Sędziów, Królewska, Kronik, Hioba, Przysłów, Kaznodziei, Pieśń nad pieśniami, Lamentacje, Mateusza, Łukasza, Jana, Dzieje Apostolskie, Rzymian, Koryntian, Hebrajczyków, Jakuba, Judy, Objawienie. Psalms is shown as 'Psalmy' (the singular 'Psalm' is used for single psalms). Aliases cover the Protestant abbreviations (1 Mojż, Joz, Sędz, 1 Sam, 1 Król, 1 Kron, Ezd, Przyp, Kazn, PnP, Iz, Jer, Oz, Abd, Mich, Sof, Ag, Zach, Rzym, 1 Kor, Flp, Kol, 1 Tes, 1 Tym, Tyt, Hebr, Jak, 1 Piotr, 1 Jan, Obj) and the Catholic Biblia Tysiąclecia ones and names that many Polish readers also type (Rodzaju/Rdz, Wyjścia/Wj, Kapłańska/Kpł, Liczb/Lb, Powtórzonego Prawa/Pwt, Sdz, Hi, Prz, Koh, Treny, Łk, J, Dz, Rz, Hbr, Jk, Apokalipsa, 1 Krl, 1 Krn, 1 P, 1 J). Aliases already in the English/Spanish lists (rt, mt, mk, ef, flp, flm, ap, etc.) were left out because they already work. alias_check reports 0 clashes for fr de zh pt it nl pl, and the numbered stems do not clash with any other pack either. PARSER NOTE: the letter 'ł' is not removed by Unicode NFD folding, so key('Łk') is 'łk', not 'lk'. I added both forms where it matters (łukasza/lukasza, łuk, łk, kpł/kpl, kapłanska/kaplanska); a cleaner fix is to fold ł->l in ref.js key() (and alias_check fold()). Numbers: Polish puts the number before the name, either as '1 Samuela', '1. Mojż' or Roman numerals ('I Mojżeszowa', 'II Król'), all of which the parser accepts. Genesis–Deuteronomy use the 'mose' group (1–5 Mojżeszowa / Mojż / Mojżesza), like German. Spelled-out ordinals ('Pierwsza Księga Samuela', 'Pierwszy List do Koryntian', 'I Księga Mojżeszowa' with the word Księga) are not handled; only 'Księga Mojżeszowa' is accepted as a stem. Polish references usually use a colon (J 3:16) and sometimes a comma (J 3,16), both of which the parser accepts. psalmCite: Biblia Gdańska 1632 (public domain), as on YouVersion's PBG text ('Słowo twe jest pochodnią nogą moim, a światłością ścieszce mojej'), with the old spelling updated (nogą -> nogom, ścieszce -> ścieżce). The UBG is CC BY-ND, so it is not quoted in the footer. Strings: menu and button labels use the usual Polish imperative/infinitive UI style (Szukaj, Drukuj, Czytaj całość); sentences addressed to the reader use the polite 'proszę …' or impersonal forms (Można je swobodnie kopiować). Strings with {0}/{1} use a 'label: {0}' layout so Polish case endings are never wrong. 'brand' = 'Czytając Jego Słowo' ('Reading His Word'); 'badge' = 'Studium'."
+}

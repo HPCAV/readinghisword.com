@@ -1,0 +1,392 @@
+{
+ "code": "it",
+ "name": "Italiano",
+ "strings": {
+  "langLabel": "Lingua",
+  "home": "Home",
+  "studyTools": "Strumenti di studio",
+  "lessons": "Lezioni",
+  "about": "Chi siamo",
+  "passage": "Passo",
+  "readingPlan": "Piano di lettura",
+  "myNotes": "Le mie note",
+  "offline": "Offline",
+  "search": "Cerca",
+  "getApp": "Scarica l'app",
+  "go": "Vai",
+  "readAll": "Leggi tutto",
+  "translations": "Traduzioni",
+  "show1to4": "Mostri da 1 a 4 traduzioni",
+  "greekText": "Testo greco",
+  "ilChapter": "Interlineare nel capitolo",
+  "commentary": "Commentario",
+  "print": "Stampa",
+  "interlinear": "Interlineare",
+  "prevCh": "Capitolo precedente",
+  "nextCh": "Capitolo successivo",
+  "prevV": "Versetto precedente",
+  "nextV": "Versetto successivo",
+  "refPh": "Giovanni 3:16, Gen 1, Rom 8:28–39",
+  "aboutComm": "Informazioni sui commentatori",
+  "readAlone": "Leggi questo commentario a sé stante",
+  "hideComm": "Nascondi il commentario",
+  "tStudy": "Studio",
+  "tPlan": "Piano",
+  "tNotes": "Note",
+  "tMore": "Altro",
+  "psalm": "«La tua parola è una lampana al mio piè, Ed un lume al mio sentiero.»",
+  "psalmCite": "Salmo 119:105 (Diodati 1885)",
+  "cc0": "Il codice e i testi propri di questo sito sono dedicati al pubblico dominio con <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Li copi, li stampi e li condivida liberamente.",
+  "appLinks": "<a href=\"/lessons/\">Lezioni della scuola domenicale</a> (in inglese) · <a href=\"/subscribe/\">Riceva gli schemi via e-mail</a> · <a href=\"#/app/install\">Scarica l'app</a>",
+  "aboutX": "Informazioni su {0}",
+  "readXOn": "Leggi {0} su {1} a sé stante",
+  "thisComm": "questo commentario",
+  "readOutline": "Leggi lo schema della lezione a sé stante (in inglese)",
+  "readOutlines": "Leggi gli schemi delle lezioni a sé stanti (in inglese)",
+  "readAllOf": "Leggi tutto {0}",
+  "studyAlone": "Studia {0} da solo →",
+  "jumpNote": "Vai alla nota sul versetto {0}",
+  "commHidden": "Commentario nascosto. Spunti «Commentario» in alto per mostrarlo di nuovo.",
+  "undo": "Annulla",
+  "hasChapters": "{0} ha {1} capitoli; viene mostrato il capitolo {1}.",
+  "hasChapter": "{0} ha {1} capitolo; viene mostrato il capitolo {1}.",
+  "enOnly": "I commentari sono in inglese.",
+  "brand": "Leggere la Sua Parola",
+  "badge": "Studio"
+ },
+ "books": {
+  "Gen": "Genesi",
+  "Exo": "Esodo",
+  "Lev": "Levitico",
+  "Num": "Numeri",
+  "Deu": "Deuteronomio",
+  "Jos": "Giosuè",
+  "Jdg": "Giudici",
+  "Rut": "Rut",
+  "1Sa": "1 Samuele",
+  "2Sa": "2 Samuele",
+  "1Ki": "1 Re",
+  "2Ki": "2 Re",
+  "1Ch": "1 Cronache",
+  "2Ch": "2 Cronache",
+  "Ezr": "Esdra",
+  "Neh": "Neemia",
+  "Est": "Ester",
+  "Job": "Giobbe",
+  "Psa": "Salmi",
+  "Pro": "Proverbi",
+  "Ecc": "Ecclesiaste",
+  "Sng": "Cantico dei Cantici",
+  "Isa": "Isaia",
+  "Jer": "Geremia",
+  "Lam": "Lamentazioni",
+  "Ezk": "Ezechiele",
+  "Dan": "Daniele",
+  "Hos": "Osea",
+  "Jol": "Gioele",
+  "Amo": "Amos",
+  "Oba": "Abdia",
+  "Jon": "Giona",
+  "Mic": "Michea",
+  "Nam": "Naum",
+  "Hab": "Abacuc",
+  "Zep": "Sofonia",
+  "Hag": "Aggeo",
+  "Zec": "Zaccaria",
+  "Mal": "Malachia",
+  "Mat": "Matteo",
+  "Mrk": "Marco",
+  "Luk": "Luca",
+  "Jhn": "Giovanni",
+  "Act": "Atti",
+  "Rom": "Romani",
+  "1Co": "1 Corinzi",
+  "2Co": "2 Corinzi",
+  "Gal": "Galati",
+  "Eph": "Efesini",
+  "Php": "Filippesi",
+  "Col": "Colossesi",
+  "1Th": "1 Tessalonicesi",
+  "2Th": "2 Tessalonicesi",
+  "1Ti": "1 Timoteo",
+  "2Ti": "2 Timoteo",
+  "Tit": "Tito",
+  "Phm": "Filemone",
+  "Heb": "Ebrei",
+  "Jas": "Giacomo",
+  "1Pe": "1 Pietro",
+  "2Pe": "2 Pietro",
+  "1Jn": "1 Giovanni",
+  "2Jn": "2 Giovanni",
+  "3Jn": "3 Giovanni",
+  "Jud": "Giuda",
+  "Rev": "Apocalisse"
+ },
+ "psalm": "Salmo",
+ "aliases": {
+  "Gen": [
+   "genesi"
+  ],
+  "Exo": [
+   "esodo",
+   "esod",
+   "eso"
+  ],
+  "Lev": [
+   "levitico",
+   "levit"
+  ],
+  "Num": [
+   "numeri"
+  ],
+  "Deu": [
+   "deuteronomio"
+  ],
+  "Jos": [
+   "giosue",
+   "gs",
+   "gios"
+  ],
+  "Jdg": [
+   "giudici",
+   "gc",
+   "gdc",
+   "giud"
+  ],
+  "Rut": [
+   "rut"
+  ],
+  "Ezr": [
+   "esdra",
+   "esd"
+  ],
+  "Neh": [
+   "neemia",
+   "nehemia",
+   "nee"
+  ],
+  "Est": [
+   "ester"
+  ],
+  "Job": [
+   "giobbe",
+   "gb"
+  ],
+  "Psa": [
+   "salmi",
+   "salmo",
+   "sl",
+   "sal"
+  ],
+  "Pro": [
+   "proverbi"
+  ],
+  "Ecc": [
+   "ecclesiaste",
+   "qo",
+   "qoelet"
+  ],
+  "Sng": [
+   "canticodeicantici",
+   "canticodecantici",
+   "cantico",
+   "cantici",
+   "ca",
+   "ct"
+  ],
+  "Isa": [
+   "isaia"
+  ],
+  "Jer": [
+   "geremia",
+   "gr",
+   "ger"
+  ],
+  "Lam": [
+   "lamentazioni"
+  ],
+  "Ezk": [
+   "ezechiele",
+   "ez"
+  ],
+  "Dan": [
+   "daniele"
+  ],
+  "Hos": [
+   "osea",
+   "os"
+  ],
+  "Jol": [
+   "gioele",
+   "gle"
+  ],
+  "Amo": [
+   "amos"
+  ],
+  "Oba": [
+   "abdia",
+   "ad",
+   "abd"
+  ],
+  "Jon": [
+   "giona",
+   "gna"
+  ],
+  "Mic": [
+   "michea"
+  ],
+  "Nam": [
+   "naum",
+   "nahum"
+  ],
+  "Hab": [
+   "abacuc",
+   "habacuc",
+   "abac"
+  ],
+  "Zep": [
+   "sofonia",
+   "sof"
+  ],
+  "Hag": [
+   "aggeo",
+   "ag"
+  ],
+  "Zec": [
+   "zaccaria",
+   "za",
+   "zac"
+  ],
+  "Mal": [
+   "malachia"
+  ],
+  "Mat": [
+   "matteo"
+  ],
+  "Mrk": [
+   "marco",
+   "mc"
+  ],
+  "Luk": [
+   "luca",
+   "lu",
+   "lc"
+  ],
+  "Jhn": [
+   "giovanni",
+   "gv",
+   "giov"
+  ],
+  "Act": [
+   "atti",
+   "at",
+   "attidegliapostoli",
+   "fatti",
+   "fattidegliapostoli"
+  ],
+  "Rom": [
+   "romani"
+  ],
+  "Gal": [
+   "galati"
+  ],
+  "Eph": [
+   "efesini",
+   "ef"
+  ],
+  "Php": [
+   "filippesi",
+   "fl",
+   "fil",
+   "flp"
+  ],
+  "Col": [
+   "colossesi",
+   "cl"
+  ],
+  "Tit": [
+   "tito",
+   "tt"
+  ],
+  "Phm": [
+   "filemone",
+   "fm",
+   "flm"
+  ],
+  "Heb": [
+   "ebrei",
+   "eb"
+  ],
+  "Jas": [
+   "giacomo",
+   "gm",
+   "giac"
+  ],
+  "Jud": [
+   "giuda",
+   "gd"
+  ],
+  "Rev": [
+   "apocalisse",
+   "apocalissi"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "samuele",
+   "sam",
+   "s",
+   "sa"
+  ],
+  "kings": [
+   "re",
+   "r"
+  ],
+  "chronicles": [
+   "cronache",
+   "cr",
+   "cron"
+  ],
+  "corinthians": [
+   "corinzi",
+   "co",
+   "cor"
+  ],
+  "thessalonians": [
+   "tessalonicesi",
+   "te",
+   "tes",
+   "ts"
+  ],
+  "timothy": [
+   "timoteo",
+   "ti",
+   "tim",
+   "tm"
+  ],
+  "peter": [
+   "pietro",
+   "p",
+   "pt",
+   "pie"
+  ],
+  "john": [
+   "giovanni",
+   "gv",
+   "giov"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "41f25b97f468e10b-01",
+   "short": "DB1885",
+   "name": "Diodati Bibbia 1885 (Italian)",
+   "why": "The only Italian Bible licensed for the site, and the classic Italian Protestant Bible (Giovanni Diodati, revised 1885): formal, literal, public domain. Archaic language (comparable to the KJV), but it is the historic Bible of Italian Protestants."
+  }
+ ],
+ "defaultTr": [
+  "RIV",
+  "DB1885"
+ ],
+ "notes": "Book names follow the Nuova Riveduta 2006 (the standard modern Italian Protestant table of contents); aliases use the Nuova Riveduta abbreviations (Ge, Gs, Gc = Giudici, Sl, Gv, Gm = Giacomo, etc.) plus the common Catholic CEI ones that don't conflict (Gdc, Qo, Ct, Mc, Lc). Not used, because they clash: 'es' (Esodo in Italian, Esther in English), 'so' (Sofonia vs English Song), 'ab' (Abacuc vs French Abdias), 'gl' (Gioele vs Portuguese Galatians), 'gio' (CEI's Giona, easily confused with Giovanni). The Diodati 1885 itself uses some older names that readers may see in the text: 'Nehemia', 'Nahum', 'Habacuc', 'Fatti degli Apostoli' and 'Cantico de' cantici'; these are accepted as aliases. Number writing: Italian Bibles put the number before the name. Nuova Riveduta writes '1 Samuele', '2 Re'; Diodati and older books use Roman numerals ('I Samuele', 'II Re', 'III Giovanni') and some write ordinals ('1° Samuele'), or 'Primo/Secondo libro di Samuele' / 'Prima lettera ai Corinzi' in full. The passage box handles '1 Samuele' and '1°' already; it would need to accept a leading Roman numeral I/II/III to handle Diodati-style references. Note that '1 Re' / '2 Re' (Kings) is just two letters; the stem 're' is also the English alias for Revelation, but only without a number, so 1re/2re are unambiguous. Bible: DB1885 (Diodati 1885) is the only Italian candidate; it is Protestant, formal and public domain, but archaic (roughly like the KJV). No modern Italian Bible is available on the site's API.Bible list. The psalm quotation is Diodati 1885 verbatim, including its archaic 'lampana' and 'piè'. Strings use the formal 'Lei' register where the reader is addressed (e.g. 'Riceva', 'Spunti', 'Li copi'); buttons and menu labels use the usual Italian UI imperative/infinitive style ('Leggi', 'Cerca', 'Stampa')."
+}

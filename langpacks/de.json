@@ -1,0 +1,363 @@
+{
+ "code": "de",
+ "name": "Deutsch",
+ "strings": {
+  "langLabel": "Sprache",
+  "home": "Startseite",
+  "studyTools": "Studienhilfen",
+  "lessons": "Lektionen",
+  "about": "Über diese Seite",
+  "passage": "Bibelstelle",
+  "readingPlan": "Leseplan",
+  "myNotes": "Meine Notizen",
+  "offline": "Offline",
+  "search": "Suchen",
+  "getApp": "App installieren",
+  "go": "Los",
+  "readAll": "Alles lesen",
+  "translations": "Übersetzungen",
+  "show1to4": "1 bis 4 Übersetzungen anzeigen",
+  "greekText": "Griechischer Text",
+  "ilChapter": "Interlinear im ganzen Kapitel",
+  "commentary": "Kommentar",
+  "print": "Drucken",
+  "interlinear": "Interlinear",
+  "prevCh": "Vorheriges Kapitel",
+  "nextCh": "Nächstes Kapitel",
+  "prevV": "Vorheriger Vers",
+  "nextV": "Nächster Vers",
+  "refPh": "Joh 3:16, 1. Mose 1, Röm 8:28–39",
+  "aboutComm": "Über die Kommentatoren",
+  "readAlone": "Diesen Kommentar einzeln lesen",
+  "hideComm": "Kommentar ausblenden",
+  "tStudy": "Studium",
+  "tPlan": "Plan",
+  "tNotes": "Notizen",
+  "tMore": "Mehr",
+  "psalm": "„Dein Wort ist meines Fußes Leuchte und ein Licht auf meinem Wege.“",
+  "psalmCite": "Psalm 119,105 (Luther 1912)",
+  "cc0": "Der eigene Code und die eigenen Texte dieser Website sind nach <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a> gemeinfrei. Kopieren, drucken und teilen Sie sie frei.",
+  "appLinks": "<a href=\"/lessons/\">Sonntagsschul-Lektionen</a> (auf Englisch) · <a href=\"/subscribe/\">Gliederungen per E-Mail erhalten</a> · <a href=\"#/app/install\">App installieren</a>",
+  "aboutX": "Über {0}",
+  "readXOn": "{0} zu {1} einzeln lesen",
+  "thisComm": "diesen Kommentar",
+  "readOutline": "Die Gliederung der Lektion einzeln lesen (auf Englisch)",
+  "readOutlines": "Die Gliederungen der Lektionen einzeln lesen (auf Englisch)",
+  "readAllOf": "{0} ganz lesen",
+  "studyAlone": "{0} für sich allein studieren →",
+  "jumpNote": "Zur Anmerkung zu Vers {0}",
+  "commHidden": "Kommentar ausgeblendet. Setzen Sie oben das Häkchen bei „Kommentar“, um ihn wieder anzuzeigen.",
+  "undo": "Rückgängig",
+  "hasChapters": "{0} hat {1} Kapitel; Kapitel {1} wird angezeigt.",
+  "hasChapter": "{0} hat {1} Kapitel; Kapitel {1} wird angezeigt.",
+  "enOnly": "Die Kommentare sind auf Englisch.",
+  "brand": "Sein Wort lesen",
+  "badge": "Studium"
+ },
+ "books": {
+  "Gen": "1. Mose",
+  "Exo": "2. Mose",
+  "Lev": "3. Mose",
+  "Num": "4. Mose",
+  "Deu": "5. Mose",
+  "Jos": "Josua",
+  "Jdg": "Richter",
+  "Rut": "Rut",
+  "1Sa": "1. Samuel",
+  "2Sa": "2. Samuel",
+  "1Ki": "1. Könige",
+  "2Ki": "2. Könige",
+  "1Ch": "1. Chronik",
+  "2Ch": "2. Chronik",
+  "Ezr": "Esra",
+  "Neh": "Nehemia",
+  "Est": "Ester",
+  "Job": "Hiob",
+  "Psa": "Psalmen",
+  "Pro": "Sprüche",
+  "Ecc": "Prediger",
+  "Sng": "Hoheslied",
+  "Isa": "Jesaja",
+  "Jer": "Jeremia",
+  "Lam": "Klagelieder",
+  "Ezk": "Hesekiel",
+  "Dan": "Daniel",
+  "Hos": "Hosea",
+  "Jol": "Joel",
+  "Amo": "Amos",
+  "Oba": "Obadja",
+  "Jon": "Jona",
+  "Mic": "Micha",
+  "Nam": "Nahum",
+  "Hab": "Habakuk",
+  "Zep": "Zefanja",
+  "Hag": "Haggai",
+  "Zec": "Sacharja",
+  "Mal": "Maleachi",
+  "Mat": "Matthäus",
+  "Mrk": "Markus",
+  "Luk": "Lukas",
+  "Jhn": "Johannes",
+  "Act": "Apostelgeschichte",
+  "Rom": "Römer",
+  "1Co": "1. Korinther",
+  "2Co": "2. Korinther",
+  "Gal": "Galater",
+  "Eph": "Epheser",
+  "Php": "Philipper",
+  "Col": "Kolosser",
+  "1Th": "1. Thessalonicher",
+  "2Th": "2. Thessalonicher",
+  "1Ti": "1. Timotheus",
+  "2Ti": "2. Timotheus",
+  "Tit": "Titus",
+  "Phm": "Philemon",
+  "Heb": "Hebräer",
+  "Jas": "Jakobus",
+  "1Pe": "1. Petrus",
+  "2Pe": "2. Petrus",
+  "1Jn": "1. Johannes",
+  "2Jn": "2. Johannes",
+  "3Jn": "3. Johannes",
+  "Jud": "Judas",
+  "Rev": "Offenbarung"
+ },
+ "psalm": "Psalm",
+ "aliases": {
+  "Gen": [
+   "erstesbuchmose"
+  ],
+  "Exo": [
+   "zweitesbuchmose"
+  ],
+  "Lev": [
+   "levitikus",
+   "drittesbuchmose"
+  ],
+  "Num": [
+   "numeri",
+   "viertesbuchmose"
+  ],
+  "Deu": [
+   "deuteronomium",
+   "dtn",
+   "fuenftesbuchmose",
+   "funftesbuchmose"
+  ],
+  "Jos": [
+   "josua"
+  ],
+  "Jdg": [
+   "richter",
+   "ri"
+  ],
+  "Rut": [],
+  "Ezr": [
+   "esra",
+   "esr"
+  ],
+  "Neh": [
+   "nehemia"
+  ],
+  "Est": [],
+  "Job": [
+   "hiob",
+   "hi",
+   "ijob"
+  ],
+  "Psa": [
+   "psalmen"
+  ],
+  "Pro": [
+   "spruche",
+   "sprueche",
+   "spr",
+   "sprichworter",
+   "spruchesalomos",
+   "spruechesalomos"
+  ],
+  "Ecc": [
+   "prediger",
+   "pred",
+   "predigersalomo",
+   "kohelet",
+   "koh"
+  ],
+  "Sng": [
+   "hoheslied",
+   "hohelied",
+   "hld",
+   "hoheliedsalomos",
+   "hohesliedsalomos"
+  ],
+  "Isa": [
+   "jesaja",
+   "jes"
+  ],
+  "Jer": [
+   "jeremia"
+  ],
+  "Lam": [
+   "klagelieder",
+   "klgl",
+   "klageliederjeremias"
+  ],
+  "Ezk": [
+   "hesekiel",
+   "hes",
+   "ezechiel"
+  ],
+  "Dan": [],
+  "Hos": [],
+  "Jol": [],
+  "Amo": [],
+  "Oba": [
+   "obadja",
+   "obd"
+  ],
+  "Jon": [
+   "jona"
+  ],
+  "Mic": [
+   "micha"
+  ],
+  "Nam": [],
+  "Hab": [
+   "habakuk"
+  ],
+  "Zep": [
+   "zefanja",
+   "zephanja",
+   "zef"
+  ],
+  "Hag": [],
+  "Zec": [
+   "sacharja",
+   "sach"
+  ],
+  "Mal": [
+   "maleachi"
+  ],
+  "Mat": [
+   "matthaus",
+   "matthaeus",
+   "matth",
+   "mtth"
+  ],
+  "Mrk": [
+   "markus"
+  ],
+  "Luk": [
+   "lukas"
+  ],
+  "Jhn": [
+   "johannes"
+  ],
+  "Act": [
+   "apostelgeschichte",
+   "apg"
+  ],
+  "Rom": [
+   "romer",
+   "roemer"
+  ],
+  "Gal": [
+   "galater"
+  ],
+  "Eph": [
+   "epheser"
+  ],
+  "Php": [
+   "philipper"
+  ],
+  "Col": [
+   "kolosser",
+   "kol"
+  ],
+  "Tit": [],
+  "Phm": [],
+  "Heb": [
+   "hebraer",
+   "hebraeer",
+   "hebr"
+  ],
+  "Jas": [
+   "jakobus",
+   "jak"
+  ],
+  "Jud": [],
+  "Rev": [
+   "offenbarung",
+   "offb",
+   "offenbarungdesjohannes",
+   "offenbarungjohannis"
+  ]
+ },
+ "numbered": {
+  "samuel": [
+   "samuel",
+   "sam",
+   "sa"
+  ],
+  "kings": [
+   "konige",
+   "koenige",
+   "kon",
+   "koen",
+   "kg"
+  ],
+  "chronicles": [
+   "chronik",
+   "chronika",
+   "chr"
+  ],
+  "corinthians": [
+   "korinther",
+   "kor"
+  ],
+  "thessalonians": [
+   "thessalonicher",
+   "thess",
+   "thes",
+   "th"
+  ],
+  "timothy": [
+   "timotheus",
+   "tim"
+  ],
+  "peter": [
+   "petrus",
+   "petr",
+   "pt"
+  ],
+  "john": [
+   "johannes",
+   "joh"
+  ],
+  "mose": [
+   "mose",
+   "mos",
+   "mo"
+  ]
+ },
+ "bibles": [
+  {
+   "apiId": "926aa5efbc5e04e2-01",
+   "short": "LUT1912",
+   "name": "Lutherbibel 1912 (German)",
+   "why": "The classic Protestant German Bible (Luther's translation, 1912 revision); public domain, formal, and the text most German Protestants know; includes Strong's numbers, which fit the interlinear tools."
+  },
+  {
+   "apiId": "95410db44ef800c1-01",
+   "short": "ELB1905",
+   "name": "Elberfelder Bibel, unrevidiert (German)",
+   "why": "The original Elberfelder (Darby/Brethren tradition): Protestant, very literal and formal, good second German text for close study."
+  }
+ ],
+ "defaultTr": [
+  "LUT1912",
+  "ELB1905",
+  "TKW"
+ ],
+ "notes": "Bibles: Luther 1912 is the standard Protestant default; the unrevised Elberfelder (Brethren, very literal) is a good companion. I left out the third candidate, Kautzsch/Weizsäcker 'Textbibel' (1906): it is a historical-critical scholars' translation, not a church Bible, and may include apocrypha. Book names follow the modern Protestant (Luther 2017/Loccum) table of contents: Rut, Ester, Zefanja, Hoheslied, Prediger. Luther 1912 itself prints older forms (Ruth, Esther, Zephanja, 'Das Hohelied Salomos', 'Der Prediger Salomo'); aliases accept both. PARSER GAPS in ref.js that this pack cannot fix by data alone: (1) German names Genesis–Deuteronomy as numbered '1. Mose' to '5. Mose'. I added a 'mose' group to 'numbered' (stems mose/mos/mo -> Gen, Exo, Lev, Num, Deu by number 1–5), but NUMBERED and the splitInput regex only allow numbers 1–3, so '4. Mose' and '5. Mose' (and '4 Mo') will not parse until the regex accepts 4 and 5 for that group. '1.–3. Mose' work once the books are renamed, because full names are indexed. (2) German readers write chapter and verse with a comma (Joh 3,16; Röm 8,28–39). The parser only accepts ':' or '.', and treats commas loosely, so the placeholder uses colons; consider accepting 'c,v'. psalmCite uses the German comma form because it is display text only. Aliases: umlauts fold to a plain vowel (Römer -> romer); the ae/oe/ue spellings (roemer, koenige) are added too. English/Spanish aliases already covering German forms (e.g. rut, joel, amos, ps, joh, judas, phil) were not repeated; no new alias collides with another book."
+}
