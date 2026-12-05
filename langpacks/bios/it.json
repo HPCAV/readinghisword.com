@@ -338,6 +338,58 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "dates": "1650–1703",
+   "lede": "Pastore inglese le cui note semplici e pratiche sul Nuovo Testamento furono un libro di casa per due secoli.",
+   "body": [
+    "William Burkitt nacque a Hitcham, nel Suffolk, figlio di un ministro, e studiò al Pembroke Hall di Cambridge. Fu ordinato nella Chiesa d’Inghilterra e servì per più di vent’anni come pastore di campagna a Milden, nel Suffolk. Nel 1692 divenne vicario di Dedham, nell’Essex, dove rimase fino alla morte nel 1703.",
+    "Era noto come predicatore fedele e pastore generoso, che dava ai poveri gran parte del suo reddito. Scrisse brevi libri di consiglio per i credenti comuni, come <cite>The Poor Man’s Help and Young Man’s Guide</cite> (Aiuto del povero e guida del giovane).",
+    "Le sue <cite>Expository Notes, with Practical Observations, on the New Testament</cite> (Note esplicative con osservazioni pratiche sul Nuovo Testamento) nacquero dalla sua predicazione. Le note sui Vangeli uscirono nel 1700, e il resto del Nuovo Testamento fu completato dopo la sua morte. Ogni brano è spiegato brevemente e poi applicato alla vita del lettore. L’opera ebbe decine di edizioni in Gran Bretagna e in America e fu uno dei commentari più letti del Settecento."
+   ],
+   "facts": [
+    [
+     "Tradizione",
+     "Chiesa d’Inghilterra (evangelicale)"
+    ],
+    [
+     "Opera su questo sito",
+     "<cite>Expository Notes, with Practical Observations, on the New Testament</cite>, in inglese"
+    ],
+    [
+     "Licenza",
+     "Pubblico dominio"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Tommaso d’Aquino)",
+   "dates": "c. 1263–1267",
+   "lede": "Una «catena d’oro» di commenti ai quattro Vangeli, raccolti dai padri della Chiesa antica da Tommaso d’Aquino.",
+   "body": [
+    "Tommaso d’Aquino (circa 1225–1274) fu un frate domenicano italiano che insegnò teologia a Parigi, Napoli e in altre città. Fu uno dei teologi più influenti del Medioevo.",
+    "Su richiesta di papa Urbano IV, Tommaso raccolse commenti ai quattro Vangeli dagli scritti dei padri della Chiesa e li ordinò versetto per versetto in un unico commento continuo. I lettori successivi lo chiamarono <cite>Catena Aurea</cite>, la «catena d’oro». I suoi anelli provengono da più di ottanta autori greci e latini, tra cui Crisostomo, Agostino, Girolamo, Ambrogio, Ilario, Origene, Gregorio Magno e Beda. A questo scopo Tommaso fece tradurre in latino alcuni padri greci.",
+    "Il testo inglese di questo sito è la traduzione curata da John Henry Newman e pubblicata a Oxford nel 1841–1845. Ogni commento porta il nome del padre da cui proviene; un’indicazione come «Pseudo-Chrysostom» significa che il brano fu un tempo attribuito a quell’autore. Il testo del Vangelo citato all’inizio di ogni sezione qui è omesso, perché è già sullo schermo. L’opera è offerta come testimonianza di come la Chiesa antica leggeva i Vangeli, non come guida dottrinale."
+   ],
+   "facts": [
+    [
+     "Tradizione",
+     "Cattolica romana (medievale)"
+    ],
+    [
+     "Opera su questo sito",
+     "<cite>Catena Aurea</cite> sui quattro Vangeli, traduzione inglese di Oxford curata da Newman (1841–1845)"
+    ],
+    [
+     "Licenza",
+     "Pubblico dominio"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -432,6 +484,20 @@
    {
     "alt": "Illustrazione di Rashi che legge a uno scrittoio",
     "caption": "Rashi come lo immaginò Meir Kunstadt su una cartolina di Rosh haShanah, primi del Novecento. Non si conserva alcun ritratto dell’epoca di Rashi.",
+    "label": "Immagine su Wikimedia Commons"
+   }
+  ],
+  "burkitt": [
+   {
+    "alt": "Ritratto inciso di William Burkitt",
+    "caption": "William Burkitt, incisione di Gerard Vandergucht, intorno al 1700 (Biblioteca Nazionale del Galles).",
+    "label": "Immagine su Wikimedia Commons"
+   }
+  ],
+  "catena": [
+   {
+    "alt": "Dipinto di Tommaso d’Aquino",
+    "caption": "San Tommaso d’Aquino, pannello di Carlo Crivelli dal polittico Demidoff (1476; National Gallery, Londra).",
     "label": "Immagine su Wikimedia Commons"
    }
   ]

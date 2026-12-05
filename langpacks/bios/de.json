@@ -338,6 +338,58 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "dates": "1650–1703",
+   "lede": "Englischer Pfarrer, dessen schlichte, praktische Anmerkungen zum Neuen Testament zwei Jahrhunderte lang ein Hausbuch waren.",
+   "body": [
+    "William Burkitt wurde als Sohn eines Geistlichen in Hitcham in Suffolk geboren und studierte am Pembroke Hall in Cambridge. Er wurde in der Kirche von England ordiniert und diente über zwanzig Jahre als Landpfarrer in Milden in Suffolk. 1692 wurde er Vikar von Dedham in Essex, wo er bis zu seinem Tod 1703 blieb.",
+    "Er war als treuer Prediger und großzügiger Seelsorger bekannt, der einen großen Teil seines Einkommens den Armen gab. Für einfache Gläubige schrieb er kurze Ratgeber wie <cite>The Poor Man’s Help and Young Man’s Guide</cite> (Hilfe für den Armen und Wegweiser für den jungen Mann).",
+    "Seine <cite>Expository Notes, with Practical Observations, on the New Testament</cite> (Erklärende Anmerkungen mit praktischen Betrachtungen zum Neuen Testament) erwuchsen aus seiner Predigtarbeit. Die Anmerkungen zu den Evangelien erschienen 1700; der Rest des Neuen Testaments wurde nach seinem Tod vollendet. Jeder Abschnitt wird kurz erklärt und dann auf das Leben des Lesers angewandt. Das Buch erlebte Dutzende Auflagen in Großbritannien und Amerika und gehörte zu den meistgelesenen Kommentaren des 18. Jahrhunderts."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Kirche von England (evangelikal)"
+    ],
+    [
+     "Werk auf dieser Website",
+     "<cite>Expository Notes, with Practical Observations, on the New Testament</cite>, englisch"
+    ],
+    [
+     "Lizenz",
+     "Gemeinfrei"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Thomas von Aquin)",
+   "dates": "c. 1263–1267",
+   "lede": "Eine „goldene Kette“ von Auslegungen zu den vier Evangelien, von Thomas von Aquin aus den Kirchenvätern gesammelt.",
+   "body": [
+    "Thomas von Aquin (um 1225–1274) war ein italienischer Dominikanermönch, der in Paris, Neapel und anderen Städten Theologie lehrte. Er war einer der einflussreichsten Theologen des Mittelalters.",
+    "Auf Bitten Papst Urbans IV. sammelte Thomas Auslegungen zu den vier Evangelien aus den Schriften der Kirchenväter und ordnete sie Vers für Vers zu einem fortlaufenden Kommentar. Spätere Leser nannten ihn <cite>Catena Aurea</cite>, die „goldene Kette“. Ihre Glieder stammen von mehr als achtzig griechischen und lateinischen Schriftstellern, darunter Chrysostomus, Augustinus, Hieronymus, Ambrosius, Hilarius, Origenes, Gregor der Große und Beda. Für dieses Werk ließ Thomas einige griechische Väter ins Lateinische übersetzen.",
+    "Der englische Text auf dieser Seite ist die von John Henry Newman herausgegebene Übersetzung (Oxford 1841–1845). Jede Auslegung trägt den Namen des Vaters, von dem sie stammt; eine Angabe wie „Pseudo-Chrysostom“ bedeutet, dass der Abschnitt früher diesem Schriftsteller zugeschrieben wurde. Der zitierte Evangelientext am Anfang jedes Abschnitts ist hier weggelassen, da er schon auf dem Bildschirm steht. Das Werk wird als Zeugnis dafür angeboten, wie die alte Kirche die Evangelien las, nicht als Lehrrichtschnur."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Römisch-katholisch (mittelalterlich)"
+    ],
+    [
+     "Werk auf dieser Website",
+     "<cite>Catena Aurea</cite> zu den vier Evangelien, Newmans Oxforder Übersetzung (1841–1845), englisch"
+    ],
+    [
+     "Lizenz",
+     "Gemeinfrei"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -432,6 +484,20 @@
    {
     "alt": "Darstellung Raschis, an einem Pult lesend",
     "caption": "Raschi, wie ihn sich Meir Kunstadt auf einer Rosch-ha-Schana-Postkarte vorstellte, frühes 20. Jahrhundert. Aus Raschis eigener Lebenszeit ist kein Bildnis erhalten.",
+    "label": "Bild bei Wikimedia Commons"
+   }
+  ],
+  "burkitt": [
+   {
+    "alt": "Gestochenes Bildnis von William Burkitt",
+    "caption": "William Burkitt, Kupferstich von Gerard Vandergucht, um 1700 (Nationalbibliothek von Wales).",
+    "label": "Bild bei Wikimedia Commons"
+   }
+  ],
+  "catena": [
+   {
+    "alt": "Gemälde des Thomas von Aquin",
+    "caption": "Der heilige Thomas von Aquin, Tafel von Carlo Crivelli aus dem Demidoff-Altar (1476; National Gallery, London).",
     "label": "Bild bei Wikimedia Commons"
    }
   ]

@@ -1,0 +1,1 @@
+American Standard Version (1901), public domain. Extracted from the Study Tools chapter data (scripts/plain_bibles.py) so a reader can download this version on its own. One JSON per book: {chapter: {verse: text}}.

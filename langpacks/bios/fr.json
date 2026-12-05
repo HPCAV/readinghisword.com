@@ -338,6 +338,58 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "dates": "1650–1703",
+   "lede": "Pasteur anglais dont les notes simples et pratiques sur le Nouveau Testament furent un livre de famille pendant deux siècles.",
+   "body": [
+    "William Burkitt naquit à Hitcham, dans le Suffolk, fils d’un pasteur, et étudia à Pembroke Hall, à Cambridge. Ordonné dans l’Église d’Angleterre, il fut pasteur de campagne à Milden, dans le Suffolk, pendant plus de vingt ans. En 1692, il devint vicaire de Dedham, dans l’Essex, où il resta jusqu’à sa mort en 1703.",
+    "On le connaissait comme un prédicateur fidèle et un pasteur généreux, qui donnait une grande partie de ses revenus aux pauvres. Il écrivit de petits livres de conseils pour les croyants ordinaires, comme <cite>The Poor Man’s Help and Young Man’s Guide</cite> (L’aide du pauvre et le guide du jeune homme).",
+    "Ses <cite>Expository Notes, with Practical Observations, on the New Testament</cite> (Notes explicatives et observations pratiques sur le Nouveau Testament) sont nées de sa prédication. Les notes sur les Évangiles parurent en 1700, et le reste du Nouveau Testament fut achevé après sa mort. Chaque passage est expliqué brièvement puis appliqué à la vie du lecteur. L’ouvrage connut des dizaines d’éditions en Grande-Bretagne et en Amérique et fut l’un des commentaires les plus lus du XVIIIe siècle."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Église d’Angleterre (évangélique)"
+    ],
+    [
+     "Œuvre sur ce site",
+     "<cite>Expository Notes, with Practical Observations, on the New Testament</cite>, en anglais"
+    ],
+    [
+     "Licence",
+     "Domaine public"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Thomas d’Aquin)",
+   "dates": "c. 1263–1267",
+   "lede": "Une « chaîne d’or » de commentaires sur les quatre Évangiles, recueillis chez les Pères de l’Église par Thomas d’Aquin.",
+   "body": [
+    "Thomas d’Aquin (vers 1225–1274) était un frère dominicain italien qui enseigna la théologie à Paris, à Naples et dans d’autres villes. Il fut l’un des théologiens les plus influents du Moyen Âge.",
+    "À la demande du pape Urbain IV, Thomas rassembla des commentaires sur les quatre Évangiles tirés des écrits des Pères de l’Église et les disposa verset par verset en un seul commentaire continu. Les lecteurs l’appelèrent plus tard <cite>Catena Aurea</cite>, la « chaîne d’or ». Ses maillons viennent de plus de quatre-vingts auteurs grecs et latins, parmi lesquels Chrysostome, Augustin, Jérôme, Ambroise, Hilaire, Origène, Grégoire le Grand et Bède. Thomas fit traduire en latin certains Pères grecs à cette fin.",
+    "Le texte anglais de ce site est la traduction dirigée par John Henry Newman et publiée à Oxford en 1841–1845. Chaque commentaire porte le nom du Père dont il provient ; une mention comme « Pseudo-Chrysostom » signifie que le passage fut autrefois attribué à cet auteur. Le texte de l’Évangile cité en tête de chaque section est omis ici, puisqu’il est déjà à l’écran. L’ouvrage est proposé comme témoin de la façon dont l’Église ancienne lisait les Évangiles, non comme guide doctrinal."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Catholique romaine (médiévale)"
+    ],
+    [
+     "Œuvre sur ce site",
+     "<cite>Catena Aurea</cite> sur les quatre Évangiles, traduction anglaise d’Oxford dirigée par Newman (1841–1845)"
+    ],
+    [
+     "Licence",
+     "Domaine public"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -432,6 +484,20 @@
    {
     "alt": "Illustration de Rachi lisant à un pupitre",
     "caption": "Rachi tel que l’a imaginé Meir Kunstadt sur une carte postale de Roch Hachana, début des années 1900. Aucun portrait datant de l’époque de Rachi n’a été conservé.",
+    "label": "Image sur Wikimedia Commons"
+   }
+  ],
+  "burkitt": [
+   {
+    "alt": "Portrait gravé de William Burkitt",
+    "caption": "William Burkitt, gravure de Gerard Vandergucht, vers 1700 (Bibliothèque nationale du pays de Galles).",
+    "label": "Image sur Wikimedia Commons"
+   }
+  ],
+  "catena": [
+   {
+    "alt": "Peinture de Thomas d’Aquin",
+    "caption": "Saint Thomas d’Aquin, panneau de Carlo Crivelli du retable Demidoff (1476 ; National Gallery, Londres).",
     "label": "Image sur Wikimedia Commons"
    }
   ]

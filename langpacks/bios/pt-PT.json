@@ -338,6 +338,58 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "dates": "1650–1703",
+   "lede": "Pastor inglês cujas notas simples e práticas sobre o Novo Testamento foram livro de família durante dois séculos.",
+   "body": [
+    "William Burkitt nasceu em Hitcham, no Suffolk, filho de um ministro, e estudou no Pembroke Hall, em Cambridge. Foi ordenado na Igreja de Inglaterra e serviu mais de vinte anos como pastor rural em Milden, no Suffolk. Em 1692 tornou-se vigário de Dedham, no Essex, onde ficou até à sua morte em 1703.",
+    "Era conhecido como pregador fiel e pastor generoso, que dava boa parte dos seus rendimentos aos pobres. Escreveu pequenos livros de conselho para crentes comuns, como <cite>The Poor Man’s Help and Young Man’s Guide</cite> (Ajuda do pobre e guia do jovem).",
+    "As suas <cite>Expository Notes, with Practical Observations, on the New Testament</cite> (Notas expositivas com observações práticas sobre o Novo Testamento) nasceram da sua pregação. As notas sobre os Evangelhos saíram em 1700, e o resto do Novo Testamento foi concluído após a sua morte. Cada passagem é explicada brevemente e depois aplicada à vida do leitor. O livro teve dezenas de edições na Grã-Bretanha e na América e foi um dos comentários mais lidos do século XVIII."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Igreja de Inglaterra (evangélica)"
+    ],
+    [
+     "Obra neste sítio",
+     "<cite>Expository Notes, with Practical Observations, on the New Testament</cite>, em inglês"
+    ],
+    [
+     "Licença",
+     "Domínio público"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Tomás de Aquino)",
+   "dates": "c. 1263–1267",
+   "lede": "Uma «cadeia de ouro» de comentários sobre os quatro Evangelhos, reunidos dos padres da Igreja antiga por Tomás de Aquino.",
+   "body": [
+    "Tomás de Aquino (c. 1225–1274) foi um frade dominicano italiano que ensinou teologia em Paris, Nápoles e outras cidades. Foi um dos teólogos mais influentes da Idade Média.",
+    "A pedido do papa Urbano IV, Tomás reuniu comentários sobre os quatro Evangelhos tirados dos escritos dos padres da Igreja e ordenou-os versículo a versículo num só comentário contínuo. Leitores posteriores chamaram-lhe <cite>Catena Aurea</cite>, a «cadeia de ouro». Os seus elos vêm de mais de oitenta autores gregos e latinos, entre eles Crisóstomo, Agostinho, Jerónimo, Ambrósio, Hilário, Orígenes, Gregório Magno e Beda. Para isso, Tomás mandou traduzir para latim alguns padres gregos.",
+    "O texto inglês deste sítio é a tradução organizada por John Henry Newman e publicada em Oxford em 1841–1845. Cada comentário traz o nome do padre de onde provém; uma indicação como «Pseudo-Chrysostom» significa que a passagem foi outrora atribuída a esse autor. O texto do Evangelho citado no início de cada secção é omitido aqui, porque já está no ecrã. A obra é oferecida como testemunho de como a Igreja antiga lia os Evangelhos, não como guia de doutrina."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Católica romana (medieval)"
+    ],
+    [
+     "Obra neste sítio",
+     "<cite>Catena Aurea</cite> sobre os quatro Evangelhos, tradução inglesa de Oxford organizada por Newman (1841–1845)"
+    ],
+    [
+     "Licença",
+     "Domínio público"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -432,6 +484,20 @@
    {
     "alt": "Ilustração de Rashi a ler a uma secretária",
     "caption": "Rashi como imaginado por Meir Kunstadt em um postal de Rosh Hashaná, início do século XX. Não se conserva nenhum retrato da época do próprio Rashi.",
+    "label": "Imagem no Wikimedia Commons"
+   }
+  ],
+  "burkitt": [
+   {
+    "alt": "Retrato gravado de William Burkitt",
+    "caption": "William Burkitt, gravura de Gerard Vandergucht, cerca de 1700 (Biblioteca Nacional do País de Gales).",
+    "label": "Imagem no Wikimedia Commons"
+   }
+  ],
+  "catena": [
+   {
+    "alt": "Pintura de Tomás de Aquino",
+    "caption": "São Tomás de Aquino, painel de Carlo Crivelli do retábulo Demidoff (1476; National Gallery, Londres).",
     "label": "Imagem no Wikimedia Commons"
    }
   ]

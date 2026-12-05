@@ -338,6 +338,58 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "dates": "1650–1703",
+   "lede": "Mchungaji Mwingereza ambaye maelezo yake rahisi na ya vitendo juu ya Agano Jipya yalikuwa kitabu cha nyumbani kwa karne mbili.",
+   "body": [
+    "William Burkitt alizaliwa Hitcham katika kaunti ya Suffolk, mwana wa mhudumu wa kanisa, na alisoma katika Pembroke Hall, Cambridge. Aliwekwa wakfu katika Kanisa la Uingereza na kuhudumu kama mchungaji wa kijijini huko Milden, Suffolk, kwa zaidi ya miaka ishirini. Mwaka 1692 akawa kasisi wa Dedham katika kaunti ya Essex, ambako alikaa hadi kifo chake mwaka 1703.",
+    "Alijulikana kama mhubiri mwaminifu na mchungaji mkarimu aliyewapa maskini sehemu kubwa ya mapato yake. Aliandika vitabu vifupi vya ushauri kwa waumini wa kawaida, kama <cite>The Poor Man’s Help and Young Man’s Guide</cite> (Msaada wa Maskini na Kiongozi wa Kijana).",
+    "Kitabu chake <cite>Expository Notes, with Practical Observations, on the New Testament</cite> (Maelezo ya Ufafanuzi pamoja na Mafundisho ya Vitendo juu ya Agano Jipya) kilitokana na mahubiri yake. Maelezo ya Injili yalichapishwa mwaka 1700, na sehemu iliyobaki ya Agano Jipya ilikamilishwa baada ya kifo chake. Kila kifungu kinaelezwa kwa ufupi kisha kinahusishwa na maisha ya msomaji. Kitabu hiki kilichapishwa mara nyingi sana Uingereza na Marekani, na kilikuwa mojawapo ya maelezo ya Biblia yaliyosomwa zaidi katika karne ya kumi na nane."
+   ],
+   "facts": [
+    [
+     "Mapokeo",
+     "Kanisa la Uingereza (kiinjili)"
+    ],
+    [
+     "Kazi kwenye tovuti hii",
+     "<cite>Expository Notes, with Practical Observations, on the New Testament</cite>, kwa Kiingereza"
+    ],
+    [
+     "Leseni",
+     "Kikoa cha umma"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Thomas Aquinas)",
+   "dates": "c. 1263–1267",
+   "lede": "“Mnyororo wa dhahabu” wa maelezo juu ya Injili nne, uliokusanywa na Thomas Aquinas kutoka kwa mababa wa kanisa la kale.",
+   "body": [
+    "Thomas Aquinas (karibu 1225–1274) alikuwa mtawa Mdominiko kutoka Italia aliyefundisha teolojia huko Paris, Naples na miji mingine. Alikuwa mmoja wa wanateolojia wenye ushawishi mkubwa zaidi wa Zama za Kati.",
+    "Kwa ombi la Papa Urban IV, Thomas alikusanya maelezo juu ya Injili nne kutoka maandishi ya mababa wa kanisa na kuyapanga mstari kwa mstari kuwa maelezo moja yanayoendelea. Wasomaji wa baadaye waliyaita <cite>Catena Aurea</cite>, yaani “mnyororo wa dhahabu”. Viungo vyake vinatoka kwa waandishi zaidi ya themanini wa Kigiriki na Kilatini, wakiwemo Chrysostom, Augustino, Jerome, Ambrose, Hilary, Origen, Gregori Mkuu na Bede. Kwa kusudi hilo Thomas aliagiza baadhi ya mababa wa Kigiriki watafsiriwe kwa Kilatini.",
+    "Maandishi ya Kiingereza kwenye tovuti hii ni tafsiri iliyohaririwa na John Henry Newman na kuchapishwa Oxford mwaka 1841–1845. Kila maelezo yana jina la baba wa kanisa alikotoka; alama kama “Pseudo-Chrysostom” inamaanisha kifungu hicho kilihusishwa zamani na mwandishi huyo. Maneno ya Injili yanayonukuliwa mwanzoni mwa kila sehemu yameachwa hapa kwa sababu tayari yako kwenye skrini. Kitabu hiki kinatolewa kama ushahidi wa jinsi kanisa la kale lilivyosoma Injili, si kama mwongozo wa mafundisho."
+   ],
+   "facts": [
+    [
+     "Mapokeo",
+     "Katoliki ya Kirumi (Zama za Kati)"
+    ],
+    [
+     "Kazi kwenye tovuti hii",
+     "<cite>Catena Aurea</cite> juu ya Injili nne, tafsiri ya Kiingereza ya Oxford iliyohaririwa na Newman (1841–1845)"
+    ],
+    [
+     "Leseni",
+     "Kikoa cha umma"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -432,6 +484,20 @@
    {
     "alt": "Mchoro wa Rashi akisoma mezani",
     "caption": "Rashi kama alivyowaziwa na Meir Kunstadt kwenye kadi ya posta ya Rosh Hashanah, mwanzoni mwa miaka ya 1900. Hakuna picha yoyote ya wakati wa uhai wa Rashi iliyobaki.",
+    "label": "Picha kwenye Wikimedia Commons"
+   }
+  ],
+  "burkitt": [
+   {
+    "alt": "Picha ya kuchongwa ya William Burkitt",
+    "caption": "William Burkitt, mchoro wa kuchongwa na Gerard Vandergucht, karibu mwaka 1700 (Maktaba ya Taifa ya Wales).",
+    "label": "Picha kwenye Wikimedia Commons"
+   }
+  ],
+  "catena": [
+   {
+    "alt": "Mchoro wa rangi wa Thomas Aquinas",
+    "caption": "Mtakatifu Thomas Aquinas, ubao uliochorwa na Carlo Crivelli katika madhabahu ya Demidoff (1476; National Gallery, London).",
     "label": "Picha kwenye Wikimedia Commons"
    }
   ]

@@ -1,0 +1,1 @@
+Bib Sen An (BSA). Copyright © 2017-2023 Ron Smith License: CC BY-SA 4.0. Source: eBible.org hatbsa (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.

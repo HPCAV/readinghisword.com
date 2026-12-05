@@ -52,7 +52,8 @@
   "hasChapter": "{0} hat {1} Kapitel; Kapitel {1} wird angezeigt.",
   "enOnly": "Die Kommentare sind auf Englisch.",
   "brand": "Sein Wort lesen",
-  "badge": "Studium"
+  "badge": "Studium",
+  "plainNote": "Nur Text: Dieses Kapitel ist auf diesem Gerät nicht gespeichert und wird aus den heruntergeladenen Bibelübersetzungen angezeigt. Speichern Sie das Buch auf der Seite „Offline“, um Interlinear und Kommentare zu erhalten."
  },
  "books": {
   "Gen": "1. Mose",

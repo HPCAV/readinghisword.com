@@ -52,7 +52,8 @@
   "hasChapter": "{0} compte {1} chapitre ; affichage du chapitre {1}.",
   "enOnly": "Les commentaires sont en anglais.",
   "brand": "Lire Sa Parole",
-  "badge": "Étude"
+  "badge": "Étude",
+  "plainNote": "Texte seul : ce chapitre n’est pas enregistré sur cet appareil ; il est affiché à partir des versions de la Bible que vous avez téléchargées. Enregistrez le livre sur la page Hors ligne pour avoir l’interlinéaire et les commentaires."
  },
  "books": {
   "Gen": "Genèse",

@@ -52,7 +52,8 @@
   "hasChapter": "{0} ha {1} capitolo; viene mostrato il capitolo {1}.",
   "enOnly": "I commentari sono in inglese.",
   "brand": "Leggere la Sua Parola",
-  "badge": "Studio"
+  "badge": "Studio",
+  "plainNote": "Solo testo: questo capitolo non è salvato su questo dispositivo, quindi è mostrato dalle versioni della Bibbia che hai scaricato. Salva il libro nella pagina Offline per avere l’interlineare e i commentari."
  },
  "books": {
   "Gen": "Genesi",

@@ -127,6 +127,20 @@ BIOS = [
    'The translation was published at Leiden in 1637. Alongside the text the translators printed thousands of notes, the <em>kanttekeningen</em> (margin notes): they give the literal meaning of a Hebrew or Greek word, other possible renderings, explanations of names, customs and places, cross references, and brief doctrinal comments in the Reformed tradition.',
    'The Statenvertaling shaped the Dutch language much as the King James Version shaped English, and its notes were read with it in Dutch homes and churches for three centuries. On this site each note appears beside the verse it explains, numbered as in the original, in the original Dutch; the Statenvertaling text itself is among the Bible translations.'),
   facts=[('Tradition', 'Dutch Reformed'), ('Work on this site', 'The <em>kanttekeningen</em> of the Statenvertaling (1637), in Dutch'), ('License', 'Public domain')]),
+ dict(id='burkitt', name='William Burkitt', dates='1650–1703',
+  lede='English pastor whose plain, practical notes on the New Testament were a household book for two centuries.',
+  body=P(
+   'William Burkitt was born at Hitcham in Suffolk, the son of a minister, and studied at Pembroke Hall, Cambridge. He was ordained in the Church of England and served as a country pastor at Milden in Suffolk for more than twenty years. In 1692 he became vicar of Dedham in Essex, where he stayed until his death in 1703.',
+   'He was known as a faithful preacher and a generous pastor who gave much of his income to the poor. He wrote short books of counsel for ordinary believers, such as <cite>The Poor Man’s Help and Young Man’s Guide</cite>.',
+   'His <cite>Expository Notes, with Practical Observations, on the New Testament</cite> grew out of his preaching. The notes on the Gospels appeared in 1700, and the rest of the New Testament was finished after his death. Each passage is explained briefly and then applied to the reader’s life. The book went through dozens of editions in Britain and America and was one of the most widely read commentaries of the 1700s.'),
+  facts=[('Tradition', 'Church of England (evangelical)'), ('Work on this site', '<cite>Expository Notes, with Practical Observations, on the New Testament</cite>'), ('License', 'Public domain')]),
+ dict(id='catena', name='Catena Aurea (Thomas Aquinas)', dates='c. 1263–1267',
+  lede='A “golden chain” of comments on the four Gospels, gathered from the early church fathers by Thomas Aquinas.',
+  body=P(
+   'Thomas Aquinas (about 1225–1274) was an Italian Dominican friar who taught theology at Paris, Naples and other cities. He was one of the most influential theologians of the Middle Ages.',
+   'At the request of Pope Urban IV, Thomas collected comments on the four Gospels from the writings of the church fathers. He arranged them verse by verse into one continuous commentary. Later readers called it the <cite>Catena Aurea</cite>, the “golden chain.” Its links are drawn from more than eighty writers, Greek and Latin, among them Chrysostom, Augustine, Jerome, Ambrose, Hilary, Origen, Gregory the Great and Bede. Thomas had some Greek fathers translated into Latin for the purpose.',
+   'The English text here is the translation edited by John Henry Newman and published at Oxford in 1841–1845. Each comment is labeled with the father it comes from. A label such as “Pseudo-Chrysostom” means the passage was once attributed to that writer. The quoted Gospel text at the head of each section is left out here, since it is already on the screen. The book is offered as a witness to how the early church read the Gospels, not as a guide to doctrine.'),
+  facts=[('Tradition', 'Roman Catholic (medieval)'), ('Work on this site', '<cite>Catena Aurea</cite> on the four Gospels, Newman’s Oxford translation (1841–1845)'), ('License', 'Public domain')]),
 ]
 
 MARK = '''<svg class="mark" viewBox="0 0 64 64" width="48" height="48" aria-hidden="true" focusable="false">
@@ -215,6 +229,8 @@ PORTRAITS = {
  'jfb': ('jfb-portrait.jpg', 'Engraved portrait of David Brown', 'David Brown of Aberdeen, about 1860, engraving. No engraved or painted portraits of Robert Jamieson or A. R. Fausset have been found.', CM + 'Rev_David_Brown_c.1860.png', 'Image at Wikimedia Commons', 354, 486),
  'calvin': ('calvin-portrait.jpg', 'Engraved portrait of John Calvin', 'John Calvin at fifty-three, engraving by René Boyvin (1562).', CM + 'Calvin_1562.jpg', 'Image at Wikimedia Commons', 500, 672),
  'kant': ('kant-title.jpg', 'Title page of the Statenvertaling, 1637', 'Title page of the first edition of the Statenvertaling (Leiden, 1637), printed by Paulus Aertsz. van Ravesteyn by order of the States-General.', CM + 'Statenvertaling_title_page.jpg', 'Image at Wikimedia Commons', 500, 816),
+ 'burkitt': ('burkitt-portrait.jpg', 'Engraved portrait of William Burkitt', 'William Burkitt, engraving by Gerard Vandergucht, about 1700 (National Library of Wales).', CM + 'Portrait_of_Gulielmus_Burkitt_A.M_(4671314).jpg', 'Image at Wikimedia Commons', 430, 680),
+ 'catena': ('catena-portrait.jpg', 'Painting of Thomas Aquinas', 'Saint Thomas Aquinas, panel by Carlo Crivelli from the Demidoff Altarpiece (1476; National Gallery, London).', CM + 'Carlo_Crivelli_007.jpg', 'Image at Wikimedia Commons', 500, 777),
  'rashi': ('rashi-portrait.jpg', 'Illustration of Rashi reading at a desk', 'Rashi as imagined by Meir Kunstadt on a Rosh Hashanah postcard, early 1900s. No portrait from Rashi’s own lifetime survives.', CM + 'Postcard_portrait_of_Rashi_by_Meir_Kunstadt,_early_1900s.jpg', 'Image at Wikimedia Commons', 480, 752),
 }
 
@@ -352,7 +368,7 @@ def render(lang, D, langs_done):
            f'<p>{U["indexIntro"]}</p><ul class="bio-list">{"".join(items)}</ul><p><a href="/study/">{html.escape(U["back"])}</a></p>')
     open(f'{out_dir}/index.html', 'w').write(page_in(lang, U['commentators'], idx, U['indexDesc'], url(lang), {l: url(l) for l in langs_done}))
 
-SORT = {'calvin': 'Calvin', 'rieger': 'Rieger', 'kant': 'Statenvertaling', 'barnes': 'Barnes', 'dick': 'Clark', 'clarke': 'Clarke', 'gill': 'Gill', 'henry': 'Henry', 'jfb': 'Jamieson',
+SORT = {'burkitt': 'Burkitt', 'catena': 'Catena Aurea', 'calvin': 'Calvin', 'rieger': 'Rieger', 'kant': 'Statenvertaling', 'barnes': 'Barnes', 'dick': 'Clark', 'clarke': 'Clarke', 'gill': 'Gill', 'henry': 'Henry', 'jfb': 'Jamieson',
         'kd': 'Keil', 'rashi': 'Rashi', 'scofield': 'Scofield'}
 COV = {b['id']: coverage(b['id']) for b in BIOS if not b.get('cover')}
 EN = export_en()

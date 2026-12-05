@@ -1,0 +1,1 @@
+Biblia Livre Para Todos (BLT). Copyright © 2022 Free Bible Ministry, Inc. License: CC BY-SA 4.0. Source: eBible.org porblt (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.
