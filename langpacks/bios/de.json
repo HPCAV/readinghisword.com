@@ -1,0 +1,346 @@
+{
+ "ui": {
+  "crumbHome": "Bibelstudium",
+  "commentators": "Kommentatoren",
+  "back": "← Zurück zum Bibelstudium",
+  "coverage": "Umfang",
+  "scanIA": "Scan im Internet Archive",
+  "photoAlt": "Dick Clark mit seiner Frau und seinen drei Kindern",
+  "indexIntro": "Die Kommentare, die neben dem Text angeboten werden, und die Menschen, die sie geschrieben haben. Ein Kommentar erscheint in der Liste nur bei den Kapiteln, die er tatsächlich behandelt.",
+  "indexDesc": "Die Kommentatoren, die im Bibelstudium von Reading His Word angeboten werden.",
+  "covSentence": "Auf dieser Website umfasst der Kommentar {0}.",
+  "covAll": "alle Bücher der Bibel",
+  "covNT": "alle Bücher des Neuen Testaments",
+  "covOT": "alle Bücher des Alten Testaments",
+  "wholeOT": "das ganze Alte Testament",
+  "wholeNT": "das ganze Neue Testament",
+  "exceptOT": "das Alte Testament außer {0}",
+  "exceptNT": "das Neue Testament außer {0}",
+  "and": " und ",
+  "listSep": ", ",
+  "enNote": ""
+ },
+ "bios": [
+  {
+   "id": "dick",
+   "name": "Dick Clark",
+   "dates": "1981–",
+   "lede": "Sonntagsschullehrer, Diakon, Rechtsanwalt und Betreiber von ReadingHisWord.com.",
+   "body": [
+    "Dick Clark nahm im Januar 1986, kurz vor seinem fünften Geburtstag, Christus als seinen Retter an. Er wuchs in Slidell, Louisiana, als ältester von fünf Söhnen zweier Absolventen des New Orleans Baptist Theological Seminary auf und erwarb dort die Auszeichnung Eagle Scout (den höchsten Rang der amerikanischen Pfadfinder).",
+    "In der Southview Baptist Church in Lincoln, Nebraska, diente er als Diakon, leitete den Sicherheitsdienst und unterrichtete die Erwachsenen-Sonntagsschulklasse, aus der diese Gliederungen stammen. Sein erster Dienst war das Geigenspiel bei besonderen Musikbeiträgen, und jahrelang leitete seine Familie einen monatlichen Gottesdienst in einem Pflege- und Rehabilitationszentrum in Lincoln. Bei den Pfadfindern war er Cubmaster (Leiter einer Wölflingsgruppe) und Vorsitzender eines Trupp-Ausschusses.",
+    "Er ist Absolvent der Auburn University und der Suffolk University Law School. Er arbeitete als politischer Berater des Gouverneurs von Nebraska, Dave Heineman, war Rechtsberater zweier Ausschüsse der Legislative von Nebraska und praktizierte als Strafverteidiger und im Waffenrecht, bevor er 2026 als stellvertretender Chefjustiziar (Assistant General Counsel) zur National Rifle Association kam. Er ist Mitautor von <cite>Faith Seeking Freedom</cite> (Libertarian Christian Institute, 2026). Er und seine Frau Justina haben zwei Söhne und eine Tochter."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Baptistisch"
+    ],
+    [
+     "Werk auf dieser Website",
+     "Gliederungen von Sonntagsschullektionen, angeboten als Kommentar zu jedem Kapitel, das eine von ihnen behandelt"
+    ],
+    [
+     "Wo man sie lesen kann",
+     "<a href=\"/\">Die Bibliothek von ReadingHisWord.com</a>, nach Reihen, oder per E-Mail über einen <a href=\"/subscribe/\">Leseplan</a>"
+    ],
+    [
+     "Lizenz",
+     "Gemeinfrei (CC0)"
+    ]
+   ],
+   "cover": "Gliederungen werden automatisch hinzugefügt, sobald neue Lektionen geschrieben werden."
+  },
+  {
+   "id": "henry",
+   "name": "Matthew Henry",
+   "dates": "1662–1714",
+   "lede": "Der meistgelesene erbauliche Bibelkommentar in englischer Sprache.",
+   "body": [
+    "Matthew Henry wurde in Broad Oak an der Grenze zwischen England und Wales geboren, als Sohn von Philip Henry, einem der rund zweitausend Geistlichen, die durch die Uniformitätsakte von 1662 aus der Kirche von England ausgeschlossen wurden. Er wurde von seinem Vater zu Hause unterrichtet, studierte Rechtswissenschaft an Gray’s Inn in London und wandte sich dann dem geistlichen Dienst zu.",
+    "1687 ordiniert, diente er fünfundzwanzig Jahre lang einer presbyterianischen (nonkonformistischen) Gemeinde in Chester und predigte in seinen sonntäglichen Auslegungen durch die ganze Bibel. 1712 wechselte er zu einer Gemeinde in Hackney bei London. Er starb 1714 im Alter von einundfünfzig Jahren in Nantwich auf der Rückreise von Chester.",
+    "Seine <cite>Exposition of the Old and New Testaments</cite> (Auslegung des Alten und Neuen Testaments) erschien ab 1708. Henry vollendete 1. Mose bis Apostelgeschichte selbst; nach seinem Tod ergänzte eine Gruppe nonkonformistischer Geistlicher Römer bis Offenbarung, auf der Grundlage seiner Notizen und nach seiner Methode. Das Werk ist warmherzig, praktisch und erbaulich statt fachwissenschaftlich: Henry arbeitet heraus, was jeder Abschnitt über Gott lehrt und wie der Leser leben soll. George Whitefield las es auf den Knien, und Charles Spurgeon drängte jeden Prediger, es mindestens einmal ganz durchzulesen."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Englisch-presbyterianisch (nonkonformistisch)"
+    ],
+    [
+     "Werk auf dieser Website",
+     "<cite>Exposition of the Old and New Testaments</cite> (vollständige, ungekürzte Ausgabe)"
+    ],
+    [
+     "Lizenz",
+     "Gemeinfrei"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "jfb",
+   "name": "Jamieson, Fausset & Brown",
+   "dates": "1871",
+   "lede": "Ein kompakter Vers-für-Vers-Kommentar dreier britischer Geistlicher, der sorgfältige Arbeit am Text mit evangelikaler Überzeugung verbindet.",
+   "body": [
+    "<strong>Robert Jamieson</strong> (1802–1880) war Geistlicher der Church of Scotland, viele Jahre lang an der Gemeinde St. Paul’s in Glasgow, und wurde zum Moderator ihrer Generalversammlung gewählt. Er verfasste die Kommentare zu 1. Mose bis Ester.",
+    "<strong>Andrew Robert Fausset</strong> (1821–1910) wurde in Irland geboren, am Trinity College in Dublin ausgebildet und war Pfarrer (Rector) der Kirche von England in York. Als Altphilologe verfasste er die Kommentare zu Hiob bis Maleachi und zu 1. Korinther bis Offenbarung.",
+    "<strong>David Brown</strong> (1803–1897) schloss sich bei ihrer Gründung 1843 der Free Church of Scotland an und wurde Rektor ihres College in Aberdeen. Er verfasste die Kommentare zu den Evangelien, der Apostelgeschichte und dem Römerbrief.",
+    "Ihr <cite>Commentary, Critical and Explanatory, on the Whole Bible</cite> (Kritischer und erklärender Kommentar zur ganzen Bibel) fasste ein größeres sechsbändiges Werk in einer Form zusammen, die ein Pastor oder Lehrer griffbereit haben konnte. Die Anmerkungen sind kurz, erklären Wörter und Wendungen und verweisen auf Parallelstellen. Er gehört bis heute zu den meistbenutzten älteren Kommentaren."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Schottisch-presbyterianisch und anglikanisch"
+    ],
+    [
+     "Werk auf dieser Website",
+     "<cite>Commentary, Critical and Explanatory, on the Whole Bible</cite> (1871)"
+    ],
+    [
+     "Lizenz",
+     "Gemeinfrei"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "clarke",
+   "name": "Adam Clarke",
+   "dates": "c. 1760–1832",
+   "lede": "Methodistischer Gelehrter, der rund vierzig Jahre an seinem Kommentar schrieb.",
+   "body": [
+    "Adam Clarke wurde im County Londonderry im Norden Irlands geboren. Unter methodistischer Predigt bekehrt, wurde er von John Wesley an dessen Schule in Kingswood geschickt und 1782 zum Reiseprediger ernannt. Er diente in Bezirken in ganz Großbritannien und auf den Kanalinseln und wurde dreimal zum Präsidenten der Wesleyanisch-Methodistischen Konferenz gewählt.",
+    "Weitgehend Autodidakt, wurde Clarke zu einem der führenden Sprachgelehrten seiner Zeit; er las Hebräisch, Griechisch, Syrisch, Arabisch und weitere Sprachen. Er bearbeitete orientalische Handschriften für die britische Regierung und unterstützte die Britische und Ausländische Bibelgesellschaft.",
+    "Sein <cite>Commentary on the Holy Scriptures</cite> (Kommentar zur Heiligen Schrift) erschien von 1810 bis 1826 in acht Bänden. Er ist gelehrt und weit ausgreifend, zieht alte Sprachen, Geschichte und Naturwissenschaften heran und spiegelt die wesleyanische, arminianische Theologie wider. Clarke starb 1832 in London an der Cholera."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Wesleyanisch-methodistisch"
+    ],
+    [
+     "Werk auf dieser Website",
+     "<cite>Commentary on the Holy Scriptures</cite> (1810–1826)"
+    ],
+    [
+     "Lizenz",
+     "Gemeinfrei"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "gill",
+   "name": "John Gill",
+   "dates": "1697–1771",
+   "lede": "Baptistischer Pastor und Hebraist, der als Erster einen Vers-für-Vers-Kommentar zur ganzen Bibel schrieb.",
+   "body": [
+    "John Gill wurde in Kettering, Northamptonshire, geboren. Als Dissenter von der Universität ausgeschlossen, brachte er sich selbst Latein, Griechisch und Hebräisch bei und wurde später einer der besten englischen Kenner der rabbinischen Literatur, darunter der Targumim, des Talmuds und der mittelalterlichen jüdischen Kommentatoren.",
+    "1720 wurde er Pastor einer Particular-Baptist-Gemeinde in Southwark, London, und diente ihr über fünfzig Jahre lang bis zu seinem Tod. Dieselbe Gemeinde berief später Charles Spurgeon zu ihrem Pastor und wurde zum Metropolitan Tabernacle.",
+    "Gills <cite>Exposition of the New Testament</cite> (1746–1748) und <cite>Exposition of the Old Testament</cite> (1748–1763) behandeln die ganze Bibel Vers für Vers und führen oft jüdische Quellen zur Bedeutung eines Wortes oder Brauchs an. Er schrieb außerdem <cite>A Body of Doctrinal Divinity</cite>. Theologisch war er ein entschiedener Calvinist; wie sich seine Ansichten auf das freie Angebot des Evangeliums auswirkten, ist bis heute umstritten."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Particular Baptist (reformiert-baptistisch)"
+    ],
+    [
+     "Werk auf dieser Website",
+     "<cite>Exposition of the Old and New Testaments</cite>"
+    ],
+    [
+     "Lizenz",
+     "Gemeinfrei"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "barnes",
+   "name": "Albert Barnes",
+   "dates": "1798–1870",
+   "lede": "Amerikanischer Pastor, dessen schlichte, praktische Anmerkungen für Sonntagsschullehrer und Familien geschrieben wurden.",
+   "body": [
+    "Albert Barnes wurde in Rome, New York, geboren, studierte am Hamilton College und am Princeton Theological Seminary und wurde zum presbyterianischen Geistlichen ordiniert. Nach einer Pfarrstelle in Morristown, New Jersey, diente er von 1830 bis 1867 der First Presbyterian Church in Philadelphia.",
+    "Seine <cite>Notes, Explanatory and Practical</cite> (Erklärende und praktische Anmerkungen) schrieb er in den frühen Morgenstunden, bevor seine Gemeindearbeit begann. Sie wurden so geschrieben, dass Sonntagsschullehrer, Eltern und gewöhnliche Leser den Text verstehen konnten, und noch zu seinen Lebzeiten wurden weit über eine Million Exemplare verkauft. Später schrieb er auch Anmerkungen zu mehreren Büchern des Alten Testaments.",
+    "Barnes war ein führender Vertreter der presbyterianischen „New School“; 1835 wurde ihm wegen Häresie der Prozess gemacht, und er wurde freigesprochen. Außerdem war er ein entschiedener Gegner der Sklaverei und schrieb ein ganzes Buch, das aus der Schrift gegen sie argumentiert."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Amerikanisch-presbyterianisch"
+    ],
+    [
+     "Werk auf dieser Website",
+     "<cite>Notes on the New Testament</cite>"
+    ],
+    [
+     "Lizenz",
+     "Gemeinfrei"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "kd",
+   "name": "Keil & Delitzsch",
+   "dates": "1861–1875 (German); English translation by T. & T. Clark",
+   "lede": "Über ein Jahrhundert lang der maßgebliche konservative wissenschaftliche Kommentar zum Alten Testament.",
+   "body": [
+    "<strong>Carl Friedrich Keil</strong> (1807–1888) studierte bei E. W. Hengstenberg in Berlin und lehrte fünfundzwanzig Jahre an der Universität Dorpat (heute Tartu, Estland). Als konfessioneller Lutheraner verteidigte er die geschichtliche Zuverlässigkeit des Alten Testaments. Er schrieb den größten Teil des Kommentars: den Pentateuch, die Geschichtsbücher, Jeremia, Hesekiel, Daniel und die Kleinen Propheten.",
+    "<strong>Franz Delitzsch</strong> (1813–1890) lehrte in Rostock, Erlangen und Leipzig und war einer der führenden Hebraisten seines Jahrhunderts. Er kannte die rabbinische Literatur gründlich, übersetzte das Neue Testament ins Hebräische und gründete in Leipzig ein Institut, das Christen helfen sollte, das Judentum zu verstehen. Er schrieb über Hiob, die Psalmen, die Sprüche, den Prediger, das Hohelied und Jesaja.",
+    "Ihr <cite>Biblical Commentary on the Old Testament</cite> (Biblischer Kommentar über das Alte Testament) arbeitet eng am hebräischen Text, an Grammatik und Geschichte und liest das Alte Testament zugleich als christliche Heilige Schrift."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Deutsch-lutherisch"
+    ],
+    [
+     "Werk auf dieser Website",
+     "<cite>Biblical Commentary on the Old Testament</cite> (englische Übersetzung)"
+    ],
+    [
+     "Lizenz",
+     "Gemeinfrei"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "scofield",
+   "name": "C. I. Scofield",
+   "dates": "1843–1921",
+   "lede": "Seine Studienanmerkungen prägten, wie Generationen amerikanischer Evangelikaler die Bibel lasen, besonders die Prophetie.",
+   "body": [
+    "Cyrus Ingerson Scofield wurde in Michigan geboren und wuchs in Tennessee auf. Er diente in der Armee der Konföderierten, studierte dann Rechtswissenschaft, saß in der Legislative von Kansas und war kurzzeitig US-Bundesanwalt für Kansas. Zu seinen frühen Jahren gehörten rechtliche und finanzielle Schwierigkeiten, auf die Kritiker bis heute verweisen.",
+    "1879 bekannte er sich in St. Louis zum Glauben an Christus und wurde von dem presbyterianischen Pastor James H. Brookes in der Jüngerschaft begleitet. Als kongregationalistischer Geistlicher ordiniert, war er Pastor der First Congregational Church in Dallas und später einer Gemeinde in Northfield, Massachusetts, und gründete einen Bibelfernkurs.",
+    "Die <cite>Scofield Reference Bible</cite> (Scofield-Studienbibel) erschien 1909 bei Oxford University Press und wurde 1917 überarbeitet. Ihre Anmerkungen, neben dem Text der King-James-Bibel gedruckt, führen in jedes Buch ein, erklären Schlüsselbegriffe und verfolgen Themen durch die ganze Schrift. Sie machten den dispensationalistischen Prämillenarismus populär, und viele Leser lernten dieses System zuerst durch diese Anmerkungen kennen. Die Anmerkungen von 1917 sind gemeinfrei, spätere Überarbeitungen nicht."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Amerikanisch-evangelikal (dispensationalistisch)"
+    ],
+    [
+     "Werk auf dieser Website",
+     "Anmerkungen der <cite>Scofield Reference Bible</cite> (Ausgabe von 1917)"
+    ],
+    [
+     "Lizenz",
+     "Gemeinfrei"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "rashi",
+   "name": "Raschi",
+   "dates": "1040–1105",
+   "lede": "Rabbi Schlomo Jizchaki aus Troyes, der meiststudierte jüdische Kommentator der hebräischen Bibel.",
+   "body": [
+    "„Raschi“ ist ein Akronym seines Namens, Rabbi Schlomo Jizchaki. Er wurde in Troyes in der Champagne in Frankreich geboren, studierte an den großen jüdischen Lehrhäusern von Mainz und Worms im Rheinland und kehrte nach Troyes zurück, um dort eine eigene Schule zu gründen.",
+    "Er schrieb Kommentare zu fast der ganzen hebräischen Bibel und zum größten Teil des Babylonischen Talmuds. Sein Ziel war der einfache Wortsinn des Textes (<em>peshat</em>), kurz und klar erklärt, doch er griff auch auf die rabbinische Überlieferung (<em>midrash</em>) zurück, wo er sie für hilfreich hielt. Schwierige Wörter erläuterte er oft im Altfranzösischen seiner Zeit, sodass sein Werk auch eine Quelle für die Geschichte der französischen Sprache ist.",
+    "Sein Tora-Kommentar war das erste datierte Buch, das überhaupt auf Hebräisch gedruckt wurde (1475). Er erreichte auch christliche Leser: Der mittelalterliche Gelehrte Nikolaus von Lyra stützte sich stark auf Raschi, und über Lyra beeinflussten seine Deutungen Martin Luther und die Übersetzer der Reformation. Leser werden merken, dass er den Text als jüdischer, nicht als christlicher Lehrer liest – und gerade das macht ihn oft so nützlich für das Verständnis des Hebräischen."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Jüdisch (mittelalterliches Frankreich)"
+    ],
+    [
+     "Werk auf dieser Website",
+     "Raschis Kommentar zur hebräischen Bibel, auf Hebräisch mit einer englischen Übersetzung, die für <a href=\"https://rashicommentary.com/\">RashiCommentary.com</a> erstellt wurde"
+    ],
+    [
+     "Lizenz",
+     "Hebräischer Text gemeinfrei; englische Übersetzung der Gemeinfreiheit gewidmet (CC0)"
+    ]
+   ],
+   "cover": null
+  }
+ ],
+ "titlePages": {
+  "henry": {
+   "caption": "Titelblatt von Matthew Henrys <cite>Exposition of the Old and New Testament</cite>, erste amerikanische Ausgabe, Bd. 1 (Philadelphia, 1828)."
+  },
+  "jfb": {
+   "caption": "Titelblatt von Jamieson, Fausset und Browns <cite>Commentary, Critical and Explanatory, on the Old and New Testaments</cite>, Bd. 1 (Hartford, 1873)."
+  },
+  "clarke": {
+   "caption": "Titelblatt von Adam Clarkes Bibel mit <cite>a Commentary and Critical Notes</cite>, Bd. 1 (New York, 1843)."
+  },
+  "gill": {
+   "caption": "Titelblatt von John Gills <cite>Exposition of the Old Testament</cite>, Bd. 2 (London, 1764), gedruckt für den Verfasser."
+  },
+  "scofield": {
+   "caption": "Titelblatt von <cite>The Scofield Reference Bible</cite>, neue und verbesserte Ausgabe (New York: Oxford University Press, 1917)."
+  },
+  "kd": {
+   "caption": "Titelblatt von Keil und Delitzschs <cite>Biblical Commentary on the Old Testament</cite>, Bd. 1, Der Pentateuch (Edinburgh: T. &amp; T. Clark, 1869)."
+  },
+  "barnes": {
+   "caption": "Titelblatt von Albert Barnes’ <cite>Notes, Explanatory and Practical, on the Acts of the Apostles</cite>, 10. Auflage (New York, 1849)."
+  },
+  "rashi": {
+   "caption": "Der Anfang von Raschis Tora-Kommentar im Druck von Reggio di Calabria aus dem Jahr 1475, dem ersten datierten gedruckten hebräischen Buch."
+  }
+ },
+ "portraits": {
+  "henry": [
+   {
+    "alt": "Gestochenes Porträt von Matthew Henry",
+    "caption": "Matthew Henry, Stich von J. B. Longacre, Frontispiz der ersten amerikanischen Ausgabe seiner <cite>Exposition</cite> (Philadelphia, 1828).",
+    "label": "Scan im Internet Archive"
+   }
+  ],
+  "gill": [
+   {
+    "alt": "Gestochenes Porträt von John Gill",
+    "caption": "John Gill mit vierundsiebzig Jahren, Stich von Russell nach Chamberlin, Frontispiz zu John Rippons <cite>Brief Memoir of the Life and Writings of the Late Rev. John Gill</cite> (London, 1838).",
+    "label": "Scan im Internet Archive"
+   }
+  ],
+  "clarke": [
+   {
+    "alt": "Gestochenes Porträt von Adam Clarke",
+    "caption": "Adam Clarke, Stich von A. H. Ritchie nach Derby, Frontispiz zu <cite>The Life of the Rev. Adam Clarke</cite> (1859).",
+    "label": "Scan im Internet Archive"
+   }
+  ],
+  "barnes": [
+   {
+    "alt": "Gestochenes Porträt von Albert Barnes",
+    "caption": "Albert Barnes, Stich von John Sartain nach einem Gemälde von John Neagle (Philadelphia, 1837).",
+    "label": "Bild bei Wikimedia Commons"
+   }
+  ],
+  "kd": [
+   {
+    "alt": "Lithografiertes Porträt von Carl Friedrich Keil",
+    "caption": "Carl Friedrich Keil, Lithografie, Künstler unbekannt.",
+    "label": "Bild bei Wikimedia Commons"
+   },
+   {
+    "alt": "Gemaltes Porträt von Franz Delitzsch",
+    "caption": "Franz Delitzsch, Ölporträt, um 1890 (Institutum Judaicum Delitzschianum, Münster).",
+    "label": "Bild bei Wikimedia Commons"
+   }
+  ],
+  "jfb": [
+   {
+    "alt": "Gestochenes Porträt von David Brown",
+    "caption": "David Brown aus Aberdeen, um 1860, Stich. Gestochene oder gemalte Porträts von Robert Jamieson oder A. R. Fausset wurden nicht gefunden.",
+    "label": "Bild bei Wikimedia Commons"
+   }
+  ],
+  "rashi": [
+   {
+    "alt": "Darstellung Raschis, an einem Pult lesend",
+    "caption": "Raschi, wie ihn sich Meir Kunstadt auf einer Rosch-ha-Schana-Postkarte vorstellte, frühes 20. Jahrhundert. Aus Raschis eigener Lebenszeit ist kein Bildnis erhalten.",
+    "label": "Bild bei Wikimedia Commons"
+   }
+  ]
+ }
+}

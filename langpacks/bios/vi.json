@@ -1,0 +1,346 @@
+{
+ "ui": {
+  "crumbHome": "Học Kinh Thánh",
+  "commentators": "Các nhà giải kinh",
+  "back": "← Quay lại phần học Kinh Thánh",
+  "coverage": "Phạm vi",
+  "scanIA": "Bản quét trên Internet Archive",
+  "photoAlt": "Dick Clark cùng vợ và ba người con",
+  "indexIntro": "Các bộ giải kinh được cung cấp bên cạnh bản văn, và những người đã viết chúng. Một bộ giải kinh chỉ xuất hiện trong danh sách ở những chương mà nó thật sự bao gồm.",
+  "indexDesc": "Các nhà giải kinh được giới thiệu trong phần học Kinh Thánh của Reading His Word.",
+  "covSentence": "Trên trang web này, bộ giải kinh bao gồm {0}.",
+  "covAll": "mọi sách trong Kinh Thánh",
+  "covNT": "mọi sách trong Tân Ước",
+  "covOT": "mọi sách trong Cựu Ước",
+  "wholeOT": "toàn bộ Cựu Ước",
+  "wholeNT": "toàn bộ Tân Ước",
+  "exceptOT": "Cựu Ước, ngoại trừ {0}",
+  "exceptNT": "Tân Ước, ngoại trừ {0}",
+  "and": " và ",
+  "listSep": ", ",
+  "enNote": ""
+ },
+ "bios": [
+  {
+   "id": "dick",
+   "name": "Dick Clark",
+   "dates": "1981–",
+   "lede": "Giáo viên Trường Chúa Nhật, chấp sự, luật sư và người điều hành ReadingHisWord.com.",
+   "body": [
+    "Dick Clark tin nhận Đấng Christ làm Cứu Chúa của mình vào tháng Giêng năm 1986, ít lâu trước sinh nhật lần thứ năm. Ông lớn lên ở Slidell, Louisiana, là con cả trong năm người con trai của hai người tốt nghiệp Chủng viện Thần học Báp-tít New Orleans, và tại đó ông đạt danh hiệu Eagle Scout (cấp bậc cao nhất của Hướng đạo Hoa Kỳ).",
+    "Tại Hội thánh Báp-tít Southview ở Lincoln, Nebraska, ông phục vụ làm chấp sự, dẫn dắt ban an ninh và an toàn, và dạy lớp Trường Chúa Nhật dành cho người lớn, là nơi các dàn bài này được soạn ra. Chức vụ đầu tiên của ông là chơi vĩ cầm trong phần thánh ca đặc biệt, và trong nhiều năm, gia đình ông hướng dẫn một buổi thờ phượng hằng tháng tại một trung tâm chăm sóc và phục hồi chức năng ở Lincoln. Trong phong trào Hướng đạo, ông từng là trưởng đàn Ấu sinh (Cubmaster) và chủ tịch ủy ban của một thiếu đoàn.",
+    "Ông tốt nghiệp Đại học Auburn và Trường Luật thuộc Đại học Suffolk. Ông từng làm cố vấn chính sách cho Thống đốc bang Nebraska Dave Heineman, làm cố vấn pháp lý cho hai ủy ban của Cơ quan Lập pháp Nebraska, và hành nghề bào chữa hình sự cùng luật về súng đạn trước khi gia nhập Hiệp hội Súng trường Quốc gia (NRA) với chức vụ phó tổng cố vấn pháp lý vào năm 2026. Ông là đồng tác giả cuốn <cite>Faith Seeking Freedom</cite> (Libertarian Christian Institute, 2026). Ông và vợ là Justina có hai con trai và một con gái."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Báp-tít"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "Các dàn bài học Trường Chúa Nhật, được cung cấp như lời giải kinh cho mỗi chương mà một trong các dàn bài ấy đề cập"
+    ],
+    [
+     "Đọc ở đâu",
+     "<a href=\"/\">Thư viện ReadingHisWord.com</a>, theo loạt bài, hoặc qua email bằng một <a href=\"/subscribe/\">kế hoạch đọc</a>"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng (CC0)"
+    ]
+   ],
+   "cover": "Các dàn bài được tự động bổ sung khi những bài học mới được soạn."
+  },
+  {
+   "id": "henry",
+   "name": "Matthew Henry",
+   "dates": "1662–1714",
+   "lede": "Bộ giải kinh tĩnh nguyện được đọc nhiều nhất trong tiếng Anh.",
+   "body": [
+    "Matthew Henry sinh tại Broad Oak, nơi giáp ranh giữa Anh và xứ Wales, là con trai của Philip Henry, một trong khoảng hai nghìn mục sư bị khai trừ khỏi Giáo hội Anh theo Đạo luật Thống nhất năm 1662. Ông được cha dạy dỗ tại nhà, học luật tại Gray’s Inn ở Luân Đôn, rồi chuyển sang chức vụ mục sư.",
+    "Được tấn phong năm 1687, ông chăn dắt một hội chúng Trưởng Lão (thuộc phái Không Theo Quốc Giáo) ở Chester trong hai mươi lăm năm, giảng giải lần lượt khắp Kinh Thánh trong các bài giảng Chúa Nhật. Năm 1712, ông chuyển đến một hội chúng ở Hackney, gần Luân Đôn. Ông qua đời năm 1714 tại Nantwich, trên đường trở về từ Chester, hưởng thọ năm mươi mốt tuổi.",
+    "Bộ <cite>Exposition of the Old and New Testaments</cite> (Giải nghĩa Cựu Ước và Tân Ước) của ông bắt đầu được xuất bản từ năm 1708. Chính Henry hoàn tất phần từ Sáng Thế Ký đến Công Vụ Các Sứ Đồ; sau khi ông qua đời, một nhóm mục sư thuộc phái Không Theo Quốc Giáo đã hoàn thành phần từ Rô-ma đến Khải Huyền, dựa trên ghi chép của ông và theo phương pháp của ông. Bộ sách ấm áp, thực tiễn và mang tính tĩnh nguyện hơn là chuyên môn: ông rút ra điều mỗi phân đoạn dạy về Đức Chúa Trời và cách người đọc nên sống. George Whitefield đã quỳ gối đọc bộ sách này, và Charles Spurgeon khuyên mọi mục sư hãy đọc trọn ít nhất một lần."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Trưởng Lão Anh (Không Theo Quốc Giáo)"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "<cite>Exposition of the Old and New Testaments</cite> (ấn bản đầy đủ, không rút gọn)"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "jfb",
+   "name": "Jamieson, Fausset và Brown",
+   "dates": "1871",
+   "lede": "Bộ giải kinh từng câu gọn gàng của ba mục sư người Anh, kết hợp sự chú tâm cẩn thận vào bản văn với niềm xác tín Tin Lành.",
+   "body": [
+    "<strong>Robert Jamieson</strong> (1802–1880) là mục sư của Giáo hội Scotland, nhiều năm phục vụ tại giáo xứ St. Paul ở Glasgow, và được bầu làm chủ tọa Đại Hội đồng của giáo hội ấy. Ông viết phần từ Sáng Thế Ký đến Ê-xơ-tê.",
+    "<strong>Andrew Robert Fausset</strong> (1821–1910) sinh ở Ireland, học tại Trinity College ở Dublin, và làm mục sư quản nhiệm (rector) của Giáo hội Anh ở York. Là một học giả cổ điển, ông viết phần từ Gióp đến Ma-la-chi và từ 1 Cô-rinh-tô đến Khải Huyền.",
+    "<strong>David Brown</strong> (1803–1897) gia nhập Giáo hội Tự do Scotland khi giáo hội này được thành lập năm 1843 và trở thành viện trưởng trường thần học của giáo hội ấy tại Aberdeen. Ông viết phần các sách Phúc Âm, Công Vụ và Rô-ma.",
+    "Bộ <cite>Commentary, Critical and Explanatory, on the Whole Bible</cite> (Giải kinh phê bình và giải thích toàn bộ Kinh Thánh) của họ đã cô đọng một công trình lớn hơn gồm sáu tập thành một hình thức mà mục sư hay giáo viên có thể luôn để bên cạnh. Các chú giải ngắn gọn, giải thích từ ngữ và cụm từ, và hướng người đọc đến các phân đoạn song song. Đây vẫn là một trong những bộ giải kinh xưa được tham khảo nhiều nhất."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Trưởng Lão Scotland và Anh giáo"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "<cite>Commentary, Critical and Explanatory, on the Whole Bible</cite> (1871)"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "clarke",
+   "name": "Adam Clarke",
+   "dates": "c. 1760–1832",
+   "lede": "Học giả Giám Lý đã mất khoảng bốn mươi năm để viết bộ giải kinh của mình.",
+   "body": [
+    "Adam Clarke sinh tại hạt Londonderry, miền bắc Ireland. Được biến đổi qua sự giảng dạy của phái Giám Lý, ông được John Wesley gửi đến trường của Wesley ở Kingswood và năm 1782 được bổ nhiệm làm nhà truyền đạo lưu động. Ông phục vụ các hạt truyền giáo khắp nước Anh và quần đảo Channel, và ba lần được bầu làm chủ tịch Hội nghị Giám Lý Wesley.",
+    "Phần lớn là tự học, Clarke trở thành một trong những nhà ngôn ngữ học hàng đầu thời ấy, đọc được tiếng Hê-bơ-rơ, tiếng Hy Lạp, tiếng Syriac, tiếng Ả Rập và nhiều ngôn ngữ khác. Ông làm việc với các bản chép tay phương Đông cho chính phủ Anh và ủng hộ Thánh Kinh Hội Anh Quốc và Hải Ngoại.",
+    "Bộ <cite>Commentary on the Holy Scriptures</cite> (Giải kinh Kinh Thánh) của ông ra đời gồm tám tập, từ năm 1810 đến 1826. Bộ sách uyên bác và bao quát, sử dụng các ngôn ngữ cổ, lịch sử và khoa học tự nhiên, và phản ánh thần học Wesley, Arminius. Clarke qua đời vì bệnh tả tại Luân Đôn năm 1832."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Giám Lý Wesley"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "<cite>Commentary on the Holy Scriptures</cite> (1810–1826)"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "gill",
+   "name": "John Gill",
+   "dates": "1697–1771",
+   "lede": "Mục sư Báp-tít và học giả tiếng Hê-bơ-rơ, người đầu tiên viết bộ giải kinh từng câu cho toàn bộ Kinh Thánh.",
+   "body": [
+    "John Gill sinh tại Kettering, Northamptonshire. Vì là người Bất Đồng (Dissenter) nên bị cấm vào đại học, ông tự học tiếng La-tinh, Hy Lạp và Hê-bơ-rơ, và về sau trở thành một trong những học giả Anh giỏi nhất về văn chương ra-bi, bao gồm các bản Targum, sách Talmud và các nhà giải kinh Do Thái thời Trung Cổ.",
+    "Năm 1720, ông trở thành mục sư của một hội thánh Báp-tít Đặc Thù (Particular Baptist) ở Southwark, Luân Đôn, và phục vụ hội thánh ấy hơn năm mươi năm cho đến khi qua đời. Về sau, chính hội chúng này đã mời Charles Spurgeon làm mục sư và trở thành Metropolitan Tabernacle.",
+    "Bộ <cite>Exposition of the New Testament</cite> (1746–1748) và <cite>Exposition of the Old Testament</cite> (1748–1763) của Gill giải nghĩa toàn bộ Kinh Thánh từng câu một, thường trích dẫn các nguồn Do Thái về ý nghĩa của một từ hay một phong tục. Ông cũng viết <cite>A Body of Doctrinal Divinity</cite>. Về thần học, ông là một người Calvin kiên định; việc quan điểm của ông ảnh hưởng thế nào đến sự mời gọi tự do của Phúc Âm đến nay vẫn còn được tranh luận."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Báp-tít Đặc Thù (Cải Chánh)"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "<cite>Exposition of the Old and New Testaments</cite>"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "barnes",
+   "name": "Albert Barnes",
+   "dates": "1798–1870",
+   "lede": "Mục sư người Mỹ có những ghi chú đơn giản, thực tiễn được viết cho giáo viên Trường Chúa Nhật và các gia đình.",
+   "body": [
+    "Albert Barnes sinh tại Rome, New York, học tại Hamilton College và Chủng viện Thần học Princeton, rồi được tấn phong mục sư Trưởng Lão. Sau thời gian làm mục sư ở Morristown, New Jersey, ông phục vụ Hội thánh Trưởng Lão Thứ Nhất ở Philadelphia từ năm 1830 đến 1867.",
+    "Ông viết bộ <cite>Notes, Explanatory and Practical</cite> (Ghi chú giải thích và thực hành) vào những giờ sáng sớm, trước khi bắt đầu công việc mục vụ. Bộ sách được viết để giáo viên Trường Chúa Nhật, cha mẹ và người đọc bình thường có thể hiểu bản văn, và ngay khi ông còn sống đã bán được hơn một triệu bản. Về sau, ông cũng viết ghi chú cho một số sách Cựu Ước.",
+    "Barnes là một lãnh đạo của phái Trưởng Lão “Trường Mới” (New School); năm 1835 ông bị xét xử vì tội dị giáo và được tha bổng. Ông cũng là người công khai phản đối chế độ nô lệ và đã viết cả một cuốn sách dựa trên Kinh Thánh để lập luận chống lại nó."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Trưởng Lão Mỹ"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "<cite>Notes on the New Testament</cite>"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "kd",
+   "name": "Keil và Delitzsch",
+   "dates": "1861–1875 (German); English translation by T. & T. Clark",
+   "lede": "Bộ giải kinh học thuật bảo thủ tiêu chuẩn về Cựu Ước trong hơn một thế kỷ.",
+   "body": [
+    "<strong>Carl Friedrich Keil</strong> (1807–1888) học với E. W. Hengstenberg ở Berlin và giảng dạy hai mươi lăm năm tại đại học Dorpat (nay là Tartu, Estonia). Là một tín hữu Lutheran giữ vững tín điều, ông bênh vực độ tin cậy lịch sử của Cựu Ước. Ông viết phần lớn bộ giải kinh: Ngũ Kinh, các sách lịch sử, Giê-rê-mi, Ê-xê-chi-ên, Đa-ni-ên và các Tiểu Tiên Tri.",
+    "<strong>Franz Delitzsch</strong> (1813–1890) giảng dạy tại Rostock, Erlangen và Leipzig, và là một trong những nhà Hê-bơ-rơ học hàng đầu của thế kỷ ấy. Ông am hiểu sâu sắc văn chương ra-bi, dịch Tân Ước sang tiếng Hê-bơ-rơ, và lập một học viện ở Leipzig nhằm giúp Cơ Đốc nhân hiểu Do Thái giáo. Ông viết phần Gióp, Thi Thiên, Châm Ngôn, Truyền Đạo, Nhã Ca và Ê-sai.",
+    "Bộ <cite>Biblical Commentary on the Old Testament</cite> (Giải kinh Cựu Ước) của họ bám sát bản văn Hê-bơ-rơ, ngữ pháp và lịch sử, đồng thời đọc Cựu Ước như Kinh Thánh của Cơ Đốc giáo."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Lutheran Đức"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "<cite>Biblical Commentary on the Old Testament</cite> (bản dịch tiếng Anh)"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "scofield",
+   "name": "C. I. Scofield",
+   "dates": "1843–1921",
+   "lede": "Các chú giải tham khảo của ông đã định hình cách nhiều thế hệ tín hữu Tin Lành Mỹ đọc Kinh Thánh, nhất là lời tiên tri.",
+   "body": [
+    "Cyrus Ingerson Scofield sinh ở Michigan và lớn lên ở Tennessee. Ông phục vụ trong quân đội Liên minh miền Nam, sau đó học luật, làm nghị sĩ cơ quan lập pháp bang Kansas và có thời gian ngắn làm Biện lý Liên bang Hoa Kỳ tại Kansas. Thời trẻ, ông gặp những rắc rối về pháp lý và tài chính mà những người phê bình vẫn còn nhắc đến.",
+    "Ông tuyên xưng đức tin nơi Đấng Christ tại St. Louis năm 1879 và được mục sư Trưởng Lão James H. Brookes môn đồ hóa. Được tấn phong mục sư Giáo đoàn (Congregational), ông chăn dắt Hội thánh Giáo đoàn Thứ Nhất ở Dallas và sau đó một hội thánh ở Northfield, Massachusetts, đồng thời lập một khóa học Kinh Thánh hàm thụ.",
+    "Bộ <cite>Scofield Reference Bible</cite> (Kinh Thánh tham khảo Scofield) được Oxford University Press xuất bản năm 1909 và hiệu đính năm 1917. Các chú giải, in bên cạnh bản văn King James, giới thiệu từng sách, định nghĩa các thuật ngữ then chốt và theo dõi các chủ đề xuyên suốt Kinh Thánh. Chúng đã phổ biến thuyết tiền thiên hy niên theo thuyết thời kỳ (dispensationalism), và nhiều người đọc lần đầu biết đến hệ thống ấy qua các chú giải này. Các chú giải năm 1917 thuộc phạm vi công cộng; các bản hiệu đính về sau thì không."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Tin Lành Mỹ (thuyết thời kỳ)"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "Chú giải của <cite>Scofield Reference Bible</cite> (ấn bản 1917)"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "rashi",
+   "name": "Rashi",
+   "dates": "1040–1105",
+   "lede": "Ra-bi Shlomo Yitzchaki ở Troyes, nhà giải kinh Do Thái về Kinh Thánh Hê-bơ-rơ được nghiên cứu rộng rãi nhất.",
+   "body": [
+    "“Rashi” là chữ viết tắt tên của ông, Rabbi Shlomo Yitzchaki. Ông sinh tại Troyes, vùng Champagne nước Pháp, học tại các học viện Do Thái lớn ở Mainz và Worms thuộc vùng Rhineland, rồi trở về Troyes lập trường riêng.",
+    "Ông viết giải kinh cho gần như toàn bộ Kinh Thánh Hê-bơ-rơ và phần lớn sách Talmud Babylon. Mục tiêu của ông là nghĩa đen, đơn giản của bản văn (<em>peshat</em>), được giải thích ngắn gọn và rõ ràng, dù ông cũng dùng đến truyền thống ra-bi (<em>midrash</em>) khi thấy hữu ích. Ông thường chú nghĩa những từ khó bằng tiếng Pháp cổ thời ấy, nên tác phẩm của ông cũng là một nguồn tư liệu cho lịch sử tiếng Pháp.",
+    "Bộ giải kinh Torah của ông là cuốn sách có ghi niên đại đầu tiên từng được in bằng tiếng Hê-bơ-rơ (1475). Tác phẩm cũng đến với người đọc Cơ Đốc: học giả thời Trung Cổ Nicholas xứ Lyra dựa nhiều vào Rashi, và qua Lyra, những cách hiểu của ông đã ảnh hưởng đến Martin Luther và các dịch giả thời Cải Chánh. Người đọc sẽ thấy ông đọc bản văn như một thầy dạy Do Thái chứ không phải Cơ Đốc nhân, và chính điều đó thường làm cho ông hữu ích trong việc hiểu tiếng Hê-bơ-rơ."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Do Thái (Pháp thời Trung Cổ)"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "Giải kinh của Rashi về Kinh Thánh Hê-bơ-rơ, bằng tiếng Hê-bơ-rơ kèm bản dịch tiếng Anh được soạn cho <a href=\"https://rashicommentary.com/\">RashiCommentary.com</a>"
+    ],
+    [
+     "Giấy phép",
+     "Bản văn Hê-bơ-rơ thuộc phạm vi công cộng; bản dịch tiếng Anh được hiến tặng vào phạm vi công cộng (CC0)"
+    ]
+   ],
+   "cover": null
+  }
+ ],
+ "titlePages": {
+  "henry": {
+   "caption": "Trang tựa của bộ <cite>Exposition of the Old and New Testament</cite> của Matthew Henry, ấn bản Mỹ đầu tiên, tập 1 (Philadelphia, 1828)."
+  },
+  "jfb": {
+   "caption": "Trang tựa của bộ <cite>Commentary, Critical and Explanatory, on the Old and New Testaments</cite> của Jamieson, Fausset và Brown, tập 1 (Hartford, 1873)."
+  },
+  "clarke": {
+   "caption": "Trang tựa cuốn Kinh Thánh của Adam Clarke với <cite>a Commentary and Critical Notes</cite>, tập 1 (New York, 1843)."
+  },
+  "gill": {
+   "caption": "Trang tựa của bộ <cite>Exposition of the Old Testament</cite> của John Gill, tập 2 (Luân Đôn, 1764), in cho tác giả."
+  },
+  "scofield": {
+   "caption": "Trang tựa của <cite>The Scofield Reference Bible</cite>, ấn bản mới có bổ sung (New York: Oxford University Press, 1917)."
+  },
+  "kd": {
+   "caption": "Trang tựa của bộ <cite>Biblical Commentary on the Old Testament</cite> của Keil và Delitzsch, tập 1, Ngũ Kinh (Edinburgh: T. &amp; T. Clark, 1869)."
+  },
+  "barnes": {
+   "caption": "Trang tựa của <cite>Notes, Explanatory and Practical, on the Acts of the Apostles</cite> của Albert Barnes, ấn bản thứ 10 (New York, 1849)."
+  },
+  "rashi": {
+   "caption": "Phần mở đầu bộ giải kinh Torah của Rashi trong bản in tại Reggio di Calabria năm 1475, cuốn sách tiếng Hê-bơ-rơ in có ghi niên đại đầu tiên."
+  }
+ },
+ "portraits": {
+  "henry": [
+   {
+    "alt": "Chân dung khắc của Matthew Henry",
+    "caption": "Matthew Henry, tranh khắc của J. B. Longacre, tranh đầu sách ấn bản Mỹ đầu tiên của bộ <cite>Exposition</cite> (Philadelphia, 1828).",
+    "label": "Bản quét trên Internet Archive"
+   }
+  ],
+  "gill": [
+   {
+    "alt": "Chân dung khắc của John Gill",
+    "caption": "John Gill lúc bảy mươi bốn tuổi, tranh khắc của Russell theo Chamberlin, tranh đầu sách cuốn <cite>Brief Memoir of the Life and Writings of the Late Rev. John Gill</cite> của John Rippon (Luân Đôn, 1838).",
+    "label": "Bản quét trên Internet Archive"
+   }
+  ],
+  "clarke": [
+   {
+    "alt": "Chân dung khắc của Adam Clarke",
+    "caption": "Adam Clarke, tranh khắc của A. H. Ritchie theo Derby, tranh đầu sách cuốn <cite>The Life of the Rev. Adam Clarke</cite> (1859).",
+    "label": "Bản quét trên Internet Archive"
+   }
+  ],
+  "barnes": [
+   {
+    "alt": "Chân dung khắc của Albert Barnes",
+    "caption": "Albert Barnes, tranh khắc của John Sartain theo một bức họa của John Neagle (Philadelphia, 1837).",
+    "label": "Hình ảnh trên Wikimedia Commons"
+   }
+  ],
+  "kd": [
+   {
+    "alt": "Chân dung in thạch bản của Carl Friedrich Keil",
+    "caption": "Carl Friedrich Keil, tranh in thạch bản, không rõ họa sĩ.",
+    "label": "Hình ảnh trên Wikimedia Commons"
+   },
+   {
+    "alt": "Chân dung sơn của Franz Delitzsch",
+    "caption": "Franz Delitzsch, chân dung sơn dầu, khoảng năm 1890 (Institutum Judaicum Delitzschianum, Münster).",
+    "label": "Hình ảnh trên Wikimedia Commons"
+   }
+  ],
+  "jfb": [
+   {
+    "alt": "Chân dung khắc của David Brown",
+    "caption": "David Brown ở Aberdeen, khoảng năm 1860, tranh khắc. Chưa tìm thấy chân dung khắc hay sơn nào của Robert Jamieson hoặc A. R. Fausset.",
+    "label": "Hình ảnh trên Wikimedia Commons"
+   }
+  ],
+  "rashi": [
+   {
+    "alt": "Hình minh họa Rashi đang đọc sách bên bàn",
+    "caption": "Rashi theo sự hình dung của Meir Kunstadt trên một tấm bưu thiếp Rosh Hashanah, đầu thập niên 1900. Không còn bức chân dung nào từ chính thời Rashi.",
+    "label": "Hình ảnh trên Wikimedia Commons"
+   }
+  ]
+ }
+}

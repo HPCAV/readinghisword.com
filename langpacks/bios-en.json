@@ -1,0 +1,346 @@
+{
+ "ui": {
+  "crumbHome": "Bible study",
+  "commentators": "Commentators",
+  "back": "← Back to the Bible study",
+  "coverage": "Coverage",
+  "scanIA": "Scan at the Internet Archive",
+  "photoAlt": "Dick Clark with his wife and three children",
+  "indexIntro": "The commentaries offered beside the text, and the people who wrote them. A commentary appears in the list only for chapters it actually covers.",
+  "indexDesc": "The commentators offered in the Reading His Word Bible study.",
+  "covSentence": "On this site, the commentary covers {0}.",
+  "covAll": "every book of the Bible",
+  "covNT": "every book of the New Testament",
+  "covOT": "every book of the Old Testament",
+  "wholeOT": "the whole Old Testament",
+  "wholeNT": "the whole New Testament",
+  "exceptOT": "the Old Testament except {0}",
+  "exceptNT": "the New Testament except {0}",
+  "and": " and ",
+  "listSep": ", ",
+  "enNote": ""
+ },
+ "bios": [
+  {
+   "id": "dick",
+   "name": "Dick Clark",
+   "dates": "1981–",
+   "lede": "Sunday School teacher, deacon, attorney, and operator of ReadingHisWord.com.",
+   "body": [
+    "Dick Clark trusted Christ as his Savior in January 1986, shortly before his fifth birthday. He grew up in Slidell, Louisiana, the oldest of five sons of two New Orleans Baptist Theological Seminary graduates, and earned his Eagle Scout award there.",
+    "At Southview Baptist Church in Lincoln, Nebraska, he served as a deacon, led the safety and security ministry, and taught the adult Sunday School class these outlines come from. His first ministry was playing violin for special music, and for years his family led a monthly worship service at a Lincoln nursing and rehabilitation center. In Scouting he has served as a Cubmaster and a troop committee chair.",
+    "He is a graduate of Auburn University and Suffolk University Law School. He worked as a policy advisor to Nebraska Governor Dave Heineman, served as legal counsel to two committees of the Nebraska Legislature, and practiced criminal defense and firearms law before joining the National Rifle Association as an assistant general counsel in 2026. He co-wrote <cite>Faith Seeking Freedom</cite> (Libertarian Christian Institute, 2026). He and his wife Justina have two sons and a daughter."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Baptist"
+    ],
+    [
+     "Work on this site",
+     "Sunday School lesson outlines, offered as a commentary on every chapter one of them covers"
+    ],
+    [
+     "Where to read them",
+     "<a href=\"/\">The ReadingHisWord.com library</a>, by series, or by email through a <a href=\"/subscribe/\">reading plan</a>"
+    ],
+    [
+     "License",
+     "Public domain (CC0)"
+    ]
+   ],
+   "cover": "Outlines are added automatically as new lessons are written."
+  },
+  {
+   "id": "henry",
+   "name": "Matthew Henry",
+   "dates": "1662–1714",
+   "lede": "The most widely read devotional commentary in the English language.",
+   "body": [
+    "Matthew Henry was born at Broad Oak, on the border of England and Wales, the son of Philip Henry, one of some two thousand ministers ejected from the Church of England by the Act of Uniformity of 1662. He was taught at home by his father, studied law at Gray’s Inn in London, and then turned to the ministry.",
+    "Ordained in 1687, he served a Presbyterian (Nonconformist) congregation in Chester for twenty-five years, preaching through the Bible in his Sunday expositions. In 1712 he moved to a congregation at Hackney, near London. He died in 1714 at Nantwich, on a journey back from Chester, at fifty-one.",
+    "His <cite>Exposition of the Old and New Testaments</cite> began appearing in 1708. Henry finished Genesis through Acts himself; after his death, a group of Nonconformist ministers completed Romans through Revelation, working from his notes and following his method. It is warm, practical and devotional rather than technical: he draws out what each passage teaches about God and how the reader should live. George Whitefield read it on his knees, and Charles Spurgeon urged every minister to read it through at least once."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "English Presbyterian (Nonconformist)"
+    ],
+    [
+     "Work on this site",
+     "<cite>Exposition of the Old and New Testaments</cite> (the complete, unabridged edition)"
+    ],
+    [
+     "License",
+     "Public domain"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "jfb",
+   "name": "Jamieson, Fausset & Brown",
+   "dates": "1871",
+   "lede": "A compact verse-by-verse commentary by three British ministers, combining careful attention to the text with evangelical conviction.",
+   "body": [
+    "<strong>Robert Jamieson</strong> (1802–1880) was a minister of the Church of Scotland, for many years at St. Paul’s parish in Glasgow, and was elected moderator of its General Assembly. He wrote on Genesis through Esther.",
+    "<strong>Andrew Robert Fausset</strong> (1821–1910) was born in Ireland, educated at Trinity College, Dublin, and served as a Church of England rector in York. A classical scholar, he wrote on Job through Malachi and on 1 Corinthians through Revelation.",
+    "<strong>David Brown</strong> (1803–1897) joined the Free Church of Scotland at its founding in 1843 and became principal of its college in Aberdeen. He wrote on the Gospels, Acts and Romans.",
+    "Their <cite>Commentary, Critical and Explanatory, on the Whole Bible</cite> condensed a larger six-volume work into a form a pastor or teacher could keep at hand. Its notes are short, explain words and phrases, and point readers to parallel passages. It remains one of the most consulted older commentaries."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Scottish Presbyterian and Anglican"
+    ],
+    [
+     "Work on this site",
+     "<cite>Commentary, Critical and Explanatory, on the Whole Bible</cite> (1871)"
+    ],
+    [
+     "License",
+     "Public domain"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "clarke",
+   "name": "Adam Clarke",
+   "dates": "c. 1760–1832",
+   "lede": "Methodist scholar whose commentary took him some forty years to write.",
+   "body": [
+    "Adam Clarke was born in County Londonderry, in the north of Ireland. Converted under Methodist preaching, he was sent by John Wesley to Wesley’s school at Kingswood and in 1782 appointed a traveling preacher. He served circuits across Britain and the Channel Islands and was three times elected president of the Wesleyan Methodist Conference.",
+    "Largely self-taught, Clarke became one of the leading linguists of his day, reading Hebrew, Greek, Syriac, Arabic and other languages. He worked on oriental manuscripts for the British government and supported the British and Foreign Bible Society.",
+    "His <cite>Commentary on the Holy Scriptures</cite> appeared in eight volumes from 1810 to 1826. It is learned and wide-ranging, drawing on ancient languages, history and the natural sciences, and it reflects Wesleyan, Arminian theology. Clarke died of cholera in London in 1832."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Wesleyan Methodist"
+    ],
+    [
+     "Work on this site",
+     "<cite>Commentary on the Holy Scriptures</cite> (1810–1826)"
+    ],
+    [
+     "License",
+     "Public domain"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "gill",
+   "name": "John Gill",
+   "dates": "1697–1771",
+   "lede": "Baptist pastor and Hebrew scholar, the first to write a verse-by-verse commentary on the whole Bible.",
+   "body": [
+    "John Gill was born in Kettering, Northamptonshire. Barred from university as a Dissenter, he taught himself Latin, Greek and Hebrew, and later became one of the best English scholars of rabbinic literature, including the Targums, the Talmud and the medieval Jewish commentators.",
+    "In 1720 he became pastor of a Particular Baptist church in Southwark, London, and served it for more than fifty years until his death. The same congregation later called Charles Spurgeon as its pastor and became the Metropolitan Tabernacle.",
+    "Gill’s <cite>Exposition of the New Testament</cite> (1746–1748) and <cite>Exposition of the Old Testament</cite> (1748–1763) cover the entire Bible verse by verse, often citing Jewish sources on the meaning of a word or custom. He also wrote <cite>A Body of Doctrinal Divinity</cite>. Theologically he was a strong Calvinist; how his views bore on the free offer of the gospel is still debated."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Particular (Reformed) Baptist"
+    ],
+    [
+     "Work on this site",
+     "<cite>Exposition of the Old and New Testaments</cite>"
+    ],
+    [
+     "License",
+     "Public domain"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "barnes",
+   "name": "Albert Barnes",
+   "dates": "1798–1870",
+   "lede": "American pastor whose plain, practical notes were written for Sunday School teachers and families.",
+   "body": [
+    "Albert Barnes was born in Rome, New York, studied at Hamilton College and Princeton Theological Seminary, and was ordained a Presbyterian minister. After a pastorate in Morristown, New Jersey, he served the First Presbyterian Church of Philadelphia from 1830 to 1867.",
+    "He wrote his <cite>Notes, Explanatory and Practical</cite> in the early morning hours, before his pastoral work began. They were written so that Sunday School teachers, parents and ordinary readers could understand the text, and they sold well over a million copies in his lifetime. He later wrote notes on several Old Testament books as well.",
+    "Barnes was a leader of the “New School” Presbyterians; he was tried for heresy in 1835 and acquitted. He was also an outspoken opponent of slavery and wrote a book-length case against it from Scripture."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "American Presbyterian"
+    ],
+    [
+     "Work on this site",
+     "<cite>Notes on the New Testament</cite>"
+    ],
+    [
+     "License",
+     "Public domain"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "kd",
+   "name": "Keil & Delitzsch",
+   "dates": "1861–1875 (German); English translation by T. & T. Clark",
+   "lede": "The standard conservative scholarly commentary on the Old Testament for more than a century.",
+   "body": [
+    "<strong>Carl Friedrich Keil</strong> (1807–1888) studied under E. W. Hengstenberg in Berlin and taught for twenty-five years at the university of Dorpat (now Tartu, Estonia). A confessional Lutheran, he defended the historical reliability of the Old Testament. He wrote most of the commentary: the Pentateuch, the historical books, Jeremiah, Ezekiel, Daniel and the Minor Prophets.",
+    "<strong>Franz Delitzsch</strong> (1813–1890) taught at Rostock, Erlangen and Leipzig and was one of the leading Hebraists of his century. He knew the rabbinic literature deeply, translated the New Testament into Hebrew, and founded an institute in Leipzig to help Christians understand Judaism. He wrote on Job, Psalms, Proverbs, Ecclesiastes, the Song of Songs and Isaiah.",
+    "Their <cite>Biblical Commentary on the Old Testament</cite> works closely with the Hebrew text, grammar and history, while reading the Old Testament as Christian Scripture."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "German Lutheran"
+    ],
+    [
+     "Work on this site",
+     "<cite>Biblical Commentary on the Old Testament</cite> (English translation)"
+    ],
+    [
+     "License",
+     "Public domain"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "scofield",
+   "name": "C. I. Scofield",
+   "dates": "1843–1921",
+   "lede": "His reference notes shaped how generations of American evangelicals read the Bible, especially prophecy.",
+   "body": [
+    "Cyrus Ingerson Scofield was born in Michigan and grew up in Tennessee. He served in the Confederate army, then studied law, served in the Kansas legislature and was briefly U.S. Attorney for Kansas. His early life included legal and financial troubles that critics still point to.",
+    "He professed faith in Christ in St. Louis in 1879 and was discipled by the Presbyterian pastor James H. Brookes. Ordained a Congregational minister, he pastored the First Congregational Church of Dallas and later a church in Northfield, Massachusetts, and founded a Bible correspondence course.",
+    "The <cite>Scofield Reference Bible</cite> was published by Oxford University Press in 1909 and revised in 1917. Its notes, printed alongside the King James text, introduce each book, define key terms and trace themes across Scripture. They popularized dispensational premillennialism, and many readers met that system first through these notes. The 1917 notes are in the public domain; later revisions are not."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "American evangelical (dispensational)"
+    ],
+    [
+     "Work on this site",
+     "<cite>Scofield Reference Bible</cite> notes (1917 edition)"
+    ],
+    [
+     "License",
+     "Public domain"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "rashi",
+   "name": "Rashi",
+   "dates": "1040–1105",
+   "lede": "Rabbi Shlomo Yitzchaki of Troyes, the most widely studied Jewish commentator on the Hebrew Bible.",
+   "body": [
+    "“Rashi” is an acronym of his name, Rabbi Shlomo Yitzchaki. He was born in Troyes, in the Champagne region of France, studied in the great Jewish academies of Mainz and Worms in the Rhineland, and returned to Troyes to found his own school.",
+    "He wrote commentaries on nearly the whole Hebrew Bible and on most of the Babylonian Talmud. His aim was the plain sense of the text (<em>peshat</em>), explained briefly and clearly, though he also drew on the rabbinic tradition (<em>midrash</em>) where he thought it helped. He often glossed hard words in the Old French of his day, which makes his work a source for the history of French as well.",
+    "His Torah commentary was the first dated book ever printed in Hebrew (1475). It reached Christian readers too: the medieval scholar Nicholas of Lyra relied on Rashi heavily, and through Lyra his readings influenced Martin Luther and the Reformation translators. Readers will find that he reads the text as a Jewish teacher, not a Christian one, which is often exactly what makes him useful for understanding the Hebrew."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Jewish (medieval French)"
+    ],
+    [
+     "Work on this site",
+     "Rashi’s commentary on the Hebrew Bible, in Hebrew with an English translation prepared for <a href=\"https://rashicommentary.com/\">RashiCommentary.com</a>"
+    ],
+    [
+     "License",
+     "Hebrew text public domain; English translation dedicated to the public domain (CC0)"
+    ]
+   ],
+   "cover": null
+  }
+ ],
+ "titlePages": {
+  "henry": {
+   "caption": "Title page of Matthew Henry’s <cite>Exposition of the Old and New Testament</cite>, first American edition, vol. 1 (Philadelphia, 1828)."
+  },
+  "jfb": {
+   "caption": "Title page of Jamieson, Fausset and Brown’s <cite>Commentary, Critical and Explanatory, on the Old and New Testaments</cite>, vol. 1 (Hartford, 1873)."
+  },
+  "clarke": {
+   "caption": "Title page of Adam Clarke’s Bible with <cite>a Commentary and Critical Notes</cite>, vol. 1 (New York, 1843)."
+  },
+  "gill": {
+   "caption": "Title page of John Gill’s <cite>Exposition of the Old Testament</cite>, vol. 2 (London, 1764), printed for the author."
+  },
+  "scofield": {
+   "caption": "Title page of <cite>The Scofield Reference Bible</cite>, new and improved edition (New York: Oxford University Press, 1917)."
+  },
+  "kd": {
+   "caption": "Title page of Keil and Delitzsch’s <cite>Biblical Commentary on the Old Testament</cite>, vol. 1, The Pentateuch (Edinburgh: T. &amp; T. Clark, 1869)."
+  },
+  "barnes": {
+   "caption": "Title page of Albert Barnes’s <cite>Notes, Explanatory and Practical, on the Acts of the Apostles</cite>, 10th edition (New York, 1849)."
+  },
+  "rashi": {
+   "caption": "The opening of Rashi’s commentary on the Torah as printed at Reggio di Calabria in 1475, the first dated printed Hebrew book."
+  }
+ },
+ "portraits": {
+  "henry": [
+   {
+    "alt": "Engraved portrait of Matthew Henry",
+    "caption": "Matthew Henry, engraved by J. B. Longacre, frontispiece to the first American edition of his <cite>Exposition</cite> (Philadelphia, 1828).",
+    "label": "Scan at the Internet Archive"
+   }
+  ],
+  "gill": [
+   {
+    "alt": "Engraved portrait of John Gill",
+    "caption": "John Gill at seventy-four, engraved by Russell after Chamberlin, frontispiece to John Rippon’s <cite>Brief Memoir of the Life and Writings of the Late Rev. John Gill</cite> (London, 1838).",
+    "label": "Scan at the Internet Archive"
+   }
+  ],
+  "clarke": [
+   {
+    "alt": "Engraved portrait of Adam Clarke",
+    "caption": "Adam Clarke, engraved by A. H. Ritchie after Derby, frontispiece to <cite>The Life of the Rev. Adam Clarke</cite> (1859).",
+    "label": "Scan at the Internet Archive"
+   }
+  ],
+  "barnes": [
+   {
+    "alt": "Engraved portrait of Albert Barnes",
+    "caption": "Albert Barnes, engraved by John Sartain after a painting by John Neagle (Philadelphia, 1837).",
+    "label": "Image at Wikimedia Commons"
+   }
+  ],
+  "kd": [
+   {
+    "alt": "Lithograph portrait of Carl Friedrich Keil",
+    "caption": "Carl Friedrich Keil, lithograph, artist unknown.",
+    "label": "Image at Wikimedia Commons"
+   },
+   {
+    "alt": "Painted portrait of Franz Delitzsch",
+    "caption": "Franz Delitzsch, oil portrait, about 1890 (Institutum Judaicum Delitzschianum, Münster).",
+    "label": "Image at Wikimedia Commons"
+   }
+  ],
+  "jfb": [
+   {
+    "alt": "Engraved portrait of David Brown",
+    "caption": "David Brown of Aberdeen, about 1860, engraving. No engraved or painted portraits of Robert Jamieson or A. R. Fausset have been found.",
+    "label": "Image at Wikimedia Commons"
+   }
+  ],
+  "rashi": [
+   {
+    "alt": "Illustration of Rashi reading at a desk",
+    "caption": "Rashi as imagined by Meir Kunstadt on a Rosh Hashanah postcard, early 1900s. No portrait from Rashi’s own lifetime survives.",
+    "label": "Image at Wikimedia Commons"
+   }
+  ]
+ }
+}

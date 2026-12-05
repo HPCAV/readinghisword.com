@@ -498,3 +498,5 @@ button.speak.playing { background: var(--navy); color: #fff; border-color: var(-
    Arabic-friendly face and a little more size and leading for its vowel marks; English commentary keeps its own direction. */
 .pcell:dir(rtl), .t:dir(rtl) { font-family: "Noto Naskh Arabic", "Amiri", "Traditional Arabic", "Geeza Pro", "Times New Roman", serif; font-size: 1.12em; line-height: 1.95; }
 [dir="rtl"] .comm-body p, [dir="rtl"] .comm-body li, [dir="rtl"] .pc-item p, [dir="rtl"] .wp-body p { unicode-bidi: plaintext; text-align: start; }
+.bio-page .bio-langs { margin: 28px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font: .8rem/1.8 var(--ui); color: var(--muted); }
+.bio-page .bio-langs a[aria-current] { font-weight: 600; color: var(--ink); text-decoration: none; }

@@ -1,0 +1,346 @@
+{
+ "ui": {
+  "crumbHome": "Etid biblik",
+  "commentators": "Kòmantatè yo",
+  "back": "← Retounen nan etid biblik la",
+  "coverage": "Sa li kouvri",
+  "scanIA": "Eskanè sou Internet Archive",
+  "photoAlt": "Dick Clark ak madanm li ak twa pitit yo",
+  "indexIntro": "Kòmantè yo bay bò kote tèks la, ak moun ki te ekri yo. Yon kòmantè parèt nan lis la sèlman pou chapit li kouvri tout bon.",
+  "indexDesc": "Kòmantatè yo ofri nan etid biblik Reading His Word la.",
+  "covSentence": "Sou sit sa a, kòmantè a kouvri {0}.",
+  "covAll": "tout liv ki nan Bib la",
+  "covNT": "tout liv ki nan Nouvo Testaman an",
+  "covOT": "tout liv ki nan Ansyen Testaman an",
+  "wholeOT": "tout Ansyen Testaman an",
+  "wholeNT": "tout Nouvo Testaman an",
+  "exceptOT": "Ansyen Testaman an, eksepte {0}",
+  "exceptNT": "Nouvo Testaman an, eksepte {0}",
+  "and": " ak ",
+  "listSep": ", ",
+  "enNote": ""
+ },
+ "bios": [
+  {
+   "id": "dick",
+   "name": "Dick Clark",
+   "dates": "1981–",
+   "lede": "Pwofesè Lekòl Dimanch, dyak, avoka, e moun ki jere ReadingHisWord.com.",
+   "body": [
+    "Dick Clark te mete konfyans li nan Kris kòm Sovè li an janvye 1986, yon ti tan anvan li te fè senk an. Li te grandi Slidell, nan Lwizyàn, kòm pi gran nan senk pitit gason de paran ki te gradye nan Seminè Teyolojik Batis New Orleans, e se la li te genyen grad Eagle Scout (pi wo grad nan eskoutis Etazini).",
+    "Nan Legliz Batis Southview, nan Lincoln, Nebraska, li te sèvi kòm dyak, li te dirije ministè sekirite a, e li te anseye klas Lekòl Dimanch granmoun yo kote plan sa yo soti. Premye ministè li se te jwe violon pou mizik espesyal, e pandan plizyè ane fanmi li te dirije yon sèvis adorasyon chak mwa nan yon sant swen ak reyabilitasyon nan Lincoln. Nan eskoutis, li te sèvi kòm chèf gwoup ti eskout (Cubmaster) ak prezidan komite yon twoup.",
+    "Li gradye nan Inivèsite Auburn ak nan Lekòl Dwa Inivèsite Suffolk. Li te travay kòm konseye politik pou Gouvènè Nebraska Dave Heineman, li te sèvi kòm konseye jiridik pou de komite Lejislati Nebraska, e li te pratike defans kriminèl ak lwa sou zam afe anvan li te antre nan National Rifle Association kòm asistan konseye jeneral an 2026. Li se ko-otè liv <cite>Faith Seeking Freedom</cite> (Libertarian Christian Institute, 2026). Li menm ak madanm li Justina gen de pitit gason ak yon pitit fi."
+   ],
+   "facts": [
+    [
+     "Tradisyon",
+     "Batis"
+    ],
+    [
+     "Travay sou sit sa a",
+     "Plan leson Lekòl Dimanch, yo ofri kòm kòmantè sou chak chapit youn nan yo kouvri"
+    ],
+    [
+     "Ki kote pou li yo",
+     "<a href=\"/\">Bibliyotèk ReadingHisWord.com</a>, pa seri, oswa pa imèl atravè yon <a href=\"/subscribe/\">plan lekti</a>"
+    ],
+    [
+     "Lisans",
+     "Domèn piblik (CC0)"
+    ]
+   ],
+   "cover": "Plan yo ajoute otomatikman pandan y ap ekri nouvo leson."
+  },
+  {
+   "id": "henry",
+   "name": "Matthew Henry",
+   "dates": "1662–1714",
+   "lede": "Kòmantè devosyonèl moun li plis nan lang angle.",
+   "body": [
+    "Matthew Henry te fèt Broad Oak, sou fwontyè Angletè ak Pays de Galles, pitit gason Philip Henry, youn nan anviwon de mil minis yo te mete deyò Legliz Angletè akoz Lwa sou Inifòmite 1662 la. Papa l te enstwi l lakay, li te etidye dwa nan Gray’s Inn, nan Lond, epi apre sa li te vire bò kote ministè a.",
+    "Yo te òdone l an 1687, e li te sèvi yon kongregasyon presbiteryen (nonkonfòmis) nan Chester pandan vennsenk an, kote li te preche tout Bib la nan ekspozisyon li yo chak dimanch. An 1712 li te ale nan yon kongregasyon nan Hackney, toupre Lond. Li te mouri an 1714 nan Nantwich, pandan yon vwayaj retou soti Chester, a laj senkanteyen an.",
+    "<cite>Exposition of the Old and New Testaments</cite> li a (Ekspozisyon Ansyen ak Nouvo Testaman) te kòmanse parèt an 1708. Henry li menm te fini depi Jenèz rive nan Travay; apre lanmò li, yon gwoup minis nonkonfòmis te konplete depi Women rive nan Revelasyon, apati nòt li yo e dapre metòd li. Se yon travay ki cho, pratik e devosyonèl olye li teknik: li fè parèt sa chak pasaj anseye sou Bondye ak jan lektè a dwe viv. George Whitefield te li l ajenou, e Charles Spurgeon te ankouraje chak minis li l nèt omwen yon fwa."
+   ],
+   "facts": [
+    [
+     "Tradisyon",
+     "Presbiteryen angle (nonkonfòmis)"
+    ],
+    [
+     "Travay sou sit sa a",
+     "<cite>Exposition of the Old and New Testaments</cite> (edisyon konplè, san rakousi)"
+    ],
+    [
+     "Lisans",
+     "Domèn piblik"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "jfb",
+   "name": "Jamieson, Fausset ak Brown",
+   "dates": "1871",
+   "lede": "Yon kòmantè kout, vèsè pa vèsè, twa minis britanik te ekri, ki mete ansanm yon atansyon serye sou tèks la ak yon konviksyon evanjelik.",
+   "body": [
+    "<strong>Robert Jamieson</strong> (1802–1880) te yon minis nan Legliz Ekòs, pandan anpil ane nan pawas St. Paul nan Glasgow, e yo te eli l moderatè Asanble Jeneral legliz la. Li te ekri sou Jenèz rive nan Estè.",
+    "<strong>Andrew Robert Fausset</strong> (1821–1910) te fèt an Iland, li te etidye nan Trinity College, Dublin, e li te sèvi kòm pastè (rector) Legliz Angletè nan York. Kòm yon espesyalis lang klasik, li te ekri sou Jòb rive nan Malachi ak sou 1 Korentyen rive nan Revelasyon.",
+    "<strong>David Brown</strong> (1803–1897) te antre nan Legliz Lib Ekòs lè li te fonde an 1843, e li te vin direktè kolèj li nan Aberdeen. Li te ekri sou Levanjil yo, Travay ak Women.",
+    "<cite>Commentary, Critical and Explanatory, on the Whole Bible</cite> yo a (Kòmantè kritik e eksplikatif sou tout Bib la) te rezime yon pi gwo travay sis volim nan yon fòm yon pastè oswa yon pwofesè te ka toujou genyen sou men l. Nòt li yo kout, yo eksplike mo ak fraz, e yo voye lektè a nan pasaj paralèl. Li rete youn nan ansyen kòmantè moun konsilte plis."
+   ],
+   "facts": [
+    [
+     "Tradisyon",
+     "Presbiteryen ekosè ak anglikan"
+    ],
+    [
+     "Travay sou sit sa a",
+     "<cite>Commentary, Critical and Explanatory, on the Whole Bible</cite> (1871)"
+    ],
+    [
+     "Lisans",
+     "Domèn piblik"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "clarke",
+   "name": "Adam Clarke",
+   "dates": "c. 1760–1832",
+   "lede": "Yon savan metodis ki te pran anviwon karant an pou l ekri kòmantè li a.",
+   "body": [
+    "Adam Clarke te fèt nan konte Londonderry, nan nò Iland. Li te konvèti anba predikasyon metodis yo, e John Wesley te voye l nan lekòl Wesley nan Kingswood; an 1782 yo te nonmen l predikatè itineran. Li te sèvi nan sikwi toupatou nan Grann Bretay ak nan Zile Anglo-Nòmann yo, e yo te eli l twa fwa prezidan Konferans Metodis Wesleyen an.",
+    "Clarke, ki te aprann pi fò bagay poukont li, te vin youn nan pi gwo lengwis epòk li: li te li ebre, grèk, siryak, arab ak lòt lang. Li te travay sou maniskri oryantal pou gouvènman britanik la e li te sipòte Sosyete Biblik Britanik ak Etranje a.",
+    "<cite>Commentary on the Holy Scriptures</cite> li a (Kòmantè sou Sent Ekriti yo) te parèt an uit volim soti 1810 rive 1826. Li save e li laj anpil, li sèvi ak lang ansyen, istwa ak syans natirèl, e li reflete teyoloji wesleyen ak arminyen. Clarke te mouri ak kolera nan Lond an 1832."
+   ],
+   "facts": [
+    [
+     "Tradisyon",
+     "Metodis wesleyen"
+    ],
+    [
+     "Travay sou sit sa a",
+     "<cite>Commentary on the Holy Scriptures</cite> (1810–1826)"
+    ],
+    [
+     "Lisans",
+     "Domèn piblik"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "gill",
+   "name": "John Gill",
+   "dates": "1697–1771",
+   "lede": "Pastè batis ak espesyalis lang ebre, premye moun ki te ekri yon kòmantè vèsè pa vèsè sou tout Bib la.",
+   "body": [
+    "John Gill te fèt Kettering, nan Northamptonshire. Kòm li te yon disidan, yo pa t kite l antre nan inivèsite, kidonk li te aprann laten, grèk ak ebre poukont li, e pita li te vin youn nan pi bon savan angle sou literati rabinik, tankou Targoum yo, Talmud la ak kòmantatè jwif epòk Mwayennaj yo.",
+    "An 1720 li te vin pastè yon legliz Batis Patikilye nan Southwark, Lond, e li te sèvi l pandan plis pase senkant an, jiskaske li mouri. Menm kongregasyon sa a te rele Charles Spurgeon pita pou vin pastè li, e li te vin Metropolitan Tabernacle.",
+    "<cite>Exposition of the New Testament</cite> (1746–1748) ak <cite>Exposition of the Old Testament</cite> (1748–1763) Gill la kouvri tout Bib la vèsè pa vèsè, e souvan yo site sous jwif sou sans yon mo oswa yon koutim. Li te ekri tou <cite>A Body of Doctrinal Divinity</cite>. Nan teyoloji, li te yon kalvinis solid; jan opinyon li yo te gen rapò ak òf lib levanjil la toujou ap diskite jodi a."
+   ],
+   "facts": [
+    [
+     "Tradisyon",
+     "Batis Patikilye (refòme)"
+    ],
+    [
+     "Travay sou sit sa a",
+     "<cite>Exposition of the Old and New Testaments</cite>"
+    ],
+    [
+     "Lisans",
+     "Domèn piblik"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "barnes",
+   "name": "Albert Barnes",
+   "dates": "1798–1870",
+   "lede": "Pastè ameriken ki te ekri nòt senp e pratik pou pwofesè Lekòl Dimanch ak fanmi yo.",
+   "body": [
+    "Albert Barnes te fèt Rome, New York, li te etidye nan Hamilton College ak nan Seminè Teyolojik Princeton, e yo te òdone l minis presbiteryen. Apre li te pastè nan Morristown, New Jersey, li te sèvi Premye Legliz Presbiteryen Philadelphia soti 1830 rive 1867.",
+    "Li te ekri <cite>Notes, Explanatory and Practical</cite> li yo (Nòt eksplikatif e pratik) nan premye lè maten yo, anvan travay pastoral li kòmanse. Li te ekri yo pou pwofesè Lekòl Dimanch, paran ak lektè òdinè ka konprann tèks la, e yo te vann plis pase yon milyon kopi pandan li te vivan. Pita li te ekri nòt sou plizyè liv nan Ansyen Testaman an tou.",
+    "Barnes te youn nan lidè presbiteryen “New School” (Nouvo Lekòl) yo; yo te jije l pou erezi an 1835 e yo te akite l. Li te yon opozan ouvètman kont esklavaj tou, e li te ekri yon liv antye pou montre apati Ekriti a poukisa li te kont li."
+   ],
+   "facts": [
+    [
+     "Tradisyon",
+     "Presbiteryen ameriken"
+    ],
+    [
+     "Travay sou sit sa a",
+     "<cite>Notes on the New Testament</cite>"
+    ],
+    [
+     "Lisans",
+     "Domèn piblik"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "kd",
+   "name": "Keil ak Delitzsch",
+   "dates": "1861–1875 (German); English translation by T. & T. Clark",
+   "lede": "Kòmantè savan konsèvatè ki te referans pou Ansyen Testaman an pandan plis pase yon syèk.",
+   "body": [
+    "<strong>Carl Friedrich Keil</strong> (1807–1888) te etidye ak E. W. Hengstenberg nan Bèlen e li te anseye pandan vennsenk an nan inivèsite Dorpat (jodi a Tartu, Estoni). Kòm yon literyen konfesyonèl, li te defann fyabilite istorik Ansyen Testaman an. Li te ekri pi gwo pati kòmantè a: Pentatèk la, liv istorik yo, Jeremi, Ezekyèl, Danyèl ak Ti Pwofèt yo.",
+    "<strong>Franz Delitzsch</strong> (1813–1890) te anseye nan Rostock, Erlangen ak Leipzig, e li te youn nan pi gwo espesyalis lang ebre nan syèk li a. Li te konnen literati rabinik la byen fon, li te tradui Nouvo Testaman an an ebre, e li te fonde yon enstiti nan Leipzig pou ede kretyen konprann jidayis. Li te ekri sou Jòb, Sòm, Pwovèb, Eklezyas, Chante Salomon ak Ezayi.",
+    "<cite>Biblical Commentary on the Old Testament</cite> yo a (Kòmantè biblik sou Ansyen Testaman an) travay byen pre ak tèks ebre a, gramè ak istwa, pandan l ap li Ansyen Testaman an kòm Ekriti kretyen."
+   ],
+   "facts": [
+    [
+     "Tradisyon",
+     "Literyen alman"
+    ],
+    [
+     "Travay sou sit sa a",
+     "<cite>Biblical Commentary on the Old Testament</cite> (tradiksyon angle)"
+    ],
+    [
+     "Lisans",
+     "Domèn piblik"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "scofield",
+   "name": "C. I. Scofield",
+   "dates": "1843–1921",
+   "lede": "Nòt referans li yo te fòme jan plizyè jenerasyon evanjelik ameriken li Bib la, sitou pwofesi yo.",
+   "body": [
+    "Cyrus Ingerson Scofield te fèt nan Michigan e li te grandi nan Tennessee. Li te sèvi nan lame Konfederasyon an, apre sa li te etidye dwa, li te sèvi nan lejislati Kansas e pou yon ti tan li te Pwokirè Federal Etazini pou Kansas. Nan premye ane lavi li, li te gen pwoblèm legal ak finansye kritik yo toujou montre.",
+    "Li te konfese lafwa nan Kris nan St. Louis an 1879, e pastè presbiteryen James H. Brookes te fè l disip. Yo te òdone l minis kongregasyonalis, li te pastè Premye Legliz Kongregasyonalis Dallas e pita yon legliz nan Northfield, Massachusetts, e li te fonde yon kou biblik pa korespondans.",
+    "<cite>Scofield Reference Bible</cite> la (Bib referans Scofield) te pibliye pa Oxford University Press an 1909 e yo te revize l an 1917. Nòt li yo, enprime bò kote tèks King James la, prezante chak liv, defini mo kle yo e swiv tèm yo atravè tout Ekriti a. Yo te fè premilenarism dispansasyonalis la vin popilè, e anpil lektè te dekouvri sistèm sa a pou premye fwa atravè nòt sa yo. Nòt 1917 yo nan domèn piblik; revizyon ki vin apre yo pa ladan l."
+   ],
+   "facts": [
+    [
+     "Tradisyon",
+     "Evanjelik ameriken (dispansasyonalis)"
+    ],
+    [
+     "Travay sou sit sa a",
+     "Nòt <cite>Scofield Reference Bible</cite> la (edisyon 1917)"
+    ],
+    [
+     "Lisans",
+     "Domèn piblik"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "rashi",
+   "name": "Rachi",
+   "dates": "1040–1105",
+   "lede": "Rabi Shlomo Yitzchaki nan Troyes, kòmantatè jwif sou Bib ebre a moun etidye plis.",
+   "body": [
+    "“Rachi” se yon akwonim non li, Rabi Shlomo Yitzchaki. Li te fèt Troyes, nan rejyon Champagne an Frans, li te etidye nan gwo akademi jwif Mainz ak Worms nan Rhineland, epi li te retounen Troyes pou fonde pwòp lekòl li.",
+    "Li te ekri kòmantè sou prèske tout Bib ebre a ak sou pi fò nan Talmud Babilòn nan. Objektif li se te sans senp tèks la (<em>peshat</em>), eksplike yon fason kout e klè, menm si li te sèvi tou ak tradisyon rabinik la (<em>midrash</em>) lè li te panse sa te itil. Souvan li te eksplike mo difisil yo an ansyen franse epòk li a, sa ki fè travay li se yon sous tou pou istwa lang franse a.",
+    "Kòmantè li sou Tora a se te premye liv ki gen dat yo te janm enprime an ebre (1475). Li te rive jwenn lektè kretyen tou: savan Mwayennaj Nicolas de Lyre te apiye anpil sou Rachi, e atravè Lyre entèpretasyon li yo te enfliyanse Martin Luther ak tradiktè Refòm yo. Lektè yo pral wè li li tèks la kòm yon mèt jwif, pa kòm yon kretyen, e souvan se egzakteman sa ki fè l itil pou konprann ebre a."
+   ],
+   "facts": [
+    [
+     "Tradisyon",
+     "Jwif (Lafrans Mwayennaj)"
+    ],
+    [
+     "Travay sou sit sa a",
+     "Kòmantè Rachi sou Bib ebre a, an ebre ak yon tradiksyon angle yo prepare pou <a href=\"https://rashicommentary.com/\">RashiCommentary.com</a>"
+    ],
+    [
+     "Lisans",
+     "Tèks ebre a nan domèn piblik; tradiksyon angle a dedye nan domèn piblik (CC0)"
+    ]
+   ],
+   "cover": null
+  }
+ ],
+ "titlePages": {
+  "henry": {
+   "caption": "Paj tit <cite>Exposition of the Old and New Testament</cite> Matthew Henry a, premye edisyon ameriken, vol. 1 (Philadelphia, 1828)."
+  },
+  "jfb": {
+   "caption": "Paj tit <cite>Commentary, Critical and Explanatory, on the Old and New Testaments</cite> Jamieson, Fausset ak Brown, vol. 1 (Hartford, 1873)."
+  },
+  "clarke": {
+   "caption": "Paj tit Bib Adam Clarke a ak <cite>a Commentary and Critical Notes</cite>, vol. 1 (New York, 1843)."
+  },
+  "gill": {
+   "caption": "Paj tit <cite>Exposition of the Old Testament</cite> John Gill la, vol. 2 (Lond, 1764), enprime pou otè a."
+  },
+  "scofield": {
+   "caption": "Paj tit <cite>The Scofield Reference Bible</cite>, edisyon nouvo e amelyore (New York: Oxford University Press, 1917)."
+  },
+  "kd": {
+   "caption": "Paj tit <cite>Biblical Commentary on the Old Testament</cite> Keil ak Delitzsch, vol. 1, Pentatèk la (Edinburgh: T. &amp; T. Clark, 1869)."
+  },
+  "barnes": {
+   "caption": "Paj tit <cite>Notes, Explanatory and Practical, on the Acts of the Apostles</cite> Albert Barnes, 10yèm edisyon (New York, 1849)."
+  },
+  "rashi": {
+   "caption": "Kòmansman kòmantè Rachi sou Tora a jan yo te enprime l nan Reggio di Calabria an 1475, premye liv ebre enprime ki gen dat."
+  }
+ },
+ "portraits": {
+  "henry": [
+   {
+    "alt": "Pòtrè grave Matthew Henry",
+    "caption": "Matthew Henry, gravi J. B. Longacre, fwontispis premye edisyon ameriken <cite>Exposition</cite> li a (Philadelphia, 1828).",
+    "label": "Eskanè sou Internet Archive"
+   }
+  ],
+  "gill": [
+   {
+    "alt": "Pòtrè grave John Gill",
+    "caption": "John Gill a laj swasannkatòz an, gravi Russell dapre Chamberlin, fwontispis liv John Rippon an <cite>Brief Memoir of the Life and Writings of the Late Rev. John Gill</cite> (Lond, 1838).",
+    "label": "Eskanè sou Internet Archive"
+   }
+  ],
+  "clarke": [
+   {
+    "alt": "Pòtrè grave Adam Clarke",
+    "caption": "Adam Clarke, gravi A. H. Ritchie dapre Derby, fwontispis <cite>The Life of the Rev. Adam Clarke</cite> (1859).",
+    "label": "Eskanè sou Internet Archive"
+   }
+  ],
+  "barnes": [
+   {
+    "alt": "Pòtrè grave Albert Barnes",
+    "caption": "Albert Barnes, gravi John Sartain dapre yon penti John Neagle (Philadelphia, 1837).",
+    "label": "Imaj sou Wikimedia Commons"
+   }
+  ],
+  "kd": [
+   {
+    "alt": "Pòtrè litografi Carl Friedrich Keil",
+    "caption": "Carl Friedrich Keil, litografi, atis la pa konnen.",
+    "label": "Imaj sou Wikimedia Commons"
+   },
+   {
+    "alt": "Pòtrè penti Franz Delitzsch",
+    "caption": "Franz Delitzsch, pòtrè an penti lwil, anviwon 1890 (Institutum Judaicum Delitzschianum, Münster).",
+    "label": "Imaj sou Wikimedia Commons"
+   }
+  ],
+  "jfb": [
+   {
+    "alt": "Pòtrè grave David Brown",
+    "caption": "David Brown nan Aberdeen, anviwon 1860, gravi. Yo pa jwenn okenn pòtrè grave oswa penti Robert Jamieson oswa A. R. Fausset.",
+    "label": "Imaj sou Wikimedia Commons"
+   }
+  ],
+  "rashi": [
+   {
+    "alt": "Ilistrasyon Rachi k ap li sou yon biwo",
+    "caption": "Rachi jan Meir Kunstadt te imajine l sou yon kat postal Roch Hachana, kòmansman ane 1900 yo. Pa gen okenn pòtrè ki soti nan epòk Rachi t ap viv la ki rete.",
+    "label": "Imaj sou Wikimedia Commons"
+   }
+  ]
+ }
+}
