@@ -12,7 +12,8 @@
  *   - Fridays at noon: a Study Tools feature
  *
  * Keys live only in Script Properties (Project Settings › Script properties), never in code or the repo:
- *   X:        X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET  (app permission: Read and write)
+ *   X:        X_CLIENT_ID and X_CLIENT_SECRET (OAuth 2.0), then run xStartAuth() / xFinishAuth()
+ *             once (see the X section); the script keeps X_REFRESH_TOKEN itself.
  *   Facebook: FB_PAGE_ID and FB_PAGE_TOKEN (a non-expiring Page token). To make one, add FB_APP_ID,
  *             FB_APP_SECRET and a short-lived FB_USER_TOKEN (Graph API Explorer, permissions
  *             pages_manage_posts, pages_read_engagement, pages_show_list), then run fbMakePageToken().
@@ -100,7 +101,7 @@ function postEverywhere_(log, state, kind, key, text, link, extraKey) {
 
 function platformReady_(platform) {
   const P = PropertiesService.getScriptProperties();
-  if (platform === 'x') return ['X_API_KEY', 'X_API_SECRET', 'X_ACCESS_TOKEN', 'X_ACCESS_SECRET'].every(function (k) { return P.getProperty(k); });
+  if (platform === 'x') return !!(P.getProperty('X_CLIENT_ID') && P.getProperty('X_CLIENT_SECRET') && P.getProperty('X_REFRESH_TOKEN'));
   return !!(P.getProperty('FB_PAGE_ID') && P.getProperty('FB_PAGE_TOKEN'));
 }
 
@@ -179,30 +180,76 @@ function studyLink_(ref) { return '/study/?ref=' + encodeURIComponent(ref).repla
 function weekNumber_(ymd) { return Math.floor(new Date(ymd + 'T12:00:00Z').getTime() / (7 * 86400000)); }
 
 /* ------------------------------------------------------------------ */
-/* X (OAuth 1.0a user context)                                         */
+/* X (OAuth 2.0 user context; new X apps can't use OAuth 1.0a)         */
 /* ------------------------------------------------------------------ */
+/*
+ * One-time setup:
+ *   1. In console.x.com › the app › User authentication settings: permissions "Read and write",
+ *      type "Web App, Automated App or Bot", callback URL https://readinghisword.com/x-callback ,
+ *      website https://readinghisword.com . Save, and copy the OAuth 2.0 Client ID and Client Secret.
+ *   2. Add script properties X_CLIENT_ID and X_CLIENT_SECRET.
+ *   3. Run xStartAuth() and open the link it logs while signed in to X as @ReadingHisWord; click
+ *      "Authorize app". X sends you to readinghisword.com/x-callback?...&code=… (a "not found" page
+ *      is fine). Copy everything after "code=" into a script property X_AUTH_CODE, then run
+ *      xFinishAuth() within 30 seconds or so of approving.
+ * The script then keeps the tokens fresh by itself (X_REFRESH_TOKEN, rotated on every refresh).
+ */
+
+const X_AUTH_URL = 'https://x.com/i/oauth2/authorize';
+const X_TOKEN_URL = 'https://api.x.com/2/oauth2/token';
+const X_REDIRECT = 'https://readinghisword.com/x-callback';
+
+function xStartAuth() {
+  const P = PropertiesService.getScriptProperties();
+  const verifier = (Utilities.getUuid() + Utilities.getUuid()).replace(/-/g, '');
+  const challenge = Utilities.base64EncodeWebSafe(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, verifier, Utilities.Charset.US_ASCII)).replace(/=+$/, '');
+  const state = Utilities.getUuid().replace(/-/g, '').slice(0, 16);
+  P.setProperty('X_PKCE_VERIFIER', verifier);
+  const q = {
+    response_type: 'code', client_id: P.getProperty('X_CLIENT_ID'), redirect_uri: X_REDIRECT,
+    scope: 'tweet.read tweet.write users.read offline.access', state: state,
+    code_challenge: challenge, code_challenge_method: 'S256',
+  };
+  Logger.log('Open this link while signed in to X as @ReadingHisWord:\n' + X_AUTH_URL + '?' +
+    Object.keys(q).map(function (k) { return k + '=' + encodeURIComponent(q[k]); }).join('&'));
+}
+
+function xFinishAuth() {
+  const P = PropertiesService.getScriptProperties();
+  let code = String(P.getProperty('X_AUTH_CODE') || '').trim();
+  const m = /[?&]code=([^&#\s]+)/.exec(code); if (m) code = m[1];   // a whole pasted URL works too
+  const t = xTokenRequest_({ grant_type: 'authorization_code', code: decodeURIComponent(code), redirect_uri: X_REDIRECT,
+    code_verifier: P.getProperty('X_PKCE_VERIFIER') });
+  P.deleteProperty('X_AUTH_CODE'); P.deleteProperty('X_PKCE_VERIFIER');
+  Logger.log('X connected; token good for ' + t.expires_in + ' seconds and renewed automatically.');
+}
+
+function xTokenRequest_(form) {
+  const P = PropertiesService.getScriptProperties();
+  const basic = Utilities.base64Encode(P.getProperty('X_CLIENT_ID') + ':' + P.getProperty('X_CLIENT_SECRET'));
+  const res = UrlFetchApp.fetch(X_TOKEN_URL, { method: 'post', payload: form, headers: { Authorization: 'Basic ' + basic }, muteHttpExceptions: true });
+  if (res.getResponseCode() !== 200) throw new Error('X token ' + res.getResponseCode() + ': ' + res.getContentText());
+  const t = JSON.parse(res.getContentText());
+  P.setProperty('X_USER_TOKEN', t.access_token);
+  P.setProperty('X_USER_TOKEN_EXPIRES', String(Date.now() + (Number(t.expires_in) - 120) * 1000));
+  if (t.refresh_token) P.setProperty('X_REFRESH_TOKEN', t.refresh_token);
+  return t;
+}
+
+function xAccessToken_() {
+  const P = PropertiesService.getScriptProperties();
+  if (P.getProperty('X_USER_TOKEN') && Number(P.getProperty('X_USER_TOKEN_EXPIRES') || 0) > Date.now()) return P.getProperty('X_USER_TOKEN');
+  const lock = LockService.getScriptLock(); lock.waitLock(30000);
+  try {
+    if (P.getProperty('X_USER_TOKEN') && Number(P.getProperty('X_USER_TOKEN_EXPIRES') || 0) > Date.now()) return P.getProperty('X_USER_TOKEN');
+    return xTokenRequest_({ grant_type: 'refresh_token', refresh_token: P.getProperty('X_REFRESH_TOKEN') }).access_token;
+  } finally { lock.releaseLock(); }
+}
 
 function xPost_(text) {
-  const P = PropertiesService.getScriptProperties();
-  const ck = P.getProperty('X_API_KEY'), cs = P.getProperty('X_API_SECRET');
-  const tk = P.getProperty('X_ACCESS_TOKEN'), ts = P.getProperty('X_ACCESS_SECRET');
-  const enc = function (s) { return encodeURIComponent(s).replace(/[!'()*]/g, function (c) { return '%' + c.charCodeAt(0).toString(16).toUpperCase(); }); };
-  const oauth = {
-    oauth_consumer_key: ck,
-    oauth_nonce: Utilities.getUuid().replace(/-/g, ''),
-    oauth_signature_method: 'HMAC-SHA1',
-    oauth_timestamp: String(Math.floor(Date.now() / 1000)),
-    oauth_token: tk,
-    oauth_version: '1.0',
-  };
-  const params = Object.keys(oauth).sort().map(function (k) { return enc(k) + '=' + enc(oauth[k]); }).join('&');
-  const base = 'POST&' + enc(SOCIAL.X_URL) + '&' + enc(params);
-  const sig = Utilities.base64Encode(Utilities.computeHmacSignature(Utilities.MacAlgorithm.HMAC_SHA_1, base, enc(cs) + '&' + enc(ts)));
-  oauth.oauth_signature = sig;
-  const header = 'OAuth ' + Object.keys(oauth).sort().map(function (k) { return enc(k) + '="' + enc(oauth[k]) + '"'; }).join(', ');
   const res = UrlFetchApp.fetch(SOCIAL.X_URL, {
     method: 'post', contentType: 'application/json', payload: JSON.stringify({ text: text }),
-    headers: { Authorization: header }, muteHttpExceptions: true,
+    headers: { Authorization: 'Bearer ' + xAccessToken_() }, muteHttpExceptions: true,
   });
   const code = res.getResponseCode(), body = res.getContentText();
   if (code < 200 || code >= 300) throw new Error('X ' + code + ': ' + body);
