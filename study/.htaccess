@@ -1,0 +1,8 @@
+# Reading His Word Study Tools (/study/). Public domain (CC0).
+# This folder's scripts and styles have no content hash in their names, so browsers must check for a
+# newer copy each time (cheap 304s). verse.php and api.php send their own Cache-Control.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|js|css|json)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
