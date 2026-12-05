@@ -45,6 +45,9 @@ function setup() {
 function hourly() {
   rebuildIndex();
   sendScheduled_();
+  // X and Facebook posts (Social.gs). Off unless the script property SOCIAL_ON is "1"; a failure here
+  // never stops the index or the emails.
+  try { socialHourly_(); } catch (e) { console.error('Social posting: ' + (e && e.stack || e)); }
 }
 
 function getSpreadsheet_() {
