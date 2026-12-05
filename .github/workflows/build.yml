@@ -1,5 +1,5 @@
-# Builds ReadingHisWord.com as static pages and publishes them to the Namecheap docroot by FTPS
-# (and, for now, to GitHub Pages as well). Runs on every push, every hour (to pick up new or edited
+# Builds ReadingHisWord.com as static pages and publishes them to the Namecheap docroot by FTPS.
+# (GitHub Pages, the old host, was retired Dec 5, 2026.) Runs on every push, every hour (to pick up new or edited
 # outlines in Drive), and on demand from the Actions tab ("Run workflow").
 #
 # The FTP upload only adds and replaces the files this build makes (and deletes ones it made before
@@ -17,12 +17,10 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
   actions: write
 
 concurrency:
-  group: pages
+  group: deploy
   cancel-in-progress: false
 
 jobs:
@@ -86,15 +84,6 @@ jobs:
             study/**
             .well-known/**
             cgi-bin/**
-            CNAME
-
-      # ---- GitHub Pages (old host). Harmless while it lasts; to retire it, delete this step and the
-      # ---- whole "deploy" job below, and remove the pages/id-token permissions.
-      - name: Upload site for GitHub Pages
-        if: steps.diff.outputs.changed == 'true'
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
 
       # GitHub pauses scheduled workflows after 60 days without repository activity.
       # Re-enabling the workflow on each run keeps the hourly rebuild going.
@@ -104,15 +93,3 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/build.yml/enable"
-
-  # GitHub Pages deploy (old host): delete this job to retire Pages.
-  deploy:
-    needs: build
-    if: needs.build.outputs.changed == 'true'
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
