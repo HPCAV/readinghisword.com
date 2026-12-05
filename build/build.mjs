@@ -323,7 +323,7 @@ function lessonPage(l, prev, next) {
     (pn ? `<div class="card pn"><h4>In this series</h4>${pn}</div>` : '') +
     resourceLinks(l.seriesSlug, 'Study resource') +
     '<div class="card"><h4>Use this lesson</h4>' +
-    `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(l.passage.split(/\s*[,&;]\s*/)[0])}">Study ${esc(l.passage.split(/\s*[,&;]\s*/)[0])}</a>` +
+    `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(l.passage.split(/\s*[,&;]\s*/)[0])}&amp;comm=dick">Study ${esc(l.passage.split(/\s*[,&;]\s*/)[0])}</a>` +
     '<button class="btn ghost block js-only" type="button" data-print style="margin-top:8px">Print outline</button></div>' +
     '<div class="card"><h4>Reading plan</h4><p style="margin:0 0 12px;font-size:14px" class="muted">Read the rest of this series by email, starting here, one a day or one a week.</p>' +
     `<a class="btn block" href="/subscribe/?start=${esc(l.id)}">Start from this lesson</a></div>` +
