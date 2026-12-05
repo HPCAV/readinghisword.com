@@ -13,14 +13,18 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { esc, dash, slugify, prettyDate, plainText } from './util.mjs';
 import { RESOURCES, resourcesFor } from './resources.mjs';
+import { LANGS, strings, prefix, htmlLang, countLessons, fmt, dateIn, exampleRefs } from './i18n.mjs';
+import { outlineText } from './outline-text.mjs';
+import { buildOgImages } from './og.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, '_site');
 const CACHE = join(ROOT, '.cache', 'lessons');
+const OG_CACHE = join(ROOT, '.cache', 'og');
 const SITE = 'https://readinghisword.com';
 const SITE_NAME = 'Reading His Word';
 const STATIC_FILES = ['style.css', 'site.js', 'config.js', 'favicon.svg', 'favicon-32.png', 'apple-touch-icon.png',
-  'icon-512.png', 'favicon.ico', 'manifest.json', 'dick-clark.jpg', 'LICENSE', 'CNAME',
+  'icon-512.png', 'favicon.ico', 'manifest.json', 'dick-clark.jpg', 'LICENSE',
   'icons/icon-96.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png', 'icons/maskable-512.png'];
 // The whole site is one installable app: /manifest.json and /sw.js (scope /) cover /, /lessons/, /series/ and
 // /study/ (the Study Tools, deployed separately to the same docroot; nothing here writes or deletes /study/).
@@ -73,7 +77,7 @@ async function loadLibrary(API) {
       if (used.has(slug)) { let n = 2; while (used.has(slug + '-' + n)) n++; slug += '-' + n; }
       used.add(slug);
       return { id, date, passageRaw: passage, passage: dash(passage), heading: heading || '', modified: modified || '',
-        series: s.title, seriesSlug: s.slug, url: `/lessons/${slug}/` };
+        series: s.title, seriesSlug: s.slug, slug, url: `/lessons/${slug}/` };
     });
   }
   return lib;
@@ -107,32 +111,77 @@ async function loadOutlines(API, lessons) {
 /* ------------------------------------------------------------------ */
 
 let ASSET_V = '';
+let OG = new Set();          // names of the share images that exist (see build/og.mjs)
 
-function layout({ path, title, description, nav = '', body, type = 'website', noindex = false, head = '' }) {
-  const fullTitle = title ? `${title} — ${SITE_NAME}` : `${SITE_NAME} — Sunday School Lesson Outlines`;
-  const desc = description || 'A library of verse-by-verse Sunday School lesson outlines, free and in the public domain, with optional daily or weekly lesson emails.';
+const CC0 = '<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>';
+const CC0_FULL = '<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0 Universal</a>';
+
+/** The pages that exist in every interface language (English path → localized path). */
+const LOCALIZED = ['/', '/lessons/', '/subscribe/', '/about/'];
+const altsFor = (path) => (LOCALIZED.includes(path)
+  ? Object.fromEntries(LANGS.map((l) => [l.code, prefix(l.code) + path])) : null);
+
+/** First visit: follow the reader's saved language (shared with the Study Tools as rhw.lang), or on an
+    English page the browser's language, and go to that language's copy of this page. Same rules as
+    /study/i18n.js. Search engines and readers without JavaScript stay on the page they asked for. */
+function langScript(lang, alts) {
+  return `<script>(function(){try{var A=${JSON.stringify(alts)},cur=${JSON.stringify(lang)},c=null;` +
+    `try{c=JSON.parse(localStorage.getItem('rhw.lang'))}catch(e){}` +
+    `if(!c&&cur==='en'){var P=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en'],K=Object.keys(A);` +
+    `for(var i=0;i<P.length&&!c;i++){var f=String(P[i]).toLowerCase(),b=f.split('-')[0];` +
+    `var x=K.filter(function(k){return k.toLowerCase()===f})[0];if(x){c=x;break}` +
+    `if(b==='pt'&&/^pt-(pt|ao|mz|cv|gw|st|tl)/.test(f)&&A['pt-PT']){c='pt-PT';break}if(A[b])c=b}}` +
+    `if(c&&c!==cur&&A[c])location.replace(A[c]+location.search+location.hash)}catch(e){}})();</script>`;
+}
+
+function langMenu(lang, alts, section) {
+  const cur = LANGS.find((l) => l.code === lang) || LANGS[0];
+  const target = (code) => (alts && alts[code]) || prefix(code) + (section === 'lessons' ? '/lessons/' : '/');
+  return `<details class="lang-menu"><summary aria-label="Language / Idioma: ${esc(cur.name)}" title="Language / Idioma">${cur.flag}<span class="car" aria-hidden="true">▾</span></summary>` +
+    '<div class="lang-pop">' + LANGS.map((l) =>
+      `<a href="${target(l.code)}" lang="${htmlLang(l.code)}" hreflang="${htmlLang(l.code)}" data-setlang="${l.code}"${l.code === lang ? ' aria-current="true"' : ''}>${l.flag}<span>${esc(l.name)}</span></a>`).join('') +
+    '</div></details>';
+}
+
+function layout({ path, title, description, nav = '', body, type = 'website', noindex = false, head = '', lang = 'en', og = 'site', ogAlt = '' }) {
+  const S = strings(lang);
+  const P = prefix(lang);
+  const alts = altsFor(path.replace(/^\/[a-z-]+(?=\/)/, (m) => (LANGS.some((l) => prefix(l.code) === m) ? '' : m)));
+  const fullTitle = title ? `${title} — ${S.brand}` : `${S.brand} — ${S.homeTitle}`;
+  const desc = description || S.lessonsDesc;
   const url = SITE + path;
-  const navLink = (href, label, key) => `<a href="${href}"${nav === key ? ' class="active" aria-current="page"' : ''}>${label}</a>`;
+  const ogImg = OG.has(og) ? `${SITE}/og/${og}.png` : `${SITE}/icon-512.png`;
+  const big = OG.has(og);
+  const navLink = (href, label, key) => `<a href="${href}"${nav === key ? ' class="active" aria-current="page"' : ''}>${esc(label)}</a>`;
+  const hreflang = alts ? LANGS.map((l) => `<link rel="alternate" hreflang="${htmlLang(l.code)}" href="${SITE}${alts[l.code]}">`).join('\n  ') +
+    `\n  <link rel="alternate" hreflang="x-default" href="${SITE}${alts.en}">` : '';
+  const tr = lang === 'en' ? '' : `<script>window.RHW_T=${JSON.stringify({
+    invalid: S.msgInvalid, sending: S.msgSending, net: S.msgNet, btn: S.subBtn, from: S.fromLesson, noMatch: S.noMatch, searchDown: S.searchDown,
+  }).replace(/</g, '\\u003c')}</script>\n  `;
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="${htmlLang(lang)}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(fullTitle)}</title>
   <meta name="description" content="${esc(desc)}">
   ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${esc(url)}">`}
+  ${hreflang}
+  ${alts ? langScript(lang, alts) : ''}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#1f3a5f">
-  <meta property="og:site_name" content="${SITE_NAME}">
+  <meta property="og:site_name" content="${esc(S.brand)}">
   <meta property="og:type" content="${type}">
-  <meta property="og:title" content="${esc(title || SITE_NAME)}">
+  <meta property="og:locale" content="${htmlLang(lang).replace('-', '_').replace('zh_Hans', 'zh_CN')}">
+  <meta property="og:title" content="${esc(title || S.brand)}">
   <meta property="og:description" content="${esc(desc)}">
   <meta property="og:url" content="${esc(url)}">
-  <meta property="og:image" content="${SITE}/icon-512.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="${ogImg}">
+  ${big ? `<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(ogAlt || title || S.brand)}">` : ''}
+  <meta name="twitter:card" content="${big ? 'summary_large_image' : 'summary'}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -142,15 +191,16 @@ function layout({ path, title, description, nav = '', body, type = 'website', no
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="/" aria-label="Reading His Word home">
+      <a class="brand" href="${P}/" aria-label="${esc(S.brand)} — ${esc(S.home)}">
         <img class="brand-mark" src="/favicon.svg" alt="" width="38" height="38">
-        <span class="brand-text"><span class="wordmark">Reading His Word</span><span class="tagline">Bible study tools and Sunday School lessons</span></span>
+        <span class="brand-text"><span class="wordmark">${esc(S.brand)}</span><span class="tagline">${esc(S.tagline)}</span></span>
       </a>
       <nav class="nav">
-        ${navLink('/', 'Home', 'home')}
-        ${navLink('/study/', 'Study Tools', 'study')}
-        ${navLink('/lessons/', 'Lessons', 'lessons')}
-        ${navLink('/about/', 'About', 'about')}
+        ${navLink(P + '/', S.home, 'home')}
+        ${navLink('/study/', S.studyTools, 'study')}
+        ${navLink(P + '/lessons/', S.lessons, 'lessons')}
+        ${navLink(P + '/about/', S.about, 'about')}
+        ${langMenu(lang, alts, nav)}
       </nav>
     </div>
   </header>
@@ -161,13 +211,13 @@ ${body}
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>“Thy word is a lamp unto my feet, and a light unto my path.” — Psalm 119:105 (KJV)</p>
-      <p class="muted">ReadingHisWord.com and all of its content are released into the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>). Copy, share, adapt and distribute freely, no permission or credit needed.</p>
-      <p class="muted"><a href="/study/#/app/install">Get the free Reading His Word app</a>: the Study Tools and the lessons together, with reading plans, notes and offline reading. · <a href="/subscribe/">Lessons by email</a></p>
+      <p>${esc(S.psalm)} — ${esc(S.psalmCite)}</p>
+      <p class="muted">${fmt(S.cc0Footer.replace('{cc0}', CC0))}</p>
+      <p class="muted">${fmt(S.appFooter, esc(S.brand))} · <a href="${P}/subscribe/">${esc(S.byEmail)}</a></p>
     </div>
   </footer>
 
-  <script src="/config.js?v=${ASSET_V}"></script>
+  ${tr}<script src="/config.js?v=${ASSET_V}"></script>
   <script src="/site.js?v=${ASSET_V}" defer></script>
 </body>
 </html>
@@ -178,33 +228,34 @@ ${body}
 /* Components                                                          */
 /* ------------------------------------------------------------------ */
 
-function lessonRow(l, showSeries) {
-  return `<li><a class="lesson-row" href="${l.url}">` +
-    `<span class="date">${esc(prettyDate(l.date, true))}</span>` +
-    `<span class="title">${showSeries ? `<span class="series-name">${esc(l.series)}</span>` : ''}` +
+function lessonRow(l, showSeries, lang = 'en') {
+  return `<li><a class="lesson-row" href="${l.url}"${lang !== 'en' ? ' hreflang="en"' : ''}>` +
+    `<span class="date">${esc(dateIn(lang, l.date, true))}</span>` +
+    `<span class="title"${lang !== 'en' ? ' lang="en"' : ''}>${showSeries ? `<span class="series-name">${esc(l.series)}</span>` : ''}` +
     `<strong>${esc(l.passage)}</strong>${l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? ` <span>— ${esc(l.heading)}</span>` : ''}</span>` +
     '<span class="arrow" aria-hidden="true">→</span></a></li>';
 }
 
-function subscribeBlock(lib, selectedSlug) {
+function subscribeBlock(lib, selectedSlug, lang = 'en') {
+  const S = strings(lang);
   const opts = lib.series.filter((s) => s.order < 1000).map((s, i) => {
     const sel = selectedSlug ? s.slug === selectedSlug : i === 0;
-    return `<option value="${esc(s.slug)}"${sel ? ' selected' : ''}>${s.order < 900 ? esc(s.order) + '. ' : ''}${esc(s.title)} (${s.lessons.length} lessons)</option>`;
+    return `<option value="${esc(s.slug)}"${sel ? ' selected' : ''}>${s.order < 900 ? esc(s.order) + '. ' : ''}${esc(s.title)} (${esc(countLessons(lang, s.lessons.length))})</option>`;
   }).join('');
   return '<section class="card subscribe" id="subscribe">' +
-    '<div><span class="eyebrow">Free reading plan by email</span><h2>Work through the outlines at your own pace</h2>' +
-    '<p>Choose a series and how often. You’ll get its outlines one at a time, in order, one a day or one a week. Your first lesson arrives as soon as you confirm. When you finish a series, we’ll invite you to pick your next one.</p></div>' +
+    `<div><span class="eyebrow">${esc(S.subEyebrow)}</span><h2>${esc(S.subH)}</h2>` +
+    `<p>${esc(S.subP)}</p>${S.subEn ? `<p class="muted small">${esc(S.subEn)}</p>` : ''}</div>` +
     '<form class="sub-form" novalidate>' +
-    '<input type="email" name="email" placeholder="you@example.com" autocomplete="email" required aria-label="Email address">' +
-    `<label class="field"><span>Reading plan</span><select name="start">${opts}</select></label>` +
+    `<input type="email" name="email" placeholder="you@example.com" autocomplete="email" required aria-label="${esc(S.emailLabel)}">` +
+    `<label class="field"><span>${esc(S.readingPlan)}</span><select name="start">${opts}</select></label>` +
     '<div class="freq">' +
-    '<label><input type="radio" name="frequency" value="weekly" checked>Weekly<small>One outline each week</small></label>' +
-    '<label><input type="radio" name="frequency" value="daily">Daily<small>One outline each morning</small></label>' +
+    `<label><input type="radio" name="frequency" value="weekly" checked>${esc(S.weekly)}<small>${esc(S.weeklySmall)}</small></label>` +
+    `<label><input type="radio" name="frequency" value="daily">${esc(S.daily)}<small>${esc(S.dailySmall)}</small></label>` +
     '</div>' +
     '<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
-    '<button class="btn" type="submit">Start my reading plan</button>' +
+    `<button class="btn" type="submit">${esc(S.subBtn)}</button>` +
     '<div class="form-msg" role="status"></div>' +
-    '<noscript><p class="form-msg err">Sign-up needs JavaScript. Please enable it to start a reading plan.</p></noscript>' +
+    `<noscript><p class="form-msg err">${esc(S.subNoJs)}</p></noscript>` +
     '</form></section>';
 }
 
@@ -215,89 +266,96 @@ function resourceLinks(seriesSlug, heading) {
     `<a class="resource-link" href="/resources/${esc(r.id)}/"><strong>${esc(r.title)}</strong><span>${esc(r.blurb)}</span></a>`).join('') + '</div>';
 }
 
+const yearRange = (s) => {
+  const d = s.lessons.filter((l) => l.date);
+  return d.length ? d[0].date.slice(0, 4) + (d[d.length - 1].date.slice(0, 4) !== d[0].date.slice(0, 4) ? '–' + d[d.length - 1].date.slice(0, 4) : '') : '';
+};
+
 /* ------------------------------------------------------------------ */
 /* Pages                                                               */
 /* ------------------------------------------------------------------ */
 
-function lessonsPage(lib, all) {
+function lessonsPage(lib, all, lang = 'en') {
+  const S = strings(lang);
+  const P = prefix(lang);
+  const en = lang !== 'en' ? ' lang="en"' : '';
   const dated = all.filter((l) => l.date).sort((a, b) => (a.date < b.date ? 1 : -1));
   const latest = dated[0];
   const current = lib.series[0];
   let body = '<section class="hero">' +
-    '<div class="hero-text"><span class="eyebrow">Free to read · Free to share · Public domain</span>' +
-    '<h1>Sunday School lessons,<br>verse by verse</h1>' +
-    '<p>A growing library of Bible study outlines that walk through Scripture one verse at a time, with the original-language notes and cross-references used in class.</p>' +
-    '<a class="btn" href="/subscribe/">Get the outlines by email</a></div>';
+    `<div class="hero-text"><span class="eyebrow">${esc(S.eyebrow)}</span>` +
+    `<h1>${S.lessonsH1}</h1>` +
+    `<p>${esc(S.lessonsLede)}</p>` + (S.enNote ? `<p class="muted small">${esc(S.enNote)}</p>` : '') +
+    `<a class="btn" href="${P}/subscribe/">${esc(S.emailCta)}</a></div>`;
   if (latest) {
     body += `<a class="card feature" href="${latest.url}">` +
-      `<div><span class="badge">Latest lesson</span><h2>${esc(latest.heading || latest.passage)}</h2>` +
-      `<div class="passage">${esc(latest.passage)}</div>` +
-      `<div class="muted" style="margin-top:6px;font-size:14px">${esc(latest.series)} · ${esc(prettyDate(latest.date))}</div></div>` +
-      '<div class="go">Read the outline →</div></a>';
+      `<div><span class="badge">${esc(S.latest)}</span><h2${en}>${esc(latest.heading || latest.passage)}</h2>` +
+      `<div class="passage"${en}>${esc(latest.passage)}</div>` +
+      `<div class="muted" style="margin-top:6px;font-size:14px"><span${en}>${esc(latest.series)}</span> · ${esc(dateIn(lang, latest.date))}</div></div>` +
+      `<div class="go">${esc(S.readOutline)}</div></a>`;
   }
   body += '</section>';
-  body += '<div class="toolbar"><h2>All series</h2>' +
+  body += `<div class="toolbar"><h2>${esc(S.allSeries)}</h2>` +
     '<label class="search" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>' +
-    '<input type="search" id="q" placeholder="Search lessons, books, passages…" aria-label="Search lessons"></label></div>' +
+    `<input type="search" id="q" placeholder="${esc(S.searchPh)}" aria-label="${esc(S.searchLabel)}"></label></div>` +
     '<div id="results" aria-live="polite"></div>';
-  const yearRange = (s) => {
-    const d = s.lessons.filter((l) => l.date);
-    return d.length ? d[0].date.slice(0, 4) + (d[d.length - 1].date.slice(0, 4) !== d[0].date.slice(0, 4) ? '–' + d[d.length - 1].date.slice(0, 4) : '') : '';
-  };
   const numbered = lib.series.filter((s) => s.order < 900);
   const extras = lib.series.filter((s) => s.order >= 900);
   body += '<div id="series-grid"><div class="grid">' + numbered.map((s) => {
     const range = yearRange(s);
     return `<a class="card series-card" href="/series/${esc(s.slug)}/">` +
-      (s === current ? '<span class="badge">Current</span>' : '') +
+      (s === current ? `<span class="badge">${esc(S.current)}</span>` : '') +
       `<div class="num">${esc(s.order)}</div>` +
-      `<h3>${esc(s.title)}</h3>` +
-      `<div class="meta">${s.lessons.length} lesson${s.lessons.length === 1 ? '' : 's'}${range ? ' · ' + range : ''}</div></a>`;
+      `<h3${en}>${esc(s.title)}</h3>` +
+      `<div class="meta">${esc(countLessons(lang, s.lessons.length))}${range ? ' · ' + range : ''}</div></a>`;
   }).join('') + '</div>' +
     // Unnumbered groups (e.g. "Other Lessons") sit below the series as a slim strip.
     extras.map((s) => `<a class="card series-strip" href="/series/${esc(s.slug)}/">` +
-      `<span><strong>${esc(s.title)}</strong><span class="meta">Stand-alone lessons outside the numbered series</span></span>` +
-      `<span class="meta">${s.lessons.length} lesson${s.lessons.length === 1 ? '' : 's'}${yearRange(s) ? ' · ' + yearRange(s) : ''} <span aria-hidden="true">→</span></span></a>`).join('') +
+      `<span><strong${en}>${esc(s.title)}</strong><span class="meta">${esc(S.standalone)}</span></span>` +
+      `<span class="meta">${esc(countLessons(lang, s.lessons.length))}${yearRange(s) ? ' · ' + yearRange(s) : ''} <span aria-hidden="true">→</span></span></a>`).join('') +
     '</div>';
-  body += subscribeBlock(lib);
-  return layout({ path: '/lessons/', title: 'Sunday School lessons', nav: 'lessons', body,
-    description: 'Dick Clark’s verse-by-verse Sunday School lesson outlines from Southview Baptist Church, by series, free and in the public domain, with optional daily or weekly lesson emails.' });
+  body += subscribeBlock(lib, null, lang);
+  return layout({ path: P + '/lessons/', title: S.lessonsTitle, nav: 'lessons', body, lang, og: 'lessons', description: S.lessonsDesc });
 }
 
 /** The site's front door: what Reading His Word is, a passage box for the Study Tools, recent lessons,
     reading plans and the app. Plain HTML; the passage box works without JavaScript (GET /study/?ref=…). */
-function homePage(lib, all) {
+function homePage(lib, all, lang = 'en') {
+  const S = strings(lang);
+  const P = prefix(lang);
   const dated = all.filter((l) => l.date).sort((a, b) => (a.date < b.date ? 1 : -1));
   const current = lib.series[0];
+  const ex = exampleRefs(lang).map((r) => `<a href="/study/?ref=${encodeURIComponent(r)}">${esc(r)}</a>`);
   let body = '<section class="home-hero">' +
-    '<span class="eyebrow">Free to read · Free to share · Public domain</span>' +
-    '<h1>Reading His Word</h1>' +
-    '<p class="home-lede">Free tools for reading the Bible closely, and a growing library of verse-by-verse Sunday School lessons. Everything here is in the public domain.</p>' +
+    `<span class="eyebrow">${esc(S.eyebrow)}</span>` +
+    `<h1>${esc(S.brand)}</h1>` +
+    `<p class="home-lede">${esc(S.lede)}</p>` +
     '<form class="passage-form" action="/study/" method="get" role="search">' +
-    '<div class="pf-brand" aria-hidden="true"><img src="/favicon.svg" alt="" width="40" height="40"><span class="pf-wordmark">Reading His Word</span><span class="pf-badge">Study</span></div>' +
-    '<label for="home-ref">Open a passage in the Study Tools</label>' +
-    '<div class="passage-row"><input id="home-ref" name="ref" type="text" placeholder="John 3:16, Gen 1, Rom 8:28–39" autocomplete="off" enterkeyhint="go" required>' +
-    '<button class="btn" type="submit">Study</button></div>' +
-    '<p class="muted small">Type a book, a chapter, a verse or a range, such as <a href="/study/?ref=Psalm+23">Psalm 23</a>, <a href="/study/?ref=John+3%3A16">John 3:16</a> or <a href="/study/?ref=Romans+8%3A28-39">Romans 8:28–39</a>.</p>' +
+    `<div class="pf-brand" aria-hidden="true"><img src="/favicon.svg" alt="" width="40" height="40"><span class="pf-wordmark">${esc(S.brand)}</span><span class="pf-badge">${esc(S.badge)}</span></div>` +
+    `<label for="home-ref">${esc(S.openPassage)}</label>` +
+    `<div class="passage-row"><input id="home-ref" name="ref" type="text" placeholder="${esc(S.refPh)}" autocomplete="off" enterkeyhint="go" required>` +
+    `<button class="btn" type="submit">${esc(S.studyBtn)}</button></div>` +
+    `<p class="muted small">${fmt(esc(S.refHint), ...ex)}</p>` +
     '</form></section>';
   body += '<div class="home-cards">' +
-    '<a class="card home-card" href="/study/"><span class="eyebrow">Study Tools</span><h2>Read a passage in depth</h2>' +
-    '<p>Up to four translations side by side, the Hebrew or Greek under every verse, word studies with lexicons and a concordance, cross-references, and classic commentaries from Matthew Henry to Keil &amp; Delitzsch, with Dick Clark’s own lesson notes beside them.</p><span class="go">Open the Study Tools →</span></a>' +
-    `<a class="card home-card" href="/lessons/"><span class="eyebrow">Lessons</span><h2>Sunday School outlines</h2>` +
-    `<p>${all.length} verse-by-verse lesson outlines in ${lib.series.length} series, from Genesis to the Epistles${current ? `. Now teaching: <strong>${esc(current.title)}</strong>` : ''}.</p><span class="go">Browse the lessons →</span></a>` +
-    '<a class="card home-card" href="/subscribe/"><span class="eyebrow">Reading plans</span><h2>One lesson a day or a week</h2>' +
-    '<p>Work through any series at your own pace: by email, with each outline arriving in order, or in the app, which shows today’s lesson and keeps track of what you’ve read.</p><span class="go">Start a reading plan →</span></a>' +
+    `<a class="card home-card" href="/study/"><span class="eyebrow">${esc(S.studyTools)}</span><h2>${esc(S.cStudyH)}</h2>` +
+    `<p>${S.cStudyP}</p><span class="go">${esc(S.cStudyGo)}</span></a>` +
+    `<a class="card home-card" href="${P}/lessons/"><span class="eyebrow">${esc(S.lessons)}</span><h2>${esc(S.cLessonsH)}</h2>` +
+    `<p>${esc(fmt(S.cLessonsP, new Intl.NumberFormat(lang === 'zh' ? 'zh-CN' : lang).format(all.length), String(lib.series.length)))}` +
+    (current ? ` ${fmt(esc(S.nowTeaching), `<strong${lang !== 'en' ? ' lang="en"' : ''}>${esc(current.title)}</strong>`)}` : '') +
+    (S.enNote ? ` ${esc(S.enNote)}` : '') + `</p><span class="go">${esc(S.cLessonsGo)}</span></a>` +
+    `<a class="card home-card" href="${P}/subscribe/"><span class="eyebrow">${esc(S.readingPlan)}</span><h2>${esc(S.cPlansH)}</h2>` +
+    `<p>${esc(S.cPlansP)}</p><span class="go">${esc(S.cPlansGo)}</span></a>` +
     '</div>';
   if (dated.length) {
-    body += '<section class="home-recent"><div class="home-h"><h2>Recent lessons</h2><a href="/lessons/">All lessons →</a></div>' +
-      '<ul class="card lesson-list">' + dated.slice(0, 5).map((l) => lessonRow(l, true)).join('') + '</ul></section>';
+    body += `<section class="home-recent"><div class="home-h"><h2>${esc(S.recent)}</h2><a href="${P}/lessons/">${esc(S.allLessons)}</a></div>` +
+      '<ul class="card lesson-list">' + dated.slice(0, 5).map((l) => lessonRow(l, true, lang)).join('') + '</ul></section>';
   }
-  body += '<section class="card home-app"><div><span class="eyebrow">The free app</span><h2>Reading His Word on your phone</h2>' +
-    '<p>Install the site like an app: open it from your home screen, read the books and lessons you’ve saved even without a connection, follow a reading plan, and keep bookmarks, highlights and notes on your device. No account, no app store, nothing to pay.</p>' +
-    '<p class="muted small"><strong>iPhone or iPad:</strong> in Safari, tap Share, then Add to Home Screen. <strong>Android, Windows, Mac or Chromebook:</strong> use Install in Chrome or Edge.</p></div>' +
-    '<a class="btn" href="/study/#/app/install">Get the app</a></section>';
-  return layout({ path: '/', title: '', nav: 'home', body,
-    description: 'Free, public-domain Bible study tools (parallel translations, Hebrew and Greek, commentaries, word studies) and verse-by-verse Sunday School lesson outlines, with reading plans and a free app.' });
+  body += `<section class="card home-app"><div><span class="eyebrow">${esc(S.appEyebrow)}</span><h2>${esc(fmt(S.appH, S.brand))}</h2>` +
+    `<p>${esc(S.appP)}</p>` +
+    `<p class="muted small">${S.appHow}</p></div>` +
+    `<a class="btn" href="/study/#/app/install">${esc(S.getApp)}</a></section>`;
+  return layout({ path: P + '/', title: '', nav: 'home', body, lang, og: 'site', description: S.homeDesc });
 }
 
 function seriesPage(s) {
@@ -306,43 +364,73 @@ function seriesPage(s) {
     resourceLinks(s.slug, 'Study resources') +
     (s.lessons.length ? '<ul class="card lesson-list">' + s.lessons.map((l) => lessonRow(l, false)).join('') + '</ul>' : '<div class="card empty">No lessons yet.</div>');
   return layout({
-    path: `/series/${s.slug}/`, title: s.title, body, nav: 'lessons',
+    path: `/series/${s.slug}/`, title: s.title, body, nav: 'lessons', og: 'series-' + s.slug,
     description: `${s.title}: ${s.lessons.length} verse-by-verse Sunday School lesson outline${s.lessons.length === 1 ? '' : 's'}, free and in the public domain.`,
   });
 }
+
+/** A one-line summary for search results and link previews, written from the lesson's facts rather
+    than the outline's first words (which run the title, passage and "This week:" together). */
+function lessonDescription(l) {
+  const heading = l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? l.heading : '';
+  const when = l.date ? ` (${prettyDate(l.date)})` : '';
+  let d = `${heading ? heading + ': a' : 'A'} verse-by-verse Sunday School lesson outline on ${l.passage} from the ${l.series} series${when}. Free and in the public domain.`;
+  if (d.length > 200) d = `${heading ? heading + ': a' : 'A'} Sunday School lesson outline on ${l.passage}${when}. Free and in the public domain.`;
+  return d;
+}
+
+const textName = (l) => `${(l.date || '').replace(/-/g, '')} ${l.passage}${l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? ' - ' + l.heading : ''}`
+  .replace(/[–—]/g, '-').replace(/[^\p{L}\p{N} ._-]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 120) + '.txt';
 
 function lessonPage(l, prev, next) {
   let pn = '';
   if (prev) pn += `<a href="${prev.url}"><small>← Previous</small>${esc(prev.passage)}</a>`;
   if (next) pn += `<a href="${next.url}"><small>Next →</small>${esc(next.passage)}</a>`;
   const title = l.passage + (l.heading && l.heading !== l.passageRaw ? ' — ' + l.heading : '');
+  const ref = l.passage.split(/\s*[,&;]\s*/)[0];
   const body = `<div class="page-head"><div class="crumbs"><a href="/lessons/">Lessons</a> › <a href="/series/${esc(l.seriesSlug)}/">${esc(l.series)}</a></div>` +
     `<h1>${esc(l.passage)}</h1><p><time datetime="${esc(l.date)}">${esc(prettyDate(l.date))}</time></p></div>` +
-    `<div class="reader"><article class="card outline">${l.html}</article>` +
+    `<div class="reader"><article class="card outline" id="outline">${l.html}</article>` +
     '<aside class="side">' +
     (pn ? `<div class="card pn"><h4>In this series</h4>${pn}</div>` : '') +
     resourceLinks(l.seriesSlug, 'Study resource') +
-    '<div class="card"><h4>Use this lesson</h4>' +
-    `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(l.passage.split(/\s*[,&;]\s*/)[0])}&amp;comm=dick">Study ${esc(l.passage.split(/\s*[,&;]\s*/)[0])}</a>` +
-    '<button class="btn ghost block js-only" type="button" data-print style="margin-top:8px">Print outline</button></div>' +
+    '<div class="card use"><h4>Use this lesson</h4>' +
+    `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(ref)}&amp;comm=dick">Study ${esc(ref)}</a>` +
+    '<button class="btn ghost block js-only" type="button" data-print>Print outline</button>' +
+    '<button class="btn ghost block js-only" type="button" data-copy="#outline">Copy outline</button>' +
+    `<a class="btn ghost block" href="${l.url}outline.txt" download="${esc(textName(l))}">Download as text</a>` +
+    '<p class="muted small use-note">Public domain: copy, adapt and hand out freely. Copied outlines paste with their formatting into Word or Google Docs.</p></div>' +
     '<div class="card"><h4>Reading plan</h4><p style="margin:0 0 12px;font-size:14px" class="muted">Read the rest of this series by email, starting here, one a day or one a week.</p>' +
     `<a class="btn block" href="/subscribe/?start=${esc(l.id)}">Start from this lesson</a></div>` +
     '</aside></div>';
   const head = `<script type="application/ld+json">${JSON.stringify({
     '@context': 'https://schema.org', '@type': 'LearningResource', name: title, datePublished: l.date || undefined,
+    description: lessonDescription(l), learningResourceType: 'Lesson outline', educationalUse: 'Sunday School',
     isPartOf: { '@type': 'CreativeWorkSeries', name: l.series, url: `${SITE}/series/${l.seriesSlug}/` },
-    author: { '@type': 'Person', name: 'Dick Clark' }, license: 'https://creativecommons.org/publicdomain/zero/1.0/',
-    inLanguage: 'en', url: SITE + l.url,
+    author: { '@type': 'Person', name: 'Dick Clark', url: `${SITE}/about/` }, license: 'https://creativecommons.org/publicdomain/zero/1.0/',
+    isAccessibleForFree: true, inLanguage: 'en', url: SITE + l.url,
+    image: OG.has('lesson-' + l.slug) ? `${SITE}/og/lesson-${l.slug}.png` : undefined,
   }).replace(/</g, '\\u003c')}</script>`;
-  return layout({ path: l.url, title, type: 'article', body, head, nav: 'lessons', description: plainText(l.html) || `${l.passage}: a Sunday School lesson outline.` });
+  return layout({ path: l.url, title, type: 'article', body, head, nav: 'lessons', description: lessonDescription(l),
+    og: 'lesson-' + l.slug, ogAlt: `${l.passage}${l.heading && l.heading !== l.passageRaw ? ': ' + l.heading : ''}, a Sunday School lesson from Reading His Word` });
 }
 
-function subscribePage(lib) {
-  const body = '<div class="page-head"><div class="crumbs"><a href="/lessons/">Lessons</a> › Reading plan</div><h1>Outlines by email</h1>' +
-    '<p>Free, and you can unsubscribe with one click from any email.</p></div>' +
-    subscribeBlock(lib).replace('class="card subscribe"', 'class="card subscribe" style="margin-top:0"');
-  return layout({ path: '/subscribe/', title: 'Reading plan', nav: 'lessons', body,
-    description: 'Get Sunday School lesson outlines by email, one a day or one a week, starting with any series or lesson. Free.' });
+/** The outline as plain text, with a short header and footer. */
+function lessonTextFile(l) {
+  const head = [l.passage + (l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? ' — ' + l.heading : ''),
+    [l.series, prettyDate(l.date)].filter(Boolean).join(' · '), SITE + l.url].join('\n');
+  return head + '\n\n' + outlineText(l.html) +
+    '\n—\nFrom Reading His Word (readinghisword.com), Sunday School lessons by Dick Clark.\n' +
+    'Public domain (CC0): copy, adapt and share freely, no permission or credit needed.\n';
+}
+
+function subscribePage(lib, lang = 'en') {
+  const S = strings(lang);
+  const P = prefix(lang);
+  const body = `<div class="page-head"><div class="crumbs"><a href="${P}/lessons/">${esc(S.lessons)}</a> › ${esc(S.subTitle)}</div><h1>${esc(S.subH1)}</h1>` +
+    `<p>${esc(S.subLede)}</p></div>` +
+    subscribeBlock(lib, null, lang).replace('class="card subscribe"', 'class="card subscribe" style="margin-top:0"');
+  return layout({ path: P + '/subscribe/', title: S.subTitle, nav: 'lessons', body, lang, og: 'site', description: S.subDesc });
 }
 
 function tokenPage(action) {
@@ -354,21 +442,19 @@ function tokenPage(action) {
   return layout({ path: `/${action}/`, title, body, noindex: true });
 }
 
-function aboutPage() {
-  const body = '<article class="card prose"><h1>About</h1>' +
-    '<p>Reading His Word is a library of Sunday School lesson outlines written for an adult class. Each outline works through a passage verse by verse, noting the verse references along the way, with occasional Hebrew and Greek word studies and cross-references.</p>' +
-    '<p>Alongside the lessons, the <a href="/study/">Study Tools</a> open any passage in several translations at once, with the Hebrew or Greek beneath it, word studies, cross-references and classic public-domain commentaries.</p>' +
-    '<p>The series run through Genesis, the history of Israel, the Minor Prophets, the Gospels, and the Epistles. New lessons appear here automatically as they’re written.</p>' +
-    '<p>To study along, <a href="/subscribe/">start a reading plan</a>: choose a series, and its outlines come to your inbox one at a time, daily or weekly. When you finish, you’ll be invited to choose another.</p>' +
-    '<h2 class="about-h">About the author</h2>' +
+function aboutPage(lang = 'en') {
+  const S = strings(lang);
+  const P = prefix(lang);
+  const body = `<article class="card prose"><h1>${esc(S.aboutTitle)}</h1>` +
+    S.aboutP.map((p) => `<p>${p.replace('{sub}', P + '/subscribe/')}</p>`).join('') +
+    `<h2 class="about-h">${esc(S.aboutAuthor)}</h2>` +
     '<div class="author"><img src="/dick-clark.jpg" alt="Dick Clark" width="220" height="220">' +
     '<div><p><strong>Dick Clark</strong></p>' +
-    '<p><a href="/study/commentators/dick-clark.html">Read his biography</a></p></div></div>' +
-    '<h2 class="about-h">Public domain</h2>' +
-    '<p>Everything on this site, including every lesson outline and the site itself, is released into the public domain. You are free to use, copy, print, adapt, translate and distribute it, for any purpose, without asking permission or giving credit. Where a public-domain dedication isn’t legally recognized, the <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0 Universal</a> waiver applies.</p>' +
+    `<p><a href="/study/commentators/dick-clark.html"${lang !== 'en' ? ' hreflang="en"' : ''}>${esc(S.readBio)}</a>${S.bioEn ? ' ' + esc(S.bioEn) : ''}</p></div></div>` +
+    `<h2 class="about-h">${esc(S.pdH)}</h2>` +
+    `<p>${S.pdP.replace('{cc0}', CC0_FULL)}</p>` +
     '</article>';
-  return layout({ path: '/about/', title: 'About', nav: 'about', body,
-    description: 'About Reading His Word, a public-domain library of Sunday School outlines from Southview Baptist Church in Lincoln, Nebraska, and its author, Dick Clark.' });
+  return layout({ path: P + '/about/', title: S.aboutTitle, nav: 'about', body, lang, og: 'site', description: S.aboutDesc });
 }
 
 function resourcePage(id, r, lib) {
@@ -377,7 +463,7 @@ function resourcePage(id, r, lib) {
   const body = `<div class="page-head"><div class="crumbs">${crumbs}</div><h1>${esc(r.title)}</h1><p>${esc(r.blurb)}</p></div>` +
     `<article class="card resource">${r.render()}` +
     '<p class="no-print js-only" style="margin-top:28px"><button class="btn ghost" type="button" data-print>Print chart</button></p></article>';
-  return layout({ path: `/resources/${id}/`, title: r.title, body, description: r.blurb });
+  return layout({ path: `/resources/${id}/`, title: r.title, body, description: r.blurb, og: 'resource-' + id });
 }
 
 function notFoundPage() {
@@ -423,10 +509,26 @@ async function main() {
   for (const f of STATIC_FILES) { await mkdir(dirname(join(OUT, f)), { recursive: true }); await copyFile(join(ROOT, f), join(OUT, f)); }
   await writeFile(join(OUT, '.htaccess'), await readFile(join(ROOT, 'server', 'htaccess')));
 
-  await write('/', homePage(lib, all));
-  await write('/lessons/', lessonsPage(lib, all));
-  await write('/about/', aboutPage());
-  await write('/subscribe/', subscribePage(lib));
+  // Link-preview images: one per lesson, series and study resource, plus the site and the Lessons page.
+  const heading = (l) => (l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? l.heading : '');
+  const cards = [
+    { name: 'site', kicker: 'Bible study tools · Sunday School lessons', title: 'Read the Bible closely', sub: 'Translations side by side, Hebrew and Greek, commentaries, and verse-by-verse lessons', foot: 'Free and in the public domain · <b>readinghisword.com</b>' },
+    { name: 'lessons', kicker: 'Sunday School lessons', title: 'Verse by verse', sub: `${all.length} lesson outlines in ${lib.series.length} series, from Genesis to the Epistles`, foot: 'Free and in the public domain · <b>readinghisword.com</b>' },
+  ].concat(lib.series.map((s) => ({ name: 'series-' + s.slug, kicker: s.order < 900 ? `Series ${s.order} · Sunday School lessons` : 'Sunday School lessons', title: s.title,
+    sub: `${s.lessons.length} verse-by-verse lesson outline${s.lessons.length === 1 ? '' : 's'}${yearRange(s) ? ', ' + yearRange(s) : ''}`, foot: 'Free and in the public domain · <b>readinghisword.com</b>' })))
+    .concat(all.map((l) => ({ name: 'lesson-' + l.slug, kicker: `${l.series} · Sunday School lesson`, title: l.passage, sub: heading(l),
+      foot: (l.date ? `<b>${esc(prettyDate(l.date, true))}</b> · ` : '') + 'Free and in the public domain · readinghisword.com' })))
+    .concat(Object.entries(RESOURCES).map(([id, r]) => ({ name: 'resource-' + id, kicker: 'Study resource', title: r.title, sub: r.blurb, foot: 'Free and in the public domain · <b>readinghisword.com</b>' })));
+  if (process.env.SKIP_OG !== '1') OG = await buildOgImages(cards, OG_CACHE, join(OUT, 'og'));
+
+  // Home, Lessons, Reading plan and About in every interface language (/, /es/, /fr/ … /pt-pt/).
+  for (const { code } of LANGS) {
+    const P = prefix(code);
+    await write(P + '/', homePage(lib, all, code));
+    await write(P + '/lessons/', lessonsPage(lib, all, code));
+    await write(P + '/about/', aboutPage(code));
+    await write(P + '/subscribe/', subscribePage(lib, code));
+  }
   await write('/confirm/', tokenPage('confirm'));
   await write('/unsubscribe/', tokenPage('unsubscribe'));
   await write('/404.html', notFoundPage());
@@ -436,6 +538,7 @@ async function main() {
     for (let i = 0; i < s.lessons.length; i++) {
       const l = s.lessons[i];
       await write(l.url, lessonPage(l, s.lessons[i - 1], s.lessons[i + 1]));
+      await write(l.url + 'outline.txt', lessonTextFile(l));
       await write(`/l/${l.id}/`, redirectPage(l.url));
     }
   }
@@ -455,13 +558,17 @@ async function main() {
   // Sitemap and robots.
   const lastmod = (l) => (l.modified ? new Date(Number(l.modified)).toISOString().slice(0, 10) : l.date);
   const newest = all.map(lastmod).filter(Boolean).sort().pop();
-  const urls = [['/', newest], ['/lessons/', newest], ['/study/'], ['/about/'], ['/subscribe/']]
+  const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/subscribe/']])
+    .concat([['/study/']])
     .concat(lib.series.map((s) => [`/series/${s.slug}/`, s.lessons.map(lastmod).filter(Boolean).sort().pop()]))
     .concat(all.map((l) => [l.url, lastmod(l)]))
     .concat(Object.keys(RESOURCES).map((id) => [`/resources/${id}/`]));
   await write('/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls.map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n');
-  await write('/robots.txt', `User-agent: *\nAllow: /\nDisallow: /l/\nDisallow: /confirm/\nDisallow: /unsubscribe/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  // api.php fetches the licensed translations (NIV, ESV, NASB, CSB …) for readers. Crawlers that run the
+  // Study Tools' JavaScript must not call it: every call counts against the API.Bible and ESV quotas.
+  await write('/robots.txt', 'User-agent: *\nAllow: /\nDisallow: /l/\nDisallow: /confirm/\nDisallow: /unsubscribe/\n' +
+    'Disallow: /study/api.php\nDisallow: /study/gscan/make.php\n\n' + `Sitemap: ${SITE}/sitemap.xml\n`);
 
   // The one service worker for the whole site, stamped with this build's assets (see sw.js).
   const shell = ['/', '/lessons/', '/about/', '/404.html', `/style.css?v=${ASSET_V}`, `/config.js?v=${ASSET_V}`, `/site.js?v=${ASSET_V}`,
