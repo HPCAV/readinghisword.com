@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bible Study — Reading His Word</title>
+<meta name="description" content="Free, public-domain Bible study for sermon and lesson preparation: parallel translations, Hebrew and Greek interlinears, commentaries and word studies.">
+<meta name="theme-color" content="#1f3a5f">
+<!-- [PWA] installable app: manifest, icons, iOS home-screen settings -->
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="His Word">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" crossorigin="anonymous" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=Noto+Serif+Hebrew:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="style.css?v=20261205w">
+<link rel="stylesheet" href="pwa.css?v=20261204">
+</head>
+<body>
+<a class="skip" href="#reader">Skip to the text</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="/study/" aria-label="Reading His Word Study Tools: back to your passage">
+      <svg class="mark" viewBox="0 0 64 64" width="48" height="48" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="14" fill="#1f3a5f"/>
+        <path d="M32 9c4.6 5.2 6.4 9.2 6.4 12.6A6.4 6.4 0 0 1 32 28a6.4 6.4 0 0 1-6.4-6.4C25.6 18.2 27.4 14.2 32 9z" fill="#d4a94e"/>
+        <path d="M32 17.5c1.9 2.3 2.7 4 2.7 5.4a2.7 2.7 0 0 1-5.4 0c0-1.4.8-3.1 2.7-5.4z" fill="#f6f1e7" opacity=".85"/>
+        <path d="M30 29.5h4l-.6 3.5h-2.8z" fill="#d4a94e"/>
+        <path d="M10 37.5c7.6-2.2 15-1.6 22 2.4 7-4 14.4-4.6 22-2.4V53c-7.6-2.2-15-1.6-22 2.4-7-4-14.4-4.6-22-2.4z" fill="none" stroke="#d4a94e" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M32 39.9V55.4" stroke="#d4a94e" stroke-width="2.2"/>
+      </svg>
+      <span class="brand-text">
+        <span class="wordmark"><span data-i="brand">Reading His Word</span> <span class="study-badge" data-i="badge">Study</span></span>
+      </span>
+    </a>
+    <nav class="sitenav" aria-label="Reading His Word">
+      <a href="/" data-i="home">Home</a>
+      <a href="/study/" class="active" aria-current="page" data-i="studyTools">Study Tools</a>
+      <a href="/lessons/" data-i="lessons">Lessons</a>
+      <a href="/about/" data-i="about">About</a>
+    </nav>
+    <div class="langmenu" id="langMenu" hidden>
+      <button type="button" class="langbtn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Language / Idioma"></button>
+      <div class="langpop" id="langPop" role="menu" aria-label="Language / Idioma"></div>
+    </div>
+  </div>
+  <!-- [PWA] the app's own sections (desktop); phones use the tab bar at the bottom -->
+  <nav class="appnav" aria-label="Study Tools sections">
+    <div class="wrap appnav-inner">
+      <a href="#/app/study" data-tab="study" class="active" aria-current="page" data-i="passage">Passage</a>
+      <a href="#/app/today" data-tab="today" data-i="readingPlan">Reading plan</a>
+      <a href="#/app/notes" data-tab="notes" data-i="myNotes">My notes</a>
+      <a href="#/app/saved" data-tab="saved" data-i="offline">Offline</a>
+      <a href="#/app/search" data-tab="search" data-i="search">Search</a>
+      <a href="#/app/install" data-tab="install" class="get-app" hidden data-i="getApp">Get the app</a>
+    </div>
+  </nav>
+</header>
+
+<nav class="toolbar" aria-label="Passage and display options">
+  <div class="wrap toolbar-inner">
+    <div class="tgroup nav-group">
+      <button type="button" class="btn icon" id="prevCh" aria-label="Previous chapter" data-i-aria="prevCh">&#8249;</button>
+      <!-- [MODES] one passage box: "John 3" (chapter), "John 3:16" (verse), "John 3:16-18" (range) -->
+      <form class="refbox" id="refForm" role="search" autocomplete="off">
+        <label class="sr-only" for="refInput">Passage</label>
+        <div class="refwrap">
+          <input id="refInput" class="sel ref-input" type="text" enterkeyhint="go" spellcheck="false" autocapitalize="words" autocomplete="off"
+                 placeholder="John 3:16, Gen 1, Rom 8:28–39" data-i-ph="refPh" role="combobox" aria-autocomplete="list" aria-expanded="false"
+                 aria-controls="refList" aria-describedby="refMsg">
+          <ul id="refList" class="ref-pop" role="listbox" aria-label="Books" hidden></ul>
+        </div>
+        <button type="submit" class="btn primary go-btn" data-i="go">Go</button>
+      </form>
+      <button type="button" class="btn icon" id="nextCh" aria-label="Next chapter" data-i-aria="nextCh">&#8250;</button>
+      <a class="btn read-all" id="readAllTop" href="#/john/1" hidden data-i="readAll">Read all</a>
+    </div>
+    <p class="ref-msg" id="refMsg" role="status" aria-live="polite" hidden></p>
+    <div class="tgroup">
+      <details class="menu" id="trMenu">
+        <summary class="btn"><span data-i="translations">Translations</span> <span class="count" id="trCount"></span></summary>
+        <fieldset class="menu-pop" id="trList">
+          <legend data-i="show1to4">Show 1 to 4 translations</legend>
+        </fieldset>
+      </details>
+      <span id="edWrap" class="ed-wrap"><label class="inline-label" for="edSel" data-i="greekText">Greek text</label>
+      <select id="edSel" class="sel"></select></span>
+      <label class="check"><input type="checkbox" id="allIL"> <span data-i="interlinear">Interlinear</span></label>
+      <label class="check"><input type="checkbox" id="commOn"> <span data-i="commentary">Commentary</span></label>
+      <button type="button" class="btn" id="printBtn" data-i="print">Print</button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap layout" id="main">
+  <section class="current card" id="current" aria-labelledby="curTitle">
+    <div class="card-head">
+      <h2 id="curTitle" class="card-title" data-i="interlinear">Interlinear</h2>
+      <a class="btn small read-all" id="readAll" href="#/john/1" hidden data-i="readAll">Read all</a>
+      <div class="vstep" role="group" aria-label="Step through verses">
+        <button type="button" class="btn small" id="prevV" aria-label="Previous verse" title="Previous verse" data-i-aria="prevV" data-i-title="prevV"><span aria-hidden="true">&#8249;</span></button>
+        <button type="button" class="btn small" id="nextV" aria-label="Next verse" title="Next verse" data-i-aria="nextV" data-i-title="nextV"><span aria-hidden="true">&#8250;</span></button>
+      </div>
+    </div>
+    <p class="cur-texts" id="curTexts" translate="no"></p>
+    <div id="interlinear" class="interlinear" translate="no"></div>
+    <p class="parse-line" id="parseLine" aria-live="polite"></p>
+    <div class="verse-xref" id="verseXref" hidden></div>
+  </section>
+
+  <section class="chapter" id="reader" aria-labelledby="chTitle" tabindex="-1">
+    <h1 id="chTitle" class="ch-title">John</h1>
+    <div id="parallel" class="parallel" translate="no"></div>
+    <!-- the same passage box at the foot of the passage, so readers needn't scroll back up (Dick, Dec 4, 2026) -->
+    <nav class="bottom-nav" aria-label="Passage navigation (bottom)">
+      <button type="button" class="btn icon" id="prevChB" aria-label="Previous chapter" data-i-aria="prevCh">&#8249;</button>
+      <form class="refbox" id="refFormB" autocomplete="off">
+        <label class="sr-only" for="refInputB" data-i="passage">Passage</label>
+        <input id="refInputB" class="sel ref-input" type="text" enterkeyhint="go" spellcheck="false" autocapitalize="words" autocomplete="off" data-i-ph="refPh" placeholder="John 3:16, Gen 1, Rom 8:28–39">
+        <button type="submit" class="btn primary go-btn" data-i="go">Go</button>
+      </form>
+      <button type="button" class="btn icon" id="nextChB" aria-label="Next chapter" data-i-aria="nextCh">&#8250;</button>
+      <p class="ref-msg" id="refMsgB" role="status" aria-live="polite" hidden></p>
+    </nav>
+    <div id="liveNotices" class="live-notices" hidden></div>
+  </section>
+
+  <aside class="study" id="study" aria-label="Study helps">
+    <section id="wordPanel" class="card wordpanel" hidden aria-labelledby="wpTitle" role="region"></section>
+    <section class="card commentary" aria-labelledby="commTitle">
+      <div class="card-head">
+        <h2 id="commTitle" class="card-title" data-i="commentary">Commentary</h2>
+        <label class="sr-only" for="commSel">Commentary</label>
+        <select id="commSel" class="sel"></select>
+        <button type="button" class="btn small card-close" id="commClose" aria-label="Hide the commentary" data-i-aria="hideComm" title="Hide the commentary (turn it back on with the Commentary checkbox at the top)">&#10005;</button>
+      </div>
+      <p class="comm-bio-line"><a id="commBio" class="comm-bio" href="commentators/" hidden>About the commentators</a> <a id="commAlone" class="comm-alone-link" href="commentary.html" hidden>Read this commentary on its own</a></p>
+      <div id="commBody" class="comm-body" translate="no"></div>
+    </section>
+  </aside>
+</main>
+
+<section class="print-comm wrap" id="printComm" aria-hidden="true" translate="no"></section>
+
+<!-- [PWA] app views (Library, Reading plan, Notes, Offline, Search, Install) render here -->
+<main class="wrap app-view" id="appView" hidden tabindex="-1"></main>
+<nav class="tabbar" id="tabbar" aria-label="App sections">
+  <a href="#/app/study" data-tab="study"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5c3-1 6-.7 9 1.2 3-1.9 6-2.2 9-1.2V19c-3-1-6-.7-9 1.2C9 18.3 6 18 3 19z"/><path d="M12 6.7v13.5"/></svg><span data-i="tStudy">Study</span></a>
+  <a href="/lessons/" data-tab="library"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16.2 4.6l3.8-1 3 15.5-3.8 1z"/></svg><span data-i="lessons">Lessons</span></a>
+  <a href="#/app/today" data-tab="today"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 15l2.2 2 4.8-4.5"/></svg><span data-i="tPlan">Plan</span></a>
+  <a href="#/app/notes" data-tab="notes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg><span data-i="tNotes">Notes</span></a>
+  <a href="#/app/more" data-tab="more"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span data-i="tMore">More</span></a>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<dialog class="note-dlg" id="noteDlg" aria-labelledby="noteDlgTitle"></dialog>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <blockquote class="psalm">
+      <p data-i="psalm">&ldquo;Thy word is a lamp unto my feet, and a light unto my path.&rdquo;</p>
+      <cite data-i="psalmCite">Psalm 119:105 (KJV)</cite>
+    </blockquote>
+    <p class="cc0" data-i-html="cc0">This site's own code and writing are dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Copy, print and share freely.</p>
+    <p class="app-links" data-i-html="appLinks"><a href="/lessons/">Sunday School lessons</a> · <a href="/subscribe/">Get the outlines by email</a> · <a href="#/app/install">Get the app</a></p>
+    <ul class="credits" id="credits"></ul>
+  </div>
+</footer>
+
+<script src="ref.js?v=20261205z" defer></script>
+<script src="i18n.js?v=20261205z1" defer></script>
+<script src="pwa.js?v=20261204w" defer></script>
+<script src="app.js?v=20261205z1" defer></script>
+<script src="https://cdn.scripture.api.bible/fums/fumsv2.min.js" defer></script>
+</body>
+</html>
