@@ -274,6 +274,7 @@ function homePage(lib, all) {
     '<h1>Reading His Word</h1>' +
     '<p class="home-lede">Free tools for reading the Bible closely, and a growing library of verse-by-verse Sunday School lessons. Everything here is in the public domain.</p>' +
     '<form class="passage-form" action="/study/" method="get" role="search">' +
+    '<div class="pf-brand" aria-hidden="true"><img src="/favicon.svg" alt="" width="40" height="40"><span class="pf-wordmark">Reading His Word</span><span class="pf-badge">Study</span></div>' +
     '<label for="home-ref">Open a passage in the Study Tools</label>' +
     '<div class="passage-row"><input id="home-ref" name="ref" type="text" placeholder="John 3:16, Gen 1, Rom 8:28–39" autocomplete="off" enterkeyhint="go" required>' +
     '<button class="btn" type="submit">Study</button></div>' +
