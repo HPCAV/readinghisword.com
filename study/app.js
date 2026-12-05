@@ -167,7 +167,7 @@
   function updateBioLink() {
     var a = $("commBio"), info = commInfo(effComm());
     if (!a) return;
-    if (info && info.bio) { a.href = info.bio; a.textContent = T("aboutX", info.author || info.name); a.hidden = false; }
+    if (info && info.bio) { a.href = I18N.lang === "en" ? info.bio : info.bio.replace(/^commentators\//, "commentators/" + String(I18N.lang).toLowerCase() + "/"); a.textContent = T("aboutX", info.author || info.name); a.hidden = false; }
     else a.hidden = true;
     // "read it on its own": the commentator's whole chapter without the Bible text (Dick Clark: his lesson outline)
     var al = $("commAlone"), cid = effComm();

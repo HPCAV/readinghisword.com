@@ -196,38 +196,148 @@ PORTRAITS = {
  'rashi': ('rashi-portrait.jpg', 'Illustration of Rashi reading at a desk', 'Rashi as imagined by Meir Kunstadt on a Rosh Hashanah postcard, early 1900s. No portrait from Rashi’s own lifetime survives.', CM + 'Postcard_portrait_of_Rashi_by_Meir_Kunstadt,_early_1900s.jpg', 'Image at Wikimedia Commons', 480, 752),
 }
 
-items = []
-for b in BIOS:
-    cov = b.get('cover') or ('On this site, the commentary covers ' + describe(coverage(b['id'])) + '.')
-    facts = ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in b['facts'])
-    img = (f'<img class="portrait" src="{b["portrait"]}" alt="{html.escape(b["name"])}" width="150" height="150">' if b.get('portrait') else '') + \
-          (f'<figure class="bio-photo"><img src="{b["photo"]}" alt="Dick Clark with his wife and three children" width="1400" height="932"></figure>' if b.get('photo') else '')
-    after = ''
-    if b['id'] in PORTRAITS:
-        ps = PORTRAITS[b['id']]
-        for f, alt, cap, src, lab, w, h in (ps if isinstance(ps, list) else [ps]):
-            img += (f'<figure class="bio-title"><img src="{f}" alt="{alt}" width="{w}" height="{h}">'
-                    f'<figcaption>{cap} <a href="{src}">{lab}</a>.</figcaption></figure>')
-    if b['id'] in TITLE_PAGES:
-        f, cap, ia, h = TITLE_PAGES[b['id']]
-        fig = (f'<figure class="{"bio-title-page" if b["id"] in PORTRAITS else "bio-title"}"><img src="{f}" alt="{html.escape(html.unescape(re.sub("<[^>]+>", "", cap)))}" width="600" height="{h}" loading="lazy">'
-               f'<figcaption>{cap} <a href="https://archive.org/details/{ia}">Scan at the Internet Archive</a>.</figcaption></figure>')
-        if b['id'] in PORTRAITS: after = fig
-        else: img += fig
-    body = (f'<p class="crumbs"><a href="../">Bible study</a> › <a href="./">Commentators</a></p>'
-            f'<h1>{html.escape(b["name"])}</h1><p class="dates">{html.escape(b["dates"])}</p>{img}'
-            f'<p><strong>{b["lede"]}</strong></p>{b["body"]}{after}'
-            f'<dl class="facts">{facts}<dt>Coverage</dt><dd>{html.escape(cov)}</dd></dl>'
-            f'<p><a href="../">← Back to the Bible study</a></p>')
-    open(f"{OUT}/{'dick-clark' if b['id'] == 'dick' else b['id']}.html", 'w').write(page(b['name'], body, re.sub('<[^>]+>', '', b['lede'])))
-    items.append(f'<li><a href="{"dick-clark" if b["id"] == "dick" else b["id"]}.html">{html.escape(b["name"])}</a><span>{html.escape(b["dates"])} · {re.sub("<[^>]+>", "", b["lede"])}</span></li>')
+# ---------------------------------------------------------------------------------------------------
+# Every interface language (Dick, Dec 5, 2026): the same pages translated, at commentators/<code>/.
+# Text: langpacks/bios-en.json (English source, kept in step with BIOS above by export_en()),
+# langpacks/bios/<code>.json (translations, same structure). Chrome (brand, menu, Psalm, CC0 line) from i18n.js.
+LP = '/home/claude/langpacks'
+UI = json.load(open(f'{LP}/ui-all.json'))
+NAMES_EN = {b['id']: b['name'] for b in BOOKS}
 
-# the Commentators page lists everyone alphabetically by surname (Dick, Dec 4, 2026)
+def export_en():
+    paras = lambda body: re.findall(r'<p>(.*?)</p>', body, re.S)
+    en = json.load(open(f'{LP}/bios-en.json'))
+    en['bios'] = [{'id': b['id'], 'name': b['name'], 'dates': b['dates'], 'lede': b['lede'], 'body': paras(b['body']),
+                   'facts': [list(f) for f in b['facts']], 'cover': b.get('cover')} for b in BIOS]
+    en['titlePages'] = {k: {'caption': v[1]} for k, v in TITLE_PAGES.items()}
+    en['portraits'] = {k: [{'alt': x[1], 'caption': x[2], 'label': x[4]} for x in (v if isinstance(v, list) else [v])] for k, v in PORTRAITS.items()}
+    json.dump(en, open(f'{LP}/bios-en.json', 'w'), ensure_ascii=False, indent=1)
+    return en
+
+def describe_in(lang, U, names):
+    bk = UI['books'].get(lang, {})
+    loc = lambda n: bk.get(next(b['id'] for b in BOOKS if b['name'] == n), n)
+    ot = [b['name'] for b in BOOKS if b['t'] == 'ot']; nt = [b['name'] for b in BOOKS if b['t'] == 'nt']; s = set(names)
+    if s >= set(ot) and s >= set(nt): return U['covAll']
+    if s == set(nt): return U['covNT']
+    if s == set(ot): return U['covOT']
+    part = []
+    for group, whole, exc in ((ot, 'wholeOT', 'exceptOT'), (nt, 'wholeNT', 'exceptNT')):
+        have = [n for n in group if n in s]
+        if not have: continue
+        miss = [n for n in group if n not in s]
+        if len(have) == len(group): part.append(U[whole])
+        elif len(miss) <= 3: part.append(U[exc].replace('{0}', U['listSep'].join(loc(n) for n in miss)))
+        else: part.append(U['listSep'].join(loc(n) for n in have))
+    return U['and'].join(part)
+
+def page_in(lang, title, body, desc, path, alts):
+    st = dict(UI['str']['en']); st.update(UI['str'].get(lang, {}))
+    pre = '' if lang == 'en' else '/' + lang.lower()
+    hl = {'pt': 'pt-BR', 'zh': 'zh-Hans'}.get(lang, lang)
+    rtl = ' dir="rtl"' if lang == 'ar' else ''
+    alt = ''.join(f'<link rel="alternate" hreflang="{ {"pt": "pt-BR", "zh": "zh-Hans"}.get(c, c) }" href="https://readinghisword.com{u}">' for c, u in alts.items())
+    langs = ' · '.join(f'<a href="{alts[l["code"]]}" lang="{l["code"]}"{" aria-current=\"true\"" if l["code"] == lang else ""}>{html.escape(l["name"])}</a>' for l in UI['langs'] if l['code'] in alts)
+    return f'''<!DOCTYPE html>
+<html lang="{hl}"{rtl}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)} — {html.escape(st["brand"])}</title>
+<meta name="description" content="{html.escape(desc)}">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://readinghisword.com{path}">
+{alt}
+<link rel="icon" href="/study/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/study/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/study/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="/study/style.css?v=20261205d1">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="/study/">
+      {MARK}
+      <span class="brand-text">
+        <span class="wordmark">{html.escape(st["brand"])} <span class="study-badge">{html.escape(st["badge"])}</span></span>
+      </span>
+    </a>
+    <nav class="sitenav" aria-label="{html.escape(st["brand"])}">
+      <a href="{pre}/">{html.escape(st["home"])}</a>
+      <a href="/study/" class="active" aria-current="page">{html.escape(st["studyTools"])}</a>
+      <a href="{pre}/lessons/">{html.escape(st["lessons"])}</a>
+      <a href="{pre}/about/">{html.escape(st["about"])}</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap bio-page">
+{body}
+<p class="bio-langs">{langs}</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <blockquote class="psalm">
+      <p>{html.escape(st["psalm"])}</p>
+      <cite>{html.escape(st["psalmCite"])}</cite>
+    </blockquote>
+    <p class="cc0">{st["cc0"]}</p>
+  </div>
+</footer>
+<script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js", {{ scope: "/" }}).catch(function () {{}});</script>
+</body>
+</html>
+'''
+
+def slug(cid): return 'dick-clark' if cid == 'dick' else cid
+def url(lang, cid=None):
+    base = '/study/commentators/' + ('' if lang == 'en' else lang.lower() + '/')
+    return base + (slug(cid) + '.html' if cid else '')
+
+def render(lang, D, langs_done):
+    U = D['ui']; out_dir = OUT if lang == 'en' else f'{OUT}/{lang.lower()}'
+    os.makedirs(out_dir, exist_ok=True)
+    IMG = '/study/commentators/'
+    items = []
+    for b, be in zip(D['bios'], BIOS):
+        cid = b['id']; assert cid == be['id']
+        cov = b.get('cover') or U['covSentence'].replace('{0}', describe_in(lang, U, COV[cid]))
+        facts = ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in b['facts'])
+        img = (f'<figure class="bio-photo"><img src="{IMG}{be["photo"]}" alt="{html.escape(U["photoAlt"])}" width="1400" height="932"></figure>' if be.get('photo') else '')
+        after = ''
+        if cid in PORTRAITS:
+            ps = PORTRAITS[cid]; ps = ps if isinstance(ps, list) else [ps]
+            for (f, _a, _c, src, _l, w, h), t in zip(ps, D['portraits'][cid]):
+                img += (f'<figure class="bio-title"><img src="{IMG}{f}" alt="{html.escape(t["alt"])}" width="{w}" height="{h}">'
+                        f'<figcaption>{t["caption"]} <a href="{src}">{t["label"]}</a>.</figcaption></figure>')
+        if cid in TITLE_PAGES:
+            f, _cap, ia, h = TITLE_PAGES[cid]; cap = D['titlePages'][cid]['caption']
+            fig = (f'<figure class="{"bio-title-page" if cid in PORTRAITS else "bio-title"}"><img src="{IMG}{f}" alt="{html.escape(html.unescape(re.sub("<[^>]+>", "", cap)))}" width="600" height="{h}" loading="lazy">'
+                   f'<figcaption>{cap} <a href="https://archive.org/details/{ia}">{U["scanIA"]}</a>.</figcaption></figure>')
+            if cid in PORTRAITS: after = fig
+            else: img += fig
+        body = (f'<p class="crumbs"><a href="/study/">{html.escape(U["crumbHome"])}</a> › <a href="{url(lang)}">{html.escape(U["commentators"])}</a></p>'
+                f'<h1>{html.escape(b["name"])}</h1><p class="dates">{html.escape(b["dates"])}</p>{img}'
+                f'<p><strong>{b["lede"]}</strong></p>{"".join(f"<p>{p}</p>" for p in b["body"])}{after}'
+                f'<dl class="facts">{facts}<dt>{html.escape(U["coverage"])}</dt><dd>{html.escape(cov)}</dd></dl>'
+                f'<p><a href="/study/">{html.escape(U["back"])}</a></p>')
+        alts = {l: url(l, cid) for l in langs_done}
+        open(f'{out_dir}/{slug(cid)}.html', 'w').write(page_in(lang, b['name'], body, re.sub('<[^>]+>', '', b['lede']), url(lang, cid), alts))
+        items.append((SORT.get(cid, b['name']), f'<li><a href="{slug(cid)}.html">{html.escape(b["name"])}</a><span>{html.escape(b["dates"])} · {re.sub("<[^>]+>", "", b["lede"])}</span></li>'))
+    items = [it for _, it in sorted(items, key=lambda x: x[0])]
+    idx = (f'<p class="crumbs"><a href="/study/">{html.escape(U["crumbHome"])}</a></p><h1>{html.escape(U["commentators"])}</h1>'
+           f'<p>{U["indexIntro"]}</p><ul class="bio-list">{"".join(items)}</ul><p><a href="/study/">{html.escape(U["back"])}</a></p>')
+    open(f'{out_dir}/index.html', 'w').write(page_in(lang, U['commentators'], idx, U['indexDesc'], url(lang), {l: url(l) for l in langs_done}))
+
 SORT = {'barnes': 'Barnes', 'dick': 'Clark', 'clarke': 'Clarke', 'gill': 'Gill', 'henry': 'Henry', 'jfb': 'Jamieson',
         'kd': 'Keil', 'rashi': 'Rashi', 'scofield': 'Scofield'}
-items = [it for _, it in sorted(zip([SORT.get(b['id'], b['name']) for b in BIOS], items), key=lambda x: x[0])]
-idx = ('<p class="crumbs"><a href="../">Bible study</a></p><h1>Commentators</h1>'
-       '<p>The commentaries offered beside the text, and the people who wrote them. A commentary appears in the list only for chapters it actually covers.</p>'
-       f'<ul class="bio-list">{"".join(items)}</ul><p><a href="../">← Back to the Bible study</a></p>')
-open(f'{OUT}/index.html', 'w').write(page('Commentators', idx, 'The commentators offered in the Reading His Word Bible study.'))
-print('wrote', len(BIOS) + 1, 'pages')
+COV = {b['id']: coverage(b['id']) for b in BIOS if not b.get('cover')}
+EN = export_en()
+ORDER = [l['code'] for l in UI['langs']]
+done = ['en'] + [c for c in ORDER if c != 'en' and os.path.exists(f'{LP}/bios/{c}.json')]
+for c in done:
+    render(c, EN if c == 'en' else json.load(open(f'{LP}/bios/{c}.json')), done)
+print('wrote commentator pages in', ', '.join(done))

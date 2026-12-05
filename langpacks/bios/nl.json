@@ -1,0 +1,346 @@
+{
+ "ui": {
+  "crumbHome": "Bijbelstudie",
+  "commentators": "Commentatoren",
+  "back": "← Terug naar de Bijbelstudie",
+  "coverage": "Omvang",
+  "scanIA": "Scan bij het Internet Archive",
+  "photoAlt": "Dick Clark met zijn vrouw en drie kinderen",
+  "indexIntro": "De commentaren die naast de tekst worden aangeboden, en de mensen die ze hebben geschreven. Een commentaar staat alleen in de lijst bij hoofdstukken die het werkelijk behandelt.",
+  "indexDesc": "De commentatoren die in de Bijbelstudie van Reading His Word worden aangeboden.",
+  "covSentence": "Op deze website behandelt het commentaar {0}.",
+  "covAll": "alle boeken van de Bijbel",
+  "covNT": "alle boeken van het Nieuwe Testament",
+  "covOT": "alle boeken van het Oude Testament",
+  "wholeOT": "het hele Oude Testament",
+  "wholeNT": "het hele Nieuwe Testament",
+  "exceptOT": "het Oude Testament behalve {0}",
+  "exceptNT": "het Nieuwe Testament behalve {0}",
+  "and": " en ",
+  "listSep": ", ",
+  "enNote": ""
+ },
+ "bios": [
+  {
+   "id": "dick",
+   "name": "Dick Clark",
+   "dates": "1981–",
+   "lede": "Zondagsschoolleraar, diaken, advocaat en beheerder van ReadingHisWord.com.",
+   "body": [
+    "Dick Clark vertrouwde in januari 1986, kort voor zijn vijfde verjaardag, op Christus als zijn Redder. Hij groeide op in Slidell, Louisiana, als oudste van vijf zonen van twee afgestudeerden van het New Orleans Baptist Theological Seminary, en behaalde daar de rang van Eagle Scout (de hoogste rang bij de Amerikaanse scouting).",
+    "In de Southview Baptist Church in Lincoln, Nebraska, diende hij als diaken, leidde hij de veiligheidsbediening en gaf hij les aan de zondagsschoolklas voor volwassenen waaruit deze schetsen afkomstig zijn. Zijn eerste bediening was vioolspelen bij muzikale bijdragen, en jarenlang leidde zijn gezin een maandelijkse dienst in een zorg- en revalidatiecentrum in Lincoln. Bij scouting was hij Cubmaster (welpenleider) en voorzitter van een troepcomité.",
+    "Hij studeerde af aan Auburn University en aan de Suffolk University Law School. Hij werkte als beleidsadviseur van de gouverneur van Nebraska, Dave Heineman, was juridisch adviseur van twee commissies van het parlement van Nebraska en was werkzaam als strafrechtadvocaat en in het wapenrecht, voordat hij in 2026 als adjunct-hoofdjurist (assistant general counsel) bij de National Rifle Association kwam. Hij is medeauteur van <cite>Faith Seeking Freedom</cite> (Libertarian Christian Institute, 2026). Hij en zijn vrouw Justina hebben twee zonen en een dochter."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Baptistisch"
+    ],
+    [
+     "Werk op deze website",
+     "Schetsen van zondagsschoollessen, aangeboden als commentaar op elk hoofdstuk dat een ervan behandelt"
+    ],
+    [
+     "Waar te lezen",
+     "<a href=\"/\">De bibliotheek van ReadingHisWord.com</a>, per serie, of per e-mail via een <a href=\"/subscribe/\">leesplan</a>"
+    ],
+    [
+     "Licentie",
+     "Publiek domein (CC0)"
+    ]
+   ],
+   "cover": "Schetsen worden automatisch toegevoegd zodra er nieuwe lessen worden geschreven."
+  },
+  {
+   "id": "henry",
+   "name": "Matthew Henry",
+   "dates": "1662–1714",
+   "lede": "Het meest gelezen stichtelijke commentaar in de Engelse taal.",
+   "body": [
+    "Matthew Henry werd geboren in Broad Oak, op de grens van Engeland en Wales, als zoon van Philip Henry, een van de ongeveer tweeduizend predikanten die door de Uniformiteitsakte van 1662 uit de Kerk van Engeland werden gezet. Hij kreeg thuis les van zijn vader, studeerde rechten aan Gray’s Inn in Londen en wijdde zich daarna aan het predikambt.",
+    "In 1687 bevestigd, diende hij vijfentwintig jaar een presbyteriaanse (nonconformistische) gemeente in Chester, waar hij in zijn zondagse uitleg de hele Bijbel doorpreekte. In 1712 vertrok hij naar een gemeente in Hackney, bij Londen. Hij stierf in 1714 in Nantwich, op de terugreis uit Chester, eenenvijftig jaar oud.",
+    "Zijn <cite>Exposition of the Old and New Testaments</cite> (Verklaring van het Oude en Nieuwe Testament) begon in 1708 te verschijnen. Henry voltooide zelf Genesis tot en met Handelingen; na zijn dood voltooide een groep nonconformistische predikanten Romeinen tot en met Openbaring, op basis van zijn aantekeningen en volgens zijn methode. Het werk is warm, praktisch en stichtelijk in plaats van technisch: hij laat zien wat elk gedeelte leert over God en hoe de lezer behoort te leven. George Whitefield las het op zijn knieën, en Charles Spurgeon drong er bij iedere predikant op aan het minstens één keer helemaal door te lezen."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Engels presbyteriaans (nonconformistisch)"
+    ],
+    [
+     "Werk op deze website",
+     "<cite>Exposition of the Old and New Testaments</cite> (volledige, onverkorte uitgave)"
+    ],
+    [
+     "Licentie",
+     "Publiek domein"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "jfb",
+   "name": "Jamieson, Fausset & Brown",
+   "dates": "1871",
+   "lede": "Een beknopt vers-voor-vers-commentaar van drie Britse predikanten, dat zorgvuldige aandacht voor de tekst verbindt met evangelische overtuiging.",
+   "body": [
+    "<strong>Robert Jamieson</strong> (1802–1880) was predikant van de Church of Scotland, vele jaren in de parochie St. Paul’s in Glasgow, en werd gekozen tot moderator van haar Generale Vergadering. Hij schreef over Genesis tot en met Ester.",
+    "<strong>Andrew Robert Fausset</strong> (1821–1910) werd geboren in Ierland, studeerde aan Trinity College in Dublin en was predikant (rector) van de Kerk van Engeland in York. Als classicus schreef hij over Job tot en met Maleachi en over 1 Korinthiërs tot en met Openbaring.",
+    "<strong>David Brown</strong> (1803–1897) sloot zich bij de oprichting in 1843 aan bij de Free Church of Scotland en werd rector van haar college in Aberdeen. Hij schreef over de evangeliën, Handelingen en Romeinen.",
+    "Hun <cite>Commentary, Critical and Explanatory, on the Whole Bible</cite> (Kritisch en verklarend commentaar op de hele Bijbel) bracht een groter zesdelig werk terug tot een vorm die een predikant of leraar bij de hand kon houden. De aantekeningen zijn kort, verklaren woorden en uitdrukkingen en verwijzen de lezer naar parallelle gedeelten. Het is nog altijd een van de meest geraadpleegde oudere commentaren."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Schots presbyteriaans en anglicaans"
+    ],
+    [
+     "Werk op deze website",
+     "<cite>Commentary, Critical and Explanatory, on the Whole Bible</cite> (1871)"
+    ],
+    [
+     "Licentie",
+     "Publiek domein"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "clarke",
+   "name": "Adam Clarke",
+   "dates": "c. 1760–1832",
+   "lede": "Methodistisch geleerde die zo’n veertig jaar aan zijn commentaar schreef.",
+   "body": [
+    "Adam Clarke werd geboren in het graafschap Londonderry, in het noorden van Ierland. Tot bekering gekomen onder methodistische prediking, werd hij door John Wesley naar diens school in Kingswood gestuurd en in 1782 aangesteld als rondreizend prediker. Hij diende circuits door heel Groot-Brittannië en op de Kanaaleilanden en werd driemaal gekozen tot president van de Wesleyaans-Methodistische Conferentie.",
+    "Grotendeels autodidact, werd Clarke een van de vooraanstaande taalkundigen van zijn tijd; hij las Hebreeuws, Grieks, Syrisch, Arabisch en andere talen. Hij werkte aan oosterse handschriften voor de Britse regering en steunde het Brits en Buitenlands Bijbelgenootschap.",
+    "Zijn <cite>Commentary on the Holy Scriptures</cite> (Commentaar op de Heilige Schrift) verscheen van 1810 tot 1826 in acht delen. Het is geleerd en breed van opzet, put uit oude talen, geschiedenis en natuurwetenschappen, en weerspiegelt de wesleyaanse, arminiaanse theologie. Clarke stierf in 1832 in Londen aan cholera."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Wesleyaans-methodistisch"
+    ],
+    [
+     "Werk op deze website",
+     "<cite>Commentary on the Holy Scriptures</cite> (1810–1826)"
+    ],
+    [
+     "Licentie",
+     "Publiek domein"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "gill",
+   "name": "John Gill",
+   "dates": "1697–1771",
+   "lede": "Baptistenpredikant en hebraïcus, de eerste die een vers-voor-vers-commentaar op de hele Bijbel schreef.",
+   "body": [
+    "John Gill werd geboren in Kettering, Northamptonshire. Als dissenter uitgesloten van de universiteit, leerde hij zichzelf Latijn, Grieks en Hebreeuws, en werd later een van de beste Engelse kenners van de rabbijnse literatuur, waaronder de Targoems, de Talmoed en de middeleeuwse Joodse commentatoren.",
+    "In 1720 werd hij predikant van een Particular Baptist-gemeente in Southwark, Londen, die hij ruim vijftig jaar diende, tot zijn dood. Dezelfde gemeente beriep later Charles Spurgeon als predikant en werd het Metropolitan Tabernacle.",
+    "Gills <cite>Exposition of the New Testament</cite> (1746–1748) en <cite>Exposition of the Old Testament</cite> (1748–1763) behandelen de hele Bijbel vers voor vers en halen vaak Joodse bronnen aan over de betekenis van een woord of gebruik. Hij schreef ook <cite>A Body of Doctrinal Divinity</cite>. Theologisch was hij een overtuigd calvinist; hoe zijn opvattingen zich verhielden tot het vrije aanbod van het evangelie, is nog altijd onderwerp van discussie."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Particular Baptist (gereformeerd baptistisch)"
+    ],
+    [
+     "Werk op deze website",
+     "<cite>Exposition of the Old and New Testaments</cite>"
+    ],
+    [
+     "Licentie",
+     "Publiek domein"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "barnes",
+   "name": "Albert Barnes",
+   "dates": "1798–1870",
+   "lede": "Amerikaanse predikant wiens eenvoudige, praktische aantekeningen werden geschreven voor zondagsschoolleraren en gezinnen.",
+   "body": [
+    "Albert Barnes werd geboren in Rome, New York, studeerde aan Hamilton College en het Princeton Theological Seminary en werd bevestigd als presbyteriaans predikant. Na een predikantschap in Morristown, New Jersey, diende hij van 1830 tot 1867 de First Presbyterian Church in Philadelphia.",
+    "Hij schreef zijn <cite>Notes, Explanatory and Practical</cite> (Verklarende en praktische aantekeningen) in de vroege ochtenduren, voordat zijn pastorale werk begon. Ze werden zo geschreven dat zondagsschoolleraren, ouders en gewone lezers de tekst konden begrijpen, en tijdens zijn leven werden er ruim een miljoen exemplaren van verkocht. Later schreef hij ook aantekeningen bij verschillende boeken van het Oude Testament.",
+    "Barnes was een leidende figuur onder de presbyterianen van de ‘New School’; in 1835 werd hij wegens ketterij berecht en vrijgesproken. Hij was ook een uitgesproken tegenstander van de slavernij en schreef een volledig boek waarin hij vanuit de Schrift tegen haar pleitte."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Amerikaans presbyteriaans"
+    ],
+    [
+     "Werk op deze website",
+     "<cite>Notes on the New Testament</cite>"
+    ],
+    [
+     "Licentie",
+     "Publiek domein"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "kd",
+   "name": "Keil & Delitzsch",
+   "dates": "1861–1875 (German); English translation by T. & T. Clark",
+   "lede": "Ruim een eeuw lang het standaard behoudende wetenschappelijke commentaar op het Oude Testament.",
+   "body": [
+    "<strong>Carl Friedrich Keil</strong> (1807–1888) studeerde bij E. W. Hengstenberg in Berlijn en doceerde vijfentwintig jaar aan de universiteit van Dorpat (nu Tartu, Estland). Als confessioneel lutheraan verdedigde hij de historische betrouwbaarheid van het Oude Testament. Hij schreef het grootste deel van het commentaar: de Pentateuch, de historische boeken, Jeremia, Ezechiël, Daniël en de Kleine Profeten.",
+    "<strong>Franz Delitzsch</strong> (1813–1890) doceerde in Rostock, Erlangen en Leipzig en was een van de vooraanstaande hebraïsten van zijn eeuw. Hij kende de rabbijnse literatuur grondig, vertaalde het Nieuwe Testament in het Hebreeuws en stichtte in Leipzig een instituut om christenen te helpen het jodendom te begrijpen. Hij schreef over Job, Psalmen, Spreuken, Prediker, Hooglied en Jesaja.",
+    "Hun <cite>Biblical Commentary on the Old Testament</cite> (Bijbels commentaar op het Oude Testament) werkt nauwkeurig met de Hebreeuwse tekst, de grammatica en de geschiedenis, en leest het Oude Testament tegelijk als christelijke Schrift."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Duits luthers"
+    ],
+    [
+     "Werk op deze website",
+     "<cite>Biblical Commentary on the Old Testament</cite> (Engelse vertaling)"
+    ],
+    [
+     "Licentie",
+     "Publiek domein"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "scofield",
+   "name": "C. I. Scofield",
+   "dates": "1843–1921",
+   "lede": "Zijn studieaantekeningen bepaalden hoe generaties Amerikaanse evangelicalen de Bijbel lazen, vooral de profetie.",
+   "body": [
+    "Cyrus Ingerson Scofield werd geboren in Michigan en groeide op in Tennessee. Hij diende in het leger van de Confederatie, studeerde daarna rechten, zat in het parlement van Kansas en was korte tijd federaal aanklager (U.S. Attorney) voor Kansas. Zijn vroege leven kende juridische en financiële problemen waar critici nog altijd op wijzen.",
+    "Hij beleed in 1879 in St. Louis het geloof in Christus en werd als discipel begeleid door de presbyteriaanse predikant James H. Brookes. Bevestigd als congregationalistisch predikant, was hij voorganger van de First Congregational Church in Dallas en later van een gemeente in Northfield, Massachusetts, en richtte hij een schriftelijke bijbelcursus op.",
+    "De <cite>Scofield Reference Bible</cite> (Scofield-studiebijbel) werd in 1909 uitgegeven door Oxford University Press en in 1917 herzien. De aantekeningen, naast de tekst van de King James-vertaling gedrukt, leiden elk boek in, verklaren kernbegrippen en volgen thema’s door de hele Schrift. Ze maakten het dispensationalistisch premillennialisme populair, en veel lezers maakten via deze aantekeningen voor het eerst kennis met dat systeem. De aantekeningen van 1917 zijn publiek domein; latere herzieningen niet."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Amerikaans evangelicaal (dispensationalistisch)"
+    ],
+    [
+     "Werk op deze website",
+     "Aantekeningen uit de <cite>Scofield Reference Bible</cite> (uitgave van 1917)"
+    ],
+    [
+     "Licentie",
+     "Publiek domein"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "rashi",
+   "name": "Rasji",
+   "dates": "1040–1105",
+   "lede": "Rabbi Sjlomo Jitschaki uit Troyes, de meest bestudeerde Joodse commentator op de Hebreeuwse Bijbel.",
+   "body": [
+    "‘Rasji’ is een acroniem van zijn naam, Rabbi Sjlomo Jitschaki. Hij werd geboren in Troyes, in de Franse streek Champagne, studeerde aan de grote Joodse leerhuizen van Mainz en Worms in het Rijnland, en keerde terug naar Troyes om er een eigen school te stichten.",
+    "Hij schreef commentaren op bijna de hele Hebreeuwse Bijbel en op het grootste deel van de Babylonische Talmoed. Zijn doel was de letterlijke betekenis van de tekst (<em>peshat</em>), kort en helder uitgelegd, al putte hij ook uit de rabbijnse overlevering (<em>midrash</em>) waar hij dat nuttig vond. Moeilijke woorden lichtte hij vaak toe in het Oudfrans van zijn tijd, waardoor zijn werk ook een bron is voor de geschiedenis van het Frans.",
+    "Zijn Torahcommentaar was het eerste gedateerde boek dat ooit in het Hebreeuws werd gedrukt (1475). Het bereikte ook christelijke lezers: de middeleeuwse geleerde Nicolaas van Lyra steunde sterk op Rasji, en via Lyra beïnvloedden zijn lezingen Maarten Luther en de vertalers van de Reformatie. Lezers zullen merken dat hij de tekst leest als Joods leraar, niet als christelijk, en juist dat maakt hem vaak zo nuttig om het Hebreeuws te begrijpen."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Joods (middeleeuws Frankrijk)"
+    ],
+    [
+     "Werk op deze website",
+     "Rasji’s commentaar op de Hebreeuwse Bijbel, in het Hebreeuws met een Engelse vertaling die is gemaakt voor <a href=\"https://rashicommentary.com/\">RashiCommentary.com</a>"
+    ],
+    [
+     "Licentie",
+     "Hebreeuwse tekst publiek domein; Engelse vertaling in het publiek domein geplaatst (CC0)"
+    ]
+   ],
+   "cover": null
+  }
+ ],
+ "titlePages": {
+  "henry": {
+   "caption": "Titelpagina van Matthew Henry’s <cite>Exposition of the Old and New Testament</cite>, eerste Amerikaanse uitgave, deel 1 (Philadelphia, 1828)."
+  },
+  "jfb": {
+   "caption": "Titelpagina van Jamieson, Fausset en Browns <cite>Commentary, Critical and Explanatory, on the Old and New Testaments</cite>, deel 1 (Hartford, 1873)."
+  },
+  "clarke": {
+   "caption": "Titelpagina van Adam Clarkes Bijbel met <cite>a Commentary and Critical Notes</cite>, deel 1 (New York, 1843)."
+  },
+  "gill": {
+   "caption": "Titelpagina van John Gills <cite>Exposition of the Old Testament</cite>, deel 2 (Londen, 1764), gedrukt voor de auteur."
+  },
+  "scofield": {
+   "caption": "Titelpagina van <cite>The Scofield Reference Bible</cite>, nieuwe en verbeterde uitgave (New York: Oxford University Press, 1917)."
+  },
+  "kd": {
+   "caption": "Titelpagina van Keil en Delitzsch’ <cite>Biblical Commentary on the Old Testament</cite>, deel 1, De Pentateuch (Edinburgh: T. &amp; T. Clark, 1869)."
+  },
+  "barnes": {
+   "caption": "Titelpagina van Albert Barnes’ <cite>Notes, Explanatory and Practical, on the Acts of the Apostles</cite>, 10e druk (New York, 1849)."
+  },
+  "rashi": {
+   "caption": "Het begin van Rasji’s Torahcommentaar zoals gedrukt in Reggio di Calabria in 1475, het eerste gedateerde gedrukte Hebreeuwse boek."
+  }
+ },
+ "portraits": {
+  "henry": [
+   {
+    "alt": "Gegraveerd portret van Matthew Henry",
+    "caption": "Matthew Henry, gravure door J. B. Longacre, frontispice van de eerste Amerikaanse uitgave van zijn <cite>Exposition</cite> (Philadelphia, 1828).",
+    "label": "Scan bij het Internet Archive"
+   }
+  ],
+  "gill": [
+   {
+    "alt": "Gegraveerd portret van John Gill",
+    "caption": "John Gill op vierenzeventigjarige leeftijd, gravure door Russell naar Chamberlin, frontispice van John Rippons <cite>Brief Memoir of the Life and Writings of the Late Rev. John Gill</cite> (Londen, 1838).",
+    "label": "Scan bij het Internet Archive"
+   }
+  ],
+  "clarke": [
+   {
+    "alt": "Gegraveerd portret van Adam Clarke",
+    "caption": "Adam Clarke, gravure door A. H. Ritchie naar Derby, frontispice van <cite>The Life of the Rev. Adam Clarke</cite> (1859).",
+    "label": "Scan bij het Internet Archive"
+   }
+  ],
+  "barnes": [
+   {
+    "alt": "Gegraveerd portret van Albert Barnes",
+    "caption": "Albert Barnes, gravure door John Sartain naar een schilderij van John Neagle (Philadelphia, 1837).",
+    "label": "Afbeelding op Wikimedia Commons"
+   }
+  ],
+  "kd": [
+   {
+    "alt": "Gelithografeerd portret van Carl Friedrich Keil",
+    "caption": "Carl Friedrich Keil, lithografie, kunstenaar onbekend.",
+    "label": "Afbeelding op Wikimedia Commons"
+   },
+   {
+    "alt": "Geschilderd portret van Franz Delitzsch",
+    "caption": "Franz Delitzsch, olieverfportret, circa 1890 (Institutum Judaicum Delitzschianum, Münster).",
+    "label": "Afbeelding op Wikimedia Commons"
+   }
+  ],
+  "jfb": [
+   {
+    "alt": "Gegraveerd portret van David Brown",
+    "caption": "David Brown uit Aberdeen, circa 1860, gravure. Er zijn geen gegraveerde of geschilderde portretten van Robert Jamieson of A. R. Fausset gevonden.",
+    "label": "Afbeelding op Wikimedia Commons"
+   }
+  ],
+  "rashi": [
+   {
+    "alt": "Afbeelding van Rasji, lezend aan een lessenaar",
+    "caption": "Rasji zoals Meir Kunstadt hem zich voorstelde op een Rosj Hasjana-kaart, begin twintigste eeuw. Er is geen portret uit Rasji’s eigen tijd bewaard gebleven.",
+    "label": "Afbeelding op Wikimedia Commons"
+   }
+  ]
+ }
+}

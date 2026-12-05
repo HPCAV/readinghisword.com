@@ -1,0 +1,346 @@
+{
+ "ui": {
+  "crumbHome": "Estudo bíblico",
+  "commentators": "Comentaristas",
+  "back": "← Voltar ao estudo bíblico",
+  "coverage": "Abrangência",
+  "scanIA": "Digitalização no Internet Archive",
+  "photoAlt": "Dick Clark com a esposa e os três filhos",
+  "indexIntro": "Os comentários oferecidos ao lado do texto e as pessoas que os escreveram. Um comentário aparece na lista apenas nos capítulos que ele realmente abrange.",
+  "indexDesc": "Os comentaristas oferecidos no estudo bíblico do Reading His Word.",
+  "covSentence": "Neste site, o comentário abrange {0}.",
+  "covAll": "todos os livros da Bíblia",
+  "covNT": "todos os livros do Novo Testamento",
+  "covOT": "todos os livros do Antigo Testamento",
+  "wholeOT": "todo o Antigo Testamento",
+  "wholeNT": "todo o Novo Testamento",
+  "exceptOT": "o Antigo Testamento, exceto {0}",
+  "exceptNT": "o Novo Testamento, exceto {0}",
+  "and": " e ",
+  "listSep": ", ",
+  "enNote": ""
+ },
+ "bios": [
+  {
+   "id": "dick",
+   "name": "Dick Clark",
+   "dates": "1981–",
+   "lede": "Professor de escola dominical, diácono, advogado e responsável pelo ReadingHisWord.com.",
+   "body": [
+    "Dick Clark confiou em Cristo como seu Salvador em janeiro de 1986, pouco antes de completar cinco anos. Cresceu em Slidell, Louisiana, o mais velho de cinco filhos homens de dois formados pelo Seminário Teológico Batista de Nova Orleans, e lá conquistou o título de Eagle Scout (o grau mais alto dos escoteiros dos Estados Unidos).",
+    "Na Igreja Batista Southview, em Lincoln, Nebraska, serviu como diácono, liderou o ministério de segurança e ensinou a classe de escola dominical de adultos da qual vêm estes esboços. Seu primeiro ministério foi tocar violino na música especial e, durante anos, sua família dirigiu um culto mensal em um centro de cuidados e reabilitação em Lincoln. No escotismo, serviu como chefe de alcateia (Cubmaster) e presidente do comitê de uma tropa.",
+    "É formado pela Universidade Auburn e pela Faculdade de Direito da Universidade Suffolk. Trabalhou como assessor de políticas públicas do governador de Nebraska Dave Heineman, foi consultor jurídico de duas comissões do Legislativo de Nebraska e atuou na defesa criminal e no direito de armas de fogo antes de entrar para a National Rifle Association como consultor jurídico geral adjunto em 2026. É coautor de <cite>Faith Seeking Freedom</cite> (Libertarian Christian Institute, 2026). Ele e sua esposa, Justina, têm dois filhos e uma filha."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Batista"
+    ],
+    [
+     "Obra neste site",
+     "Esboços de lições de escola dominical, oferecidos como comentário de cada capítulo que algum deles abrange"
+    ],
+    [
+     "Onde ler",
+     "<a href=\"/\">A biblioteca do ReadingHisWord.com</a>, por série, ou por e-mail por meio de um <a href=\"/subscribe/\">plano de leitura</a>"
+    ],
+    [
+     "Licença",
+     "Domínio público (CC0)"
+    ]
+   ],
+   "cover": "Os esboços são acrescentados automaticamente à medida que novas lições são escritas."
+  },
+  {
+   "id": "henry",
+   "name": "Matthew Henry",
+   "dates": "1662–1714",
+   "lede": "O comentário devocional mais lido da língua inglesa.",
+   "body": [
+    "Matthew Henry nasceu em Broad Oak, na fronteira entre a Inglaterra e o País de Gales, filho de Philip Henry, um dos cerca de dois mil ministros expulsos da Igreja da Inglaterra pelo Ato de Uniformidade de 1662. Foi educado em casa pelo pai, estudou direito no Gray’s Inn, em Londres, e depois se dedicou ao ministério.",
+    "Ordenado em 1687, pastoreou por vinte e cinco anos uma congregação presbiteriana (não conformista) em Chester, pregando por toda a Bíblia em suas exposições dominicais. Em 1712 transferiu-se para uma congregação em Hackney, perto de Londres. Morreu em 1714 em Nantwich, numa viagem de volta de Chester, aos cinquenta e um anos.",
+    "Sua <cite>Exposition of the Old and New Testaments</cite> (Exposição do Antigo e do Novo Testamento) começou a ser publicada em 1708. Henry concluiu pessoalmente de Gênesis a Atos; após sua morte, um grupo de ministros não conformistas completou de Romanos a Apocalipse, com base em suas anotações e seguindo seu método. A obra é calorosa, prática e devocional, e não técnica: ele extrai o que cada passagem ensina sobre Deus e como o leitor deve viver. George Whitefield a lia de joelhos, e Charles Spurgeon recomendava a todo ministro que a lesse inteira pelo menos uma vez."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Presbiteriana inglesa (não conformista)"
+    ],
+    [
+     "Obra neste site",
+     "<cite>Exposition of the Old and New Testaments</cite> (edição completa, sem cortes)"
+    ],
+    [
+     "Licença",
+     "Domínio público"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "jfb",
+   "name": "Jamieson, Fausset e Brown",
+   "dates": "1871",
+   "lede": "Um comentário compacto, versículo por versículo, de três ministros britânicos, que une atenção cuidadosa ao texto e convicção evangélica.",
+   "body": [
+    "<strong>Robert Jamieson</strong> (1802–1880) foi ministro da Igreja da Escócia, por muitos anos na paróquia de St. Paul, em Glasgow, e foi eleito moderador de sua Assembleia Geral. Escreveu sobre os livros de Gênesis a Ester.",
+    "<strong>Andrew Robert Fausset</strong> (1821–1910) nasceu na Irlanda, estudou no Trinity College, em Dublin, e foi reitor (pároco) da Igreja da Inglaterra em York. Estudioso dos clássicos, escreveu sobre Jó a Malaquias e sobre 1 Coríntios a Apocalipse.",
+    "<strong>David Brown</strong> (1803–1897) uniu-se à Igreja Livre da Escócia em sua fundação, em 1843, e tornou-se diretor de seu seminário em Aberdeen. Escreveu sobre os Evangelhos, Atos e Romanos.",
+    "Seu <cite>Commentary, Critical and Explanatory, on the Whole Bible</cite> (Comentário crítico e explicativo de toda a Bíblia) condensou uma obra maior, de seis volumes, num formato que um pastor ou professor podia manter à mão. As notas são breves, explicam palavras e expressões e indicam ao leitor passagens paralelas. Continua sendo um dos comentários antigos mais consultados."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Presbiteriana escocesa e anglicana"
+    ],
+    [
+     "Obra neste site",
+     "<cite>Commentary, Critical and Explanatory, on the Whole Bible</cite> (1871)"
+    ],
+    [
+     "Licença",
+     "Domínio público"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "clarke",
+   "name": "Adam Clarke",
+   "dates": "c. 1760–1832",
+   "lede": "Estudioso metodista cujo comentário levou cerca de quarenta anos para ser escrito.",
+   "body": [
+    "Adam Clarke nasceu no condado de Londonderry, no norte da Irlanda. Convertido sob a pregação metodista, foi enviado por John Wesley à escola de Wesley em Kingswood e, em 1782, nomeado pregador itinerante. Serviu em circuitos por toda a Grã-Bretanha e nas Ilhas do Canal e foi eleito três vezes presidente da Conferência Metodista Wesleyana.",
+    "Em grande parte autodidata, Clarke tornou-se um dos principais linguistas de seu tempo, lendo hebraico, grego, siríaco, árabe e outras línguas. Trabalhou com manuscritos orientais para o governo britânico e apoiou a Sociedade Bíblica Britânica e Estrangeira.",
+    "Seu <cite>Commentary on the Holy Scriptures</cite> (Comentário das Sagradas Escrituras) foi publicado em oito volumes de 1810 a 1826. É erudito e abrangente, recorre às línguas antigas, à história e às ciências naturais e reflete a teologia wesleyana e arminiana. Clarke morreu de cólera em Londres em 1832."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Metodista wesleyana"
+    ],
+    [
+     "Obra neste site",
+     "<cite>Commentary on the Holy Scriptures</cite> (1810–1826)"
+    ],
+    [
+     "Licença",
+     "Domínio público"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "gill",
+   "name": "John Gill",
+   "dates": "1697–1771",
+   "lede": "Pastor batista e hebraísta, o primeiro a escrever um comentário versículo por versículo de toda a Bíblia.",
+   "body": [
+    "John Gill nasceu em Kettering, Northamptonshire. Impedido de entrar na universidade por ser dissidente, aprendeu sozinho latim, grego e hebraico e mais tarde se tornou um dos maiores estudiosos ingleses da literatura rabínica, incluindo os Targuns, o Talmude e os comentaristas judeus medievais.",
+    "Em 1720 tornou-se pastor de uma igreja batista particular em Southwark, Londres, e a serviu por mais de cinquenta anos, até sua morte. Essa mesma congregação chamou mais tarde Charles Spurgeon como pastor e tornou-se o Tabernáculo Metropolitano.",
+    "A <cite>Exposition of the New Testament</cite> (1746–1748) e a <cite>Exposition of the Old Testament</cite> (1748–1763) de Gill cobrem toda a Bíblia versículo por versículo, citando com frequência fontes judaicas sobre o sentido de uma palavra ou costume. Ele também escreveu <cite>A Body of Doctrinal Divinity</cite>. Teologicamente, era um calvinista convicto; ainda se discute como suas ideias se relacionavam com a livre oferta do evangelho."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Batista particular (reformada)"
+    ],
+    [
+     "Obra neste site",
+     "<cite>Exposition of the Old and New Testaments</cite>"
+    ],
+    [
+     "Licença",
+     "Domínio público"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "barnes",
+   "name": "Albert Barnes",
+   "dates": "1798–1870",
+   "lede": "Pastor americano cujas notas simples e práticas foram escritas para professores de escola dominical e famílias.",
+   "body": [
+    "Albert Barnes nasceu em Rome, Nova York, estudou no Hamilton College e no Seminário Teológico de Princeton e foi ordenado ministro presbiteriano. Depois de um pastorado em Morristown, Nova Jersey, serviu à Primeira Igreja Presbiteriana da Filadélfia de 1830 a 1867.",
+    "Escreveu suas <cite>Notes, Explanatory and Practical</cite> (Notas explicativas e práticas) nas primeiras horas da manhã, antes de começar o trabalho pastoral. Foram escritas para que professores de escola dominical, pais e leitores comuns pudessem entender o texto, e venderam bem mais de um milhão de exemplares enquanto ele vivia. Mais tarde, escreveu também notas sobre vários livros do Antigo Testamento.",
+    "Barnes foi um dos líderes dos presbiterianos da “Nova Escola”; foi julgado por heresia em 1835 e absolvido. Também foi um opositor declarado da escravidão e escreveu um livro inteiro argumentando contra ela com base nas Escrituras."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Presbiteriana americana"
+    ],
+    [
+     "Obra neste site",
+     "<cite>Notes on the New Testament</cite>"
+    ],
+    [
+     "Licença",
+     "Domínio público"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "kd",
+   "name": "Keil e Delitzsch",
+   "dates": "1861–1875 (German); English translation by T. & T. Clark",
+   "lede": "O comentário acadêmico conservador de referência sobre o Antigo Testamento por mais de um século.",
+   "body": [
+    "<strong>Carl Friedrich Keil</strong> (1807–1888) estudou com E. W. Hengstenberg em Berlim e lecionou por vinte e cinco anos na universidade de Dorpat (hoje Tartu, na Estônia). Luterano confessional, defendeu a confiabilidade histórica do Antigo Testamento. Escreveu a maior parte do comentário: o Pentateuco, os livros históricos, Jeremias, Ezequiel, Daniel e os Profetas Menores.",
+    "<strong>Franz Delitzsch</strong> (1813–1890) lecionou em Rostock, Erlangen e Leipzig e foi um dos principais hebraístas de seu século. Conhecia profundamente a literatura rabínica, traduziu o Novo Testamento para o hebraico e fundou em Leipzig um instituto para ajudar os cristãos a compreender o judaísmo. Escreveu sobre Jó, Salmos, Provérbios, Eclesiastes, Cântico dos Cânticos e Isaías.",
+    "Seu <cite>Biblical Commentary on the Old Testament</cite> (Comentário bíblico do Antigo Testamento) trabalha de perto com o texto hebraico, a gramática e a história, lendo ao mesmo tempo o Antigo Testamento como Escritura cristã."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Luterana alemã"
+    ],
+    [
+     "Obra neste site",
+     "<cite>Biblical Commentary on the Old Testament</cite> (tradução inglesa)"
+    ],
+    [
+     "Licença",
+     "Domínio público"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "scofield",
+   "name": "C. I. Scofield",
+   "dates": "1843–1921",
+   "lede": "Suas notas de referência moldaram a forma como gerações de evangélicos americanos leem a Bíblia, especialmente a profecia.",
+   "body": [
+    "Cyrus Ingerson Scofield nasceu em Michigan e cresceu no Tennessee. Serviu no exército confederado, depois estudou direito, foi membro do Legislativo do Kansas e, por pouco tempo, procurador federal dos Estados Unidos no Kansas. Sua juventude incluiu problemas jurídicos e financeiros que os críticos ainda apontam.",
+    "Professou fé em Cristo em St. Louis em 1879 e foi discipulado pelo pastor presbiteriano James H. Brookes. Ordenado ministro congregacional, pastoreou a Primeira Igreja Congregacional de Dallas e, depois, uma igreja em Northfield, Massachusetts, e fundou um curso bíblico por correspondência.",
+    "A <cite>Scofield Reference Bible</cite> (Bíblia de Referência Scofield) foi publicada pela Oxford University Press em 1909 e revisada em 1917. Suas notas, impressas ao lado do texto da King James, introduzem cada livro, definem termos-chave e acompanham temas ao longo das Escrituras. Elas popularizaram o pré-milenismo dispensacionalista, e muitos leitores conheceram esse sistema primeiro por meio dessas notas. As notas de 1917 estão em domínio público; as revisões posteriores, não."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Evangélica americana (dispensacionalista)"
+    ],
+    [
+     "Obra neste site",
+     "Notas da <cite>Scofield Reference Bible</cite> (edição de 1917)"
+    ],
+    [
+     "Licença",
+     "Domínio público"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "rashi",
+   "name": "Rashi",
+   "dates": "1040–1105",
+   "lede": "O rabino Shlomo Yitzchaki de Troyes, o comentarista judeu da Bíblia hebraica mais estudado.",
+   "body": [
+    "“Rashi” é um acrônimo de seu nome, Rabi Shlomo Yitzchaki. Nasceu em Troyes, na região de Champagne, na França, estudou nas grandes academias judaicas de Mainz e Worms, na Renânia, e voltou a Troyes para fundar sua própria escola.",
+    "Escreveu comentários sobre quase toda a Bíblia hebraica e sobre a maior parte do Talmude babilônico. Seu objetivo era o sentido simples do texto (<em>peshat</em>), explicado de modo breve e claro, embora também recorresse à tradição rabínica (<em>midrash</em>) quando julgava útil. Muitas vezes explicava palavras difíceis no francês antigo de sua época, o que torna sua obra também uma fonte para a história da língua francesa.",
+    "Seu comentário da Torá foi o primeiro livro datado impresso em hebraico (1475). Também chegou a leitores cristãos: o estudioso medieval Nicolau de Lira apoiou-se muito em Rashi, e por meio de Lira suas interpretações influenciaram Martinho Lutero e os tradutores da Reforma. O leitor perceberá que ele lê o texto como mestre judeu, não cristão, e muitas vezes é exatamente isso que o torna útil para entender o hebraico."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Judaica (francesa medieval)"
+    ],
+    [
+     "Obra neste site",
+     "O comentário de Rashi sobre a Bíblia hebraica, em hebraico, com uma tradução inglesa preparada para o <a href=\"https://rashicommentary.com/\">RashiCommentary.com</a>"
+    ],
+    [
+     "Licença",
+     "Texto hebraico em domínio público; tradução inglesa dedicada ao domínio público (CC0)"
+    ]
+   ],
+   "cover": null
+  }
+ ],
+ "titlePages": {
+  "henry": {
+   "caption": "Folha de rosto da <cite>Exposition of the Old and New Testament</cite> de Matthew Henry, primeira edição americana, vol. 1 (Filadélfia, 1828)."
+  },
+  "jfb": {
+   "caption": "Folha de rosto do <cite>Commentary, Critical and Explanatory, on the Old and New Testaments</cite> de Jamieson, Fausset e Brown, vol. 1 (Hartford, 1873)."
+  },
+  "clarke": {
+   "caption": "Folha de rosto da Bíblia de Adam Clarke com <cite>a Commentary and Critical Notes</cite>, vol. 1 (Nova York, 1843)."
+  },
+  "gill": {
+   "caption": "Folha de rosto da <cite>Exposition of the Old Testament</cite> de John Gill, vol. 2 (Londres, 1764), impressa para o autor."
+  },
+  "scofield": {
+   "caption": "Folha de rosto de <cite>The Scofield Reference Bible</cite>, edição nova e aprimorada (Nova York: Oxford University Press, 1917)."
+  },
+  "kd": {
+   "caption": "Folha de rosto do <cite>Biblical Commentary on the Old Testament</cite> de Keil e Delitzsch, vol. 1, O Pentateuco (Edimburgo: T. &amp; T. Clark, 1869)."
+  },
+  "barnes": {
+   "caption": "Folha de rosto das <cite>Notes, Explanatory and Practical, on the Acts of the Apostles</cite> de Albert Barnes, 10ª edição (Nova York, 1849)."
+  },
+  "rashi": {
+   "caption": "O início do comentário de Rashi sobre a Torá, como impresso em Reggio di Calabria em 1475, o primeiro livro hebraico impresso com data."
+  }
+ },
+ "portraits": {
+  "henry": [
+   {
+    "alt": "Retrato gravado de Matthew Henry",
+    "caption": "Matthew Henry, gravura de J. B. Longacre, frontispício da primeira edição americana de sua <cite>Exposition</cite> (Filadélfia, 1828).",
+    "label": "Digitalização no Internet Archive"
+   }
+  ],
+  "gill": [
+   {
+    "alt": "Retrato gravado de John Gill",
+    "caption": "John Gill aos setenta e quatro anos, gravura de Russell a partir de Chamberlin, frontispício de <cite>Brief Memoir of the Life and Writings of the Late Rev. John Gill</cite>, de John Rippon (Londres, 1838).",
+    "label": "Digitalização no Internet Archive"
+   }
+  ],
+  "clarke": [
+   {
+    "alt": "Retrato gravado de Adam Clarke",
+    "caption": "Adam Clarke, gravura de A. H. Ritchie a partir de Derby, frontispício de <cite>The Life of the Rev. Adam Clarke</cite> (1859).",
+    "label": "Digitalização no Internet Archive"
+   }
+  ],
+  "barnes": [
+   {
+    "alt": "Retrato gravado de Albert Barnes",
+    "caption": "Albert Barnes, gravura de John Sartain a partir de uma pintura de John Neagle (Filadélfia, 1837).",
+    "label": "Imagem no Wikimedia Commons"
+   }
+  ],
+  "kd": [
+   {
+    "alt": "Retrato litográfico de Carl Friedrich Keil",
+    "caption": "Carl Friedrich Keil, litografia, artista desconhecido.",
+    "label": "Imagem no Wikimedia Commons"
+   },
+   {
+    "alt": "Retrato pintado de Franz Delitzsch",
+    "caption": "Franz Delitzsch, retrato a óleo, por volta de 1890 (Institutum Judaicum Delitzschianum, Münster).",
+    "label": "Imagem no Wikimedia Commons"
+   }
+  ],
+  "jfb": [
+   {
+    "alt": "Retrato gravado de David Brown",
+    "caption": "David Brown, de Aberdeen, por volta de 1860, gravura. Não foram encontrados retratos gravados ou pintados de Robert Jamieson ou de A. R. Fausset.",
+    "label": "Imagem no Wikimedia Commons"
+   }
+  ],
+  "rashi": [
+   {
+    "alt": "Ilustração de Rashi lendo a uma escrivaninha",
+    "caption": "Rashi como imaginado por Meir Kunstadt em um cartão-postal de Rosh Hashaná, início do século XX. Não se conserva nenhum retrato da época do próprio Rashi.",
+    "label": "Imagem no Wikimedia Commons"
+   }
+  ]
+ }
+}
