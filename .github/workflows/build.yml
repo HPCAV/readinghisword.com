@@ -26,7 +26,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # A deploy that uploads many new pages (e.g. the 1,256 /bible/ pages) takes about an hour over FTPS.
+    timeout-minutes: 120
     outputs:
       changed: ${{ steps.diff.outputs.changed }}
     env:
