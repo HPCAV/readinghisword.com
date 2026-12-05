@@ -338,6 +338,58 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "dates": "1650–1703",
+   "lede": "Pastor inglês cujas notas simples e práticas sobre o Novo Testamento foram livro de família por dois séculos.",
+   "body": [
+    "William Burkitt nasceu em Hitcham, em Suffolk, filho de um ministro, e estudou no Pembroke Hall, em Cambridge. Foi ordenado na Igreja da Inglaterra e serviu por mais de vinte anos como pastor do interior em Milden, Suffolk. Em 1692 tornou-se vigário de Dedham, em Essex, onde ficou até sua morte em 1703.",
+    "Era conhecido como pregador fiel e pastor generoso, que dava boa parte de sua renda aos pobres. Escreveu livros curtos de conselho para crentes comuns, como <cite>The Poor Man’s Help and Young Man’s Guide</cite> (Ajuda do pobre e guia do jovem).",
+    "Suas <cite>Expository Notes, with Practical Observations, on the New Testament</cite> (Notas expositivas com observações práticas sobre o Novo Testamento) nasceram de sua pregação. As notas sobre os Evangelhos saíram em 1700, e o restante do Novo Testamento foi concluído após sua morte. Cada passagem é explicada brevemente e depois aplicada à vida do leitor. O livro teve dezenas de edições na Grã-Bretanha e na América e foi um dos comentários mais lidos do século XVIII."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Igreja da Inglaterra (evangélica)"
+    ],
+    [
+     "Obra neste site",
+     "<cite>Expository Notes, with Practical Observations, on the New Testament</cite>, em inglês"
+    ],
+    [
+     "Licença",
+     "Domínio público"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Tomás de Aquino)",
+   "dates": "c. 1263–1267",
+   "lede": "Uma “corrente de ouro” de comentários sobre os quatro Evangelhos, reunidos dos pais da igreja antiga por Tomás de Aquino.",
+   "body": [
+    "Tomás de Aquino (c. 1225–1274) foi um frade dominicano italiano que ensinou teologia em Paris, Nápoles e outras cidades. Foi um dos teólogos mais influentes da Idade Média.",
+    "A pedido do papa Urbano IV, Tomás reuniu comentários sobre os quatro Evangelhos tirados dos escritos dos pais da igreja e os organizou versículo por versículo num só comentário contínuo. Leitores posteriores o chamaram <cite>Catena Aurea</cite>, a “corrente de ouro”. Seus elos vêm de mais de oitenta autores gregos e latinos, entre eles Crisóstomo, Agostinho, Jerônimo, Ambrósio, Hilário, Orígenes, Gregório Magno e Beda. Para isso, Tomás mandou traduzir para o latim alguns pais gregos.",
+    "O texto em inglês deste site é a tradução organizada por John Henry Newman e publicada em Oxford em 1841–1845. Cada comentário traz o nome do pai de onde vem; um rótulo como “Pseudo-Chrysostom” indica que a passagem já foi atribuída a esse autor. O texto do Evangelho citado no início de cada seção é omitido aqui, pois já está na tela. A obra é oferecida como testemunho de como a igreja antiga lia os Evangelhos, não como guia de doutrina."
+   ],
+   "facts": [
+    [
+     "Tradição",
+     "Católica romana (medieval)"
+    ],
+    [
+     "Obra neste site",
+     "<cite>Catena Aurea</cite> sobre os quatro Evangelhos, tradução inglesa de Oxford organizada por Newman (1841–1845)"
+    ],
+    [
+     "Licença",
+     "Domínio público"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -432,6 +484,20 @@
    {
     "alt": "Ilustração de Rashi lendo a uma escrivaninha",
     "caption": "Rashi como imaginado por Meir Kunstadt em um cartão-postal de Rosh Hashaná, início do século XX. Não se conserva nenhum retrato da época do próprio Rashi.",
+    "label": "Imagem no Wikimedia Commons"
+   }
+  ],
+  "burkitt": [
+   {
+    "alt": "Retrato gravado de William Burkitt",
+    "caption": "William Burkitt, gravura de Gerard Vandergucht, por volta de 1700 (Biblioteca Nacional do País de Gales).",
+    "label": "Imagem no Wikimedia Commons"
+   }
+  ],
+  "catena": [
+   {
+    "alt": "Pintura de Tomás de Aquino",
+    "caption": "São Tomás de Aquino, painel de Carlo Crivelli do retábulo Demidoff (1476; National Gallery, Londres).",
     "label": "Imagem no Wikimedia Commons"
    }
   ]

@@ -1,0 +1,1 @@
+Biblica® हिंदी समकालीन संस्करण-स्वतंत्र उपलब्धि (HCV). Copyright © 1978, 2009, 2016, 2019 Biblica, Inc. License: CC BY-SA 4.0. Source: eBible.org hincv (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.

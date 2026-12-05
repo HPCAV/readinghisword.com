@@ -338,6 +338,58 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "dates": "1650–1703",
+   "lede": "Angielski duchowny, którego proste, praktyczne uwagi do Nowego Testamentu przez dwa stulecia były książką domową.",
+   "body": [
+    "William Burkitt urodził się w Hitcham w hrabstwie Suffolk jako syn duchownego i studiował w Pembroke Hall w Cambridge. Został wyświęcony w Kościele Anglii i przez ponad dwadzieścia lat był wiejskim pastorem w Milden w Suffolk. W 1692 roku został wikariuszem w Dedham w hrabstwie Essex, gdzie pozostał aż do śmierci w 1703 roku.",
+    "Znano go jako wiernego kaznodzieję i hojnego duszpasterza, który dużą część dochodów oddawał ubogim. Pisał krótkie książki z radami dla zwykłych wierzących, na przykład <cite>The Poor Man’s Help and Young Man’s Guide</cite> (Pomoc dla ubogiego i przewodnik dla młodego człowieka).",
+    "Jego <cite>Expository Notes, with Practical Observations, on the New Testament</cite> (Uwagi objaśniające z praktycznymi spostrzeżeniami do Nowego Testamentu) wyrosły z kazań. Uwagi do Ewangelii ukazały się w 1700 roku, a resztę Nowego Testamentu ukończono po jego śmierci. Każdy fragment jest krótko wyjaśniony, a następnie odniesiony do życia czytelnika. Książka miała dziesiątki wydań w Wielkiej Brytanii i Ameryce i była jednym z najczęściej czytanych komentarzy XVIII wieku."
+   ],
+   "facts": [
+    [
+     "Tradycja",
+     "Kościół Anglii (ewangelikalny)"
+    ],
+    [
+     "Dzieło w tym serwisie",
+     "<cite>Expository Notes, with Practical Observations, on the New Testament</cite>, po angielsku"
+    ],
+    [
+     "Licencja",
+     "Domena publiczna"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Tomasz z Akwinu)",
+   "dates": "c. 1263–1267",
+   "lede": "„Złoty łańcuch” objaśnień do czterech Ewangelii, zebranych z ojców Kościoła przez Tomasza z Akwinu.",
+   "body": [
+    "Tomasz z Akwinu (ok. 1225–1274) był włoskim dominikaninem, który wykładał teologię w Paryżu, Neapolu i innych miastach. Był jednym z najbardziej wpływowych teologów średniowiecza.",
+    "Na prośbę papieża Urbana IV Tomasz zebrał objaśnienia do czterech Ewangelii z pism ojców Kościoła i ułożył je werset po wersecie w jeden ciągły komentarz. Późniejsi czytelnicy nazwali go <cite>Catena Aurea</cite>, „złoty łańcuch”. Jego ogniwa pochodzą od ponad osiemdziesięciu autorów greckich i łacińskich, m.in. Jana Chryzostoma, Augustyna, Hieronima, Ambrożego, Hilarego, Orygenesa, Grzegorza Wielkiego i Bedy. W tym celu Tomasz polecił przetłumaczyć na łacinę niektórych ojców greckich.",
+    "Angielski tekst na tej stronie to przekład wydany pod redakcją Johna Henry’ego Newmana w Oksfordzie w latach 1841–1845. Przy każdym objaśnieniu podano imię ojca, od którego pochodzi; oznaczenie takie jak „Pseudo-Chrysostom” znaczy, że fragment przypisywano niegdyś temu autorowi. Cytowany tekst Ewangelii na początku każdej części został tu pominięty, bo jest już na ekranie. Dzieło jest udostępnione jako świadectwo tego, jak starożytny Kościół czytał Ewangelie, a nie jako przewodnik doktrynalny."
+   ],
+   "facts": [
+    [
+     "Tradycja",
+     "Rzymskokatolicka (średniowieczna)"
+    ],
+    [
+     "Dzieło w tym serwisie",
+     "<cite>Catena Aurea</cite> do czterech Ewangelii, oksfordzki przekład angielski pod redakcją Newmana (1841–1845)"
+    ],
+    [
+     "Licencja",
+     "Domena publiczna"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -432,6 +484,20 @@
    {
     "alt": "Ilustracja przedstawiająca Rasziego czytającego przy pulpicie",
     "caption": "Raszi w wyobrażeniu Meira Kunstadta na kartce z okazji Rosz ha-Szana, początek XX wieku. Nie zachował się żaden portret z czasów życia Rasziego.",
+    "label": "Grafika w Wikimedia Commons"
+   }
+  ],
+  "burkitt": [
+   {
+    "alt": "Rytowany portret Williama Burkitta",
+    "caption": "William Burkitt, rycina Gerarda Vanderguchta, około 1700 roku (Biblioteka Narodowa Walii).",
+    "label": "Grafika w Wikimedia Commons"
+   }
+  ],
+  "catena": [
+   {
+    "alt": "Obraz przedstawiający Tomasza z Akwinu",
+    "caption": "Święty Tomasz z Akwinu, panel Carla Crivellego z ołtarza Demidoffa (1476; National Gallery, Londyn).",
     "label": "Grafika w Wikimedia Commons"
    }
   ]

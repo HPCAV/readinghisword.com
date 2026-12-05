@@ -1,0 +1,1 @@
+Santa Biblia — Reina Valera 1909 (RVR1909). public domain License: public domain. Source: eBible.org spaRV1909 (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.

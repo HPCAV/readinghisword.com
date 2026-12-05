@@ -1,0 +1,1 @@
+Biblica® 聖經，當代譯本開放資源 (OCCBT). Copyright © 1979,2005,2007,2012,2023 Biblica, Inc. License: CC BY-SA 4.0. Source: eBible.org cmncbt (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.

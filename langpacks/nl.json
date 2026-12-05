@@ -52,7 +52,8 @@
   "hasChapter": "{0} heeft {1} hoofdstuk; hoofdstuk {1} wordt getoond.",
   "enOnly": "De commentaren zijn in het Engels.",
   "brand": "Zijn Woord lezen",
-  "badge": "Studie"
+  "badge": "Studie",
+  "plainNote": "Alleen tekst: dit hoofdstuk is niet op dit apparaat bewaard en wordt getoond uit de bijbelvertalingen die u hebt gedownload. Bewaar het boek op de pagina Offline voor de interlineaire tekst en de commentaren."
  },
  "books": {
   "Gen": "Genesis",

@@ -52,7 +52,8 @@
   "hasChapter": "Kitabu cha {0} kina sura {1} tu; sura ya {1} inaonyeshwa.",
   "enOnly": "Ufafanuzi wote uko kwa Kiingereza.",
   "brand": "Kusoma Neno Lake",
-  "badge": "Mafunzo"
+  "badge": "Mafunzo",
+  "plainNote": "Maandiko tu: sura hii haijahifadhiwa kwenye kifaa hiki, kwa hiyo inaonyeshwa kutoka kwa matoleo ya Biblia uliyopakua. Hifadhi kitabu kwenye ukurasa wa Nje ya mtandao ili upate tafsiri ya neno kwa neno na maelezo."
  },
  "books": {
   "Gen": "Mwanzo",

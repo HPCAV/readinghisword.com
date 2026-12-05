@@ -338,6 +338,58 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "dates": "1650–1703",
+   "lede": "Mục sư người Anh, có những ghi chú đơn giản và thực tiễn về Tân Ước từng là sách gia đình suốt hai thế kỷ.",
+   "body": [
+    "William Burkitt sinh tại Hitcham, hạt Suffolk, là con của một mục sư, và học tại Pembroke Hall, Cambridge. Ông được phong chức trong Giáo hội Anh và làm mục sư thôn quê tại Milden, Suffolk, hơn hai mươi năm. Năm 1692, ông trở thành mục sư quản nhiệm Dedham, hạt Essex, và ở đó cho đến khi qua đời năm 1703.",
+    "Ông được biết đến là một nhà giảng đạo trung tín và một mục tử rộng rãi, dành phần lớn thu nhập cho người nghèo. Ông viết những sách nhỏ khuyên bảo tín hữu bình thường, như <cite>The Poor Man’s Help and Young Man’s Guide</cite> (Sự giúp đỡ cho người nghèo và người dẫn đường cho thanh niên).",
+    "Bộ <cite>Expository Notes, with Practical Observations, on the New Testament</cite> (Ghi chú giải nghĩa kèm nhận xét thực tiễn về Tân Ước) ra đời từ công việc giảng dạy của ông. Phần Phúc Âm xuất bản năm 1700, phần còn lại của Tân Ước được hoàn tất sau khi ông qua đời. Mỗi phân đoạn được giải thích ngắn gọn rồi áp dụng vào đời sống người đọc. Sách được tái bản hàng chục lần ở Anh và Mỹ, và là một trong những sách giải nghĩa được đọc nhiều nhất thế kỷ XVIII."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Giáo hội Anh (Tin Lành)"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "<cite>Expository Notes, with Practical Observations, on the New Testament</cite>, bằng tiếng Anh"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Thomas Aquinas)",
+   "dates": "c. 1263–1267",
+   "lede": "Một “chuỗi vàng” lời giải nghĩa bốn sách Phúc Âm, do Thomas Aquinas sưu tập từ các giáo phụ.",
+   "body": [
+    "Thomas Aquinas (khoảng 1225–1274) là một tu sĩ dòng Đa Minh người Ý, dạy thần học tại Paris, Napoli và các thành phố khác. Ông là một trong những nhà thần học có ảnh hưởng nhất thời Trung Cổ.",
+    "Theo lời yêu cầu của giáo hoàng Urbanô IV, Thomas sưu tập những lời giải nghĩa bốn sách Phúc Âm từ các tác phẩm của các giáo phụ và sắp xếp từng câu một thành một bộ giải nghĩa liên tục. Người đọc về sau gọi nó là <cite>Catena Aurea</cite>, “chuỗi vàng”. Các mắt xích lấy từ hơn tám mươi tác giả Hy Lạp và La-tinh, trong đó có Chrysostom, Augustine, Jerome, Ambrose, Hilary, Origen, Gregory Cả và Bede. Vì mục đích này, Thomas cho dịch sang tiếng La-tinh một số giáo phụ Hy Lạp.",
+    "Bản tiếng Anh trên trang này là bản dịch do John Henry Newman biên tập, xuất bản tại Oxford năm 1841–1845. Mỗi lời giải nghĩa đều ghi tên giáo phụ mà nó được trích từ; nhãn như “Pseudo-Chrysostom” nghĩa là đoạn đó từng được gán cho tác giả ấy. Đoạn Phúc Âm được trích ở đầu mỗi phần được lược bỏ ở đây vì đã có trên màn hình. Tác phẩm được giới thiệu như một chứng từ về cách Hội Thánh thời xưa đọc các sách Phúc Âm, không phải như một hướng dẫn giáo lý."
+   ],
+   "facts": [
+    [
+     "Truyền thống",
+     "Công giáo La Mã (Trung Cổ)"
+    ],
+    [
+     "Tác phẩm trên trang này",
+     "<cite>Catena Aurea</cite> về bốn sách Phúc Âm, bản dịch tiếng Anh Oxford do Newman biên tập (1841–1845)"
+    ],
+    [
+     "Giấy phép",
+     "Phạm vi công cộng"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -432,6 +484,20 @@
    {
     "alt": "Hình minh họa Rashi đang đọc sách bên bàn",
     "caption": "Rashi theo sự hình dung của Meir Kunstadt trên một tấm bưu thiếp Rosh Hashanah, đầu thập niên 1900. Không còn bức chân dung nào từ chính thời Rashi.",
+    "label": "Hình ảnh trên Wikimedia Commons"
+   }
+  ],
+  "burkitt": [
+   {
+    "alt": "Chân dung khắc của William Burkitt",
+    "caption": "William Burkitt, tranh khắc của Gerard Vandergucht, khoảng năm 1700 (Thư viện Quốc gia xứ Wales).",
+    "label": "Hình ảnh trên Wikimedia Commons"
+   }
+  ],
+  "catena": [
+   {
+    "alt": "Tranh vẽ Thomas Aquinas",
+    "caption": "Thánh Thomas Aquinas, tấm tranh của Carlo Crivelli trong bàn thờ Demidoff (1476; Phòng trưng bày Quốc gia, Luân Đôn).",
     "label": "Hình ảnh trên Wikimedia Commons"
    }
   ]

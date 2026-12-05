@@ -338,6 +338,58 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "dates": "1650–1703",
+   "lede": "English pastor whose plain, practical notes on the New Testament were a household book for two centuries.",
+   "body": [
+    "William Burkitt was born at Hitcham in Suffolk, the son of a minister, and studied at Pembroke Hall, Cambridge. He was ordained in the Church of England and served as a country pastor at Milden in Suffolk for more than twenty years. In 1692 he became vicar of Dedham in Essex, where he stayed until his death in 1703.",
+    "He was known as a faithful preacher and a generous pastor who gave much of his income to the poor. He wrote short books of counsel for ordinary believers, such as <cite>The Poor Man’s Help and Young Man’s Guide</cite>.",
+    "His <cite>Expository Notes, with Practical Observations, on the New Testament</cite> grew out of his preaching. The notes on the Gospels appeared in 1700, and the rest of the New Testament was finished after his death. Each passage is explained briefly and then applied to the reader’s life. The book went through dozens of editions in Britain and America and was one of the most widely read commentaries of the 1700s."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Church of England (evangelical)"
+    ],
+    [
+     "Work on this site",
+     "<cite>Expository Notes, with Practical Observations, on the New Testament</cite>"
+    ],
+    [
+     "License",
+     "Public domain"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Thomas Aquinas)",
+   "dates": "c. 1263–1267",
+   "lede": "A “golden chain” of comments on the four Gospels, gathered from the early church fathers by Thomas Aquinas.",
+   "body": [
+    "Thomas Aquinas (about 1225–1274) was an Italian Dominican friar who taught theology at Paris, Naples and other cities. He was one of the most influential theologians of the Middle Ages.",
+    "At the request of Pope Urban IV, Thomas collected comments on the four Gospels from the writings of the church fathers. He arranged them verse by verse into one continuous commentary. Later readers called it the <cite>Catena Aurea</cite>, the “golden chain.” Its links are drawn from more than eighty writers, Greek and Latin, among them Chrysostom, Augustine, Jerome, Ambrose, Hilary, Origen, Gregory the Great and Bede. Thomas had some Greek fathers translated into Latin for the purpose.",
+    "The English text here is the translation edited by John Henry Newman and published at Oxford in 1841–1845. Each comment is labeled with the father it comes from. A label such as “Pseudo-Chrysostom” means the passage was once attributed to that writer. The quoted Gospel text at the head of each section is left out here, since it is already on the screen. The book is offered as a witness to how the early church read the Gospels, not as a guide to doctrine."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Roman Catholic (medieval)"
+    ],
+    [
+     "Work on this site",
+     "<cite>Catena Aurea</cite> on the four Gospels, Newman’s Oxford translation (1841–1845)"
+    ],
+    [
+     "License",
+     "Public domain"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -425,6 +477,20 @@
    {
     "alt": "Title page of the Statenvertaling, 1637",
     "caption": "Title page of the first edition of the Statenvertaling (Leiden, 1637), printed by Paulus Aertsz. van Ravesteyn by order of the States-General.",
+    "label": "Image at Wikimedia Commons"
+   }
+  ],
+  "burkitt": [
+   {
+    "alt": "Engraved portrait of William Burkitt",
+    "caption": "William Burkitt, engraving by Gerard Vandergucht, about 1700 (National Library of Wales).",
+    "label": "Image at Wikimedia Commons"
+   }
+  ],
+  "catena": [
+   {
+    "alt": "Painting of Thomas Aquinas",
+    "caption": "Saint Thomas Aquinas, panel by Carlo Crivelli from the Demidoff Altarpiece (1476; National Gallery, London).",
     "label": "Image at Wikimedia Commons"
    }
   ],

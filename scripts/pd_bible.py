@@ -18,10 +18,14 @@ for line in io.TextIOWrapper(zf.open(name), encoding='utf-8-sig'):
     c, v = cv.split(':')
     data.setdefault(code, {}).setdefault(c, {})[v] = text.strip()
 codes = [c for c in data if c not in ('PRA','PRM','PSX','4ES','DNG','TOB','JDT','ESG','WIS','SIR','BAR','1MA','2MA','1ES','2ES','MAN','PS2','3MA','4MA','DAG','LJE','S3Y','SUS','BEL','PSS','ODA','EZA','5EZ','6EZ','LAO','JUB','ENO')]
-if len(codes) != 66: print(eid, 'BOOKS', len(codes), codes[:5]); sys.exit(1)
+CANON = 'GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SOL ISA JER LAM EZE DAN HOS JOE AMO OBA JON MIC NAH HAB ZEP HAG ZEC MAL MAT MAR LUK JOH ACT ROM 1CO 2CO GAL EPH PHI COL 1TH 2TH 1TI 2TI TIT PHM HEB JAM 1PE 2PE 1JO 2JO 3JO JUD REV'.split()  # eBible VPL codes
+# Partial Bibles (a New Testament, NT + Psalms) are fine: map each book by its USFM code (Dec 5, 2026)
+codes = [c for c in codes if c in CANON]
+if len(codes) != 66: print(eid, 'partial:', len(codes), 'books')
 os.makedirs(out, exist_ok=True)
 diff = []; verses = 0
-for code, id in zip(codes, ids):
+for code in codes:
+    id = ids[CANON.index(code)]
     sv = json.load(open(f'/home/claude/rhw/demo/sv/{id}.json'))
     for c in set(sv) | set(data[code]):
         a, b = len(sv.get(c, {})), len(data[code].get(c, {}))

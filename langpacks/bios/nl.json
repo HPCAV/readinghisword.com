@@ -338,6 +338,58 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "dates": "1650–1703",
+   "lede": "Engelse predikant wiens eenvoudige, praktische aantekeningen bij het Nieuwe Testament twee eeuwen lang een huisboek waren.",
+   "body": [
+    "William Burkitt werd geboren in Hitcham in Suffolk als zoon van een predikant en studeerde aan Pembroke Hall in Cambridge. Hij werd bevestigd in de Kerk van Engeland en diende ruim twintig jaar als dorpspredikant in Milden in Suffolk. In 1692 werd hij vicaris van Dedham in Essex, waar hij bleef tot zijn dood in 1703.",
+    "Hij stond bekend als een trouw prediker en een vrijgevig herder, die een groot deel van zijn inkomen aan de armen gaf. Voor gewone gelovigen schreef hij korte boekjes met raad, zoals <cite>The Poor Man’s Help and Young Man’s Guide</cite> (Hulp voor de arme en gids voor de jonge man).",
+    "Zijn <cite>Expository Notes, with Practical Observations, on the New Testament</cite> (Verklarende aantekeningen met praktische beschouwingen bij het Nieuwe Testament) groeiden uit zijn prediking. De aantekeningen bij de evangeliën verschenen in 1700; de rest van het Nieuwe Testament werd na zijn dood voltooid. Elk gedeelte wordt kort uitgelegd en daarna toegepast op het leven van de lezer. Het boek beleefde tientallen drukken in Groot-Brittannië en Amerika en was een van de meest gelezen commentaren van de achttiende eeuw."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Kerk van Engeland (evangelisch)"
+    ],
+    [
+     "Werk op deze website",
+     "<cite>Expository Notes, with Practical Observations, on the New Testament</cite>, in het Engels"
+    ],
+    [
+     "Licentie",
+     "Publiek domein"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Thomas van Aquino)",
+   "dates": "c. 1263–1267",
+   "lede": "Een ‘gouden keten’ van uitleg bij de vier evangeliën, door Thomas van Aquino verzameld uit de kerkvaders.",
+   "body": [
+    "Thomas van Aquino (omstreeks 1225–1274) was een Italiaanse dominicaan die theologie doceerde in Parijs, Napels en andere steden. Hij was een van de invloedrijkste theologen van de middeleeuwen.",
+    "Op verzoek van paus Urbanus IV verzamelde Thomas uitleg bij de vier evangeliën uit de geschriften van de kerkvaders en ordende die vers voor vers tot één doorlopend commentaar. Latere lezers noemden het de <cite>Catena Aurea</cite>, de ‘gouden keten’. De schakels komen van meer dan tachtig Griekse en Latijnse schrijvers, onder wie Chrysostomus, Augustinus, Hiëronymus, Ambrosius, Hilarius, Origenes, Gregorius de Grote en Beda. Thomas liet daarvoor enkele Griekse vaders in het Latijn vertalen.",
+    "De Engelse tekst op deze site is de vertaling onder redactie van John Henry Newman, uitgegeven in Oxford in 1841–1845. Bij elke uitleg staat de naam van de vader van wie hij komt; een aanduiding als ‘Pseudo-Chrysostom’ betekent dat het gedeelte vroeger aan die schrijver werd toegeschreven. De aangehaalde evangelietekst aan het begin van elk gedeelte is hier weggelaten, omdat die al op het scherm staat. Het werk wordt aangeboden als getuige van hoe de oude kerk de evangeliën las, niet als leidraad voor de leer."
+   ],
+   "facts": [
+    [
+     "Traditie",
+     "Rooms-katholiek (middeleeuws)"
+    ],
+    [
+     "Werk op deze website",
+     "<cite>Catena Aurea</cite> bij de vier evangeliën, Newmans Engelse vertaling (Oxford, 1841–1845)"
+    ],
+    [
+     "Licentie",
+     "Publiek domein"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -432,6 +484,20 @@
    {
     "alt": "Afbeelding van Rasji, lezend aan een lessenaar",
     "caption": "Rasji zoals Meir Kunstadt hem zich voorstelde op een Rosj Hasjana-kaart, begin twintigste eeuw. Er is geen portret uit Rasji’s eigen tijd bewaard gebleven.",
+    "label": "Afbeelding op Wikimedia Commons"
+   }
+  ],
+  "burkitt": [
+   {
+    "alt": "Gegraveerd portret van William Burkitt",
+    "caption": "William Burkitt, gravure door Gerard Vandergucht, omstreeks 1700 (Nationale Bibliotheek van Wales).",
+    "label": "Afbeelding op Wikimedia Commons"
+   }
+  ],
+  "catena": [
+   {
+    "alt": "Schilderij van Thomas van Aquino",
+    "caption": "De heilige Thomas van Aquino, paneel van Carlo Crivelli uit het Demidoff-altaarstuk (1476; National Gallery, Londen).",
     "label": "Afbeelding op Wikimedia Commons"
    }
   ]

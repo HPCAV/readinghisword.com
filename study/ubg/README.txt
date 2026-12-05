@@ -1,0 +1,1 @@
+Święta Biblia (UBG). Copyright © 2018 Fundacja Wrota Nadziei License: CC BY-ND 4.0. Source: eBible.org polubg (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.

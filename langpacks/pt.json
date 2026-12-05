@@ -52,7 +52,8 @@
   "hasChapter": "{0} tem {1} capítulo; exibindo o capítulo {1}.",
   "enOnly": "Os comentários estão em inglês.",
   "brand": "Lendo a Sua Palavra",
-  "badge": "Estudo"
+  "badge": "Estudo",
+  "plainNote": "Só o texto: este capítulo não está salvo neste aparelho, por isso é mostrado a partir das versões da Bíblia que você baixou. Salve o livro na página Sem conexão para ter o interlinear e os comentários."
  },
  "books": {
   "Gen": "Gênesis",

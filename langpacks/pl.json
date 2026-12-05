@@ -52,7 +52,8 @@
   "hasChapter": "{0} ma {1} rozdział; wyświetlany jest rozdział {1}.",
   "enOnly": "Komentarze są w języku angielskim.",
   "brand": "Czytając Jego Słowo",
-  "badge": "Studium"
+  "badge": "Studium",
+  "plainNote": "Tylko tekst: ten rozdział nie jest zapisany na tym urządzeniu, więc pokazano go z pobranych przekładów Biblii. Zapisz księgę na stronie Offline, aby mieć przekład interlinearny i komentarze."
  },
  "books": {
   "Gen": "1 Mojżeszowa",

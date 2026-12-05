@@ -338,6 +338,58 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "dates": "1650–1703",
+   "lede": "Pastor inglés cuyas notas sencillas y prácticas sobre el Nuevo Testamento fueron un libro de hogar durante dos siglos.",
+   "body": [
+    "William Burkitt nació en Hitcham, en Suffolk, hijo de un ministro, y estudió en Pembroke Hall, Cambridge. Fue ordenado en la Iglesia de Inglaterra y sirvió más de veinte años como pastor rural en Milden, Suffolk. En 1692 llegó a ser vicario de Dedham, en Essex, donde permaneció hasta su muerte en 1703.",
+    "Fue conocido como predicador fiel y pastor generoso, que daba buena parte de sus ingresos a los pobres. Escribió libros breves de consejo para creyentes comunes, como <cite>The Poor Man’s Help and Young Man’s Guide</cite> (Ayuda del pobre y guía del joven).",
+    "Sus <cite>Expository Notes, with Practical Observations, on the New Testament</cite> (Notas expositivas con observaciones prácticas sobre el Nuevo Testamento) nacieron de su predicación. Las notas sobre los Evangelios aparecieron en 1700, y el resto del Nuevo Testamento se completó después de su muerte. Cada pasaje se explica brevemente y luego se aplica a la vida del lector. El libro tuvo decenas de ediciones en Gran Bretaña y América y fue uno de los comentarios más leídos del siglo XVIII."
+   ],
+   "facts": [
+    [
+     "Tradición",
+     "Iglesia de Inglaterra (evangélica)"
+    ],
+    [
+     "Obra en este sitio",
+     "<cite>Expository Notes, with Practical Observations, on the New Testament</cite>, en inglés"
+    ],
+    [
+     "Licencia",
+     "Dominio público"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Tomás de Aquino)",
+   "dates": "c. 1263–1267",
+   "lede": "Una «cadena de oro» de comentarios sobre los cuatro Evangelios, reunidos de los padres de la iglesia antigua por Tomás de Aquino.",
+   "body": [
+    "Tomás de Aquino (hacia 1225–1274) fue un fraile dominico italiano que enseñó teología en París, Nápoles y otras ciudades. Fue uno de los teólogos más influyentes de la Edad Media.",
+    "A petición del papa Urbano IV, Tomás reunió comentarios sobre los cuatro Evangelios tomados de los escritos de los padres de la iglesia y los ordenó versículo por versículo en un solo comentario continuo. Los lectores posteriores lo llamaron <cite>Catena Aurea</cite>, la «cadena de oro». Sus eslabones proceden de más de ochenta autores griegos y latinos, entre ellos Crisóstomo, Agustín, Jerónimo, Ambrosio, Hilario, Orígenes, Gregorio Magno y Beda. Tomás hizo traducir al latín a algunos padres griegos con este fin.",
+    "El texto inglés de este sitio es la traducción dirigida por John Henry Newman y publicada en Oxford en 1841–1845. Cada comentario lleva el nombre del padre del que procede; una etiqueta como «Pseudo-Chrysostom» indica que el pasaje se atribuyó antes a ese autor. Aquí se omite el texto del Evangelio citado al comienzo de cada sección, porque ya está en la pantalla. Se ofrece como testimonio de cómo la iglesia antigua leía los Evangelios, no como guía de doctrina."
+   ],
+   "facts": [
+    [
+     "Tradición",
+     "Católica romana (medieval)"
+    ],
+    [
+     "Obra en este sitio",
+     "<cite>Catena Aurea</cite> sobre los cuatro Evangelios, traducción inglesa de Oxford dirigida por Newman (1841–1845)"
+    ],
+    [
+     "Licencia",
+     "Dominio público"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -432,6 +484,20 @@
    {
     "alt": "Ilustración de Rashi leyendo en un escritorio",
     "caption": "Rashi tal como lo imaginó Meir Kunstadt en una postal de Rosh Hashaná, principios del siglo XX. No se conserva ningún retrato de la época de Rashi.",
+    "label": "Imagen en Wikimedia Commons"
+   }
+  ],
+  "burkitt": [
+   {
+    "alt": "Retrato grabado de William Burkitt",
+    "caption": "William Burkitt, grabado de Gerard Vandergucht, hacia 1700 (Biblioteca Nacional de Gales).",
+    "label": "Imagen en Wikimedia Commons"
+   }
+  ],
+  "catena": [
+   {
+    "alt": "Pintura de Tomás de Aquino",
+    "caption": "Santo Tomás de Aquino, tabla de Carlo Crivelli del retablo Demidoff (1476; National Gallery, Londres).",
     "label": "Imagen en Wikimedia Commons"
    }
   ]

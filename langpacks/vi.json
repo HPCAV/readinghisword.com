@@ -52,7 +52,8 @@
   "hasChapter": "{0} có {1} chương; đang hiển thị chương {1}.",
   "enOnly": "Các sách giải nghĩa đều bằng tiếng Anh.",
   "brand": "Đọc Lời Ngài",
-  "badge": "Học"
+  "badge": "Học",
+  "plainNote": "Chỉ có bản văn: chương này chưa được lưu trên thiết bị, nên được hiển thị từ các bản Kinh Thánh bạn đã tải về. Hãy lưu sách này ở trang Ngoại tuyến để có bản đối chiếu nguyên văn và các sách giải nghĩa."
  },
  "books": {
   "Gen": "Sáng-thế Ký",

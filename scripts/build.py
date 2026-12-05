@@ -401,14 +401,16 @@ COMMS = [('henry', 'Matthew Henry', 'matthew-henry'), ('jfb', 'Jamieson-Fausset-
          ('kd', 'Keil & Delitzsch', 'keil-delitzsch'), ('scofield', 'Scofield Reference Notes', 'scofield'),
          # Dec 5, 2026: the first additions beyond the original set, and the first non-English ones besides Rashi
          ('calvin', 'John Calvin', 'john-calvin'), ('rieger', 'Rieger (Deutsch)', 'rieger'),
-         ('kant', 'Kanttekeningen (Nederlands)', 'dutkant')]
+         ('kant', 'Kanttekeningen (Nederlands)', 'dutkant'),
+         ('burkitt', 'William Burkitt', 'burkitt'), ('catena', 'Catena Aurea (Aquinas)', 'catena')]
 COMM_LANG = {'rieger': 'de', 'kant': 'nl'}
-RANGE_COMMS = {'henry', 'calvin', 'rieger'}   # notes that cover a run of verses: show "on 3:1-6" 
-COMM_SCOPE = {'barnes': 'nt', 'kd': 'ot', 'rashi': 'ot'}
+RANGE_COMMS = {'henry', 'calvin', 'rieger', 'burkitt', 'catena'}   # notes that cover a run of verses: show "on 3:1-6" 
+COMM_SCOPE = {'barnes': 'nt', 'kd': 'ot', 'rashi': 'ot', 'burkitt': 'nt', 'catena': 'nt'}
 # link text for each commentator's biography page (demo/commentators/<id>.html, hand-written)
 COMM_AUTHOR = {'henry': 'Matthew Henry', 'jfb': 'Jamieson, Fausset & Brown', 'clarke': 'Adam Clarke', 'gill': 'John Gill',
                'barnes': 'Albert Barnes', 'kd': 'Keil & Delitzsch', 'scofield': 'C. I. Scofield', 'rashi': 'Rashi',
-               'calvin': 'John Calvin', 'rieger': 'Carl Heinrich Rieger', 'kant': 'the Statenvertaling translators'}
+               'calvin': 'John Calvin', 'rieger': 'Carl Heinrich Rieger', 'kant': 'the Statenvertaling translators',
+               'burkitt': 'William Burkitt', 'catena': 'Thomas Aquinas'}
 def testament(bk): return 'ot' if bk in OT_STEP else 'nt'
 
 def to_html(parts):
@@ -446,7 +448,7 @@ def calvin_html(parts):
     t = '\n'.join(x if isinstance(x, str) else (x.get('text') or '') for x in parts)
     ps = [p.strip() for p in re.split(r'\n\s*\n', t) if p.strip()]
     if ps and re.match(r'^[1-3]?\s?[A-Z][A-Za-z ]+ \d+:\d+(-\d+)?$', ps[0]):
-        head = '<p><strong>' + html.escape(ps[0], quote=False) + '</strong></p>'
+        head = ''   # the app already labels the note with its range
         # Skip the quoted Bible text (English, and in the NT the Latin too): it is on screen already. The quotation is a
         # run of paragraphs led by verse numbers; the comment starts where the numbering goes back down (or, for a
         # single verse, at the last paragraph led by that number).
@@ -466,6 +468,26 @@ def calvin_html(parts):
         ps = ps[cut:]
         return head + ''.join('<p>' + html.escape(' '.join(p.split()), quote=False) + '</p>' for p in ps)
     return to_html(parts)
+
+FATHERS = ('Chrysostom|Augustine|Theophylact|Bede|Jerome|Origen|Ambrose|Gregory|Greg|Hilary|Remigius|Cyril|Rabanus|Raban|'
+           'Alcuin|Gloss|Basil|Anselm|Eusebius|Athanasius|Chrysologus|Haymo|Cyprian|Maximus|Isidore|Epiphanius|Idem|Titus|Leo|'
+           'John of Damascus|Damascene|Dionysius|Gennadius|Severianus|Victor|Hesychius|Nemesius|Ammonius|Apollinaris|Didymus|'
+           'Ephrem|Euthymius|Hippolytus|Irenaeus|Justin|Tertullian|Isaac|Vigil|Joan|Monach|Pass|Pseudo|Bede')
+CATENA_LABEL = re.compile(r'(^|(?<=[.?!;:,"\'’”)\]]))\s*((?:Pseudo-?)?(?:' + FATHERS + r')\.?(?: (?:of [A-Z][a-z]+|Nyss\.?|Ordinaria|Anselm|Tapsens\.|Egypt\.|Antioch\.|Hom\.[^:()]{0,30}))?(?: \([^()]{1,60}\))?):\s')
+def catena_html(parts):
+    t = '\n'.join(x if isinstance(x, str) else (x.get('text') or '') for x in parts)
+    ps = [p.strip() for p in t.split('\n') if p.strip()]
+    if ps and re.match(r'^Ver\. \d', ps[0]): ps = ps[1:]   # the quoted verses: already on screen
+    out = []
+    for p_ in ps:
+        for seg in re.split(r'(?=\x00)', CATENA_LABEL.sub(lambda m: '\x00' + m.group(2) + '\x01', p_)):
+            seg = seg.strip('\x00 ')
+            if not seg: continue
+            if '\x01' in seg:
+                who, rest = seg.split('\x01', 1)
+                out.append('<p><strong>' + html.escape(who, quote=False) + ':</strong> ' + html.escape(rest.strip(), quote=False) + '</p>')
+            else: out.append('<p>' + html.escape(seg, quote=False) + '</p>')
+    return ''.join(out)
 
 _prev_last = {}
 def load_comm(dirname, bk, ch):
@@ -497,6 +519,8 @@ def load_comm(dirname, bk, ch):
         return items, ''
     if dirname == 'john-calvin':
         return [(x['number'], calvin_html(x['content'])) for x in raw], ''
+    if dirname == 'catena':
+        return [(x['number'], catena_html(x['content'])) for x in raw], ''
     items = [(x['number'], to_html(x['content'])) for x in raw]
     if dirname == 'scofield':
         import re as _re

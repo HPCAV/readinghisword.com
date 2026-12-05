@@ -1,0 +1,1 @@
+Biblica® Toleo Wazi Neno: Bibilia Takatifu™ (ONEN). Copyright © 1984, 1989, 2009, 2015 Biblica, Inc. License: CC BY-SA 4.0. Source: eBible.org swhonen (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.

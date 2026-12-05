@@ -1,0 +1,1 @@
+Ketab El Hayat Majani/كتاب الحياة مجانى (ONAV). Copyright © 1988, 1997, 2012 Biblica, Inc.® ح‫قوق الطبع License: CC BY-SA 4.0. Source: eBible.org arbnav (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.

@@ -629,7 +629,27 @@
     return getJSON("data/" + curBook().slug + "/" + c + ".json").then(function (ch) {
       state.chapter = ch; return ch;
     }, function () {
-      state.chapter = { chapter: c, verses: [], missing: true }; return state.chapter;
+      return plainChapter(c).then(function (ch) { state.chapter = ch || { chapter: c, verses: [], missing: true }; return state.chapter; });
+    });
+  }
+  /* Offline with the chapter not saved: build a text-only chapter from Bible versions saved on the Offline page (or any
+     version file the browser still has), so a reader who downloaded only a version can read it (Dec 5, 2026). */
+  function plainChapter(c) {
+    var b = curBook(), ids = [];
+    trList().concat(savedVersions()).forEach(function (id) { if (plainDir(id) && ids.indexOf(id) < 0) ids.push(id); });
+    return Promise.all(ids.map(function (id) {
+      return getJSON(plainDir(id) + "/" + b.id + ".json").then(function (bk) { return { id: id, ch: bk[String(c)] }; }, function () { return null; });
+    })).then(function (got) {
+      got = got.filter(function (g) { return g && g.ch; });
+      if (!got.length) return null;
+      var nums = {};
+      got.forEach(function (g) { Object.keys(g.ch).forEach(function (v) { nums[v] = 1; }); });
+      var verses = Object.keys(nums).map(Number).sort(function (a, b2) { return a - b2; }).map(function (v) {
+        var t = {}; got.forEach(function (g) { if (g.ch[v]) t[g.id] = g.ch[v]; });
+        return { v: v, texts: t };
+      });
+      var live = {}; got.forEach(function (g) { live[g.id] = true; });
+      return { chapter: c, verses: verses, plain: true, plainIds: got.map(function (g) { return g.id; }), live: live };
     });
   }
   /* [MODES] a verse or range: from verse.php (only those verses' data), or sliced from chapters already in
@@ -739,9 +759,9 @@
     { id: "LUT1912", name: "Lutherbibel 1912 (German)", live: true, lang: "de", notice: "Lutherbibel 1912: gemeinfrei (public domain)." },
     { id: "ELB1905", name: "Elberfelder Bibel 1905, unrevidiert (German)", live: true, lang: "de", notice: "Elberfelder Bibel (1905): gemeinfrei (public domain)." },
     { id: "OCCB", name: "当代译本 Chinese Contemporary Bible (Simplified)", live: true, lang: "zh",
-      notice: "Biblica® Open Chinese Contemporary Bible™ (Simplified Script) Copyright © 1979, 2005, 2007, 2011, 2022 by Biblica, Inc. Used with permission." },
+      notice: "Biblica® Open Chinese Contemporary Bible™ (Simplified Script) Copyright © 1979, 2005, 2007, 2011, 2022 by Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "OCCBT", name: "當代譯本 Chinese Contemporary Bible (Traditional)", live: true, lang: "zh",
-      notice: "Biblica® Open Chinese Contemporary Bible™ (Traditional Script) Copyright © 1979, 2005, 2007, 2012, 2023 by Biblica, Inc. Used with permission." },
+      notice: "Biblica® Open Chinese Contemporary Bible™ (Traditional Script) Copyright © 1979, 2005, 2007, 2012, 2023 by Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "BLT", name: "Bíblia Livre Para Todos (Portuguese)", live: true, lang: "pt",
       notice: "Bíblia Livre Para Todos © Dr. Jonathan Gallagher, CC BY-SA 4.0 (an exception to this site's CC0 dedication)." },
     { id: "DB1885", name: "Diodati 1885 (Italian)", live: true, lang: "it", notice: "Bibbia Diodati 1885: pubblico dominio (public domain)." },
@@ -753,7 +773,7 @@
     { id: "KP1905", name: "Біблія Куліша–Пулюя 1905 (Ukrainian)", live: true, lang: "uk", notice: "Біблія в перекладі П. Куліша та І. Пулюя (1905): суспільне надбання (public domain)." },
     { id: "ONPU", name: "Відкритий новий переклад українською 2022 (Ukrainian; New Testament only)", live: true, lang: "uk", notice: "Biblica® Open New Ukrainian Translation 2022, © Biblica, Inc., CC BY-SA 4.0 (an exception to this site's CC0 dedication)." },
     { id: "VI1934", name: "Kinh Thánh 1934 (Vietnamese)", live: true, lang: "vi", notice: "Kinh Thánh, Bản Truyền Thống 1925/1934: public domain." },
-    { id: "OVCB", name: "Kinh Thánh Hiện Đại (Vietnamese Contemporary Bible)", live: true, lang: "vi", notice: "Biblica® Open Vietnamese Contemporary Bible™ © 1982, 1987, 1994, 2005, 2015 Biblica, Inc. Used with permission." },
+    { id: "OVCB", name: "Kinh Thánh Hiện Đại (Vietnamese Contemporary Bible)", live: true, lang: "vi", notice: "Biblica® Open Vietnamese Contemporary Bible™ © 1982, 1987, 1994, 2005, 2015 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "LSG", name: "Louis Segond 1910 (French)", live: true, lang: "fr", notice: "Bible Louis Segond (1910) : domaine public (public domain)." },
     { id: "OST", name: "Ostervald 1877 (French)", live: true, lang: "fr", notice: "Bible Ostervald (révision de 1877) : domaine public (public domain)." },
     { id: "PGR", name: "Perret-Gentil et Rilliet (French)", live: true, lang: "fr", notice: "Bible Perret-Gentil (AT, 1847) et Rilliet (NT, 1858) : domaine public (public domain)." },
@@ -770,13 +790,13 @@
     { id: "BES", name: "La Biblia en Español Sencillo (Spanish)", live: true, lang: "es", notice: "La Biblia en Español Sencillo (eBible.org): dominio público (public domain)." },
     { id: "BLM", name: "Santa Biblia libre para el mundo (Spanish)", live: true, lang: "es", notice: "Santa Biblia libre para el mundo (eBible.org): dominio público (public domain)." },
     { id: "BLL", name: "Santa Biblia libre Latinoamericana (Spanish)", live: true, lang: "es", notice: "Santa Biblia libre Latinoamericana (eBible.org): dominio público (public domain)." },
-    { id: "ONEN", name: "Neno: Biblia Takatifu (Swahili)", live: true, lang: "sw", notice: "Biblica® Open Kiswahili Contemporary Version (Neno) © Biblica, Inc. Used with permission." },
+    { id: "ONEN", name: "Neno: Biblia Takatifu (Swahili)", live: true, lang: "sw", notice: "Biblica® Open Kiswahili Contemporary Version (Neno) © 1984, 1989, 2009, 2015 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "BIBLA", name: "Bib La 1985 (Haitian Creole)", live: true, lang: "ht", notice: "Bib La (1985): domèn piblik (public domain)." },
     { id: "BSA", name: "Bib Sen An (Haitian Creole)", live: true, lang: "ht", notice: "Bib Sen An, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "IRV", name: "इंडियन रिवाइज्ड वर्जन (Hindi IRV)", live: true, lang: "hi", notice: "Indian Revised Version (Hindi) © Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
-    { id: "HCV", name: "सरल हिन्दी बाइबल (Hindi Contemporary Version)", live: true, lang: "hi", notice: "Biblica® Open Hindi Contemporary Version™ © Biblica, Inc. Used with permission." },
+    { id: "HCV", name: "सरल हिन्दी बाइबल (Hindi Contemporary Version)", live: true, lang: "hi", notice: "Biblica® Open Hindi Contemporary Version™ © 1978, 2009, 2016, 2019 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "AVD", name: "ترجمة فاندايك (Smith–Van Dyck, Arabic)", live: true, lang: "ar", notice: "ترجمة سميث وفاندايك (1865): ملك عام (public domain)." },
-    { id: "ONAV", name: "كتاب الحياة (Arabic Contemporary Version)", live: true, lang: "ar", notice: "Biblica® Open New Arabic Version (Ketab El Hayat) © Biblica, Inc. Used with permission." }
+    { id: "ONAV", name: "كتاب الحياة (Arabic Contemporary Version)", live: true, lang: "ar", notice: "Biblica® Open New Arabic Version (Ketab El Hayat) © 1988, 1997, 2012 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." }
   ];
   // Live translations need the server-side api.php (on the real site), not the private preview.
   var LIVE_OK = !/claude|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname);
@@ -785,7 +805,15 @@
   function isLive(id) { return LIVE.some(function (t) { return t.id === id; }); }
   // Public-domain Bibles kept on this server as study/<dir>/<Book>.json: read directly (not through api.php), so the
   // service worker can store them and they work offline once a book is saved (Dec 5, 2026, for readers in China).
-  var LOCALDIR = {"SV": "sv", "ALM1911": "alm", "KP1905": "kp", "LSG": "lsg", "OST": "ost", "PGR": "pgr", "SBL": "sbl", "CUVS": "cuvs", "CUVT": "cuvt", "WCB": "wcb", "RIV": "riv", "OGI": "ogi", "UFB": "ufb", "TKW": "tkw", "OV": "ov", "BPM": "bpm", "BES": "bes", "BLM": "blm", "BLL": "bll", "BIBLA": "bibla", "AVD": "avd"};
+  var LOCALDIR = {"SV": "sv", "ALM1911": "alm", "KP1905": "kp", "LSG": "lsg", "OST": "ost", "PGR": "pgr", "SBL": "sbl", "CUVS": "cuvs", "CUVT": "cuvt", "WCB": "wcb", "RIV": "riv", "OGI": "ogi", "UFB": "ufb", "TKW": "tkw", "OV": "ov", "BPM": "bpm", "BES": "bes", "BLM": "blm", "BLL": "bll", "BIBLA": "bibla", "AVD": "avd",
+    // Dec 5, 2026: the free (public-domain and open-licence) versions that used to come only through API.Bible, now as
+    // files from eBible.org. A book a file lacks (BLT's Old Testament, Canisius' Daniel) still comes through api.php.
+    "RVR1909": "rv1909", "JND": "jnd", "LUT1912": "lut1912", "ELB1905": "elb1905", "OCCB": "occb", "OCCBT": "occbt", "BLT": "blt", "DB1885": "db1885",
+    "PCV1939": "pcv1939", "UBG": "ubg", "ONPU": "onpu", "VI1934": "vi1934", "OVCB": "ovcb", "ONEN": "onen", "BSA": "bsa", "IRV": "irv", "HCV": "hcv", "ONAV": "onav"};
+  // The Bibles built into the chapter data, also as plain per-book files, so any free version can be downloaded on its own
+  var BUILTINDIR = {"KJV": "kjv", "BSB": "bsb", "WEB": "web", "ASV": "asv", "YLT": "ylt", "Darby": "darby", "Geneva": "geneva", "DRC": "drc"};
+  function plainDir(id) { return LOCALDIR[id] || BUILTINDIR[id] || null; }
+  function savedVersions() { try { var v = JSON.parse(localStorage.getItem("rhw.app.saved") || "{}").versions || {}; return Object.keys(v); } catch (e) { return []; } }
   function ensureLive() {
     var ch = state.chapter, b = curBook();
     if (!LIVE_OK || !ch || !ch.verses || !ch.verses.length) return Promise.resolve();
@@ -807,8 +835,11 @@
           if (state.chapter !== ch) return;
           ch.verses.forEach(function (x) { var t = book[String(x.c || state.c)] && book[String(x.c || state.c)][x.v]; if (t) { x.texts = x.texts || {}; x.texts[id] = t; } });
           ch.live = ch.live || {}; ch.live[id] = true;
-        }).catch(function () { /* leave "not available" */ });
+        }).catch(function () { return viaApi(id); });
       }
+      return viaApi(id);
+    }));
+    function viaApi(id) {
       return Promise.all(reqs.map(function (rq) {
         return getJSON("api.php?t=" + id + "&b=" + encodeURIComponent(b.id) + "&c=" + rq.c + rq.q).then(function (r) {
           if (state.chapter !== ch) return;
@@ -816,7 +847,7 @@
           if (r.fums) { try { window._BAPI && window._BAPI.t(r.fums); } catch (e) { /* FUMS is best effort */ } }
         });
       })).then(function () { if (state.chapter === ch) { ch.live = ch.live || {}; ch.live[id] = true; } }).catch(function () { /* leave "not available" */ });
-    }));
+    }
   }
   function liveNotices() {
     var box = $("liveNotices"); if (!box) return;
@@ -1042,6 +1073,7 @@
   /* ---------- chapter (parallel translations) ---------- */
   function renderChapter() {
     var ch = state.chapter, ids = trList();
+    if (ch && ch.plain) ids = ch.plainIds.slice(0, 4);
     var rg = state.mode === "range" && state.range, cross = rg && rg.c2 !== rg.c1;
     $("chTitle").textContent = state.mode === "chapter" ? curName() + " " + state.c : routeLabel();
     if (state.mode === "chapter") {
@@ -1078,7 +1110,7 @@
     });
     box.setAttribute("role", "table");
     box.setAttribute("aria-label", (state.mode === "chapter" ? curName() + " " + state.c : routeLabel()) + " in parallel translations");
-    box.innerHTML = html.join("");
+    box.innerHTML = (ch.plain ? '<p class="note plain-note">' + esc(T("plainNote")) + "</p>" : "") + html.join("");
     markSelected();
     renderPrintComm();
     liveNotices();
@@ -1672,6 +1704,13 @@
       var vo = verseObj(v), ids = trList();
       for (var i = 0; vo && vo.texts && i < ids.length; i++) if (vo.texts[ids[i]] && !isLive(ids[i])) return { id: ids[i], text: vo.texts[ids[i]] };
       return null;
+    },
+    // every free version that can be downloaded whole (no licensed text)
+    freeVersions: function () {
+      var out = [], add = function (id, name, lang) { var d = plainDir(id); if (d) out.push({ id: id, dir: d, name: name, short: trShort(id), lang: lang || "en" }); };
+      (meta.translations || []).forEach(function (t) { if (!isLive(t.id)) add(t.id, t.name, t.lang); });
+      LIVE.forEach(function (t) { if (LOCALDIR[t.id]) add(t.id, t.name, t.lang); });
+      return out;
     },
     localBibles: function () { return trList().filter(function (id) { return LOCALDIR[id]; }).map(function (id) { return { id: id, dir: LOCALDIR[id], name: trShort(id) }; }); },
     localDir: function (id) { return LOCALDIR[id] || null; },

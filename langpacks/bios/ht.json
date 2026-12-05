@@ -338,6 +338,58 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "dates": "1650–1703",
+   "lede": "Pastè angle ki te ekri nòt senp e pratik sou Nouvo Testaman an, yon liv fanmi te itilize pandan de syèk.",
+   "body": [
+    "William Burkitt te fèt Hitcham, nan Suffolk, pitit yon pastè, e li te etidye nan Pembroke Hall, Cambridge. Li te resevwa òdinasyon nan Legliz Angletè e li te sèvi kòm pastè andeyò nan Milden, Suffolk, pandan plis pase ven an. An 1692 li te vin vikè Dedham, nan Essex, kote li te rete jiskaske li mouri an 1703.",
+    "Moun te konnen l kòm yon predikatè fidèl ak yon pastè ki te jenere, ki te bay pòv yo yon gwo pati nan sa l te touche. Li te ekri ti liv konsèy pou kwayan senp, tankou <cite>The Poor Man’s Help and Young Man’s Guide</cite> (Èd pou pòv la ak gid pou jenn gason an).",
+    "Liv li a, <cite>Expository Notes, with Practical Observations, on the New Testament</cite> (Nòt eksplikasyon ak obsèvasyon pratik sou Nouvo Testaman an), te soti nan predikasyon l. Nòt sou Levanjil yo te parèt an 1700, e rès Nouvo Testaman an te fini apre lanmò l. Chak pasaj eksplike yon ti kras, epi li aplike nan lavi moun k ap li a. Liv la te gen plizyè dizèn edisyon ann Angletè ak Amerik, e se te youn nan kòmantè moun te li plis nan dizuityèm syèk la."
+   ],
+   "facts": [
+    [
+     "Tradisyon",
+     "Legliz Angletè (evanjelik)"
+    ],
+    [
+     "Travay sou sit sa a",
+     "<cite>Expository Notes, with Practical Observations, on the New Testament</cite>, an angle"
+    ],
+    [
+     "Lisans",
+     "Domèn piblik"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Toma d Aken)",
+   "dates": "c. 1263–1267",
+   "lede": "Yon « chèn an lò » kòmantè sou kat Levanjil yo, Toma d Aken te ranmase nan ekriti papa legliz yo.",
+   "body": [
+    "Toma d Aken (anviwon 1225–1274) se te yon frè dominiken italyen ki te anseye teyoloji nan Pari, Napoli ak lòt vil. Se te youn nan teyolojyen ki te gen plis enfliyans nan Mwayennaj la.",
+    "Sou demann Pap Iben IV, Toma te ranmase kòmantè sou kat Levanjil yo nan ekriti papa legliz yo, e li te ranje yo vèsè pa vèsè pou fè yon sèl kòmantè ki suiv. Moun ki te li l apre yo te rele l <cite>Catena Aurea</cite>, « chèn an lò a ». Mayon li yo soti nan plis pase katreven otè grèk ak laten, tankou Krizostòm, Ogisten, Jewòm, Anbwaz, Ilè, Orijèn, Gregwa le Gran ak Bèd. Pou sa, Toma te fè tradui kèk papa grèk an laten.",
+    "Tèks angle ki sou sit sa a se tradiksyon John Henry Newman te dirije, ki te pibliye Oxford an 1841–1845. Chak kòmantè gen non papa legliz li soti a; yon etikèt tankou « Pseudo-Chrysostom » vle di yo te konn di se otè sa a ki te ekri pasaj la. Tèks Levanjil yo site nan kòmansman chak seksyon pa parèt isit la, paske li deja sou ekran an. Nou ofri liv la kòm temwayaj sou fason legliz ansyen an te li Levanjil yo, pa kòm gid pou doktrin."
+   ],
+   "facts": [
+    [
+     "Tradisyon",
+     "Katolik women (Mwayennaj)"
+    ],
+    [
+     "Travay sou sit sa a",
+     "<cite>Catena Aurea</cite> sou kat Levanjil yo, tradiksyon angle Oxford Newman te dirije (1841–1845)"
+    ],
+    [
+     "Lisans",
+     "Domèn piblik"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -432,6 +484,20 @@
    {
     "alt": "Ilistrasyon Rachi k ap li sou yon biwo",
     "caption": "Rachi jan Meir Kunstadt te imajine l sou yon kat postal Roch Hachana, kòmansman ane 1900 yo. Pa gen okenn pòtrè ki soti nan epòk Rachi t ap viv la ki rete.",
+    "label": "Imaj sou Wikimedia Commons"
+   }
+  ],
+  "burkitt": [
+   {
+    "alt": "Pòtrè grave William Burkitt",
+    "caption": "William Burkitt, gravi Gerard Vandergucht, anviwon 1700 (Bibliyotèk Nasyonal Gal).",
+    "label": "Imaj sou Wikimedia Commons"
+   }
+  ],
+  "catena": [
+   {
+    "alt": "Tablo Toma d Aken",
+    "caption": "Sen Toma d Aken, panno Carlo Crivelli nan otèl Demidoff la (1476; National Gallery, Lond).",
     "label": "Imaj sou Wikimedia Commons"
    }
   ]

@@ -1,0 +1,1 @@
+Diodati Bibbia 1885 (DB1885). public domain License: public domain. Source: eBible.org ita1885 (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.
