@@ -121,6 +121,9 @@
   function commsHere() {
     var t = curBook().t || "nt";
     var list = (meta.commentaries || []).filter(function (c) { return (!c.scope || c.scope === t) && hasCommHere(c.id); });
+    // commentaries in the reader's own language first (Rieger for German readers, the Kanttekeningen for Dutch)
+    var ul = String(I18N.lang || "en").split("-")[0];
+    if (ul !== "en") list = list.filter(function (c) { return c.lang === ul; }).concat(list.filter(function (c) { return c.lang !== ul; }));
     if ((state.mode === "range" && state.range ? lessonsInRange() : lessonsForChapter()).length) list.push(DICK);
     return list;
   }
@@ -132,7 +135,9 @@
   function commOff() { return !state.commOn; }
   var DEFAULT_COMM = "henry";   // Dick, Dec 4, 2026: Matthew Henry unless the reader picks another
   function effComm() {
-    var list = commsHere(), pref = state.comm || DEFAULT_COMM;
+    var list = commsHere(), ul = String(I18N.lang || "en").split("-")[0];
+    var own = list.filter(function (c) { return c.lang && c.lang === ul; })[0];
+    var pref = state.comm || (own ? own.id : DEFAULT_COMM);
     if (commOff()) return null;
     if (list.some(function (c) { return c.id === pref; })) return pref;
     return list[0] ? list[0].id : null;
@@ -778,6 +783,9 @@
   function trShort(id) { return id === "NASB20" ? "NASB 2020" : id === "RVR1995" ? "RVR 1995" : id === "RVR1909" ? "RVR 1909" : id === "JND" ? "Darby (FR)" : id === "LUT1912" ? "Luther 1912" : id === "ELB1905" ? "Elberfelder" : id === "OCCB" ? "当代译本" : id === "OCCBT" ? "當代譯本" : id === "BLT" ? "Bíblia Livre" : id === "DB1885" ? "Diodati" : id === "PCV1939" ? "Canisius 1939" : id === "SV" ? "Statenvertaling" : id === "UBG" ? "Biblia Gdańska" : id === "ALM1911" ? "Almeida 1911" : id === "KP1905" ? "Куліш–Пулюй" : id === "ONPU" ? "НПУ 2022" : id === "VI1934" ? "KT 1934" : id === "OVCB" ? "Hiện Đại" : (TR_SHORT[id] || id); }
   var TR_SHORT = {"LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
   function isLive(id) { return LIVE.some(function (t) { return t.id === id; }); }
+  // Public-domain Bibles kept on this server as study/<dir>/<Book>.json: read directly (not through api.php), so the
+  // service worker can store them and they work offline once a book is saved (Dec 5, 2026, for readers in China).
+  var LOCALDIR = {"SV": "sv", "ALM1911": "alm", "KP1905": "kp", "LSG": "lsg", "OST": "ost", "PGR": "pgr", "SBL": "sbl", "CUVS": "cuvs", "CUVT": "cuvt", "WCB": "wcb", "RIV": "riv", "OGI": "ogi", "UFB": "ufb", "TKW": "tkw", "OV": "ov", "BPM": "bpm", "BES": "bes", "BLM": "blm", "BLL": "bll", "BIBLA": "bibla", "AVD": "avd"};
   function ensureLive() {
     var ch = state.chapter, b = curBook();
     if (!LIVE_OK || !ch || !ch.verses || !ch.verses.length) return Promise.resolve();
@@ -794,6 +802,13 @@
       }
     }
     return Promise.all(need.map(function (id) {
+      if (LOCALDIR[id]) {
+        return getJSON(LOCALDIR[id] + "/" + b.id + ".json").then(function (book) {
+          if (state.chapter !== ch) return;
+          ch.verses.forEach(function (x) { var t = book[String(x.c || state.c)] && book[String(x.c || state.c)][x.v]; if (t) { x.texts = x.texts || {}; x.texts[id] = t; } });
+          ch.live = ch.live || {}; ch.live[id] = true;
+        }).catch(function () { /* leave "not available" */ });
+      }
       return Promise.all(reqs.map(function (rq) {
         return getJSON("api.php?t=" + id + "&b=" + encodeURIComponent(b.id) + "&c=" + rq.c + rq.q).then(function (r) {
           if (state.chapter !== ch) return;
@@ -1658,6 +1673,8 @@
       for (var i = 0; vo && vo.texts && i < ids.length; i++) if (vo.texts[ids[i]] && !isLive(ids[i])) return { id: ids[i], text: vo.texts[ids[i]] };
       return null;
     },
+    localBibles: function () { return trList().filter(function (id) { return LOCALDIR[id]; }).map(function (id) { return { id: id, dir: LOCALDIR[id], name: trShort(id) }; }); },
+    localDir: function (id) { return LOCALDIR[id] || null; },
     current: function () { var b = curBook(); return { slug: b.slug, book: b.name, c: state.c, v: state.v, mode: state.mode, hl: state.hl }; }
   };
 

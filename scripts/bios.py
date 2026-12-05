@@ -105,6 +105,28 @@ BIOS = [
    'His Torah commentary was the first dated book ever printed in Hebrew (1475). It reached Christian readers too: the medieval scholar Nicholas of Lyra relied on Rashi heavily, and through Lyra his readings influenced Martin Luther and the Reformation translators. Readers will find that he reads the text as a Jewish teacher, not a Christian one, which is often exactly what makes him useful for understanding the Hebrew.'),
   facts=[('Tradition', 'Jewish (medieval French)'), ('Work on this site', 'Rashi’s commentary on the Hebrew Bible, in Hebrew with an English translation prepared for <a href="https://rashicommentary.com/">RashiCommentary.com</a>'),
          ('License', 'Hebrew text public domain; English translation dedicated to the public domain (CC0)')]),
+ dict(id='calvin', name='John Calvin', dates='1509–1564',
+  lede='French Reformer and pastor of Geneva, whose commentaries cover most of the Bible.',
+  body=P(
+   'John Calvin (Jean Cauvin) was born at Noyon in Picardy, in northern France. He studied in Paris and then law at Orléans and Bourges. Around 1533 he embraced the Reformation, and he soon had to leave France. In 1536, at Basel, he published the first edition of his <cite>Institutes of the Christian Religion</cite>, which he revised and enlarged for the rest of his life.',
+   'Passing through Geneva that same year, he was persuaded by Guillaume Farel to stay and help reform the church there. Expelled in 1538, he spent three years in Strasbourg as pastor of a congregation of French refugees, where he married Idelette de Bure. Geneva called him back in 1541, and he served there as pastor and teacher until his death in 1564.',
+   'Calvin preached and lectured through book after book of the Bible, and his commentaries grew out of that work, beginning with Romans in 1540. He commented on every book of the New Testament except 2 and 3 John and Revelation, and on much of the Old Testament, including the books of Moses (arranged as a harmony), Joshua, the Psalms, the Prophets and Daniel. He aimed at what he called “lucid brevity”: to explain the plain sense of the text and leave long digressions to the <cite>Institutes</cite>.',
+   'The English text on this site is the translation published by the Calvin Translation Society in Edinburgh between 1843 and 1855. Where a note begins with the passage it explains, the Bible text itself is left out here, since it is already on the screen.'),
+  facts=[('Tradition', 'Reformed'), ('Work on this site', 'Calvin’s Commentaries, Calvin Translation Society English edition (1843–1855)'), ('License', 'Public domain')]),
+ dict(id='rieger', name='Carl Heinrich Rieger', dates='1726–1791',
+  lede='Stuttgart court preacher and Pietist, whose devotional notes on the New Testament were read in German homes for generations.',
+  body=P(
+   'Carl Heinrich Rieger was born in Stuttgart, the younger son of Georg Konrad Rieger, a well-known Pietist preacher of the Lutheran church of Württemberg. He studied theology at Tübingen and spent his life in the ministry in Stuttgart, where he became court preacher (<em>Hofprediger</em>). He died there in 1791.',
+   'He belonged to the Pietist movement in Württemberg, which in his day was shaped by Johann Albrecht Bengel. It joined careful study of the Bible with an emphasis on conversion, prayer and a holy life, and Rieger’s writing has that same warmth.',
+   'His <cite>Betrachtungen über das Neue Testament</cite> (Meditations on the New Testament) were published after his death, together with short meditations on the Psalms and the twelve Minor Prophets. They are written for growth “in the grace and knowledge of our Lord and Saviour Jesus Christ” (2 Peter 3:18), not for scholars. The text here follows the Stuttgart editions of 1833 and 1835, in the original German and spelling.'),
+  facts=[('Tradition', 'Lutheran (Württemberg Pietism)'), ('Work on this site', '<cite>Betrachtungen über das Neue Testament</cite> and <cite>Kurze Betrachtungen über die Psalmen und die zwölf kleinen Propheten</cite>, in German'), ('License', 'Public domain')]),
+ dict(id='kant', name='Kanttekeningen (Statenvertaling)', dates='1637',
+  lede='The marginal notes of the Dutch States Translation, made by the translators appointed by the Synod of Dort.',
+  body=P(
+   'In 1618–1619 the Synod of Dort, a gathering of Reformed churches from the Netherlands and abroad, resolved that the Bible should be translated afresh into Dutch from the Hebrew and Greek. The States-General of the Dutch Republic paid for the work, which is why it is called the <em>Statenvertaling</em>, the States Translation. A small team of translators did the work, led on the Old Testament by Johannes Bogerman, the synod’s president, and their drafts were checked by revisers chosen from each province.',
+   'The translation was published at Leiden in 1637. Alongside the text the translators printed thousands of notes, the <em>kanttekeningen</em> (margin notes): they give the literal meaning of a Hebrew or Greek word, other possible renderings, explanations of names, customs and places, cross references, and brief doctrinal comments in the Reformed tradition.',
+   'The Statenvertaling shaped the Dutch language much as the King James Version shaped English, and its notes were read with it in Dutch homes and churches for three centuries. On this site each note appears beside the verse it explains, numbered as in the original, in the original Dutch; the Statenvertaling text itself is among the Bible translations.'),
+  facts=[('Tradition', 'Dutch Reformed'), ('Work on this site', 'The <em>kanttekeningen</em> of the Statenvertaling (1637), in Dutch'), ('License', 'Public domain')]),
 ]
 
 MARK = '''<svg class="mark" viewBox="0 0 64 64" width="48" height="48" aria-hidden="true" focusable="false">
@@ -129,9 +151,7 @@ def page(title, body, desc):
 <link rel="icon" href="../icons/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="/study/fonts/fonts.css">
 <link rel="stylesheet" href="../style.css?v=20261205g">
 </head>
 <body>
@@ -193,6 +213,8 @@ PORTRAITS = {
  'kd': [('kd-portrait.jpg', 'Lithograph portrait of Carl Friedrich Keil', 'Carl Friedrich Keil, lithograph, artist unknown.', CM + 'Carl_Friedrich_Keil.jpg', 'Image at Wikimedia Commons', 480, 476),
         ('kd-delitzsch.jpg', 'Painted portrait of Franz Delitzsch', 'Franz Delitzsch, oil portrait, about 1890 (Institutum Judaicum Delitzschianum, Münster).', CM + 'Portrait_of_Franz_Delitzsch_-_painting_-_circa_1890_-_Institutum_Judaicum_Delitzschianum_Münster,_Wilmergasse.jpg', 'Image at Wikimedia Commons', 480, 488)],
  'jfb': ('jfb-portrait.jpg', 'Engraved portrait of David Brown', 'David Brown of Aberdeen, about 1860, engraving. No engraved or painted portraits of Robert Jamieson or A. R. Fausset have been found.', CM + 'Rev_David_Brown_c.1860.png', 'Image at Wikimedia Commons', 354, 486),
+ 'calvin': ('calvin-portrait.jpg', 'Engraved portrait of John Calvin', 'John Calvin at fifty-three, engraving by René Boyvin (1562).', CM + 'Calvin_1562.jpg', 'Image at Wikimedia Commons', 500, 672),
+ 'kant': ('kant-title.jpg', 'Title page of the Statenvertaling, 1637', 'Title page of the first edition of the Statenvertaling (Leiden, 1637), printed by Paulus Aertsz. van Ravesteyn by order of the States-General.', CM + 'Statenvertaling_title_page.jpg', 'Image at Wikimedia Commons', 500, 816),
  'rashi': ('rashi-portrait.jpg', 'Illustration of Rashi reading at a desk', 'Rashi as imagined by Meir Kunstadt on a Rosh Hashanah postcard, early 1900s. No portrait from Rashi’s own lifetime survives.', CM + 'Postcard_portrait_of_Rashi_by_Meir_Kunstadt,_early_1900s.jpg', 'Image at Wikimedia Commons', 480, 752),
 }
 
@@ -252,10 +274,8 @@ def page_in(lang, title, body, desc, path, alts):
 <link rel="icon" href="/study/icons/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/study/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
-<link rel="stylesheet" href="/study/style.css?v=20261205d1">
+<link rel="stylesheet" href="/study/fonts/fonts.css">
+<link rel="stylesheet" href="/study/style.css?v=20261205e1">
 </head>
 <body>
 <header class="masthead">
@@ -332,7 +352,7 @@ def render(lang, D, langs_done):
            f'<p>{U["indexIntro"]}</p><ul class="bio-list">{"".join(items)}</ul><p><a href="/study/">{html.escape(U["back"])}</a></p>')
     open(f'{out_dir}/index.html', 'w').write(page_in(lang, U['commentators'], idx, U['indexDesc'], url(lang), {l: url(l) for l in langs_done}))
 
-SORT = {'barnes': 'Barnes', 'dick': 'Clark', 'clarke': 'Clarke', 'gill': 'Gill', 'henry': 'Henry', 'jfb': 'Jamieson',
+SORT = {'calvin': 'Calvin', 'rieger': 'Rieger', 'kant': 'Statenvertaling', 'barnes': 'Barnes', 'dick': 'Clark', 'clarke': 'Clarke', 'gill': 'Gill', 'henry': 'Henry', 'jfb': 'Jamieson',
         'kd': 'Keil', 'rashi': 'Rashi', 'scofield': 'Scofield'}
 COV = {b['id']: coverage(b['id']) for b in BIOS if not b.get('cover')}
 EN = export_en()

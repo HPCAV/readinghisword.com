@@ -221,9 +221,7 @@ function layout({ path, title, description, nav = '', body, type = 'website', no
   <meta property="og:image" content="${ogImg}">
   ${big ? `<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(ogAlt || title || S.brand)}">` : ''}
   <meta name="twitter:card" content="${big ? 'summary_large_image' : 'summary'}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/study/fonts/fonts.css">  <!-- self-hosted (Dec 5, 2026): Google Fonts is blocked in China -->
   <link rel="stylesheet" href="/style.css?v=${ASSET_V}">
   ${head}
 </head>

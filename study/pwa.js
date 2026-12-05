@@ -848,20 +848,78 @@
       return true;
     }, function () { return true; });
   }
-  function saveBook(slug, prog) {
+  function saveBook(slug, prog, quiet) {
     var s = study(), bk = s && s.bookBySlug(slug); if (!bk || !hasCaches()) return Promise.resolve();
-    return sizes().then(function (sz) { return checkRoom((sz.books[slug] || {}).bytes || 0); }).then(function (ok) {
+    return (quiet ? Promise.resolve(true) : sizes().then(function (sz) { return checkRoom(((sz.books[slug] || {}).bytes || 0) + localBytes(sz, bk)); })).then(function (ok) {
       if (!ok) return;
       askPersist();
       var urls = []; for (var c = 1; c <= bk.chapters; c++) urls.push(new URL("data/" + slug + "/" + c + ".json", APP_BASE).href);
+      // the reader's own-language public-domain Bibles (Chinese Union Version, Segond, Statenvertaling …) for this book
+      localUrls(bk).forEach(function (u) { urls.push(u); });
       prog.hidden = false; prog.textContent = "Saving " + bk.name + "…";
       return caches.open(DATA_CACHE).then(function (cache) {
         return pool(urls, 4, function (u) { return addIfMissing(cache, u); }, function (d, n) { prog.textContent = "Saving " + bk.name + ": " + d + " of " + n + " chapters"; });
       }).then(function (r) {
         var sv = savedMap();
-        if (!r.failed) { sv.books[slug] = { ts: Date.now() }; db.set("saved", sv); toast(bk.name + " is saved for offline."); }
+        if (!r.failed) { sv.books[slug] = { ts: Date.now() }; db.set("saved", sv); if (!quiet) toast(bk.name + " is saved for offline."); }
         else toast(r.failed + " chapters of " + bk.name + " couldn’t be saved. Try again when you have a better connection.");
       });
+    });
+  }
+  function localUrls(bk) {
+    var s = study(), list = (s && s.localBibles) ? s.localBibles() : [];
+    return list.map(function (t) { return new URL(t.dir + "/" + bk.id + ".json", APP_BASE).href; });
+  }
+  function localBytes(sz, bk) {
+    var s = study(), list = (s && s.localBibles) ? s.localBibles() : [];
+    return list.reduce(function (n, t) { return n + (((sz.local || {})[t.dir] || {})[bk.id] || 0); }, 0);
+  }
+  // Everything for reading without a connection, in one go: every book (with the reader's public-domain Bibles),
+  // then the word studies. Books already saved are skipped, so it can be resumed after an interruption.
+  function saveAll(prog) {
+    var s = study(), meta = s && s.meta(), books = (meta && meta.books) || [];
+    if (!hasCaches() || !books.length) return Promise.resolve();
+    return sizes().then(function (sz) {
+      var sv = savedMap(), todo = books.filter(function (b) { return !sv.books[b.slug]; });
+      var bytes = todo.reduce(function (n, b) { return n + ((sz.books[b.slug] || {}).bytes || 0) + localBytes(sz, b); }, 0) + (sv.words ? 0 : sz.words.bytes);
+      return checkRoom(bytes).then(function (ok) {
+        if (!ok) return;
+        askPersist();
+        var i = 0;
+        var next = function () {
+          if (i >= todo.length) return sv.words ? null : saveWords(prog);
+          var b = todo[i++];
+          prog.hidden = false; prog.textContent = "Saving the Bible: " + b.name + " (" + i + " of " + todo.length + " books)…";
+          return saveBook(b.slug, prog, true).then(next);
+        };
+        return Promise.resolve(next()).then(function () { toast("The whole Bible is saved for offline."); });
+      });
+    });
+  }
+  // Pronunciation recordings for every Hebrew and Greek word (optional; about 40 MB)
+  function saveAudio(prog) {
+    return sizes().then(function (sz) {
+      var a = sz.audio || { bytes: 0, count: 0 };
+      return checkRoom(a.bytes).then(function (ok) {
+        if (!ok) return;
+        askPersist(); prog.hidden = false; prog.textContent = "Getting the list of recordings…";
+        return fetchJSON("data/audio.json").then(function (files) {
+          return caches.open(DATA_CACHE).then(function (cache) {
+            return pool(files.map(function (f) { return new URL("audio/" + f, APP_BASE).href; }), 6, function (u) { return addIfMissing(cache, u); },
+              function (d, n) { if (d % 50 === 0 || d === n) prog.textContent = "Saving pronunciations: " + d + " of " + n; });
+          }).then(function (r) {
+            var sv = savedMap();
+            if (r.failed < 20) { sv.audio = { ts: Date.now() }; db.set("saved", sv); toast("Pronunciations are saved for offline."); }
+            else toast(r.failed + " recordings couldn’t be saved. Try again later; the ones already saved are kept.");
+          });
+        });
+      });
+    });
+  }
+  function removeAudio() {
+    var sv = savedMap(); sv.audio = null; db.set("saved", sv);
+    return caches.open(DATA_CACHE).then(function (cache) {
+      return cache.keys().then(function (keys) { return Promise.all(keys.filter(function (k) { return /\/study\/audio\//.test(k.url); }).map(function (k) { return cache.delete(k); })); });
     });
   }
   function removeBook(slug) {
@@ -869,7 +927,8 @@
     if (!hasCaches()) return Promise.resolve();
     return caches.open(DATA_CACHE).then(function (cache) {
       return cache.keys().then(function (keys) {
-        return Promise.all(keys.filter(function (k) { return new URL(k.url).pathname.indexOf("/data/" + slug + "/") >= 0; }).map(function (k) { return cache.delete(k); }));
+        var s = study(), bk = s && s.bookBySlug(slug), re = bk ? new RegExp("^/study/[a-z0-9]+/" + bk.id + "\\.json$") : null;
+        return Promise.all(keys.filter(function (k) { var p = new URL(k.url).pathname; return p.indexOf("/data/" + slug + "/") >= 0 || (re && re.test(p)); }).map(function (k) { return cache.delete(k); }));
       });
     });
   }
@@ -953,7 +1012,17 @@
       var books = (meta && meta.books) || [];
       var html = head("Saved for offline", "Read without a connection. Chapters and lessons you open are kept automatically; save whole books or series here.");
       html += r[2];
-      html += '<p class="note">Licensed translations (NIV, NASB, ESV, CSB, NKJV, NLT, CEV, GNT) are never stored on your device; their publishers don’t allow it. Offline, the public-domain translations (KJV, BSB, WEB and others) are shown.</p>';
+      var lb = (s && s.localBibles) ? s.localBibles() : [];
+      var allBytes = books.reduce(function (n, b) { return n + ((sz.books[b.slug] || {}).bytes || 0) + localBytes(sz, b); }, 0) + sz.words.bytes;
+      var allSaved = books.length && books.every(function (b) { return sv.books[b.slug]; }) && sv.words;
+      html += '<div class="card"><h2 class="app-h2">The whole Bible</h2><p>Every book with its interlinear, commentaries and cross references, ' +
+        (lb.length ? "your " + lb.map(function (t) { return esc(t.name); }).join(", ") + ", " : "") +
+        'and all the word studies: about ' + mb(allBytes) + '. Use Wi‑Fi if you can; if the download is interrupted, tap again to continue where it stopped.</p>' +
+        (allSaved ? '<p><span class="saved-dot">Saved</span></p>' : '<p><button type="button" class="btn primary" id="allGo">Save the whole Bible</button></p>') +
+        '<p class="save-progress" id="allProg" hidden></p></div>';
+      html += '<p class="note">Licensed translations (NIV, NASB, ESV, CSB, NKJV, NLT, CEV, GNT and other publishers’ texts) are never stored on your device; their publishers don’t allow it. Offline, the public-domain translations are shown' +
+        (lb.length ? ", including " + lb.map(function (t) { return esc(t.name); }).join(", ") : " (KJV, BSB, WEB and others)") +
+        '. To save a different language’s Bible, choose it under Translations first, then save the books.</p>';
       // Books
       html += '<div class="card"><h2 class="app-h2">Bible books</h2><p>Each book includes its translations, Hebrew or Greek interlinear and commentaries.</p>' +
         '<div class="action-row"><label class="sr-only" for="bkSave">Book</label><select class="sel" id="bkSave">' + books.map(function (b) {
@@ -987,6 +1056,10 @@
         (sv.words ? '<p><span class="saved-dot">Saved</span> <button type="button" class="linkish" id="wRm">Remove</button></p>'
           : '<p>' + (inv.words ? inv.words + " of " + sz.words.files.length + " files kept from words you looked up. " : "") + '<button type="button" class="btn" id="wGo">Save all word studies</button></p>') +
         '<p class="save-progress" id="wProg" hidden></p></div>';
+      var au = sz.audio || { bytes: 0, count: 0 };
+      if (au.count) html += '<div class="card"><h2 class="app-h2">Pronunciations</h2><p>Recordings of every Hebrew and Greek word in the word studies (' + au.count.toLocaleString() + " words, " + mb(au.bytes) + ").</p>" +
+        (sv.audio ? '<p><span class="saved-dot">Saved</span> <button type="button" class="linkish" id="aRm">Remove</button></p>' : '<p><button type="button" class="btn" id="aGo">Save pronunciations</button></p>') +
+        '<p class="save-progress" id="aProg" hidden></p></div>';
       html += '<div class="card"><h2 class="app-h2">Clean up</h2><p>Remove chapters, word studies and lessons that were kept only because you opened them. Saved books and series stay.</p><button type="button" class="btn" id="clrAuto">Remove automatically kept items</button></div>';
       box.innerHTML = html;
       var pb = $("persistBtn"); if (pb) pb.addEventListener("click", function () { navigator.storage.persist().then(function (ok) { toast(ok ? "Saved content is now protected." : "The browser didn’t allow it. Installing the app usually does."); route(); }); });
@@ -999,6 +1072,9 @@
       }
       if ($("wGo")) $("wGo").addEventListener("click", function () { this.disabled = true; saveWords($("wProg")).then(route, route); });
       if ($("wRm")) $("wRm").addEventListener("click", function () { removeWords().then(route); });
+      if ($("allGo")) $("allGo").addEventListener("click", function () { this.disabled = true; saveAll($("allProg")).then(route, route); });
+      if ($("aGo")) $("aGo").addEventListener("click", function () { this.disabled = true; saveAudio($("aProg")).then(route, route); });
+      if ($("aRm")) $("aRm").addEventListener("click", function () { removeAudio().then(route); });
       $("clrAuto").addEventListener("click", function () { clearAuto().then(function () { toast("Cleaned up."); route(); }); });
       focusHead(box);
     });

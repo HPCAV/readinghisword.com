@@ -15,5 +15,18 @@ for b in meta['books']:
 wd = os.path.join(data, 'words')
 words = sorted(f for f in os.listdir(wd) if f.endswith('.json'))
 out = {'books': books, 'words': {'bytes': sum(os.path.getsize(os.path.join(wd, f)) for f in words), 'files': words}}
+# Dec 5, 2026: the public-domain Bibles kept on the server as study/<dir>/<Book>.json (bytes per book, saved with the book),
+# and the pronunciation recordings (study/audio/*.mp3; their list goes in data/audio.json)
+local = {}
+for d in sorted(os.listdir(root)):
+    p = os.path.join(root, d)
+    if os.path.isdir(p) and os.path.exists(os.path.join(p, 'README.txt')) and any(f.endswith('.json') for f in os.listdir(p)):
+        local[d] = {f[:-5]: os.path.getsize(os.path.join(p, f)) for f in os.listdir(p) if f.endswith('.json')}
+out['local'] = local
+ad = os.path.join(root, 'audio')
+if os.path.isdir(ad):
+    mp3 = sorted(f for f in os.listdir(ad) if f.endswith('.mp3'))
+    out['audio'] = {'bytes': sum(os.path.getsize(os.path.join(ad, f)) for f in mp3), 'count': len(mp3)}
+    json.dump(mp3, open(os.path.join(data, 'audio.json'), 'w'), separators=(',', ':'))
 json.dump(out, open(os.path.join(data, 'sizes.json'), 'w'), separators=(',', ':'))
 print('books', len(books), 'words', len(words), round(out['words']['bytes'] / 1e6, 1), 'MB')

@@ -259,6 +259,85 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "calvin",
+   "name": "Jean Calvin",
+   "dates": "1509–1564",
+   "lede": "Réformateur français et pasteur de Genève, dont les commentaires couvrent la plus grande partie de la Bible.",
+   "body": [
+    "Jean Calvin (Jean Cauvin) naquit à Noyon, en Picardie, dans le nord de la France. Il étudia à Paris, puis le droit à Orléans et à Bourges. Vers 1533, il embrassa la Réforme et dut bientôt quitter la France. En 1536, à Bâle, il publia la première édition de son <cite>Institutio Christianae Religionis</cite> (Institution de la religion chrétienne), qu’il révisa et augmenta jusqu’à la fin de sa vie.",
+    "De passage à Genève la même année, il fut persuadé par Guillaume Farel de rester pour aider à réformer l’Église de la ville. Expulsé en 1538, il passa trois ans à Strasbourg comme pasteur d’une communauté de réfugiés français, où il épousa Idelette de Bure. Genève le rappela en 1541, et il y servit comme pasteur et enseignant jusqu’à sa mort en 1564.",
+    "Calvin prêcha et enseigna un livre de la Bible après l’autre, et ses commentaires sont nés de ce travail, à commencer par l’épître aux Romains en 1540. Il commenta tous les livres du Nouveau Testament sauf 2 et 3 Jean et l’Apocalypse, ainsi qu’une grande partie de l’Ancien Testament, dont les livres de Moïse (disposés en harmonie), Josué, les Psaumes, les Prophètes et Daniel. Il visait ce qu’il appelait une « brièveté claire » : expliquer le sens simple du texte et laisser les longues digressions à l’<cite>Institutio</cite>.",
+    "Le texte anglais de ce site est la traduction publiée par la Calvin Translation Society à Édimbourg entre 1843 et 1855. Lorsqu’une note commence par le passage qu’elle explique, le texte biblique lui-même est omis ici, puisqu’il est déjà à l’écran."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Réformée"
+    ],
+    [
+     "Œuvre sur ce site",
+     "Commentaires de Calvin, édition anglaise de la Calvin Translation Society (1843–1855)"
+    ],
+    [
+     "Licence",
+     "Domaine public"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "rieger",
+   "name": "Carl Heinrich Rieger",
+   "dates": "1726–1791",
+   "lede": "Prédicateur de la cour à Stuttgart et piétiste, dont les notes de méditation sur le Nouveau Testament furent lues dans les foyers allemands pendant des générations.",
+   "body": [
+    "Carl Heinrich Rieger naquit à Stuttgart, fils cadet de Georg Konrad Rieger, prédicateur piétiste réputé de l’Église luthérienne du Wurtemberg. Il étudia la théologie à Tübingen et passa toute sa vie dans le ministère à Stuttgart, où il devint prédicateur de la cour (<em>Hofprediger</em>). Il y mourut en 1791.",
+    "Il appartenait au mouvement piétiste du Wurtemberg, qui portait à son époque l’empreinte de Johann Albrecht Bengel. Ce mouvement unissait l’étude attentive de la Bible à l’accent mis sur la conversion, la prière et une vie sainte, et les écrits de Rieger ont la même chaleur.",
+    "Ses <cite>Betrachtungen über das Neue Testament</cite> (Méditations sur le Nouveau Testament) parurent après sa mort, avec de courtes méditations sur les Psaumes et les douze petits prophètes. Elles sont écrites pour croître « dans la grâce et dans la connaissance de notre Seigneur et Sauveur Jésus-Christ » (2 Pierre 3.18), non pour les savants. Le texte donné ici suit les éditions de Stuttgart de 1833 et 1835, dans l’allemand et l’orthographe d’origine."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Luthérienne (piétisme wurtembergeois)"
+    ],
+    [
+     "Œuvre sur ce site",
+     "<cite>Betrachtungen über das Neue Testament</cite> et <cite>Kurze Betrachtungen über die Psalmen und die zwölf kleinen Propheten</cite>, en allemand"
+    ],
+    [
+     "Licence",
+     "Domaine public"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "kant",
+   "name": "Kanttekeningen (notes marginales de la Statenvertaling)",
+   "dates": "1637",
+   "lede": "Les notes marginales de la Traduction des États néerlandaise, rédigées par les traducteurs désignés par le synode de Dordrecht.",
+   "body": [
+    "En 1618–1619, le synode de Dordrecht, une assemblée d’Églises réformées des Pays-Bas et de l’étranger, décida que la Bible serait traduite à nouveau en néerlandais à partir de l’hébreu et du grec. Les États généraux de la République des Provinces-Unies financèrent l’ouvrage, d’où son nom de <em>Statenvertaling</em>, la Traduction des États. Une petite équipe de traducteurs fit le travail, conduite pour l’Ancien Testament par Johannes Bogerman, président du synode, et leurs projets furent vérifiés par des réviseurs choisis dans chaque province.",
+    "La traduction parut à Leyde en 1637. À côté du texte, les traducteurs imprimèrent des milliers de notes, les <em>kanttekeningen</em> (notes en marge) : elles donnent le sens littéral d’un mot hébreu ou grec, d’autres traductions possibles, des explications sur les noms, les coutumes et les lieux, des renvois et de brefs commentaires doctrinaux dans la tradition réformée.",
+    "La Statenvertaling a façonné la langue néerlandaise à peu près comme la King James Version a façonné l’anglais, et ses notes furent lues avec elle dans les foyers et les églises des Pays-Bas pendant trois siècles. Sur ce site, chaque note figure à côté du verset qu’elle explique, numérotée comme dans l’original, en néerlandais d’origine ; le texte de la Statenvertaling lui-même fait partie des traductions de la Bible."
+   ],
+   "facts": [
+    [
+     "Tradition",
+     "Réformée néerlandaise"
+    ],
+    [
+     "Œuvre sur ce site",
+     "Les <em>kanttekeningen</em> de la Statenvertaling (1637), en néerlandais"
+    ],
+    [
+     "Licence",
+     "Domaine public"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -332,6 +411,20 @@
    {
     "alt": "Portrait gravé de David Brown",
     "caption": "David Brown d’Aberdeen, vers 1860, gravure. Aucun portrait gravé ou peint de Robert Jamieson ou d’A. R. Fausset n’a été retrouvé.",
+    "label": "Image sur Wikimedia Commons"
+   }
+  ],
+  "calvin": [
+   {
+    "alt": "Portrait gravé de Jean Calvin",
+    "caption": "Jean Calvin à cinquante-trois ans, gravure de René Boyvin (1562).",
+    "label": "Image sur Wikimedia Commons"
+   }
+  ],
+  "kant": [
+   {
+    "alt": "Page de titre de la Statenvertaling, 1637",
+    "caption": "Page de titre de la première édition de la Statenvertaling (Leyde, 1637), imprimée par Paulus Aertsz. van Ravesteyn sur ordre des États généraux.",
     "label": "Image sur Wikimedia Commons"
    }
   ],

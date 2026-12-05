@@ -259,6 +259,85 @@
     ]
    ],
    "cover": null
+  },
+  {
+   "id": "calvin",
+   "name": "Giovanni Calvino",
+   "dates": "1509–1564",
+   "lede": "Riformatore francese e pastore di Ginevra, i cui commentari coprono la maggior parte della Bibbia.",
+   "body": [
+    "Giovanni Calvino (Jean Cauvin) nacque a Noyon, in Piccardia, nel nord della Francia. Studiò a Parigi e poi diritto a Orléans e a Bourges. Verso il 1533 abbracciò la Riforma e presto dovette lasciare la Francia. Nel 1536, a Basilea, pubblicò la prima edizione della sua <cite>Institutio Christianae Religionis</cite> (Istituzione della religione cristiana), che rivide e ampliò per il resto della vita.",
+    "Di passaggio a Ginevra quello stesso anno, fu persuaso da Guillaume Farel a restare per aiutare a riformare la chiesa della città. Espulso nel 1538, trascorse tre anni a Strasburgo come pastore di una comunità di profughi francesi, dove sposò Idelette de Bure. Ginevra lo richiamò nel 1541, ed egli vi servì come pastore e insegnante fino alla morte, nel 1564.",
+    "Calvino predicò e tenne lezioni su un libro della Bibbia dopo l’altro, e i suoi commentari nacquero da questo lavoro, a cominciare da Romani nel 1540. Commentò tutti i libri del Nuovo Testamento tranne 2 e 3 Giovanni e l’Apocalisse, e gran parte dell’Antico Testamento, compresi i libri di Mosè (disposti come un’armonia), Giosuè, i Salmi, i Profeti e Daniele. Mirava a quella che chiamava una “brevità limpida”: spiegare il senso semplice del testo e lasciare le lunghe digressioni all’<cite>Institutio</cite>.",
+    "Il testo inglese di questo sito è la traduzione pubblicata dalla Calvin Translation Society a Edimburgo tra il 1843 e il 1855. Quando una nota comincia con il passo che spiega, il testo biblico stesso viene qui omesso, poiché è già sullo schermo."
+   ],
+   "facts": [
+    [
+     "Tradizione",
+     "Riformata"
+    ],
+    [
+     "Opera su questo sito",
+     "Commentari di Calvino, edizione inglese della Calvin Translation Society (1843–1855)"
+    ],
+    [
+     "Licenza",
+     "Pubblico dominio"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "rieger",
+   "name": "Carl Heinrich Rieger",
+   "dates": "1726–1791",
+   "lede": "Predicatore di corte a Stoccarda e pietista, le cui note devozionali sul Nuovo Testamento furono lette nelle case tedesche per generazioni.",
+   "body": [
+    "Carl Heinrich Rieger nacque a Stoccarda, figlio minore di Georg Konrad Rieger, noto predicatore pietista della chiesa luterana del Württemberg. Studiò teologia a Tubinga e trascorse la vita nel ministero a Stoccarda, dove divenne predicatore di corte (<em>Hofprediger</em>). Vi morì nel 1791.",
+    "Apparteneva al movimento pietista del Württemberg, che ai suoi tempi portava l’impronta di Johann Albrecht Bengel. Esso univa lo studio attento della Bibbia all’accento sulla conversione, sulla preghiera e su una vita santa, e gli scritti di Rieger hanno lo stesso calore.",
+    "Le sue <cite>Betrachtungen über das Neue Testament</cite> (Meditazioni sul Nuovo Testamento) furono pubblicate dopo la sua morte, insieme a brevi meditazioni sui Salmi e sui dodici Profeti minori. Sono scritte per crescere “nella grazia e nella conoscenza del nostro Signore e Salvatore Gesù Cristo” (2 Pietro 3:18), non per gli studiosi. Il testo qui riportato segue le edizioni di Stoccarda del 1833 e del 1835, nel tedesco e nell’ortografia originali."
+   ],
+   "facts": [
+    [
+     "Tradizione",
+     "Luterana (pietismo del Württemberg)"
+    ],
+    [
+     "Opera su questo sito",
+     "<cite>Betrachtungen über das Neue Testament</cite> e <cite>Kurze Betrachtungen über die Psalmen und die zwölf kleinen Propheten</cite>, in tedesco"
+    ],
+    [
+     "Licenza",
+     "Pubblico dominio"
+    ]
+   ],
+   "cover": null
+  },
+  {
+   "id": "kant",
+   "name": "Kanttekeningen (note marginali della Statenvertaling)",
+   "dates": "1637",
+   "lede": "Le note marginali della Traduzione degli Stati olandese, redatte dai traduttori nominati dal Sinodo di Dordrecht.",
+   "body": [
+    "Nel 1618–1619 il Sinodo di Dordrecht, un’assemblea di chiese riformate dei Paesi Bassi e di altri paesi, stabilì che la Bibbia fosse tradotta di nuovo in olandese dall’ebraico e dal greco. Gli Stati Generali della Repubblica olandese finanziarono l’opera, che per questo è chiamata <em>Statenvertaling</em>, la Traduzione degli Stati. Un piccolo gruppo di traduttori svolse il lavoro, guidato per l’Antico Testamento da Johannes Bogerman, presidente del sinodo, e le loro bozze furono controllate da revisori scelti in ciascuna provincia.",
+    "La traduzione fu pubblicata a Leida nel 1637. Accanto al testo i traduttori stamparono migliaia di note, le <em>kanttekeningen</em> (note a margine): danno il significato letterale di una parola ebraica o greca, altre traduzioni possibili, spiegazioni di nomi, usanze e luoghi, rimandi ad altri passi e brevi commenti dottrinali nella tradizione riformata.",
+    "La Statenvertaling plasmò la lingua olandese in modo simile a come la King James Version plasmò l’inglese, e le sue note furono lette insieme a essa nelle case e nelle chiese olandesi per tre secoli. Su questo sito ogni nota compare accanto al versetto che spiega, numerata come nell’originale, nell’olandese originale; il testo stesso della Statenvertaling è tra le traduzioni della Bibbia."
+   ],
+   "facts": [
+    [
+     "Tradizione",
+     "Riformata olandese"
+    ],
+    [
+     "Opera su questo sito",
+     "Le <em>kanttekeningen</em> della Statenvertaling (1637), in olandese"
+    ],
+    [
+     "Licenza",
+     "Pubblico dominio"
+    ]
+   ],
+   "cover": null
   }
  ],
  "titlePages": {
@@ -332,6 +411,20 @@
    {
     "alt": "Ritratto inciso di David Brown",
     "caption": "David Brown di Aberdeen, 1860 circa, incisione. Non sono stati trovati ritratti incisi o dipinti di Robert Jamieson o di A. R. Fausset.",
+    "label": "Immagine su Wikimedia Commons"
+   }
+  ],
+  "calvin": [
+   {
+    "alt": "Ritratto inciso di Giovanni Calvino",
+    "caption": "Giovanni Calvino a cinquantatré anni, incisione di René Boyvin (1562).",
+    "label": "Immagine su Wikimedia Commons"
+   }
+  ],
+  "kant": [
+   {
+    "alt": "Frontespizio della Statenvertaling, 1637",
+    "caption": "Frontespizio della prima edizione della Statenvertaling (Leida, 1637), stampata da Paulus Aertsz. van Ravesteyn per ordine degli Stati Generali.",
     "label": "Immagine su Wikimedia Commons"
    }
   ],

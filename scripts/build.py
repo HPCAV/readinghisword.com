@@ -398,11 +398,17 @@ def tsk_refs(text, ch, bk='Jhn'):
 # ---------------------------------------------------------------- commentaries
 COMMS = [('henry', 'Matthew Henry', 'matthew-henry'), ('jfb', 'Jamieson-Fausset-Brown', 'jamieson-fausset-brown'),
          ('clarke', 'Adam Clarke', 'adam-clarke'), ('gill', 'John Gill', 'john-gill'), ('barnes', 'Albert Barnes', 'barnes'),
-         ('kd', 'Keil & Delitzsch', 'keil-delitzsch'), ('scofield', 'Scofield Reference Notes', 'scofield')]
+         ('kd', 'Keil & Delitzsch', 'keil-delitzsch'), ('scofield', 'Scofield Reference Notes', 'scofield'),
+         # Dec 5, 2026: the first additions beyond the original set, and the first non-English ones besides Rashi
+         ('calvin', 'John Calvin', 'john-calvin'), ('rieger', 'Rieger (Deutsch)', 'rieger'),
+         ('kant', 'Kanttekeningen (Nederlands)', 'dutkant')]
+COMM_LANG = {'rieger': 'de', 'kant': 'nl'}
+RANGE_COMMS = {'henry', 'calvin', 'rieger'}   # notes that cover a run of verses: show "on 3:1-6" 
 COMM_SCOPE = {'barnes': 'nt', 'kd': 'ot', 'rashi': 'ot'}
 # link text for each commentator's biography page (demo/commentators/<id>.html, hand-written)
 COMM_AUTHOR = {'henry': 'Matthew Henry', 'jfb': 'Jamieson, Fausset & Brown', 'clarke': 'Adam Clarke', 'gill': 'John Gill',
-               'barnes': 'Albert Barnes', 'kd': 'Keil & Delitzsch', 'scofield': 'C. I. Scofield', 'rashi': 'Rashi'}
+               'barnes': 'Albert Barnes', 'kd': 'Keil & Delitzsch', 'scofield': 'C. I. Scofield', 'rashi': 'Rashi',
+               'calvin': 'John Calvin', 'rieger': 'Carl Heinrich Rieger', 'kant': 'the Statenvertaling translators'}
 def testament(bk): return 'ot' if bk in OT_STEP else 'nt'
 
 def to_html(parts):
@@ -410,11 +416,88 @@ def to_html(parts):
     paras = [p.strip() for p in re.split(r'\n+', txt) if p.strip()]
     return ''.join('<p>' + html.escape(p, quote=False) + '</p>' for p in paras)
 
+REF_LINE = re.compile(r'^(?:(?:[1-3]?[A-Z][a-z]*\s+)?\d+\.\d+[\d,.\-]*\s*)+$')
+def kant_refs(line, bk, ch):
+    """'Joh 9.22 12.42 19.38' (Online Bible abbreviations, as in the TSK) -> links"""
+    out, book = [], bk
+    for tok in re.findall(r'(?:[1-3]?[A-Z][a-z]*\s+)?\d+\.[\d,.\-]+', line):
+        m = re.match(r'(?:([1-3]?[A-Z][a-z]*)\s+)?(\d+)\.([\d,\-]+)', tok.strip())
+        if not m: continue
+        if m.group(1):
+            if m.group(1) not in TSK2STEP: continue
+            book = TSK2STEP[m.group(1)]
+        refs = parse_tsk_line(f'{m.group(2)}:{m.group(3).rstrip(",-")}', int(m.group(2)), book) or []
+        if refs: out.append(f'<a class="ref" data-r="{refs[0]}">{html.escape(tok.strip())}</a>')
+    return ' '.join(out)
+
+def kant_html(s, bk, ch):
+    lines = [l.strip() for l in s.split('\n') if l.strip()]
+    if not lines: return ''
+    refs = ''
+    if len(lines) > 1 and REF_LINE.match(lines[-1]): refs = kant_refs(lines.pop(), bk, ch)
+    head, body = lines[0], lines[1:]
+    m = re.match(r'^(\d+\)\s*[^:]*?)(:\s*(.*))?$', head)
+    lemma = m.group(1) if m else head
+    if m and m.group(3): body = [m.group(3)] + body
+    return (f'<p><strong>{html.escape(lemma, quote=False)}</strong> ' + html.escape(' '.join(body), quote=False) +
+            (f' <span class="kt-refs">{refs}</span>' if refs else '') + '</p>')
+
+def calvin_html(parts):
+    t = '\n'.join(x if isinstance(x, str) else (x.get('text') or '') for x in parts)
+    ps = [p.strip() for p in re.split(r'\n\s*\n', t) if p.strip()]
+    if ps and re.match(r'^[1-3]?\s?[A-Z][A-Za-z ]+ \d+:\d+(-\d+)?$', ps[0]):
+        head = '<p><strong>' + html.escape(ps[0], quote=False) + '</strong></p>'
+        # Skip the quoted Bible text (English, and in the NT the Latin too): it is on screen already. The quotation is a
+        # run of paragraphs led by verse numbers; the comment starts where the numbering goes back down (or, for a
+        # single verse, at the last paragraph led by that number).
+        ps = ps[1:]
+        lead = []
+        for p_ in ps:
+            m = re.match(r'^(\d+)\.\s', p_)
+            if not m: break
+            lead.append(int(m.group(1)))
+        cut = 0
+        for k in range(1, len(lead)):
+            if lead[k] < max(lead[:k]): cut = k; break
+        else:
+            if len(lead) >= 2 and len(set(lead)) == 1: cut = len(lead) - 1
+            elif len(lead) == len(ps) and len(lead) >= 2: cut = len(lead) - 1
+        if cut == 0 and lead and len(re.findall(r'(?:^|\s)\d+\.\s', ps[0])) >= 2: cut = 1   # a multi-verse quotation in one paragraph
+        ps = ps[cut:]
+        return head + ''.join('<p>' + html.escape(' '.join(p.split()), quote=False) + '</p>' for p in ps)
+    return to_html(parts)
+
+_prev_last = {}
 def load_comm(dirname, bk, ch):
     fn = f'{SRC}/helloao/{testament(bk)}/{dirname}/{USFM[bk]}/{ch}.json'
     try: d = json.load(open(fn, encoding='utf-8'))['chapter']
     except Exception: return [], ''
-    items = [(x['number'], to_html(x['content'])) for x in d['content'] if x.get('type') == 'verse']
+    raw = [x for x in d['content'] if x.get('type') == 'verse']
+    if dirname == 'dutkant':
+        # The module repeats the previous chapter's last note at verse 1 of some chapters; drop it.
+        prev = _prev_last.get((bk, ch - 1))
+        if raw and prev is not None and raw[0]['content'] == prev: raw = raw[1:]
+        if raw: _prev_last[(bk, ch)] = raw[-1]['content']
+        merged = collections.OrderedDict()
+        for x in raw:
+            v = x['number']
+            if bk == 'Psa': _, _, v = heb2eng.get((bk, ch, v), (bk, ch, v))   # States Translation counts psalm titles as verses
+            h = ''.join(kant_html(c, bk, ch) for c in x['content'] if isinstance(c, str))
+            merged[v] = merged.get(v, '') + h
+        items = [(v, f'<div lang="nl">{h}</div>') for v, h in merged.items() if h]
+        return items, ''
+    if dirname == 'rieger':
+        items = []
+        for x in raw:
+            t = html.unescape('\n'.join(c if isinstance(c, str) else '' for c in x['content']))
+            ps = [html.escape(p.strip(), quote=False) for p in t.split('\n') if p.strip()]
+            if not ps: continue
+            if ps[0].startswith('Text:'): ps[0] = '<strong>' + ps[0] + '</strong>'
+            items.append((x['number'], '<div lang="de">' + ''.join('<p>' + p + '</p>' for p in ps) + '</div>'))
+        return items, ''
+    if dirname == 'john-calvin':
+        return [(x['number'], calvin_html(x['content'])) for x in raw], ''
+    items = [(x['number'], to_html(x['content'])) for x in raw]
     if dirname == 'scofield':
         import re as _re
         items = [(n, _re.sub(r'^<p>(.*?)</p>', r'<p><strong>\1</strong></p>', h, count=1)) for n, h in items]
@@ -514,7 +597,7 @@ for bk in ALL_STEP:
               for i, (n, h) in enumerate(items):
                   if n == v and h:
                       cm[cid] = h
-                      if cid == 'henry':
+                      if cid in RANGE_COMMS:
                           end = (items[i + 1][0] - 1) if i + 1 < len(items) else vnums[-1]
                           if end > v: cr[cid] = f'{ch}:{v}-{end}'
           ve = {'v': v, 'texts': vt, 'words': words, 'xref': xref, 'comm': cm}
@@ -912,7 +995,7 @@ meta = {
     'books': books_meta,
     'translations': meta_trans,
     'commentaries': [dict({'id': c, 'name': n, 'license': 'Public domain', 'author': COMM_AUTHOR[c], 'bio': f'commentators/{c}.html'},
-                          **({'scope': COMM_SCOPE[c]} if c in COMM_SCOPE else {})) for c, n, _ in COMMS]
+                          **({'scope': COMM_SCOPE[c]} if c in COMM_SCOPE else {}), **({'lang': COMM_LANG[c]} if c in COMM_LANG else {})) for c, n, _ in COMMS]
                     + [{'id': 'rashi', 'name': 'Rashi', 'license': 'Public domain (CC0)',
                         'scope': 'ot', 'rtl': True, 'author': COMM_AUTHOR['rashi'], 'bio': 'commentators/rashi.html'}],
     'lexicons': [
@@ -940,6 +1023,7 @@ meta = {
         'Cross references from <a href="https://www.openbible.info/labs/cross-references/">OpenBible.info</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a>).',
         'Treasury of Scripture Knowledge (public domain), via the CrossWire TSK module as published by the <a href="https://bible.helloao.org">Free Use Bible API (bible.helloao.org)</a>.',
         'Commentaries of Matthew Henry, Jamieson-Fausset-Brown, Adam Clarke, John Gill and Albert Barnes and the Scofield Reference Notes (1917 edition) are in the public domain; texts obtained from the <a href="https://bible.helloao.org">Free Use Bible API</a> (sourced from CrossWire/public-domain editions).',
+        'John Calvin, <i>Commentaries</i> (Calvin Translation Society English translation, public domain, via <a href="https://www.ccel.org/ccel/calvin/commentaries.html">CCEL</a>); Carl Heinrich Rieger, <i>Betrachtungen über das Neue Testament</i> (1833) and <i>Kurze Betrachtungen über die Psalmen und die zwölf kleinen Propheten</i> (1835), public domain (CrossWire Rieger module); the <i>Kanttekeningen</i> (annotations) of the Statenvertaling (1637), public domain (CrossWire DutKant module); all via the <a href="https://bible.helloao.org">Free Use Bible API</a>.',
         'Abbott-Smith, <i>A Manual Greek Lexicon of the New Testament</i> (1922), public domain; TEI markup by the <a href="https://github.com/translatable-exegetical-tools/Abbott-Smith">Abbott-Smith project</a>, released into the public domain.',
         "Strong's Greek Dictionary (public domain), XML by Ulrik Sandborg-Petersen and <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a>.",
         'KJV, ASV, YLT, Darby, Geneva 1599 and Douay-Rheims texts (public domain) via <a href="https://github.com/scrollmapper/bible_databases">scrollmapper/bible_databases</a>.',
