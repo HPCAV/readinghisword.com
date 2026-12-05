@@ -22,21 +22,15 @@ deploy never touches /study/ on the server. The Study Tools are uploaded to
   Kulish–Puluj 1905, Statenvertaling). The per-book JSON files are data and aren't kept here.
 - `.htaccess`: cache rules for /study/
 
-## Not here yet (to add)
+## Server scripts and rules (added Dec 5, 2026)
 
-- **Server scripts:** `api.php` (fetches the licensed translations, reading the keys from
-  `/home/readqrbm/rhw-keys.php`, which must never be committed), `verse.php` (single verse without
-  JavaScript) and `gscan/make.php` (Gesenius page-scan images).
-- **The other server rules:** `data/.htaccess`, `figures/.htaccess`, `gscan/.htaccess`.
-- **The data build:** `scripts/build.py` and its helpers, `src/` (Gesenius transcription and its tools),
-  and `langpacks/` (interface language packs and `flags.json`). They live in the Claude workspace that
-  built the Study Tools. Generated data (`data/`, `audio/`, `gscan/*.webp`, `figures/`, the Bible JSON)
-  stays out of git; the scripts rebuild it.
-
-## Decisions to keep
-
-- English default translations: KJV, NIV, NASB, CSB (CSB replaced ESV, Dick, Dec 5, 2026), then BSB.
-- No communist flags and no Russian flag anywhere on the site. Vietnamese uses the heritage flag
-  (yellow with three red stripes); Chinese uses the red 中文 badge, not a national flag.
-- No ads, ever (the ESV and API.Bible terms forbid them; Dick, Dec 5, 2026). A small donate link may be
-  added later.
+- `api.php` fetches the licensed translations (keys read from `/home/readqrbm/rhw-keys.php`, which must
+  never be committed) and serves the public-domain Bibles stored on the server (`$LOCAL`).
+- `verse.php` (a single verse without JavaScript) and `gscan/make.php` (Gesenius page-scan images).
+- `data/.htaccess`, `figures/.htaccess`, `gscan/.htaccess`.
+- Public-domain Bibles on the server, one folder each with a README here (the per-book JSON stays out
+  of git): `alm/`, `kp/`, `sv/`, and since Dec 5 `lsg/`, `ost/`, `pgr/`, `sbl/` (French), `cuvs/`, `cuvt/`,
+  `wcb/` (Chinese), `riv/` (Italian), `ogi/`, `ufb/` (Ukrainian), `tkw/` (German), `ov/` (Dutch), `bpm/`
+  (Portuguese), `bes/`, `blm/`, `bll/` (Spanish). They are made by `scripts/pd_bible.py` and
+  `scripts/sword_export.py`; see `langpacks/bibles/MANIFEST.json`.
+- The data build is in `scripts/` (`build.py` and helpers), `src/` and `langpacks/`.
