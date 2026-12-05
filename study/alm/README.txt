@@ -1,0 +1,1 @@
+Almeida 1911 (Biblia Sagrada traduzida em portuguez por João Ferreira d'Almeida, 1911 reprint), public domain text, from CrossWire's PorAlmeida1911 module. One JSON per book: {chapter: {verse: text}}. Served through api.php as ALM1911.
