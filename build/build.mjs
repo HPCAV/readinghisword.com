@@ -356,7 +356,7 @@ function tokenPage(action) {
 
 function aboutPage() {
   const body = '<article class="card prose"><h1>About</h1>' +
-    '<p>Reading His Word is a library of Sunday School lesson outlines written for an adult class at Southview Baptist Church in Lincoln, Nebraska. Each outline works through a passage verse by verse, noting the verse references along the way, with occasional Hebrew and Greek word studies and cross-references.</p>' +
+    '<p>Reading His Word is a library of Sunday School lesson outlines written for an adult class. Each outline works through a passage verse by verse, noting the verse references along the way, with occasional Hebrew and Greek word studies and cross-references.</p>' +
     '<p>Alongside the lessons, the <a href="/study/">Study Tools</a> open any passage in several translations at once, with the Hebrew or Greek beneath it, word studies, cross-references and classic public-domain commentaries.</p>' +
     '<p>The series run through Genesis, the history of Israel, the Minor Prophets, the Gospels, and the Epistles. New lessons appear here automatically as they’re written.</p>' +
     '<p>To study along, <a href="/subscribe/">start a reading plan</a>: choose a series, and its outlines come to your inbox one at a time, daily or weekly. When you finish, you’ll be invited to choose another.</p>' +
