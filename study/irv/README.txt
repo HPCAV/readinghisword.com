@@ -1,0 +1,1 @@
+इंडियन रिवाइज्ड वर्जन (IRV) हिंदी - 2019 (IRV). Copyright © 2017, 2018, 2019 Bridge Connectivity Solutions License: CC BY-SA 4.0. Source: eBible.org hin2017 (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.

@@ -1,0 +1,1 @@
+Lutherbibel 1912 (LUT1912). public domain License: public domain. Source: eBible.org deu1912 (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.

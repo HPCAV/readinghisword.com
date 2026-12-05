@@ -1,0 +1,1 @@
+Biblica® 圣经当代译本开放资源 (OCCB). Copyright © 1979,2005,2007,2011,2022 Biblica, Inc. License: CC BY-SA 4.0. Source: eBible.org cmncbs (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.

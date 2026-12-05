@@ -927,8 +927,49 @@
     if (!hasCaches()) return Promise.resolve();
     return caches.open(DATA_CACHE).then(function (cache) {
       return cache.keys().then(function (keys) {
-        var s = study(), bk = s && s.bookBySlug(slug), re = bk ? new RegExp("^/study/[a-z0-9]+/" + bk.id + "\\.json$") : null;
-        return Promise.all(keys.filter(function (k) { var p = new URL(k.url).pathname; return p.indexOf("/data/" + slug + "/") >= 0 || (re && re.test(p)); }).map(function (k) { return cache.delete(k); }));
+        var s = study(), bk = s && s.bookBySlug(slug), re = bk ? new RegExp("^/study/([a-z0-9]+)/" + bk.id + "\\.json$") : null;
+        var keepDirs = {}; Object.keys(sv.versions || {}).forEach(function (id) { keepDirs[sv.versions[id].dir] = 1; });
+        return Promise.all(keys.filter(function (k) {
+          var p = new URL(k.url).pathname, m = re && re.exec(p);
+          return p.indexOf("/data/" + slug + "/") >= 0 || (m && !keepDirs[m[1]]);
+        }).map(function (k) { return cache.delete(k); }));
+      });
+    });
+  }
+  // A whole Bible version on its own (Dick, Dec 5, 2026): every book of one free translation, a few MB, readable
+  // offline as text even where the chapters (interlinear, commentaries) aren't saved. Licensed versions are never offered.
+  function versionBytes(sz, dir) { var m = (sz.local || {})[dir] || {}; return Object.keys(m).reduce(function (n, k) { return n + m[k]; }, 0); }
+  function saveVersion(v, prog) {
+    if (!hasCaches()) return Promise.resolve();
+    return sizes().then(function (sz) {
+      var books = Object.keys((sz.local || {})[v.dir] || {});
+      if (!books.length) { toast("That version isn’t available for download yet."); return; }
+      return checkRoom(versionBytes(sz, v.dir)).then(function (ok) {
+        if (!ok) return;
+        askPersist(); prog.hidden = false;
+        return caches.open(DATA_CACHE).then(function (cache) {
+          return pool(books.map(function (b) { return new URL(v.dir + "/" + b + ".json", APP_BASE).href; }), 4, function (u) { return addIfMissing(cache, u); },
+            function (d, n) { prog.textContent = "Saving " + v.name + ": " + d + " of " + n + " books"; });
+        }).then(function (r) {
+          if (!r.failed) { var sv = savedMap(); sv.versions = sv.versions || {}; sv.versions[v.id] = { ts: Date.now(), dir: v.dir }; db.set("saved", sv); toast(v.name + " is saved for offline."); }
+          else toast(r.failed + " books of " + v.name + " couldn’t be saved. Try again when you have a better connection.");
+        });
+      });
+    });
+  }
+  function removeVersion(id) {
+    var sv = savedMap(), v = (sv.versions || {})[id]; if (!v) return Promise.resolve();
+    delete sv.versions[id]; db.set("saved", sv);
+    if (!hasCaches()) return Promise.resolve();
+    return caches.open(DATA_CACHE).then(function (cache) {
+      return cache.keys().then(function (keys) {
+        var sb = sv.books, s = study(), meta = s && s.meta(), keepIds = {};
+        ((meta && meta.books) || []).forEach(function (b) { if (sb[b.slug]) keepIds[b.id] = 1; });   // still needed by a saved book
+        var keepLocal = ((s && s.localBibles) ? s.localBibles() : []).some(function (t) { return t.dir === v.dir; });
+        return Promise.all(keys.filter(function (k) {
+          var m = new RegExp("^/study/" + v.dir + "/([1-3]?[A-Z][a-z]{1,2})\\.json$").exec(new URL(k.url).pathname);
+          return m && !(keepLocal && keepIds[m[1]]);
+        }).map(function (k) { return cache.delete(k); }));
       });
     });
   }
@@ -1020,9 +1061,29 @@
         'and all the word studies: about ' + mb(allBytes) + '. Use Wi‑Fi if you can; if the download is interrupted, tap again to continue where it stopped.</p>' +
         (allSaved ? '<p><span class="saved-dot">Saved</span></p>' : '<p><button type="button" class="btn primary" id="allGo">Save the whole Bible</button></p>') +
         '<p class="save-progress" id="allProg" hidden></p></div>';
-      html += '<p class="note">Licensed translations (NIV, NASB, ESV, CSB, NKJV, NLT, CEV, GNT and other publishers’ texts) are never stored on your device; their publishers don’t allow it. Offline, the public-domain translations are shown' +
+      html += '<p class="note">Licensed translations (NIV, NASB, ESV, CSB, NKJV, NLT, CEV, GNT and other publishers’ texts) are never stored on your device; their publishers don’t allow it. Offline, the free translations are shown' +
         (lb.length ? ", including " + lb.map(function (t) { return esc(t.name); }).join(", ") : " (KJV, BSB, WEB and others)") +
-        '. To save a different language’s Bible, choose it under Translations first, then save the books.</p>';
+        '. Any other free Bible can be downloaded on its own below.</p>';
+      // Bible versions, one at a time
+      var fv = (s && s.freeVersions) ? s.freeVersions() : [], svv = sv.versions || {};
+      if (fv.length && sz.local) {
+        var ui = String((window.RHWI18N && RHWI18N.lang) || "en").split("-")[0], groups = {}, order = [];
+        var LANGN = { en: "English", es: "Español", fr: "Français", de: "Deutsch", zh: "中文", pt: "Português", it: "Italiano", nl: "Nederlands", pl: "Polski", uk: "Українська", vi: "Tiếng Việt", sw: "Kiswahili", ht: "Kreyòl ayisyen", hi: "हिन्दी", ar: "العربية" };
+        fv.forEach(function (v) { var l = v.lang || "en"; if (!groups[l]) { groups[l] = []; order.push(l); } groups[l].push(v); });
+        order.sort(function (a, b) { return (a === ui ? -1 : 0) - (b === ui ? -1 : 0) || (a === "en" ? -1 : 0) - (b === "en" ? -1 : 0); });
+        html += '<div class="card"><h2 class="app-h2">Bible versions</h2><p>Download one free Bible, every book, to read as plain text without a connection. Each is only a few megabytes. Books you save above add the interlinear and commentaries.</p>' +
+          '<div class="action-row"><label class="sr-only" for="vSave">Bible version</label><select class="sel" id="vSave">' + order.map(function (l) {
+            return '<optgroup label="' + esc(LANGN[l] || l) + '">' + groups[l].map(function (v) {
+              var b = versionBytes(sz, v.dir), nb = Object.keys(sz.local[v.dir] || {}).length;
+              return b ? '<option value="' + esc(v.id) + '"' + "" + ">" + esc(v.name) + " (" + mb(b) + (nb < 66 ? ", " + nb + " books" : "") + ")" + (svv[v.id] ? " ✓" : "") + "</option>" : "";
+            }).join("") + "</optgroup>";
+          }).join("") + '</select><button type="button" class="btn primary" id="vGo">Save version</button></div><p class="save-progress" id="vProg" hidden></p>';
+        var sl = fv.filter(function (v) { return svv[v.id]; });
+        html += sl.length ? '<ul class="saved-list">' + sl.map(function (v) {
+          return '<li><span><b>' + esc(v.name) + '</b> <span class="saved-dot">Saved</span></span><button type="button" class="linkish" data-rmver="' + esc(v.id) + '">Remove</button></li>';
+        }).join("") + "</ul>" : '<p class="note">No versions saved yet.</p>';
+        html += "</div>";
+      }
       // Books
       html += '<div class="card"><h2 class="app-h2">Bible books</h2><p>Each book includes its translations, Hebrew or Greek interlinear and commentaries.</p>' +
         '<div class="action-row"><label class="sr-only" for="bkSave">Book</label><select class="sel" id="bkSave">' + books.map(function (b) {
@@ -1072,6 +1133,11 @@
       }
       if ($("wGo")) $("wGo").addEventListener("click", function () { this.disabled = true; saveWords($("wProg")).then(route, route); });
       if ($("wRm")) $("wRm").addEventListener("click", function () { removeWords().then(route); });
+      if ($("vGo")) $("vGo").addEventListener("click", function () {
+        var id = $("vSave").value, v = fv.filter(function (x) { return x.id === id; })[0]; if (!v) return;
+        this.disabled = true; saveVersion(v, $("vProg")).then(route, route);
+      });
+      box.querySelectorAll("[data-rmver]").forEach(function (b) { b.addEventListener("click", function () { removeVersion(b.dataset.rmver).then(route); }); });
       if ($("allGo")) $("allGo").addEventListener("click", function () { this.disabled = true; saveAll($("allProg")).then(route, route); });
       if ($("aGo")) $("aGo").addEventListener("click", function () { this.disabled = true; saveAudio($("aProg")).then(route, route); });
       if ($("aRm")) $("aRm").addEventListener("click", function () { removeAudio().then(route); });

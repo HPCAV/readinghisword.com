@@ -1,0 +1,1 @@
+Bible J.N. Darby (JND). public domain License: public domain. Source: eBible.org frajnd (VPL), converted by scripts/pd_bible.py and renumbered from Hebrew verse numbers by scripts/heb_remap.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.

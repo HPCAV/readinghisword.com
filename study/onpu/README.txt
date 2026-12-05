@@ -1,0 +1,1 @@
+Бібліка ® Відкрита Новий Переклад Українською (ONPU). Copyright © 2022 Biblica, Inc. License: CC BY-SA 4.0. Source: eBible.org ukronpu (VPL), converted by scripts/pd_bible.py. Psalms left out (Synodal numbering). One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.

@@ -1,0 +1,1 @@
+Darby Unrevidierte Elberfelder (ELB1905). public domain License: public domain. Source: eBible.org deuelo (VPL), converted by scripts/pd_bible.py. One JSON per book: {chapter: {verse: text}}. Books missing here are fetched through api.php.
