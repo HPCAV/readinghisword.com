@@ -749,6 +749,30 @@ for e in ab_root.iter(NS + 'entry'):
                 ab_deriv[sid] = [''.join(f.itertext()).strip() for f in seg.iter(NS + 'foreign')]
         if lx: ab_lxx[sid] = lx
 print('abbott entries', len(abbott))
+# Thayer's Greek Definitions (the abridged Thayer keyed to Strong's numbers, as in most free Bible software),
+# formatting by Timothy S. Morton (Bible Analyzer) via the MySword module thayer.dct.mybible (Dick, Dec 5, 2026).
+# We keep the numbered definitions and the "Origin" line; the Greek, transliteration and pronunciation are shown
+# elsewhere in the word panel, and the TDNT (Kittel) page references are left out.
+import sqlite3
+thayer = {}
+_th = SRC + '/thayer/thayer.db'
+if os.path.exists(_th):
+    for word, data in sqlite3.connect(_th).execute("select word, data from dictionary where word like 'G%'"):
+        m = re.match(r'G(\d+)$', word.strip())
+        if not m: continue
+        sid = 'G%04d' % int(m.group(1))
+        body = re.search(r'<strong>Thayer Definition</strong>:</p>(.*?)(<p>Origin:|<p>TDNT|<p>Part|$)', data, re.S)
+        orig = re.search(r'<p>Origin:(.*?)</p>', data, re.S)
+        pos = re.search(r'<p>Part\(s\) of speech:(.*?)</p>', data, re.S)
+        h = (body.group(1) if body else '')
+        h = re.sub(r"<ol type='a'>", '<ol type="a">', h)
+        def link(mm): return '<a class="sref" data-s="G%04d">G%d</a>' % (int(mm.group(1)), int(mm.group(1)))
+        o = re.sub(r"<a class='dict' href='#dG(\d+)'>G\d+</a>", link, orig.group(1)) if orig else ''
+        o = re.sub(r"<a [^>]*>(.*?)</a>", lambda mm: mm.group(0) if 'sref' in mm.group(0) else mm.group(1), o)
+        out = h + (('<p><i>Origin:</i> ' + o.strip() + '</p>') if o.strip() else '') + (('<p><i>Part of speech:</i> ' + pos.group(1).strip() + '</p>') if pos else '')
+        if out.strip(): thayer[sid] = out
+print('thayer entries', len(thayer))
+
 
 # ---------------------------------------------------------------- word stats
 john_s = set(t['s'] for t in tokens if t['s'].startswith('G'))
@@ -791,6 +815,7 @@ for s in sorted(john_s):
         lex['tbesg'] = f'<p><b>{tb[3]}</b> <i>{tb[4]}</i> ({tb[5]}) — {html.escape(tb[6])}</p>' + clean_step_html(tb[7])
     if s in strongs: lex['strongs'] = strongs[s]
     if s in abbott: lex['abbott'] = abbott[s]
+    if s in thayer: lex['thayer'] = thayer[s]
     lj = pick(TFLSJ.get(s, []), ds)
     if lj and lj[7].strip(): lex['lsj'] = clean_step_html(lj[7])
     rend = collections.Counter(norm_gloss(t['gl']) for t in sbl if norm_gloss(t['gl']))
@@ -1026,6 +1051,7 @@ meta = {
         {'id': 'tbesg', 'name': 'STEPBible Translators Brief Lexicon of Extended Strongs for Greek (TBESG)', 'license': 'CC BY 4.0'},
         {'id': 'strongs', 'name': "Strong's Greek Dictionary (1890; Open Scriptures XML)", 'license': 'Public domain'},
         {'id': 'abbott', 'name': 'Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922)', 'license': 'Public domain'},
+        {'id': 'thayer', 'name': "Thayer's Greek Definitions (abridged from Thayer's Greek-English Lexicon, 1889)", 'license': 'Public domain'},
         {'id': 'lsj', 'name': 'Liddell-Scott-Jones (STEPBible TFLSJ formatting)', 'license': 'CC BY 4.0 (formatting); LSJ text public domain'}],
     'hebrewLexicons': [
         {'id': 'tbesh', 'name': 'STEPBible Translators Brief Lexicon of Extended Strongs for Hebrew (TBESH)', 'license': 'CC BY 4.0'},
@@ -1043,6 +1069,7 @@ meta = {
         "Strong's Hebrew Dictionary and Brown-Driver-Briggs (abridged) from the <a href=\"https://github.com/openscriptures/HebrewLexicon\">Open Scriptures Hebrew Lexicon</a> (BDB and Strong's texts public domain; markup CC BY 4.0).",
         'Gesenius, <i>Hebrew and Chaldee Lexicon to the Old Testament Scriptures</i>, tr. S. P. Tregelles (1857), public domain; transcribed from the <a href="https://archive.org/details/hebrewchaldeelex00geseuoft">Internet Archive scan</a> (University of Toronto copy). Letters not yet transcribed show the page scan.',
         'Greek text, interlinear glosses, morphology and brief lexicon: Data created by <a href="https://www.STEPBible.org">www.STEPBible.org</a> based on work at Tyndale House Cambridge (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Source: <a href="https://STEPBible.github.io/STEPBible-Data">STEPBible.github.io/STEPBible-Data</a> (TAGNT, TBESG, TBESH, TFLSJ, TEGMC). Reformatted for this site; content otherwise unchanged.',
+        "Thayer's Greek Definitions (abridged from J. H. Thayer, <i>A Greek-English Lexicon of the New Testament</i>, 1889; public domain), formatting by Timothy S. Morton (<a href=\"https://www.bibleanalyzer.com\">Bible Analyzer</a>) as distributed by <a href=\"https://mysword.info\">MySword</a>.",
         'SBLGNT text © 2010 Society of Biblical Literature and Logos Bible Software, freely distributable (<a href="https://sblgnt.com">sblgnt.com</a>). Edition markers derived from STEPBible TAGNT.',
         'Cross references from <a href="https://www.openbible.info/labs/cross-references/">OpenBible.info</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a>).',
         'Treasury of Scripture Knowledge (public domain), via the CrossWire TSK module as published by the <a href="https://bible.helloao.org">Free Use Bible API (bible.helloao.org)</a>.',

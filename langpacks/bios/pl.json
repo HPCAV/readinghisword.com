@@ -416,6 +416,9 @@
   },
   "rashi": {
    "caption": "Początek komentarza Rasziego do Tory w druku z Reggio di Calabria z 1475 roku, pierwszej datowanej drukowanej książki hebrajskiej."
+  },
+  "rieger": {
+   "caption": "Strona tytułowa <cite>Kurze Betrachtungen über die Psalmen</cite> Riegera (Stuttgart, 1835), wydanych po jego śmierci; egzemplarz Bawarskiej Biblioteki Państwowej. Nie znaleziono portretu Riegera."
   }
  },
  "portraits": {
@@ -475,6 +478,11 @@
   ],
   "kant": [
    {
+    "alt": "Rytowany portret Johannesa Bogermana",
+    "caption": "Johannes Bogerman (1576–1637), przewodniczący synodu w Dordrechcie i kierownik tłumaczy Starego Testamentu Statenvertaling; rycina, 1619 (Rijksmuseum).",
+    "label": "Grafika w Wikimedia Commons"
+   },
+   {
     "alt": "Strona tytułowa Statenvertaling, 1637",
     "caption": "Strona tytułowa pierwszego wydania Statenvertaling (Lejda, 1637), wydrukowanego przez Paulusa Aertsz. van Ravesteyna na zlecenie Stanów Generalnych.",
     "label": "Grafika w Wikimedia Commons"
@@ -498,6 +506,13 @@
    {
     "alt": "Obraz przedstawiający Tomasza z Akwinu",
     "caption": "Święty Tomasz z Akwinu, panel Carla Crivellego z ołtarza Demidoffa (1476; National Gallery, Londyn).",
+    "label": "Grafika w Wikimedia Commons"
+   }
+  ],
+  "scofield": [
+   {
+    "alt": "Fotografia C. I. Scofielda",
+    "caption": "C. I. Scofield, fotografia, około 1920.",
     "label": "Grafika w Wikimedia Commons"
    }
   ]

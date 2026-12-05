@@ -416,6 +416,9 @@
   },
   "rashi": {
    "caption": "Mwanzo wa ufafanuzi wa Rashi juu ya Torati kama ulivyochapishwa Reggio di Calabria mwaka 1475, kitabu cha kwanza cha Kiebrania kilichochapishwa chenye tarehe."
+  },
+  "rieger": {
+   "caption": "Ukurasa wa jina wa kitabu cha Rieger <cite>Kurze Betrachtungen über die Psalmen</cite> (Stuttgart, 1835), kilichochapishwa baada ya kifo chake; nakala ya Maktaba ya Jimbo la Bavaria. Hakuna picha ya Rieger iliyopatikana."
   }
  },
  "portraits": {
@@ -475,6 +478,11 @@
   ],
   "kant": [
    {
+    "alt": "Picha ya kuchongwa ya Johannes Bogerman",
+    "caption": "Johannes Bogerman (1576–1637), mwenyekiti wa Sinodi ya Dort na kiongozi wa watafsiri wa Agano la Kale wa Statenvertaling; mchoro wa kuchongwa, 1619 (Rijksmuseum).",
+    "label": "Picha kwenye Wikimedia Commons"
+   },
+   {
     "alt": "Ukurasa wa jina wa Statenvertaling, 1637",
     "caption": "Ukurasa wa jina wa toleo la kwanza la Statenvertaling (Leiden, 1637), uliochapishwa na Paulus Aertsz. van Ravesteyn kwa agizo la Bunge Kuu (States-General).",
     "label": "Picha kwenye Wikimedia Commons"
@@ -498,6 +506,13 @@
    {
     "alt": "Mchoro wa rangi wa Thomas Aquinas",
     "caption": "Mtakatifu Thomas Aquinas, ubao uliochorwa na Carlo Crivelli katika madhabahu ya Demidoff (1476; National Gallery, London).",
+    "label": "Picha kwenye Wikimedia Commons"
+   }
+  ],
+  "scofield": [
+   {
+    "alt": "Picha ya C. I. Scofield",
+    "caption": "C. I. Scofield, picha, karibu mwaka 1920.",
     "label": "Picha kwenye Wikimedia Commons"
    }
   ]

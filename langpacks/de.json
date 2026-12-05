@@ -53,7 +53,14 @@
   "enOnly": "Die Kommentare sind auf Englisch.",
   "brand": "Sein Wort lesen",
   "badge": "Studium",
-  "plainNote": "Nur Text: Dieses Kapitel ist auf diesem Gerät nicht gespeichert und wird aus den heruntergeladenen Bibelübersetzungen angezeigt. Speichern Sie das Buch auf der Seite „Offline“, um Interlinear und Kommentare zu erhalten."
+  "plainNote": "Nur Text: Dieses Kapitel ist auf diesem Gerät nicht gespeichert und wird aus den heruntergeladenen Bibelübersetzungen angezeigt. Speichern Sie das Buch auf der Seite „Offline“, um Interlinear und Kommentare zu erhalten.",
+  "helpBtn": "Was ist das?",
+  "helpLex": "Lexikon: was dieses Wort bedeutet. Mehrere Wörterbücher sind aufgeführt; tippen Sie auf einen Namen, um den Eintrag zu öffnen oder zu schließen. Der erste ist geöffnet.",
+  "helpConc": "Konkordanz: jede Stelle der Bibel, an der dieses Wort vorkommt, mit dem jeweiligen Vers. Nebeneinander gelesen zeigen sie, wie das Wort gebraucht wird.",
+  "helpEty": "Herkunft und Gebrauch: die Wurzel, aus der dieses Wort stammt, andere Wörter aus derselben Wurzel und wie Übersetzungen es wiedergeben.",
+  "helpXref": "Querverweise: andere Verse zum selben Thema wie dieser Vers. Tippen Sie einen an, um ihn zu lesen.",
+  "helpSpeak": "Die Lautsprecher-Taste spricht das Wort laut aus.",
+  "helpComm": "Kommentar: Anmerkungen zu diesem Abschnitt von dem im Menü gewählten Ausleger. ✕ blendet diese Leiste aus; das Kästchen „Kommentar“ oben holt sie zurück."
  },
  "books": {
   "Gen": "1. Mose",

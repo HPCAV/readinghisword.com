@@ -416,6 +416,9 @@
   },
   "rashi": {
    "caption": "Kòmansman kòmantè Rachi sou Tora a jan yo te enprime l nan Reggio di Calabria an 1475, premye liv ebre enprime ki gen dat."
+  },
+  "rieger": {
+   "caption": "Paj tit liv Rieger a, <cite>Kurze Betrachtungen über die Psalmen</cite> (Stuttgart, 1835), ki te pibliye apre lanmò l; kopi Bibliyotèk Leta Bavyè a. Yo pa jwenn okenn pòtrè Rieger."
   }
  },
  "portraits": {
@@ -475,6 +478,11 @@
   ],
   "kant": [
    {
+    "alt": "Pòtrè grave Johannes Bogerman",
+    "caption": "Johannes Bogerman (1576–1637), prezidan Sinòd Dort la ak chèf tradiktè Ansyen Testaman Statenvertaling lan; gravi, 1619 (Rijksmuseum).",
+    "label": "Imaj sou Wikimedia Commons"
+   },
+   {
     "alt": "Paj tit Statenvertaling la, 1637",
     "caption": "Paj tit premye edisyon Statenvertaling la (Leyde, 1637), Paulus Aertsz. van Ravesteyn te enprime sou lòd Eta Jeneral yo.",
     "label": "Imaj sou Wikimedia Commons"
@@ -498,6 +506,13 @@
    {
     "alt": "Tablo Toma d Aken",
     "caption": "Sen Toma d Aken, panno Carlo Crivelli nan otèl Demidoff la (1476; National Gallery, Lond).",
+    "label": "Imaj sou Wikimedia Commons"
+   }
+  ],
+  "scofield": [
+   {
+    "alt": "Foto C. I. Scofield",
+    "caption": "C. I. Scofield, foto, anviwon 1920.",
     "label": "Imaj sou Wikimedia Commons"
    }
   ]

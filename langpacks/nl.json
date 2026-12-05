@@ -53,7 +53,14 @@
   "enOnly": "De commentaren zijn in het Engels.",
   "brand": "Zijn Woord lezen",
   "badge": "Studie",
-  "plainNote": "Alleen tekst: dit hoofdstuk is niet op dit apparaat bewaard en wordt getoond uit de bijbelvertalingen die u hebt gedownload. Bewaar het boek op de pagina Offline voor de interlineaire tekst en de commentaren."
+  "plainNote": "Alleen tekst: dit hoofdstuk is niet op dit apparaat bewaard en wordt getoond uit de bijbelvertalingen die u hebt gedownload. Bewaar het boek op de pagina Offline voor de interlineaire tekst en de commentaren.",
+  "helpBtn": "Wat is dit?",
+  "helpLex": "Woordenboek: wat dit woord betekent. Er staan meerdere woordenboeken; tik op een naam om het artikel te openen of te sluiten. Het eerste staat open.",
+  "helpConc": "Concordantie: elke plaats in de Bijbel waar dit woord voorkomt, met het vers. Ze naast elkaar lezen laat zien hoe het woord gebruikt wordt.",
+  "helpEty": "Herkomst en gebruik: de stam waaruit dit woord komt, andere woorden van dezelfde stam en hoe vertalingen het weergeven.",
+  "helpXref": "Kruisverwijzingen: andere verzen over hetzelfde onderwerp als dit vers. Tik erop om het te lezen.",
+  "helpSpeak": "De luidsprekerknop spreekt het woord hardop uit.",
+  "helpComm": "Commentaar: aantekeningen bij dit gedeelte van de commentator die in het menu gekozen is. ✕ verbergt dit paneel; het vakje Commentaar bovenaan haalt het terug."
  },
  "books": {
   "Gen": "Genesis",

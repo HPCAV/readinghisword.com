@@ -416,6 +416,9 @@
   },
   "rashi": {
    "caption": "El comienzo del comentario de Rashi sobre la Torá tal como se imprimió en Reggio di Calabria en 1475, el primer libro hebreo impreso con fecha."
+  },
+  "rieger": {
+   "caption": "Portada de las <cite>Kurze Betrachtungen über die Psalmen</cite> de Rieger (Stuttgart, 1835), publicadas después de su muerte; ejemplar de la Biblioteca Estatal de Baviera. No se ha encontrado ningún retrato de Rieger."
   }
  },
  "portraits": {
@@ -475,6 +478,11 @@
   ],
   "kant": [
    {
+    "alt": "Retrato grabado de Johannes Bogerman",
+    "caption": "Johannes Bogerman (1576–1637), presidente del Sínodo de Dort y jefe de los traductores del Antiguo Testamento de la Statenvertaling; grabado, 1619 (Rijksmuseum).",
+    "label": "Imagen en Wikimedia Commons"
+   },
+   {
     "alt": "Portada de la Statenvertaling, 1637",
     "caption": "Portada de la primera edición de la Statenvertaling (Leiden, 1637), impresa por Paulus Aertsz. van Ravesteyn por orden de los Estados Generales.",
     "label": "Imagen en Wikimedia Commons"
@@ -498,6 +506,13 @@
    {
     "alt": "Pintura de Tomás de Aquino",
     "caption": "Santo Tomás de Aquino, tabla de Carlo Crivelli del retablo Demidoff (1476; National Gallery, Londres).",
+    "label": "Imagen en Wikimedia Commons"
+   }
+  ],
+  "scofield": [
+   {
+    "alt": "Fotografía de C. I. Scofield",
+    "caption": "C. I. Scofield, fotografía, hacia 1920.",
     "label": "Imagen en Wikimedia Commons"
    }
   ]

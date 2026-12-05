@@ -53,7 +53,14 @@
   "enOnly": "I commentari sono in inglese.",
   "brand": "Leggere la Sua Parola",
   "badge": "Studio",
-  "plainNote": "Solo testo: questo capitolo non è salvato su questo dispositivo, quindi è mostrato dalle versioni della Bibbia che hai scaricato. Salva il libro nella pagina Offline per avere l’interlineare e i commentari."
+  "plainNote": "Solo testo: questo capitolo non è salvato su questo dispositivo, quindi è mostrato dalle versioni della Bibbia che hai scaricato. Salva il libro nella pagina Offline per avere l’interlineare e i commentari.",
+  "helpBtn": "Che cos’è?",
+  "helpLex": "Lessico: che cosa significa questa parola. Sono elencati vari dizionari; tocca un nome per aprire o chiudere la voce. Il primo è aperto.",
+  "helpConc": "Concordanza: tutti i punti della Bibbia in cui compare questa parola, con ogni versetto. Leggerli insieme mostra come la parola è usata.",
+  "helpEty": "Etimologia e uso: la radice da cui deriva questa parola, altre parole formate dalla stessa radice e come le traduzioni la rendono.",
+  "helpXref": "Riferimenti incrociati: altri versetti sullo stesso argomento di questo. Toccane uno per leggerlo.",
+  "helpSpeak": "Il pulsante dell’altoparlante pronuncia la parola ad alta voce.",
+  "helpComm": "Commentario: note su questo passo del commentatore scelto nel menu. ✕ nasconde questo riquadro; la casella Commentario in alto lo fa ricomparire."
  },
  "books": {
   "Gen": "Genesi",

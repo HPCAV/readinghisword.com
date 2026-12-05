@@ -416,6 +416,9 @@
   },
   "rashi": {
    "caption": "Le début du commentaire de Rachi sur la Torah tel qu’imprimé à Reggio de Calabre en 1475, le premier livre hébreu imprimé daté."
+  },
+  "rieger": {
+   "caption": "Page de titre des <cite>Kurze Betrachtungen über die Psalmen</cite> de Rieger (Stuttgart, 1835), publiées après sa mort ; exemplaire de la Bibliothèque d’État de Bavière. Aucun portrait de Rieger n’a été trouvé."
   }
  },
  "portraits": {
@@ -475,6 +478,11 @@
   ],
   "kant": [
    {
+    "alt": "Portrait gravé de Johannes Bogerman",
+    "caption": "Johannes Bogerman (1576–1637), président du synode de Dordrecht et chef des traducteurs de l’Ancien Testament de la Statenvertaling ; gravure, 1619 (Rijksmuseum).",
+    "label": "Image sur Wikimedia Commons"
+   },
+   {
     "alt": "Page de titre de la Statenvertaling, 1637",
     "caption": "Page de titre de la première édition de la Statenvertaling (Leyde, 1637), imprimée par Paulus Aertsz. van Ravesteyn sur ordre des États généraux.",
     "label": "Image sur Wikimedia Commons"
@@ -498,6 +506,13 @@
    {
     "alt": "Peinture de Thomas d’Aquin",
     "caption": "Saint Thomas d’Aquin, panneau de Carlo Crivelli du retable Demidoff (1476 ; National Gallery, Londres).",
+    "label": "Image sur Wikimedia Commons"
+   }
+  ],
+  "scofield": [
+   {
+    "alt": "Photographie de C. I. Scofield",
+    "caption": "C. I. Scofield, photographie, vers 1920.",
     "label": "Image sur Wikimedia Commons"
    }
   ]

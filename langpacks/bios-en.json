@@ -414,6 +414,9 @@
   "barnes": {
    "caption": "Title page of Albert Barnes’s <cite>Notes, Explanatory and Practical, on the Acts of the Apostles</cite>, 10th edition (New York, 1849)."
   },
+  "rieger": {
+   "caption": "Title page of Rieger’s <cite>Kurze Betrachtungen über die Psalmen</cite> (Stuttgart, 1835), published after his death; Bavarian State Library copy. No portrait of Rieger has been found."
+  },
   "rashi": {
    "caption": "The opening of Rashi’s commentary on the Torah as printed at Reggio di Calabria in 1475, the first dated printed Hebrew book."
   }
@@ -475,8 +478,20 @@
   ],
   "kant": [
    {
+    "alt": "Engraved portrait of Johannes Bogerman",
+    "caption": "Johannes Bogerman (1576–1637), president of the Synod of Dort and leader of the Old Testament translators of the Statenvertaling; engraving, 1619 (Rijksmuseum).",
+    "label": "Image at Wikimedia Commons"
+   },
+   {
     "alt": "Title page of the Statenvertaling, 1637",
     "caption": "Title page of the first edition of the Statenvertaling (Leiden, 1637), printed by Paulus Aertsz. van Ravesteyn by order of the States-General.",
+    "label": "Image at Wikimedia Commons"
+   }
+  ],
+  "scofield": [
+   {
+    "alt": "Photograph of C. I. Scofield",
+    "caption": "C. I. Scofield, photograph, about 1920.",
     "label": "Image at Wikimedia Commons"
    }
   ],

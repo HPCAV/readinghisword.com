@@ -416,6 +416,9 @@
   },
   "rashi": {
    "caption": "Der Anfang von Raschis Tora-Kommentar im Druck von Reggio di Calabria aus dem Jahr 1475, dem ersten datierten gedruckten hebräischen Buch."
+  },
+  "rieger": {
+   "caption": "Titelblatt von Riegers <cite>Kurze Betrachtungen über die Psalmen</cite> (Stuttgart 1835), nach seinem Tod herausgegeben; Exemplar der Bayerischen Staatsbibliothek. Ein Bildnis Riegers wurde nicht gefunden."
   }
  },
  "portraits": {
@@ -475,6 +478,11 @@
   ],
   "kant": [
    {
+    "alt": "Gestochenes Bildnis von Johannes Bogerman",
+    "caption": "Johannes Bogerman (1576–1637), Präses der Synode von Dordrecht und Leiter der alttestamentlichen Übersetzer der Statenvertaling; Kupferstich, 1619 (Rijksmuseum).",
+    "label": "Bild bei Wikimedia Commons"
+   },
+   {
     "alt": "Titelblatt der Statenvertaling, 1637",
     "caption": "Titelblatt der Erstausgabe der Statenvertaling (Leiden, 1637), gedruckt von Paulus Aertsz. van Ravesteyn im Auftrag der Generalstaaten.",
     "label": "Bild bei Wikimedia Commons"
@@ -498,6 +506,13 @@
    {
     "alt": "Gemälde des Thomas von Aquin",
     "caption": "Der heilige Thomas von Aquin, Tafel von Carlo Crivelli aus dem Demidoff-Altar (1476; National Gallery, London).",
+    "label": "Bild bei Wikimedia Commons"
+   }
+  ],
+  "scofield": [
+   {
+    "alt": "Fotografie von C. I. Scofield",
+    "caption": "C. I. Scofield, Fotografie, um 1920.",
     "label": "Bild bei Wikimedia Commons"
    }
   ]
