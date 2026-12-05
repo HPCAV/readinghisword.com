@@ -7,7 +7,9 @@
  *   rhw-data-v1          Bible chapter, word-study and index JSON from /study/data/ (opened or saved)
  *   rhw-lessons-v1       lesson, series and resource pages, search.json, series.json
  *   rhw-pages-v1         other pages (about, commentators, verse.php answers, figures)
- *   rhw-fonts-v1         Google Fonts
+ *   rhw-fonts-v1         the site's fonts (self-hosted at /study/fonts/ since Dec 5, 2026; Google Fonts before)
+ *   (rhw-data-v1 also holds the public-domain Bibles kept as /study/<dir>/<Book>.json and, when saved, the
+ *    pronunciation recordings /study/audio/*.mp3, so the app works fully offline, e.g. for readers in China)
  *
  * NEVER CACHED: api.php (licensed translations: NIV, ESV, NASB, NLT) and the publishers' own servers. Their
  * terms forbid storing the text, so those requests are not even routed through this worker.
@@ -28,7 +30,7 @@ const KEEP = [SHELL, DATA, LESSONS, PAGES, FONTS];
 const OUTLINE_SHELL = __OUTLINE_SHELL__;
 // Study Tools (deployed separately to /study/): precached when present; a missing file doesn't stop the install
 const STUDY_SHELL = ['/study/', '/study/app.js', '/study/ref.js', '/study/i18n.js', '/study/pwa.js', '/study/style.css', '/study/pwa.css',
-  '/study/commentary.html', '/study/commentary.js', '/study/icons/favicon.svg', '/study/icons/apple-touch-icon.png'];
+  '/study/commentary.html', '/study/commentary.js', '/study/icons/favicon.svg', '/study/icons/apple-touch-icon.png', '/study/fonts/fonts.css'];
 const STUDY_DATA = ['/study/data/meta.json', '/study/data/dick-index.json', '/study/data/dick-figures.json', '/study/data/sizes.json'];
 const LESSON_INDEX = ['/search.json', '/series.json'];
 
@@ -74,6 +76,9 @@ self.addEventListener('fetch', (event) => {
     const p = url.pathname;
     if (p === '/sw.js') return;
     if (p.startsWith('/study/data/')) { event.respondWith(staleWhileRevalidate(req, DATA, true)); return; }
+    if (/^\/study\/[a-z0-9]+\/[1-3]?[A-Z][a-z]{1,2}\.json$/.test(p)) { event.respondWith(staleWhileRevalidate(req, DATA, true)); return; }
+    if (p.startsWith('/study/fonts/')) { event.respondWith(cacheFirst(req, FONTS)); return; }
+    if (p.startsWith('/study/audio/')) { event.respondWith(audio(req)); return; }
     if (/^\/(lessons|series|resources|l)\//.test(p) || p === '/search.json' || p === '/series.json') {
       event.respondWith(networkFirst(req, LESSONS, 5000)); return;
     }
@@ -96,6 +101,28 @@ function storable(res) {
 function shellKey(req) {   // the Study Tools page and scripts are saved under their plain path (no ?v=)
   const u = new URL(req.url);
   return u.pathname === '/study/index.html' ? '/study/' : u.pathname;
+}
+
+// Pronunciations: from the saved copy when there is one (answering a media player's Range request with the part it
+// asked for), otherwise from the network, keeping a copy.
+async function audio(req) {
+  const cache = await caches.open(DATA);
+  const range = req.headers.get('range');
+  const part = async (res) => {
+    if (!range) return res;
+    const buf = await res.arrayBuffer();
+    const m = /bytes=(\d*)-(\d*)/.exec(range) || [];
+    const start = m[1] ? +m[1] : 0, end = m[2] ? Math.min(+m[2], buf.byteLength - 1) : buf.byteLength - 1;
+    return new Response(buf.slice(start, end + 1), { status: 206, headers: { 'Content-Type': 'audio/mpeg',
+      'Content-Range': `bytes ${start}-${end}/${buf.byteLength}`, 'Content-Length': String(end - start + 1), 'Accept-Ranges': 'bytes' } });
+  };
+  const hit = await cache.match(req.url, { ignoreSearch: true });
+  if (hit) return part(hit);
+  try {
+    const res = await fetch(req.url);
+    if (storable(res)) cache.put(req.url, res.clone()).catch(() => {});
+    return res.ok ? part(res) : res;
+  } catch (e) { return new Response('', { status: 504 }); }
 }
 
 async function cacheFirst(req, name) {
