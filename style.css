@@ -112,6 +112,15 @@ main.wrap { min-height: 60vh; padding-top: 36px; padding-bottom: 56px; }
 .outline em { color: #3e362d; }
 .outline table { border-collapse: collapse; margin: 12px 0; }
 .outline td { border: 1px solid var(--line); padding: 6px 10px; vertical-align: top; }
+/* Maps, charts, pictures and lexicon notes placed in the outlines (from study/data/dick-figures.json) */
+.outline figure { margin: 12px 0 16px; }
+.outline figure img, .outline figure svg { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+.outline figcaption { font: 13px/1.4 var(--sans, Inter, system-ui, sans-serif); color: var(--muted); margin-top: 5px; }
+.outline li > figure { margin-left: 0; }
+.outline .lex { font-size: 16px; background: var(--gold-soft); border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; margin: 8px 0 12px; }
+.outline .lex p { margin: 0 0 6px; }
+.outline [lang="he"] { font-family: 'SBL Hebrew', 'Ezra SIL', 'Noto Serif Hebrew', 'Times New Roman', serif; font-size: 1.1em; }
+@media print { .outline figure, .outline .lex { break-inside: avoid; } }
 
 .side { position: sticky; top: 20px; display: grid; gap: 14px; }
 .side .card { padding: 18px; }

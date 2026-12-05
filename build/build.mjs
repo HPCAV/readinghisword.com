@@ -107,6 +107,44 @@ async function loadOutlines(API, lessons) {
 }
 
 /* ------------------------------------------------------------------ */
+/* Figures: maps, charts, pictures and lexicon notes made for the      */
+/* outlines (study/data/dick-figures.json, built with the Study Tools). */
+/* Each is placed after the outline item whose text contains "near",   */
+/* the same rule the Study Tools use for Dick's commentary.            */
+/* ------------------------------------------------------------------ */
+let FIGURES = {};
+async function loadFigures() {
+  try { FIGURES = await getJson(SITE + '/study/data/dick-figures.json', 2); }
+  catch (e) { FIGURES = {}; console.log('Figures: not loaded (' + e.message + '); lessons are built without them'); return; }
+  console.log(`Figures: ${Object.values(FIGURES).reduce((n, v) => n + v.length, 0)} for ${Object.keys(FIGURES).length} lessons`);
+}
+const decodeText = (h) => h.replace(/<[^>]+>/g, '').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(+n))
+  .replace(/&#x([0-9a-f]+);/gi, (m, n) => String.fromCodePoint(parseInt(n, 16))).replace(/\s+/g, ' ');
+function withFigures(html, url) {
+  const figs = FIGURES[url];
+  if (!figs || !figs.length) return html;
+  for (const f of figs) {
+    const near = f.near.replace(/\s+/g, ' ').trim();
+    const fig = f.html.replace(/src="figures\//g, 'src="/study/figures/');
+    const re = /<(li|p)\b[^>]*>/gi;
+    let m, done = false;
+    while (!done && (m = re.exec(html))) {
+      const start = m.index + m[0].length;
+      // the item's own text: up to its nested list or its end tag
+      const stop = m[1].toLowerCase() === 'li' ? /<(?:ol|ul)\b|<\/li>/i : /<\/p>/i;
+      const rest = html.slice(start), k = rest.search(stop);
+      if (k < 0 || decodeText(rest.slice(0, k)).indexOf(near) < 0) continue;
+      let at = start + k;
+      if (m[1].toLowerCase() === 'p') at += 4;   // after </p>
+      html = html.slice(0, at) + fig + html.slice(at);
+      done = true;
+    }
+  }
+  return html;
+}
+
+/* ------------------------------------------------------------------ */
 /* Page shell                                                          */
 /* ------------------------------------------------------------------ */
 
@@ -390,7 +428,7 @@ function lessonPage(l, prev, next) {
   const ref = l.passage.split(/\s*[,&;]\s*/)[0];
   const body = `<div class="page-head"><div class="crumbs"><a href="/lessons/">Lessons</a> › <a href="/series/${esc(l.seriesSlug)}/">${esc(l.series)}</a></div>` +
     `<h1>${esc(l.passage)}</h1><p><time datetime="${esc(l.date)}">${esc(prettyDate(l.date))}</time></p></div>` +
-    `<div class="reader"><article class="card outline" id="outline">${l.html}</article>` +
+    `<div class="reader"><article class="card outline" id="outline">${withFigures(l.html, l.url)}</article>` +
     '<aside class="side">' +
     (pn ? `<div class="card pn"><h4>In this series</h4>${pn}</div>` : '') +
     resourceLinks(l.seriesSlug, 'Study resource') +
@@ -495,6 +533,7 @@ async function main() {
   const lib = await loadLibrary(API);
   const all = lib.series.flatMap((s) => s.lessons);
   await loadOutlines(API, all);
+  await loadFigures();
 
   const missing = all.filter((l) => !l.html);
   if (missing.length) throw new Error(`${missing.length} outlines came back empty; refusing to build.`);
