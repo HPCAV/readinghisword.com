@@ -569,3 +569,5 @@ a.dict:hover, a.dict:focus { color: #1f3a5f; text-decoration-style: solid; }
 @media print { .cur-images { display: none; } }
 
 .comm-names { font-size: .9rem; line-height: 1.6; }
+/* Five-item menu on narrow phones (Dec 6) */
+@media (max-width: 430px) { .masthead .sitenav { gap: 2px 12px; } .masthead .sitenav a { font-size: .8rem; } }
