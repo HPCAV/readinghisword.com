@@ -209,6 +209,7 @@ def page(title, body, desc):
       <a href="/">Home</a>
       <a href="/study/" class="active" aria-current="page">Study Tools</a>
       <a href="/lessons/">Lessons</a>
+      <a href="/sermons/">Sermons</a>
       <a href="/about/">About</a>
     </nav>
   </div>
@@ -277,6 +278,7 @@ PORTRAITS = {
 # langpacks/bios/<code>.json (translations, same structure). Chrome (brand, menu, Psalm, CC0 line) from i18n.js.
 LP = '/home/claude/langpacks'
 UI = json.load(open(f'{LP}/ui-all.json'))
+SERMONS_LABEL = {'en': 'Sermons', 'es': 'Sermones', 'fr': 'Sermons', 'de': 'Predigten', 'zh': '讲道', 'pt': 'Sermões', 'pt-PT': 'Sermões', 'it': 'Sermoni', 'nl': 'Preken', 'pl': 'Kazania', 'uk': 'Проповіді', 'vi': 'Bài giảng', 'sw': 'Mahubiri', 'ht': 'Prèch', 'hi': 'उपदेश', 'ar': 'عظات'}
 NAMES_EN = {b['id']: b['name'] for b in BOOKS}
 
 def export_en():
@@ -328,7 +330,7 @@ def page_in(lang, title, body, desc, path, alts):
 <link rel="apple-touch-icon" href="/study/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/study/fonts/fonts.css">
-<link rel="stylesheet" href="/study/style.css?v=20261205n1">
+<link rel="stylesheet" href="/study/style.css?v=20261206q1">
 </head>
 <body>
 <header class="masthead">
@@ -343,6 +345,7 @@ def page_in(lang, title, body, desc, path, alts):
       <a href="{pre}/">{html.escape(st["home"])}</a>
       <a href="/study/" class="active" aria-current="page">{html.escape(st["studyTools"])}</a>
       <a href="{pre}/lessons/">{html.escape(st["lessons"])}</a>
+      <a href="{pre}/sermons/">{html.escape(SERMONS_LABEL.get(lang, "Sermons"))}</a>
       <a href="{pre}/about/">{html.escape(st["about"])}</a>
     </nav>
   </div>
