@@ -469,8 +469,9 @@ def page(title, desc, canonical, main):
     </a>
     <nav class="sitenav" aria-label="Reading His Word">
       <a href="/">Home</a>
-      <a href="/study/" class="active" aria-current="page">Study Tools</a>
+      <a href="/study/">Study Tools</a>
       <a href="/lessons/">Lessons</a>
+      <a href="/sermons/" class="active" aria-current="page">Sermons</a>
       <a href="/about/">About</a>
     </nav>
   </div>
