@@ -433,7 +433,11 @@
   "broughtOver1": "{0} élément transféré depuis study.readinghisword.com.",
   "broughtOverN": "{0} éléments transférés depuis study.readinghisword.com.",
   "nowOffline": "Vous êtes hors ligne. Les livres et leçons enregistrés fonctionnent toujours.",
-  "backOnline": "De nouveau en ligne."
+  "backOnline": "De nouveau en ligne.",
+  "synHead": "Synonymes",
+  "synNote": "Études classiques qui comparent ce mot à d’autres de sens voisin (en anglais).",
+  "synApprox": "lien approximatif",
+  "searchAll": "Rechercher partout : Bibles, commentaires, dictionnaires, thèmes, sermons et leçons →"
  },
  "books": {
   "Gen": "Genèse",

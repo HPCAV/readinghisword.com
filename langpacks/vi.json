@@ -433,7 +433,11 @@
   "broughtOver1": "Đã chuyển {0} mục từ study.readinghisword.com.",
   "broughtOverN": "Đã chuyển {0} mục từ study.readinghisword.com.",
   "nowOffline": "Bạn đang ngoại tuyến. Sách và bài học đã lưu vẫn dùng được.",
-  "backOnline": "Đã có kết nối trở lại."
+  "backOnline": "Đã có kết nối trở lại.",
+  "synHead": "Từ đồng nghĩa",
+  "synNote": "Các nghiên cứu cổ điển so sánh từ này với những từ gần nghĩa (bằng tiếng Anh).",
+  "synApprox": "liên kết gần đúng",
+  "searchAll": "Tìm trong mọi nơi: Kinh Thánh, chú giải, từ điển, chủ đề, bài giảng và bài học →"
  },
  "books": {
   "Gen": "Sáng-thế Ký",
