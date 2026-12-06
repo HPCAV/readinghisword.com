@@ -27,6 +27,12 @@ VOLS = {
  10: dict(base='selectlibraryofn10auguuoft', other='aselectlibrary10unknuoft', ccel='npnf110', year='1888',
           imprint='New York: The Christian Literature Company, 1888', copy='University of Toronto (Robarts Library) copy',
           other_desc='Charles Scribner’s Sons reissue of 1908'),
+ 6: dict(base='aselectlibrary06unknuoft', other='sermononmounthar0000augu', ccel='npnf106', year='1888',
+          imprint='New York: The Christian Literature Company, 1888', copy='Trinity College, University of Toronto copy',
+          other_desc='Internet Archive’s scan of the School of Theology at Claremont copy'),
+ 11: dict(base='selectlibraryofn11auguuoft', other='nicenepostnicene0011unse_g8q1', ccel='npnf111', year='1889',
+          imprint='New York: The Christian Literature Company, 1889', copy='University of Toronto (Robarts Library) copy',
+          other_desc='Internet Archive’s own scan of another copy of the 1889 printing'),
  14: dict(base='aselectlibrary14unknuoft', other='selectlibraryofn14auguuoft', ccel='npnf114', year='1890',
           imprint='New York: The Christian Literature Company, 1890; copyright 1889', copy='Trinity College, University of Toronto copy',
           other_desc='later Charles Scribner’s Sons reissue'),
@@ -38,13 +44,25 @@ WORKS = [
  dict(key='john', vol=14, bk='Jhn', n=88, num0=1000, part=0, on='St. John', abbr=r'J[o0]hn',
       title='Homilies on the Gospel of St. John', vtitle='Homilies on St. John',
       tr='in the Oxford translation (edited by Charles Marriott), edited with additional notes by Philip Schaff'),
+ dict(key='acts', vol=11, seg='ccel', bk='Act', n=55, num0=3000, part=0, on='the Acts', abbr=r'Acts',
+      title='Homilies on the Acts of the Apostles', vtitle='Homilies on the Acts',
+      tr='translated by J. Walker, J. Sheppard and H. Browne, revised with notes by George B. Stevens'),
+ dict(key='rom', vol=11, seg='ccel', bk='Rom', n=32, num0=4000, part=1, on='Romans', abbr=r'R[o0]m',
+      title='Homilies on the Epistle to the Romans', vtitle='Homilies on Romans',
+      tr='translated by J. B. Morris and W. H. Simcox, revised with notes by George B. Stevens'),
  dict(key='heb', vol=14, bk='Heb', n=34, num0=2000, part=1, on='Hebrews', abbr=r'H[ce]b',
       title='Homilies on the Epistle to the Hebrews', vtitle='Homilies on Hebrews',
       tr='in the Oxford translation (edited by John Barrow), revised with notes by Frederic Gardiner'),
 ]
+WORKS.append(dict(key='aug', vol=6, author='augustine', kind='sermon', word='Sermon', bk=None, n=97, num0=0, part=0, on='', abbr=r'(?:Matt|Mark|Luke|John)',
+                  title='Sermons on Selected Lessons of the New Testament', vtitle='Sermons on Selected Lessons of the New Testament',
+                  tr='translated by R. G. MacMullen, edited by Philip Schaff'))
 BYK = {w['key']: w for w in WORKS}
 # Headings the printing itself gets wrong (checked against the quotation printed under them).
-REFFIX = {('matt', 8): (2, 11, 11)}     # printed "Matt. II. 2."; the text quoted is Matt. ii. 11
+REFFIX = {('matt', 8): (2, 11, 11),     # printed "Matt. II. 2."; the text quoted is Matt. ii. 11
+          ('acts', 54): (28, 2, 3),     # heading lost in the scan; contents "xxviii. 2, 3", which is the text quoted
+          ('acts', 55): (28, 17, 20),
+          ('rom', 18): (10, 14, 15)}    # heading lost in both scans and not in CCEL; the text quoted is x. 14, 15   # heading lost in the scan; the text quoted is xxviii. 17-20
 
 # ---------------------------------------------------------------- scans
 def load(name):
@@ -75,7 +93,7 @@ def norm_word(w):
 def pct(a, q):
     a = sorted(a); return a[min(len(a) - 1, max(0, int(q * len(a))))] if a else 0
 
-def page_lines(pi, page, full_quotes=True):
+def page_lines(pi, page, full_quotes=True, hb_global=None):
     """One scan page -> lines in reading order without running heads and footnotes.
     line: dict(pg, kind='full'|'col', x1, x2, y1, h, words, par)."""
     raw = []
@@ -164,11 +182,15 @@ def page_lines(pi, page, full_quotes=True):
     L = [l for l in L if not l.get('drop')] + extra
     colh = [l['h'] for l in L if l['kind'] == 'col'] or [l['h'] for l in L]
     hb = statistics.median(colh)
+    if hb_global and hb < 0.85 * hb_global: hb = hb_global       # a page set mostly in the small type of the notes
     for side in (0, 1):   # footnotes: the block of small type at the foot of each column
         cl = sorted([l for l in L if l['kind'] == 'col' and l['side'] == side], key=lambda l: l['y1'])
         sm = [l['h'] < 0.8 * hb or bool(re.search(r'\[R\.|R\.\]|[—-]\s?R\.\]?$', text_of(l))) for l in cl]
-        start = len(cl)
-        for i in range(len(cl)):
+        start = len(cl); lo = 0
+        for k_, l in enumerate(cl):       # a heading and its title in small type are not notes
+            if len(l['words']) <= 3 and (HEAD.match(text_of(l)) or SHEAD.match(text_of(l)) or re.search(r'\bBEN\.\s*\]', text_of(l))):
+                lo = next((j + 1 for j in range(k_ + 1, len(cl)) if SEC1B.match(text_of(cl[j]))), len(cl))
+        for i in range(lo, len(cl)):
             if not sm[i]: continue
             rest = sm[i:]
             if sum(rest) >= 0.5 * len(rest) and (statistics.median([l['h'] for l in cl[i:]]) < 0.84 * hb or sum(rest) >= 0.75 * len(rest)): start = i; break
@@ -201,6 +223,8 @@ def page_lines(pi, page, full_quotes=True):
 
 CLOSEQ = re.compile(r'["”\'’]\s*(?:etc\.|&c\.|and what follows\.)?[\W\d]{0,5}$')
 HEAD = re.compile(r'^\W{0,3}H\s*[O0Q]\s*[MN]\s*[I1l!T]\s*[LI1]\s*[Y¥VT]\W{0,2}\s*([IVXLCl1]{1,8})\W{0,3}$')
+SHEAD = re.compile(r'^\W{0,3}S\s*[EKF]\s*[RK]\s*[MN]\s*[O0Q]\s*N\W{0,2}\s*([IVXLCl1]{1,8})\W{0,3}$')
+SEC1B = re.compile(r'^\W{0,2}[1iIlj!]\s*\.\s+\S')
 ROMAN = {'i': 1, 'v': 5, 'x': 10, 'l': 50, 'c': 100}
 def rom(s):
     s = s.lower().replace('1', 'i'); n = 0
@@ -211,14 +235,14 @@ def rom(s):
 def text_of(l): return ' '.join(l['words'])
 
 # ---------------------------------------------------------------- CCEL witness
-def ccel_tokens(name):
+def ccel_tokens(name, word='Homily'):
     """CCEL plain text -> list of (part, tokens, heads); footnote blocks and footnote marks removed.
     part = 0, 1, ... each time the homily numbering restarts at I."""
     lines = open(f'{SRC}/ccel_{name}.txt', encoding='utf-8', errors='replace').read().split('\n')
     parts = []; on = False; para = True; refs = {}
     cur = None
     for ln in lines:
-        m = re.match(r'^\s*Homily ([IVXLC]+)\.?\s*(?:\[\d+\])?\s*$', ln)
+        m = re.match(r'^\s*' + word + r' ([IVXLC]+)\.?\s*(?:\[\d+\])?\s*$', ln)
         if m:
             n = rom(m.group(1))
             if n == 1: cur = dict(toks=[], heads={}); parts.append(cur)
@@ -229,7 +253,12 @@ def ccel_tokens(name):
         s = re.sub(r'\[\d+\]', '', ln).strip()
         if not s: para = True; continue
         h = cur['heads'][last]
-        if h['ref'] is None and len(cur['toks']) == h['at'] and re.match(r'^[A-Z][a-z]{1,5}\.?\s+[IVXLCivxlc]+\.', s):
+        if word == 'Sermon' and len(cur['toks']) == h['at'] and 'ben' not in h and re.match(r'^\[[LXVICDM]+\. Ben', s):
+            h['ben'] = s.strip('[]').split('.')[0]; continue
+        if word == 'Sermon' and not h.get('tdone'):
+            if re.match(r'^\d+\.\s', s): h['tdone'] = True; h['body_at'] = len(cur['toks'])
+            else: h['title'] = (h.get('title', '') + ' ' + s).strip()
+        if h['ref'] is None and word == 'Homily' and len(cur['toks']) == h['at'] and re.match(r'^[A-Z][a-z]{1,5}\.?\s+[IVXLCivxlc]+\.', s):
             h['ref'] = s; continue
         for w in s.split():
             cur['toks'].append(dict(t=norm_word(w).replace('--', '—'), par=para)); para = False
@@ -256,12 +285,15 @@ def parse_ref(s, W):
 def work_lines(name, W, info):
     P = load(name)
     lines = []
-    for pi, p in enumerate(P): lines.extend(page_lines(pi, p, W['vol'] != 14))
+    fq = W['vol'] not in (11, 14)
+    hbs = [x[0]['hb'] for x in (page_lines(pi, P[pi], fq) for pi in range(0, len(P), 5)) if x]
+    hg = statistics.median(hbs) if hbs else None
+    for pi, p in enumerate(P): lines.extend(page_lines(pi, p, fq, hg))
     # headings "HOMILY IV." (full-width, short)
     heads = []
     for i, l in enumerate(lines):
-        if l['kind'] != 'full' or len(l['words']) > 3: continue
-        m = HEAD.match(text_of(l))
+        if (l['kind'] != 'full' and W.get('kind') != 'sermon') or len(l['words']) > 3: continue
+        m = (SHEAD if W.get('kind') == 'sermon' else HEAD).match(text_of(l))
         if m:
             r = m.group(1).replace('l', 'I').replace('1', 'I')
             if len(r) > 1 and r.endswith('L') and S.roman(rom(r)).upper() != r: r = r[:-1] + 'I'      # 'XXXII.' read as 'XXXIL'
@@ -323,12 +355,24 @@ def tokens_for(lines, idxs, V):
 SEC1 = re.compile(r'^\W{0,2}\[\s*[1iIl!]\s*[.,]?\s*\]')
 def split_homily(lines, a, b, W):
     """Lines a..b (after the heading) -> (ref line idxs, quote line idxs, body line idxs)."""
+    if W.get('kind') == 'sermon':      # Augustine: '[LII. Ben.]', then the title in small capitals, then '1.'
+        skip, title = [], []
+        i = a
+        while i < b and len(skip) < 4 and (SHEAD.match(text_of(lines[i])) or (len(lines[i]['words']) <= 3 and re.search(r'RM[O0]N|SERM', text_of(lines[i]))) or re.search(r'\bBEN\b|^\W*\[?\s*[LXVIC]{1,8}\W*$', text_of(lines[i]), re.I) or len(re.sub(r'[^A-Za-z]', '', text_of(lines[i]))) <= 2):
+            skip.append(i); i += 1
+        def caps(t):
+            letters = [c for c in t if c.isalpha()]
+            return letters and sum(c.isupper() for c in letters) >= 0.7 * len(letters)
+        j = i                               # the title is set in small capitals
+        while j < min(b, i + 20) and caps(text_of(lines[j])) and not SEC1B.match(text_of(lines[j])): j += 1
+        title = list(range(i, j)); i = j
+        return skip, title, list(range(i, b))
     ref, quote = [], []
     i = a
     while i < b and len(ref) < 4:
         l = lines[i]; t = text_of(l)
         if len(re.sub(r'[^A-Za-z0-9]', '', t)) <= 2 and len(l['words']) <= 2: ref.append(i); i += 1; continue   # a speck
-        if len(l['words']) <= 5 and l['pg'] == lines[a - 1]['pg'] and not re.match(r'^\W*["“‘\']', t) and not SEC1.match(t) and \
+        if len(l['words']) <= 5 and l['pg'] == lines[a]['pg'] and not re.match(r'^\W*["“‘\']', t) and not SEC1.match(t) and \
                 (re.search(W['abbr'], t, re.I) or re.match(r'^\W*[A-Z][A-Za-z.]{2,9}\s+[ivxlcIVXLC1l]{1,6}\.', t) or re.fullmatch(r'[\W\dIVXLCivxlc.,;\s\-–—Iilg]+', t)):
             ref.append(i); i += 1; continue
         break
@@ -342,7 +386,7 @@ def split_homily(lines, a, b, W):
                 cand = list(range(i, j))
                 if cand and re.search(r'[a-z]', ' '.join(text_of(lines[x]) for x in cand)): quote = cand
                 i = j; break
-        if not quote and i < b and re.match(r'^\W{0,2}["“]', text_of(lines[i])):
+        if not quote and i < b and re.match(r'^\W{0,2}["“*]', text_of(lines[i])):
             for j in range(i, min(b, i + 20)):
                 if CLOSEQ.search(text_of(lines[j])): quote = list(range(i, j + 1)); i = j + 1; break
     if quote and not closed:      # the quotation's last, short line sits in the column below
@@ -405,6 +449,45 @@ def correct(A, Bt, Bidx, Ct, Cidx, V, log):
             if j is None or not r[0]: continue
             c = seg[j]['t']
             r[0] = strip_mark(r[0], c)
+        # words printed in small capitals (titles, the first words of a sermon): the transcription's capitalisation
+        for r in res:
+            j = mp[r[2]]
+            if j is None or not r[0]: continue
+            pre, core, suf = O.edges(r[0]); cp, cc, cs = O.edges(seg[j]['t'])
+            if (len(core) >= 2 or A[r[2]].get('q')) and core.isupper() and O.key(core) == O.key(cc) and not cc.isupper(): r[0] = pre + cc + suf
+        # the heading text (a title in small capitals): where the second scan reads a word as the transcription does, take it
+        if maps.get('B'):
+            bseg_, bmp_, _ = maps['B']
+            for r in res:
+                j = mp[r[2]]; jb = bmp_[r[2]]
+                if not r[0] or not A[r[2]].get('q') or j is None or jb is None: continue
+                kc = O.key(seg[j]['t']); kb = O.key(bseg_[jb]['t'])
+                if kb == kc and O.key(r[0]) != kc:
+                    pre, core, suf = O.edges(r[0]); _, cc, _ = O.edges(seg[j]['t']); r[0] = pre + cc + suf; log['title_fix'] += 1
+        # quotation marks: the transcription's, where the second scan reads them so too or the base has a jumble ('’”’See')
+        QQ = '’\'"”“‘*`'
+        bm = maps.get('B')
+        for r in res:
+            j = mp[r[2]]
+            if j is None or not r[0]: continue
+            c = seg[j]['t']; pre, core, suf = O.edges(r[0]); cp, cc, cs = O.edges(c)
+            if O.key(core) != O.key(cc): continue
+            bt_ = None
+            if bm and bm[1][r[2]] is not None: bt_ = bm[0][bm[1][r[2]]]['t']
+            bp, _, bs = O.edges(bt_) if bt_ else ('', '', '')
+            nq = lambda x: x.replace('“', '"').replace('”', '"').replace('‘', "'").replace('’', "'")
+            def fixq(a, b_, c_):
+                if a == c_ or not a or not all(ch in QQ for ch in a) or not c_ or not all(ch in QQ + '(' for ch in c_): return a
+                if (bt_ and nq(b_) == nq(c_)) or (len(a) >= 2 and len(set(nq(a))) > 1) or '*' in a or '`' in a or (nq(a) == "''" and nq(c_) == '"'):
+                    log['quotes'] += 1; return c_
+                return a
+            pre = fixq(pre, bp, cp)
+            if suf and cs:
+                m1 = re.match(r'^(.*?)([' + re.escape(QQ) + r']+)$', suf); m2 = re.match(r'^(.*?)([' + re.escape(QQ) + r']+)$', cs)
+                m3 = re.match(r'^(.*?)([' + re.escape(QQ) + r']+)$', bs) if bs else None
+                if m1 and m2 and m1.group(1).rstrip(QQ) == m2.group(1).rstrip(QQ):
+                    suf = m1.group(1) + fixq(m1.group(2), m3.group(2) if m3 else '', m2.group(2))
+            r[0] = pre + core + suf
         # stray marks with no counterpart, and Greek the scanner garbled (from notes set among the lines)
         for r in res:
             if not r[0] or mp[r[2]] is not None: continue
@@ -423,7 +506,7 @@ def correct(A, Bt, Bidx, Ct, Cidx, V, log):
                     log['brackets'] += e_ + 1 - k; k = e_ + 1; continue
             k += 1
         for k, r in enumerate(res):
-            if r[0] and mp[r[2]] is None and A[r[2]].get('small') and (
+            if r[0] and mp[r[2]] is None and A[r[2]].get('small') and not A[r[2]].get('q') and (
                     (k > 0 and mp[res[k - 1][2]] is None and A[res[k - 1][2]].get('small')) or
                     (k + 1 < len(res) and mp[res[k + 1][2]] is None and A[res[k + 1][2]].get('small'))):
                 r[0] = ''; log['small'] += 1
@@ -468,7 +551,7 @@ def correct(A, Bt, Bidx, Ct, Cidx, V, log):
                     w2, _ = O.vote(bt, [(seg[j1:j2], mp2, sp2)], V)
                     w2 = [strip_mark(w, seg[j1 + mp2[k]]['t'] if mp2[k] is not None else None) for k, w in enumerate(w2)]
                     par0 = A[i1]['par'] if i1 < len(A) else False
-                    q0 = A[min(i1, len(A) - 1)].get('q', False) if i1 < i2 else (A[i1 - 1].get('q', False) and i1 < len(A) and A[i1].get('q', False))
+                    q0 = all(A[k].get('q', False) for k in range(i1, i2)) if i1 < i2 else (A[i1 - 1].get('q', False) and i1 < len(A) and A[i1].get('q', False))
                     subs.append((i1, i2, [[w, (par0 if k == 0 else bool(bt[k].get('par'))), -1, q0] for k, w in enumerate(w2) if w]))
                     log['from_second_scan'] += len(bt); done = True
             if not done and op in ('delete', 'replace') and (i2 - i1) - (j2 - j1) >= 3:
@@ -568,6 +651,7 @@ def spell(words, V, log):
         out[i] = pre + new + suf; log['spell'] += 1
     return out
 
+GREEK_DROPPED = [0]
 def rejoin(res, V):
     """A word broken at a line end whose second half came after a dropped note ('unencum-' ... 'bered')."""
     out = []
@@ -584,13 +668,40 @@ def rejoin(res, V):
         w = re.sub(r'^[*•■^]+[’\'](?=[A-Za-z])', '"', w)
         return w
     out = [(fx(w), p, q) for w, p, q in out]
-    return out
+    # Greek words in brackets that the scanner read as Latin letters ('(xpocracia)'): left out
+    def greekish(w):
+        k = O.key(w); return bool(k) and k not in V and not k.isdigit() and not re.fullmatch(r'[ivxlc]+', k)
+    k = 0; res = []
+    while k < len(out):
+        w = out[k][0]
+        if w.startswith('('):
+            e_ = next((x for x in range(k, min(len(out), k + 4)) if ')' in out[x][0]), None)
+            if e_ is not None and all(greekish(out[x][0].strip('(),;:.')) for x in range(k, e_ + 1)):
+                tail = re.sub(r'^.*\)', '', out[e_][0])
+                if tail and res: res[-1] = (res[-1][0] + tail, res[-1][1], res[-1][2])
+                GREEK_DROPPED[0] += 1; k = e_ + 1; continue
+        res.append(out[k]); k += 1
+    ws = O.repair([w for w, p, q in res], V)
+    out2 = []
+    for w in ws:      # words the scanner ran together, with or without quotation marks between ('them.’”And', 'Forsince')
+        w = re.sub(r'([.,;:?!][’”\'"]+)(?=[A-Z][a-z])', r'\1 ', w)
+        w = re.sub(r'\bC(?:z|e|ze|ce|œ)s(ar)', r'Cæs\1', w)
+        pre, core, suf = O.edges(w)
+        if ' ' not in w and core.isalpha() and len(core) >= 5 and O.key(core) not in V:
+            k_ = core.lower()
+            opts = [j for j in range(2, len(k_) - 1) if k_[:j] in V and k_[j:] in V and (k_[:j] in O.COMMON or k_[j:] in O.COMMON)]
+            if len(opts) == 1: j = opts[0]; w = pre + core[:j] + ' ' + core[j:] + suf
+        out2.append(w)
+    ws = out2
+    res = [(re.sub(r'\((v|ver|ch)\.(?=\d)', r'(\1. ', w), p, q) for w, (_, p, q) in zip(ws, res)]
+    return res
 
 # ---------------------------------------------------------------- text tidying
 def tidy(s):
     s = re.sub(r'\s+([.,;:?!])(?=[\s"\']|$)', r'\1', s)
     s = re.sub(r'(?<=\w)\s*--\s*(?=\w)', '—', s)
     s = C.smart(s)
+    s = re.sub(r'”{2,}', '”', s); s = re.sub(r'“{2,}', '“', s); s = re.sub(r'’’', '”', s)
     s = re.sub(r'\s+', ' ', s).strip()
     return s
 
@@ -618,15 +729,86 @@ def smallcaps_start(s):
         else: break
     return ' '.join(ws)
 
+def pick_title(a, b, c, V):
+    """A sermon's title, set in small capitals, as read in two scans: the reading closer to the transcription is the base;
+    a base word is replaced by the transcription's only where the other scan agrees with it, or the base word is not a word."""
+    c = re.sub(r'([,;:.])(["“])', r'\1 \2', c)
+    A, B, Cw = a.split(), b.split(), c.split()
+    ka, kb, kc = ([O.key(x) for x in L] for L in (A, B, Cw))
+    ra = difflib.SequenceMatcher(None, ka, kc, autojunk=False).ratio(); rb = difflib.SequenceMatcher(None, kb, kc, autojunk=False).ratio()
+    base, kbase, oth, koth = (A, ka, B, kb) if ra >= rb else (B, kb, A, ka)
+    so = set(k for k in koth if k)
+    out = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, kbase, kc, autojunk=False).get_opcodes():
+        if op == 'equal':
+            for k in range(i2 - i1):
+                pre, core, suf = O.edges(base[i1 + k]); _, cc, _ = O.edges(Cw[j1 + k])
+                out.append(pre + (cc if core.isupper() or core.lower() == cc.lower() else core) + suf)
+        elif op == 'replace' and (''.join(kbase[i1:i2]) == ''.join(kc[j1:j2]) or
+                                  all((x not in V) or (x not in so) for x in kbase[i1:i2] if x) and all(y in so for y in kc[j1:j2] if y)):
+            out.extend(Cw[j1:j2])
+        elif op == 'replace' and i2 - i1 == j2 - j1:
+            for k in range(i2 - i1):
+                x, y = kbase[i1 + k], kc[j1 + k]
+                out.append(Cw[j1 + k] if (y in so or x not in V or not x) else base[i1 + k])
+        elif op == 'delete':
+            out.extend(w for w, x in zip(base[i1:i2], kbase[i1:i2]) if x and x in V and x in so)
+        elif op == 'insert':                # words the base lost: only where the other scan has (nearly) all of them
+            if sum(1 for j in range(j1, j2) if kc[j] in so) >= 0.8 * (j2 - j1): out.extend(Cw[j1:j2])
+        else:
+            out.extend(base[i1:i2])
+    return ' '.join(out)
+
+def ccel_heads(lines, CP, V):
+    """Where the scan's OCR lost the large 'HOMILY II.' headings (vol. XI): find each homily's opening words, as the
+    transcription gives them, in the scan's text; the short lines just above (the reference) begin the homily.
+    Returns n -> index of the line before the homily's first line."""
+    toks = tokens_for(lines, list(range(len(lines))), V)
+    keys = [O.key(t['t']) for t in toks]; idx = O.ngram_index(keys)
+    ck = [O.key(t['t']) for t in CP['toks']]
+    got = {}; last = -1
+    for n in sorted(CP['heads']):
+        sermon = 'body_at' in CP['heads'][n]
+        at = CP['heads'][n].get('body_at', CP['heads'][n]['at']); offs = []
+        for r in range(0, 60):
+            g = tuple(ck[at + r:at + r + 4])
+            if len(g) == 4 and all(g) and len(idx.get(g, ())) == 1: offs.append(idx[g][0] - r)
+        if len(offs) < 2: continue
+        best = max(offs, key=lambda o: sum(1 for x in offs if abs(x - o) <= 3))
+        st = max(0, min(len(toks) - 1, best))
+        li = toks[st]['li']
+        if li <= last: continue
+        j = li - 1
+        if sermon:     # back over the title in small capitals, the Benedictine number and the heading
+            def caps(t):
+                L_ = [c for c in t if c.isalpha()]; return L_ and sum(c.isupper() for c in L_) >= 0.7 * len(L_)
+            while j > last and li - j <= 22 and (caps(text_of(lines[j])) or len(lines[j]['words']) <= 3) and \
+                    not re.search(r'\b(?:Amen|God)\.?$', text_of(lines[j])): j -= 1
+        else:
+            while j > last and li - j <= 4 and len(lines[j]['words']) <= 5 and lines[j]['pg'] == lines[li]['pg'] and \
+                    not re.search(r'\bAmen\.', text_of(lines[j])): j -= 1
+        got[n] = j; last = li
+    return got
+
 # ---------------------------------------------------------------- build
 def build_work(W, V, rep):
     vi = VOLS[W['vol']]
     P, lines, heads = work_lines(vi['base'], W, vi)
-    got = pick_heads(heads, W, lines)
     PB, linesB, headsB = work_lines(vi['other'], W, vi)
-    gotB = pick_heads(headsB, W, linesB)
-    parts = ccel_tokens(vi['ccel'])
+    parts = ccel_tokens(vi['ccel'], W.get('word', 'Homily'))
     CP = parts[W['part']]
+    if W.get('seg') == 'ccel':
+        got = ccel_heads(lines, CP, V); gotB = ccel_heads(linesB, CP, V)
+    else:
+        got = pick_heads(heads, W, lines); gotB = pick_heads(headsB, W, linesB)
+        for g_, L_ in ((got, lines), (gotB, linesB)):      # headings the scanner could not read: find the opening words instead
+            miss = [n for n in range(1, W['n'] + 1) if n not in g_]
+            if miss:
+                alt = ccel_heads(L_, CP, V)
+                for n in miss:
+                    if n in alt:
+                        prv = max([g_[x] for x in g_ if x < n], default=-1); nxt_ = min([g_[x] for x in g_ if x > n], default=10 ** 9)
+                        if prv < alt[n] + 1 < nxt_: g_[n] = alt[n] + 1
     Ct = CP['toks']; Cidx = O.ngram_index([O.key(t['t']) for t in Ct])
     # second scan as one stream (body lines of the work)
     b0 = min(gotB.values()) if gotB else 0
@@ -642,20 +824,27 @@ def build_work(W, V, rep):
     nxt = [i for i, n in heads if i > order[-1][1] and n == 1]
     if nxt: endline = nxt[0] - 1
     for k, (n, hi) in enumerate(order):
-        e = order[k + 1][1] if k + 1 < len(order) else endline
-        if k + 1 == len(order):   # the last homily: stop at its closing "Amen." (the indexes follow)
+        e = (order[k + 1][1] + (1 if W.get('seg') == 'ccel' else 0)) if k + 1 < len(order) else endline
+        if k + 1 == len(order):   # the last piece: stop at the transcription's last words, else at its closing "Amen." (the indexes follow)
+            endk = [x for x in (O.key(t['t']) for t in Ct[-12:]) if x][-4:]
+            kl = [(O.key(t['t']), t['li']) for t in tokens_for(lines, list(range(hi + 1, e)), V) if O.key(t['t'])]
+            ks_ = [x for x, _ in kl]
+            hit = next((m for m in range(len(ks_) - 3) if ks_[m:m + 4] == endk), None)
+            if hit is not None: e = kl[hit + 3][1] + 1
             want = len(Ct) - CP['heads'][n]['at'] if n in CP['heads'] else 3000
             cnt = 0
             for j in range(hi + 1, e):
                 cnt += len(lines[j]['words'])
                 if cnt > 0.6 * want and re.search(r'\bAmen\.', text_of(lines[j])): e = j + 1; break
+                if cnt > 1.15 * want + 200: e = j + 1; break
         ref_i, quote_i, body_i = split_homily(lines, hi + 1, e, W)
         log = collections.Counter(); log['extra'] = []
         A = tokens_for(lines, quote_i + body_i, V)
         qs = set(quote_i)
         for t in A: t['q'] = t['li'] in qs
         res = correct(A, Bt, Bidx, Ct, Cidx, V, log)
-        res = rejoin(res, V)
+        g0 = GREEK_DROPPED[0]; res = rejoin(res, V); greek = GREEK_DROPPED[0] > g0
+        if greek: log['greek_dropped'] += GREEK_DROPPED[0] - g0
         qt = [w for w, p, q in res if q]
         bt = [(w, p) for w, p, q in res if not q]
         # notes set after the closing doxology
@@ -664,6 +853,17 @@ def build_work(W, V, rep):
             if len(bt) - am[-1] - 1: log['extra'].append('TAIL ' + ' '.join(w for w, p in bt[am[-1] + 1:])[:150])
             bt = bt[:am[-1] + 1]
         quote = tidy(' '.join(qt)) if qt else ''
+        if W.get('kind') == 'sermon' and n in gotB and CP['heads'].get(n, {}).get('title'):
+            _, tB, _ = split_homily(linesB, gotB[n] + 1, min(len(linesB), gotB[n] + 25), W)
+            quote = tidy(pick_title(' '.join(qt), ' '.join(text_of(linesB[i]) for i in tB), CP['heads'][n]['title'], V))
+        if W.get('kind') == 'sermon':
+            quote = re.sub(r'(\b[ivxlc]+\.,?\s)I\b', r'\g<1>1', quote); quote = re.sub(r'\bChap\. in\.', 'Chap. iii.', quote)
+            quote = re.sub(r'^\[[^\]]*\]\s*', '', quote); quote = re.sub(r'^\[\S+\s+\S+\s+(?=O[nf]\b|Again|The\b)', '', quote)
+        if W.get('kind') == 'sermon':      # the sermon begins at its first numbered paragraph
+            k1 = next((k for k in range(min(len(bt), 60)) if re.fullmatch(r'[1ijl]\.', bt[k][0])), None)
+            if k1 is not None:
+                if k1: log['extra'].append('HEADLEFT ' + ' '.join(w for w, p in bt[:k1])[:150])
+                bt = [('1.', True)] + bt[k1 + 1:]
         body = body_paras(bt)
         if body: body[0] = smallcaps_start(body[0])
         printed = ' '.join(text_of(lines[i]) for i in ref_i)
@@ -674,7 +874,7 @@ def build_work(W, V, rep):
         wrep['homilies'].append(dict(n=n, line=hi, page=lines[hi]['pg'], printed=printed, ccel_ref=CP['heads'].get(n, {}).get('ref'),
                                      words=sum(len(p.split()) for p in body) + len(quote.split()), log={k: v for k, v in log.items() if k != 'extra'},
                                      extra=log['extra'][:6]))
-        yield dict(n=n, quote=quote, body=body, printed=printed, printedB=printedB, pg=lines[hi]['pg'], page=(lines[hi]['pg'] - off) if off is not None else None,
+        yield dict(n=n, quote=quote, body=body, printed=printed, printedB=printedB, greek=greek, pg=lines[hi]['pg'], page=(lines[hi]['pg'] - off) if off is not None else None,
                    ccel_ref=CP['heads'].get(n, {}).get('ref'), refB=None, log=log)
     rep[W['key']] = wrep
 
@@ -721,7 +921,7 @@ def contents_refs(lines, W):
     d = {}
     for l in lines:
         t = text_of(l)
-        m = re.match(r'^\W*H\s*[o0]\s*m\s*[i1l]\s*[l1I]\s*[yv]\W*\s*([IVXLCl1]{1,8})\W+\s*(.*)$', t, re.I)
+        m = re.match(r'^\W*[HI1f][o0f]\s*[mn][\w.]{1,4}\W*\s*([IVXLCl1]{1,8})\W+\s*(.*)$', t, re.I)
         if m and re.search(W['abbr'], m.group(2)[:12], re.I):
             n = rom(m.group(1))
             if n not in d: d[n] = m.group(2)[:40]
@@ -733,7 +933,7 @@ SRCLINE = ('Text: John Chrysostom (c. 347–407), Homily {rn} on {on_full}, {tr}
            '(<a href="https://archive.org/details/{base}">{base}</a>, {copy}); scanning errors were corrected by comparing a second scan of the same plates '
            '(the {other_desc}, <a href="https://archive.org/details/{other}">{other}</a>) and the transcription of the volume by the Christian Classics '
            'Ethereal Library, keeping the wording, spelling and punctuation of the {year} printing. The text was machine-read from the scan and may '
-           'contain small errors. The translators’ and editors’ footnotes are omitted.')
+           'contain small errors. The translators’ and editors’ footnotes are omitted{greek}.')
 
 def render(s, prev, nxt):
     W = s['work']; vi = VOLS[W['vol']]
@@ -753,14 +953,19 @@ def render(s, prev, nxt):
             '<a href="chrysostom.html">All of Chrysostom</a>' + (f'<a href="{nxt["id"]}.html" rel="next">{esc(nxt["dtitle"])} →</a>' if nxt else '<span></span>') + '</nav>'
     src = SRCLINE.format(rn=s['rn'], on_full=f'<cite>{esc(W["title"][len("Homilies on "):])}</cite>', tr=W['tr'], vrom=S.roman(W['vol']).upper(),
                          imprint=vi['imprint'], pg=f', p. {s["page"]}' if s.get('page') else '', base=vi['base'], copy=vi['copy'],
-                         other=vi['other'], other_desc=vi['other_desc'], year=vi['year'])
+                         other=vi['other'], other_desc=vi['other_desc'], year=vi['year'],
+                         greek=', and so are a few Greek words in brackets that the scan could not read' if s.get('greek') else '')
     main = (f'<p class="crumbs"><a href="/study/">Bible study</a> › <a href="/study/sermons/chrysostom.html">Chrysostom’s Homilies</a></p>'
             f'<h1>{esc(s["dtitle"])}</h1>{meta}{text}{links}<div class="sermon-body">{body}</div>'
             f'<p class="sermon-source">{src}</p>{pager}')
     desc = f'John Chrysostom, Homily {s["rn"]} on {W["on"]}' + (f', on {S.refs_label(s["span"])}' if s['span'] else '') + ' (Nicene and Post-Nicene Fathers).'
     return S.page(f'{s["dtitle"]} (Chrysostom)', desc, f'/study/sermons/{s["id"]}.html', main)
 
-def write_index(a, allS, about):
+def write_index(a, allS, about, A=None):
+    A = A or dict(render=render, by='John Chrysostom', short='Chrysostom’s Homilies', unit='homilies',
+                  intro='listed by the passage each one expounds. Chrysostom preached through each book in order, so a homily is listed from the '
+                        'verses at its head to the verse where the next homily begins. Each homily also appears in the Study Tools beside its passage.',
+                  desc='John Chrysostom’s homilies on the Bible in the Nicene and Post-Nicene Fathers translation, indexed by Bible passage.')
     for f in os.listdir(OUTP):
         if f.startswith(a + '-') or f == a + '.html': os.remove(f'{OUTP}/{f}')
     dd = f'{OUTD}/{a}'
@@ -768,7 +973,7 @@ def write_index(a, allS, about):
     os.makedirs(dd)
     index = {}
     for k, s in enumerate(allS):
-        open(f'{OUTP}/{s["id"]}.html', 'w', encoding='utf-8').write(render(s, allS[k - 1] if k else None, allS[k + 1] if k + 1 < len(allS) else None))
+        open(f'{OUTP}/{s["id"]}.html', 'w', encoding='utf-8').write(A['render'](s, allS[k - 1] if k else None, allS[k + 1] if k + 1 < len(allS) else None))
         per = {}
         for r in s['span'] or s['iref']:
             bid, c1, v1, c2, v2 = r
@@ -782,7 +987,7 @@ def write_index(a, allS, about):
             whole = any(x == 0 for x, z, r in lst)
             e = dict(id=s['id'], title=s['dtitle'], ref=S.refs_label([r for _, _, r in lst]) if not whole else S.BY_ID[bid]['name'] + ' ' + str(c),
                      v1=0 if whole else min(x for x, z, r in lst), v2=0 if whole else max(z for x, z, r in lst),
-                     vol=s['work']['title'], no='', by='John Chrysostom')
+                     vol=s['work']['title'], no='', by=A['by'])
             index.setdefault(S.BY_ID[bid]['slug'], {}).setdefault(str(c), []).append(e)
     for slug, chs in index.items():
         for c in chs: chs[c].sort(key=lambda e: (e['v1'], e['v2'], e['id']))
@@ -799,14 +1004,71 @@ def write_index(a, allS, about):
                 f'<li><a href="{e["id"]}.html">{esc(e["title"])}</a> <span class="r">{esc(e["ref"])}</span></li>' for e in chs[c]) + '</ul>')
         part.append('<p class="top"><a href="#top">↑ Books</a></p>')
         secs.append(''.join(part))
-    main_html = (f'<div class="sermon-index"><p class="crumbs" id="top"><a href="/study/">Bible study</a></p><h1>Chrysostom’s Homilies</h1>'
-                 f'<p>{len(allS)} homilies {about}, listed by the passage each one expounds. Chrysostom preached through each book in order, '
-                 'so a homily is listed from the verses at its head to the verse where the next homily begins. '
-                 'Each homily also appears in the Study Tools beside its passage.</p>'
+    unref = [x for x in allS if not (x['span'] or x['iref'])]
+    if unref:
+        secs.append(f'<h2 id="other">Other {A["unit"]}</h2><ul class="sermons">' + ''.join(
+            f'<li><a href="{x["id"]}.html">{esc(x["dtitle"])}</a></li>' for x in unref) + '</ul>')
+        nav.append(f'<li><a href="#other">Other</a> <span class="r">{len(unref)}</span></li>')
+    main_html = (f'<div class="sermon-index"><p class="crumbs" id="top"><a href="/study/">Bible study</a></p><h1>{A["short"]}</h1>'
+                 f'<p>{len(allS)} {A["unit"]} {about}, {A["intro"]}</p>'
                  f'<ul class="book-list">{"".join(nav)}</ul>{"".join(secs)}</div>')
-    open(f'{OUTP}/{a}.html', 'w', encoding='utf-8').write(S.page('Chrysostom’s Homilies', 'John Chrysostom’s homilies on the Bible in the Nicene and Post-Nicene Fathers translation, indexed by Bible passage.',
-                                        f'/study/sermons/{a}.html', main_html).replace('bio-page sermon-page', 'bio-page sermon-page sermon-index-page'))
+    open(f'{OUTP}/{a}.html', 'w', encoding='utf-8').write(S.page(A['short'], A['desc'], f'/study/sermons/{a}.html', main_html)
+                                                        .replace('bio-page sermon-page', 'bio-page sermon-page sermon-index-page'))
     return index
+
+BOOKRE = [('Mat', r'Matt(?:hew)?'), ('Mrk', r'Mark'), ('Luk', r'Luke'), ('Jhn', r'John'), ('Gal', r'Gal(?:atians)?'), ('Rom', r'Rom(?:ans)?')]
+AUGREF = re.compile(r'\b(?P<book>' + '|'.join(f'(?:{v})' for _, v in BOOKRE) + r')\b|(?:Chap\.?\s*)?\b(?P<c>[ivxlcIVXLC]{1,6})\b\.?,?(?:\s*(?:ver\.?\s*)?(?P<v>\d{1,3})(?P<more>(?:\s*(?:[-–]|to|and|,)\s*\d{1,3})*))?')
+def aug_refs(title):
+    """'Of the words of St. Matthew's Gospel, Chap. iii. 13, ...' -> [(bid, c, v1, c, v2), ...]; a chapter alone -> the whole chapter."""
+    out = []; bid = None
+    for m in AUGREF.finditer(title):
+        if m.group('book'):
+            bid = next(k for k, v in BOOKRE if re.fullmatch(v, m.group('book'))); continue
+        if not bid or not m.group('c'): continue
+        rc = m.group('c')
+        if rc in ('I',) and not m.group('v'): continue                  # the pronoun 'I'
+        c = rom(rc.lower())
+        if not (0 < c <= S.BY_ID[bid]['chapters']): continue
+        if not m.group('v'):
+            out.append((bid, c, 0, c, 0)); bid_used = True; continue
+        v1 = int(m.group('v')); vs = [(v1, v1)]
+        for sep, n in re.findall(r'\s*([-–]|to|and|,)\s*(\d{1,3})', m.group('more') or ''):
+            n = int(n)
+            if sep in '-–to' and sep != ',' and n > vs[-1][0]: vs[-1] = (vs[-1][0], n)
+            elif n > vs[-1][1]: vs.append((n, n))
+        for x, y in vs:
+            if x <= S.nverses(bid, c): out.append((bid, c, x, c, min(y, S.nverses(bid, c))))
+        bid = bid if True else None
+    seen = []; [seen.append(r) for r in out if r not in seen]
+    return seen
+
+AUGSRC = ('Text: Augustine (354–430), Sermon {rn} [{ben} in the Benedictine edition], in <cite>Sermons on Selected Lessons of the New Testament</cite>, '
+          'translated by R. G. MacMullen, edited by Philip Schaff, in ' + NPNF + ', vol. VI (New York: The Christian Literature Company, 1888){pg}. '
+          'The translation is in the public domain. Read from the scan of that printing at the Internet Archive '
+          '(<a href="https://archive.org/details/{base}">{base}</a>, {copy}); scanning errors were corrected by comparing a second scan of the same printing '
+          '(the {other_desc}, <a href="https://archive.org/details/{other}">{other}</a>) and the transcription of the volume by the Christian Classics '
+          'Ethereal Library, keeping the wording, spelling and punctuation of the 1888 printing. The text was machine-read from the scan and may '
+          'contain small errors. The translator’s and editor’s footnotes are omitted{greek}.')
+def render_aug(s, prev, nxt):
+    W = s['work']; vi = VOLS[W['vol']]
+    refs_txt = S.refs_label(s['refs']) if s['refs'] else ''
+    meta = f'<p class="sermon-meta"><b>Augustine</b> · Sermon {s["rn"]} · <cite>{esc(W["title"])}</cite></p>'
+    text = '<blockquote class="sermon-text">' + (f'<p>{esc(s["quote"])}</p>' if s['quote'] else '') + \
+           (f'<span class="ref">{esc(refs_txt)}</span>' if refs_txt else '') + '</blockquote>' if (s['quote'] or refs_txt) else ''
+    links = ''
+    if s['refs']:
+        links = '<p class="study-links">Study the text: ' + ' · '.join(f'<a href="/study/{S.ref_hash(x)}">{esc(S.ref_label(x))}</a>' for x in s['refs']) + '</p>'
+    body = ''.join(f'<p>{esc(p)}</p>' for p in s['body'])
+    pager = '<nav class="pager" aria-label="Sermons">' + (f'<a href="{prev["id"]}.html" rel="prev">← {esc(prev["dtitle"])}</a>' if prev else '<span></span>') + \
+            '<a href="augustine.html">All of Augustine</a>' + (f'<a href="{nxt["id"]}.html" rel="next">{esc(nxt["dtitle"])} →</a>' if nxt else '<span></span>') + '</nav>'
+    src = AUGSRC.format(rn=s['rn'], ben=esc(s.get('ben') or '—'), pg=f', p. {s["page"]}' if s.get('page') else '', base=vi['base'], copy=vi['copy'],
+                        other=vi['other'], other_desc=vi['other_desc'],
+                        greek=', and so are a few Greek words in brackets that the scan could not read' if s.get('greek') else '')
+    main = (f'<p class="crumbs"><a href="/study/">Bible study</a> › <a href="/study/sermons/augustine.html">Augustine’s Sermons</a></p>'
+            f'<h1>{esc(s["dtitle"])}</h1>{meta}{text}{links}<div class="sermon-body">{body}</div>'
+            f'<p class="sermon-source">{src}</p>{pager}')
+    desc = f'Augustine, Sermon {s["rn"]}' + (f', on {refs_txt}' if refs_txt else '') + ' (Nicene and Post-Nicene Fathers).'
+    return S.page(f'{s["dtitle"]} (Augustine)', desc, f'/study/sermons/{s["id"]}.html', main)
 
 def spans(W, items):
     """Each homily's range: from its heading text to the verse before the next homily's heading."""
@@ -829,7 +1091,7 @@ def nonwords(paras, V):
     n = bad = 0; ex = collections.Counter()
     for p in paras:
         for w in p.split():
-            k = O.key(w)
+            k = O.key(w.replace('æ', 'ae').replace('Æ', 'Ae'))
             if not k or k.isdigit(): continue
             n += 1
             parts = [O.key(x) for x in re.split(r'[-—–]', w) if O.key(x)]
@@ -848,6 +1110,10 @@ def main():
     old = {}
     if os.path.exists(f'{WORK}/fathers-items.pkl'): old = pickle.load(open(f'{WORK}/fathers-items.pkl', 'rb'))
     for W in WORKS:
+        if W.get('author') == 'augustine':
+            if W['key'] in which: build_augustine(W, V, rep, old)
+            elif 'rep_' + W['key'] in old: rep[W['key']] = old['rep_' + W['key']]
+            continue
         if W['key'] not in which:
             if W['key'] in old: allS.extend(old[W['key']]); rep[W['key']] = old.get('rep_' + W['key'])
             continue
@@ -870,17 +1136,18 @@ def main():
             rn = S.roman(it['n']).upper()
             work.append(dict(id=f'chrysostom-{W["num0"] + it["n"]:04d}', work=W, n=it['n'], rn=rn, dtitle=f'Homily {rn} on {W["on"]}',
                              quote=it['quote'], body=it['body'], refs=refs, span=span, iref=iref, page=it['page'], cands=it['cands'],
-                             words=sum(len(p.split()) for p in it['body'])))
+                             words=sum(len(p.split()) for p in it['body']), greek=it.get('greek', False)))
         old[W['key']] = work; old['rep_' + W['key']] = rep[W['key']]
         allS.extend(work)
     pickle.dump(old, open(f'{WORK}/fathers-items.pkl', 'wb'))
     allS.sort(key=lambda s: s['id'])
-    write_index('chrysostom', allS, 'by John Chrysostom (c. 347–407), Archbishop of Constantinople, in the English translation of the '
+    augS = old.get('aug', [])
+    if allS: write_index('chrysostom', allS, 'by John Chrysostom (c. 347–407), Archbishop of Constantinople, in the English translation of the '
                 '<cite>Nicene and Post-Nicene Fathers</cite>, First Series (1888–1890)')
     # report
     summ = {}
     for W in WORKS:
-        ws = [s for s in allS if s['work'] is W or s['work']['key'] == W['key']]
+        ws = [s for s in allS + augS if s['work']['key'] == W['key']]
         if not ws: continue
         n = bad = 0; ex = collections.Counter()
         for s in ws:
@@ -891,6 +1158,37 @@ def main():
     rep['summary'] = summ
     json.dump(rep, open(f'{WORK}/fathers-report.json', 'w'), indent=1, ensure_ascii=False, default=str)
     print(json.dumps({k: {kk: vv for kk, vv in v.items() if kk not in ('top_nonwords', 'ref_disagree')} for k, v in summ.items()}, indent=0))
+
+# Sermons whose title the parser cannot read fully, or whose printed reference is wrong (checked against the words quoted):
+AUGFIX = {1: [('Mat', 1, 1, 1, 17), ('Luk', 3, 23, 3, 38)],                 # the genealogies in Matthew and Luke
+          12: [('Mat', 8, 8, 8, 8), ('1Co', 8, 10, 8, 10)],
+          19: [('Mat', 11, 28, 11, 28)],                                      # printed "xix. 28"; the words are Matt. xi. 28
+          33: [('Mat', 18, 21, 18, 21)],                                      # printed "xvii. 21"; the words are Matt. xviii. 21
+          46: [('Mrk', 8, 34, 8, 34), ('1Jn', 2, 15, 2, 15)],
+          58: [('Luk', 12, 35, 12, 35), ('Psa', 34, 12, 34, 12)],
+          60: [('Luk', 13, 6, 13, 6), ('Psa', 9, 19, 9, 19)],
+          77: [('Jhn', 5, 25, 5, 25), ('1Co', 2, 9, 2, 9)],
+          87: [('Jhn', 10, 0, 10, 0)]}                                       # "The tenth chapter of the Gospel of John"
+def build_augustine(W, V, rep, old):
+    vi = VOLS[W['vol']]
+    items = list(build_work(W, V, rep))
+    CP = ccel_tokens(vi['ccel'], 'Sermon')[0]
+    out = []
+    for it in items:
+        h = CP['heads'].get(it['n'], {})
+        refs = AUGFIX.get(it['n'], aug_refs(h.get('title', '')))
+        rn = S.roman(it['n']).upper()
+        title = re.sub(r'\s+', ' ', it['quote']).strip()
+        out.append(dict(id=f'augustine-{it["n"]:04d}', work=W, n=it['n'], rn=rn, dtitle=f'Sermon {rn}', ben=h.get('ben'),
+                        quote=title, body=it['body'], refs=refs, span=refs, iref=[], page=it['page'], cands=[],
+                        words=sum(len(p.split()) for p in it['body']), greek=it.get('greek', False), ctitle=h.get('title', '')))
+    old['aug'] = out; old['rep_aug'] = rep[W['key']]
+    write_index('augustine', out, 'by Augustine (354–430), Bishop of Hippo, from his <cite>Sermons on Selected Lessons of the New Testament</cite> in the English '
+                'translation of the <cite>Nicene and Post-Nicene Fathers</cite>, First Series (1888)',
+                dict(render=render_aug, by='Augustine', short='Augustine’s Sermons', unit='sermons',
+                     intro='listed by the passage each one preaches on. A sermon on more than one passage is listed under each. '
+                           'Each sermon also appears in the Study Tools beside its passage.',
+                     desc='Augustine’s Sermons on Selected Lessons of the New Testament (Nicene and Post-Nicene Fathers), indexed by Bible passage.'))
 
 def contents_refs_part(P, W):
     """Contents table of a second work in the same volume (e.g. Hebrews in vol. XIV): its own contents pages."""
