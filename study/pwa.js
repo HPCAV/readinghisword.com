@@ -999,6 +999,23 @@
       else toast(T("lessonsFailed", r.failed));
     });
   }
+  // Every lesson in every series, in one pass; each series is marked saved once the whole run succeeds
+  function saveAllSeries(lib, prog) {
+    if (!hasCaches()) { toast(T("noOfflineBrowser")); return Promise.resolve(); }
+    askPersist();
+    var urls = [OUTLINE + "/search.json", OUTLINE + "/series.json"];
+    lib.series.forEach(function (x) { x.lessons.forEach(function (l) { urls.push(OUTLINE + l.u); }); });
+    prog.hidden = false;
+    return caches.open(LESSON_CACHE).then(function (cache) {
+      return pool(urls, 4, function (u) { return addIfMissing(cache, u, true); }, function (d, n) { prog.textContent = T("savingN", T("allLessons"), d, n); });
+    }).then(function (r) {
+      if (r.failed <= 1) {
+        var sv = savedMap(), ts = Date.now();
+        lib.series.forEach(function (x) { sv.series[x.slug] = { ts: ts }; });
+        db.set("saved", sv); toast(T("xSaved", T("allLessons")));
+      } else toast(T("lessonsFailed", r.failed));
+    });
+  }
   function removeSeries(s) {
     var sv = savedMap(); delete sv.series[s.slug]; db.set("saved", sv);
     if (!hasCaches()) return Promise.resolve();
@@ -1109,9 +1126,16 @@
           '<button type="button" class="linkish" data-rmbook="' + esc(b.slug) + '">' + esc(T("remove")) + "</button></li>";
       }).join("") + "</ul>" : '<p class="note">' + esc(T("noBooks")) + "</p>";
       html += "</div>";
+      // Commentaries: they come inside each book's chapter files, so say so plainly
+      var cms = (meta && meta.commentaries) || [];
+      if (cms.length) html += '<div class="card"><h2 class="app-h2">' + esc(T("offComm")) + "</h2><p>" + esc(T("offCommP", cms.length)) + "</p>" +
+        '<p class="note comm-names">' + cms.map(function (c) { return esc(c.name); }).join(" · ") + "</p></div>";
       // Series
       html += '<div class="card"><h2 class="app-h2">' + esc(T("lessonSeries")) + "</h2>";
       if (lib) {
+        var allLs = lib.series.reduce(function (n, x) { return n + x.lessons.length; }, 0);
+        html += lib.series.every(function (x) { return sv.series[x.slug]; }) ? '<p><span class="saved-dot">' + esc(T("allLessons")) + " · " + esc(T("saved")) + "</span></p>"
+          : '<p><button type="button" class="btn primary" id="srAll">' + esc(T("saveAllLessons", allLs)) + "</button></p>";
         html += '<div class="action-row"><label class="sr-only" for="srSave">' + esc(T("seriesLbl")) + '</label><select class="sel" id="srSave">' + lib.series.map(function (x) {
           return '<option value="' + esc(x.slug) + '">' + esc(x.title) + " (" + x.lessons.length + ")" + (sv.series[x.slug] ? " ✓" : "") + "</option>";
         }).join("") + '</select><button type="button" class="btn primary" id="srGo">' + esc(T("saveSeries")) + '</button></div><p class="save-progress" id="srProg" hidden></p>';
@@ -1139,6 +1163,7 @@
       box.querySelectorAll("[data-rmbook]").forEach(function (b) { b.addEventListener("click", function () { removeBook(b.dataset.rmbook).then(route); }); });
       if (lib) {
         $("srGo").addEventListener("click", function () { this.disabled = true; saveSeries(lib.bySlug[$("srSave").value], $("srProg")).then(route, route); });
+        if ($("srAll")) $("srAll").addEventListener("click", function () { this.disabled = true; $("srGo").disabled = true; saveAllSeries(lib, $("srProg")).then(route, route); });
         box.querySelectorAll("[data-rmseries]").forEach(function (b) { b.addEventListener("click", function () { removeSeries(lib.bySlug[b.dataset.rmseries]).then(route); }); });
       }
       if ($("wGo")) $("wGo").addEventListener("click", function () { this.disabled = true; saveWords($("wProg")).then(route, route); });
