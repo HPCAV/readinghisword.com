@@ -267,13 +267,30 @@
     });
     return out.sort(function (a, b) { return a.d < b.d ? -1 : a.d > b.d ? 1 : 0; });
   }
+  // Translated outlines (Dick, Dec 6): data/outlines/<lang>/<lesson key>.html holds the outline with the same block
+  // structure as the English one, so sections are found from the English text and shown from the translation.
+  var trIndex = {};
+  function outlineLang() { var l = String(I18N.lang || "en"); return l === "en" ? null : l; }
+  function outlineTrList(lang) {
+    if (!trIndex[lang]) trIndex[lang] = getJSON("data/outlines/" + lang + "/index.json").then(function (a) { var m = {}; (a || []).forEach(function (u) { m[u] = 1; }); return m; }, function () { return {}; });
+    return trIndex[lang];
+  }
+  function fetchTr(l) {
+    var lang = outlineLang();
+    if (!lang) return Promise.resolve(null);
+    return outlineTrList(lang).then(function (m) {
+      if (!m[l.u]) return null;
+      return fetch("data/outlines/" + lang + "/" + l.u.replace(/^\/|\/$/g, "").replace(/\//g, "~") + ".html").then(function (r) { return r.ok ? r.text() : null; });
+    }).catch(function () { return null; });
+  }
   function fetchOutline(l) {
-    if (!outlineCache[l.u]) {
-      outlineCache[l.u] = fetch(OUTLINE_SITE + l.u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
-        .then(function (html) { return segmentOutline(html, l); });
-      outlineCache[l.u].catch(function () { delete outlineCache[l.u]; });
+    var ck = l.u + "|" + (outlineLang() || "en");
+    if (!outlineCache[ck]) {
+      outlineCache[ck] = Promise.all([fetch(OUTLINE_SITE + l.u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }), fetchTr(l)])
+        .then(function (h) { return segmentOutline(h[0], l, h[1]); });
+      outlineCache[ck].catch(function () { delete outlineCache[ck]; });
     }
-    return outlineCache[l.u];
+    return outlineCache[ck];
   }
   function ownText(li) {
     var t = "";
@@ -295,11 +312,22 @@
     if (m && findBook(m[1])) { var bk = findBook(m[1]); return { b: bk.slug, book: bk, c1: +m[2], v1: 1, c2: m[3] ? +m[3] : +m[2], v2: 999 }; }
     return null;
   }
-  function segmentOutline(html, l) {
+  function dickLic(hs) {
+    var tr = (hs || []).some(function (x) { return x && x.tr; });
+    return '<p class="lic">' + esc(DICK.name) + " · " + esc(DICK.license) + (tr ? " · " + esc(T("dickTrNote")) : "") + "</p>";
+  }
+  var BLOCKS = "p,li,ol,ul,div,table,figure,blockquote,h1,h2,h3,h4,h5,h6";
+  function segmentOutline(html, l, trHtml) {
     var doc = new DOMParser().parseFromString(html, "text/html");
     var art = doc.querySelector("article.outline");
     var secs = [];
     if (!art) return secs;
+    var tmap = null;   // English block -> translated block
+    if (trHtml) {
+      var tart = new DOMParser().parseFromString(trHtml, "text/html").querySelector("article");
+      var eb = art.querySelectorAll(BLOCKS), tb = tart ? tart.querySelectorAll(BLOCKS) : [];
+      if (eb.length && eb.length === tb.length) { tmap = new Map(); for (var q = 0; q < eb.length; q++) tmap.set(eb[q], tb[q]); secs.tr = true; }
+    }
     var r0 = l.ranges[0], book = r0 ? bookBySlug(r0.b) : null, c = r0 ? r0.c1 : 1, prev = null, idx = 0;
     var figs = dickFigures[l.u] || [];
     figs.forEach(function (f) {   // place maps, charts and images where they stood in the original outline
@@ -313,8 +341,13 @@
       if (!best) return;
       var holder = document.createElement("div"); holder.innerHTML = f.html;
       var fig = holder.firstElementChild; if (!fig) return;
+      var tbest = tmap && tmap.get(best), tfig = tbest ? fig.cloneNode(true) : null;
       if (best.tagName === "LI") { var sub = best.querySelector(":scope > ol, :scope > ul"); best.insertBefore(fig, sub || null); }
       else best.parentNode.insertBefore(fig, best.nextSibling);
+      if (tbest) {
+        if (tbest.tagName === "LI") { var tsub = tbest.querySelector(":scope > ol, :scope > ul"); tbest.insertBefore(tfig, tsub || null); }
+        else tbest.parentNode.insertBefore(tfig, tbest.nextSibling);
+      }
     });
     var add = function (node, header, wrapTag, attrs) {
       var full = node.textContent.replace(/\s+/g, " ");
@@ -329,8 +362,9 @@
       if (!ref) return;
       book = ref.book; c = ref.c2;
       prev = ref;
-      var wrap = wrapTag ? "<" + wrapTag + attrs + ">" + node.outerHTML + "</" + wrapTag + ">" : node.outerHTML;
-      secs.push({ ref: ref, html: wrap, lesson: l, n: idx++ });
+      var shown = (tmap && tmap.get(node)) || node;
+      var wrap = wrapTag ? "<" + wrapTag + attrs + ">" + shown.outerHTML + "</" + wrapTag + ">" : shown.outerHTML;
+      secs.push({ ref: ref, html: wrap, lesson: l, n: idx++, tr: shown !== node });
     };
     Array.prototype.forEach.call(art.children, function (el) {
       if (el.tagName === "P") {
@@ -424,7 +458,7 @@
       var sel = state.hl ? state.c * 1000 + state.v : -1;
       body.innerHTML = '<p class="dick-top">' + esc(T("dickOn", routeLabel())) + '. <a href="' + hashFor(rg.c1, 0, "", "", "chapter") + '">' + esc(T("allHisNotes", dispName() + " " + rg.c1)) + "</a></p>" +
         (list.length ? list.map(function (x) { return sectionHtml(x, sel >= start(x) && sel <= end(x)); }).join("") : par ? "" : '<p class="note">' + esc(T("dickNoSections")) + "</p>") + par +
-        '<p class="lic">' + esc(DICK.name) + " · " + esc(DICK.license) + "</p>";
+        dickLic(htmls);
     });
   }
   function renderDick(body) {
@@ -452,13 +486,13 @@
         var pick = pickDick(all);
         body.innerHTML = '<p class="dick-top">' + esc(T("dickOn", curName() + " " + c + ":" + v)) + (pick.how ? " · " + esc(pick.how) : "") +
           '. <a href="' + hashFor(c, v, "", "", "chapter") + '">' + esc(T("allHisNotes", curName() + " " + c)) + "</a></p>" +
-          pick.list.map(function (s) { return sectionHtml(s, true); }).join("") + par + '<p class="lic">' + esc(DICK.name) + " · " + esc(DICK.license) + "</p>";
+          pick.list.map(function (s) { return sectionHtml(s, true); }).join("") + par + dickLic(htmls);
         return;
       }
       body.innerHTML = '<p class="dick-top">' + esc(T(Object.keys(nLessons).length > 1 ? "dickAllN" : "dickAll", curName() + " " + c, Object.keys(nLessons).length)) +
         (state.hl ? ". " + esc(T("dickHl", v)) + ' <button type="button" class="linkish" id="dickJump">' + esc(T("jumpVerse", v)) + "</button></p>" : ".</p>") +
         all.map(function (s) { return sectionHtml(s, cur.indexOf(s) >= 0); }).join("") + par +
-        '<p class="lic">' + esc(DICK.name) + " · " + esc(DICK.license) + "</p>";
+        dickLic(htmls);
       // mark the outline items that cite the selected verse: "(v. 12)", "(v. 12b)", "(vv. 11–13)"
       body.querySelectorAll(".dick-sec li").forEach(function (li) {
         var t = ownText(li), m, re = /\bvv?\.\s*(\d+)[a-z]?(?:\s*[–—-]\s*(\d+))?/g, hit = false;
