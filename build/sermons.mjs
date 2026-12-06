@@ -1,0 +1,13 @@
+// Classic sermons hub (Dick, Dec 6, 2026): /sermons/ in every interface language, linking each preacher's index
+// in the Study Tools (/study/sermons/…). The sermons themselves are built and uploaded with the Study Tools.
+// To add a preacher: add an entry here once their pages are live under /study/sermons/.
+export const PREACHERS = [
+  { id: 'spurgeon', name: 'Charles Haddon Spurgeon', years: '1834–1892', href: '/study/sermons/', count: 3538,
+    blurb: 'The “Prince of Preachers”, pastor of the Metropolitan Tabernacle in London. His sermons from <cite>The New Park Street Pulpit</cite> and <cite>The Metropolitan Tabernacle Pulpit</cite>; 1,257 are here in the wording of the original printing, and the rest open at the Christian Classics Ethereal Library.' },
+  { id: 'maclaren', name: 'Alexander Maclaren', years: '1826–1910', href: '/study/sermons/maclaren.html', count: 1396,
+    blurb: 'Baptist preacher of Manchester. Sermons and expositions from his <cite>Expositions of Holy Scripture</cite>, covering the whole Bible.' },
+  { id: 'whitefield', name: 'George Whitefield', years: '1714–1770', href: '/study/sermons/whitefield.html', count: 59,
+    blurb: 'Evangelist of the Great Awakening. Sermons from volumes 5 and 6 of his <cite>Works</cite> (1772), in their original wording.' },
+  { id: 'wesley', name: 'John Wesley', years: '1703–1791', href: '/study/sermons/wesley.html', count: 47,
+    blurb: 'The <cite>Sermons on Several Occasions</cite> from volumes 1–3 of his <cite>Works</cite> (1771), the edition Wesley himself prepared.' },
+];
