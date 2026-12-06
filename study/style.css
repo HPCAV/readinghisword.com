@@ -561,3 +561,9 @@ a.dict:hover, a.dict:focus { color: #1f3a5f; text-decoration-style: solid; }
 .syn-list { list-style: none; padding: 0; margin: .2em 0; }
 .syn-list li { padding: .25em 0; }
 .syn-entry .notes { font-size: .88em; border-top: 1px solid rgba(31,58,95,.15); margin-top: 1em; padding-top: .4em; }
+.cur-images { margin: .4em 0; }
+.cur-images .img-all { font-size: .9em; color: #1f3a5f; }
+.img-strip { display: flex; gap: .4em; overflow-x: auto; padding: .3em 0; }
+.img-strip a { flex: 0 0 auto; }
+.img-strip img { width: 120px; height: 84px; object-fit: cover; border-radius: 4px; border: 1px solid rgba(31,58,95,.15); background: #f6f1e7; }
+@media print { .cur-images { display: none; } }
