@@ -13,6 +13,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { esc, dash, slugify, prettyDate, plainText } from './util.mjs';
 import { RESOURCES, resourcesFor } from './resources.mjs';
+import { PREACHERS } from './sermons.mjs';
 import { LANGS, strings, prefix, htmlLang, countLessons, fmt, dateIn, exampleRefs } from './i18n.mjs';
 import { outlineText } from './outline-text.mjs';
 import { buildOgImages } from './og.mjs';
@@ -158,7 +159,7 @@ const CC0 = '<a href="https://creativecommons.org/publicdomain/zero/1.0/" target
 const CC0_FULL = '<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0 Universal</a>';
 
 /** The pages that exist in every interface language (English path → localized path). */
-const LOCALIZED = ['/', '/lessons/', '/subscribe/', '/about/'];
+const LOCALIZED = ['/', '/lessons/', '/sermons/', '/subscribe/', '/about/'];
 const altsFor = (path) => (LOCALIZED.includes(path)
   ? Object.fromEntries(LANGS.map((l) => [l.code, prefix(l.code) + path])) : null);
 
@@ -238,6 +239,7 @@ function layout({ path, title, description, nav = '', body, type = 'website', no
         ${navLink(P + '/', S.home, 'home')}
         ${navLink('/study/', S.studyTools, 'study')}
         ${navLink(P + '/lessons/', S.lessons, 'lessons')}
+        ${navLink(P + '/sermons/', S.sermons, 'sermons')}
         ${navLink(P + '/about/', S.about, 'about')}
         ${langMenu(lang, alts, nav)}
       </nav>
@@ -482,6 +484,21 @@ function tokenPage(action) {
   return layout({ path: `/${action}/`, title, body, noindex: true });
 }
 
+function sermonsPage(lang = 'en') {
+  const S = strings(lang);
+  const P = prefix(lang);
+  const num = (n) => new Intl.NumberFormat(lang === 'zh' ? 'zh-CN' : lang).format(n);
+  const en = lang !== 'en' ? ' lang="en"' : '';
+  const body = `<div class="page-head"><h1>${esc(S.sermonsTitle)}</h1><p class="lede">${esc(S.sermonsLede)}${S.sermonsEn ? ' ' + esc(S.sermonsEn) : ''}</p></div>` +
+    '<div class="preacher-list">' + PREACHERS.map((x) =>
+      `<a class="card preacher" href="${x.href}"${lang !== 'en' ? ' hreflang="en"' : ''}>` +
+      `<span class="eyebrow">${esc(fmt(S.sermonsCount, num(x.count)))}</span>` +
+      `<h2${en}>${esc(x.name)} <span class="muted">${esc(x.years)}</span></h2>` +
+      `<p${en}>${x.blurb}</p><span class="go">${esc(S.sermonsGo)}</span></a>`).join('') + '</div>' +
+    `<section class="card prose sermons-study"><h2>${esc(S.sermonsPassH)}</h2>` +
+    `<p>${esc(S.sermonsPassP).replace('{study}', `<a href="/study/">${esc(S.studyTools)} →</a>`)}</p></section>`;
+  return layout({ path: P + '/sermons/', title: S.sermonsTitle, nav: 'sermons', body, lang, og: 'site', description: S.sermonsDesc });
+}
 function aboutPage(lang = 'en') {
   const S = strings(lang);
   const P = prefix(lang);
@@ -568,6 +585,7 @@ async function main() {
     await write(P + '/', homePage(lib, all, code));
     await write(P + '/lessons/', lessonsPage(lib, all, code));
     await write(P + '/about/', aboutPage(code));
+    await write(P + '/sermons/', sermonsPage(code));
     await write(P + '/subscribe/', subscribePage(lib, code));
   }
   await write('/confirm/', tokenPage('confirm'));
@@ -629,7 +647,7 @@ async function main() {
   // Sitemap and robots.
   const lastmod = (l) => (l.modified ? new Date(Number(l.modified)).toISOString().slice(0, 10) : l.date);
   const newest = all.map(lastmod).filter(Boolean).sort().pop();
-  const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/subscribe/']])
+  const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/sermons/'], [prefix(code) + '/subscribe/']])
     .concat([['/study/']])
     .concat(lib.series.map((s) => [`/series/${s.slug}/`, s.lessons.map(lastmod).filter(Boolean).sort().pop()]))
     .concat(all.map((l) => [l.url, lastmod(l)]))
