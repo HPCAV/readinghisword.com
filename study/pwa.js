@@ -443,6 +443,12 @@
       complete: read === list.length && !s.current, caughtUp: read === list.length && s.current, nextLesson: firstUnread, nextDate: nextDate,
       dateFor: function (i) { return plan.cadence === "self" ? "" : addDays(plan.startDate, i * step); } };
   }
+  // Bible reading plans as static pages (Dick, Dec 5, 2026)
+  function biblePlansLink() {
+    var t = window.RHWI18N && RHWI18N.t ? function (k, d) { var x = RHWI18N.t(k); return x && x !== k ? x : d; } : function (k, d) { return d; };
+    return '<p class="app-foot"><a href="/study/plans/mcheyne.html">' + esc(t("planMcheyne", "M\u2019Cheyne\u2019s one-year Bible reading plan")) + "</a> \u00b7 " +
+      '<a href="/study/harmony.html">' + esc(t("harmonyLabel", "Harmony of the Gospels").replace(/[:\uff1a]\s*$/, "")) + "</a></p>";
+  }
   VIEWS.today = function (box, r) {
     setTitle("Reading plan"); loading(box, "your reading plan");
     library().then(function (lib) {
@@ -479,6 +485,7 @@
       html += '<div class="card"><h2 class="app-h2">Reminders</h2>' + reminderHtml(plan) + "</div>";
       html += '<div class="action-row"><a class="btn" href="#/app/today?change=1">Change plan</a><button type="button" class="btn" id="endPlan">End plan</button>' +
         '<a class="btn" href="' + OUTLINE + "/subscribe/?start=" + esc((st.nextLesson || st.list[0] || {}).id || "") + '">Get it by email instead</a></div>';
+      html += biblePlansLink();
       html += '<p class="app-foot">Your plan and progress are kept only on this device. To move them, use Export on the <a href="#/app/notes">My notes</a> page.</p>';
       box.innerHTML = html;
       box.querySelectorAll("[data-read]").forEach(function (cb) { cb.addEventListener("change", function () { setRead(cb.dataset.read, cb.checked); route(); }); });
@@ -506,7 +513,7 @@
       '<div class="action-row"><button class="btn primary" type="submit">' + (plan ? "Save plan" : "Start my plan") + "</button>" +
       (plan ? '<a class="btn" href="#/app/today">Cancel</a>' : "") + "</div></form>" +
       '<div class="card"><h2 class="app-h2">Prefer email?</h2><p>The same plans come by email from ReadingHisWord.com: one outline a day or a week at 6 a.m. Central, with a one-click unsubscribe.</p>' +
-      '<p><a class="btn" id="emailLink" href="' + OUTLINE + '/subscribe/">Sign up on ReadingHisWord.com</a></p></div>';
+      '<p><a class="btn" id="emailLink" href="' + OUTLINE + '/subscribe/">Sign up on ReadingHisWord.com</a></p></div>' + biblePlansLink();
     box.innerHTML = html;
     var f = $("planForm");
     var fill = function () {

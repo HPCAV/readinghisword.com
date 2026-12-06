@@ -529,3 +529,28 @@ button.speak.playing { background: var(--navy); color: #fff; border-color: var(-
 .sermon-list a { color: #1f3a5f; font-weight: 600; }
 .sermons h3 { font-size: 1.05em; margin: .8em 0 .2em; }
 @media print { .sermons { display: none; } }
+
+/* Bible dictionary (Easton), Nave's topics, Harmony line, KJV counts */
+a.dict { color: inherit; text-decoration: underline dotted rgba(31,58,95,.55); text-underline-offset: 3px; }
+a.dict:hover, a.dict:focus { color: #1f3a5f; text-decoration-style: solid; }
+.dictcard .card-head { display: flex; align-items: baseline; justify-content: space-between; gap: .6em; }
+.dict-body p { margin: .5em 0; line-height: 1.55; }
+.dict-body a.ref, .dict-body a.dict { color: #1f3a5f; }
+.topic-item { padding: .3em 0; border-bottom: 1px solid rgba(31,58,95,.08); line-height: 1.55; }
+.topic-item.sub { padding-left: 1.2em; }
+.cur-extra { margin: .3em 0 .6em; font-family: Inter, system-ui, sans-serif; font-size: .88em; }
+.cur-extra p { margin: .35em 0; line-height: 1.7; }
+.cur-extra .xlabel { color: #5b6472; margin-right: .2em; }
+.cur-topics .chip { font: inherit; border: 1px solid rgba(31,58,95,.25); background: #fff; color: #1f3a5f; border-radius: 999px; padding: .05em .6em; margin: .1em .1em; cursor: pointer; }
+.cur-topics .chip:hover { background: #f6f1e7; border-color: #d4a94e; }
+.cur-harmony a { color: #1f3a5f; }
+.kjv-av { line-height: 1.6; }
+@media print { .cur-topics, .dictcard { display: none; } }
+.extra-page .harm-wrap { overflow-x: auto; margin: .6em 0 1.4em; }
+.harm { border-collapse: collapse; width: 100%; font-size: .92em; }
+.harm th, .harm td { border-bottom: 1px solid rgba(31,58,95,.12); padding: .35em .45em; text-align: left; vertical-align: top; }
+.harm th { font-family: Inter, system-ui, sans-serif; font-size: .8em; color: #5b6472; }
+.harm td a { color: #1f3a5f; white-space: nowrap; }
+.harm tr.today td { background: #f6f1e7; border-left: 3px solid #d4a94e; }
+.harm tr:target td { background: #f6f1e7; }
+@media (max-width: 640px) { .harm { font-size: .82em; } .harm td a { white-space: normal; } }

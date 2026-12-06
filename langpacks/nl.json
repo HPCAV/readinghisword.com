@@ -72,7 +72,16 @@
   "sermonsAll": "Alle preken",
   "sermonsNote": "Klassieke preken over dit gedeelte (in het Engels).",
   "sermonsOn": "Preken over {0}",
-  "sermonsElse": "Andere preken over {0}"
+  "sermonsElse": "Andere preken over {0}",
+  "dictClose": "Sluiten",
+  "topicsLabel": "Onderwerpen:",
+  "topicSee": "Zie ook:",
+  "kjvHead": "In de King James-vertaling (Engels):",
+  "kjvTotal": "in totaal {0} keer.",
+  "kjvPartial": "(De telling is voor dit woord onvolledig.)",
+  "harmonyLabel": "Harmonie van de Evangeliën:",
+  "harmonyPar": "Parallellen:",
+  "planMcheyne": "Bijbelleesrooster van M'Cheyne voor één jaar"
  },
  "books": {
   "Gen": "Genesis",

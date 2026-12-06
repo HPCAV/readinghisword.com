@@ -16,7 +16,7 @@
 <meta name="apple-mobile-web-app-title" content="His Word">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="stylesheet" href="/study/fonts/fonts.css">
-<link rel="stylesheet" href="style.css?v=20261205j1">
+<link rel="stylesheet" href="style.css?v=20261205k1">
 <link rel="stylesheet" href="pwa.css?v=20261204">
 </head>
 <body>
@@ -107,6 +107,7 @@
       </div>
     </div>
     <p class="cur-texts" id="curTexts" translate="no"></p>
+    <div class="cur-extra" id="curExtra"></div>
     <div id="interlinear" class="interlinear" translate="no"></div>
     <p class="parse-line" id="parseLine" aria-live="polite"></p>
     <div class="verse-xref" id="verseXref" hidden></div>
@@ -131,6 +132,13 @@
 
   <aside class="study" id="study" aria-label="Study helps">
     <section id="wordPanel" class="card wordpanel" hidden aria-labelledby="wpTitle" role="region"></section>
+    <section class="card dictcard" id="dictCard" hidden aria-labelledby="dictTitle">
+      <div class="card-head">
+        <h2 id="dictTitle" class="card-title"></h2>
+        <button type="button" class="btn small card-close" id="dictClose" aria-label="Close" data-i-aria="dictClose" title="Close">✕</button>
+      </div>
+      <div id="dictBody" class="dict-body" translate="no"></div>
+    </section>
     <section class="card commentary" aria-labelledby="commTitle">
       <div class="card-head">
         <h2 id="commTitle" class="card-title" data-i="commentary">Commentary</h2>
@@ -181,9 +189,9 @@
 </footer>
 
 <script src="ref.js?v=20261205c1" defer></script>
-<script src="i18n.js?v=20261205j1" defer></script>
-<script src="pwa.js?v=20261205h1" defer></script>
-<script src="app.js?v=20261205j1" defer></script>
+<script src="i18n.js?v=20261205k1" defer></script>
+<script src="pwa.js?v=20261205k1" defer></script>
+<script src="app.js?v=20261205k1" defer></script>
 <script src="https://cdn.scripture.api.bible/fums/fumsv2.min.js" async></script>
 </body>
 </html>

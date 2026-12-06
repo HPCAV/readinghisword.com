@@ -72,7 +72,16 @@
   "sermonsAll": "Wszystkie kazania",
   "sermonsNote": "Klasyczne kazania wygłoszone na podstawie tego fragmentu (po angielsku).",
   "sermonsOn": "Kazania na temat {0}",
-  "sermonsElse": "Inne kazania na temat {0}"
+  "sermonsElse": "Inne kazania na temat {0}",
+  "dictClose": "Zamknij",
+  "topicsLabel": "Tematy:",
+  "topicSee": "Zobacz też:",
+  "kjvHead": "W przekładzie King James (angielskim):",
+  "kjvTotal": "łącznie {0} razy.",
+  "kjvPartial": "(Liczba dla tego słowa jest niepełna.)",
+  "harmonyLabel": "Harmonia Ewangelii:",
+  "harmonyPar": "Teksty paralelne:",
+  "planMcheyne": "Roczny plan czytania Biblii M'Cheyne'a"
  },
  "books": {
   "Gen": "1 Mojżeszowa",

@@ -72,7 +72,16 @@
   "sermonsAll": "Alle Predigten",
   "sermonsNote": "Klassische Predigten über diesen Abschnitt (auf Englisch).",
   "sermonsOn": "Predigten über {0}",
-  "sermonsElse": "Weitere Predigten über {0}"
+  "sermonsElse": "Weitere Predigten über {0}",
+  "dictClose": "Schließen",
+  "topicsLabel": "Themen:",
+  "topicSee": "Siehe auch:",
+  "kjvHead": "In der King-James-Bibel (englisch):",
+  "kjvTotal": "insgesamt {0}-mal.",
+  "kjvPartial": "(Die Zählung ist für dieses Wort unvollständig.)",
+  "harmonyLabel": "Evangelienharmonie:",
+  "harmonyPar": "Parallelstellen:",
+  "planMcheyne": "M'Cheynes Bibelleseplan für ein Jahr"
  },
  "books": {
   "Gen": "1. Mose",

@@ -72,7 +72,16 @@
   "sermonsAll": "Todos os sermões",
   "sermonsNote": "Sermões clássicos pregados sobre esta passagem (em inglês).",
   "sermonsOn": "Sermões sobre {0}",
-  "sermonsElse": "Outros sermões sobre {0}"
+  "sermonsElse": "Outros sermões sobre {0}",
+  "dictClose": "Fechar",
+  "topicsLabel": "Temas:",
+  "topicSee": "Veja também:",
+  "kjvHead": "Na versão King James (inglês):",
+  "kjvTotal": "{0} vezes ao todo.",
+  "kjvPartial": "(A contagem está incompleta para esta palavra.)",
+  "harmonyLabel": "Harmonia dos Evangelhos:",
+  "harmonyPar": "Paralelos:",
+  "planMcheyne": "Plano de leitura bíblica de um ano de M'Cheyne"
  },
  "books": {
   "Gen": "Gênesis",

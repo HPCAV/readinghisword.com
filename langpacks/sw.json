@@ -72,7 +72,16 @@
   "sermonsAll": "Mahubiri yote",
   "sermonsNote": "Mahubiri ya zamani yaliyohubiriwa juu ya kifungu hiki (kwa Kiingereza).",
   "sermonsOn": "Mahubiri juu ya {0}",
-  "sermonsElse": "Mahubiri mengine juu ya {0}"
+  "sermonsElse": "Mahubiri mengine juu ya {0}",
+  "dictClose": "Funga",
+  "topicsLabel": "Mada:",
+  "topicSee": "Tazama pia:",
+  "kjvHead": "Katika tafsiri ya King James (Kiingereza):",
+  "kjvTotal": "mara {0} kwa jumla.",
+  "kjvPartial": "(Hesabu ya neno hili haijakamilika.)",
+  "harmonyLabel": "Ulinganifu wa Injili:",
+  "harmonyPar": "Vifungu sambamba:",
+  "planMcheyne": "Mpango wa M'Cheyne wa kusoma Biblia kwa mwaka mmoja"
  },
  "books": {
   "Gen": "Mwanzo",

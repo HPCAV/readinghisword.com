@@ -72,7 +72,16 @@
   "sermonsAll": "全部讲道",
   "sermonsNote": "针对这段经文的经典讲道（英文）。",
   "sermonsOn": "关于{0}的讲道",
-  "sermonsElse": "关于{0}的其他讲道"
+  "sermonsElse": "关于{0}的其他讲道",
+  "dictClose": "关闭",
+  "topicsLabel": "主题：",
+  "topicSee": "另见：",
+  "kjvHead": "在英王钦定本（KJV）中：",
+  "kjvTotal": "共 {0} 次。",
+  "kjvPartial": "（此词的统计不完整。）",
+  "harmonyLabel": "四福音合参：",
+  "harmonyPar": "平行经文：",
+  "planMcheyne": "麦琴一年读经计划"
  },
  "books": {
   "Gen": "创世记",

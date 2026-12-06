@@ -72,7 +72,16 @@
   "sermonsAll": "Tout prèch yo",
   "sermonsNote": "Prèch klasik yo te preche sou pasaj sa a (an anglè).",
   "sermonsOn": "Prèch sou {0}",
-  "sermonsElse": "Lòt prèch sou {0}"
+  "sermonsElse": "Lòt prèch sou {0}",
+  "dictClose": "Fèmen",
+  "topicsLabel": "Sijè:",
+  "topicSee": "Gade tou:",
+  "kjvHead": "Nan vèsyon King James (anglè):",
+  "kjvTotal": "{0} fwa antou.",
+  "kjvPartial": "(Kantite pou mo sa a pa konplè.)",
+  "harmonyLabel": "Amoni Levanjil yo:",
+  "harmonyPar": "Pasaj paralèl:",
+  "planMcheyne": "Plan lekti Bib M'Cheyne pou yon ane"
  },
  "books": {
   "Gen": "Jenèz",

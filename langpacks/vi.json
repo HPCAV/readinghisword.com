@@ -72,7 +72,16 @@
   "sermonsAll": "Tất cả bài giảng",
   "sermonsNote": "Những bài giảng kinh điển về phân đoạn này (bằng tiếng Anh).",
   "sermonsOn": "Bài giảng về {0}",
-  "sermonsElse": "Các bài giảng khác về {0}"
+  "sermonsElse": "Các bài giảng khác về {0}",
+  "dictClose": "Đóng",
+  "topicsLabel": "Chủ đề:",
+  "topicSee": "Xem thêm:",
+  "kjvHead": "Trong bản King James (tiếng Anh):",
+  "kjvTotal": "tổng cộng {0} lần.",
+  "kjvPartial": "(Số liệu cho từ này chưa đầy đủ.)",
+  "harmonyLabel": "Hòa hợp các sách Phúc Âm:",
+  "harmonyPar": "Đoạn song song:",
+  "planMcheyne": "Kế hoạch đọc Kinh Thánh một năm của M'Cheyne"
  },
  "books": {
   "Gen": "Sáng-thế Ký",

@@ -1100,7 +1100,7 @@
       html.push('<a class="vnum" href="' + hashFor(xc, x.v) + '" aria-label="Select ' + esc(curName()) + " " + xc + ":" + x.v + '">' + (cross ? xc + ":" : "") + x.v + "</a>");
       ids.forEach(function (id) {
         var t = x.texts && x.texts[id];
-        html.push('<div class="pcell' + (t ? "" : " missing") + '" role="cell" dir="auto"><span class="tl">' + esc(trShort(id)) + "</span>" +
+        html.push('<div class="pcell' + (t ? "" : " missing") + '" role="cell" dir="auto" data-tr="' + esc(id) + '"><span class="tl">' + esc(trShort(id)) + "</span>" +
           (t ? esc(t) : "not available") + "</div>");
       });
       if (state.allIL) {
@@ -1113,6 +1113,7 @@
     box.setAttribute("aria-label", (state.mode === "chapter" ? curName() + " " + state.c : routeLabel()) + " in parallel translations");
     box.innerHTML = (ch.plain ? '<p class="note plain-note">' + esc(T("plainNote")) + "</p>" : "") + html.join("");
     markSelected();
+    applyDictLinks();
     renderPrintComm();
     liveNotices();
   }
@@ -1152,8 +1153,10 @@
     setRefBox();   /* [MODES] "Read all of …" links */
     var ids = trList();
     $("curTexts").innerHTML = vo ? ids.filter(function (id) { return vo.texts && vo.texts[id]; }).map(function (id) {
-      return '<span class="t" dir="auto"><span class="tlabel">' + esc(trShort(id)) + trX(id, ids) + "</span>" + esc(vo.texts[id]) + "</span>";
+      return '<span class="t" dir="auto" data-tr="' + esc(id) + '"><span class="tlabel">' + esc(trShort(id)) + trX(id, ids) + "</span>" + esc(vo.texts[id]) + "</span>";
     }).join("") : "";
+    applyDictLinks();
+    renderCurExtra();
     var ws = wordsFor(vo);
     var edName = ($("edSel").selectedOptions[0] || {}).text || state.ed;
     $("interlinear").innerHTML = ws.length ? ws.map(wordCard).join("") :
@@ -1208,6 +1211,147 @@
     }
     return { verse: best, html: best.comm[cid], range: range || (cnum + ":" + best.v), covers: covers };
   }
+  /* ---------- Bible dictionary (Easton 1897), Nave's topics, KJV counts, Harmony (Dick, Dec 5, 2026) ---------- */
+  var xcache = {};
+  function getX(url) {
+    if (!xcache[url]) xcache[url] = fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    return xcache[url];
+  }
+  function rngLabel(x) {
+    var p = String(x).split("."), b = p.shift();
+    return bookName(b) + " " + p.join(":").replace(/-(\d+):/, "\u2013$1:").replace(/-/g, "\u2013");
+  }
+  function rngHtml(x) { return refHtml(x, rngLabel(x)); }
+  function reEsc(x) { return x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+  function linkText(el, list) {
+    var tn = null;
+    for (var i = el.childNodes.length - 1; i >= 0; i--) if (el.childNodes[i].nodeType === 3) { tn = el.childNodes[i]; break; }
+    if (!tn) return;
+    var s = tn.nodeValue, hits = [];
+    list.forEach(function (p) {
+      var m = new RegExp("(^|[^\\w\\u00C0-\\u024F])(" + reEsc(p[0]) + ")(?![\\w\\u00C0-\\u024F])").exec(s);
+      if (m) { var a = m.index + m[1].length; hits.push([a, a + m[2].length, p[1]]); }
+    });
+    if (!hits.length) return;
+    hits.sort(function (a, b) { return a[0] - b[0]; });
+    var frag = document.createDocumentFragment(), pos = 0;
+    hits.forEach(function (h) {
+      if (h[0] < pos) return;
+      frag.appendChild(document.createTextNode(s.slice(pos, h[0])));
+      var a = document.createElement("a");
+      a.className = "dict"; a.href = "#"; a.dataset.d = h[2]; a.textContent = s.slice(h[0], h[1]);
+      frag.appendChild(a); pos = h[1];
+    });
+    frag.appendChild(document.createTextNode(s.slice(pos)));
+    tn.parentNode.replaceChild(frag, tn);
+  }
+  function applyDictLinks() {
+    var bk = curBook(); if (!bk) return;
+    getX("data/dict/links/" + bk.slug + ".json").then(function (L) {
+      if (!L || curBook().slug !== bk.slug) return;
+      document.querySelectorAll('.prow [data-tr="KJV"], #curTexts [data-tr="KJV"]').forEach(function (el) {
+        if (el.dataset.dl) return;
+        el.dataset.dl = "1";
+        var row = el.closest(".prow"), c = row ? +(row.dataset.c || state.c) : state.c, v = row ? +row.dataset.v : state.v;
+        var list = L[c] && L[c][v];
+        if (list) linkText(el, list);
+      });
+    });
+  }
+  function bucketOf(slug) { var c = (slug || "").charAt(0); return /[a-z]/.test(c) ? c : "a"; }
+  function showDictCard(title, html) {
+    var card = $("dictCard");
+    $("dictTitle").textContent = title;
+    $("dictBody").innerHTML = html;
+    card.hidden = false;
+    if (window.matchMedia && window.matchMedia("(max-width: 900px)").matches) card.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  function openDict(slug) {
+    getX("data/dict/easton/" + bucketOf(slug) + ".json").then(function (d) {
+      var e = d && d[slug];
+      if (!e) return;
+      showDictCard(e.h, '<div class="dict-entry">' + clean(e.html) + "</div>" +
+        '<p class="lic">Easton’s Bible Dictionary (1897) · Public domain</p>');
+    });
+  }
+  function topicName(slug) {
+    return getX("data/topics/nave/index.json").then(function (ix) {
+      var m = {}; (ix || []).forEach(function (r) { m[r[0]] = r[1]; }); return m;
+    });
+  }
+  function openTopic(slug) {
+    Promise.all([getX("data/topics/nave/" + bucketOf(slug) + ".json"), topicName()]).then(function (r) {
+      var e = r[0] && r[0][slug], names = r[1] || {};
+      if (!e) return;
+      var html = (e.items || []).map(function (it) {
+        return '<div class="topic-item' + (it[2] ? " sub" : "") + '">' + (it[0] ? "<b>" + esc(it[0]) + "</b> " : "") +
+          (it[1] || []).map(function (x) { return rngHtml(x); }).join(", ") + "</div>";
+      }).join("");
+      if (e.see && e.see.length) html += '<p class="topic-see">' + esc(T("topicSee")) + " " + e.see.map(function (x) {
+        return '<button type="button" class="linkish" data-topic="' + esc(x) + '">' + esc(names[x] || x) + "</button>";
+      }).join(", ") + "</p>";
+      showDictCard(e.h, html + '<p class="lic">Nave’s Topical Bible (1896) · Public domain</p>');
+    });
+  }
+  function renderCurExtra() {
+    var box = $("curExtra"); if (!box) return;
+    var bk = curBook(), c = state.c, v = state.v, key = bk.slug + "|" + c + "|" + v;
+    box.dataset.key = key; box.innerHTML = "";
+    var parts = [];
+    var done = function () { if (box.dataset.key === key) box.innerHTML = parts.filter(Boolean).join(""); };
+    var pTopics = Promise.all([getX("data/topics/byverse/" + bk.slug + ".json"), topicName()]).then(function (r) {
+      var t = r[0] && r[0][c] && r[0][c][v], names = r[1] || {};
+      if (t && t.length) parts[0] = '<p class="cur-topics"><span class="xlabel">' + esc(T("topicsLabel")) + "</span> " + t.map(function (x) {
+        return '<button type="button" class="chip" data-topic="' + esc(x) + '">' + esc(names[x] || x) + "</button>";
+      }).join(" ") + "</p>";
+    });
+    var pHarm = /^(Mat|Mrk|Luk|Jhn)$/.test(bk.id) ? getX("data/extra/harmony.json").then(function (h) {
+      if (!h) return;
+      var abs = c * 1000 + v, hit = null, use = null;
+      var span = function (one) {
+        var p = one.split("."), m;
+        if (p.length === 2) { m = /^(\d+)(?:-(\d+))?$/.exec(p[1]); return m ? [+m[1] * 1000, (m[2] ? +m[2] : +m[1]) * 1000 + 999] : null; }
+        m = /^(\d+)\.(\d+)(?:-(?:(\d+)\.)?(\d+))?$/.exec(p.slice(1).join(".")); if (!m) return null;
+        return [+m[1] * 1000 + +m[2], m[4] ? (m[3] ? +m[3] : +m[1]) * 1000 + +m[4] : +m[1] * 1000 + +m[2]];
+      };
+      var covers = function (refs) {
+        var r = refs && refs[bk.id]; if (!r) return false;
+        return r.split(",").some(function (one) { var z = span(one); return z && abs >= z[0] && abs <= z[1]; });
+      };
+      (h.sections || []).some(function (sec) {
+        if (!covers(sec.refs)) return false;
+        hit = sec; use = sec.refs;
+        (sec.sub || []).some(function (sb) { if (covers(sb.refs)) { use = sb.refs; return true; } return false; });
+        return true;
+      });
+      if (!hit) return;
+      var others = Object.keys(use).filter(function (k) { return k !== bk.id; }).map(function (k) {
+        return use[k].split(",").map(rngHtml).join(", ");
+      });
+      parts[1] = '<p class="cur-harmony"><span class="xlabel">' + esc(T("harmonyLabel")) + '</span> <a href="harmony.html#s' + esc(hit.n) + '">§' + esc(hit.n) + " " + esc(hit.title) + "</a>" +
+        (others.length ? " · " + esc(T("harmonyPar")) + " " + others.join("; ") : "") + "</p>";
+    }) : Promise.resolve();
+    Promise.all([pTopics, pHarm]).then(done);
+  }
+  function fillKjvCounts(s) {
+    if (!/^[GH]\d{4}/.test(s || "")) return;
+    var id = s.slice(0, 5);
+    getX("data/extra/kjvcounts/" + id.slice(0, 3) + ".json").then(function (d) {
+      var e = d && d[id], el = $("kjvAv");
+      if (!e || !el || state.word !== s) return;
+      var av = e.av.filter(function (r) { return !/^(the|of|on|a|an|to|and|in|by|for|with|unto)$/i.test(r[0]); });
+      el.innerHTML = "<b>" + esc(T("kjvHead")) + "</b> " + av.slice(0, 12).map(function (r) { return esc(r[0]) + " (" + r[1] + ")"; }).join(", ") +
+        (e.av.length > 12 ? ", …" : "") + " — " + esc(T("kjvTotal", e.t)) + (e.partial ? " " + esc(T("kjvPartial")) : "");
+      el.hidden = false;
+    });
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("a.dict[data-d]");
+    if (a) { e.preventDefault(); openDict(a.dataset.d); return; }
+    var t = e.target.closest("[data-topic]");
+    if (t) { e.preventDefault(); openTopic(t.dataset.topic); return; }
+    if (e.target.closest("#dictClose")) { $("dictCard").hidden = true; }
+  });
   /* Sermons on this chapter (Dick, Dec 5, 2026): data/sermons/<book-slug>.json, {"<ch>": [{id,title,ref,v1,v2,vol,no}]};
      each sermon is a static page sermons/<id>.html. Sermons on the chosen verse are listed first. */
   var sermonCache = {};
@@ -1606,6 +1750,7 @@
       }).join("") + "</ul>");
     } else out.push('<p class="note">No related words recorded.</p>');
     out.push("<h3>How it is translated</h3>");
+    out.push('<p class="stat-line kjv-av" id="kjvAv" hidden></p>');
     if (st.renderings && st.renderings.length) {
       if (st.ot) out.push('<p class="stat-line">' + st.ot + " occurrences in the Old Testament" + (bookCount(st, curBook().id) ? ", " + bookCount(st, curBook().id) + " in " + esc(curName()) : "") + ".</p>");
       out.push('<p class="stat-line">' + (st.nt ? st.nt + " occurrences in the New Testament" + (bookCount(st, curBook().id) ? ", " + bookCount(st, curBook().id) + " in " + esc(curName()) : "") + "." : "") + "</p>");
@@ -1656,6 +1801,7 @@
       }).join(""));
     }
     tp.innerHTML = out.join("");
+    fillKjvCounts(state.word);
     tp.querySelectorAll("[data-open]").forEach(function (b) { b.addEventListener("click", function () { go(state.c, state.v, b.dataset.open); }); });
   }
   function tabXref(tp) {
