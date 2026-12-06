@@ -187,7 +187,7 @@
       var email = form.email.value.trim();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.className = 'form-msg err'; msg.textContent = tr('invalid', 'Please enter a valid email address.'); return; }
       btn.disabled = true; btn.textContent = tr('sending', 'Sending…'); msg.textContent = '';
-      api({ action: 'subscribe', email: email, frequency: form.querySelector('input[name=frequency]:checked').value, start: form.start ? form.start.value : '', website: form.website.value })
+      api({ action: 'subscribe', lang: document.documentElement.lang || 'en', email: email, frequency: form.querySelector('input[name=frequency]:checked').value, start: form.start ? form.start.value : '', website: form.website.value })
         .then(function (d) {
           msg.className = 'form-msg ' + (d.ok ? 'ok' : 'err');
           msg.textContent = d.ok ? d.message : d.error;
