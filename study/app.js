@@ -1368,6 +1368,8 @@
       openDict(a.dataset.d, src, a.dataset.base || (src === "easton" ? null : $("dictBody").dataset.base));
       return;
     }
+    var sy = e.target.closest("[data-syn]");
+    if (sy) { e.preventDefault(); openSyn(sy.dataset.syn); return; }
     var t = e.target.closest("[data-topic]");
     if (t) { e.preventDefault(); openTopic(t.dataset.topic); return; }
     if (e.target.closest("#dictClose")) { $("dictCard").hidden = true; }
@@ -1707,6 +1709,32 @@
         '<div class="lex-body">' + clean(lex[k]) + "</div></details>";
     }).join("");
     positionScans(tp);
+    fillSynonyms(tp, state.word);
+  }
+  // Trench (1880) and Girdlestone (1897) synonym studies (Dick, Dec 5, 2026)
+  var SYNBOOK = { trench: "R. C. Trench, Synonyms of the New Testament (1880)", girdlestone: "R. B. Girdlestone, Synonyms of the Old Testament (1897)" };
+  function fillSynonyms(tp, s) {
+    if (!/^[GH]\d{4}/.test(s || "")) return;
+    getX("data/syn/bystrong.json").then(function (b) {
+      var list = b && b[s.slice(0, 5)];
+      if (!list || !list.length || state.word !== s) return;
+      var box = document.createElement("div");
+      box.className = "syn-box";
+      box.innerHTML = "<h3>" + esc(T("synHead")) + '</h3><p class="note">' + esc(T("synNote")) + "</p><ul class=\"syn-list\">" + list.map(function (r) {
+        return '<li><button type="button" class="linkish" data-syn="' + esc(r[0] + ":" + r[1]) + '">' + esc(r[2]) + "</button> <small class=\"muted\">" +
+          esc(r[0] === "trench" ? "Trench" : "Girdlestone") + (r[0] === "girdlestone" ? " \u00b7 " + esc(T("synApprox")) : "") + "</small></li>";
+      }).join("") + "</ul>";
+      tp.appendChild(box);
+    });
+  }
+  function openSyn(key) {
+    var p = key.split(":");
+    getX("data/syn/" + p[0] + ".json").then(function (d) {
+      var e = (d || []).filter(function (x) { return x.id === p[1]; })[0];
+      if (!e) return;
+      $("dictBody").dataset.src = ""; $("dictBody").dataset.base = "";
+      showDictCard(e.title, '<div class="dict-entry syn-entry">' + clean(e.html) + "</div>" + '<p class="lic">' + esc(SYNBOOK[p[0]]) + " \u00b7 Public domain</p>");
+    });
   }
   // Gesenius page scans: open the scroll box near the entry (data-f = fraction of the two stacked columns)
   function positionScans(root) {
