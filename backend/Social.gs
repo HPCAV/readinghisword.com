@@ -7,7 +7,7 @@
  *
  * What it posts (times are Central, CONFIG.TIMEZONE):
  *   - each new lesson, as soon as it appears on the site (readinghisword.com/search.json)
- *   - a daily KJV verse at 7 a.m., linking to the Study Tools
+ *   - two KJV verses a day, at 7 a.m. and 7 p.m., linking to the Study Tools (in canonical order)
  *   - Wednesdays at noon: an older lesson from the library
  *   - Fridays at noon: a Study Tools feature
  *
@@ -21,7 +21,9 @@
  */
 
 const SOCIAL = {
-  VERSE_HOUR: 7,           // daily verse
+  VERSE_HOUR: 7,           // morning verse
+  VERSE_PM_HOUR: 19,       // evening verse
+  VERSES_PER_DAY_FROM: '2026-12-06', // two verses a day from this date (one a day before)
   WEEKLY_HOUR: 12,         // archive lesson (Wed) and feature (Fri)
   ARCHIVE_DOW: 3,          // 1 = Monday … 7 = Sunday
   FEATURE_DOW: 5,
@@ -62,10 +64,14 @@ function socialHourly_() {
     }
   }
 
-  // 2. Daily verse.
+  // 2. Two verses a day (morning and evening).
   if (hour >= SOCIAL.VERSE_HOUR) {
     const v = verseFor_(today);
     postEverywhere_(log, state, 'verse', 'verse:' + today, verseText_(v), SITE_(studyLink_(v[0])));
+  }
+  if (hour >= SOCIAL.VERSE_PM_HOUR) {
+    const v = verseFor_(today, 1);
+    postEverywhere_(log, state, 'verse', 'verse-pm:' + today, verseText_(v), SITE_(studyLink_(v[0])));
   }
 
   // 3. Weekly: an older lesson, and a Study Tools feature.
@@ -162,10 +168,12 @@ function archiveLesson_(lessons, state) {
   return dated[i];
 }
 
-function verseFor_(ymd) {
-  const d = new Date(ymd + 'T12:00:00Z');
-  const day = Math.floor(d.getTime() / 86400000);
-  return VERSES_[day % VERSES_.length];
+/** slot 0 = morning, 1 = evening. One verse a day until VERSES_PER_DAY_FROM, then two, continuing in order. */
+function verseFor_(ymd, slot) {
+  const dayOf = function (x) { return Math.floor(new Date(x + 'T12:00:00Z').getTime() / 86400000); };
+  const day = dayOf(ymd), start = dayOf(SOCIAL.VERSES_PER_DAY_FROM);
+  const i = day < start ? day : start + 2 * (day - start) + (slot || 0);
+  return VERSES_[i % VERSES_.length];
 }
 
 /** Fits X's 280 characters (a link counts as 23): drops the invitation line if the verse is long. */
@@ -299,8 +307,10 @@ function fbMakePageToken() {
 /** Shows today's posts in the log without sending anything. */
 function socialPreview() {
   const today = today_();
-  const v = verseFor_(today);
-  Logger.log('VERSE:\n' + verseText_(v) + '\n' + SITE_(studyLink_(v[0])));
+  [0, 1].forEach(function (slot) {
+    const v = verseFor_(today, slot);
+    Logger.log((slot ? 'EVENING' : 'MORNING') + ' VERSE:\n' + verseText_(v) + '\n' + SITE_(studyLink_(v[0])));
+  });
   const lessons = siteLessons_();
   if (lessons.length) {
     const newest = lessons.filter(function (l) { return l.d; }).sort(function (a, b) { return a.d < b.d ? 1 : -1; })[0];
