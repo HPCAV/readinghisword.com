@@ -16,6 +16,8 @@ export const PREACHERS = [
     blurb: 'Church of Scotland minister of St Peter’s, Dundee. Sermons and lectures from his <cite>Memoir and Remains</cite> (1848) and <cite>Additional Remains</cite> (1849), read from scans of those printings.' },
   { id: 'ryle', name: 'J. C. Ryle', years: '1816–1900', href: '/study/sermons/ryle.html', count: 111,
     blurb: 'Evangelical Bishop of Liverpool. Sermons and papers from six of his books, 1867–1900, among them <cite>Holiness</cite>, <cite>Old Paths</cite> and <cite>Practical Religion</cite>.' },
-  { id: 'chrysostom', name: 'John Chrysostom', years: 'c. 347–407', href: '/study/sermons/chrysostom.html', count: 212,
-    blurb: 'Archbishop of Constantinople. Verse-by-verse homilies on Matthew, John and Hebrews, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1888–1890).' },
+  { id: 'chrysostom', name: 'John Chrysostom', years: 'c. 347–407', href: '/study/sermons/chrysostom.html', count: 299,
+    blurb: 'Archbishop of Constantinople. Verse-by-verse homilies on Matthew, John, Acts, Romans and Hebrews, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1888–1890).' },
+  { id: 'augustine', name: 'Augustine of Hippo', years: '354–430', href: '/study/sermons/augustine.html', count: 97,
+    blurb: 'Bishop of Hippo. Ninety-seven sermons on lessons from the Gospels, his <cite>Sermons on Selected Lessons of the New Testament</cite>, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1888).' },
 ];
