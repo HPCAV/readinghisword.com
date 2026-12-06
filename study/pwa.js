@@ -771,7 +771,9 @@
     var q = r.q.q || "";
     box.innerHTML = head(T("search")) + '<form class="app-search" role="search"><label class="sr-only" for="sQ">' + esc(T("search")) + "</label>" +
       '<input type="search" id="sQ" placeholder="' + esc(T("searchPh")) + '" value="' + esc(q) + '" autocomplete="off">' +
-      '<button class="btn primary" type="submit">' + esc(T("search")) + '</button></form><div id="sRes" aria-live="polite"></div>';
+      '<button class="btn primary" type="submit">' + esc(T("search")) + '</button></form>' +
+      '<p class="app-foot"><a href="/study/search.html' + (q ? "?q=" + encodeURIComponent(q) : "") + '">' + esc(T("searchAll")) + "</a></p>" +
+      '<div id="sRes" aria-live="polite"></div>';
     var f = box.querySelector("form"), input = $("sQ");
     f.addEventListener("submit", function (e) { e.preventDefault(); history.replaceState(null, "", "#/app/search?q=" + encodeURIComponent(input.value.trim())); run(); });
     var t = null; input.addEventListener("input", function () { clearTimeout(t); t = setTimeout(run, 200); });
