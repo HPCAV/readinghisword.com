@@ -422,7 +422,7 @@ function doGet(e) {
 /* the reader is invited to choose a new plan.                          */
 /* ------------------------------------------------------------------ */
 
-const SUB_HEADERS_ = ['email', 'frequency', 'status', 'token', 'created', 'confirmed', 'pendingFrequency', 'pendingStart', 'lastConfirmSent', 'startLessonId', 'lastLessonId', 'nextDue', 'sentCount'];
+const SUB_HEADERS_ = ['email', 'frequency', 'status', 'token', 'created', 'confirmed', 'pendingFrequency', 'pendingStart', 'lastConfirmSent', 'startLessonId', 'lastLessonId', 'nextDue', 'sentCount', 'lang'];
 
 function subscribe_(p) {
   if (p.website) return { ok: true, message: 'Thanks! Check your inbox to confirm.' }; // honeypot
@@ -455,6 +455,7 @@ function subscribe_(p) {
     } else if (row.status === 'unsubscribed') {
       row.status = 'pending';
     }
+    row.lang = normLang_(p.lang);
     row.pendingFrequency = freq;
     row.pendingStart = start.id;
     row.lastConfirmSent = now.toISOString();
@@ -465,8 +466,8 @@ function subscribe_(p) {
     const html = emailShell_(
       '<p style="margin:0 0 16px">Please confirm your ' + CONFIG.SITE_NAME + ' reading plan: ' + what + '.</p>' +
       '<p style="margin:0 0 24px"><a href="' + link + '" style="background:#1f3a5f;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;display:inline-block">Confirm and send my first lesson</a></p>' +
-      '<p style="margin:0;color:#6b6358;font-size:13px">If you didn’t ask for this, just ignore this email and nothing will be sent.</p>', null);
-    MailApp.sendEmail({ to: email, subject: 'Confirm your ' + CONFIG.SITE_NAME + ' reading plan', htmlBody: html, name: CONFIG.SITE_NAME, body: 'Confirm your reading plan: ' + link });
+      '<p style="margin:0;color:#6b6358;font-size:13px">If you didn’t ask for this, just ignore this email and nothing will be sent.</p>', null, row.lang);
+    MailApp.sendEmail({ to: email, subject: SUBJECT_PREFIX_ + 'Confirm your reading plan', htmlBody: html, name: CONFIG.SITE_NAME, body: 'Confirm your reading plan: ' + link });
     return { ok: true, message: 'Almost done — check your inbox for a confirmation link.' };
   } finally {
     lock.releaseLock();
@@ -610,7 +611,7 @@ function sendNext_(sh, row, renderedCache) {
   const n = Number(row.sentCount || 0) + 1;
   const inSeries = rows.filter(function (x) { return x.series === series.name; });
   const pos = inSeries.findIndex(function (x) { return x.id === lesson.id; }) + 1;
-  const subject = lesson.passage + (lesson.heading ? ' — ' + lesson.heading : '');
+  const subject = SUBJECT_PREFIX_ + lesson.passage + (lesson.heading ? ' — ' + lesson.heading : '');
   const nextUp = rows[idx + 1] && rows[idx + 1].series === series.name ? rows[idx + 1] : null;
   const when = row.frequency === 'daily' ? 'tomorrow' : 'next week';
 
@@ -623,7 +624,7 @@ function sendNext_(sh, row, renderedCache) {
   outro = '<p style="margin:24px 0 0;color:#6b6358;font-size:14px">' + outro + '</p>';
 
   MailApp.sendEmail({ to: row.email, subject: subject, name: CONFIG.SITE_NAME,
-    htmlBody: emailShell_(intro + '<div style="font-family:Georgia,serif;font-size:16px;line-height:1.55">' + r.full + '</div>' + outro, planFooter_(row)) });
+    htmlBody: emailShell_(intro + '<div style="font-family:Georgia,serif;font-size:16px;line-height:1.55">' + r.full + '</div>' + outro, planFooter_(row), row.lang) });
 
   row.lastLessonId = lesson.id;
   row.sentCount = String(n);
@@ -658,8 +659,8 @@ function sendCompletion_(row, finishedSeries, rows) {
     }).join('') + '</ul>' +
     '<p style="margin:0;color:#6b6358;font-size:14px">If you’d rather stop here, there’s nothing to do. No more emails will come unless you start a new plan.</p>';
 
-  MailApp.sendEmail({ to: row.email, subject: 'You finished ' + finishedSeries + '. Choose your next reading plan', name: CONFIG.SITE_NAME,
-    htmlBody: emailShell_(html, 'You received this because you finished a ' + CONFIG.SITE_NAME + ' reading plan.') });
+  MailApp.sendEmail({ to: row.email, subject: SUBJECT_PREFIX_ + 'You finished ' + finishedSeries + '. Choose your next reading plan', name: CONFIG.SITE_NAME,
+    htmlBody: emailShell_(html, 'You received this because you finished a ' + CONFIG.SITE_NAME + ' reading plan.', row.lang) });
 }
 
 function planFooter_(row) {
@@ -668,13 +669,31 @@ function planFooter_(row) {
     '<a href="' + CONFIG.SITE_URL + '/unsubscribe/?t=' + row.token + '" style="color:#6b6358">Unsubscribe</a>';
 }
 
-function emailShell_(inner, footer) {
+// Email header graphic per site language (email/header-<code>.png, rendered from the site header): [css width, css height, alt]
+const EMAIL_HEADERS_ = {"en": [453, 99, "Reading His Word — Bible study tools and Sunday School lessons"], "es": [609, 99, "Leyendo Su Palabra — Herramientas de estudio bíblico y lecciones de escuela dominical"], "fr": [519, 99, "Lire Sa Parole — Outils d’étude biblique et leçons d’école du dimanche"], "de": [481, 99, "Sein Wort lesen — Bibelstudienhilfen und Sonntagsschul-Lektionen"], "zh": [234, 99, "读祂的话语 — 研经工具与主日学课程"], "pt": [562, 99, "Lendo a Sua Palavra — Ferramentas de estudo bíblico e lições da Escola Dominical"], "pt-PT": [562, 99, "Ler a Sua Palavra — Ferramentas de estudo bíblico e lições da Escola Dominical"], "it": [550, 99, "Leggere la Sua Parola — Strumenti di studio biblico e lezioni di scuola domenicale"], "nl": [542, 99, "Zijn Woord lezen — Hulpmiddelen voor bijbelstudie en zondagsschoollessen"], "pl": [520, 99, "Czytając Jego Słowo — Narzędzia do studium Biblii i lekcje szkoły niedzielnej"], "uk": [558, 99, "Читаючи Його Слово — Інструменти для вивчення Біблії та уроки недільної школи"], "vi": [513, 99, "Đọc Lời Ngài — Công cụ học Kinh Thánh và bài học Trường Chúa Nhật"], "sw": [535, 99, "Kusoma Neno Lake — Zana za kujifunza Biblia na masomo ya Shule ya Jumapili"], "ht": [459, 99, "Li Pawòl Li — Zouti pou etidye Bib la ak leson Lekòl Dimanch"], "hi": [329, 99, "उसका वचन पढ़ना — बाइबल अध्ययन के साधन और संडे स्कूल के पाठ"], "ar": [341, 99, "قراءة كلمته — أدوات لدراسة الكتاب المقدس ودروس مدرسة الأحد"]};
+const SUBJECT_PREFIX_ = '[Reading His Word] ';   // Dick, Dec 6, 2026: every subject starts with this
+function normLang_(x) {
+  const l = String(x || '').trim();
+  const m = { 'pt-BR': 'pt', 'zh-Hans': 'zh', 'zh-CN': 'zh', 'pt-pt': 'pt-PT' };
+  const c = m[l] || l;
+  return EMAIL_HEADERS_[c] ? c : 'en';
+}
+
+function emailShell_(inner, footer, lang) {
   return '<div style="background:#f6f1e7;padding:24px 12px">' +
     '<div style="max-width:640px;margin:0 auto;background:#fffdf8;border:1px solid #e6dccb;border-radius:10px;padding:28px 28px 20px;color:#2b2620;font-family:Georgia,serif">' +
-    '<p style="margin:0 0 20px;font-size:20px;color:#1f3a5f"><a href="' + CONFIG.SITE_URL + '" style="color:#1f3a5f;text-decoration:none">' + CONFIG.SITE_NAME + '</a></p>' +
+    emailHeader_(lang) +
     inner +
     (footer ? '<hr style="border:none;border-top:1px solid #e6dccb;margin:28px 0 12px"><p style="margin:0;font-size:12px;color:#6b6358;font-family:Arial,sans-serif">' + footer + '</p>' : '') +
     '</div></div>';
+}
+
+function emailHeader_(lang) {
+  const c = normLang_(lang), h = EMAIL_HEADERS_[c];
+  const w = Math.min(h[0], 584), ht = Math.round(h[1] * w / h[0]);
+  const home = CONFIG.SITE_URL + (c === 'en' ? '/' : '/' + c.toLowerCase() + '/');
+  return '<div style="margin:-28px -28px 22px;background:#1f3a5f;border-radius:10px 10px 0 0;text-align:' + (c === 'ar' ? 'right' : 'left') + '">' +
+    '<a href="' + home + '" style="display:inline-block;text-decoration:none"><img src="' + CONFIG.SITE_URL + '/email/header-' + c.toLowerCase() + '.png" width="' + w + '" height="' + ht + '" alt="' + escapeHtml_(h[2]) + '" style="display:block;border:0;max-width:100%;height:auto;color:#ffffff;font-family:Georgia,serif;font-size:20px"></a></div>';
 }
 
 function today_() { return Utilities.formatDate(new Date(), CONFIG.TIMEZONE, 'yyyy-MM-dd'); }
@@ -757,5 +776,5 @@ function escapeHtml_(s) {
 function testWeeklyEmailToMe() {
   const lesson = getIndex_().filter(function (r) { return r.date; }).sort(function (a, b) { return a.date < b.date ? -1 : 1; }).pop();
   const r = renderDoc_(lesson.id);
-  MailApp.sendEmail({ to: Session.getEffectiveUser().getEmail(), subject: '[Test] This Sunday: ' + lesson.passage, htmlBody: emailShell_(r.full, 'Test email'), name: CONFIG.SITE_NAME });
+  MailApp.sendEmail({ to: Session.getEffectiveUser().getEmail(), subject: SUBJECT_PREFIX_ + '[Test] This Sunday: ' + lesson.passage, htmlBody: emailShell_(r.full, 'Test email'), name: CONFIG.SITE_NAME });
 }
