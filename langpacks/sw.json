@@ -60,7 +60,19 @@
   "helpEty": "Asili na matumizi: mzizi wa neno hili, maneno mengine yenye mzizi huo, na jinsi tafsiri zinavyolitafsiri.",
   "helpXref": "Marejeo mtambuka: mistari mingine yenye somo sawa na mstari huu. Gusa mmoja kuusoma.",
   "helpSpeak": "Kitufe cha spika hutamka neno kwa sauti.",
-  "helpComm": "Maelezo: maelezo juu ya kifungu hiki ya mfafanuzi aliyechaguliwa kwenye orodha. ✕ huficha sehemu hii; kisanduku cha Maelezo juu huirudisha."
+  "helpComm": "Maelezo: maelezo juu ya kifungu hiki ya mfafanuzi aliyechaguliwa kwenye orodha. ✕ huficha sehemu hii; kisanduku cha Maelezo juu huirudisha.",
+  "lxxHead": "Tafsiri katika Septuaginta",
+  "lxxNote": "Jinsi Septuaginta, tafsiri ya Kigiriki ya Agano la Kale iliyofanywa kuanzia karne ya 3 K.K., ilivyotafsiri neno hili la Kiebrania. Ni ushahidi wa kihistoria wa jinsi maneno yalivyoeleweka, si Maandiko. Hesabu zimepatikana kwa kulinganisha kwa kompyuta na ni za makadirio.",
+  "lxxHeadG": "Katika Septuaginta",
+  "lxxNoteG": "Maneno ya Kiebrania ambayo Septuaginta, tafsiri ya Kigiriki ya Agano la Kale kuanzia karne ya 3 K.K., ilitafsiri kwa neno hili la Kigiriki. Ushahidi wa kihistoria, si Maandiko; hesabu zimepatikana kwa kompyuta na ni za makadirio.",
+  "lxxNoteAS": "Maneno ya Kigiriki ambayo Septuaginta hutumia hasa kwa neno hili la Kiebrania (kwa mujibu wa kamusi ya Abbott-Smith). Ushahidi wa kihistoria, si Maandiko.",
+  "lxxNoteASG": "Maneno ya Kiebrania ambayo Septuaginta hutafsiri kwa neno hili la Kigiriki (kwa mujibu wa kamusi ya Abbott-Smith). Ushahidi wa kihistoria, si Maandiko.",
+  "helpLxx": "Pia inaonyesha jinsi Septuaginta, tafsiri ya kale ya Kigiriki, ilivyolitafsiri neno.",
+  "sermons": "Mahubiri",
+  "sermonsAll": "Mahubiri yote",
+  "sermonsNote": "Mahubiri ya zamani yaliyohubiriwa juu ya kifungu hiki (kwa Kiingereza).",
+  "sermonsOn": "Mahubiri juu ya {0}",
+  "sermonsElse": "Mahubiri mengine juu ya {0}"
  },
  "books": {
   "Gen": "Mwanzo",

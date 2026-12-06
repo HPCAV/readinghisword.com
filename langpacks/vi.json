@@ -60,7 +60,19 @@
   "helpEty": "Nguồn gốc và cách dùng: gốc của từ này, các từ khác cùng gốc, và cách các bản dịch dịch từ này.",
   "helpXref": "Câu tham chiếu: các câu khác cùng chủ đề với câu này. Chạm vào để đọc.",
   "helpSpeak": "Nút loa đọc to từ này.",
-  "helpComm": "Giải nghĩa: ghi chú về đoạn này của nhà giải kinh chọn trong danh sách. ✕ ẩn khung này; ô Giải nghĩa ở trên cùng sẽ hiện lại."
+  "helpComm": "Giải nghĩa: ghi chú về đoạn này của nhà giải kinh chọn trong danh sách. ✕ ẩn khung này; ô Giải nghĩa ở trên cùng sẽ hiện lại.",
+  "lxxHead": "Cách dịch trong bản Bảy Mươi",
+  "lxxNote": "Bản Bảy Mươi (Septuaginta), bản dịch Cựu Ước sang tiếng Hy Lạp làm từ khoảng thế kỷ thứ 3 TC, đã dịch từ Hê-bơ-rơ này ra sao. Đây là một chứng cứ lịch sử về cách người xưa hiểu các từ, không phải Kinh Thánh. Số lần do máy tính đối chiếu nên chỉ gần đúng.",
+  "lxxHeadG": "Trong bản Bảy Mươi",
+  "lxxNoteG": "Những từ Hê-bơ-rơ mà bản Bảy Mươi, bản dịch Cựu Ước sang tiếng Hy Lạp từ khoảng thế kỷ thứ 3 TC, đã dịch bằng từ Hy Lạp này. Chứng cứ lịch sử, không phải Kinh Thánh; số lần do máy tính đối chiếu nên chỉ gần đúng.",
+  "lxxNoteAS": "Những từ Hy Lạp mà bản Bảy Mươi chủ yếu dùng cho từ Hê-bơ-rơ này (theo từ điển Abbott-Smith). Chứng cứ lịch sử, không phải Kinh Thánh.",
+  "lxxNoteASG": "Những từ Hê-bơ-rơ mà bản Bảy Mươi dịch bằng từ Hy Lạp này (theo từ điển Abbott-Smith). Chứng cứ lịch sử, không phải Kinh Thánh.",
+  "helpLxx": "Mục này cũng cho thấy bản Bảy Mươi, một bản dịch Hy Lạp cổ, đã dịch từ ấy ra sao.",
+  "sermons": "Bài giảng",
+  "sermonsAll": "Tất cả bài giảng",
+  "sermonsNote": "Những bài giảng kinh điển về phân đoạn này (bằng tiếng Anh).",
+  "sermonsOn": "Bài giảng về {0}",
+  "sermonsElse": "Các bài giảng khác về {0}"
  },
  "books": {
   "Gen": "Sáng-thế Ký",

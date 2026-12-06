@@ -60,7 +60,19 @@
   "helpEty": "Herkomst en gebruik: de stam waaruit dit woord komt, andere woorden van dezelfde stam en hoe vertalingen het weergeven.",
   "helpXref": "Kruisverwijzingen: andere verzen over hetzelfde onderwerp als dit vers. Tik erop om het te lezen.",
   "helpSpeak": "De luidsprekerknop spreekt het woord hardop uit.",
-  "helpComm": "Commentaar: aantekeningen bij dit gedeelte van de commentator die in het menu gekozen is. ✕ verbergt dit paneel; het vakje Commentaar bovenaan haalt het terug."
+  "helpComm": "Commentaar: aantekeningen bij dit gedeelte van de commentator die in het menu gekozen is. ✕ verbergt dit paneel; het vakje Commentaar bovenaan haalt het terug.",
+  "lxxHead": "Weergave in de Septuaginta",
+  "lxxNote": "Hoe de Septuaginta, een Griekse vertaling van het Oude Testament vanaf de 3e eeuw v.Chr., dit Hebreeuwse woord weergaf. Het is een historisch getuigenis van hoe de woorden werden begrepen, geen Schrift. De aantallen komen uit een koppeling door de computer en zijn bij benadering.",
+  "lxxHeadG": "In de Septuaginta",
+  "lxxNoteG": "Hebreeuwse woorden die de Septuaginta, een Griekse vertaling van het Oude Testament vanaf de 3e eeuw v.Chr., met dit Griekse woord weergaf. Een historisch getuigenis, geen Schrift; de aantallen komen uit een koppeling door de computer en zijn bij benadering.",
+  "lxxNoteAS": "Griekse woorden die de Septuaginta vooral voor dit Hebreeuwse woord gebruikt (volgens het lexicon van Abbott-Smith). Een historisch getuigenis, geen Schrift.",
+  "lxxNoteASG": "Hebreeuwse woorden die de Septuaginta met dit Griekse woord vertaalt (volgens het lexicon van Abbott-Smith). Een historisch getuigenis, geen Schrift.",
+  "helpLxx": "Ook ziet u hoe de Septuaginta, een oude Griekse vertaling, het woord weergaf.",
+  "sermons": "Preken",
+  "sermonsAll": "Alle preken",
+  "sermonsNote": "Klassieke preken over dit gedeelte (in het Engels).",
+  "sermonsOn": "Preken over {0}",
+  "sermonsElse": "Andere preken over {0}"
  },
  "books": {
   "Gen": "Genesis",

@@ -60,7 +60,19 @@
   "helpEty": "Etymologia i użycie: rdzeń, od którego pochodzi to słowo, inne słowa z tego samego rdzenia i sposób, w jaki oddają je przekłady.",
   "helpXref": "Odnośniki: inne wersety na ten sam temat co ten werset. Dotknij, aby przeczytać.",
   "helpSpeak": "Przycisk głośnika wymawia słowo na głos.",
-  "helpComm": "Komentarz: uwagi do tego fragmentu autora wybranego w menu. ✕ ukrywa ten panel; pole Komentarz u góry przywraca go."
+  "helpComm": "Komentarz: uwagi do tego fragmentu autora wybranego w menu. ✕ ukrywa ten panel; pole Komentarz u góry przywraca go.",
+  "lxxHead": "Przekład w Septuagincie",
+  "lxxNote": "Jak Septuaginta, grecki przekład Starego Testamentu powstały od III wieku przed Chr., oddała to hebrajskie słowo. To świadectwo historyczne o tym, jak rozumiano słowa, a nie Pismo. Liczby pochodzą z dopasowania komputerowego i są przybliżone.",
+  "lxxHeadG": "W Septuagincie",
+  "lxxNoteG": "Hebrajskie słowa, które Septuaginta, grecki przekład Starego Testamentu od III wieku przed Chr., oddała tym greckim słowem. Świadectwo historyczne, nie Pismo; liczby pochodzą z dopasowania komputerowego i są przybliżone.",
+  "lxxNoteAS": "Greckie słowa, których Septuaginta używa najczęściej dla tego hebrajskiego słowa (według leksykonu Abbotta-Smitha). Świadectwo historyczne, nie Pismo.",
+  "lxxNoteASG": "Hebrajskie słowa, które Septuaginta tłumaczy tym greckim słowem (według leksykonu Abbotta-Smitha). Świadectwo historyczne, nie Pismo.",
+  "helpLxx": "Pokazuje też, jak Septuaginta, starożytny przekład grecki, oddała to słowo.",
+  "sermons": "Kazania",
+  "sermonsAll": "Wszystkie kazania",
+  "sermonsNote": "Klasyczne kazania wygłoszone na podstawie tego fragmentu (po angielsku).",
+  "sermonsOn": "Kazania na temat {0}",
+  "sermonsElse": "Inne kazania na temat {0}"
  },
  "books": {
   "Gen": "1 Mojżeszowa",

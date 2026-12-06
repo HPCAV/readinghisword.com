@@ -67,7 +67,12 @@
   "lxxNoteG": "Mots hébreux que la Septante, traduction grecque de l’Ancien Testament à partir du IIIe siècle av. J.-C., a rendus par ce mot grec. Témoin historique, non l’Écriture ; les nombres viennent d’un appariement par ordinateur et sont approximatifs.",
   "lxxNoteAS": "Mots grecs que la Septante emploie surtout pour ce mot hébreu (d’après le lexique d’Abbott-Smith). Témoin historique, non l’Écriture.",
   "lxxNoteASG": "Mots hébreux que la Septante traduit par ce mot grec (d’après le lexique d’Abbott-Smith). Témoin historique, non l’Écriture.",
-  "helpLxx": "Il montre aussi comment la Septante, ancienne traduction grecque, a rendu le mot."
+  "helpLxx": "Il montre aussi comment la Septante, ancienne traduction grecque, a rendu le mot.",
+  "sermons": "Sermons",
+  "sermonsAll": "Tous les sermons",
+  "sermonsNote": "Sermons classiques prêchés sur ce passage (en anglais).",
+  "sermonsOn": "Sermons sur {0}",
+  "sermonsElse": "Autres sermons sur {0}"
  },
  "books": {
   "Gen": "Genèse",

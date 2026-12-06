@@ -1208,12 +1208,44 @@
     }
     return { verse: best, html: best.comm[cid], range: range || (cnum + ":" + best.v), covers: covers };
   }
+  /* Sermons on this chapter (Dick, Dec 5, 2026): data/sermons/<book-slug>.json, {"<ch>": [{id,title,ref,v1,v2,vol,no}]};
+     each sermon is a static page sermons/<id>.html. Sermons on the chosen verse are listed first. */
+  var sermonCache = {};
+  function renderSermons() {
+    var card = $("sermonCard"), body = $("serBody");
+    if (!card || !body || !state.chapter) return;
+    var bk = curBook(), slug = bk.slug, c = state.c, v = state.v;
+    var key = slug + "|" + c + "|" + v + "|" + state.mode;
+    if (body.dataset.key === key) return;
+    var show = function (list) {
+      if (body.dataset.pending !== key) return;
+      body.dataset.key = key;
+      if (!list || !list.length) { card.hidden = true; body.innerHTML = ""; return; }
+      var on = [], other = [];
+      list.forEach(function (x) { (state.mode === "verse" && v >= (x.v1 || 1) && v <= (x.v2 || x.v1 || 999) ? on : other).push(x); });
+      var li = function (x) {
+        // Until our own original-text edition is built from the scans (Dick, Dec 5), sermons open at CCEL (x.url).
+        var href = x.url || ("sermons/" + encodeURIComponent(x.id) + ".html");
+        return '<li><a href="' + esc(href) + '"' + (x.url ? ' target="_blank" rel="noopener"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(x.ref || "") +
+          " · Spurgeon" + (x.no ? " · No. " + esc(x.no) : "") + (x.url ? " · CCEL" : "") + "</small></li>";
+      };
+      var html = "";
+      if (on.length) html += "<h3>" + esc(T("sermonsOn", curName() + " " + c + ":" + v)) + '</h3><ul class="sermon-list">' + on.map(li).join("") + "</ul>";
+      if (other.length) html += "<h3>" + esc(T(on.length ? "sermonsElse" : "sermonsOn", curName() + " " + c)) + '</h3><ul class="sermon-list">' + other.slice(0, 60).map(li).join("") + "</ul>";
+      body.innerHTML = html; card.hidden = false;
+    };
+    body.dataset.pending = key;
+    if (sermonCache[slug]) { show(sermonCache[slug][c]); return; }
+    fetch("data/sermons/" + slug + ".json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+      .then(function (d) { sermonCache[slug] = d || {}; show(sermonCache[slug][c]); });
+  }
   function renderCommentary() {
     var body = $("commBody");
     var cid = effComm();
     var info = commInfo(cid);
     updateBioLink();
     updateStudyLayout();
+    renderSermons();
     if (commOff()) { body.innerHTML = ""; return; }
     if (!cid) { body.innerHTML = '<p class="note">No commentary is available for ' + esc(curName()) + " " + state.c + ".</p>"; return; }
     if (cid === DICK.id) { renderDick(body); return; }
@@ -1465,7 +1497,7 @@
   /* Help icons (Dick, Dec 5, 2026): a faded "?" beside the panel's close button opens a few plain lines on what the
      panel is for. In the word panel the text follows the open tab. */
   var HELPKEY = { lex: "helpLex", conc: "helpConc", ety: "helpEty", xref: "helpXref" };
-  function wordHelpText() { return T(HELPKEY[state.wordTab] || "helpLex") + " " + T("helpSpeak"); }
+  function wordHelpText() { return T(HELPKEY[state.wordTab] || "helpLex") + (state.wordTab === "ety" ? " " + T("helpLxx") : "") + " " + T("helpSpeak"); }
   function wireHelp(btn, box, textFn) {
     if (!btn || !box) return;
     btn.title = T("helpBtn"); btn.setAttribute("aria-label", T("helpBtn"));
@@ -1588,17 +1620,39 @@
       out.push("<h3>Forms</h3>");
       out.push('<ul class="chips">' + d.forms.slice(0, 60).map(function (f) { return '<li><span lang="' + wordLang(state.word) + '">' + esc(f[0]) + "</span> <small class=\"muted\">" + esc(f[1]) + "×</small></li>"; }).join("") + "</ul>");
     }
-    if (d.lxx && d.lxx.length && /^H/.test(state.word)) {
-      out.push("<h3>Septuagint bridge</h3><p class=\"note\">Greek words the Septuagint chiefly uses for this Hebrew word (from Abbott-Smith's lexicon).</p>");
+    // Septuagint renderings (Dick, Dec 5, 2026): a historical witness, not Scripture; never listed among the translations.
+    var lxxRefs = function (refs) {
+      return (refs || []).length ? ' <span class="lxx-eg">' + refs.map(function (r) { return refHtml(r); }).join(", ") + "</span>" : "";
+    };
+    var lxxMax = 1;
+    if (d.lxxr && d.lxxr.length && /^H/.test(state.word)) {
+      out.push("<h3>" + esc(T("lxxHead")) + '</h3><p class="note">' + esc(T("lxxNote")) + "</p>");
+      d.lxxr.forEach(function (r) { lxxMax = Math.max(lxxMax, r[3]); });
+      out.push('<ul class="lxx-list">' + d.lxxr.map(function (r) {
+        var gk = '<span class="greek" lang="grc">' + esc(r[0]) + "</span>";
+        return "<li>" + (r[1] ? '<button type="button" class="linkish" data-open="' + esc(normS(r[1])) + '">' + gk + "</button>" : gk) +
+          ' <small class="muted">' + esc(r[1] || "") + (r[2] ? " · " + esc(r[2]) : "") + "</small>" +
+          ' <span class="lxx-n"><span class="lxx-bar" style="width:' + Math.max(3, Math.round(60 * r[3] / lxxMax)) + 'px"></span>' + r[3] + "×</span>" + lxxRefs(r[4]) + "</li>";
+      }).join("") + "</ul>");
+    } else if (d.lxxh && d.lxxh.length && /^G/.test(state.word)) {
+      out.push("<h3>" + esc(T("lxxHeadG")) + '</h3><p class="note">' + esc(T("lxxNoteG")) + "</p>");
+      d.lxxh.forEach(function (r) { lxxMax = Math.max(lxxMax, r[3]); });
+      out.push('<ul class="lxx-list">' + d.lxxh.map(function (r) {
+        return '<li><button type="button" class="linkish" data-open="' + esc(normS(r[0])) + '"><span class="hebrew" lang="he" dir="rtl">' + esc(r[1] || r[0]) + "</span></button>" +
+          ' <small class="muted">' + esc(r[0]) + (r[2] ? " · " + esc(r[2]) : "") + "</small>" +
+          ' <span class="lxx-n"><span class="lxx-bar" style="width:' + Math.max(3, Math.round(60 * r[3] / lxxMax)) + 'px"></span>' + r[3] + "×</span>" + lxxRefs(r[4]) + "</li>";
+      }).join("") + "</ul>");
+    } else if (d.lxx && d.lxx.length && /^H/.test(state.word)) {
+      out.push("<h3>" + esc(T("lxxHead")) + '</h3><p class="note">' + esc(T("lxxNoteAS")) + "</p>");
       out.push(d.lxx.map(function (g) {
-        return '<div class="bridge"><span class="hebrew" lang="he" dir="rtl">' + esc(d.lemma || "") + '</span><span class="arrow" aria-label="corresponds to">↔</span>' +
+        return '<div class="bridge"><span class="hebrew" lang="he" dir="rtl">' + esc(d.lemma || "") + '</span><span class="arrow" aria-hidden="true">↔</span>' +
           '<button type="button" class="linkish" data-open="' + esc(normS(g.s)) + '"><span class="greek" lang="grc">' + esc(g.lemma || g.s) + '</span></button> <small class="muted">' + esc(g.s || "") + (g.gloss ? " · " + esc(g.gloss) : "") + "</small></div>";
       }).join(""));
     } else if (d.lxx && d.lxx.length) {
-      out.push("<h3>Septuagint bridge</h3><p class=\"note\">Hebrew words the Septuagint translates with this Greek word.</p>");
+      out.push("<h3>" + esc(T("lxxHeadG")) + '</h3><p class="note">' + esc(T("lxxNoteASG")) + "</p>");
       out.push(d.lxx.map(function (h) {
         return '<div class="bridge"><span class="hebrew" lang="he" dir="rtl">' + esc(h.lemma || "") + '</span> <small class="muted">' + esc(h.h || "") + (h.gloss ? " · " + esc(h.gloss) : "") +
-          '</small><span class="arrow" aria-label="corresponds to">↔</span><span class="greek" lang="grc">' + esc(d.lemma || "") + "</span></div>";
+          '</small><span class="arrow" aria-hidden="true">↔</span><span class="greek" lang="grc">' + esc(d.lemma || "") + "</span></div>";
       }).join(""));
     }
     tp.innerHTML = out.join("");

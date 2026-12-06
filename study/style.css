@@ -510,3 +510,22 @@ button.speak.playing { background: var(--navy); color: #fff; border-color: var(-
 .wp-head .help-q { align-self: flex-start; margin: 4px 6px 0 auto; }
 .help-box { margin: 6px 0 10px; padding: 8px 10px; border-left: 3px solid #d4a94e; background: rgba(212,169,78,.10); font: 14px/1.45 Inter, system-ui, sans-serif; }
 @media print { .help-q, .help-box { display: none !important; } }
+
+/* Septuagint renderings (word panel, Etymology & usage tab) */
+.lxx-list { list-style: none; padding: 0; margin: .3em 0 1em; }
+.lxx-list li { padding: .35em 0; border-bottom: 1px solid rgba(31,58,95,.1); line-height: 1.5; }
+.lxx-list .greek, .lxx-list .hebrew { font-size: 1.15em; }
+.lxx-n { display: inline-flex; align-items: center; gap: .35em; margin-left: .4em; font-family: Inter, system-ui, sans-serif; font-size: .85em; color: #1f3a5f; }
+.lxx-bar { display: inline-block; height: .55em; background: #d4a94e; border-radius: 2px; }
+.lxx-eg { display: block; font-size: .85em; color: #5b6472; }
+.lxx-eg a { color: inherit; }
+@media print { .lxx-bar { border: 1px solid #999; } }
+
+/* Sermons card */
+.sermons .card-head { display: flex; align-items: baseline; justify-content: space-between; gap: .6em; }
+.sermon-all { font-family: Inter, system-ui, sans-serif; font-size: .85em; color: #1f3a5f; }
+.sermon-list { list-style: none; padding: 0; margin: .2em 0 1em; }
+.sermon-list li { padding: .4em 0; border-bottom: 1px solid rgba(31,58,95,.1); line-height: 1.45; }
+.sermon-list a { color: #1f3a5f; font-weight: 600; }
+.sermons h3 { font-size: 1.05em; margin: .8em 0 .2em; }
+@media print { .sermons { display: none; } }

@@ -60,7 +60,19 @@
   "helpEty": "Orijin ak itilizasyon: rasin mo sa a soti, lòt mo ki fèt ak menm rasin nan, ak kijan tradiksyon yo tradui l.",
   "helpXref": "Referans kwaze: lòt vèsè ki pale sou menm sijè ak vèsè sa a. Tape sou youn pou li l.",
   "helpSpeak": "Bouton opalè a di mo a byen fò.",
-  "helpComm": "Kòmantè: nòt sou pasaj sa a pa kòmantatè ou chwazi nan meni an. ✕ kache pano sa a; bwat Kòmantè anlè a fè l parèt ankò."
+  "helpComm": "Kòmantè: nòt sou pasaj sa a pa kòmantatè ou chwazi nan meni an. ✕ kache pano sa a; bwat Kòmantè anlè a fè l parèt ankò.",
+  "lxxHead": "Tradiksyon nan Septant lan",
+  "lxxNote": "Kijan Septant lan, yon tradiksyon grèk Ansyen Testaman an yo te fè depi anviwon 3yèm syèk anvan Jezikri, te tradui mo ebre sa a. Se yon temwen istorik sou jan yo te konprann mo yo, se pa Ekriti. Kantite yo soti nan yon konparezon òdinatè, yo pa egzak.",
+  "lxxHeadG": "Nan Septant lan",
+  "lxxNoteG": "Mo ebre Septant lan, yon tradiksyon grèk Ansyen Testaman an depi anviwon 3yèm syèk anvan Jezikri, te tradui ak mo grèk sa a. Temwen istorik, se pa Ekriti; kantite yo soti nan yon konparezon òdinatè, yo pa egzak.",
+  "lxxNoteAS": "Mo grèk Septant lan sitou itilize pou mo ebre sa a (dapre leksik Abbott-Smith). Temwen istorik, se pa Ekriti.",
+  "lxxNoteASG": "Mo ebre Septant lan tradui ak mo grèk sa a (dapre leksik Abbott-Smith). Temwen istorik, se pa Ekriti.",
+  "helpLxx": "Li montre tou kijan Septant lan, yon ansyen tradiksyon grèk, te tradui mo a.",
+  "sermons": "Prèch",
+  "sermonsAll": "Tout prèch yo",
+  "sermonsNote": "Prèch klasik yo te preche sou pasaj sa a (an anglè).",
+  "sermonsOn": "Prèch sou {0}",
+  "sermonsElse": "Lòt prèch sou {0}"
  },
  "books": {
   "Gen": "Jenèz",

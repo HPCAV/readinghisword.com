@@ -60,7 +60,19 @@
   "helpEty": "Etimologia e uso: a raiz de onde vem esta palavra, outras palavras formadas da mesma raiz e o modo como as traduções a vertem.",
   "helpXref": "Referências cruzadas: outros versículos sobre o mesmo assunto deste. Toque num para o ler.",
   "helpSpeak": "O botão do altifalante diz a palavra em voz alta.",
-  "helpComm": "Comentário: notas sobre esta passagem do comentador escolhido no menu. ✕ esconde este painel; a caixa Comentário no topo volta a mostrá-lo."
+  "helpComm": "Comentário: notas sobre esta passagem do comentador escolhido no menu. ✕ esconde este painel; a caixa Comentário no topo volta a mostrá-lo.",
+  "lxxHead": "Traduções na Septuaginta",
+  "lxxNote": "Como a Septuaginta, uma tradução grega do Antigo Testamento feita a partir do século III a.C., traduziu esta palavra hebraica. É um testemunho histórico de como as palavras eram entendidas, não Escritura. As contagens resultam de uma correspondência feita por computador e são aproximadas.",
+  "lxxHeadG": "Na Septuaginta",
+  "lxxNoteG": "Palavras hebraicas que a Septuaginta, uma tradução grega do Antigo Testamento do século III a.C. em diante, traduziu com esta palavra grega. Testemunho histórico, não Escritura; as contagens resultam de uma correspondência feita por computador e são aproximadas.",
+  "lxxNoteAS": "Palavras gregas que a Septuaginta usa sobretudo para esta palavra hebraica (segundo o léxico de Abbott-Smith). Testemunho histórico, não Escritura.",
+  "lxxNoteASG": "Palavras hebraicas que a Septuaginta traduz com esta palavra grega (segundo o léxico de Abbott-Smith). Testemunho histórico, não Escritura.",
+  "helpLxx": "Mostra também como a Septuaginta, uma antiga tradução grega, traduziu a palavra.",
+  "sermons": "Sermões",
+  "sermonsAll": "Todos os sermões",
+  "sermonsNote": "Sermões clássicos pregados sobre esta passagem (em inglês).",
+  "sermonsOn": "Sermões sobre {0}",
+  "sermonsElse": "Outros sermões sobre {0}"
  },
  "books": {
   "Gen": "Génesis",

@@ -60,7 +60,19 @@
   "helpEty": "Etimologia e uso: la radice da cui deriva questa parola, altre parole formate dalla stessa radice e come le traduzioni la rendono.",
   "helpXref": "Riferimenti incrociati: altri versetti sullo stesso argomento di questo. Toccane uno per leggerlo.",
   "helpSpeak": "Il pulsante dell’altoparlante pronuncia la parola ad alta voce.",
-  "helpComm": "Commentario: note su questo passo del commentatore scelto nel menu. ✕ nasconde questo riquadro; la casella Commentario in alto lo fa ricomparire."
+  "helpComm": "Commentario: note su questo passo del commentatore scelto nel menu. ✕ nasconde questo riquadro; la casella Commentario in alto lo fa ricomparire.",
+  "lxxHead": "Traduzioni nella Settanta",
+  "lxxNote": "Come la Settanta, traduzione greca dell’Antico Testamento fatta a partire dal III secolo a.C., ha reso questa parola ebraica. È una testimonianza storica di come le parole erano intese, non Scrittura. I conteggi derivano da un abbinamento al computer e sono approssimativi.",
+  "lxxHeadG": "Nella Settanta",
+  "lxxNoteG": "Parole ebraiche che la Settanta, traduzione greca dell’Antico Testamento dal III secolo a.C. in poi, ha reso con questa parola greca. Testimonianza storica, non Scrittura; i conteggi derivano da un abbinamento al computer e sono approssimativi.",
+  "lxxNoteAS": "Parole greche che la Settanta usa soprattutto per questa parola ebraica (secondo il lessico di Abbott-Smith). Testimonianza storica, non Scrittura.",
+  "lxxNoteASG": "Parole ebraiche che la Settanta traduce con questa parola greca (secondo il lessico di Abbott-Smith). Testimonianza storica, non Scrittura.",
+  "helpLxx": "Mostra anche come la Settanta, un’antica traduzione greca, ha reso la parola.",
+  "sermons": "Sermoni",
+  "sermonsAll": "Tutti i sermoni",
+  "sermonsNote": "Sermoni classici predicati su questo passo (in inglese).",
+  "sermonsOn": "Sermoni su {0}",
+  "sermonsElse": "Altri sermoni su {0}"
  },
  "books": {
   "Gen": "Genesi",

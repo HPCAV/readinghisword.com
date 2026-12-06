@@ -67,7 +67,12 @@
   "lxxNoteG": "Hebräische Wörter, die die Septuaginta, eine griechische Übersetzung des Alten Testaments ab dem 3. Jahrhundert v. Chr., mit diesem griechischen Wort wiedergab. Ein geschichtliches Zeugnis, nicht Heilige Schrift; die Zahlen beruhen auf einer Zuordnung per Computer und sind ungefähr.",
   "lxxNoteAS": "Griechische Wörter, die die Septuaginta vor allem für dieses hebräische Wort gebraucht (nach dem Lexikon von Abbott-Smith). Ein geschichtliches Zeugnis, nicht Heilige Schrift.",
   "lxxNoteASG": "Hebräische Wörter, die die Septuaginta mit diesem griechischen Wort übersetzt (nach dem Lexikon von Abbott-Smith). Ein geschichtliches Zeugnis, nicht Heilige Schrift.",
-  "helpLxx": "Außerdem zeigt es, wie die Septuaginta, eine alte griechische Übersetzung, das Wort wiedergab."
+  "helpLxx": "Außerdem zeigt es, wie die Septuaginta, eine alte griechische Übersetzung, das Wort wiedergab.",
+  "sermons": "Predigten",
+  "sermonsAll": "Alle Predigten",
+  "sermonsNote": "Klassische Predigten über diesen Abschnitt (auf Englisch).",
+  "sermonsOn": "Predigten über {0}",
+  "sermonsElse": "Weitere Predigten über {0}"
  },
  "books": {
   "Gen": "1. Mose",
