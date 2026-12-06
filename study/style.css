@@ -554,3 +554,6 @@ a.dict:hover, a.dict:focus { color: #1f3a5f; text-decoration-style: solid; }
 .harm tr.today td { background: #f6f1e7; border-left: 3px solid #d4a94e; }
 .harm tr:target td { background: #f6f1e7; }
 @media (max-width: 640px) { .harm { font-size: .82em; } .harm td a { white-space: normal; } }
+.dict-tabs { font-family: Inter, system-ui, sans-serif; font-size: .85em; margin: 0 0 .6em; }
+.dict-tabs a { color: #1f3a5f; }
+.dict-entry h4 { font-size: 1em; margin: 1em 0 .3em; color: #1f3a5f; }

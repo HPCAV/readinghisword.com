@@ -16,15 +16,15 @@
 <meta name="apple-mobile-web-app-title" content="His Word">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="stylesheet" href="/study/fonts/fonts.css">
-<link rel="stylesheet" href="style.css?v=20261205k1">
+<link rel="stylesheet" href="style.css?v=20261205l1">
 <link rel="stylesheet" href="pwa.css?v=20261204">
 </head>
 <body>
-<a class="skip" href="#reader">Skip to the text</a>
+<a class="skip" href="#reader" data-i="skipText">Skip to the text</a>
 
 <header class="masthead">
   <div class="wrap masthead-inner">
-    <a class="brand" href="/study/" aria-label="Reading His Word Study Tools: back to your passage">
+    <a class="brand" href="/study/" aria-label="Reading His Word Study Tools: back to your passage" data-i-aria="brandAria">
       <svg class="mark" viewBox="0 0 64 64" width="48" height="48" aria-hidden="true" focusable="false">
         <rect width="64" height="64" rx="14" fill="#1f3a5f"/>
         <path d="M32 9c4.6 5.2 6.4 9.2 6.4 12.6A6.4 6.4 0 0 1 32 28a6.4 6.4 0 0 1-6.4-6.4C25.6 18.2 27.4 14.2 32 9z" fill="#d4a94e"/>
@@ -49,7 +49,7 @@
     </div>
   </div>
   <!-- [PWA] the app's own sections (desktop); phones use the tab bar at the bottom -->
-  <nav class="appnav" aria-label="Study Tools sections">
+  <nav class="appnav" aria-label="Study Tools sections" data-i-aria="appSections">
     <div class="wrap appnav-inner">
       <a href="#/app/study" data-tab="study" class="active" aria-current="page" data-i="passage">Passage</a>
       <a href="#/app/today" data-tab="today" data-i="readingPlan">Reading plan</a>
@@ -61,18 +61,18 @@
   </nav>
 </header>
 
-<nav class="toolbar" aria-label="Passage and display options">
+<nav class="toolbar" aria-label="Passage and display options" data-i-aria="toolbarAria">
   <div class="wrap toolbar-inner">
     <div class="tgroup nav-group">
       <button type="button" class="btn icon" id="prevCh" aria-label="Previous chapter" data-i-aria="prevCh">&#8249;</button>
       <!-- [MODES] one passage box: "John 3" (chapter), "John 3:16" (verse), "John 3:16-18" (range) -->
       <form class="refbox" id="refForm" role="search" autocomplete="off">
-        <label class="sr-only" for="refInput">Passage</label>
+        <label class="sr-only" for="refInput" data-i="passage">Passage</label>
         <div class="refwrap">
           <input id="refInput" class="sel ref-input" type="text" enterkeyhint="go" spellcheck="false" autocapitalize="words" autocomplete="off"
                  placeholder="John 3:16, Gen 1, Rom 8:28–39" data-i-ph="refPh" role="combobox" aria-autocomplete="list" aria-expanded="false"
                  aria-controls="refList" aria-describedby="refMsg">
-          <ul id="refList" class="ref-pop" role="listbox" aria-label="Books" hidden></ul>
+          <ul id="refList" class="ref-pop" role="listbox" aria-label="Books" data-i-aria="books" hidden></ul>
         </div>
         <button type="submit" class="btn primary go-btn" data-i="go">Go</button>
       </form>
@@ -101,7 +101,7 @@
     <div class="card-head">
       <h2 id="curTitle" class="card-title" data-i="interlinear">Interlinear</h2>
       <a class="btn small read-all" id="readAll" href="#/john/1" hidden data-i="readAll">Read all</a>
-      <div class="vstep" role="group" aria-label="Step through verses">
+      <div class="vstep" role="group" aria-label="Step through verses" data-i-aria="stepVerses">
         <button type="button" class="btn small" id="prevV" aria-label="Previous verse" title="Previous verse" data-i-aria="prevV" data-i-title="prevV"><span aria-hidden="true">&#8249;</span></button>
         <button type="button" class="btn small" id="nextV" aria-label="Next verse" title="Next verse" data-i-aria="nextV" data-i-title="nextV"><span aria-hidden="true">&#8250;</span></button>
       </div>
@@ -117,7 +117,7 @@
     <h1 id="chTitle" class="ch-title">John</h1>
     <div id="parallel" class="parallel" translate="no"></div>
     <!-- the same passage box at the foot of the passage, so readers needn't scroll back up (Dick, Dec 4, 2026) -->
-    <nav class="bottom-nav" aria-label="Passage navigation (bottom)">
+    <nav class="bottom-nav" aria-label="Passage navigation (bottom)" data-i-aria="bottomNav">
       <button type="button" class="btn icon" id="prevChB" aria-label="Previous chapter" data-i-aria="prevCh">&#8249;</button>
       <form class="refbox" id="refFormB" autocomplete="off">
         <label class="sr-only" for="refInputB" data-i="passage">Passage</label>
@@ -130,7 +130,7 @@
     <div id="liveNotices" class="live-notices" hidden></div>
   </section>
 
-  <aside class="study" id="study" aria-label="Study helps">
+  <aside class="study" id="study" aria-label="Study helps" data-i-aria="studyHelps">
     <section id="wordPanel" class="card wordpanel" hidden aria-labelledby="wpTitle" role="region"></section>
     <section class="card dictcard" id="dictCard" hidden aria-labelledby="dictTitle">
       <div class="card-head">
@@ -142,13 +142,13 @@
     <section class="card commentary" aria-labelledby="commTitle">
       <div class="card-head">
         <h2 id="commTitle" class="card-title" data-i="commentary">Commentary</h2>
-        <label class="sr-only" for="commSel">Commentary</label>
+        <label class="sr-only" for="commSel" data-i="commentary">Commentary</label>
         <select id="commSel" class="sel"></select>
-        <button type="button" class="help-q" id="commHelp" aria-expanded="false" aria-controls="commHelpBox" aria-label="What is this?" data-i-aria="helpBtn" title="What is this?">?</button>
-        <button type="button" class="btn small card-close" id="commClose" aria-label="Hide the commentary" data-i-aria="hideComm" title="Hide the commentary (turn it back on with the Commentary checkbox at the top)">&#10005;</button>
+        <button type="button" class="help-q" id="commHelp" aria-expanded="false" aria-controls="commHelpBox" aria-label="What is this?" data-i-aria="helpBtn" data-i-title="helpBtn" title="What is this?">?</button>
+        <button type="button" class="btn small card-close" id="commClose" aria-label="Hide the commentary" data-i-aria="hideComm" data-i-title="hideCommTitle" title="Hide the commentary (turn it back on with the Commentary checkbox at the top)">&#10005;</button>
       </div>
       <p class="help-box" id="commHelpBox" hidden></p>
-      <p class="comm-bio-line"><a id="commBio" class="comm-bio" href="commentators/" hidden>About the commentators</a> <a id="commAlone" class="comm-alone-link" href="commentary.html" hidden>Read this commentary on its own</a></p>
+      <p class="comm-bio-line"><a id="commBio" class="comm-bio" href="commentators/" hidden data-i="aboutComm">About the commentators</a> <a id="commAlone" class="comm-alone-link" href="commentary.html" hidden data-i="readAlone">Read this commentary on its own</a></p>
       <div id="commBody" class="comm-body" translate="no"></div>
     </section>
     <section class="card sermons" id="sermonCard" hidden aria-labelledby="serTitle">
@@ -166,7 +166,7 @@
 
 <!-- [PWA] app views (Library, Reading plan, Notes, Offline, Search, Install) render here -->
 <main class="wrap app-view" id="appView" hidden tabindex="-1"></main>
-<nav class="tabbar" id="tabbar" aria-label="App sections">
+<nav class="tabbar" id="tabbar" aria-label="App sections" data-i-aria="appSections">
   <a href="#/app/study" data-tab="study"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5c3-1 6-.7 9 1.2 3-1.9 6-2.2 9-1.2V19c-3-1-6-.7-9 1.2C9 18.3 6 18 3 19z"/><path d="M12 6.7v13.5"/></svg><span data-i="tStudy">Study</span></a>
   <a href="/lessons/" data-tab="library"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16.2 4.6l3.8-1 3 15.5-3.8 1z"/></svg><span data-i="lessons">Lessons</span></a>
   <a href="#/app/today" data-tab="today"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 15l2.2 2 4.8-4.5"/></svg><span data-i="tPlan">Plan</span></a>
@@ -189,9 +189,9 @@
 </footer>
 
 <script src="ref.js?v=20261205c1" defer></script>
-<script src="i18n.js?v=20261205k1" defer></script>
-<script src="pwa.js?v=20261205k1" defer></script>
-<script src="app.js?v=20261205k1" defer></script>
+<script src="i18n.js?v=20261205l1" defer></script>
+<script src="pwa.js?v=20261205l1" defer></script>
+<script src="app.js?v=20261205l1" defer></script>
 <script src="https://cdn.scripture.api.bible/fums/fumsv2.min.js" async></script>
 </body>
 </html>

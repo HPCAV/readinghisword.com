@@ -17,6 +17,7 @@
   var I18N = window.RHWI18N || { lang: "en", t: function (k) { return k; }, defaultTr: function () { return ["KJV", "NIV", "NASB", "CSB", "BSB"]; },
     bookName: function (id, en) { return en; }, psalm: function () { return "Psalm"; }, onChange: function () {} };
   function T() { return I18N.t.apply(I18N, arguments); }
+  function dateLocale() { var l = I18N.lang || "en"; return l === "en" ? "en-US" : l === "ar" ? "ar-u-nu-latn" : l; }   // Latin digits, as elsewhere
   function initBooks() {   // all names and the canonical order come from meta.json (OT then NT), renamed for the interface language
     if (window.RHWRef && RHWRef.setPsalm) RHWRef.setPsalm(I18N.psalm());
     BOOK_ORDER = (meta.books || []).map(function (b) {
@@ -155,7 +156,7 @@
   var hiddenTimer = null;
   function hiddenNote(msg, undo) {
     var t = $("toast"); if (!t) return;
-    t.innerHTML = "<span>" + esc(msg) + '</span><button type="button" class="btn small primary">' + esc(T("undo")) + '</button><button type="button" class="toast-x" aria-label="Dismiss">✕</button>';
+    t.innerHTML = "<span>" + esc(msg) + '</span><button type="button" class="btn small primary">' + esc(T("undo")) + '</button><button type="button" class="toast-x" aria-label="' + esc(T("dismiss")) + '">✕</button>';
     t.hidden = false;
     t.querySelector(".btn").addEventListener("click", function () { t.hidden = true; undo(); });
     t.querySelector(".toast-x").addEventListener("click", function () { t.hidden = true; });
@@ -195,7 +196,7 @@
      section before it. The title, passage line, Last time, This week and Key verse items are left out. */
   // Same site since the move to readinghisword.com/study/; across sites only from the old subdomain or a preview.
   var OUTLINE_SITE = /(^|\.)study\.readinghisword\.com$|claude/.test(location.hostname) || location.protocol === "file:" ? "https://readinghisword.com" : location.origin;
-  var DICK = { id: "dick", name: "Dick Clark", author: "Dick Clark", bio: "commentators/dick-clark.html", license: "Public domain (CC0)" };
+  var DICK = { id: "dick", name: "Dick Clark", author: "Dick Clark", bio: "commentators/dick-clark.html", license: T("pdCC0") };
   var lessons = null;          // [{u, p, h, d, s, ranges}]
   var lessonByUrl = {};
   var dickIndex = {};          // "genesis/39" -> [lesson urls] (built from every lesson's sections)
@@ -361,19 +362,19 @@
     var before = all.filter(function (s) { return start(s) <= x; });
     if (before.length) {
       var top = Math.max.apply(null, before.map(start));
-      return { list: before.filter(function (s) { return start(s) === top; }), how: "nearest preceding" };
+      return { list: before.filter(function (s) { return start(s) === top; }), how: T("nearestPrec") };
     }
     var after = all.slice().sort(function (a, b) { return start(a) - start(b); });
-    return { list: after.length ? [after[0]] : [], how: after.length ? "first section on this chapter" : "" };
+    return { list: after.length ? [after[0]] : [], how: after.length ? T("firstSection") : "" };
   }
   function sectionHtml(s, isCur) {
     var l = s.lesson, url = OUTLINE_SITE + l.u;
     return '<div class="dick-sec' + (isCur ? " is-cur" : "") + '"><p class="comm-ref">' + esc(refLabel(s.ref)) + "</p>" +
       '<div class="outline-body">' + clean(s.html) + "</div>" +
-      '<p class="lesson-meta">From the lesson of ' + esc(fmtDate(l.d)) + " (" + esc(l.p) + ') · <a href="' + esc(url) + '">Full outline</a></p></div>';
+      '<p class="lesson-meta">' + esc(T("fromLesson", fmtDate(l.d), l.p)) + ' · <a href="' + esc(url) + '">' + esc(T("fullOutline")) + "</a></p></div>";
   }
   function fmtDate(d, short) {
-    return new Date(d + "T12:00:00").toLocaleDateString("en-US", short ? { month: "short", day: "numeric", year: "numeric" } : { year: "numeric", month: "long", day: "numeric" });
+    return new Date(d + "T12:00:00").toLocaleDateString(dateLocale(), short ? { month: "short", day: "numeric", year: "numeric" } : { year: "numeric", month: "long", day: "numeric" });
   }
   /* Parallel accounts: a lesson on this chapter whose sections are all keyed to its other passage
      is shown whole, under its own heading; each section keeps its own reference label. */
@@ -385,8 +386,8 @@
       if (have[l.u] || !secs || !secs.length) return;
       var where = [];
       secs.forEach(function (sec) { var k = ((sec.ref.book && sec.ref.book.name) || "") + " " + sec.ref.c1; if (where.indexOf(k) < 0) where.push(k); });
-      out += '<div class="dick-parallel"><h3 class="dick-par-h">From the parallel account: ' + esc(where.join(", ")) + "</h3>" +
-        '<p class="lesson-meta">Lesson of ' + esc(fmtDate(l.d)) + " (" + esc(l.p) + ')</p>' +
+      out += '<div class="dick-parallel"><h3 class="dick-par-h">' + esc(T("fromParallel", where.join(", "))) + "</h3>" +
+        '<p class="lesson-meta">' + esc(T("lessonOf", fmtDate(l.d), l.p)) + "</p>" +
         secs.map(function (sec) { return sectionHtml(sec, false); }).join("") + "</div>";
     });
     return out;
@@ -399,8 +400,8 @@
   }
   function renderDickRange(body) {
     var rg = state.range, key = state.key, cands = lessonsInRange();
-    if (!cands.length) { body.innerHTML = '<p class="note">Dick Clark has no outline on these verses yet.</p>'; return; }
-    body.innerHTML = '<p class="loading">Loading…</p>';
+    if (!cands.length) { body.innerHTML = '<p class="note">' + esc(T("dickNoneVerses")) + "</p>"; return; }
+    body.innerHTML = '<p class="loading">' + esc(T("loading")) + "</p>";
     Promise.all(cands.map(function (l) { return fetchOutline(l).catch(function () { return null; }); })).then(function (htmls) {
       if (state.key !== key || effComm() !== DICK.id) return;
       var a = rg.c1 * 1000 + rg.v1, z = rg.c2 * 1000 + rg.v2, all = [];
@@ -414,8 +415,8 @@
       list.sort(function (x, y) { return start(x) - start(y) || (x.lesson.d < y.lesson.d ? -1 : 1) || x.n - y.n; });
       var par = parallelHtml(cands, htmls, all);
       var sel = state.hl ? state.c * 1000 + state.v : -1;
-      body.innerHTML = '<p class="dick-top">Dick Clark on ' + esc(routeLabel()) + '. <a href="' + hashFor(rg.c1, 0, "", "", "chapter") + '">All of his notes on ' + esc(dispName()) + " " + rg.c1 + "</a></p>" +
-        (list.length ? list.map(function (x) { return sectionHtml(x, sel >= start(x) && sel <= end(x)); }).join("") : par ? "" : '<p class="note">No sections of his outlines fall on these verses.</p>') + par +
+      body.innerHTML = '<p class="dick-top">' + esc(T("dickOn", routeLabel())) + '. <a href="' + hashFor(rg.c1, 0, "", "", "chapter") + '">' + esc(T("allHisNotes", dispName() + " " + rg.c1)) + "</a></p>" +
+        (list.length ? list.map(function (x) { return sectionHtml(x, sel >= start(x) && sel <= end(x)); }).join("") : par ? "" : '<p class="note">' + esc(T("dickNoSections")) + "</p>") + par +
         '<p class="lic">' + esc(DICK.name) + " · " + esc(DICK.license) + "</p>";
     });
   }
@@ -423,8 +424,8 @@
     if (state.mode === "range" && state.range) { renderDickRange(body); return; }   /* [MODES] */
     var slug = curBook().slug, c = state.c, v = state.v;
     var cands = lessonsForChapter();
-    if (!cands.length) { body.innerHTML = '<p class="note">Dick Clark has no outline on this chapter yet.</p>'; return; }
-    body.innerHTML = '<p class="loading">Loading…</p>';
+    if (!cands.length) { body.innerHTML = '<p class="note">' + esc(T("dickNoneCh")) + "</p>"; return; }
+    body.innerHTML = '<p class="loading">' + esc(T("loading")) + "</p>";
     Promise.all(cands.map(function (l) { return fetchOutline(l).catch(function () { return null; }); })).then(function (htmls) {
       if (state.v !== v || state.c !== c || curBook().slug !== slug || effComm() !== DICK.id) return;
       var start = function (s) { return s.ref.c1 * 1000 + s.ref.v1; };
@@ -433,7 +434,7 @@
       });
       var par = parallelHtml(cands, htmls, all);
       if (!all.length && !par) {
-        body.innerHTML = '<p class="note">The outlines on this chapter could not be loaded right now. ' + cands.map(function (l) {
+        body.innerHTML = '<p class="note">' + esc(T("dickLoadErr")) + " " + cands.map(function (l) {
           return '<a href="' + esc(OUTLINE_SITE + l.u) + '">' + esc(l.p) + " (" + esc(fmtDate(l.d, true)) + ")</a>"; }).join(", ") + "</p>";
         return;
       }
@@ -442,14 +443,13 @@
       var nLessons = {}; all.forEach(function (s) { nLessons[s.lesson.u] = 1; });
       if (state.mode === "verse") {   /* [MODES] verse mode: only the sections on this verse */
         var pick = pickDick(all);
-        body.innerHTML = '<p class="dick-top">Dick Clark on ' + esc(curName()) + " " + c + ":" + v + (pick.how ? " · " + esc(pick.how) : "") +
-          '. <a href="' + hashFor(c, v, "", "", "chapter") + '">All of his notes on ' + esc(curName()) + " " + c + "</a></p>" +
+        body.innerHTML = '<p class="dick-top">' + esc(T("dickOn", curName() + " " + c + ":" + v)) + (pick.how ? " · " + esc(pick.how) : "") +
+          '. <a href="' + hashFor(c, v, "", "", "chapter") + '">' + esc(T("allHisNotes", curName() + " " + c)) + "</a></p>" +
           pick.list.map(function (s) { return sectionHtml(s, true); }).join("") + par + '<p class="lic">' + esc(DICK.name) + " · " + esc(DICK.license) + "</p>";
         return;
       }
-      body.innerHTML = '<p class="dick-top">All of Dick Clark’s notes on ' + esc(curName()) + " " + c +
-        (Object.keys(nLessons).length > 1 ? ", from " + Object.keys(nLessons).length + " lessons" : "") +
-        (state.hl ? '. Notes on verse ' + v + ' are highlighted. <button type="button" class="linkish" id="dickJump">Jump to verse ' + v + "</button></p>" : ".</p>") +
+      body.innerHTML = '<p class="dick-top">' + esc(T(Object.keys(nLessons).length > 1 ? "dickAllN" : "dickAll", curName() + " " + c, Object.keys(nLessons).length)) +
+        (state.hl ? ". " + esc(T("dickHl", v)) + ' <button type="button" class="linkish" id="dickJump">' + esc(T("jumpVerse", v)) + "</button></p>" : ".</p>") +
         all.map(function (s) { return sectionHtml(s, cur.indexOf(s) >= 0); }).join("") + par +
         '<p class="lic">' + esc(DICK.name) + " · " + esc(DICK.license) + "</p>";
       // mark the outline items that cite the selected verse: "(v. 12)", "(v. 12b)", "(vv. 11–13)"
@@ -590,7 +590,7 @@
         if (ch && ch.range && (rg.c1 !== r.c1 || rg.v1 !== r.v1 || rg.c2 !== r.c2 || rg.v2 !== r.v2)) {
           if (r.v1 !== 999 && r.v2 !== 999) {
             var lastC = rg.c2, lastV = (ch.vlist2 || ch.vlist || [])[(ch.vlist2 || ch.vlist || []).length - 1];
-            refNote(dispName() + " " + lastC + " has " + lastV + " verses; showing " + (rg.c1 === rg.c2 && rg.v1 === rg.v2 ? "verse " + rg.v1 : "verses up to " + lastV) + ".");
+            refNote(T(rg.c1 === rg.c2 && rg.v1 === rg.v2 ? "hasVersesOne" : "hasVersesUpTo", dispName() + " " + lastC, lastV, rg.v1));
           }
           if (rg.c1 === rg.c2 && rg.v1 === rg.v2) state.mode = "verse";
           state.key = state.mode + "|" + r.slug + "|" + rg.c1 + ":" + rg.v1 + "-" + rg.c2 + ":" + rg.v2;
@@ -625,7 +625,7 @@
   }
 
   function loadChapter(c) {
-    $("parallel").innerHTML = '<p class="loading">Loading ' + esc(curName()) + " " + c + "…</p>";
+    $("parallel").innerHTML = '<p class="loading">' + esc(T("loadingX", curName() + " " + c)) + "</p>";
     return getJSON("data/" + curBook().slug + "/" + c + ".json").then(function (ch) {
       state.chapter = ch; return ch;
     }, function () {
@@ -1029,7 +1029,7 @@
   // ✕ on each translation's heading removes it (Dick, Dec 4, 2026); the last one can't be removed
   function trX(id, ids) {
     if (ids.length < 2) return "";
-    return '<button type="button" class="tr-x" data-tr-x="' + esc(id) + '" aria-label="Remove ' + esc(trName(id)) + '" title="Remove ' + esc(trShort(id)) + ' (add it back under Translations)">✕</button>';
+    return '<button type="button" class="tr-x" data-tr-x="' + esc(id) + '" aria-label="' + esc(T("removeX", trName(id))) + '" title="' + esc(T("removeTrTitle", trShort(id))) + '">✕</button>';
   }
   document.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("[data-tr-x]");
@@ -1083,7 +1083,7 @@
     } else { $("prevCh").disabled = false; $("nextCh").disabled = false; }
     var box = $("parallel");
     if (!ch || !ch.verses || !ch.verses.length) {
-      box.innerHTML = '<p class="loading">The text of ' + esc(routeLabel()) + " is not available yet.</p>";
+      box.innerHTML = '<p class="loading">' + esc(T("textNA", routeLabel())) + "</p>";
       return;
     }
     if (ch.verseOnly && state.mode === "verse") {   /* [MODES] verse mode shows the verse card, not a table */
@@ -1091,17 +1091,17 @@
       markSelected(); renderPrintComm(); liveNotices();
       return;
     }
-    var html = ['<div class="prow head" role="row" style="--n:' + ids.length + '"><div role="columnheader"><span class="sr-only">Verse</span></div>'];
+    var html = ['<div class="prow head" role="row" style="--n:' + ids.length + '"><div role="columnheader"><span class="sr-only">' + esc(T("verse")) + "</span></div>"];
     ids.forEach(function (id) { html.push('<div role="columnheader"><abbr title="' + esc(trName(id)) + '">' + esc(trShort(id)) + "</abbr>" + trX(id, ids) + "</div>"); });
     html.push("</div>");
     ch.verses.forEach(function (x) {
       var xc = x.c || state.c;
       html.push('<div class="prow" role="row" id="v' + (cross ? xc + "-" : "") + x.v + '" data-c="' + xc + '" data-v="' + x.v + '" style="--n:' + ids.length + '">');
-      html.push('<a class="vnum" href="' + hashFor(xc, x.v) + '" aria-label="Select ' + esc(curName()) + " " + xc + ":" + x.v + '">' + (cross ? xc + ":" : "") + x.v + "</a>");
+      html.push('<a class="vnum" href="' + hashFor(xc, x.v) + '" aria-label="' + esc(T("selectX", curName() + " " + xc + ":" + x.v)) + '">' + (cross ? xc + ":" : "") + x.v + "</a>");
       ids.forEach(function (id) {
         var t = x.texts && x.texts[id];
         html.push('<div class="pcell' + (t ? "" : " missing") + '" role="cell" dir="auto" data-tr="' + esc(id) + '"><span class="tl">' + esc(trShort(id)) + "</span>" +
-          (t ? esc(t) : "not available") + "</div>");
+          (t ? esc(t) : esc(T("notAvail"))) + "</div>");
       });
       if (state.allIL) {
         var ws = wordsFor(x);
@@ -1110,7 +1110,7 @@
       html.push("</div>");
     });
     box.setAttribute("role", "table");
-    box.setAttribute("aria-label", (state.mode === "chapter" ? curName() + " " + state.c : routeLabel()) + " in parallel translations");
+    box.setAttribute("aria-label", T("inParallel", state.mode === "chapter" ? curName() + " " + state.c : routeLabel()));
     box.innerHTML = (ch.plain ? '<p class="note plain-note">' + esc(T("plainNote")) + "</p>" : "") + html.join("");
     markSelected();
     applyDictLinks();
@@ -1137,11 +1137,11 @@
   function wordCard(w, i) {
     var s = normS(w.s);
     var lg = wordLang(s);
-    return '<div class="iw' + (w.ti ? " ti" : "") + '" data-s="' + esc(s) + '"' + (w.ti ? ' title="Psalm title"' : "") + ">" +
-      '<button type="button" class="iw-g" lang="' + lg + '" data-s="' + esc(s) + '" data-i="' + i + '" aria-label="Word study: ' + esc(w.g) + (w.gl ? ", " + esc(w.gl) : "") + '">' + esc(w.g) + "</button>" +
+    return '<div class="iw' + (w.ti ? " ti" : "") + '" data-s="' + esc(s) + '"' + (w.ti ? ' title="' + esc(T("psalmTitle")) + '"' : "") + ">" +
+      '<button type="button" class="iw-g" lang="' + lg + '" data-s="' + esc(s) + '" data-i="' + i + '" aria-label="' + esc(T("wordStudyX", w.g + (w.gl ? ", " + w.gl : ""))) + '">' + esc(w.g) + "</button>" +
       (w.tr ? '<span class="iw-tr" dir="ltr">' + esc(w.tr) + "</span>" : "") +
       '<span class="iw-gl" dir="ltr">' + esc(w.gl || "") + "</span>" +
-      (w.m ? '<button type="button" class="iw-m" data-m="' + esc(w.m) + '" data-md="' + esc(w.md || "") + '" aria-label="Parsing ' + esc(w.m) + (w.md ? ": " + esc(w.md) : "") + '">' + esc(w.m) +
+      (w.m ? '<button type="button" class="iw-m" data-m="' + esc(w.m) + '" data-md="' + esc(w.md || "") + '" aria-label="' + esc(T("parsingX", w.m + (w.md ? ": " + w.md : ""))) + '">' + esc(w.m) +
         (w.md ? '<span class="tip" role="tooltip">' + esc(w.md) + "</span>" : "") + "</button>" : "") +
       (s ? '<span class="iw-s">' + esc(s) + "</span>" : "") +
       "</div>";
@@ -1160,7 +1160,7 @@
     var ws = wordsFor(vo);
     var edName = ($("edSel").selectedOptions[0] || {}).text || state.ed;
     $("interlinear").innerHTML = ws.length ? ws.map(wordCard).join("") :
-      '<p class="il-empty">' + (vo && vo.words && vo.words.length ? "No words for this verse in the " + esc(edName) + " text." : "The " + (textLang() === "he" ? "Hebrew" : "Greek") + " interlinear for this verse is not available yet.") + "</p>";
+      '<p class="il-empty">' + esc(vo && vo.words && vo.words.length ? T("noWordsEd", edName) : T(textLang() === "he" ? "ilNAHeb" : "ilNAGrk")) + "</p>";
     $("interlinear").setAttribute("lang", textLang());
     if (textLang() === "he") $("interlinear").setAttribute("dir", "rtl"); else $("interlinear").removeAttribute("dir");
     $("parseLine").textContent = "";
@@ -1178,10 +1178,10 @@
     if (state.mode !== "verse") { box.hidden = true; box.innerHTML = ""; return; }
     var xr = ((vo && vo.xref) || []).slice().sort(function (a, b) { return (b.votes || 0) - (a.votes || 0); });
     box.hidden = false;
-    box.innerHTML = '<h3 class="xr-h">Cross-references</h3>' + (xr.length ? '<ul class="chips">' + xr.slice(0, 30).map(function (x) {
+    box.innerHTML = '<h3 class="xr-h">' + esc(T("tabXref")) + "</h3>" + (xr.length ? '<ul class="chips">' + xr.slice(0, 30).map(function (x) {
       return "<li>" + refHtml(x.r, x.t) + "</li>"; }).join("") + "</ul>" +
-      (xr.length > 30 ? '<p class="note">' + (xr.length - 30) + " more in the word study’s Cross-refs tab.</p>" : "")
-      : '<p class="note">No cross-references for this verse yet.</p>');
+      (xr.length > 30 ? '<p class="note">' + esc(T("moreXref", xr.length - 30)) + "</p>" : "")
+      : '<p class="note">' + esc(T("noXref")) + "</p>");
   }
   function commFor(cid, v) {
     var ch = state.chapter;
@@ -1266,12 +1266,27 @@
     card.hidden = false;
     if (window.matchMedia && window.matchMedia("(max-width: 900px)").matches) card.scrollIntoView({ behavior: "smooth", block: "start" });
   }
-  function openDict(slug) {
-    getX("data/dict/easton/" + bucketOf(slug) + ".json").then(function (d) {
-      var e = d && d[slug];
-      if (!e) return;
-      showDictCard(e.h, '<div class="dict-entry">' + clean(e.html) + "</div>" +
-        '<p class="lic">Easton’s Bible Dictionary (1897) · Public domain</p>');
+  var DICTS = { easton: "Easton\u2019s Bible Dictionary (1897)", smith: "Smith\u2019s Bible Dictionary (1863)", isbe: "International Standard Bible Encyclopedia (1915)" };
+  function dictFile(src, slug) {
+    if (src !== "isbe") return Promise.resolve("data/dict/" + src + "/" + bucketOf(slug) + ".json");
+    return getX("data/dict/isbe/buckets.json").then(function (b) { return "data/dict/isbe/" + ((b && b[slug.slice(0, 2)]) || bucketOf(slug)) + ".json"; });
+  }
+  // src: easton | smith | isbe; base: the Easton slug the reader started from (for the switcher)
+  function openDict(slug, src, base) {
+    src = src || "easton";
+    Promise.all([dictFile(src, slug).then(getX), getX("data/dict/alias.json")]).then(function (r) {
+      var e = r[0] && r[0][slug]; if (!e) return;
+      var al = r[1] || {}, eb = src === "easton" ? slug : base, alt = eb ? (al[eb] || {}) : {};
+      var tabs = "";
+      if (eb && (alt.smith || alt.isbe)) {
+        var t = { easton: eb, smith: alt.smith, isbe: alt.isbe };
+        tabs = '<p class="dict-tabs">' + ["easton", "smith", "isbe"].filter(function (k) { return t[k]; }).map(function (k) {
+          return k === src ? "<b>" + esc(DICTS[k].replace(/ \(\d+\)$/, "")) + "</b>" :
+            '<a href="#" class="dict" data-d="' + esc(t[k]) + '" data-src="' + k + '" data-base="' + esc(eb) + '">' + esc(DICTS[k].replace(/ \(\d+\)$/, "")) + "</a>";
+        }).join(" \u00b7 ") + "</p>";
+      }
+      $("dictBody").dataset.src = src; $("dictBody").dataset.base = eb || "";
+      showDictCard(e.h, tabs + '<div class="dict-entry">' + clean(e.html) + "</div>" + '<p class="lic">' + esc(DICTS[src]) + " \u00b7 Public domain</p>");
     });
   }
   function topicName(slug) {
@@ -1347,7 +1362,12 @@
   }
   document.addEventListener("click", function (e) {
     var a = e.target.closest("a.dict[data-d]");
-    if (a) { e.preventDefault(); openDict(a.dataset.d); return; }
+    if (a) {
+      e.preventDefault();
+      var src = a.dataset.src || (a.closest("#dictBody") && $("dictBody").dataset.src) || "easton";
+      openDict(a.dataset.d, src, a.dataset.base || (src === "easton" ? null : $("dictBody").dataset.base));
+      return;
+    }
     var t = e.target.closest("[data-topic]");
     if (t) { e.preventDefault(); openTopic(t.dataset.topic); return; }
     if (e.target.closest("#dictClose")) { $("dictCard").hidden = true; }
@@ -1391,15 +1411,15 @@
     updateStudyLayout();
     renderSermons();
     if (commOff()) { body.innerHTML = ""; return; }
-    if (!cid) { body.innerHTML = '<p class="note">No commentary is available for ' + esc(curName()) + " " + state.c + ".</p>"; return; }
+    if (!cid) { body.innerHTML = '<p class="note">' + esc(T("noCommFor", curName() + " " + state.c)) + "</p>"; return; }
     if (cid === DICK.id) { renderDick(body); return; }
     if (state.mode !== "verse" && state.chapter && !state.chapter.missing) { renderCommList(body, cid, info); return; }   /* [MODES] */
     delete body.dataset.key;
     var c = commFor(cid, state.v);
-    if (!c) { body.innerHTML = '<p class="note">' + esc(info ? info.name : cid) + " has no comment on " + esc(curName()) + " " + state.c + ":" + state.v + " or the verses before it in this chapter.</p>"; return; }
-    var label = c.intro ? "Introduction to " + esc(curName()) + " " + state.c : "On " + esc(curName()) + " " + esc(c.range.replace("-", "–"));
-    if (!c.covers) label += " · nearest preceding comment";
-    body.innerHTML = '<p class="comm-top"><a href="' + hashFor(state.c, state.v, "", "", "chapter") + '">' + esc(info ? info.name : cid) + " on all of " + esc(curName()) + " " + state.c + "</a></p>" +   /* [MODES] */
+    if (!c) { body.innerHTML = '<p class="note">' + esc(T("noCommentOn", info ? info.name : cid, curName() + " " + state.c + ":" + state.v)) + "</p>"; return; }
+    var label = esc(c.intro ? T("introTo", curName() + " " + state.c) : T("onX", curName() + " " + c.range.replace("-", "–")));
+    if (!c.covers) label += " · " + esc(T("nearestComm"));
+    body.innerHTML = '<p class="comm-top"><a href="' + hashFor(state.c, state.v, "", "", "chapter") + '">' + esc(T("commOnAll", info ? info.name : cid, curName() + " " + state.c)) + "</a></p>" +   /* [MODES] */
       '<p class="comm-ref">' + label + "</p>" + clean(c.html) +
       (info && info.license ? '<p class="lic">' + esc(info.name) + " · " + esc(info.license) + "</p>" : "");
   }
@@ -1420,26 +1440,26 @@
         ((ch.notes && ch.notes[cid]) || []).forEach(function (n) {
           var r = n.range || (n.c + ":" + n.v);
           items.push({ s: n.c * 1000 + (n.v || 0), e: n.intro ? n.c * 1000 : commEndAbs(r, n.c, n.v), html: n.html,
-            label: n.intro ? "Introduction to " + nm + " " + n.c : "On " + nm + " " + r.replace("-", "–") + (n.preceding ? " · begins before this passage" : "") });
+            label: n.intro ? T("introTo", nm + " " + n.c) : T("onX", nm + " " + r.replace("-", "–")) + (n.preceding ? " · " + T("beginsBefore") : "") });
         });
       } else {
         var pro = state.c === 1 && ch.prologue && ch.prologue[cid];   // the book introduction, before chapter 1
-        if (pro) items.push({ s: state.c * 1000, e: state.c * 1000, html: pro, label: "Introduction to " + nm });
+        if (pro) items.push({ s: state.c * 1000, e: state.c * 1000, html: pro, label: T("introTo", nm) });
         var it = ch.intro && ch.intro[cid];
-        if (it) items.push({ s: state.c * 1000, e: state.c * 1000, html: it, label: "Introduction to " + nm + " " + state.c });
+        if (it) items.push({ s: state.c * 1000, e: state.c * 1000, html: it, label: T("introTo", nm + " " + state.c) });
         (ch.verses || []).forEach(function (x) {
           if (!(x.comm && x.comm[cid])) return;
           var r = (x.commRange && x.commRange[cid]) || (state.c + ":" + x.v);
-          items.push({ s: state.c * 1000 + x.v, e: commEndAbs(r, state.c, x.v), html: x.comm[cid], label: "On " + nm + " " + r.replace("-", "–") });
+          items.push({ s: state.c * 1000 + x.v, e: commEndAbs(r, state.c, x.v), html: x.comm[cid], label: T("onX", nm + " " + r.replace("-", "–")) });
         });
       }
       var rc1 = state.range ? state.range.c1 : state.c;
-      body.innerHTML = '<p class="comm-top">' + esc(info ? info.name : cid) + (state.mode === "chapter" ? " on all of " + esc(nm) + " " + state.c :
-        " on " + esc(routeLabel()) + ' · <a href="' + hashFor(rc1, 0, "", "", "chapter") + '">the whole chapter</a>') +
+      body.innerHTML = '<p class="comm-top">' + (state.mode === "chapter" ? esc(T("commOnAll", info ? info.name : cid, nm + " " + state.c)) :
+        esc(T("commOn", info ? info.name : cid, routeLabel())) + ' · <a href="' + hashFor(rc1, 0, "", "", "chapter") + '">' + esc(T("wholeChapter")) + "</a>") +
         ' <span class="c-jump-wrap" hidden>· <button type="button" class="linkish" id="commJump"></button></span></p>' +
         (items.length ? items.map(function (x) {
           return '<div class="c-item" data-s="' + x.s + '" data-e="' + x.e + '"><p class="comm-ref">' + esc(x.label) + "</p>" + clean(x.html) + "</div>";
-        }).join("") : '<p class="note">No notes on these verses.</p>') +
+        }).join("") : '<p class="note">' + esc(T("noNotesHere")) + "</p>") +
         (info && info.license ? '<p class="lic">' + esc(info.name) + " · " + esc(info.license) + "</p>" : "");
       body.dataset.key = key; commChapterObj = state.chapter;
       $("commJump").addEventListener("click", function () { scrollCommTo(body, true); });
@@ -1465,7 +1485,7 @@
     if (state.mode !== "chapter") { box.innerHTML = ""; return; }   /* [MODES] verse and range modes print their own commentary panel */
     var info = commInfo(cid);
     if (!cid) { box.innerHTML = ""; return; }
-    var head = "<h2>" + esc(info ? info.name : "Commentary") + " on " + esc(curName()) + " " + state.c + "</h2>";
+    var head = "<h2>" + esc(T("commOn", info ? info.name : T("commentary"), curName() + " " + state.c)) + "</h2>";
     if (cid === DICK.id) {
       var cands = lessonsForChapter(), want = curBook().slug + "/" + state.c;
       box.innerHTML = "";
@@ -1474,7 +1494,7 @@
         var all = dickSections(cands, hs).sort(function (x, y) { return (x.ref.c1 * 1000 + x.ref.v1) - (y.ref.c1 * 1000 + y.ref.v1) || (x.lesson.d < y.lesson.d ? -1 : 1) || x.n - y.n; });
         var par = parallelHtml(cands, hs, all);
         box.innerHTML = all.length || par ? head + all.map(function (s) {
-          return '<div class="pc-item"><p class="comm-ref">' + esc(refLabel(s.ref)) + " · lesson of " + esc(fmtDate(s.lesson.d)) + "</p>" + clean(s.html) + "</div>";
+          return '<div class="pc-item"><p class="comm-ref">' + esc(refLabel(s.ref)) + " · " + esc(T("lessonOfDate", fmtDate(s.lesson.d))) + "</p>" + clean(s.html) + "</div>";
         }).join("") + par : "";
       });
       return;
@@ -1482,8 +1502,8 @@
     var vs = (state.chapter && state.chapter.verses) || [];
     var it = state.chapter && state.chapter.intro && state.chapter.intro[cid];
     var pro = state.c === 1 && state.chapter && state.chapter.prologue && state.chapter.prologue[cid];   /* [MODES] */
-    var parts = (pro ? ['<div class="pc-item"><p class="comm-ref">Introduction to ' + esc(curName()) + "</p>" + clean(pro) + "</div>"] : []).concat(
-      it ? ['<div class="pc-item"><p class="comm-ref">Introduction to ' + esc(curName()) + " " + state.c + "</p>" + clean(it) + "</div>"] : []).concat(
+    var parts = (pro ? ['<div class="pc-item"><p class="comm-ref">' + esc(T("introTo", curName())) + "</p>" + clean(pro) + "</div>"] : []).concat(
+      it ? ['<div class="pc-item"><p class="comm-ref">' + esc(T("introTo", curName() + " " + state.c)) + "</p>" + clean(it) + "</div>"] : []).concat(
       vs.filter(function (x) { return x.comm && x.comm[cid]; }).map(function (x) {
         var r = (x.commRange && x.commRange[cid]) || (state.c + ":" + x.v);
         return '<div class="pc-item"><p class="comm-ref">' + esc(curName()) + " " + esc(r) + "</p>" + clean(x.comm[cid]) + "</div>";
@@ -1505,7 +1525,7 @@
     var panel = $("wordPanel");
     wordToken = findToken(s);
     panel.hidden = false;
-    panel.innerHTML = '<p class="loading">Loading word study…</p>';
+    panel.innerHTML = '<p class="loading">' + esc(T("loadWord")) + "</p>";
     if (isSheet()) { document.body.classList.add("sheet-open"); }
     resetSidebar();
     highlightWord();
@@ -1531,7 +1551,7 @@
     if (state.word) document.querySelectorAll('#interlinear .iw[data-s="' + state.word + '"]').forEach(function (n) { n.classList.add("hl"); });
   }
 
-  var TABS = [["lex", "Lexicon", "Lexicon"], ["conc", "Concordance", "Concord."], ["ety", "Etymology & usage", "Usage"], ["xref", "Cross-references", "Cross-refs"]];
+  var TABS = [["lex", "tabLex", "tabLexS"], ["conc", "tabConc", "tabConcS"], ["ety", "tabEty", "tabEtyS"], ["xref", "tabXref", "tabXrefS"]];   // [id, label key, short label key]
   /* ---------- pronunciation (Dick, Dec 4, 2026): the browser's own speech voices, nothing hosted ----------
      Uses a Hebrew (he/iw) or Greek (el) voice when the device has one: modern Israeli and modern Greek
      pronunciation. Without one, an English voice reads the transliteration as a rough guide. */
@@ -1583,7 +1603,7 @@
   function speakBtn(text, tr, lg, small, strongs) {
     // the lemma has a recording; the form in the verse uses the device's own voice, and only if it has one
     if (!strongs && !(SPEECH && voiceFor(lg))) return "";
-    var tip = strongs ? "Hear it pronounced" : "Hear this form (device voice)";
+    var tip = T(strongs ? "hearIt" : "hearForm");
     return '<button type="button" class="speak' + (small ? " small" : "") + '"' + (strongs ? ' data-s="' + esc(strongs) + '"' : "") + ' data-say="' + esc(text) + '" data-tr="' + esc(tr || "") + '" data-lg="' + lg + '" aria-label="' + esc(tip) + '" title="' + esc(tip) + '">' +
       '<svg viewBox="0 0 24 24" width="' + (small ? 16 : 20) + '" height="' + (small ? 16 : 20) + '" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>';
   }
@@ -1605,20 +1625,20 @@
     if (tr) sub.push("<i>" + esc(tr) + "</i>");
     if (gloss) sub.push("“" + esc(gloss) + "”");
     sub.push("<b>" + esc(s) + "</b>");
-    if (st.ot) sub.push(st.ot + "× in the OT" + (bookCount(st, curBook().id) ? ", " + bookCount(st, curBook().id) + "× in " + esc(curName()) : ""));
-    if (st.nt) sub.push(st.nt + "× in the NT" + (bookCount(st, curBook().id) ? ", " + bookCount(st, curBook().id) + "× in " + esc(curName()) : ""));
+    if (st.ot) sub.push(esc(T("xOT", st.ot)) + (bookCount(st, curBook().id) ? ", " + esc(T("xIn", bookCount(st, curBook().id), curName())) : ""));
+    if (st.nt) sub.push(esc(T("xNT", st.nt)) + (bookCount(st, curBook().id) ? ", " + esc(T("xIn", bookCount(st, curBook().id), curName())) : ""));
     var html = '<div class="wp-head"><div><h2 class="wp-lemma" translate="no" id="wpTitle" lang="' + wordLang(s) + '"' + (wordLang(s) === "he" ? ' dir="rtl"' : "") + ' tabindex="-1">' + esc(lemma) + "</h2>" + speakBtn(lemma, tr, wordLang(s), false, s) +
-      '<p class="wp-sub">' + sub.join(" · ") + (t.g && t.g !== lemma ? ' · in ' + esc(curName()) + " " + state.c + ":" + state.v + ': <span lang="' + wordLang(s) + '">' + esc(t.g) + "</span>" + speakBtn(t.g, t.tr, wordLang(s), true) : "") + "</p></div>" +
+      '<p class="wp-sub">' + sub.join(" · ") + (t.g && t.g !== lemma ? " · " + esc(T("inRef", curName() + " " + state.c + ":" + state.v)) + ': <span lang="' + wordLang(s) + '">' + esc(t.g) + "</span>" + speakBtn(t.g, t.tr, wordLang(s), true) : "") + "</p></div>" +
       '<button type="button" class="help-q" id="wpHelp" aria-expanded="false" aria-controls="wpHelpBox" aria-label="' + esc(T("helpBtn")) + '" title="' + esc(T("helpBtn")) + '">?</button>' +
-      '<button type="button" class="btn small wp-close" id="wpClose">Close <span aria-hidden="true">✕</span></button></div>' +
+      '<button type="button" class="btn small wp-close" id="wpClose">' + esc(T("close")) + ' <span aria-hidden="true">✕</span></button></div>' +
       '<p class="help-box" id="wpHelpBox" hidden></p>';
-    html += '<div class="tabs" role="tablist" aria-label="Word study">' + TABS.map(function (tb) {
+    html += '<div class="tabs" role="tablist" aria-label="' + esc(T("wordStudy")) + '">' + TABS.map(function (tb) {
       var on = tb[0] === state.wordTab;
-      return '<button type="button" role="tab" class="tab" id="tab-' + tb[0] + '" data-tab="' + tb[0] + '" aria-controls="tp" aria-selected="' + on + '" tabindex="' + (on ? 0 : -1) + '"><span class="long">' + tb[1] + '</span><span class="short" aria-hidden="true">' + tb[2] + "</span></button>";
+      return '<button type="button" role="tab" class="tab" id="tab-' + tb[0] + '" data-tab="' + tb[0] + '" aria-controls="tp" aria-selected="' + on + '" tabindex="' + (on ? 0 : -1) + '"><span class="long">' + esc(T(tb[1])) + '</span><span class="short" aria-hidden="true">' + esc(T(tb[2])) + "</span></button>";
     }).join("") + "</div>";
     html += '<div class="tabpanel" id="tp" role="tabpanel" translate="no" aria-labelledby="tab-' + state.wordTab + '"></div>';
     panel.innerHTML = html;
-    if (!wordData) panel.querySelector(".wp-sub").insertAdjacentHTML("afterend", '<p class="note">Full word-study data for ' + esc(s) + " is not available yet.</p>");
+    if (!wordData) panel.querySelector(".wp-sub").insertAdjacentHTML("afterend", '<p class="note">' + esc(T("wordNA", s)) + "</p>");
     $("wpClose").addEventListener("click", function () { closeWord(false); });
     wireHelp($("wpHelp"), $("wpHelpBox"), wordHelpText);
     var tabs = panel.querySelector(".tabs");
@@ -1680,7 +1700,7 @@
     });
     Object.keys(lex).forEach(function (k) { if (order.indexOf(k) < 0) order.push(k); });
     var ids = order.filter(function (k) { return lex[k]; });
-    if (!ids.length) { tp.innerHTML = '<p class="note">No lexicon entries are available for this word yet.</p>'; return; }
+    if (!ids.length) { tp.innerHTML = '<p class="note">' + esc(T("noLex")) + "</p>"; return; }
     tp.innerHTML = ids.map(function (k, i) {
       var l = lexName(k);
       return '<details class="lex"' + (i === 0 ? " open" : "") + "><summary>" + esc(l.name) + (l.license ? " <small>· " + esc(l.license) + "</small>" : "") + "</summary>" +
@@ -1701,15 +1721,15 @@
   var concState = { book: "", form: "", gloss: "", limit: 100 };
   function tabConc(tp) {
     var occ = (wordData && wordData.occ) || [];
-    if (!occ.length) { tp.innerHTML = '<p class="note">No concordance data is available for this word yet.</p>'; return; }
+    if (!occ.length) { tp.innerHTML = '<p class="note">' + esc(T("noConc")) + "</p>"; return; }
     var books = {}, forms = {}, glosses = {};
     occ.forEach(function (o) { var b = String(o[0]).split(".")[0]; books[b] = (books[b] || 0) + 1; forms[o[1]] = (forms[o[1]] || 0) + 1; var g = (o[3] || "").toLowerCase(); if (g) glosses[g] = (glosses[g] || 0) + 1; });
     var bookKeys = Object.keys(books).sort(function (a, b) { var ia = BOOK_ORDER.indexOf(a), ib = BOOK_ORDER.indexOf(b); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib); });
     var byCount = function (o) { return Object.keys(o).sort(function (a, b) { return o[b] - o[a] || a.localeCompare(b); }); };
     tp.innerHTML = '<div class="filters">' +
-      '<label>Book<select class="sel" data-f="book">' + opt("", "All books (" + occ.length + ")", concState.book) + bookKeys.map(function (b) { return opt(b, bookName(b) + " (" + books[b] + ")", concState.book); }).join("") + "</select></label>" +
-      '<label>Form<select class="sel" data-f="form" lang="' + wordLang(state.word) + '">' + opt("", "All forms", concState.form) + byCount(forms).map(function (f) { return opt(f, f + " (" + forms[f] + ")", concState.form); }).join("") + "</select></label>" +
-      '<label>Rendering<select class="sel" data-f="gloss">' + opt("", "All renderings", concState.gloss) + byCount(glosses).map(function (g) { return opt(g, g + " (" + glosses[g] + ")", concState.gloss); }).join("") + "</select></label>" +
+      '<label>' + esc(T("book")) + '<select class="sel" data-f="book">' + opt("", T("allBooks", occ.length), concState.book) + bookKeys.map(function (b) { return opt(b, bookName(b) + " (" + books[b] + ")", concState.book); }).join("") + "</select></label>" +
+      '<label>' + esc(T("form")) + '<select class="sel" data-f="form" lang="' + wordLang(state.word) + '">' + opt("", T("allForms"), concState.form) + byCount(forms).map(function (f) { return opt(f, f + " (" + forms[f] + ")", concState.form); }).join("") + "</select></label>" +
+      '<label>' + esc(T("rendering")) + '<select class="sel" data-f="gloss">' + opt("", T("allRenderings"), concState.gloss) + byCount(glosses).map(function (g) { return opt(g, g + " (" + glosses[g] + ")", concState.gloss); }).join("") + "</select></label>" +
       '</div><p class="stat-line" id="concCount" aria-live="polite"></p><ul class="occ-list" id="occList"></ul><div id="concMore"></div>';
     tp.querySelector(".filters").addEventListener("change", function (e) {
       var f = e.target.dataset.f; if (!f) return;
@@ -1724,12 +1744,12 @@
         (!concState.form || o[1] === concState.form) &&
         (!concState.gloss || (o[3] || "").toLowerCase() === concState.gloss);
     });
-    $("concCount").textContent = rows.length + " of " + occ.length + " occurrences" + (rows.length > concState.limit ? " (showing " + concState.limit + ")" : "");
+    $("concCount").textContent = T("occCount", rows.length, occ.length) + (rows.length > concState.limit ? " " + T("showingN", concState.limit) : "");
     $("occList").innerHTML = rows.slice(0, concState.limit).map(function (o) {
       return '<li' + (o[0] === cur ? ' class="cur"' : "") + '><span class="r">' + refHtml(o[0]) + '</span><span><span class="f" lang="' + wordLang(state.word) + '">' + esc(o[1]) + '</span> <span class="g">' + esc(o[3] || "") + '</span>' + (o[2] ? '<span class="m">' + esc(o[2]) + "</span>" : "") + "</span></li>";
     }).join("");
     var more = $("concMore");
-    more.innerHTML = rows.length > concState.limit ? '<button type="button" class="btn small more">Show ' + Math.min(100, rows.length - concState.limit) + " more</button>" : "";
+    more.innerHTML = rows.length > concState.limit ? '<button type="button" class="btn small more">' + esc(T("showMore", Math.min(100, rows.length - concState.limit))) + "</button>" : "";
     var b = more.querySelector("button");
     if (b) b.addEventListener("click", function () { concState.limit += 100; drawOcc(occ); });
   }
@@ -1742,27 +1762,27 @@
   }
   function tabEty(tp) {
     var d = wordData || {}, st = d.stats || {}, out = [];
-    out.push("<h3>Root and word family</h3>");
+    out.push("<h3>" + esc(T("rootFamily")) + "</h3>");
     if (d.family && d.family.length) {
       out.push('<ul class="chips">' + d.family.map(function (f) {
         var s = normS(f.s);
         return '<li><button type="button" data-open="' + esc(s) + '"><span lang="' + wordLang(s) + '">' + esc(f.lemma || s) + "</span></button> <small class=\"muted\">" + esc(s) + (f.gloss ? " · " + esc(f.gloss) : "") + "</small></li>";
       }).join("") + "</ul>");
-    } else out.push('<p class="note">No related words recorded.</p>');
-    out.push("<h3>How it is translated</h3>");
+    } else out.push('<p class="note">' + esc(T("noFamily")) + "</p>");
+    out.push("<h3>" + esc(T("howTranslated")) + "</h3>");
     out.push('<p class="stat-line kjv-av" id="kjvAv" hidden></p>');
     if (st.renderings && st.renderings.length) {
-      if (st.ot) out.push('<p class="stat-line">' + st.ot + " occurrences in the Old Testament" + (bookCount(st, curBook().id) ? ", " + bookCount(st, curBook().id) + " in " + esc(curName()) : "") + ".</p>");
-      out.push('<p class="stat-line">' + (st.nt ? st.nt + " occurrences in the New Testament" + (bookCount(st, curBook().id) ? ", " + bookCount(st, curBook().id) + " in " + esc(curName()) : "") + "." : "") + "</p>");
+      if (st.ot) out.push('<p class="stat-line">' + esc(T("occOT", st.ot)) + (bookCount(st, curBook().id) ? ", " + esc(T("nIn", bookCount(st, curBook().id), curName())) : "") + ".</p>");
+      out.push('<p class="stat-line">' + (st.nt ? esc(T("occNT", st.nt)) + (bookCount(st, curBook().id) ? ", " + esc(T("nIn", bookCount(st, curBook().id), curName())) : "") + "." : "") + "</p>");
       out.push(bars(st.renderings, function (r) { return "“" + r + "”"; }, 15, "rend"));
-    } else out.push('<p class="note">No translation statistics yet.</p>');
+    } else out.push('<p class="note">' + esc(T("noStats")) + "</p>");
     if (st.byBook && st.byBook.length) {
-      out.push("<h3>Where it occurs</h3>");
+      out.push("<h3>" + esc(T("whereOccurs")) + "</h3>");
       var bb = st.byBook.slice().sort(function (a, b) { return BOOK_ORDER.indexOf(a[0]) - BOOK_ORDER.indexOf(b[0]); });
       out.push(bars(bb, bookName, 40));
     }
     if (d.forms && d.forms.length) {
-      out.push("<h3>Forms</h3>");
+      out.push("<h3>" + esc(T("forms")) + "</h3>");
       out.push('<ul class="chips">' + d.forms.slice(0, 60).map(function (f) { return '<li><span lang="' + wordLang(state.word) + '">' + esc(f[0]) + "</span> <small class=\"muted\">" + esc(f[1]) + "×</small></li>"; }).join("") + "</ul>");
     }
     // Septuagint renderings (Dick, Dec 5, 2026): a historical witness, not Scripture; never listed among the translations.
@@ -1806,27 +1826,27 @@
   }
   function tabXref(tp) {
     var vo = verseObj(state.v), xr = (vo && vo.xref) || [], out = [];
-    out.push("<h3>Cross-references for " + esc(curName()) + " " + state.c + ":" + state.v + "</h3>");
+    out.push("<h3>" + esc(T("xrefFor", curName() + " " + state.c + ":" + state.v)) + "</h3>");
     if (xr.length) {
       var groups = {};
-      xr.forEach(function (x) { var k = String(x.src || "Other").split("|").join(" & "); (groups[k] = groups[k] || []).push(x); });
+      xr.forEach(function (x) { var k = String(x.src || T("other")).split("|").join(" & "); (groups[k] = groups[k] || []).push(x); });
       Object.keys(groups).sort().forEach(function (k) {
         var list = groups[k].slice().sort(function (a, b) { return (b.votes || 0) - (a.votes || 0); });
         out.push('<p class="stat-line"><b>' + esc(k === "TSK" ? "Treasury of Scripture Knowledge" : k) + "</b></p>");
         out.push('<ul class="ref-list">' + list.map(function (x) {
-          return "<li>" + refHtml(x.r, x.t) + (x.votes ? '<span class="src">' + x.votes + " votes</span>" : "") + "</li>";
+          return "<li>" + refHtml(x.r, x.t) + (x.votes ? '<span class="src">' + esc(T("nVotes", x.votes)) + "</span>" : "") + "</li>";
         }).join("") + "</ul>");
       });
-    } else out.push('<p class="note">No cross-references for this verse yet.</p>');
+    } else out.push('<p class="note">' + esc(T("noXref")) + "</p>");
     var d = wordData || {}, cur = curBook().id + "." + state.c + "." + state.v, seen = {};
     var refs = [];
     (d.sameWordXref || []).forEach(function (r) { var k = typeof r === "string" ? r : r && r.r; if (k && !seen[k] && k !== cur) { seen[k] = 1; refs.push(k); } });
     (d.occ || []).forEach(function (o) { var k = o[0]; if (!seen[k] && k !== cur) { seen[k] = 1; refs.push(k); } });
-    out.push("<h3>Other verses using <span lang=\"" + wordLang(state.word) + "\">" + esc(d.lemma || (wordToken && wordToken.lemma) || state.word) + "</span></h3>");
+    out.push("<h3>" + esc(T("otherVerses")).replace("{0}", "<span lang=\"" + wordLang(state.word) + "\">" + esc(d.lemma || (wordToken && wordToken.lemma) || state.word) + "</span>") + "</h3>");
     if (refs.length) {
       out.push('<ul class="chips">' + refs.slice(0, 40).map(function (r) { return "<li>" + refHtml(r) + "</li>"; }).join("") + "</ul>");
-      if (d.occ && d.occ.length) out.push('<p class="note">See the Concordance tab for all ' + d.occ.length + " occurrences.</p>");
-    } else out.push('<p class="note">No other verses recorded.</p>');
+      if (d.occ && d.occ.length) out.push('<p class="note">' + esc(T("seeConc", d.occ.length)) + "</p>");
+    } else out.push('<p class="note">' + esc(T("noOther")) + "</p>");
     tp.innerHTML = out.join("");
   }
 
@@ -1991,6 +2011,6 @@
     onRoute();
     loadLessons().then(function () { if (state.chapter) { buildCommSelect(); renderCommentary(); renderPrintComm(); } });
   }).catch(function (err) {
-    $("parallel").innerHTML = '<p class="loading">Sorry — the study data could not be loaded. (' + esc(err.message) + ")</p>";
+    $("parallel").innerHTML = '<p class="loading">' + esc(T("dataErr")) + " (" + esc(err.message) + ")</p>";
   });
 })();
