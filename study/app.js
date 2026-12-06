@@ -1399,7 +1399,7 @@
       var on = [], other = [];
       list.forEach(function (x) { (state.mode === "verse" && v >= (x.v1 || 1) && v <= (x.v2 || x.v1 || 999) ? on : other).push(x); });
       var li = function (x) {
-        // Until our own original-text edition is built from the scans (Dick, Dec 5), sermons open at CCEL (x.url).
+        // Spurgeon sermons in our original-wording edition have no url; the rest still open at CCEL (x.url).
         var href = x.url || ("sermons/" + encodeURIComponent(x.id) + ".html");
         return '<li><a href="' + esc(href) + '"' + (x.url ? ' target="_blank" rel="noopener"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(x.ref || "") +
           " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? "No. " : "") + esc(x.no) : "") + (x.url ? " · CCEL" : "") + "</small></li>";

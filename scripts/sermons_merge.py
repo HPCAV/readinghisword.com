@@ -1,5 +1,6 @@
 """Merge per-author sermon indexes (data/sermons2/<author>/<slug>.json) into data/sermons/<slug>.json.
-Spurgeon's own index comes from sermons.py (staging /home/claude/sermons/out/data/sermons). Usage: python3 scripts/sermons_merge.py"""
+Spurgeon's own index comes from sermons.py (staging /home/claude/sermons/out/data/sermons). Usage: python3 scripts/sermons_merge.py
+After it, run scripts/spurgeon_orig.py to put the original-wording Spurgeon pages in and drop their CCEL links."""
 import json, os, glob
 D = '/home/claude/rhw/demo/data'
 SP = '/home/claude/sermons/out/data/sermons'
