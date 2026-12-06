@@ -10,4 +10,8 @@ export const PREACHERS = [
     blurb: 'Evangelist of the Great Awakening. Sermons from volumes 5 and 6 of his <cite>Works</cite> (1772), in their original wording.' },
   { id: 'wesley', name: 'John Wesley', years: '1703–1791', href: '/study/sermons/wesley.html', count: 47,
     blurb: 'The <cite>Sermons on Several Occasions</cite> from volumes 1–3 of his <cite>Works</cite> (1771), the edition Wesley himself prepared.' },
+  { id: 'moody', name: 'D. L. Moody', years: '1837–1899', href: '/study/sermons/moody.html', count: 63,
+    blurb: 'American evangelist of Chicago. Sermons and addresses from eight of his books, among them <cite>Wondrous Love</cite>, <cite>The Way to God</cite> and <cite>Weighed and Wanting</cite>.' },
+  { id: 'mcheyne', name: 'Robert Murray M’Cheyne', years: '1813–1843', href: '/study/sermons/mcheyne.html', count: 107,
+    blurb: 'Church of Scotland minister of St Peter’s, Dundee. Sermons and lectures from his <cite>Memoir and Remains</cite> (1848) and <cite>Additional Remains</cite> (1849), read from scans of those printings.' },
 ];
