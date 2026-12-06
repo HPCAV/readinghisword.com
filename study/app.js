@@ -1346,7 +1346,16 @@
       parts[1] = '<p class="cur-harmony"><span class="xlabel">' + esc(T("harmonyLabel")) + '</span> <a href="harmony.html#s' + esc(hit.n) + '">§' + esc(hit.n) + " " + esc(hit.title) + "</a>" +
         (others.length ? " · " + esc(T("harmonyPar")) + " " + others.join("; ") : "") + "</p>";
     }) : Promise.resolve();
-    Promise.all([pTopics, pHarm]).then(done);
+    var pImg = getX("data/images/bypassage/" + bk.slug + ".json").then(function (d) {
+      var list = (d && d[c]) || [];
+      list = list.filter(function (x) { return x[3] == null || (v >= x[3] && v <= (x[4] == null ? 999 : x[4])); }).slice(0, 8);
+      if (!list.length) return;
+      parts[2] = '<div class="cur-images"><span class="xlabel">' + esc(T("imagesLabel")) + '</span> <a class="img-all" href="images/?b=' + esc(bk.slug) + '">' + esc(T("imagesAll")) + "</a>" +
+        '<div class="img-strip">' + list.map(function (x) {
+          return '<a href="images/' + esc(x[0]) + '.html" title="' + esc(x[1]) + '"><img src="' + esc(x[2]) + '" alt="' + esc(x[1]) + '" loading="lazy" width="120" height="84"></a>';
+        }).join("") + "</div></div>";
+    });
+    Promise.all([pTopics, pHarm, pImg]).then(done);
   }
   function fillKjvCounts(s) {
     if (!/^[GH]\d{4}/.test(s || "")) return;
