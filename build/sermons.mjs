@@ -14,4 +14,6 @@ export const PREACHERS = [
     blurb: 'American evangelist of Chicago. Sermons and addresses from eight of his books, among them <cite>Wondrous Love</cite>, <cite>The Way to God</cite> and <cite>Weighed and Wanting</cite>.' },
   { id: 'mcheyne', name: 'Robert Murray M’Cheyne', years: '1813–1843', href: '/study/sermons/mcheyne.html', count: 107,
     blurb: 'Church of Scotland minister of St Peter’s, Dundee. Sermons and lectures from his <cite>Memoir and Remains</cite> (1848) and <cite>Additional Remains</cite> (1849), read from scans of those printings.' },
+  { id: 'ryle', name: 'J. C. Ryle', years: '1816–1900', href: '/study/sermons/ryle.html', count: 111,
+    blurb: 'Evangelical Bishop of Liverpool. Sermons and papers from six of his books, 1867–1900, among them <cite>Holiness</cite>, <cite>Old Paths</cite> and <cite>Practical Religion</cite>.' },
 ];
