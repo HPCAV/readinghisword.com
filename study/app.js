@@ -122,11 +122,12 @@
   function commsHere() {
     var t = curBook().t || "nt";
     var list = (meta.commentaries || []).filter(function (c) { return (!c.scope || c.scope === t) && hasCommHere(c.id); });
-    // commentaries in the reader's own language first (Rieger for German readers, the Kanttekeningen for Dutch)
+    // By language: the reader's own first (Rieger for German readers, the Kanttekeningen for Dutch), then English
+    // with Dick's outlines at the end of the English group, then the rest; the usual order within each group
     var ul = String(I18N.lang || "en").split("-")[0];
-    if (ul !== "en") list = list.filter(function (c) { return c.lang === ul; }).concat(list.filter(function (c) { return c.lang !== ul; }));
-    if ((state.mode === "range" && state.range ? lessonsInRange() : lessonsForChapter()).length) list.push(DICK);
-    return list;
+    if ((state.mode === "range" && state.range ? lessonsInRange() : lessonsForChapter()).length) list = list.concat([DICK]);
+    var rank = function (c) { var l = c.lang || "en"; return l === ul ? 0 : l === "en" ? 1 : 2; };
+    return list.map(function (c, i) { return [rank(c), i, c]; }).sort(function (x, y) { return x[0] - y[0] || x[1] - y[1]; }).map(function (x) { return x[2]; });
   }
   function commInfo(cid) {
     if (cid === DICK.id) return DICK;
@@ -207,10 +208,16 @@
   function findBook(tok) {
     var n = normName(tok), bs = (meta && meta.books) || [], hit = null;
     if (!n || n.length < 2) return null;
-    for (var i = 0; i < bs.length; i++) {
-      var bn = normName(bs[i].name);
-      if (bn === n) return bs[i];
-      if (bn.indexOf(n) === 0 && (!hit || bn.length < normName(hit.name).length)) hit = bs[i];
+    // Outlines and lesson passages are in English, so match the English name first, then the reader's language
+    var key = function (x) { return normName(x.en || x.name); };
+    for (var k = 0; k < 2; k++) {
+      for (var i = 0; i < bs.length; i++) {
+        var bn = k ? normName(bs[i].name) : key(bs[i]);
+        if (!bn) continue;
+        if (bn === n) return bs[i];
+        if (bn.indexOf(n) === 0 && (!hit || bn.length < (k ? normName(hit.name) : key(hit)).length)) hit = bs[i];
+      }
+      if (hit) break;
     }
     if (!hit && n === "songofsolomon") hit = bookById("Sng");
     if (!hit && n === "psalm") hit = bookById("Psa");
