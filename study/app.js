@@ -1391,7 +1391,7 @@
         // Until our own original-text edition is built from the scans (Dick, Dec 5), sermons open at CCEL (x.url).
         var href = x.url || ("sermons/" + encodeURIComponent(x.id) + ".html");
         return '<li><a href="' + esc(href) + '"' + (x.url ? ' target="_blank" rel="noopener"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(x.ref || "") +
-          " · Spurgeon" + (x.no ? " · No. " + esc(x.no) : "") + (x.url ? " · CCEL" : "") + "</small></li>";
+          " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? "No. " : "") + esc(x.no) : "") + (x.url ? " · CCEL" : "") + "</small></li>";
       };
       var html = "";
       if (on.length) html += "<h3>" + esc(T("sermonsOn", curName() + " " + c + ":" + v)) + '</h3><ul class="sermon-list">' + on.map(li).join("") + "</ul>";
