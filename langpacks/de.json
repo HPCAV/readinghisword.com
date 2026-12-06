@@ -60,7 +60,14 @@
   "helpEty": "Herkunft und Gebrauch: die Wurzel, aus der dieses Wort stammt, andere Wörter aus derselben Wurzel und wie Übersetzungen es wiedergeben.",
   "helpXref": "Querverweise: andere Verse zum selben Thema wie dieser Vers. Tippen Sie einen an, um ihn zu lesen.",
   "helpSpeak": "Die Lautsprecher-Taste spricht das Wort laut aus.",
-  "helpComm": "Kommentar: Anmerkungen zu diesem Abschnitt von dem im Menü gewählten Ausleger. ✕ blendet diese Leiste aus; das Kästchen „Kommentar“ oben holt sie zurück."
+  "helpComm": "Kommentar: Anmerkungen zu diesem Abschnitt von dem im Menü gewählten Ausleger. ✕ blendet diese Leiste aus; das Kästchen „Kommentar“ oben holt sie zurück.",
+  "lxxHead": "Wiedergabe in der Septuaginta",
+  "lxxNote": "Wie die Septuaginta, eine griechische Übersetzung des Alten Testaments ab dem 3. Jahrhundert v. Chr., dieses hebräische Wort wiedergab. Sie ist ein geschichtliches Zeugnis dafür, wie die Wörter verstanden wurden, nicht Heilige Schrift. Die Zahlen beruhen auf einer Zuordnung per Computer und sind ungefähr.",
+  "lxxHeadG": "In der Septuaginta",
+  "lxxNoteG": "Hebräische Wörter, die die Septuaginta, eine griechische Übersetzung des Alten Testaments ab dem 3. Jahrhundert v. Chr., mit diesem griechischen Wort wiedergab. Ein geschichtliches Zeugnis, nicht Heilige Schrift; die Zahlen beruhen auf einer Zuordnung per Computer und sind ungefähr.",
+  "lxxNoteAS": "Griechische Wörter, die die Septuaginta vor allem für dieses hebräische Wort gebraucht (nach dem Lexikon von Abbott-Smith). Ein geschichtliches Zeugnis, nicht Heilige Schrift.",
+  "lxxNoteASG": "Hebräische Wörter, die die Septuaginta mit diesem griechischen Wort übersetzt (nach dem Lexikon von Abbott-Smith). Ein geschichtliches Zeugnis, nicht Heilige Schrift.",
+  "helpLxx": "Außerdem zeigt es, wie die Septuaginta, eine alte griechische Übersetzung, das Wort wiedergab."
  },
  "books": {
   "Gen": "1. Mose",

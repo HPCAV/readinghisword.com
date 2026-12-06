@@ -60,7 +60,14 @@
   "helpEty": "Étymologie et usage : la racine d’où vient ce mot, les autres mots formés sur la même racine et la façon dont les traductions le rendent.",
   "helpXref": "Références croisées : d’autres versets sur le même sujet que celui-ci. Touchez-en un pour le lire.",
   "helpSpeak": "Le bouton haut-parleur prononce le mot à voix haute.",
-  "helpComm": "Commentaire : notes sur ce passage par le commentateur choisi dans le menu. ✕ masque ce panneau ; la case Commentaire en haut le fait réapparaître."
+  "helpComm": "Commentaire : notes sur ce passage par le commentateur choisi dans le menu. ✕ masque ce panneau ; la case Commentaire en haut le fait réapparaître.",
+  "lxxHead": "Traductions dans la Septante",
+  "lxxNote": "Comment la Septante, traduction grecque de l’Ancien Testament faite à partir du IIIe siècle av. J.-C., a rendu ce mot hébreu. C’est un témoin historique de la façon dont les mots étaient compris, non l’Écriture. Les nombres viennent d’un appariement par ordinateur et sont approximatifs.",
+  "lxxHeadG": "Dans la Septante",
+  "lxxNoteG": "Mots hébreux que la Septante, traduction grecque de l’Ancien Testament à partir du IIIe siècle av. J.-C., a rendus par ce mot grec. Témoin historique, non l’Écriture ; les nombres viennent d’un appariement par ordinateur et sont approximatifs.",
+  "lxxNoteAS": "Mots grecs que la Septante emploie surtout pour ce mot hébreu (d’après le lexique d’Abbott-Smith). Témoin historique, non l’Écriture.",
+  "lxxNoteASG": "Mots hébreux que la Septante traduit par ce mot grec (d’après le lexique d’Abbott-Smith). Témoin historique, non l’Écriture.",
+  "helpLxx": "Il montre aussi comment la Septante, ancienne traduction grecque, a rendu le mot."
  },
  "books": {
   "Gen": "Genèse",
