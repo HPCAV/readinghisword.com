@@ -433,7 +433,11 @@
   "broughtOver1": "Nou pote {0} eleman soti nan study.readinghisword.com.",
   "broughtOverN": "Nou pote {0} eleman soti nan study.readinghisword.com.",
   "nowOffline": "Ou san koneksyon. Liv ak leson ki sove yo toujou mache.",
-  "backOnline": "Koneksyon an tounen."
+  "backOnline": "Koneksyon an tounen.",
+  "synHead": "Sinonim",
+  "synNote": "Ansyen etid ki konpare mo sa a ak lòt mo ki gen sans ki sanble (an anglè).",
+  "synApprox": "lyen apeprè",
+  "searchAll": "Chèche toupatou: Bib, kòmantè, diksyonè, sijè, prèch ak leson →"
  },
  "books": {
   "Gen": "Jenèz",

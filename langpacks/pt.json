@@ -433,7 +433,11 @@
   "broughtOver1": "{0} item trazido de study.readinghisword.com.",
   "broughtOverN": "{0} itens trazidos de study.readinghisword.com.",
   "nowOffline": "Você está sem conexão. Os livros e lições salvos continuam funcionando.",
-  "backOnline": "Conectado de novo."
+  "backOnline": "Conectado de novo.",
+  "synHead": "Sinônimos",
+  "synNote": "Estudos clássicos que comparam esta palavra com outras de sentido parecido (em inglês).",
+  "synApprox": "ligação aproximada",
+  "searchAll": "Pesquisar em tudo: Bíblias, comentários, dicionários, temas, sermões e lições →"
  },
  "books": {
   "Gen": "Gênesis",

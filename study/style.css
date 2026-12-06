@@ -557,3 +557,7 @@ a.dict:hover, a.dict:focus { color: #1f3a5f; text-decoration-style: solid; }
 .dict-tabs { font-family: Inter, system-ui, sans-serif; font-size: .85em; margin: 0 0 .6em; }
 .dict-tabs a { color: #1f3a5f; }
 .dict-entry h4 { font-size: 1em; margin: 1em 0 .3em; color: #1f3a5f; }
+.syn-box { margin-top: 1em; }
+.syn-list { list-style: none; padding: 0; margin: .2em 0; }
+.syn-list li { padding: .25em 0; }
+.syn-entry .notes { font-size: .88em; border-top: 1px solid rgba(31,58,95,.15); margin-top: 1em; padding-top: .4em; }

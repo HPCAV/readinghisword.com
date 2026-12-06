@@ -433,7 +433,11 @@
   "broughtOver1": "{0} elemento trasferito da study.readinghisword.com.",
   "broughtOverN": "{0} elementi trasferiti da study.readinghisword.com.",
   "nowOffline": "Sei offline. I libri e le lezioni salvati funzionano comunque.",
-  "backOnline": "Di nuovo online."
+  "backOnline": "Di nuovo online.",
+  "synHead": "Sinonimi",
+  "synNote": "Studi classici che confrontano questa parola con altre di significato simile (in inglese).",
+  "synApprox": "collegamento approssimativo",
+  "searchAll": "Cerca ovunque: Bibbie, commentari, dizionari, temi, sermoni e lezioni →"
  },
  "books": {
   "Gen": "Genesi",

@@ -433,7 +433,11 @@
   "broughtOver1": "{0} Eintrag von study.readinghisword.com übernommen.",
   "broughtOverN": "{0} Einträge von study.readinghisword.com übernommen.",
   "nowOffline": "Sie sind offline. Gespeicherte Bücher und Lektionen funktionieren weiterhin.",
-  "backOnline": "Wieder online."
+  "backOnline": "Wieder online.",
+  "synHead": "Synonyme",
+  "synNote": "Ältere Wortstudien, die dieses Wort mit sinnverwandten Wörtern vergleichen (auf Englisch).",
+  "synApprox": "Zuordnung ungefähr",
+  "searchAll": "Alles durchsuchen: Bibeln, Kommentare, Wörterbücher, Themen, Predigten und Lektionen →"
  },
  "books": {
   "Gen": "1. Mose",

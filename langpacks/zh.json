@@ -433,7 +433,11 @@
   "broughtOver1": "已从 study.readinghisword.com 转移 {0} 项。",
   "broughtOverN": "已从 study.readinghisword.com 转移 {0} 项。",
   "nowOffline": "您处于离线状态。已保存的书卷和课程仍可使用。",
-  "backOnline": "已恢复联网。"
+  "backOnline": "已恢复联网。",
+  "synHead": "同义词",
+  "synNote": "比较此词与相近词义的经典词汇研究（英文）。",
+  "synApprox": "对应仅供参考",
+  "searchAll": "全站搜索：圣经、注释、词典、主题、讲道和课程 →"
  },
  "books": {
   "Gen": "创世记",

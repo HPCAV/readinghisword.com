@@ -433,7 +433,11 @@
   "broughtOver1": "{0} item overgezet van study.readinghisword.com.",
   "broughtOverN": "{0} items overgezet van study.readinghisword.com.",
   "nowOffline": "U bent offline. Bewaarde boeken en lessen werken nog steeds.",
-  "backOnline": "Weer online."
+  "backOnline": "Weer online.",
+  "synHead": "Synoniemen",
+  "synNote": "Oudere woordstudies die dit woord vergelijken met woorden van verwante betekenis (in het Engels).",
+  "synApprox": "koppeling bij benadering",
+  "searchAll": "Alles doorzoeken: Bijbels, commentaren, woordenboeken, onderwerpen, preken en lessen →"
  },
  "books": {
   "Gen": "Genesis",

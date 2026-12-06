@@ -433,7 +433,11 @@
   "broughtOver1": "Kipengee {0} kimehamishwa kutoka study.readinghisword.com.",
   "broughtOverN": "Vipengee {0} vimehamishwa kutoka study.readinghisword.com.",
   "nowOffline": "Uko nje ya mtandao. Vitabu na masomo yaliyohifadhiwa bado yanafanya kazi.",
-  "backOnline": "Umerudi mtandaoni."
+  "backOnline": "Umerudi mtandaoni.",
+  "synHead": "Visawe",
+  "synNote": "Tafiti za zamani zinazolinganisha neno hili na mengine yenye maana inayokaribiana (kwa Kiingereza).",
+  "synApprox": "uhusiano wa makadirio",
+  "searchAll": "Tafuta kila mahali: Biblia, maelezo, kamusi, mada, mahubiri na masomo →"
  },
  "books": {
   "Gen": "Mwanzo",

@@ -402,15 +402,22 @@ COMMS = [('henry', 'Matthew Henry', 'matthew-henry'), ('jfb', 'Jamieson-Fausset-
          # Dec 5, 2026: the first additions beyond the original set, and the first non-English ones besides Rashi
          ('calvin', 'John Calvin', 'john-calvin'), ('rieger', 'Rieger (Deutsch)', 'rieger'),
          ('kant', 'Kanttekeningen (Nederlands)', 'dutkant'),
-         ('burkitt', 'William Burkitt', 'burkitt'), ('catena', 'Catena Aurea (Aquinas)', 'catena')]
+         ('burkitt', 'William Burkitt', 'burkitt'), ('catena', 'Catena Aurea (Aquinas)', 'catena'),
+         # Dec 5, 2026 (late): more public-domain commentaries from the Free Use Bible API
+         ('geneva', 'Geneva Bible Notes (1599)', 'geneva'), ('lightfoot', 'John Lightfoot', 'lightfoot'),
+         ('luther', 'Martin Luther (selected passages)', 'luther'), ('family', 'Family Bible Notes', 'family'),
+         ('pnt', "People's New Testament (B. W. Johnson)", 'pnt'), ('tfg', 'The Fourfold Gospel (McGarvey & Pendleton)', 'tfg'),
+         ('tod', 'Treasury of David (Spurgeon)', 'tod')]
 COMM_LANG = {'rieger': 'de', 'kant': 'nl'}
 RANGE_COMMS = {'henry', 'calvin', 'rieger', 'burkitt', 'catena'}   # notes that cover a run of verses: show "on 3:1-6" 
-COMM_SCOPE = {'barnes': 'nt', 'kd': 'ot', 'rashi': 'ot', 'burkitt': 'nt', 'catena': 'nt'}
+COMM_SCOPE = {'tod': 'ot', 'barnes': 'nt', 'kd': 'ot', 'rashi': 'ot', 'burkitt': 'nt', 'catena': 'nt', 'lightfoot': 'nt', 'family': 'nt', 'pnt': 'nt', 'tfg': 'nt'}
 # link text for each commentator's biography page (demo/commentators/<id>.html, hand-written)
 COMM_AUTHOR = {'henry': 'Matthew Henry', 'jfb': 'Jamieson, Fausset & Brown', 'clarke': 'Adam Clarke', 'gill': 'John Gill',
                'barnes': 'Albert Barnes', 'kd': 'Keil & Delitzsch', 'scofield': 'C. I. Scofield', 'rashi': 'Rashi',
                'calvin': 'John Calvin', 'rieger': 'Carl Heinrich Rieger', 'kant': 'the Statenvertaling translators',
-               'burkitt': 'William Burkitt', 'catena': 'Thomas Aquinas'}
+               'burkitt': 'William Burkitt', 'catena': 'Thomas Aquinas', 'geneva': 'the Geneva Bible translators',
+               'lightfoot': 'John Lightfoot', 'luther': 'Martin Luther', 'family': 'Justin Edwards',
+               'pnt': 'B. W. Johnson', 'tfg': 'J. W. McGarvey and Philip Y. Pendleton', 'tod': 'C. H. Spurgeon'}
 def testament(bk): return 'ot' if bk in OT_STEP else 'nt'
 
 def to_html(parts):
@@ -490,7 +497,48 @@ def catena_html(parts):
     return ''.join(out)
 
 _prev_last = {}
+GENEVA_STOP = set('thou thee ye it he she they and the of upon unto to a an in was were is be his her their that which with for by on at from as or not shall will'.split())
+def geneva_html(parts):
+    """Geneva notes: line 1 is the (KJV-worded) verse with {a} markers; the rest are '(a) note' entries.
+    Show each note under the words it explains."""
+    t = html.unescape('\n'.join(c for c in parts if isinstance(c, str)))
+    first, _, rest = t.partition('\n')
+    if not re.search(r'\{\w+\}', first): rest, first = t, ''
+    keys = {}
+    for m in re.finditer(r'\{(\w+)\}\s*([^{,;:.!?]*)', first):
+        ws = re.sub(r'[\[\]]', '', m.group(2)).split()[:3]
+        while len(ws) > 1 and ws[-1].lower() in GENEVA_STOP: ws.pop()
+        keys[m.group(1)] = ' '.join(ws)
+    out, pre = [], []
+    for chunk in re.split(r'(?=\(\w{1,2}\)\s)', rest):
+        chunk = chunk.strip()
+        if not chunk: continue
+        m = re.match(r'\((\w{1,2})\)\s+(.*)', chunk, re.S)
+        if m:
+            k = keys.get(m.group(1), '')
+            out.append('<p>' + (f'<strong>{html.escape(k)}</strong> — ' if k else '') + html.escape(m.group(2).strip(), quote=False) + '</p>')
+        else:
+            pre.append('<p>' + html.escape(chunk, quote=False) + '</p>')
+    return ''.join(pre + out)
+def tfg_html(parts):
+    t = html.unescape('\n'.join(c for c in parts if isinstance(c, str)))
+    t = re.sub(r'#[^|#]{1,80}\|\s*', '', t)
+    t = re.sub(r'\s*\(TFG \d+\)', '', t)
+    return ''.join('<p>' + html.escape(p.strip(), quote=False) + '</p>' for p in t.split('\n') if p.strip())
 def load_comm(dirname, bk, ch):
+    if dirname == 'tod':
+        # Spurgeon, Treasury of David (CrossWire TDavid, public domain): built by scripts/tod_build.py into demo/data/tod
+        if bk != 'Psa': return [], ''
+        try: d = json.load(open(f'/home/claude/rhw/demo/data/tod/{ch}.json', encoding='utf-8'))
+        except Exception: return [], ''
+        H = {'verses': 'Exposition', 'explanatory': 'Explanatory Notes and Quaint Sayings', 'hints': 'Hints to the Village Preacher'}
+        vs = sorted({int(v) for k in H for v in d.get(k, {}) if v != '0'})
+        items = []
+        for v in vs:
+            h = ''.join(f'<h4 class="tod-h">{H[k]}</h4>' + d[k][str(v)] for k in H if d.get(k, {}).get(str(v)))
+            items.append((v, h))
+        intro = d.get('intro', '') + ''.join(f'<h4 class="tod-h">{H[k]}</h4>' + d[k]['0'] for k in H if d.get(k, {}).get('0'))
+        return items, intro
     fn = f'{SRC}/helloao/{testament(bk)}/{dirname}/{USFM[bk]}/{ch}.json'
     try: d = json.load(open(fn, encoding='utf-8'))['chapter']
     except Exception: return [], ''
@@ -521,6 +569,10 @@ def load_comm(dirname, bk, ch):
         return [(x['number'], calvin_html(x['content'])) for x in raw], ''
     if dirname == 'catena':
         return [(x['number'], catena_html(x['content'])) for x in raw], ''
+    if dirname == 'geneva':
+        return [(x['number'], geneva_html(x['content'])) for x in raw if geneva_html(x['content'])], ''
+    if dirname == 'tfg':
+        return [(x['number'], tfg_html(x['content'])) for x in raw if tfg_html(x['content'])], ''
     items = [(x['number'], to_html(x['content'])) for x in raw]
     if dirname == 'scofield':
         import re as _re
@@ -801,6 +853,20 @@ def hebrew_info(h):
     e = pick(TBESH.get(key, []), key)
     return key, e
 
+# Septuagint renderings (scripts/lxx_align.py -> out/lxx.json): Open Scriptures LXX lemmas (CC BY 4.0)
+# aligned by computer with the Hebrew. A historical witness, not Scripture (Dick, Dec 5, 2026).
+LXXR = {}
+if os.path.exists(OUT + '/lxx.json'):
+    LXXR = json.load(open(OUT + '/lxx.json', encoding='utf-8'))
+    for _rows in LXXR.values():
+        for _r in _rows: _r[3] = list(dict.fromkeys(_r[3]))
+LXXG = collections.defaultdict(list)   # Greek Strong's -> [[H, hebrew lemma, gloss, count, refs]]
+for _h, _rows in LXXR.items():
+    _e = pick(TBESH.get(_h, []), _h)
+    for _lem, _g, _n, _refs in _rows:
+        if _g: LXXG[_g].append([_h, _e[3] if _e else '', _e[6] if _e else '', _n, _refs])
+for _g in LXXG: LXXG[_g] = sorted(LXXG[_g], key=lambda r: -r[3])[:12]
+print('lxx renderings', len(LXXR), 'greek words with Hebrew', len(LXXG))
 buckets = collections.defaultdict(dict)
 for s in sorted(john_s):
     occs = by_s[s]
@@ -844,6 +910,7 @@ for s in sorted(john_s):
     buckets[s[1:3]][s] = {'s': s, 'lemma': lemma, 'tr': tr, 'gloss': gloss, 'lex': lex, 'stats': stats,
                           'occ': occ, 'forms': [[k, n] for k, n in forms.most_common()], 'family': family,
                           'lxx': lxx, 'sameWordXref': []}
+    if s in LXXG: buckets[s[1:3]][s]['lxxh'] = LXXG[s]
 for f in glob.glob(OUT + '/words/*.json'): os.remove(f)
 for b, d in buckets.items():
     json.dump(d, open(f'{OUT}/words/G{b}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
@@ -1035,6 +1102,8 @@ for s in sorted(ot_by_s):
         lxx.append({'s': gs, 'lemma': e[3] if e else '', 'gloss': e[6] if e else ''})
     hbuckets[s[1:3]][s] = {'s': s, 'lemma': lemma, 'tr': tr, 'gloss': gloss, 'lex': lex, 'stats': stats, 'occ': occ,
                            'forms': [[k, n] for k, n in forms.most_common()], 'family': family, 'lxx': lxx, 'sameWordXref': []}
+    if s in LXXR:
+        hbuckets[s[1:3]][s]['lxxr'] = [[_l, _g, (pick(TBESG.get(_g, []), _g) or [''] * 7)[6] if _g else '', _n, _r] for _l, _g, _n, _r in LXXR[s]]
 for b, d in hbuckets.items():
     json.dump(d, open(f'{OUT}/words/H{b}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('hebrew lemmas', sum(len(d) for d in hbuckets.values()), 'buckets', len(hbuckets), 'gesenius', sum(1 for d in hbuckets.values() for x in d.values() if 'gesenius' in x['lex']))
@@ -1069,11 +1138,15 @@ meta = {
         "Strong's Hebrew Dictionary and Brown-Driver-Briggs (abridged) from the <a href=\"https://github.com/openscriptures/HebrewLexicon\">Open Scriptures Hebrew Lexicon</a> (BDB and Strong's texts public domain; markup CC BY 4.0).",
         'Gesenius, <i>Hebrew and Chaldee Lexicon to the Old Testament Scriptures</i>, tr. S. P. Tregelles (1857), public domain; transcribed from the <a href="https://archive.org/details/hebrewchaldeelex00geseuoft">Internet Archive scan</a> (University of Toronto copy). Letters not yet transcribed show the page scan.',
         'Greek text, interlinear glosses, morphology and brief lexicon: Data created by <a href="https://www.STEPBible.org">www.STEPBible.org</a> based on work at Tyndale House Cambridge (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Source: <a href="https://STEPBible.github.io/STEPBible-Data">STEPBible.github.io/STEPBible-Data</a> (TAGNT, TBESG, TBESH, TFLSJ, TEGMC). Reformatted for this site; content otherwise unchanged.',
+        "Septuagint renderings: Greek lemmas from the <a href=\"https://github.com/openscriptures/GreekResources\">Open Scriptures Septuagint Project</a> (CC BY 4.0), matched by computer with the Hebrew text (STEPBible TAHOT). The Septuagint is shown as a historical witness, not as Scripture; apocryphal books are left out.",
         "Thayer's Greek Definitions (abridged from J. H. Thayer, <i>A Greek-English Lexicon of the New Testament</i>, 1889; public domain), formatting by Timothy S. Morton (<a href=\"https://www.bibleanalyzer.com\">Bible Analyzer</a>) as distributed by <a href=\"https://mysword.info\">MySword</a>.",
         'SBLGNT text © 2010 Society of Biblical Literature and Logos Bible Software, freely distributable (<a href="https://sblgnt.com">sblgnt.com</a>). Edition markers derived from STEPBible TAGNT.',
         'Cross references from <a href="https://www.openbible.info/labs/cross-references/">OpenBible.info</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a>).',
         'Treasury of Scripture Knowledge (public domain), via the CrossWire TSK module as published by the <a href="https://bible.helloao.org">Free Use Bible API (bible.helloao.org)</a>.',
         'Commentaries of Matthew Henry, Jamieson-Fausset-Brown, Adam Clarke, John Gill and Albert Barnes and the Scofield Reference Notes (1917 edition) are in the public domain; texts obtained from the <a href="https://bible.helloao.org">Free Use Bible API</a> (sourced from CrossWire/public-domain editions).',
+        'Geneva Bible notes (1560/1599), John Lightfoot, <i>Horae Hebraicae et Talmudicae</i>, Martin Luther (selected passages), the American Tract Society\'s <i>Family Bible Notes</i>, B. W. Johnson, <i>The People\'s New Testament</i> (1891), and J. W. McGarvey and P. Y. Pendleton, <i>The Fourfold Gospel</i> (1914): public domain (CrossWire modules), via the <a href="https://bible.helloao.org">Free Use Bible API</a>.',
+        'C. H. Spurgeon, <i>The Treasury of David</i> (1869–1885), public domain (CrossWire TDavid module).',
+        'Name and place identifications for the dictionary links: STEPBible TIPNR (CC BY 4.0). Easton\'s Bible Dictionary (1897), Smith\'s Bible Dictionary (1863), the International Standard Bible Encyclopedia (1915) and Nave\'s Topical Bible: public domain (CrossWire modules).',
         'John Calvin, <i>Commentaries</i> (Calvin Translation Society English translation, public domain, via <a href="https://www.ccel.org/ccel/calvin/commentaries.html">CCEL</a>); Carl Heinrich Rieger, <i>Betrachtungen über das Neue Testament</i> (1833) and <i>Kurze Betrachtungen über die Psalmen und die zwölf kleinen Propheten</i> (1835), public domain (CrossWire Rieger module); the <i>Kanttekeningen</i> (annotations) of the Statenvertaling (1637), public domain (CrossWire DutKant module); all via the <a href="https://bible.helloao.org">Free Use Bible API</a>.',
         'Abbott-Smith, <i>A Manual Greek Lexicon of the New Testament</i> (1922), public domain; TEI markup by the <a href="https://github.com/translatable-exegetical-tools/Abbott-Smith">Abbott-Smith project</a>, released into the public domain.',
         "Strong's Greek Dictionary (public domain), XML by Ulrik Sandborg-Petersen and <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a>.",

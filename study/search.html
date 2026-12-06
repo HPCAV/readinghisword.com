@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search — Reading His Word</title>
+<meta name="description" content="Search the Bible, classic commentaries, Easton’s Bible Dictionary, Nave’s Topical Bible, sermons and Sunday School lessons at once.">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://readinghisword.com/study/search.html">
+<link rel="icon" href="/study/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/study/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/study/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="stylesheet" href="/study/fonts/fonts.css">
+<link rel="stylesheet" href="/study/style.css?v=20261205n1">
+<style>
+/* Search page (kept here so style.css needn't change) */
+.sr-page { max-width: 820px; }
+.sr-form { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 6px; }
+.sr-form input[type=search] { flex: 1 1 260px; min-width: 0; min-height: 44px; padding: 8px 12px; font: 1rem var(--ui); border: 1px solid var(--line); border-radius: var(--radius); background: #fff; color: var(--ink); }
+.sr-form input[type=search]:focus { border-color: var(--navy-2); }
+.sr-form .btn { min-height: 44px; }
+.sr-opts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font: .85rem var(--ui); color: var(--muted); margin: 4px 0 2px; }
+.sr-opts select { font: .85rem var(--ui); min-height: 34px; max-width: 100%; }
+#sr-stat { min-height: 1.4em; }
+.sr-sec { margin: 16px 0; }
+.bio-page .sr-h { font: 700 1.3rem/1.2 var(--display); color: var(--navy); margin: 0 0 6px; }
+.sr-n { font: 500 .8rem var(--ui); color: var(--gold-ink); margin-left: 6px; }
+.sr-list { list-style: none; margin: 0; padding: 0; }
+.sr-list > li { padding: 9px 0; border-bottom: 1px solid #f0e9da; overflow-wrap: anywhere; }
+.sr-list > li:last-child { border-bottom: 0; }
+.sr-ref { font: 600 .95rem var(--ui); text-decoration: none; }
+.sr-ref:hover { text-decoration: underline; }
+.sr-tr { font: 600 .7rem var(--ui); color: var(--gold-ink); letter-spacing: .04em; margin-left: 4px; }
+.sr-text { margin-top: 3px; line-height: 1.55; }
+.sr-meta, .sr-links { font: .8rem var(--ui); color: var(--muted); }
+.sr-links .linkish { font: inherit; }
+.sr-chips { margin: 4px 0 8px; }
+.sr-chips button[aria-pressed="true"] { font-weight: 700; color: var(--ink); text-decoration: none; }
+.sr-list mark, .sr-ref mark { background: var(--sel); color: inherit; padding: 0 1px; border-radius: 2px; }
+.sr-empty { font: .95rem var(--ui); }
+#sr-view h1 { font: 700 2.1rem/1.1 var(--display); color: var(--navy); margin: 0 0 10px; }
+.sr-see { font: .9rem var(--ui); }
+@media (max-width: 560px) { .sr-form .btn { flex: 1 1 100%; } .bio-page .sr-h { font-size: 1.2rem; } }
+@media print { .sr-form, .sr-opts, .sr-more-p, .sr-links .linkish, .sr-chips, .masthead nav { display: none !important; } .sr-sec { break-inside: avoid-page; box-shadow: none; } }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="/study/">
+      <svg class="mark" viewBox="0 0 64 64" width="48" height="48" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="14" fill="#1f3a5f"/>
+        <path d="M32 9c4.6 5.2 6.4 9.2 6.4 12.6A6.4 6.4 0 0 1 32 28a6.4 6.4 0 0 1-6.4-6.4C25.6 18.2 27.4 14.2 32 9z" fill="#d4a94e"/>
+        <path d="M32 17.5c1.9 2.3 2.7 4 2.7 5.4a2.7 2.7 0 0 1-5.4 0c0-1.4.8-3.1 2.7-5.4z" fill="#f6f1e7" opacity=".85"/>
+        <path d="M30 29.5h4l-.6 3.5h-2.8z" fill="#d4a94e"/>
+        <path d="M10 37.5c7.6-2.2 15-1.6 22 2.4 7-4 14.4-4.6 22-2.4V53c-7.6-2.2-15-1.6-22 2.4-7-4-14.4-4.6-22-2.4z" fill="none" stroke="#d4a94e" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M32 39.9V55.4" stroke="#d4a94e" stroke-width="2.2"/>
+      </svg>
+      <span class="brand-text">
+        <span class="wordmark">Reading His Word <span class="study-badge">Study</span></span>
+      </span>
+    </a>
+    <nav class="sitenav" aria-label="Reading His Word">
+      <a href="/">Home</a>
+      <a href="/study/">Study Tools</a>
+      <a href="/lessons/">Lessons</a>
+      <a href="/about/">About</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap bio-page sr-page">
+<div id="sr-search">
+<p class="crumbs"><a href="/study/">Bible study</a> › Search</p>
+<h1>Search</h1>
+<div id="sr-nojs">
+<p>Search runs in your browser and needs JavaScript. Without it you can still browse:</p>
+<ul>
+<li><a href="/study/">Study Tools</a>: the Bible with interlinear, commentaries, dictionary and topics</li>
+<li><a href="/lessons/">Sunday School lessons</a>, by series and date</li>
+<li><a href="/study/commentators/">The commentators</a></li>
+</ul>
+</div>
+<div id="sr-js" hidden>
+<p id="sr-lead" class="muted"></p>
+<form id="sr-form" class="sr-form" role="search" action="search.html" method="get">
+<label class="sr-only" for="sr-q">Search</label>
+<input id="sr-q" name="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search">
+<button id="sr-go" class="btn primary" type="submit">Search</button>
+</form>
+<p class="sr-opts"><label id="sr-lang-l" for="sr-lang"></label> <select id="sr-lang" class="sel" name="lang"></select></p>
+<p id="sr-tips" class="note"></p>
+<p id="sr-stat" class="note" role="status" aria-live="polite"></p>
+<div id="sr-results"></div>
+</div>
+</div>
+<div id="sr-view" hidden></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <blockquote class="psalm">
+      <p>“Thy word is a lamp unto my feet, and a light unto my path.”</p>
+      <cite>Psalm 119:105 (KJV)</cite>
+    </blockquote>
+    <p class="cc0">This site's own code and writing are dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Copy, print and share freely.</p>
+  </div>
+</footer>
+<script src="search.js?v=20261205s1"></script>
+<script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(function () {});</script>
+</body>
+</html>

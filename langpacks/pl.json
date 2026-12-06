@@ -433,7 +433,11 @@
   "broughtOver1": "Przeniesiono 1 element z study.readinghisword.com.",
   "broughtOverN": "Przeniesione elementy z study.readinghisword.com: {0}.",
   "nowOffline": "Jesteś offline. Zapisane księgi i lekcje nadal działają.",
-  "backOnline": "Znów online."
+  "backOnline": "Znów online.",
+  "synHead": "Synonimy",
+  "synNote": "Klasyczne studia porównujące to słowo z innymi o podobnym znaczeniu (po angielsku).",
+  "synApprox": "powiązanie przybliżone",
+  "searchAll": "Szukaj wszędzie: Biblie, komentarze, słowniki, tematy, kazania i lekcje →"
  },
  "books": {
   "Gen": "1 Mojżeszowa",
