@@ -14,6 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { esc, dash, slugify, prettyDate, plainText } from './util.mjs';
 import { RESOURCES, resourcesFor } from './resources.mjs';
 import { PREACHERS } from './sermons.mjs';
+import { goodNewsBody } from './gospel.mjs';
 import { LANGS, strings, prefix, htmlLang, countLessons, fmt, dateIn, exampleRefs } from './i18n.mjs';
 import { outlineText } from './outline-text.mjs';
 import { buildOgImages } from './og.mjs';
@@ -378,6 +379,10 @@ function homePage(lib, all, lang = 'en') {
     `<button class="btn" type="submit">${esc(S.studyBtn)}</button></div>` +
     `<p class="muted small">${fmt(esc(S.refHint), ...ex)}</p>` +
     '</form></section>';
+  body += `<a class="card home-gospel" href="/good-news/"${lang !== 'en' ? ' hreflang="en"' : ''}>` +
+    `<svg class="hg-cross" viewBox="0 0 40 56" aria-hidden="true"><rect x="16" y="0" width="8" height="56" rx="2"/><rect x="2" y="14" width="36" height="8" rx="2"/></svg>` +
+    `<div><span class="eyebrow">${esc(S.gnEyebrow)}</span><h2>${esc(S.gnH)}</h2>` +
+    `<p>${esc(S.gnP)}${S.gnEn ? ' ' + esc(S.gnEn) : ''}</p></div><span class="go">${esc(S.gnGo)}</span></a>`;
   body += '<div class="home-cards">' +
     `<a class="card home-card" href="/study/"><span class="eyebrow">${esc(S.studyTools)}</span><h2>${esc(S.cStudyH)}</h2>` +
     `<p>${S.cStudyP}</p><span class="go">${esc(S.cStudyGo)}</span></a>` +
@@ -499,6 +504,11 @@ function sermonsPage(lang = 'en') {
     `<p>${esc(S.sermonsPassP).replace('{study}', `<a href="/study/">${esc(S.studyTools)} →</a>`)}</p></section>`;
   return layout({ path: P + '/sermons/', title: S.sermonsTitle, nav: 'sermons', body, lang, og: 'site', description: S.sermonsDesc });
 }
+function goodNewsPage() {
+  return layout({ path: '/good-news/', title: 'How to have peace with God', nav: '', body: goodNewsBody(), lang: 'en', og: 'site',
+    description: 'God loves you and offers forgiveness and eternal life through Jesus Christ. What the Bible says, in four steps, and how to receive Christ today.' });
+}
+
 function aboutPage(lang = 'en') {
   const S = strings(lang);
   const P = prefix(lang);
@@ -588,6 +598,7 @@ async function main() {
     await write(P + '/sermons/', sermonsPage(code));
     await write(P + '/subscribe/', subscribePage(lib, code));
   }
+  await write('/good-news/', goodNewsPage());
   await write('/confirm/', tokenPage('confirm'));
   await write('/unsubscribe/', tokenPage('unsubscribe'));
   await write('/404.html', notFoundPage());
@@ -648,7 +659,7 @@ async function main() {
   const lastmod = (l) => (l.modified ? new Date(Number(l.modified)).toISOString().slice(0, 10) : l.date);
   const newest = all.map(lastmod).filter(Boolean).sort().pop();
   const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/sermons/'], [prefix(code) + '/subscribe/']])
-    .concat([['/study/']])
+    .concat([['/good-news/'], ['/study/']])
     .concat(lib.series.map((s) => [`/series/${s.slug}/`, s.lessons.map(lastmod).filter(Boolean).sort().pop()]))
     .concat(all.map((l) => [l.url, lastmod(l)]))
     .concat(Object.keys(RESOURCES).map((id) => [`/resources/${id}/`]))
