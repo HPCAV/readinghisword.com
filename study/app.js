@@ -528,7 +528,7 @@
       if (state.mode === "verse") {   /* [MODES] verse mode: only the sections on this verse */
         var pick = pickDick(all);
         body.innerHTML = '<p class="dick-top">' + esc(T("dickOn", curName() + " " + c + ":" + v)) + (pick.how ? " · " + esc(pick.how) : "") +
-          '. <a href="' + hashFor(c, v, "", "", "chapter") + '">' + esc(T("allHisNotes", curName() + " " + c)) + "</a></p>" +
+          '. <a href="' + hashFor(c, 0, "", "", "chapter") + '">' + esc(T("allHisNotes", curName() + " " + c)) + "</a></p>" +
           pick.list.map(function (s) { return sectionHtml(s, true); }).join("") + par + dickLic(htmls);
         return;
       }
@@ -587,6 +587,7 @@
     return r;
   }
   // Links within the current mode. In chapter and range modes v selects (highlights) a verse; v = 0 selects none.
+  // Dick, Dec 9, 2026: links that open a whole chapter select no verse, so the reader starts at the top.
   function hashFor(c, v, word, slug, mode) {
     mode = mode || state.mode;
     var bslug = slug || curBook().slug;
@@ -1518,7 +1519,7 @@
     if (!c) { body.innerHTML = '<p class="note">' + esc(T("noCommentOn", info ? info.name : cid, curName() + " " + state.c + ":" + state.v)) + "</p>"; return; }
     var label = esc(c.intro ? T("introTo", curName() + " " + state.c) : T("onX", curName() + " " + c.range.replace("-", "–")));
     if (!c.covers) label += " · " + esc(T("nearestComm"));
-    body.innerHTML = '<p class="comm-top"><a href="' + hashFor(state.c, state.v, "", "", "chapter") + '">' + esc(T("commOnAll", info ? info.name : cid, curName() + " " + state.c)) + "</a></p>" +   /* [MODES] */
+    body.innerHTML = '<p class="comm-top"><a href="' + hashFor(state.c, 0, "", "", "chapter") + '">' + esc(T("commOnAll", info ? info.name : cid, curName() + " " + state.c)) + "</a></p>" +   /* [MODES] */
       '<p class="comm-ref">' + label + "</p>" + clean(c.html) +
       (info && info.license ? '<p class="lic">' + esc(info.name) + " · " + esc(info.license) + "</p>" : "");
   }
