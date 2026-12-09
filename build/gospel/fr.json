@@ -1,0 +1,181 @@
+{
+ "title": "Comment avoir la paix avec Dieu",
+ "desc": "Dieu vous aime et vous offre le pardon et la vie éternelle par Jésus-Christ. Ce que dit la Bible, en quatre étapes, et comment recevoir Christ aujourd’hui.",
+ "eyebrow": "La bonne nouvelle",
+ "h1": "Comment avoir la paix avec Dieu",
+ "lede": "Le message de la Bible peut se résumer en quatre étapes. Prenez quelques minutes pour chacune, et lisez les versets par vous-même.",
+ "bridge": {
+  "title": "La croix jette un pont entre nous et Dieu",
+  "desc": "Deux falaises se font face de part et d’autre d’un profond ravin. La falaise de gauche porte l’inscription « Nous », celle de droite « Dieu ». Le ravin porte l’inscription « Péché ». Une croix est posée en travers du ravin, d’une falaise à l’autre.",
+  "us": "Nous",
+  "god": "Dieu",
+  "sin": "PÉCHÉ",
+  "caption": "Notre péché creuse un ravin qu’aucun effort de notre part ne peut franchir. La croix de Christ l’enjambe."
+ },
+ "steps": [
+  {
+   "h": "Dieu vous aime et vous a créé pour vivre avec lui",
+   "blocks": [
+    {
+     "p": "Dieu n’est ni lointain ni indifférent. Il vous a créé, il vous connaît et il vous aime, vous, et pas seulement l’humanité en général. Il veut que vous le connaissiez, que vous ayez la paix avec lui dès maintenant et que vous viviez avec lui pour toujours."
+    },
+    {
+     "v": "Jhn 3:16"
+    },
+    {
+     "v": "Jhn 10:10"
+    },
+    {
+     "v": "Rom 5:1"
+    },
+    {
+     "turn": "Alors pourquoi tant de gens ne connaissent-ils jamais cette paix ?"
+    }
+   ]
+  },
+  {
+   "h": "Notre péché nous sépare de Dieu",
+   "blocks": [
+    {
+     "p": "Dieu nous a rendus capables de choisir, et nous avons tous choisi notre propre chemin plutôt que le sien. La Bible appelle cela le péché : faire ce que Dieu interdit et ne pas faire ce qu’il demande, en pensées, en paroles et en actes. Ce n’est pas seulement ce que font les autres. C’est vrai de chacun de nous, et cela nous coupe d’un Dieu saint."
+    },
+    {
+     "v": "Rom 3:23"
+    },
+    {
+     "v": "Isa 59:2"
+    },
+    {
+     "v": "Rom 6:23"
+    },
+    {
+     "p": "Les gens essaient de franchir ce ravin de bien des façons : être quelqu’un de bien, être religieux, faire plus de bien que de mal. Aucune ne mène jusqu’à Dieu, car aucune n’ôte le péché lui-même."
+    },
+    {
+     "turn": "Il n’y a qu’un seul pont."
+    }
+   ]
+  },
+  {
+   "h": "Jésus-Christ est mort et ressuscité pour nous amener à Dieu",
+   "blocks": [
+    {
+     "p": "Dieu a fait pour nous ce que nous ne pourrions jamais faire. Son Fils, Jésus-Christ, a vécu la vie parfaite que nous n’avons pas vécue et il est mort sur la croix à notre place, en subissant la peine que méritait notre péché. Trois jours plus tard, il est ressuscité des morts, prouvant que la dette était payée et que la mort est vaincue."
+    },
+    {
+     "bridge": 1
+    },
+    {
+     "v": "Rom 5:8"
+    },
+    {
+     "v": "1Co 15:3-4"
+    },
+    {
+     "v": "1Pe 3:18"
+    },
+    {
+     "v": "1Ti 2:5"
+    },
+    {
+     "turn": "Mais le savoir ne suffit pas. Chacun de nous doit y répondre."
+    }
+   ]
+  },
+  {
+   "h": "Recevez Christ en vous tournant vers lui avec foi",
+   "blocks": [
+    {
+     "p": "Le salut est un don. Vous ne pouvez pas le mériter, et vous n’avez pas besoin de mettre de l’ordre dans votre vie d’abord. Vous le recevez en faisant confiance à Jésus-Christ comme votre Sauveur et en le suivant comme votre Seigneur."
+    },
+    {
+     "v": "Eph 2:8-9"
+    },
+    {
+     "v": "Jhn 1:12"
+    },
+    {
+     "v": "Rom 10:9"
+    },
+    {
+     "p": "Pour recevoir Christ :"
+    },
+    {
+     "list": [
+      "<strong>Reconnaissez</strong> que vous êtes pécheur et que vous ne pouvez pas vous sauver vous-même.",
+      "<strong>Repentez-vous</strong> : soyez prêt à vous détourner de votre péché et à vous tourner vers Dieu ({{Act 3:19}}).",
+      "<strong>Croyez</strong> que Jésus est mort pour vos péchés et qu’il est ressuscité des morts.",
+      "<strong>Faites-lui confiance et suivez-le</strong> : placez toute votre confiance en lui, et demandez-lui d’être le Seigneur de votre vie."
+     ]
+    }
+   ]
+  }
+ ],
+ "pray": {
+  "h": "Allez-vous faire confiance à Jésus-Christ aujourd’hui ?",
+  "blocks": [
+   {
+    "p": "Aucune formule ne sauve qui que ce soit. Dieu sauve ceux qui se tournent vers Christ avec foi. Mais si c’est le désir de votre cœur, vous pouvez le lui dire avec vos propres mots, ou par une prière comme celle-ci :"
+   },
+   {
+    "prayer": "Dieu, je sais que j’ai péché contre toi, et que je ne peux pas me rendre juste devant toi par moi-même. Merci de m’aimer. Je crois que Jésus est mort sur la croix pour mes péchés et que tu l’as ressuscité des morts. Je me détourne de mon péché, et je place ma confiance en Jésus seul pour me pardonner et me sauver. Jésus, je te reçois comme mon Sauveur et mon Seigneur. Aide-moi à te suivre à partir de ce jour. Amen."
+   },
+   {
+    "v": "Rom 10:13"
+   }
+  ]
+ },
+ "next": {
+  "h": "Si vous avez placé votre confiance en Christ",
+  "blocks": [
+   {
+    "p": "Dieu tient ses promesses. Si vous vous êtes tourné vers Christ avec foi, vos péchés sont pardonnés et vous lui appartenez, non pas à cause de ce que vous ressentez aujourd’hui, mais à cause de ce qu’il a dit."
+   },
+   {
+    "v": "1Jn 5:13"
+   },
+   {
+    "p": "Voici comment grandir dans votre nouvelle vie :"
+   },
+   {
+    "list": [
+     "<strong>Lisez la Bible chaque jour.</strong> Commencez par l’Évangile de Jean. Vous pouvez <a href=\"{study:Jhn 1}\">le lire dans les Outils d’étude</a>, ou recevoir une série de leçons dans votre boîte mail grâce à un <a href=\"{P}/subscribe/\">plan de lecture</a>.",
+     "<strong>Priez.</strong> Parlez à Dieu de tout : remerciements, besoins, soucis et péchés à confesser.",
+     "<strong>Trouvez une église.</strong> Rejoignez une église qui croit et enseigne la Bible, où vous pourrez adorer, apprendre et servir avec d’autres croyants.",
+     "<strong>Faites-vous baptiser.</strong> Suivez Christ dans le baptême du croyant, comme témoignage public de votre foi ({{Mat 28:19-20}} ; {{Rom 6:4}}).",
+     "<strong>Parlez-en.</strong> Faites part de votre décision à un ami chrétien ou à un pasteur, et annoncez la bonne nouvelle à d’autres."
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "h": "Si vous avez encore des questions",
+  "blocks": [
+   {
+    "p": "Ce n’est pas grave. Continuez à lire. L’Évangile de Jean a été écrit afin que ses lecteurs croient ({{Jhn 20:31}}). Apportez vos questions à Dieu avec franchise, et parlez avec un pasteur d’une église fidèle à la Bible près de chez vous. Les <a href=\"{P}/lessons/\">leçons</a> de ce site parcourent la Bible un passage à la fois."
+   }
+  ]
+ },
+ "src": "Les citations bibliques sont tirées de la Bible Louis Segond 1910 (domaine public).",
+ "verses": {
+  "Jhn 3:16": "Car Dieu a tant aimé le monde qu’il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu’il ait la vie éternelle.",
+  "Jhn 10:10": "moi, je suis venu afin que les brebis aient la vie, et qu’elles soient dans l’abondance.",
+  "Rom 5:1": "Étant donc justifiés par la foi, nous avons la paix avec Dieu par notre Seigneur Jésus-Christ.",
+  "Rom 3:23": "Car tous ont péché et sont privés de la gloire de Dieu.",
+  "Isa 59:2": "Mais ce sont vos crimes qui mettent une séparation Entre vous et votre Dieu; Ce sont vos péchés qui vous cachent sa face Et l’empêchent de vous écouter.",
+  "Rom 6:23": "Car le salaire du péché, c’est la mort; mais le don gratuit de Dieu, c’est la vie éternelle en Jésus-Christ notre Seigneur.",
+  "Rom 5:8": "Mais Dieu prouve son amour envers nous, en ce que, lorsque nous étions encore des pécheurs, Christ est mort pour nous.",
+  "1Co 15:3-4": "Christ est mort pour nos péchés, selon les Écritures; qu’il a été enseveli, et qu’il est ressuscité le troisième jour, selon les Écritures.",
+  "1Pe 3:18": "Christ aussi a souffert une fois pour les péchés, lui juste pour des injustes, afin de nous amener à Dieu.",
+  "1Ti 2:5": "Car il y a un seul Dieu, et aussi un seul médiateur entre Dieu et les hommes, Jésus-Christ homme.",
+  "Eph 2:8-9": "Car c’est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c’est le don de Dieu. Ce n’est point par les œuvres, afin que personne ne se glorifie.",
+  "Jhn 1:12": "Mais à tous ceux qui l’ont reçue, à ceux qui croient en son nom, elle a donné le pouvoir de devenir enfants de Dieu, lesquels sont nés…",
+  "Rom 10:9": "Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton cœur que Dieu l’a ressuscité des morts, tu seras sauvé.",
+  "Rom 10:13": "Car quiconque invoquera le nom du Seigneur sera sauvé.",
+  "1Jn 5:13": "Je vous ai écrit ces choses, afin que vous sachiez que vous avez la vie éternelle, vous qui croyez au nom du Fils de Dieu."
+ },
+ "verseRefs": {
+  "Jhn 10:10": "Jhn 10:10b",
+  "1Pe 3:18": "1Pe 3:18a"
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "title": "Jinsi ya kuwa na amani na Mungu",
+ "desc": "Mungu anakupenda na anakupa msamaha na uzima wa milele kupitia Yesu Kristo. Biblia inavyosema kwa hatua nne, na jinsi ya kumpokea Kristo leo.",
+ "eyebrow": "Habari Njema",
+ "h1": "Jinsi ya kuwa na amani na Mungu",
+ "lede": "Ujumbe wa Biblia unaweza kuelezwa kwa hatua nne. Tumia dakika chache kwa kila hatua, na usome mistari hii wewe mwenyewe.",
+ "bridge": {
+  "title": "Msalaba unaziba pengo kati yetu na Mungu",
+  "desc": "Miamba miwili inatazamana, na kati yake kuna bonde refu. Mwamba wa kushoto umeandikwa “Sisi” na wa kulia “Mungu”. Bonde limeandikwa “Dhambi”. Msalaba umelala juu ya bonde kutoka mwamba mmoja hadi mwingine.",
+  "us": "Sisi",
+  "god": "Mungu",
+  "sin": "DHAMBI",
+  "caption": "Dhambi yetu inaacha pengo ambalo hakuna juhudi yetu inayoweza kulivuka. Msalaba wa Kristo unaliziba."
+ },
+ "steps": [
+  {
+   "h": "Mungu anakupenda na alikuumba uishi pamoja naye",
+   "blocks": [
+    {
+     "p": "Mungu hayuko mbali, wala hajali. Yeye alikuumba, anakujua, na anakupenda wewe, si wanadamu kwa ujumla tu. Anataka umjue, uwe na amani naye sasa, na uishi pamoja naye milele."
+    },
+    {
+     "v": "Jhn 3:16"
+    },
+    {
+     "v": "Jhn 10:10"
+    },
+    {
+     "v": "Rom 5:1"
+    },
+    {
+     "turn": "Basi kwa nini watu wengi hawaijui kamwe amani hiyo?"
+    }
+   ]
+  },
+  {
+   "h": "Dhambi yetu inatutenga na Mungu",
+   "blocks": [
+    {
+     "p": "Mungu alituumba tukiwa na uwezo wa kuchagua, na sisi sote tumechagua njia yetu wenyewe badala ya njia yake. Biblia inaita hilo dhambi: kufanya yale ambayo Mungu anakataza na kutofanya yale anayotaka, kwa mawazo, maneno na matendo. Dhambi si jambo la watu wengine tu. Ni kweli kwa kila mmoja wetu, nayo inatutenga na Mungu aliye mtakatifu."
+    },
+    {
+     "v": "Rom 3:23"
+    },
+    {
+     "v": "Isa 59:2"
+    },
+    {
+     "v": "Rom 6:23"
+    },
+    {
+     "p": "Watu hujaribu kuvuka pengo hilo kwa njia nyingi: kuwa watu wema, kuwa wa kidini, kutenda mema mengi kuliko mabaya. Hakuna hata moja ya njia hizo inayomfikia Mungu, kwa sababu hakuna inayoondoa dhambi yenyewe."
+    },
+    {
+     "turn": "Kuna daraja moja tu."
+    }
+   ]
+  },
+  {
+   "h": "Yesu Kristo alikufa na kufufuka ili atulete kwa Mungu",
+   "blocks": [
+    {
+     "p": "Mungu alitufanyia kile ambacho sisi hatungeweza kamwe kufanya. Mwanawe, Yesu Kristo, aliishi maisha makamilifu ambayo sisi hatukuishi, akafa msalabani mahali petu, akibeba adhabu ambayo dhambi yetu ilistahili. Siku tatu baadaye alifufuka kutoka kwa wafu, akithibitisha kwamba deni limelipwa na kwamba mauti imeshindwa."
+    },
+    {
+     "bridge": 1
+    },
+    {
+     "v": "Rom 5:8"
+    },
+    {
+     "v": "1Co 15:3-4"
+    },
+    {
+     "v": "1Pe 3:18"
+    },
+    {
+     "v": "1Ti 2:5"
+    },
+    {
+     "turn": "Lakini kujua hili hakutoshi. Kila mmoja wetu anapaswa kuitikia."
+    }
+   ]
+  },
+  {
+   "h": "Mpokee Kristo kwa kumgeukia kwa imani",
+   "blocks": [
+    {
+     "p": "Wokovu ni zawadi. Huwezi kuupata kwa juhudi zako, wala huhitaji kujisafisha kwanza. Unaupokea kwa kumwamini Yesu Kristo kuwa Mwokozi wako na kumfuata kama Bwana wako."
+    },
+    {
+     "v": "Eph 2:8-9"
+    },
+    {
+     "v": "Jhn 1:12"
+    },
+    {
+     "v": "Rom 10:9"
+    },
+    {
+     "p": "Kumpokea Kristo maana yake ni:"
+    },
+    {
+     "list": [
+      "<strong>Kukiri</strong> kwamba wewe ni mwenye dhambi na huwezi kujiokoa mwenyewe.",
+      "<strong>Kutubu</strong>: kuwa tayari kuiacha dhambi yako na kumgeukia Mungu ({{Act 3:19}}).",
+      "<strong>Kuamini</strong> kwamba Yesu alikufa kwa ajili ya dhambi zako na akafufuka kutoka kwa wafu.",
+      "<strong>Kumtegemea na kumfuata</strong>: kuweka tumaini lako lote kwake, na kumwomba awe Bwana wa maisha yako."
+     ]
+    }
+   ]
+  }
+ ],
+ "pray": {
+  "h": "Je, utamwamini Yesu Kristo leo?",
+  "blocks": [
+   {
+    "p": "Hakuna maneno maalum yanayomwokoa mtu. Mungu huwaokoa wale wanaomgeukia Kristo kwa imani. Lakini kama hii ndiyo shauku ya moyo wako, unaweza kumwambia hivyo kwa maneno yako mwenyewe, au kwa sala kama hii:"
+   },
+   {
+    "prayer": "Mungu, najua kwamba nimekutenda dhambi, na siwezi kujipatanisha nawe kwa nguvu zangu mwenyewe. Asante kwa kunipenda. Ninaamini kwamba Yesu alikufa msalabani kwa ajili ya dhambi zangu, na kwamba wewe ulimfufua kutoka kwa wafu. Ninaiacha dhambi yangu, na ninamtegemea Yesu peke yake anisamehe na kuniokoa. Yesu, ninakupokea kuwa Mwokozi wangu na Bwana wangu. Nisaidie nikufuate tangu leo na kuendelea. Amina."
+   },
+   {
+    "v": "Rom 10:13"
+   }
+  ]
+ },
+ "next": {
+  "h": "Ikiwa umemwamini Kristo",
+  "blocks": [
+   {
+    "p": "Mungu hutimiza ahadi zake. Ikiwa umemgeukia Kristo kwa imani, dhambi zako zimesamehewa na wewe ni wake, si kwa sababu ya jinsi unavyojisikia leo, bali kwa sababu ya yale aliyosema."
+   },
+   {
+    "v": "1Jn 5:13"
+   },
+   {
+    "p": "Hivi ndivyo unavyoweza kukua katika maisha yako mapya:"
+   },
+   {
+    "list": [
+     "<strong>Soma Biblia kila siku.</strong> Anza na Injili ya Yohana. Unaweza <a href=\"{study:Jhn 1}\">kuisoma katika Zana za Kujifunza</a>, au upokee mfululizo wa masomo kwenye barua pepe yako kupitia <a href=\"{P}/subscribe/\">mpango wa kusoma</a>.",
+     "<strong>Omba.</strong> Zungumza na Mungu kuhusu kila kitu: shukrani, mahitaji, wasiwasi, na dhambi za kuungama.",
+     "<strong>Tafuta kanisa.</strong> Jiunge na kanisa linaloamini na kufundisha Biblia, ambapo unaweza kuabudu, kujifunza na kutumika pamoja na waamini wengine.",
+     "<strong>Batizwa.</strong> Mfuate Kristo katika ubatizo wa waamini kama ushuhuda wa hadharani wa imani yako ({{Mat 28:19-20}}; {{Rom 6:4}}).",
+     "<strong>Mwambie mtu.</strong> Mjulishe rafiki Mkristo au mchungaji kuhusu uamuzi wako, na uwashirikishe wengine Habari Njema."
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "h": "Ikiwa bado una maswali",
+  "blocks": [
+   {
+    "p": "Hilo si tatizo. Endelea kusoma. Injili ya Yohana iliandikwa ili wasomaji wake waamini ({{Jhn 20:31}}). Mletee Mungu maswali yako kwa uaminifu, na zungumza na mchungaji wa kanisa linaloamini Biblia lililo karibu nawe. <a href=\"{P}/lessons/\">Masomo</a> yaliyo kwenye tovuti hii yanapitia Biblia kifungu kwa kifungu."
+   }
+  ]
+ },
+ "src": "Maandiko yamenukuliwa kutoka Neno: Biblia Takatifu, Biblica® Open Kiswahili Contemporary Version (Neno) © 1984, 1989, 2009, 2015 Biblica, Inc., yametumika chini ya leseni ya <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.",
+ "verses": {
+  "Jhn 3:16": "Kwa maana jinsi hii Mungu aliupenda ulimwengu hata akamtoa Mwanawe wa pekee, ili kila mtu amwaminiye asipotee, bali awe na uzima wa milele.",
+  "Jhn 10:10": "Mimi nimekuja ili wapate uzima kisha wawe nao tele.",
+  "Rom 5:1": "Kwa hiyo, kwa kuwa tumekwisha kuhesabiwa haki kwa imani, tuna amani na Mungu kwa njia ya Bwana wetu Yesu Kristo.",
+  "Rom 3:23": "kwa kuwa wote wametenda dhambi na kupungukiwa na utukufu wa Mungu.",
+  "Isa 59:2": "Lakini maovu yenu yamewatenga ninyi na Mungu wenu, dhambi zenu zimewaficha ninyi uso wake, ili asisikie.",
+  "Rom 6:23": "Kwa maana mshahara wa dhambi ni mauti, bali karama ya Mungu ni uzima wa milele katika Kristo Yesu Bwana wetu.",
+  "Rom 5:8": "Lakini Mungu anaudhihirisha upendo wake kwetu kwamba: Tulipokuwa tungali wenye dhambi, Kristo alikufa kwa ajili yetu.",
+  "1Co 15:3-4": "Kristo alikufa kwa ajili ya dhambi zetu, kama yasemavyo Maandiko, ya kuwa alizikwa na alifufuliwa siku ya tatu, kama yasemavyo Maandiko.",
+  "1Pe 3:18": "Kwa kuwa Kristo naye aliteswa mara moja tu kwa ajili ya dhambi, mwenye haki kwa ajili ya wasio haki, ili awalete ninyi kwa Mungu.",
+  "1Ti 2:5": "Kwa maana kuna Mungu mmoja na mpatanishi mmoja kati ya Mungu na wanadamu, yaani mwanadamu Kristo Yesu.",
+  "Eph 2:8-9": "Kwa maana mmeokolewa kwa neema, kwa njia ya imani, wala si kwa matendo yenu mema. Hii ni zawadi kutoka kwa Mungu, si kwa matendo, ili mtu yeyote asije akajisifu.",
+  "Jhn 1:12": "Bali wote waliompokea, aliwapa uwezo wa kufanyika watoto wa Mungu, ndio wale waliaminio jina lake.",
+  "Rom 10:9": "Kwa sababu kama ukikiri kwa kinywa chako kwamba “Yesu ni Bwana,” na kuamini moyoni mwako kwamba Mungu alimfufua kutoka kwa wafu, utaokoka.",
+  "Rom 10:13": "Kwa maana, “Kila mtu atakayeliitia Jina la Bwana, ataokolewa.”",
+  "1Jn 5:13": "Nawaandikia mambo haya ninyi mnaoliamini Jina la Mwana wa Mungu ili mpate kujua ya kuwa mnao uzima wa milele."
+ },
+ "verseRefs": {
+  "Jhn 10:10": "Jhn 10:10b",
+  "1Pe 3:18": "1Pe 3:18a"
+ }
+}

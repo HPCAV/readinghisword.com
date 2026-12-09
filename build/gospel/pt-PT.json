@@ -1,0 +1,181 @@
+{
+ "title": "Como ter paz com Deus",
+ "desc": "Deus ama-te e oferece-te o perdão e a vida eterna por meio de Jesus Cristo. O que a Bíblia diz, em quatro passos, e como receber Cristo hoje.",
+ "eyebrow": "As boas-novas",
+ "h1": "Como ter paz com Deus",
+ "lede": "A mensagem da Bíblia pode ser contada em quatro passos. Dedica alguns minutos a cada um e lê os versículos por ti mesmo.",
+ "bridge": {
+  "title": "A cruz lança uma ponte sobre o abismo entre nós e Deus",
+  "desc": "Duas falésias estão frente a frente, separadas por um abismo profundo. A falésia da esquerda tem a legenda «Nós» e a da direita, «Deus». O abismo tem a legenda «Pecado». Uma cruz atravessa o abismo, de uma falésia à outra.",
+  "us": "Nós",
+  "god": "Deus",
+  "sin": "PECADO",
+  "caption": "O nosso pecado abre um abismo que nenhum esforço nosso consegue transpor. A cruz de Cristo lança uma ponte sobre ele."
+ },
+ "steps": [
+  {
+   "h": "Deus ama-te e criou-te para viveres com Ele",
+   "blocks": [
+    {
+     "p": "Deus não está distante nem é indiferente. Ele criou-te, conhece-te e ama-te a ti — não apenas a humanidade em geral. Ele quer que O conheças, que tenhas paz com Ele agora e que vivas com Ele para sempre."
+    },
+    {
+     "v": "Jhn 3:16"
+    },
+    {
+     "v": "Jhn 10:10"
+    },
+    {
+     "v": "Rom 5:1"
+    },
+    {
+     "turn": "Então, porque é que tantas pessoas nunca conhecem essa paz?"
+    }
+   ]
+  },
+  {
+   "h": "O nosso pecado separa-nos de Deus",
+   "blocks": [
+    {
+     "p": "Deus fez-nos capazes de escolher, e todos nós escolhemos o nosso próprio caminho em vez do Seu. A Bíblia chama a isso pecado: fazer o que Deus proíbe e deixar de fazer o que Ele pede, em pensamentos, palavras e atos. Não é só aquilo que os outros fazem. É verdade para cada um de nós, e afasta-nos de um Deus santo."
+    },
+    {
+     "v": "Rom 3:23"
+    },
+    {
+     "v": "Isa 59:2"
+    },
+    {
+     "v": "Rom 6:23"
+    },
+    {
+     "p": "As pessoas tentam atravessar esse abismo de muitas maneiras: sendo boas, sendo religiosas, fazendo mais bem do que mal. Nenhuma delas chega a Deus, porque nenhuma delas tira o próprio pecado."
+    },
+    {
+     "turn": "Só há uma ponte."
+    }
+   ]
+  },
+  {
+   "h": "Jesus Cristo morreu e ressuscitou para nos levar a Deus",
+   "blocks": [
+    {
+     "p": "Deus fez por nós aquilo que nós nunca conseguiríamos fazer. O Seu Filho, Jesus Cristo, viveu a vida perfeita que nós não vivemos e morreu na cruz em nosso lugar, sofrendo o castigo que o nosso pecado merecia. Três dias depois, ressuscitou dos mortos, provando que a dívida foi paga e que a morte foi vencida."
+    },
+    {
+     "bridge": 1
+    },
+    {
+     "v": "Rom 5:8"
+    },
+    {
+     "v": "1Co 15:3-4"
+    },
+    {
+     "v": "1Pe 3:18"
+    },
+    {
+     "v": "1Ti 2:5"
+    },
+    {
+     "turn": "Mas saber isto não basta. Cada um de nós tem de responder."
+    }
+   ]
+  },
+  {
+   "h": "Recebe Cristo, voltando-te para Ele com fé",
+   "blocks": [
+    {
+     "p": "A salvação é uma dádiva. Não a podes merecer, e não precisas de te pôr em ordem primeiro. Recebes a salvação confiando em Jesus Cristo como teu Salvador e seguindo-O como teu Senhor."
+    },
+    {
+     "v": "Eph 2:8-9"
+    },
+    {
+     "v": "Jhn 1:12"
+    },
+    {
+     "v": "Rom 10:9"
+    },
+    {
+     "p": "Receber Cristo significa:"
+    },
+    {
+     "list": [
+      "<strong>Admitir</strong> que és pecador e que não te podes salvar a ti mesmo.",
+      "<strong>Arrepender-te</strong>: estar disposto a deixar o teu pecado e a voltar-te para Deus ({{Act 3:19}}).",
+      "<strong>Crer</strong> que Jesus morreu pelos teus pecados e ressuscitou dos mortos.",
+      "<strong>Confiar e seguir</strong>: pôr toda a tua confiança n’Ele e pedir-Lhe que seja o Senhor da tua vida."
+     ]
+    }
+   ]
+  }
+ ],
+ "pray": {
+  "h": "Vais confiar em Jesus Cristo hoje?",
+  "blocks": [
+   {
+    "p": "Não há palavras especiais que salvem alguém. Deus salva aqueles que se voltam para Cristo com fé. Mas, se este é o desejo do teu coração, podes dizer-Lho com as tuas próprias palavras, ou com uma oração como esta:"
+   },
+   {
+    "prayer": "Deus, eu sei que pequei contra Ti e que não me consigo reconciliar contigo pelas minhas próprias forças. Agradeço-Te por me amares. Creio que Jesus morreu na cruz pelos meus pecados e que Tu O ressuscitaste dos mortos. Afasto-me do meu pecado e ponho a minha confiança só em Jesus para me perdoar e me salvar. Jesus, recebo-Te como meu Salvador e meu Senhor. Ajuda-me a seguir-Te a partir de hoje. Ámen."
+   },
+   {
+    "v": "Rom 10:13"
+   }
+  ]
+ },
+ "next": {
+  "h": "Se confiaste em Cristo",
+  "blocks": [
+   {
+    "p": "Deus cumpre as Suas promessas. Se te voltaste para Cristo com fé, os teus pecados estão perdoados e pertences-Lhe — não por causa do que sentes hoje, mas por causa do que Ele disse."
+   },
+   {
+    "v": "1Jn 5:13"
+   },
+   {
+    "p": "Eis como crescer na tua nova vida:"
+   },
+   {
+    "list": [
+     "<strong>Lê a Bíblia todos os dias.</strong> Começa pelo Evangelho de João. Podes <a href=\"{study:Jhn 1}\">lê-lo nas Ferramentas de estudo</a>, ou receber uma série de lições no teu e-mail com um <a href=\"{P}/subscribe/\">plano de leitura</a>.",
+     "<strong>Ora.</strong> Fala com Deus sobre tudo: agradecimentos, necessidades, preocupações e pecados a confessar.",
+     "<strong>Encontra uma igreja.</strong> Junta-te a uma igreja que crê na Bíblia e a ensina, onde possas adorar, aprender e servir com outros crentes.",
+     "<strong>Batiza-te.</strong> Segue Cristo no batismo de crentes, como testemunho público da tua fé ({{Mat 28:19-20}}; {{Rom 6:4}}).",
+     "<strong>Conta a alguém.</strong> Dá a conhecer a tua decisão a um amigo cristão ou a um pastor, e partilha as boas-novas com outras pessoas."
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "h": "Se ainda tens perguntas",
+  "blocks": [
+   {
+    "p": "Não faz mal. Continua a ler. O Evangelho de João foi escrito para que os seus leitores cressem ({{Jhn 20:31}}). Leva as tuas perguntas a Deus com sinceridade e fala com um pastor de uma igreja perto de ti que creia na Bíblia. As <a href=\"{P}/lessons/\">lições</a> deste site percorrem a Bíblia, uma passagem de cada vez."
+   }
+  ]
+ },
+ "src": "As citações bíblicas são da tradução de Almeida, reimpressão de 1911 (domínio público).",
+ "verses": {
+  "Jhn 3:16": "Porque Deus amou o mundo de tal maneira, que deu o seu Filho unigenito, para que todo aquelle que n'elle crê não pereça, mas tenha a vida eterna.",
+  "Jhn 10:10": "eu vim para que tenham vida, e a tenham com abundancia.",
+  "Rom 5:1": "Sendo pois justificados pela fé, temos paz com Deus, por nosso Senhor Jesus Christo.",
+  "Rom 3:23": "Porque todos peccaram e destituidos estão da gloria de Deus.",
+  "Isa 59:2": "Mas as vossas iniquidades fazem divisão entre vós e o vosso Deus: e os vossos peccados encobrem o seu rosto de vós, para que não ouça.",
+  "Rom 6:23": "Porque o salario do peccado é a morte, mas o dom gratuito de Deus é a vida eterna, por Christo Jesus nosso Senhor.",
+  "Rom 5:8": "Mas Deus recommenda o seu amor para comnosco, em que Christo morreu por nós, sendo nós ainda peccadores.",
+  "1Co 15:3-4": "Christo morreu por nossos peccados, segundo as Escripturas, … foi sepultado, … resuscitou ao terceiro dia, segundo as Escripturas.",
+  "1Pe 3:18": "Porque tambem Christo padeceu uma vez pelos peccados, o justo pelos injustos, para levar-nos a Deus.",
+  "1Ti 2:5": "Porque ha um só Deus, e um só Mediador entre Deus e os homens, Jesus Christo homem.",
+  "Eph 2:8-9": "Porque pela graça sois salvos, por meio da fé; e isto não vem de vós; é dom de Deus Não vem das obras, para que ninguem se glorie.",
+  "Jhn 1:12": "Mas, a todos quantos o receberam, deu-lhes o poder de serem feitos filhos de Deus, a saber, aos que crêem no seu nome.",
+  "Rom 10:9": "A saber: Se com a tua bocca confessares ao Senhor Jesus, e em teu coração crêres que Deus o resuscitou dos mortos, serás salvo.",
+  "Rom 10:13": "Porque todo aquelle que invocar o nome do Senhor será salvo.",
+  "1Jn 5:13": "Estas coisas vos escrevi, a vós que crêdes no nome do Filho de Deus, para que saibaes que tendes a vida eterna, e para que creiaes no nome do Filho de Deus."
+ },
+ "verseRefs": {
+  "Jhn 10:10": "Jhn 10:10b",
+  "1Pe 3:18": "1Pe 3:18a"
+ }
+}

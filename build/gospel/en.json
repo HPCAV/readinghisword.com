@@ -1,0 +1,181 @@
+{
+ "title": "How to have peace with God",
+ "desc": "God loves you and offers forgiveness and eternal life through Jesus Christ. What the Bible says, in four steps, and how to receive Christ today.",
+ "eyebrow": "The good news",
+ "h1": "How to have peace with God",
+ "lede": "The Bible’s message can be told in four steps. Take a few minutes with each one, and read the verses for yourself.",
+ "bridge": {
+  "title": "The cross bridges the gap between us and God",
+  "desc": "Two cliffs face each other across a deep gap. The left cliff is labeled \"Us\" and the right \"God\". The gap is labeled \"Sin\". A cross lies across the gap from one cliff to the other.",
+  "us": "Us",
+  "god": "God",
+  "sin": "SIN",
+  "caption": "Our sin leaves a gap no effort of ours can cross. Christ’s cross spans it."
+ },
+ "steps": [
+  {
+   "h": "God loves you and made you for life with Him",
+   "blocks": [
+    {
+     "p": "God isn’t distant or indifferent. He made you, He knows you, and He loves you, not only humanity in general. He wants you to know Him, to have peace with Him now, and to live with Him forever."
+    },
+    {
+     "v": "Jhn 3:16"
+    },
+    {
+     "v": "Jhn 10:10"
+    },
+    {
+     "v": "Rom 5:1"
+    },
+    {
+     "turn": "So why do so many people never know that peace?"
+    }
+   ]
+  },
+  {
+   "h": "Our sin separates us from God",
+   "blocks": [
+    {
+     "p": "God made us able to choose, and we have all chosen our own way instead of His. The Bible calls that sin: doing what God forbids and failing to do what He asks, in thought, word and deed. It isn’t only what other people do. It is true of every one of us, and it cuts us off from a holy God."
+    },
+    {
+     "v": "Rom 3:23"
+    },
+    {
+     "v": "Isa 59:2"
+    },
+    {
+     "v": "Rom 6:23"
+    },
+    {
+     "p": "People try to cross that gap in many ways: being good, being religious, doing more good than bad. None of them reaches God, because none of them removes the sin itself."
+    },
+    {
+     "turn": "There is only one bridge."
+    }
+   ]
+  },
+  {
+   "h": "Jesus Christ died and rose again to bring us to God",
+   "blocks": [
+    {
+     "p": "God did for us what we could never do. His Son, Jesus Christ, lived the perfect life we haven’t lived and died on the cross in our place, taking the penalty our sin deserved. Three days later He rose from the dead, proving that the debt was paid and that death is beaten."
+    },
+    {
+     "bridge": 1
+    },
+    {
+     "v": "Rom 5:8"
+    },
+    {
+     "v": "1Co 15:3-4"
+    },
+    {
+     "v": "1Pe 3:18"
+    },
+    {
+     "v": "1Ti 2:5"
+    },
+    {
+     "turn": "But knowing this isn’t enough. Each of us has to respond."
+    }
+   ]
+  },
+  {
+   "h": "Receive Christ by turning to Him in faith",
+   "blocks": [
+    {
+     "p": "Salvation is a gift. You can’t earn it, and you don’t have to clean yourself up first. You receive it by trusting Jesus Christ as your Savior and following Him as your Lord."
+    },
+    {
+     "v": "Eph 2:8-9"
+    },
+    {
+     "v": "Jhn 1:12"
+    },
+    {
+     "v": "Rom 10:9"
+    },
+    {
+     "p": "Receiving Christ means:"
+    },
+    {
+     "list": [
+      "<strong>Admit</strong> that you are a sinner and can’t save yourself.",
+      "<strong>Repent</strong>: be willing to turn from your sin and turn to God ({{Act 3:19}}).",
+      "<strong>Believe</strong> that Jesus died for your sins and rose from the dead.",
+      "<strong>Trust and follow</strong>: put your whole trust in Him, and ask Him to be the Lord of your life."
+     ]
+    }
+   ]
+  }
+ ],
+ "pray": {
+  "h": "Will you trust Jesus Christ today?",
+  "blocks": [
+   {
+    "p": "No particular words save anyone. God saves those who turn to Christ in faith. But if this is the desire of your heart, you can tell Him so in your own words, or with a prayer like this one:"
+   },
+   {
+    "prayer": "God, I know that I have sinned against You, and I can’t make myself right with You. Thank You for loving me. I believe that Jesus died on the cross for my sins and that You raised Him from the dead. I turn from my sin, and I put my trust in Jesus alone to forgive me and save me. Jesus, I receive You as my Savior and my Lord. Help me to follow You from this day on. Amen."
+   },
+   {
+    "v": "Rom 10:13"
+   }
+  ]
+ },
+ "next": {
+  "h": "If you have trusted Christ",
+  "blocks": [
+   {
+    "p": "God keeps His promises. If you have turned to Christ in faith, your sins are forgiven and you belong to Him, not because of how you feel today, but because of what He has said."
+   },
+   {
+    "v": "1Jn 5:13"
+   },
+   {
+    "p": "Here is how to grow in your new life:"
+   },
+   {
+    "list": [
+     "<strong>Read the Bible every day.</strong> Start with the Gospel of John. You can <a href=\"{study:Jhn 1}\">read it in the Study Tools</a>, or have a series of lessons come to your inbox with a <a href=\"{P}/subscribe/\">reading plan</a>.",
+     "<strong>Pray.</strong> Talk with God about everything: thanks, needs, worries and sins to confess.",
+     "<strong>Find a church.</strong> Join a church that believes and teaches the Bible, where you can worship, learn and serve with other believers.",
+     "<strong>Be baptized.</strong> Follow Christ in believer’s baptism as a public testimony of your faith ({{Mat 28:19-20}}; {{Rom 6:4}}).",
+     "<strong>Tell someone.</strong> Let a Christian friend or a pastor know about your decision, and share the good news with others."
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "h": "If you still have questions",
+  "blocks": [
+   {
+    "p": "That’s all right. Keep reading. The Gospel of John was written so that its readers might believe ({{Jhn 20:31}}). Bring your questions to God honestly, and talk with a pastor at a Bible-believing church near you. The <a href=\"{P}/lessons/\">lessons</a> on this site walk through the Bible a passage at a time."
+   }
+  ]
+ },
+ "src": "Scripture quotations are from the Berean Standard Bible (public domain).",
+ "verses": {
+  "Jhn 3:16": "For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life.",
+  "Jhn 10:10": "I have come that they may have life, and have it in all its fullness.",
+  "Rom 5:1": "Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ.",
+  "Rom 3:23": "For all have sinned and fall short of the glory of God.",
+  "Isa 59:2": "But your iniquities have built barriers between you and your God, and your sins have hidden His face from you, so that He does not hear.",
+  "Rom 6:23": "For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.",
+  "Rom 5:8": "But God proves His love for us in this: While we were still sinners, Christ died for us.",
+  "1Co 15:3-4": "Christ died for our sins according to the Scriptures, … He was buried, … He was raised on the third day according to the Scriptures.",
+  "1Pe 3:18": "For Christ also suffered for sins once for all, the righteous for the unrighteous, to bring you to God.",
+  "1Ti 2:5": "For there is one God, and there is one mediator between God and men, the man Christ Jesus.",
+  "Eph 2:8-9": "For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.",
+  "Jhn 1:12": "But to all who did receive Him, to those who believed in His name, He gave the right to become children of God.",
+  "Rom 10:9": "That if you confess with your mouth, “Jesus is Lord,” and believe in your heart that God raised Him from the dead, you will be saved.",
+  "Rom 10:13": "Everyone who calls on the name of the Lord will be saved.",
+  "1Jn 5:13": "I have written these things to you who believe in the name of the Son of God, so that you may know that you have eternal life."
+ },
+ "verseRefs": {
+  "Jhn 10:10": "Jhn 10:10b",
+  "1Pe 3:18": "1Pe 3:18a"
+ }
+}

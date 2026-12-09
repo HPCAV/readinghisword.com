@@ -1,0 +1,181 @@
+{
+ "title": "Cómo tener paz con Dios",
+ "desc": "Dios te ama y te ofrece perdón y vida eterna por medio de Jesucristo. Lo que dice la Biblia, en cuatro pasos, y cómo recibir a Cristo hoy.",
+ "eyebrow": "Las buenas nuevas",
+ "h1": "Cómo tener paz con Dios",
+ "lede": "El mensaje de la Biblia se puede contar en cuatro pasos. Dedica unos minutos a cada uno y lee los versículos por ti mismo.",
+ "bridge": {
+  "title": "La cruz tiende un puente sobre el abismo entre nosotros y Dios",
+  "desc": "Dos acantilados, uno frente al otro, separados por un profundo abismo. El acantilado de la izquierda lleva la palabra «Nosotros» y el de la derecha, «Dios». El abismo lleva la palabra «Pecado». Una cruz atraviesa el abismo de un acantilado al otro.",
+  "us": "Nosotros",
+  "god": "Dios",
+  "sin": "PECADO",
+  "caption": "Nuestro pecado deja un abismo que ningún esfuerzo nuestro puede cruzar. La cruz de Cristo lo salva."
+ },
+ "steps": [
+  {
+   "h": "Dios te ama y te creó para vivir con Él",
+   "blocks": [
+    {
+     "p": "Dios no está lejos ni es indiferente. Él te creó, te conoce y te ama a ti, no solo a la humanidad en general. Quiere que lo conozcas, que tengas paz con Él ahora y que vivas con Él para siempre."
+    },
+    {
+     "v": "Jhn 3:16"
+    },
+    {
+     "v": "Jhn 10:10"
+    },
+    {
+     "v": "Rom 5:1"
+    },
+    {
+     "turn": "Entonces, ¿por qué tantas personas nunca conocen esa paz?"
+    }
+   ]
+  },
+  {
+   "h": "Nuestro pecado nos separa de Dios",
+   "blocks": [
+    {
+     "p": "Dios nos hizo capaces de elegir, y todos hemos escogido nuestro propio camino en lugar del Suyo. La Biblia llama a eso pecado: hacer lo que Dios prohíbe y dejar de hacer lo que Él pide, en pensamiento, palabra y obra. No es solo lo que hacen los demás. Es verdad de cada uno de nosotros, y nos aparta de un Dios santo."
+    },
+    {
+     "v": "Rom 3:23"
+    },
+    {
+     "v": "Isa 59:2"
+    },
+    {
+     "v": "Rom 6:23"
+    },
+    {
+     "p": "Las personas intentan cruzar ese abismo de muchas maneras: siendo buenas, siendo religiosas, haciendo más bien que mal. Ninguna de ellas llega a Dios, porque ninguna quita el pecado mismo."
+    },
+    {
+     "turn": "Hay un solo puente."
+    }
+   ]
+  },
+  {
+   "h": "Jesucristo murió y resucitó para llevarnos a Dios",
+   "blocks": [
+    {
+     "p": "Dios hizo por nosotros lo que nosotros jamás podríamos hacer. Su Hijo, Jesucristo, vivió la vida perfecta que nosotros no hemos vivido y murió en la cruz en nuestro lugar, cargando con el castigo que merecía nuestro pecado. Tres días después resucitó de entre los muertos, demostrando que la deuda estaba pagada y que la muerte ha sido vencida."
+    },
+    {
+     "bridge": 1
+    },
+    {
+     "v": "Rom 5:8"
+    },
+    {
+     "v": "1Co 15:3-4"
+    },
+    {
+     "v": "1Pe 3:18"
+    },
+    {
+     "v": "1Ti 2:5"
+    },
+    {
+     "turn": "Pero saber esto no basta. Cada uno de nosotros tiene que responder."
+    }
+   ]
+  },
+  {
+   "h": "Recibe a Cristo volviéndote a Él con fe",
+   "blocks": [
+    {
+     "p": "La salvación es un regalo. No puedes ganártela, y no tienes que arreglar tu vida primero. La recibes confiando en Jesucristo como tu Salvador y siguiéndole como tu Señor."
+    },
+    {
+     "v": "Eph 2:8-9"
+    },
+    {
+     "v": "Jhn 1:12"
+    },
+    {
+     "v": "Rom 10:9"
+    },
+    {
+     "p": "Para recibir a Cristo:"
+    },
+    {
+     "list": [
+      "<strong>Reconoce</strong> que eres pecador y que no puedes salvarte a ti mismo.",
+      "<strong>Arrepiéntete</strong>: está dispuesto a apartarte de tu pecado y a volverte a Dios ({{Act 3:19}}).",
+      "<strong>Cree</strong> que Jesús murió por tus pecados y resucitó de entre los muertos.",
+      "<strong>Confía y sigue</strong>: pon toda tu confianza en Él y pídele que sea el Señor de tu vida."
+     ]
+    }
+   ]
+  }
+ ],
+ "pray": {
+  "h": "¿Confiarás hoy en Jesucristo?",
+  "blocks": [
+   {
+    "p": "No son ciertas palabras las que salvan a nadie. Dios salva a quienes se vuelven a Cristo con fe. Pero si este es el deseo de tu corazón, puedes decírselo con tus propias palabras o con una oración como esta:"
+   },
+   {
+    "prayer": "Dios, sé que he pecado contra Ti y que no puedo hacerme justo delante de Ti por mis propios medios. Gracias por amarme. Creo que Jesús murió en la cruz por mis pecados y que Tú lo resucitaste de entre los muertos. Me aparto de mi pecado y pongo mi confianza solo en Jesús para que me perdone y me salve. Jesús, te recibo como mi Salvador y mi Señor. Ayúdame a seguirte desde hoy en adelante. Amén."
+   },
+   {
+    "v": "Rom 10:13"
+   }
+  ]
+ },
+ "next": {
+  "h": "Si has confiado en Cristo",
+  "blocks": [
+   {
+    "p": "Dios cumple Sus promesas. Si te has vuelto a Cristo con fe, tus pecados están perdonados y le perteneces, no por cómo te sientas hoy, sino por lo que Él ha dicho."
+   },
+   {
+    "v": "1Jn 5:13"
+   },
+   {
+    "p": "Así puedes crecer en tu nueva vida:"
+   },
+   {
+    "list": [
+     "<strong>Lee la Biblia cada día.</strong> Empieza por el Evangelio de Juan. Puedes <a href=\"{study:Jhn 1}\">leerlo en las Herramientas de estudio</a> o recibir una serie de lecciones en tu correo con un <a href=\"{P}/subscribe/\">plan de lectura</a>.",
+     "<strong>Ora.</strong> Habla con Dios de todo: gratitud, necesidades, preocupaciones y pecados que confesar.",
+     "<strong>Busca una iglesia.</strong> Únete a una iglesia que crea y enseñe la Biblia, donde puedas adorar, aprender y servir junto con otros creyentes.",
+     "<strong>Bautízate.</strong> Sigue a Cristo en el bautismo de creyentes como testimonio público de tu fe ({{Mat 28:19-20}}; {{Rom 6:4}}).",
+     "<strong>Cuéntaselo a alguien.</strong> Comparte tu decisión con un amigo cristiano o con un pastor, y anuncia las buenas nuevas a otros."
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "h": "Si todavía tienes preguntas",
+  "blocks": [
+   {
+    "p": "No pasa nada. Sigue leyendo. El Evangelio de Juan fue escrito para que sus lectores crean ({{Jhn 20:31}}). Lleva tus preguntas a Dios con sinceridad y habla con un pastor de una iglesia cercana que crea en la Biblia. Las <a href=\"{P}/lessons/\">lecciones</a> de este sitio recorren la Biblia pasaje por pasaje."
+   }
+  ]
+ },
+ "src": "Las citas bíblicas son de la Reina-Valera 1909 (dominio público).",
+ "verses": {
+  "Jhn 3:16": "Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.",
+  "Jhn 10:10": "yo he venido para que tengan vida, y para que la tengan en abundancia.",
+  "Rom 5:1": "Justificados pues por la fe, tenemos paz para con Dios por medio de nuestro Señor Jesucristo.",
+  "Rom 3:23": "Por cuanto todos pecaron, y están destituídos de la gloria de Dios.",
+  "Isa 59:2": "Mas vuestras iniquidades han hecho división entre vosotros y vuestro Dios, y vuestros pecados han hecho ocultar su rostro de vosotros, para no oir.",
+  "Rom 6:23": "Porque la paga del pecado es muerte: mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.",
+  "Rom 5:8": "Mas Dios encarece su caridad para con nosotros, porque siendo aún pecadores, Cristo murió por nosotros.",
+  "1Co 15:3-4": "Que Cristo fué muerto por nuestros pecados, conforme á las Escrituras; Y que fué sepultado, y que resucitó al tercer día, conforme á las Escrituras.",
+  "1Pe 3:18": "Porque también Cristo padeció una vez por los pecados, el justo por los injustos, para llevarnos á Dios.",
+  "1Ti 2:5": "Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre.",
+  "Eph 2:8-9": "Porque por gracia sois salvos por la fe; y esto no de vosotros, pues es don de Dios: No por obras, para que nadie se gloríe.",
+  "Jhn 1:12": "Mas á todos los que le recibieron, dióles potestad de ser hechos hijos de Dios, á los que creen en su nombre.",
+  "Rom 10:9": "Que si confesares con tu boca al Señor Jesús, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo.",
+  "Rom 10:13": "Porque todo aquel que invocare el nombre del Señor, será salvo.",
+  "1Jn 5:13": "Estas cosas he escrito á vosotros que creéis en el nombre del Hijo de Dios, para que sepáis que tenéis vida eterna, y para que creáis en el nombre del Hijo de Dios."
+ },
+ "verseRefs": {
+  "Jhn 10:10": "Jhn 10:10b",
+  "1Pe 3:18": "1Pe 3:18a"
+ }
+}

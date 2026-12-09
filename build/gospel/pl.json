@@ -1,0 +1,181 @@
+{
+ "title": "Jak mieć pokój z Bogiem",
+ "desc": "Bóg cię kocha i ofiarowuje ci przebaczenie oraz życie wieczne przez Jezusa Chrystusa. Co mówi Biblia – w czterech krokach – i jak przyjąć Chrystusa dziś.",
+ "eyebrow": "Dobra nowina",
+ "h1": "Jak mieć pokój z Bogiem",
+ "lede": "Przesłanie Biblii można przedstawić w czterech krokach. Poświęć kilka minut każdemu z nich i sam przeczytaj podane wersety.",
+ "bridge": {
+  "title": "Krzyż przerzuca most nad przepaścią między nami a Bogiem",
+  "desc": "Dwa urwiska stoją naprzeciw siebie po obu stronach głębokiej przepaści. Lewe urwisko jest podpisane „My”, a prawe „Bóg”. Przepaść jest podpisana „Grzech”. Nad przepaścią, od jednego urwiska do drugiego, leży krzyż.",
+  "us": "My",
+  "god": "Bóg",
+  "sin": "GRZECH",
+  "caption": "Nasz grzech tworzy przepaść, której nie przekroczymy żadnym własnym wysiłkiem. Krzyż Chrystusa przerzuca nad nią most."
+ },
+ "steps": [
+  {
+   "h": "Bóg cię kocha i stworzył cię do życia z Nim",
+   "blocks": [
+    {
+     "p": "Bóg nie jest daleki ani obojętny. Stworzył cię, zna cię i kocha właśnie ciebie – nie tylko ludzkość w ogóle. Pragnie, abyś Go poznał, abyś już teraz miał z Nim pokój i żył z Nim na zawsze."
+    },
+    {
+     "v": "Jhn 3:16"
+    },
+    {
+     "v": "Jhn 10:10"
+    },
+    {
+     "v": "Rom 5:1"
+    },
+    {
+     "turn": "Dlaczego więc tak wielu ludzi nigdy nie zaznaje tego pokoju?"
+    }
+   ]
+  },
+  {
+   "h": "Nasz grzech oddziela nas od Boga",
+   "blocks": [
+    {
+     "p": "Bóg dał nam zdolność wyboru, a my wszyscy wybraliśmy własną drogę zamiast Jego drogi. Biblia nazywa to grzechem: robienie tego, czego Bóg zabrania, i zaniedbywanie tego, czego od nas oczekuje – w myślach, słowach i czynach. Nie chodzi tylko o to, co robią inni. Dotyczy to każdego z nas i odcina nas od świętego Boga."
+    },
+    {
+     "v": "Rom 3:23"
+    },
+    {
+     "v": "Isa 59:2"
+    },
+    {
+     "v": "Rom 6:23"
+    },
+    {
+     "p": "Ludzie próbują przekroczyć tę przepaść na wiele sposobów: starając się być dobrymi, będąc religijnymi, czyniąc więcej dobra niż zła. Żaden z nich nie prowadzi do Boga, bo żaden nie usuwa samego grzechu."
+    },
+    {
+     "turn": "Jest tylko jeden most."
+    }
+   ]
+  },
+  {
+   "h": "Jezus Chrystus umarł i zmartwychwstał, aby przyprowadzić nas do Boga",
+   "blocks": [
+    {
+     "p": "Bóg zrobił dla nas to, czego my nigdy nie moglibyśmy zrobić. Jego Syn, Jezus Chrystus, przeżył doskonałe życie, którego my nie przeżyliśmy, i umarł na krzyżu zamiast nas, ponosząc karę, na którą zasłużył nasz grzech. Trzeciego dnia zmartwychwstał, dowodząc, że dług został spłacony, a śmierć pokonana."
+    },
+    {
+     "bridge": 1
+    },
+    {
+     "v": "Rom 5:8"
+    },
+    {
+     "v": "1Co 15:3-4"
+    },
+    {
+     "v": "1Pe 3:18"
+    },
+    {
+     "v": "1Ti 2:5"
+    },
+    {
+     "turn": "Ale sama wiedza nie wystarczy. Każdy z nas musi na to odpowiedzieć."
+    }
+   ]
+  },
+  {
+   "h": "Przyjmij Chrystusa, zwracając się do Niego z wiarą",
+   "blocks": [
+    {
+     "p": "Zbawienie jest darem. Nie możesz na nie zasłużyć i nie musisz najpierw sam się poprawiać. Przyjmujesz je, ufając Jezusowi Chrystusowi jako swojemu Zbawicielowi i idąc za Nim jako za swoim Panem."
+    },
+    {
+     "v": "Eph 2:8-9"
+    },
+    {
+     "v": "Jhn 1:12"
+    },
+    {
+     "v": "Rom 10:9"
+    },
+    {
+     "p": "Przyjąć Chrystusa to:"
+    },
+    {
+     "list": [
+      "<strong>Przyznać</strong>, że jesteś grzesznikiem i nie możesz sam siebie zbawić.",
+      "<strong>Pokutować</strong>: być gotowym odwrócić się od swojego grzechu i zwrócić się do Boga ({{Act 3:19}}).",
+      "<strong>Uwierzyć</strong>, że Jezus umarł za twoje grzechy i zmartwychwstał.",
+      "<strong>Zaufać i pójść za Nim</strong>: całkowicie Mu zaufać i poprosić Go, aby był Panem twojego życia."
+     ]
+    }
+   ]
+  }
+ ],
+ "pray": {
+  "h": "Czy zaufasz dziś Jezusowi Chrystusowi?",
+  "blocks": [
+   {
+    "p": "Żadne szczególne słowa nikogo nie zbawiają. Bóg zbawia tych, którzy zwracają się do Chrystusa z wiarą. Jeśli jednak tego pragnie twoje serce, możesz Mu to powiedzieć własnymi słowami albo modlitwą taką jak ta:"
+   },
+   {
+    "prayer": "Boże, wiem, że zgrzeszyłem przeciwko Tobie i sam nie potrafię pojednać się z Tobą. Dziękuję Ci, że mnie kochasz. Wierzę, że Jezus umarł na krzyżu za moje grzechy i że Ty wskrzesiłeś Go z martwych. Odwracam się od mojego grzechu i pokładam ufność jedynie w Jezusie, aby mi przebaczył i mnie zbawił. Jezu, przyjmuję Cię jako mojego Zbawiciela i mojego Pana. Pomóż mi iść za Tobą od dziś. Amen."
+   },
+   {
+    "v": "Rom 10:13"
+   }
+  ]
+ },
+ "next": {
+  "h": "Jeśli zaufałeś Chrystusowi",
+  "blocks": [
+   {
+    "p": "Bóg dotrzymuje swoich obietnic. Jeśli zwróciłeś się do Chrystusa z wiarą, twoje grzechy są przebaczone i należysz do Niego – nie z powodu tego, jak się dziś czujesz, ale z powodu tego, co On powiedział."
+   },
+   {
+    "v": "1Jn 5:13"
+   },
+   {
+    "p": "Oto jak wzrastać w nowym życiu:"
+   },
+   {
+    "list": [
+     "<strong>Czytaj Biblię codziennie.</strong> Zacznij od Ewangelii Jana. Możesz <a href=\"{study:Jhn 1}\">czytać ją w Narzędziach do studium</a> albo otrzymywać serię lekcji e-mailem dzięki <a href=\"{P}/subscribe/\">planowi czytania</a>.",
+     "<strong>Módl się.</strong> Rozmawiaj z Bogiem o wszystkim: dziękuj, mów o swoich potrzebach i troskach, wyznawaj grzechy.",
+     "<strong>Znajdź kościół.</strong> Dołącz do kościoła, który wierzy Biblii i jej naucza, gdzie możesz oddawać Bogu chwałę, uczyć się i służyć razem z innymi wierzącymi.",
+     "<strong>Przyjmij chrzest.</strong> Pójdź za Chrystusem w chrzcie wierzących, który jest publicznym świadectwem twojej wiary ({{Mat 28:19-20}}; {{Rom 6:4}}).",
+     "<strong>Powiedz komuś.</strong> Opowiedz o swojej decyzji przyjacielowi chrześcijaninowi albo pastorowi i dziel się dobrą nowiną z innymi."
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "h": "Jeśli wciąż masz pytania",
+  "blocks": [
+   {
+    "p": "Nic nie szkodzi. Czytaj dalej. Ewangelia Jana została napisana po to, aby jej czytelnicy uwierzyli ({{Jhn 20:31}}). Szczerze przedstaw swoje pytania Bogu i porozmawiaj z pastorem kościoła wierzącego Biblii w twojej okolicy. <a href=\"{P}/lessons/\">Lekcje</a> na tej stronie prowadzą przez Biblię fragment po fragmencie."
+   }
+  ]
+ },
+ "src": "Cytaty z Pisma Świętego pochodzą z Biblii Gdańskiej (wydanie z 1881 r., domena publiczna).",
+ "verses": {
+  "Jhn 3:16": "Albowiem tak Bóg umiłował świat, że Syna swego jednorodzonego dał, aby każdy, kto weń wierzy, nie zginął, ale miał żywot wieczny.",
+  "Jhn 10:10": "jam przyszedł, aby żywot miały, i obficie miały.",
+  "Rom 5:1": "Będąc tedy usprawiedliwieni z wiary, pokój mamy z Bogiem przez Pana naszego Jezusa Chrystusa.",
+  "Rom 3:23": "Albowiem wszyscy zgrzeszyli i nie dostaje im chwały Bożej.",
+  "Isa 59:2": "Ale nieprawości wasze roździał uczyniły między wami i między Bogiem waszym, a grzechy wasze sprawiły, że ukrył twarz przed wami, aby nie słyszał.",
+  "Rom 6:23": "Albowiem zapłata za grzech jest śmierć; ale dar z łaski Bożej jest żywot wieczny, w Chrystusie Jezusie, Panu naszym.",
+  "Rom 5:8": "Lecz zaleca Bóg miłość swoję ku nam, że gdy jeszcze byliśmy grzesznymi, Chrystus za nas umarł.",
+  "1Co 15:3-4": "Chrystus umarł za grzechy nasze według Pism; … był pogrzebiony, … zmartwychwstał dnia trzeciego według Pism.",
+  "1Pe 3:18": "Bo i Chrystus raz za grzechy cierpiał, sprawiedliwy za niesprawiedliwych, aby nas przywiódł do Boga.",
+  "1Ti 2:5": "Boć jeden jest Bóg, jeden także pośrednik między Bogiem i ludźmi, człowiek Chrystus Jezus.",
+  "Eph 2:8-9": "Albowiem łaską jesteście zbawieni przez wiarę, i to nie jest z was, dar to Boży jest; Nie z uczynków, aby się kto nie chlubił.",
+  "Jhn 1:12": "Lecz którzykolwiek go przyjęli, dał im tę moc, aby się stali synami Bożymi, to jest tym, którzy wierzą w imię jego.",
+  "Rom 10:9": "Że jeźlibyś usty wyznał Pana Jezusa i uwierzyłbyś w sercu twojem, że go Bóg z martwych wzbudził, zbawiony będziesz.",
+  "Rom 10:13": "Każdy bowiem, kto by wzywał imienia Pańskiego, zbawiony będzie.",
+  "1Jn 5:13": "Te rzeczy napisałem wam, którzy wierzycie w imię Syna Bożego, żebyście wiedzieli, iż macie żywot wieczny, i abyście wierzyli w imię Syna Bożego."
+ },
+ "verseRefs": {
+  "Jhn 10:10": "Jhn 10:10b",
+  "1Pe 3:18": "1Pe 3:18a"
+ }
+}
