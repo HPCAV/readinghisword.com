@@ -375,6 +375,35 @@ function lessonsPage(lib, all, lang = 'en') {
 
 /** The site's front door: what Reading His Word is, a passage box for the Study Tools, recent lessons,
     reading plans and the app. Plain HTML; the passage box works without JavaScript (GET /study/?ref=…). */
+/* Dick, Dec 9, 2026: the home page shows a familiar short verse in another language, a different one each visit,
+   with the language and the reference. Texts come straight from the Study Tools' public-domain Bibles
+   (scripts/verse_widget.py writes build/verse-widget.json). Without JavaScript the build's pick shows. */
+const VW = JSON.parse(await readFile(join(ROOT, 'build', 'verse-widget.json'), 'utf8'));
+function verseWidget(lang, S) {
+  const pl = lang === 'pt-pt' || lang === 'pt-PT' ? 'pt' : lang;
+  const books = VW.books[pl] || VW.books.en;
+  let names;
+  try { names = new Intl.DisplayNames([htmlLang(lang)], { type: 'language' }); } catch { names = null; }
+  const own = (c) => { try { return new Intl.DisplayNames([c], { type: 'language' }).of(c); } catch { return c; } };
+  const NAME = { grc: { en: 'Koine Greek' }, he: {} };
+  const items = VW.verses.filter((v) => v.l !== pl).map((v) => {
+    let ln = (NAME[v.l] && NAME[v.l][pl]) || (names ? names.of(v.l) : v.l);
+    if (v.l === 'grc' && ln === 'grc') ln = 'Ἑλληνική';
+    if (ln) ln = ln.charAt(0).toLocaleUpperCase(htmlLang(lang)) + ln.slice(1);
+    const native = v.l === 'grc' ? 'Ἑλληνική' : own(v.l);
+    const ref = `${books[v.r[0]] || v.r[0]} ${v.r[1]}:${v.r[2]}`;
+    const en = `${VW.books.en[v.r[0]]} ${v.r[1]}:${v.r[2]}`;
+    return { l: v.l, t: v.t, b: v.b, n: ln && native && ln.toLowerCase() !== native.toLowerCase() ? `${ln} · ${native}` : (ln || native), r: ref, h: '/study/?ref=' + encodeURIComponent(en) };
+  });
+  const pick = items[(lang.charCodeAt(0) * 7 + lang.length * 13) % items.length];
+  const one = (x) => `<blockquote lang="${x.l}" dir="auto">${esc(x.t)}</blockquote>` +
+    `<figcaption><span class="hv-lang">${esc(x.n)}</span> · <a href="${esc(x.h)}">${esc(x.r)}</a> <span class="muted">(${esc(x.b)})</span></figcaption>`;
+  return `<figure class="card home-verse" id="homeVerse"><span class="eyebrow">${esc(S.vwH || 'The Bible in many languages')}</span>` +
+    `<div class="hv-body">${one(pick)}</div>` +
+    `<button type="button" class="btn ghost small js-only hv-more">${esc(S.vwMore || 'Another language')}</button>` +
+    `<script type="application/json" id="hvData">${JSON.stringify(items).replace(/</g, '\\u003c')}</script></figure>`;
+}
+
 function homePage(lib, all, lang = 'en') {
   const S = strings(lang);
   const P = prefix(lang);
@@ -392,6 +421,7 @@ function homePage(lib, all, lang = 'en') {
     `<button class="btn" type="submit">${esc(S.studyBtn)}</button></div>` +
     `<p class="muted small">${fmt(esc(S.refHint), ...ex)}</p>` +
     '</form></section>';
+  body += verseWidget(lang, S);
   body += `<a class="card home-gospel" href="${P}/good-news/">` +
     `<svg class="hg-cross" viewBox="0 0 40 56" aria-hidden="true"><rect x="16" y="0" width="8" height="56" rx="2"/><rect x="2" y="14" width="36" height="8" rx="2"/></svg>` +
     `<div><span class="eyebrow">${esc(S.gnEyebrow)}</span><h2>${esc(S.gnH)}</h2>` +

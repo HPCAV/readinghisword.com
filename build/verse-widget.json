@@ -1,0 +1,792 @@
+{
+"verses": [
+{
+"l": "en",
+"b": "KJV",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Jesus wept."
+},
+{
+"l": "en",
+"b": "KJV",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Rejoice evermore."
+},
+{
+"l": "en",
+"b": "KJV",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "In the beginning God created the heaven and the earth."
+},
+{
+"l": "en",
+"b": "KJV",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "We love him, because he first loved us."
+},
+{
+"l": "es",
+"b": "RVR 1909",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Y lloró Jesús."
+},
+{
+"l": "es",
+"b": "RVR 1909",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Estad siempre gozosos."
+},
+{
+"l": "es",
+"b": "RVR 1909",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "En el principio crió Dios los cielos y la tierra."
+},
+{
+"l": "es",
+"b": "RVR 1909",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Nosotros le amamos á él, porque él nos amó primero."
+},
+{
+"l": "fr",
+"b": "Louis Segond 1910",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Jésus pleura."
+},
+{
+"l": "fr",
+"b": "Louis Segond 1910",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Soyez toujours joyeux."
+},
+{
+"l": "fr",
+"b": "Louis Segond 1910",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Au commencement, Dieu créa les cieux et la terre."
+},
+{
+"l": "fr",
+"b": "Louis Segond 1910",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Pour nous, nous l’aimons, parce qu’il nous a aimés le premier."
+},
+{
+"l": "de",
+"b": "Luther 1912",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Und Jesus gingen die Augen über."
+},
+{
+"l": "de",
+"b": "Luther 1912",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Seid allezeit fröhlich"
+},
+{
+"l": "de",
+"b": "Luther 1912",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Am Anfang schuf Gott Himmel und Erde."
+},
+{
+"l": "de",
+"b": "Luther 1912",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Lasset uns ihn lieben; denn er hat uns zuerst geliebt."
+},
+{
+"l": "zh",
+"b": "和合本",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "耶稣哭了。"
+},
+{
+"l": "zh",
+"b": "和合本",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "要常常喜乐"
+},
+{
+"l": "zh",
+"b": "和合本",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "起初， 神创造天地。"
+},
+{
+"l": "zh",
+"b": "和合本",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "我们爱，因为 神先爱我们。"
+},
+{
+"l": "zh",
+"b": "和合本",
+"r": [
+"Jhn",
+3,
+16
+],
+"t": "「 神爱世人，甚至将他的独生子赐给他们，叫一切信他的，不致灭亡，反得永生。"
+},
+{
+"l": "pt",
+"b": "Almeida 1911",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Jesus chorou."
+},
+{
+"l": "pt",
+"b": "Almeida 1911",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Regozijae-vos sempre."
+},
+{
+"l": "pt",
+"b": "Almeida 1911",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "No principio creou Deus os céus e a terra."
+},
+{
+"l": "pt",
+"b": "Almeida 1911",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Nós o amamos a elle porque elle nos amou primeiro."
+},
+{
+"l": "it",
+"b": "Riveduta 1927",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Gesù pianse."
+},
+{
+"l": "it",
+"b": "Riveduta 1927",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Siate sempre allegri"
+},
+{
+"l": "it",
+"b": "Riveduta 1927",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Nel principio Iddio creò i cieli e la terra."
+},
+{
+"l": "it",
+"b": "Riveduta 1927",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Noi amiamo perché Egli ci ha amati il primo."
+},
+{
+"l": "nl",
+"b": "Statenvertaling",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Jezus weende."
+},
+{
+"l": "nl",
+"b": "Statenvertaling",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Verblijdt u te allen tijd."
+},
+{
+"l": "nl",
+"b": "Statenvertaling",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "In den beginne schiep God den hemel en de aarde."
+},
+{
+"l": "nl",
+"b": "Statenvertaling",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Wij hebben Hem lief, omdat Hij ons eerst liefgehad heeft."
+},
+{
+"l": "pl",
+"b": "UBG",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "I Jezus zapłakał."
+},
+{
+"l": "pl",
+"b": "UBG",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Zawsze się radujcie."
+},
+{
+"l": "pl",
+"b": "UBG",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Na początku Bóg stworzył niebo i ziemię."
+},
+{
+"l": "pl",
+"b": "UBG",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "My go miłujemy, ponieważ on pierwszy nas umiłował."
+},
+{
+"l": "pl",
+"b": "UBG",
+"r": [
+"Jhn",
+3,
+16
+],
+"t": "Tak bowiem Bóg umiłował świat, że dał swego jednorodzonego Syna, aby każdy, kto w niego wierzy, nie zginął, ale miał życie wieczne."
+},
+{
+"l": "uk",
+"b": "Огієнко",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "І заплакав Ісус."
+},
+{
+"l": "uk",
+"b": "Огієнко",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "За́вжди радійте!"
+},
+{
+"l": "uk",
+"b": "Огієнко",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "На поча́тку Бог створив небо та землю."
+},
+{
+"l": "uk",
+"b": "Огієнко",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Ми любимо Його, бо Він перше нас полюбив."
+},
+{
+"l": "uk",
+"b": "Огієнко",
+"r": [
+"Jhn",
+3,
+16
+],
+"t": "Так бо Бог полюбив світ, що дав Сина Свого Одноро́дженого, щоб кожен, хто вірує в Нього, не згинув, але мав життя вічне."
+},
+{
+"l": "vi",
+"b": "Kinh Thánh 1934",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Đức Chúa Jêsus khóc."
+},
+{
+"l": "vi",
+"b": "Kinh Thánh 1934",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Hãy vui mừng mãi mãi"
+},
+{
+"l": "vi",
+"b": "Kinh Thánh 1934",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Ban đầu Đức Chúa Trời dựng nên trời đất."
+},
+{
+"l": "vi",
+"b": "Kinh Thánh 1934",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Chúng ta yêu, vì Chúa đã yêu chúng ta trước."
+},
+{
+"l": "vi",
+"b": "Kinh Thánh 1934",
+"r": [
+"Jhn",
+3,
+16
+],
+"t": "Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời."
+},
+{
+"l": "sw",
+"b": "Neno, CC BY-SA 4.0",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Yesu akalia machozi."
+},
+{
+"l": "sw",
+"b": "Neno, CC BY-SA 4.0",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Furahini siku zote"
+},
+{
+"l": "sw",
+"b": "Neno, CC BY-SA 4.0",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Hapo mwanzo Mungu aliumba mbingu na dunia."
+},
+{
+"l": "sw",
+"b": "Neno, CC BY-SA 4.0",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Twampenda yeye kwa sababu yeye alitupenda kwanza."
+},
+{
+"l": "sw",
+"b": "Neno, CC BY-SA 4.0",
+"r": [
+"Jhn",
+3,
+16
+],
+"t": "Kwa maana jinsi hii Mungu aliupenda ulimwengu hata akamtoa Mwanawe wa pekee, ili kila mtu amwaminiye asipotee, bali awe na uzima wa milele."
+},
+{
+"l": "ht",
+"b": "Bib Sen An",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Jésus te kriye."
+},
+{
+"l": "ht",
+"b": "Bib Sen An",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Se pou nou rejwi nou tout tan."
+},
+{
+"l": "ht",
+"b": "Bib Sen An",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Nan kòmansman an Bondye te kreye syèl yo ak tè a."
+},
+{
+"l": "ht",
+"b": "Bib Sen An",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Nou renmen, paske premyèman Li te renmen nou."
+},
+{
+"l": "ht",
+"b": "Bib Sen An",
+"r": [
+"Jhn",
+3,
+16
+],
+"t": "Paske Bondye te tèlman renmen lemond, ke Li te bay sèl Fis inik Li pou nenpòt moun ki kwè nan Li pa ta peri, men ta gen lavi etènèl."
+},
+{
+"l": "hi",
+"b": "IRV, CC BY-SA 4.0",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "यीशु रोया।"
+},
+{
+"l": "hi",
+"b": "IRV, CC BY-SA 4.0",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "सदा आनन्दित रहो।"
+},
+{
+"l": "hi",
+"b": "IRV, CC BY-SA 4.0",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "आदि में परमेश्वर ने आकाश और पृथ्वी की सृष्टि की।"
+},
+{
+"l": "hi",
+"b": "IRV, CC BY-SA 4.0",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "हम इसलिए प्रेम करते हैं, क्योंकि पहले उसने हम से प्रेम किया।"
+},
+{
+"l": "ar",
+"b": "فاندايك",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "بَكَى يَسُوعُ."
+},
+{
+"l": "ar",
+"b": "فاندايك",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "ٱفْرَحُوا كُلَّ حِينٍ."
+},
+{
+"l": "ar",
+"b": "فاندايك",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "فِي ٱلْبَدْءِ خَلَقَ ٱللهُ ٱلسَّمَاوَاتِ وَٱلْأَرْضَ."
+},
+{
+"l": "ar",
+"b": "فاندايك",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "نَحْنُ نُحِبُّهُ لِأَنَّهُ هُوَ أَحَبَّنَا أَوَّلًا."
+},
+{
+"l": "grc",
+"b": "SBLGNT",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "ἐδάκρυσεν ὁ Ἰησοῦς."
+},
+{
+"l": "grc",
+"b": "SBLGNT",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "πάντοτε χαίρετε·"
+},
+{
+"l": "he",
+"b": "WLC",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַשָּׁמַ֖יִם וְאֵ֥ת הָאָֽרֶץ׃"
+}
+],
+"books": {
+"en": {
+"Jhn": "John",
+"1Th": "1 Thessalonians",
+"Gen": "Genesis",
+"1Jn": "1 John"
+},
+"es": {
+"1Jn": "1 Juan",
+"1Th": "1 Tesalonicenses",
+"Gen": "Génesis",
+"Jhn": "Juan"
+},
+"fr": {
+"1Jn": "1 Jean",
+"1Th": "1 Thessaloniciens",
+"Gen": "Genèse",
+"Jhn": "Jean"
+},
+"de": {
+"1Jn": "1. Johannes",
+"1Th": "1. Thessalonicher",
+"Gen": "1. Mose",
+"Jhn": "Johannes"
+},
+"zh": {
+"1Jn": "约翰一书",
+"1Th": "帖撒罗尼迦前书",
+"Gen": "创世记",
+"Jhn": "约翰福音"
+},
+"pt": {
+"1Jn": "1 João",
+"1Th": "1 Tessalonicenses",
+"Gen": "Gênesis",
+"Jhn": "João"
+},
+"pt-PT": {
+"1Jn": "1 João",
+"1Th": "1 Tessalonicenses",
+"Gen": "Génesis",
+"Jhn": "João"
+},
+"it": {
+"1Jn": "1 Giovanni",
+"1Th": "1 Tessalonicesi",
+"Gen": "Genesi",
+"Jhn": "Giovanni"
+},
+"nl": {
+"1Jn": "1 Johannes",
+"1Th": "1 Tessalonicenzen",
+"Gen": "Genesis",
+"Jhn": "Johannes"
+},
+"pl": {
+"1Jn": "1 Jana",
+"1Th": "1 Tesaloniczan",
+"Gen": "1 Mojżeszowa",
+"Jhn": "Jana"
+},
+"uk": {
+"1Jn": "1 Івана",
+"1Th": "1 до солунян",
+"Gen": "Буття",
+"Jhn": "Від Івана"
+},
+"vi": {
+"1Jn": "1 Giăng",
+"1Th": "1 Tê-sa-lô-ni-ca",
+"Gen": "Sáng-thế Ký",
+"Jhn": "Giăng"
+},
+"sw": {
+"1Jn": "1 Yohana",
+"1Th": "1 Wathesalonike",
+"Gen": "Mwanzo",
+"Jhn": "Yohana"
+},
+"ht": {
+"1Jn": "1 Jan",
+"1Th": "1 Tesalonik",
+"Gen": "Jenèz",
+"Jhn": "Jan"
+},
+"hi": {
+"1Jn": "1 यूहन्ना",
+"1Th": "1 थिस्सलुनीकियों",
+"Gen": "उत्पत्ति",
+"Jhn": "यूहन्ना"
+},
+"ar": {
+"1Jn": "يوحنا الأولى",
+"1Th": "تسالونيكي الأولى",
+"Gen": "التكوين",
+"Jhn": "يوحنا"
+}
+}
+}
