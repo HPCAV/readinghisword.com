@@ -591,7 +591,7 @@ async function main() {
   // Link-preview images: one per lesson, series and study resource, plus the site and the Lessons page.
   const heading = (l) => (l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? l.heading : '');
   const cards = [
-    { name: 'site', kicker: 'Bible study tools · Sunday School lessons', title: 'Read the Bible closely', sub: 'Translations side by side, Hebrew and Greek, commentaries, and verse-by-verse lessons', foot: 'Free and in the public domain · <b>readinghisword.com</b>' },
+    { name: 'site', kicker: 'Bible study tools · Sunday School lessons', title: 'Read the Bible closely', sub: 'Translations side by side, Hebrew and Greek, commentaries, and verse-by-verse lessons', foot: 'Free · lessons in the public domain · <b>readinghisword.com</b>' },
     { name: 'lessons', kicker: 'Sunday School lessons', title: 'Verse by verse', sub: `${all.length} lesson outlines in ${lib.series.length} series, from Genesis to the Epistles`, foot: 'Free and in the public domain · <b>readinghisword.com</b>' },
   ].concat(lib.series.map((s) => ({ name: 'series-' + s.slug, kicker: s.order < 900 ? `Series ${s.order} · Sunday School lessons` : 'Sunday School lessons', title: s.title,
     sub: `${s.lessons.length} verse-by-verse lesson outline${s.lessons.length === 1 ? '' : 's'}${yearRange(s) ? ', ' + yearRange(s) : ''}`, foot: 'Free and in the public domain · <b>readinghisword.com</b>' })))
