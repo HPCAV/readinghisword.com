@@ -160,7 +160,7 @@ const CC0 = '<a href="https://creativecommons.org/publicdomain/zero/1.0/" target
 const CC0_FULL = '<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0 Universal</a>';
 
 /** The pages that exist in every interface language (English path → localized path). */
-const LOCALIZED = ['/', '/lessons/', '/sermons/', '/subscribe/', '/about/'];
+const LOCALIZED = ['/', '/lessons/', '/sermons/', '/subscribe/', '/about/', '/good-news/'];
 const altsFor = (path) => (LOCALIZED.includes(path)
   ? Object.fromEntries(LANGS.map((l) => [l.code, prefix(l.code) + path])) : null);
 
@@ -317,6 +317,15 @@ const yearRange = (s) => {
 /* Pages                                                               */
 /* ------------------------------------------------------------------ */
 
+/** The Lessons page's link to Dick Clark's commentator biography in the Study Tools (one per language). */
+const AUTHOR_LINK = {
+  en: 'About the author, Dick Clark →', es: 'Sobre el autor, Dick Clark →', fr: 'À propos de l’auteur, Dick Clark →',
+  de: 'Über den Autor, Dick Clark →', zh: '关于作者迪克·克拉克 →', pt: 'Sobre o autor, Dick Clark →',
+  'pt-PT': 'Sobre o autor, Dick Clark →', it: 'L’autore, Dick Clark →', nl: 'Over de auteur, Dick Clark →',
+  pl: 'O autorze, Dick Clark →', uk: 'Про автора, Дік Кларк →', vi: 'Về tác giả, Dick Clark →',
+  sw: 'Kuhusu mwandishi, Dick Clark →', ht: 'Konsènan otè a, Dick Clark →', hi: 'लेखक के बारे में, डिक क्लार्क →',
+  ar: 'عن الكاتب، ديك كلارك ←',
+};
 function lessonsPage(lib, all, lang = 'en') {
   const S = strings(lang);
   const P = prefix(lang);
@@ -327,7 +336,9 @@ function lessonsPage(lib, all, lang = 'en') {
   let body = '<section class="hero">' +
     `<div class="hero-text"><span class="eyebrow">${esc(S.eyebrow)}</span>` +
     `<h1>${S.lessonsH1}</h1>` +
-    `<p>${esc(S.lessonsLede)}</p>` + (S.enNote ? `<p class="muted small">${esc(S.enNote)}</p>` : '') +
+    `<p>${esc(S.lessonsLede)}</p>` +
+    `<p class="author-link"><a href="/study/commentators/${lang === 'en' ? '' : lang.toLowerCase() + '/'}dick-clark.html">${esc(AUTHOR_LINK[lang] || AUTHOR_LINK.en)}</a></p>` +
+    (S.enNote ? `<p class="muted small">${esc(S.enNote)}</p>` : '') +
     `<a class="btn" href="${P}/subscribe/">${esc(S.emailCta)}</a></div>`;
   if (latest) {
     body += `<a class="card feature" href="${latest.url}">` +
@@ -379,10 +390,10 @@ function homePage(lib, all, lang = 'en') {
     `<button class="btn" type="submit">${esc(S.studyBtn)}</button></div>` +
     `<p class="muted small">${fmt(esc(S.refHint), ...ex)}</p>` +
     '</form></section>';
-  body += `<a class="card home-gospel" href="/good-news/"${lang !== 'en' ? ' hreflang="en"' : ''}>` +
+  body += `<a class="card home-gospel" href="${P}/good-news/">` +
     `<svg class="hg-cross" viewBox="0 0 40 56" aria-hidden="true"><rect x="16" y="0" width="8" height="56" rx="2"/><rect x="2" y="14" width="36" height="8" rx="2"/></svg>` +
     `<div><span class="eyebrow">${esc(S.gnEyebrow)}</span><h2>${esc(S.gnH)}</h2>` +
-    `<p>${esc(S.gnP)}${S.gnEn ? ' ' + esc(S.gnEn) : ''}</p></div><span class="go">${esc(S.gnGo)}</span></a>`;
+    `<p>${esc(S.gnP)}</p></div><span class="go">${esc(S.gnGo)}</span></a>`;
   body += '<div class="home-cards">' +
     `<a class="card home-card" href="/study/"><span class="eyebrow">${esc(S.studyTools)}</span><h2>${esc(S.cStudyH)}</h2>` +
     `<p>${S.cStudyP}</p><span class="go">${esc(S.cStudyGo)}</span></a>` +
@@ -504,9 +515,9 @@ function sermonsPage(lang = 'en') {
     `<p>${esc(S.sermonsPassP).replace('{study}', `<a href="/study/">${esc(S.studyTools)} →</a>`)}</p></section>`;
   return layout({ path: P + '/sermons/', title: S.sermonsTitle, nav: 'sermons', body, lang, og: 'site', description: S.sermonsDesc });
 }
-function goodNewsPage() {
-  return layout({ path: '/good-news/', title: 'How to have peace with God', nav: '', body: goodNewsBody(), lang: 'en', og: 'site',
-    description: 'God loves you and offers forgiveness and eternal life through Jesus Christ. What the Bible says, in four steps, and how to receive Christ today.' });
+function goodNewsPage(lang = 'en') {
+  const g = goodNewsBody(lang);
+  return layout({ path: prefix(lang) + '/good-news/', title: g.title, nav: '', body: g.body, lang, og: 'site', description: g.desc });
 }
 
 function aboutPage(lang = 'en') {
@@ -598,7 +609,7 @@ async function main() {
     await write(P + '/sermons/', sermonsPage(code));
     await write(P + '/subscribe/', subscribePage(lib, code));
   }
-  await write('/good-news/', goodNewsPage());
+  for (const { code } of LANGS) await write(prefix(code) + '/good-news/', goodNewsPage(code));
   await write('/confirm/', tokenPage('confirm'));
   await write('/unsubscribe/', tokenPage('unsubscribe'));
   await write('/404.html', notFoundPage());
@@ -658,8 +669,8 @@ async function main() {
   // Sitemap and robots.
   const lastmod = (l) => (l.modified ? new Date(Number(l.modified)).toISOString().slice(0, 10) : l.date);
   const newest = all.map(lastmod).filter(Boolean).sort().pop();
-  const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/sermons/'], [prefix(code) + '/subscribe/']])
-    .concat([['/good-news/'], ['/study/']])
+  const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/sermons/'], [prefix(code) + '/subscribe/'], [prefix(code) + '/good-news/']])
+    .concat([['/study/']])
     .concat(lib.series.map((s) => [`/series/${s.slug}/`, s.lessons.map(lastmod).filter(Boolean).sort().pop()]))
     .concat(all.map((l) => [l.url, lastmod(l)]))
     .concat(Object.keys(RESOURCES).map((id) => [`/resources/${id}/`]))
