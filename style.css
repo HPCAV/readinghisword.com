@@ -441,12 +441,21 @@ html:not(.js) .js-only { display: none !important; }
 .outline a.xref:hover, .outline a.xref:focus { color: #1f3a5f; text-decoration-style: solid; }
 @media print { .outline a.xref { text-decoration: none; } }
 
-/* Home page: a verse in another language (Dec 9, 2026) */
-.home-verse { margin: 18px 0 0; padding: 18px 22px; text-align: center; }
-.home-verse .eyebrow { display: block; margin-bottom: 8px; }
-.home-verse blockquote { margin: 0 0 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.7rem; line-height: 1.3; color: #1f3a5f; }
-.home-verse blockquote[lang="ar"], .home-verse blockquote[lang="he"] { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.5rem; }
-.home-verse figcaption { font: 14px/1.5 Inter, system-ui, sans-serif; color: #555; }
-.home-verse .hv-lang { font-weight: 600; color: #8a6d2c; }
-.home-verse .hv-more { margin-top: 10px; }
-@media print { .home-verse .hv-more { display: none; } }
+/* Home page: a verse in another language (Dec 9, 2026), a slim line under the passage box */
+.home-verse { display: flex; align-items: center; gap: 12px; max-width: 640px; margin: 18px auto 0; padding: 9px 10px 9px 18px;
+  background: rgba(255,255,255,.72); border: 1px solid #e6d8b8; border-radius: 999px; box-shadow: 0 1px 2px rgba(31,58,95,.06); text-align: left; }
+.home-verse .hv-body { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 10px; row-gap: 1px; }
+.home-verse .hv-lang { font: 600 10.5px/1 Inter, system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #fff;
+  background: #1f3a5f; border-radius: 999px; padding: 4px 8px; align-self: center; }
+.home-verse .hv-text { font: italic 500 1.25rem/1.3 'Cormorant Garamond', Georgia, serif; color: #1f3a5f; quotes: none; }
+.home-verse .hv-text[lang="ar"], .home-verse .hv-text[lang="he"], .home-verse .hv-text[lang="hi"], .home-verse .hv-text[lang="zh"] { font-style: normal; font-family: 'Source Serif 4', Georgia, serif; font-size: 1.05rem; }
+.home-verse .hv-mine { flex-basis: 100%; font: 13px/1.4 'Source Serif 4', Georgia, serif; color: #6b6255; }
+.home-verse .hv-mine a { font: 500 12px Inter, system-ui, sans-serif; color: #8a6d2c; text-decoration: none; margin-left: 4px; white-space: nowrap; }
+.home-verse .hv-mine a:hover { text-decoration: underline; }
+.home-verse .hv-more { flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1px solid #e6d8b8; background: #fff; color: #8a6d2c;
+  display: grid; place-items: center; cursor: pointer; transition: transform .3s, background .2s; }
+.home-verse .hv-more:hover { background: #f6f1e7; transform: rotate(90deg); }
+.home-verse.hv-in .hv-body { animation: hvIn .35s ease; }
+@keyframes hvIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: none; } }
+@media (max-width: 600px) { .home-verse { border-radius: 16px; padding: 10px 10px 10px 14px; } .home-verse .hv-text { font-size: 1.12rem; } }
+@media print { .home-verse { display: none; } }

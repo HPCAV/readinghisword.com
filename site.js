@@ -244,8 +244,10 @@
       var pool = items.filter(function (x) { return x.l !== last; });
       var x = pool[Math.floor(Math.random() * pool.length)] || items[0];
       last = x.l; try { localStorage.setItem('rhw.hv', last); } catch (e) {}
-      box.querySelector('.hv-body').innerHTML = '<blockquote lang="' + esc(x.l) + '" dir="auto">' + esc(x.t) + '</blockquote>' +
-        '<figcaption><span class="hv-lang">' + esc(x.n) + '</span> · <a href="' + esc(x.h) + '">' + esc(x.r) + '</a> <span class="muted">(' + esc(x.b) + ')</span></figcaption>';
+      box.querySelector('.hv-body').innerHTML = '<span class="hv-lang">' + esc(x.n) + '</span>' +
+        '<q class="hv-text" lang="' + esc(x.l) + '" dir="auto" title="' + esc(x.b) + '">' + esc(x.t) + '</q>' +
+        '<span class="hv-mine">' + esc(x.m) + ' <a href="' + esc(x.h) + '">' + esc(x.r) + '</a></span>';
+      box.classList.remove('hv-in'); void box.offsetWidth; box.classList.add('hv-in');
     }
     show();
     var more = box.querySelector('.hv-more'); if (more) more.addEventListener('click', show);
