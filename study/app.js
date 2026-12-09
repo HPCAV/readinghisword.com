@@ -1184,7 +1184,7 @@
       '<span class="iw-gl" dir="ltr">' + esc(w.gl || "") + "</span>" +
       (w.m ? '<button type="button" class="iw-m" data-m="' + esc(w.m) + '" data-md="' + esc(w.md || "") + '" aria-label="' + esc(T("parsingX", w.m + (w.md ? ": " + w.md : ""))) + '">' + esc(w.m) +
         (w.md ? '<span class="tip" role="tooltip">' + esc(w.md) + "</span>" : "") + "</button>" : "") +
-      (s ? '<span class="iw-s">' + esc(s) + "</span>" : "") +
+      (s ? '<button type="button" class="iw-s" data-s="' + esc(s) + '" tabindex="-1" aria-hidden="true">' + esc(s) + "</button>" : "") +
       "</div>";
   }
   function renderVerse() {
@@ -1930,7 +1930,7 @@
 
   /* ---------- interlinear clicks (delegated) ---------- */
   document.addEventListener("click", function (e) {
-    var g = e.target.closest(".iw-g");
+    var g = e.target.closest(".iw-g, .iw-s");
     if (g) {
       lastFocus = g;
       var row = g.closest(".prow");
