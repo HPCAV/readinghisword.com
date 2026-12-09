@@ -9,6 +9,7 @@
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile, rm, copyFile, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { esc, dash, slugify, prettyDate, plainText } from './util.mjs';
@@ -19,6 +20,7 @@ import { LANGS, strings, prefix, htmlLang, countLessons, fmt, dateIn, exampleRef
 import { outlineText } from './outline-text.mjs';
 import { buildOgImages } from './og.mjs';
 import { loadBible, bibleIndexPage, bibleBookPage, bibleChapterPage } from './bible.mjs';
+const RHWPop = createRequire(import.meta.url)('../study/refpop.js');
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, '_site');
@@ -439,6 +441,30 @@ function lessonDescription(l) {
 const textName = (l) => `${(l.date || '').replace(/-/g, '')} ${l.passage}${l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? ' - ' + l.heading : ''}`
   .replace(/[–—]/g, '-').replace(/[^\p{L}\p{N} ._-]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 120) + '.txt';
 
+/* Dick, Dec 9, 2026: references to other passages in an outline ("See 1 John 3:20") link to the Study Tools, and site.js
+   shows the verses in a pop-up (refpop.js). Only references that name the book; never "(v. 5)" or the lesson's own passage. */
+const scanAll = RHWPop.scanner();
+function linkRefs(html, l) {
+  const own = scanAll(l.passage || '').map((h) => RHWPop.parse(h.r)).filter(Boolean)
+    .map((g) => ({ id: g.id, c1: g.c1, v1: g.v1, c2: g.c2, v2: g.v2 === g.v1 && !g.v1 ? 0 : g.v2 }));
+  for (const b of RHWPop.books) if (b.ch === 1 && new RegExp(`^${b.name}\\b`).test(l.passage || '')) own.push({ id: b.id, c1: 1, v1: 0, c2: 1, v2: 0 });
+  const scan = RHWPop.scanner({ exclude: own });
+  let inA = 0;
+  return html.split(/(<[^>]+>)/).map((part) => {
+    if (part.startsWith('<')) { if (/^<a[\s>]/i.test(part)) inA++; else if (/^<\/a>/i.test(part)) inA = Math.max(0, inA - 1); return part; }
+    if (inA || !/\d/.test(part)) return part;
+    let out = '', at = 0;
+    for (const h of scan(part)) {
+      const g = RHWPop.parse(h.r);
+      const label = RHWPop.en[g.id] + ' ' + g.c1 + (g.v1 ? ':' + g.v1 : '') +
+        (g.c2 === g.c1 && g.v2 === g.v1 ? '' : '-' + (g.c2 !== g.c1 ? g.c2 + (g.v2 ? ':' + g.v2 : '') : g.v2));
+      out += part.slice(at, h.start) + `<a class="xref" href="/study/?ref=${encodeURIComponent(label)}" data-r="${h.r}">${h.text}</a>`;
+      at = h.end;
+    }
+    return out + part.slice(at);
+  }).join('');
+}
+
 function lessonPage(l, prev, next, chapters = []) {
   let pn = '';
   if (prev) pn += `<a href="${prev.url}"><small>← Previous</small>${esc(prev.passage)}</a>`;
@@ -447,7 +473,7 @@ function lessonPage(l, prev, next, chapters = []) {
   const ref = l.passage.split(/\s*[,&;]\s*/)[0];
   const body = `<div class="page-head"><div class="crumbs"><a href="/lessons/">Lessons</a> › <a href="/series/${esc(l.seriesSlug)}/">${esc(l.series)}</a></div>` +
     `<h1>${esc(l.passage)}</h1><p><time datetime="${esc(l.date)}">${esc(prettyDate(l.date))}</time></p></div>` +
-    `<div class="reader"><article class="card outline" id="outline">${withFigures(l.html, l.url)}</article>` +
+    `<div class="reader"><article class="card outline" id="outline">${linkRefs(withFigures(l.html, l.url), l)}</article>` +
     '<aside class="side">' +
     (pn ? `<div class="card pn"><h4>In this series</h4>${pn}</div>` : '') +
     resourceLinks(l.seriesSlug, 'Study resource') +
@@ -461,7 +487,7 @@ function lessonPage(l, prev, next, chapters = []) {
     '<div class="card"><h4>Reading plan</h4><p style="margin:0 0 12px;font-size:14px" class="muted">Read the rest of this series by email, starting here, one a day or one a week.</p>' +
     `<a class="btn block" href="/subscribe/?start=${esc(l.id)}">Start from this lesson</a></div>` +
     '</aside></div>';
-  const head = `<script type="application/ld+json">${JSON.stringify({
+  const head = `<script src="/refpop.js?v=${ASSET_V}" defer></script><script type="application/ld+json">${JSON.stringify({
     '@context': 'https://schema.org', '@type': 'LearningResource', name: title, datePublished: l.date || undefined,
     description: lessonDescription(l), learningResourceType: 'Lesson outline', educationalUse: 'Sunday School',
     isPartOf: { '@type': 'CreativeWorkSeries', name: l.series, url: `${SITE}/series/${l.seriesSlug}/` },
@@ -580,12 +606,13 @@ async function main() {
 
   // Cache-busting version for CSS/JS from their contents.
   const h = createHash('sha256');
-  for (const f of ['style.css', 'site.js', 'config.js']) h.update(await readFile(join(ROOT, f)));
+  for (const f of ['style.css', 'site.js', 'config.js', 'study/refpop.js']) h.update(await readFile(join(ROOT, f)));
   ASSET_V = h.digest('hex').slice(0, 10);
 
   await rm(OUT, { recursive: true, force: true });
   await mkdir(OUT, { recursive: true });
   for (const f of STATIC_FILES) { await mkdir(dirname(join(OUT, f)), { recursive: true }); await copyFile(join(ROOT, f), join(OUT, f)); }
+  await copyFile(join(ROOT, 'study', 'refpop.js'), join(OUT, 'refpop.js'));   // the reference pop-ups on lesson pages
   await writeFile(join(OUT, '.htaccess'), await readFile(join(ROOT, 'server', 'htaccess')));
 
   // Link-preview images: one per lesson, series and study resource, plus the site and the Lessons page.

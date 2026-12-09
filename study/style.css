@@ -408,6 +408,10 @@ select[lang="he"] { font-family: var(--hebrew); }
 /* ✕ buttons that close a panel */
 .card-close { flex: none; margin-left: auto; min-width: 32px; padding-left: 8px; padding-right: 8px; line-height: 1; }
 .commentary .card-head .sel { flex: 1 1 auto; max-width: calc(100% - 140px); }
+/* Dick, Dec 9, 2026: the ✕ stays at the top right, on the same line as the menu (it used to wrap under it) */
+.commentary .card-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; column-gap: 10px; }
+.commentary .card-head .sel { max-width: none; width: 100%; }
+.commentary .card-head .card-close { margin-left: 0; justify-self: end; }
 @media print { .card-close { display: none; } }
 /* verse stepper: one joined control instead of two loose buttons */
 .vstep { gap: 0; }
@@ -530,6 +534,18 @@ button.speak.playing { background: var(--navy); color: #fff; border-color: var(-
 .sermon-list a { color: #1f3a5f; font-weight: 600; }
 .sermons h3 { font-size: 1.05em; margin: .8em 0 .2em; }
 @media print { .sermons { display: none; } }
+.sermon-more summary { cursor: pointer; font-family: Inter, system-ui, sans-serif; font-size: .85em; color: #1f3a5f; padding: .3em 0; }
+.sermon-more[open] summary { margin-bottom: .2em; }
+.sermons .sermon-list { margin-bottom: .4em; }
+.sermon-note { font-size: .8em; margin: .4em 0 0; }
+/* Dick, Dec 9, 2026: the sermons fold to one line, so the whole sidebar fits the window and the commentary stays beside the text */
+.sermon-drop > summary { cursor: pointer; font-weight: 600; color: #1f3a5f; padding: .2em 0; }
+.sermon-drop .sermon-n { font-weight: 400; color: #6b6b6b; }
+.sermons .card-head { margin-bottom: 4px; }
+@media (min-width: 1000px) {
+  body.mode-chapter aside.study:has(#sermonCard:not([hidden])) .commentary .comm-body,
+  body.mode-range aside.study:has(#sermonCard:not([hidden])) .commentary .comm-body { max-height: calc(100vh - 290px); }
+}
 
 /* Bible dictionary (Easton), Nave's topics, Harmony line, KJV counts */
 a.dict { color: inherit; text-decoration: underline dotted rgba(31,58,95,.55); text-underline-offset: 3px; }

@@ -408,10 +408,53 @@
     var after = all.slice().sort(function (a, b) { return start(a) - start(b); });
     return { list: after.length ? [after[0]] : [], how: after.length ? T("firstSection") : "" };
   }
+  /* Dick, Dec 9, 2026: link the references to other passages in his outlines ("See 1 John 3:20"), with the verses in a
+     pop-up (refpop.js). Only references that name the book; never a bare "(v. 5)" or one inside the lesson's own passage. */
+  var refScan = { key: "", fn: null };
+  function refScanner(l) {
+    var lang = String(I18N.lang || "en"), key = lang + "|" + l.u;
+    if (refScan.key === key) return refScan.fn;
+    var names = {}, bs = (meta && meta.books) || [];
+    bs.forEach(function (b) { names[b.id] = b.name; });
+    var list = window.RHWPop.names(lang, names, I18N.psalm ? I18N.psalm() : "");
+    if (lang !== "en") list = list.concat(window.RHWPop.names("en"));   // an outline not yet translated is in English
+    var ex = (l.ranges || []).map(function (r) { var b = bookBySlug(r.b); return b ? { id: b.id, c1: r.c1, v1: r.v1, c2: r.c2, v2: r.v2 } : null; }).filter(Boolean);
+    refScan = { key: key, fn: window.RHWPop.scanner({ names: list, exclude: ex, lang: lang, sep: lang === "de" ? "," : ":", cjk: /^zh/.test(lang) }) };
+    return refScan.fn;
+  }
+  function linkRefs(html, l) {
+    if (!window.RHWPop || !meta) return html;
+    try {
+      var t = document.createElement("template"); t.innerHTML = html;
+      window.RHWPop.linkify(t.content, refScanner(l), function (h) {
+        var a = document.createElement("a"), g = window.RHWPop.parse(h.r), b = g && bookById(g.id);
+        a.className = "ref xref"; a.setAttribute("data-r", h.r);
+        if (b) a.href = "#/" + b.slug + "/" + g.c1 + "/" + (g.v1 || 1);
+        return a;
+      });
+      return t.innerHTML;
+    } catch (e) { return html; }
+  }
+  function popBible() {   // English: the reader's first free Bible (KJV, BSB…); other languages: the language's own, else KJV
+    var own = I18N.defaultTr ? I18N.defaultTr() : [], ids = I18N.lang && I18N.lang !== "en" ? own.concat(trList()) : trList().concat(own);
+    for (var i = 0; i < ids.length; i++) if (plainDir(ids[i])) return { dir: plainDir(ids[i]), label: ids[i] };
+    return { dir: "kjv", label: "KJV" };
+  }
+  function popLabel(g) {
+    var b = bookById(g.id), n = b ? (b.id === "Psa" && I18N.psalm ? I18N.psalm() : b.name) : g.id, sep = I18N.lang === "de" ? "," : ":";
+    var a = g.c1 + (g.v1 ? sep + g.v1 : "");
+    if (g.c2 === g.c1 && g.v2 === g.v1) return n + " " + a;
+    return n + " " + a + "–" + (g.c2 !== g.c1 ? g.c2 + (g.v2 ? sep + g.v2 : "") : g.v2);
+  }
+  if (window.RHWPop) window.RHWPop.init({
+    sel: "a.ref[data-r]", base: "", bible: popBible, label: popLabel,
+    href: function (g) { var b = bookById(g.id); return b ? "#/" + b.slug + "/" + g.c1 + "/" + (g.v1 || 1) : null; },
+    text: { open: T("openInStudy"), more: "…", err: T("dataErr") }
+  });
   function sectionHtml(s, isCur) {
     var l = s.lesson, url = OUTLINE_SITE + l.u;
     return '<div class="dick-sec' + (isCur ? " is-cur" : "") + '"><p class="comm-ref">' + esc(refLabel(s.ref)) + "</p>" +
-      '<div class="outline-body">' + clean(s.html) + "</div>" +
+      '<div class="outline-body">' + linkRefs(clean(s.html), l) + "</div>" +
       '<p class="lesson-meta">' + esc(T("fromLesson", fmtDate(l.d), l.p)) + ' · <a href="' + esc(url) + '">' + esc(T("fullOutline")) + "</a></p></div>";
   }
   function fmtDate(d, short) {
@@ -1445,9 +1488,13 @@
         return '<li><a href="' + esc(href) + '"' + (x.url ? ' target="_blank" rel="noopener"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(x.ref || "") +
           " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? "No. " : "") + esc(x.no) : "") + (x.url ? " · CCEL" : "") + "</small></li>";
       };
-      var html = "";
-      if (on.length) html += "<h3>" + esc(T("sermonsOn", curName() + " " + c + ":" + v)) + '</h3><ul class="sermon-list">' + on.map(li).join("") + "</ul>";
-      if (other.length) html += "<h3>" + esc(T(on.length ? "sermonsElse" : "sermonsOn", curName() + " " + c)) + '</h3><ul class="sermon-list">' + other.slice(0, 60).map(li).join("") + "</ul>";
+      // Dick, Dec 9, 2026: a short list, so the commentary above stays beside the text; the rest open on request
+      var all = on.concat(other).slice(0, 60), top = all.slice(0, 3), rest = all.slice(3);
+      var head = on.length ? T("sermonsOn", curName() + " " + c + ":" + v) : T("sermonsOn", curName() + " " + c);
+      var html = '<details class="sermon-drop"><summary>' + esc(head) + ' <span class="sermon-n">(' + all.length + ")</span></summary>" +
+        '<ul class="sermon-list">' + top.map(li).join("") + "</ul>" +
+        (rest.length ? '<details class="sermon-more"><summary>' + esc(T("showMore", rest.length)) + '</summary><ul class="sermon-list">' + rest.map(li).join("") + "</ul></details>" : "") +
+        '<p class="note sermon-note">' + esc(T("sermonsNote")) + "</p></details>";
       body.innerHTML = html; card.hidden = false;
     };
     body.dataset.pending = key;

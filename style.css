@@ -435,3 +435,8 @@ html:not(.js) .js-only { display: none !important; }
   .gn-steps > li h2 { break-after: avoid; }
   .gn-n { border: 1px solid #1f3a5f; color: #1f3a5f; background: none; }
 }
+
+/* Scripture references in outlines (Dec 9, 2026): links to the Study Tools; refpop.js adds the pop-up */
+.outline a.xref { color: inherit; text-decoration: underline dotted #d4a94e; text-underline-offset: 2px; }
+.outline a.xref:hover, .outline a.xref:focus { color: #1f3a5f; text-decoration-style: solid; }
+@media print { .outline a.xref { text-decoration: none; } }

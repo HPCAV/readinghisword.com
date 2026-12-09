@@ -216,4 +216,20 @@
       });
     }
   }
+
+  /* ---------- Scripture references in lesson outlines: the verses in a pop-up (refpop.js, lesson pages only) ---------- */
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!window.RHWPop || !document.querySelector('a.xref[data-r]')) return;
+    window.RHWPop.init({
+      sel: 'a.xref[data-r]', base: '/study/',
+      bible: function () { return { dir: 'kjv', label: 'KJV' }; },
+      label: function (g) {
+        var n = window.RHWPop.en[g.id] || g.id, a = g.c1 + (g.v1 ? ':' + g.v1 : '');
+        if (g.id === 'Psa') n = 'Psalm';
+        if (g.c2 === g.c1 && g.v2 === g.v1) return n + ' ' + a;
+        return n + ' ' + a + '–' + (g.c2 !== g.c1 ? g.c2 + (g.v2 ? ':' + g.v2 : '') : g.v2);
+      },
+      text: { open: 'Open in Study Tools', more: '…', err: 'The verses couldn’t be loaded just now.' }
+    });
+  });
 })();

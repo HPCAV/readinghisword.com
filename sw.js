@@ -29,7 +29,7 @@ const KEEP = [SHELL, DATA, LESSONS, PAGES, FONTS];
 // Outline site: pages and hashed assets (filled in by the build)
 const OUTLINE_SHELL = __OUTLINE_SHELL__;
 // Study Tools (deployed separately to /study/): precached when present; a missing file doesn't stop the install
-const STUDY_SHELL = ['/study/', '/study/app.js', '/study/ref.js', '/study/i18n.js', '/study/pwa.js', '/study/style.css', '/study/pwa.css',
+const STUDY_SHELL = ['/study/', '/study/app.js', '/study/ref.js', '/study/refpop.js', '/study/i18n.js', '/study/pwa.js', '/study/style.css', '/study/pwa.css',
   '/study/commentary.html', '/study/commentary.js', '/study/icons/favicon.svg', '/study/icons/apple-touch-icon.png', '/study/fonts/fonts.css'];
 const STUDY_DATA = ['/study/data/meta.json', '/study/data/dick-index.json', '/study/data/dick-figures.json', '/study/data/sizes.json'];
 const LESSON_INDEX = ['/search.json', '/series.json'];
