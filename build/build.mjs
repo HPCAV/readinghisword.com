@@ -382,26 +382,26 @@ const VW = JSON.parse(await readFile(join(ROOT, 'build', 'verse-widget.json'), '
 function verseWidget(lang, S) {
   const pl = lang === 'pt-pt' || lang === 'pt-PT' ? 'pt' : lang;
   const books = VW.books[pl] || VW.books.en;
+  const key = (v) => v.r.join('.');
+  const mine = {}; VW.verses.filter((v) => v.l === pl).forEach((v) => { mine[key(v)] = v; });
   let names;
   try { names = new Intl.DisplayNames([htmlLang(lang)], { type: 'language' }); } catch { names = null; }
-  const own = (c) => { try { return new Intl.DisplayNames([c], { type: 'language' }).of(c); } catch { return c; } };
-  const NAME = { grc: { en: 'Koine Greek' }, he: {} };
-  const items = VW.verses.filter((v) => v.l !== pl).map((v) => {
-    let ln = (NAME[v.l] && NAME[v.l][pl]) || (names ? names.of(v.l) : v.l);
-    if (v.l === 'grc' && ln === 'grc') ln = 'Ἑλληνική';
-    if (ln) ln = ln.charAt(0).toLocaleUpperCase(htmlLang(lang)) + ln.slice(1);
-    const native = v.l === 'grc' ? 'Ἑλληνική' : own(v.l);
-    const ref = `${books[v.r[0]] || v.r[0]} ${v.r[1]}:${v.r[2]}`;
-    const en = `${VW.books.en[v.r[0]]} ${v.r[1]}:${v.r[2]}`;
-    return { l: v.l, t: v.t, b: v.b, n: ln && native && ln.toLowerCase() !== native.toLowerCase() ? `${ln} · ${native}` : (ln || native), r: ref, h: '/study/?ref=' + encodeURIComponent(en) };
+  const items = VW.verses.filter((v) => v.l !== pl && mine[key(v)]).map((v) => {
+    let ln = v.l === 'grc' ? (pl === 'en' ? 'Koine Greek' : '') : (names ? names.of(v.l) : '');
+    if (!ln || ln === v.l) ln = v.l === 'grc' ? 'Ἑλληνική' : v.l;
+    ln = ln.charAt(0).toLocaleUpperCase(htmlLang(lang)) + ln.slice(1);
+    return { l: v.l, t: v.t, b: v.b, n: ln, m: mine[key(v)].t, r: `${books[v.r[0]] || v.r[0]} ${v.r[1]}:${v.r[2]}`,
+      h: '/study/?ref=' + encodeURIComponent(`${VW.books.en[v.r[0]]} ${v.r[1]}:${v.r[2]}`) };
   });
   const pick = items[(lang.charCodeAt(0) * 7 + lang.length * 13) % items.length];
-  const one = (x) => `<blockquote lang="${x.l}" dir="auto">${esc(x.t)}</blockquote>` +
-    `<figcaption><span class="hv-lang">${esc(x.n)}</span> · <a href="${esc(x.h)}">${esc(x.r)}</a> <span class="muted">(${esc(x.b)})</span></figcaption>`;
-  return `<figure class="card home-verse" id="homeVerse"><span class="eyebrow">${esc(S.vwH || 'The Bible in many languages')}</span>` +
+  const one = (x) => `<span class="hv-lang">${esc(x.n)}</span>` +
+    `<q class="hv-text" lang="${x.l}" dir="auto" title="${esc(x.b)}">${esc(x.t)}</q>` +
+    `<span class="hv-mine">${esc(x.m)} <a href="${esc(x.h)}">${esc(x.r)}</a></span>`;
+  return `<aside class="home-verse" id="homeVerse" aria-label="${esc(S.vwH || 'The Bible in many languages')}">` +
     `<div class="hv-body">${one(pick)}</div>` +
-    `<button type="button" class="btn ghost small js-only hv-more">${esc(S.vwMore || 'Another language')}</button>` +
-    `<script type="application/json" id="hvData">${JSON.stringify(items).replace(/</g, '\\u003c')}</script></figure>`;
+    `<button type="button" class="hv-more js-only" aria-label="${esc(S.vwMore || 'Another language')}" title="${esc(S.vwMore || 'Another language')}">` +
+    '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+    `<script type="application/json" id="hvData">${JSON.stringify(items).replace(/</g, '\\u003c')}</script></aside>`;
 }
 
 function homePage(lib, all, lang = 'en') {
@@ -420,8 +420,7 @@ function homePage(lib, all, lang = 'en') {
     `<div class="passage-row"><input id="home-ref" name="ref" type="text" placeholder="${esc(S.refPh)}" autocomplete="off" enterkeyhint="go" required>` +
     `<button class="btn" type="submit">${esc(S.studyBtn)}</button></div>` +
     `<p class="muted small">${fmt(esc(S.refHint), ...ex)}</p>` +
-    '</form></section>';
-  body += verseWidget(lang, S);
+    '</form>' + verseWidget(lang, S) + '</section>';
   body += `<a class="card home-gospel" href="${P}/good-news/">` +
     `<svg class="hg-cross" viewBox="0 0 40 56" aria-hidden="true"><rect x="16" y="0" width="8" height="56" rx="2"/><rect x="2" y="14" width="36" height="8" rx="2"/></svg>` +
     `<div><span class="eyebrow">${esc(S.gnEyebrow)}</span><h2>${esc(S.gnH)}</h2>` +
