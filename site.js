@@ -232,4 +232,22 @@
       text: { open: 'Open in Study Tools', more: '…', err: 'The verses couldn’t be loaded just now.' }
     });
   });
+
+  /* ---------- home page: a familiar verse in another language, a different one each visit (Dec 9, 2026) ---------- */
+  (function () {
+    var box = document.getElementById('homeVerse'), data = document.getElementById('hvData');
+    if (!box || !data) return;
+    var items; try { items = JSON.parse(data.textContent); } catch (e) { return; }
+    if (!items.length) return;
+    var last = ''; try { last = localStorage.getItem('rhw.hv') || ''; } catch (e) {}
+    function show() {
+      var pool = items.filter(function (x) { return x.l !== last; });
+      var x = pool[Math.floor(Math.random() * pool.length)] || items[0];
+      last = x.l; try { localStorage.setItem('rhw.hv', last); } catch (e) {}
+      box.querySelector('.hv-body').innerHTML = '<blockquote lang="' + esc(x.l) + '" dir="auto">' + esc(x.t) + '</blockquote>' +
+        '<figcaption><span class="hv-lang">' + esc(x.n) + '</span> · <a href="' + esc(x.h) + '">' + esc(x.r) + '</a> <span class="muted">(' + esc(x.b) + ')</span></figcaption>';
+    }
+    show();
+    var more = box.querySelector('.hv-more'); if (more) more.addEventListener('click', show);
+  })();
 })();
