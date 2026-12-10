@@ -600,3 +600,11 @@ a.dict:hover, a.dict:focus { color: #1f3a5f; text-decoration-style: solid; }
 .hw-box { margin: 0 0 14px; } .hw-box h3 { font-size: 1.05em; margin: 0 0 .4em; } .hw-box .lic { font-size: .75rem; color: #777; }
 @media print { .hin-tq details { display: block; } .hin-tq details > p { display: block; } }
 .comm-bio-line [hidden] { display: none !important; }
+/* Preacher biographies (Dec 9, 2026) */
+.pr-list { list-style: none; padding: 0; margin: 1em 0; display: grid; gap: 10px; }
+.pr-card { display: flex; gap: 14px; align-items: center; padding: 10px; border: 1px solid #e6d8b8; border-radius: 10px; background: #fff; text-decoration: none; color: inherit; }
+.pr-card:hover { border-color: #d4a94e; }
+.pr-card img { width: 72px; height: 90px; object-fit: cover; object-position: top; border-radius: 6px; flex: none; }
+.pr-card b { color: #1f3a5f; } .pr-card small { color: #8a6d2c; }
+.sermon-preacher { display: flex; gap: 14px; align-items: center; margin: 0 0 1em; padding: 10px; border: 1px solid #e6d8b8; border-radius: 10px; background: #fffdf8; }
+.sermon-preacher img { width: 64px; height: 80px; object-fit: cover; object-position: top; border-radius: 6px; flex: none; }
