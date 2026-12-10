@@ -68,10 +68,11 @@
     }, function () { $("caBody").innerHTML = '<p class="note">This chapter could not be loaded.</p>'; });
   }
   /* Scripture references in the commentary, linked, with the verses in a pop-up (refpop.js): every English commentary. */
-  var NOLINK = { rieger: 1, kant: 1 }, scan = null;
+  var NOLINK = { rieger: 1, kant: 1 }, scans = {};
   function linkRefs(cid) {
     if (NOLINK[cid] || !window.RHWPop) return;
-    if (!scan) scan = window.RHWPop.scanner({ names: window.RHWPop.commNames(), lang: "en" });
+    var bk = (bookBySlug(parse().slug) || {}).id, key = cid + " " + bk;   // "Jud" depends on the commentator and the book (refpop.js)
+    var scan = scans[key] || (scans[key] = window.RHWPop.commScanner(cid, bk));
     var byId = {}; books().forEach(function (b) { byId[b.id] = b; });
     try {
       window.RHWPop.linkify($("caBody"), scan, function (h) {
@@ -80,6 +81,7 @@
         if (b) a.href = "./#/" + b.slug + "/" + g.c1 + "/" + (g.v1 || 1);
         return a;
       });
+      window.RHWPop.commFix($("caBody"));
     } catch (e) { /* the text stays plain */ }
   }
   if (window.RHWPop) window.RHWPop.init({

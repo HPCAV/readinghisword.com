@@ -492,12 +492,11 @@
   /* Dick, Dec 9-10, 2026: the same linked references, with the verses in a pop-up, in every English commentary (the
      commentators' abbreviations, "Sa1 3:4", "1Kgs 2:3", "Mr 2:3", are in refpop.js). Not the German and Dutch ones. */
   var COMM_NOLINK = { rieger: 1, kant: 1 };
-  var commScan = null;
+  var commScans = {};
   function linkComm(html, cid) {
     if (COMM_NOLINK[cid] || !window.RHWPop || !meta) return html;
-    if (!commScan) {
-      commScan = window.RHWPop.scanner({ names: window.RHWPop.commNames(), lang: "en" });
-    }
+    var bk = curBook().id, key = cid + " " + bk;   // "Jud" depends on the commentator and the book (refpop.js)
+    var commScan = commScans[key] || (commScans[key] = window.RHWPop.commScanner(cid, bk));
     try {
       var t = document.createElement("template"); t.innerHTML = html;
       window.RHWPop.linkify(t.content, commScan, function (h) {
@@ -506,6 +505,7 @@
         if (b) a.href = "#/" + b.slug + "/" + g.c1 + "/" + (g.v1 || 1);
         return a;
       });
+      window.RHWPop.commFix(t.content);
       return t.innerHTML;
     } catch (e) { return html; }
   }
