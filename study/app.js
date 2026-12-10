@@ -186,6 +186,7 @@
       else al.hidden = true;
       return;
     }
+    if (cid === HITN.id) { al.hidden = true; return; }
     al.href = "commentary.html#" + cid + "/" + curBook().slug + "/" + state.c;
     al.textContent = T("readXOn", (info && info.name) || T("thisComm"), curName() + " " + state.c);
     al.hidden = false;
@@ -198,6 +199,59 @@
   // Same site since the move to readinghisword.com/study/; across sites only from the old subdomain or a preview.
   var OUTLINE_SITE = /(^|\.)study\.readinghisword\.com$|claude/.test(location.hostname) || location.protocol === "file:" ? "https://readinghisword.com" : location.origin;
   var DICK = { id: "dick", name: "Dick Clark", author: "Dick Clark", bio: "commentators/dick-clark.html", license: T("pdCC0") };
+  /* ---------- Hindi verse notes and study questions (Dick, Dec 9, 2026: Hindi is a priority, for a seminary in New Delhi) ----------
+     Bridge Connectivity Solutions' translationNotes and translationQuestions (Door43, CC BY-SA 4.0), converted by
+     scripts/hindi_resources.py into data/hi/tn/<book>/<chapter>.json, are merged into the chapter as one more commentary,
+     so the commentary panel, verse highlighting and printing treat them like the others. */
+  var HITN = { id: "hitn", name: "हिंदी टिप्पणियाँ (अनुवाद टिप्पणियाँ)", author: "Bridge Connectivity Solutions", lang: "hi",
+    license: "Bridge Connectivity Solutions, Door43 · CC BY-SA 4.0" };
+  var hiIndex = null;
+  function hiChapters(slug) {
+    if (!hiIndex) hiIndex = getX("data/hi/index.json").then(function (x) { return x || {}; });
+    return hiIndex.then(function (ix) { var e = ix[slug] || { n: [], q: [] }; return e.n.concat(e.q); });
+  }
+  function hiNoteHtml(n) {
+    return (n[1] ? '<p class="hin-q"><span lang="' + (curBook().t === "ot" ? "he" : "grc") + '">' + n[1] + "</span></p>" : "") + n[2];
+  }
+  function hiQsHtml(qs) {
+    return qs.length ? '<div class="hin-tq"><p class="hin-tq-h">अध्ययन प्रश्न</p>' + qs.map(function (q) {
+      return "<details><summary>" + q[1] + "</summary><p>" + q[2] + "</p></details>";
+    }).join("") + "</div>" : "";
+  }
+  function hiMerge(ch) {
+    if (!ch || ch.missing || ch.hiDone) return ch;
+    var slug = curBook().slug, rg = ch.verseOnly ? (ch.range || { c1: state.c, c2: state.c }) : { c1: ch.chapter || state.c, c2: ch.chapter || state.c };
+    return hiChapters(slug).then(function (have) {
+      var cs = []; for (var c = rg.c1; c <= rg.c2; c++) if (have.indexOf(c) >= 0) cs.push(c);
+      if (!cs.length) { ch.hiDone = true; return ch; }
+      return Promise.all(cs.map(function (c) { return getX("data/hi/tn/" + slug + "/" + c + ".json").then(function (d) { return [c, d]; }); })).then(function (got) {
+        got.forEach(function (g) {
+          var c = g[0], d = g[1]; if (!d) return;
+          var byV = {};
+          (d.n || []).forEach(function (n) { (byV[n[0]] = byV[n[0]] || { n: [], q: [] }).n.push(n); });
+          (d.q || []).forEach(function (q) { (byV[q[0]] = byV[q[0]] || { n: [], q: [] }).q.push(q); });
+          if (ch.verseOnly) {
+            ch.notes = ch.notes || {}; var list = ch.notes.hitn = ch.notes.hitn || [];
+            (ch.verses || []).forEach(function (x) {
+              var vc = x.c || c, e = byV[x.v];
+              if (vc !== c || !e) return;
+              list.push({ c: c, v: x.v, covers: true, html: e.n.map(hiNoteHtml).join("") + hiQsHtml(e.q) });
+            });
+            if (list.length && (ch.comms || (ch.comms = [])).indexOf("hitn") < 0) ch.comms.push("hitn");
+          } else {
+            if (d.ci) { ch.intro = ch.intro || {}; ch.intro.hitn = d.ci; }
+            if (d.bi && c === 1) { ch.prologue = ch.prologue || {}; ch.prologue.hitn = d.bi; }
+            (ch.verses || []).forEach(function (x) {
+              var e = byV[x.v]; if (!e) return;
+              x.comm = x.comm || {}; x.comm.hitn = e.n.map(hiNoteHtml).join("") + hiQsHtml(e.q);
+            });
+          }
+        });
+        ch.hiDone = true; return ch;
+      });
+    }).catch(function () { return ch; });
+  }
+
   var lessons = null;          // [{u, p, h, d, s, ranges}]
   var lessonByUrl = {};
   var dickIndex = {};          // "genesis/39" -> [lesson urls] (built from every lesson's sections)
@@ -659,7 +713,7 @@
     if (bookChanged) buildChapterSelect();
     // Each mode loads only what it shows: the chapter, or just the verse or range (verse.php).
     var token = ++routeSeq;
-    var p = !reload ? Promise.resolve(state.chapter) : r.mode === "chapter" ? loadChapter(r.c1) : loadVerses(r);
+    var p = (!reload ? Promise.resolve(state.chapter) : r.mode === "chapter" ? loadChapter(r.c1) : loadVerses(r)).then(hiMerge);
     p.then(function (ch) {
       if (token !== routeSeq) return; // a newer route won
       var c = r.c1, v;
@@ -1808,6 +1862,39 @@
     }).join("");
     positionScans(tp);
     fillSynonyms(tp, state.word);
+    fillHindiWords(tp, state.word);
+  }
+  // Hindi readers: the key-term articles of Bridge Connectivity Solutions' translationWords (CC BY-SA 4.0) for this Strong's number
+  function fillHindiWords(tp, s) {
+    if (String(I18N.lang) !== "hi") return;
+    var m = /^([GH])0*(\d+)/.exec(s || ""); if (!m) return;
+    var key = m[1] + (+m[2]);
+    getX("data/hi/tw/strongs.json").then(function (ix) {
+      var ids = ix && ix.s && ix.s[key];
+      if (!ids || !ids.length || state.word !== s) return;
+      var box = document.createElement("div");
+      box.className = "hw-box";
+      box.innerHTML = "<h3>हिंदी शब्दकोश</h3>" + ids.slice(0, 6).map(function (id, i) {
+        return '<details class="lex hw-art" data-hw="' + esc(id) + '"' + (i === 0 ? " open" : "") + "><summary>" + esc(ix.t[id] || id) + '</summary><div class="lex-body"></div></details>';
+      }).join("") + '<p class="lic">Bridge Connectivity Solutions, Door43 · CC BY-SA 4.0</p>';
+      tp.insertBefore(box, tp.firstChild);
+      var load = function (d) {
+        var b = d.querySelector(".lex-body"); if (b.dataset.done) return; b.dataset.done = "1";
+        getX("data/hi/tw/" + d.dataset.hw + ".json").then(function (a) { b.innerHTML = a ? clean(a.h) : ""; });
+      };
+      box.querySelectorAll(".hw-art").forEach(function (d) { if (d.open) load(d); d.addEventListener("toggle", function () { if (d.open) load(d); }); });
+      box.addEventListener("click", function (e) {   // a link to another article opens it in place
+        var a = e.target.closest("a.hw"); if (!a) return; e.preventDefault();
+        var id = a.dataset.hw, ex = box.querySelector('.hw-art[data-hw="' + id + '"]');
+        if (!ex) {
+          ex = document.createElement("details"); ex.className = "lex hw-art"; ex.dataset.hw = id;
+          ex.innerHTML = "<summary>" + esc((ix.t && ix.t[id]) || id) + '</summary><div class="lex-body"></div>';
+          ex.addEventListener("toggle", function () { if (ex.open) load(ex); });
+          box.insertBefore(ex, box.querySelector(".lic"));
+        }
+        ex.open = true; load(ex); ex.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+    });
   }
   // Trench (1880) and Girdlestone (1897) synonym studies (Dick, Dec 5, 2026)
   var SYNBOOK = { trench: "R. C. Trench, Synonyms of the New Testament (1880)", girdlestone: "R. B. Girdlestone, Synonyms of the Old Testament (1897)" };
@@ -2115,6 +2202,7 @@
     meta.translations = meta.translations || [];
     initBooks();
     if (LIVE_OK) Array.prototype.splice.apply(meta.translations, [1, 0].concat(LIVE));
+    meta.commentaries = (meta.commentaries || []).concat([HITN]);   // Hindi notes (data/hi/, Dec 9, 2026)
     buildToolbar();
     if (readyResolve) readyResolve(meta);   /* [PWA] */
     // A link can choose the commentary for this visit: ?comm=dick from a lesson's "Study …" button, ?comm=rashi from
