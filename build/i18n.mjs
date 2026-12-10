@@ -58,7 +58,7 @@ const S = {
     appH: '{0} on your phone',
     appP: 'Install the site like an app: open it from your home screen, read the books and lessons you’ve saved even without a connection, follow a reading plan, and keep bookmarks, highlights and notes on your device. No account, no app store, nothing to pay.',
     appHow: '<strong>iPhone or iPad:</strong> in Safari, tap Share, then Add to Home Screen. <strong>Android, Windows, Mac or Chromebook:</strong> use Install in Chrome or Edge.',
-    homeTitle: 'Sunday School Lesson Outlines',
+    homeTitle: 'Free Bible Study Tools and Sunday School Lessons',
     homeDesc: 'Free, public-domain Bible study tools (parallel translations, Hebrew and Greek, commentaries, word studies) and verse-by-verse Sunday School lesson outlines, with reading plans and a free app.',
     lessonsTitle: 'Sunday School lessons',
     lessonsH1: 'Sunday School lessons,<br>verse by verse',

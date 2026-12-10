@@ -74,6 +74,29 @@ async function mapLimit(items, limit, fn) {
   return out;
 }
 
+/** The classic sermon pages in the Study Tools (built and uploaded separately, not in this repo), read from
+    each preacher's live index so the sitemap lists them. A preacher whose index can't be read is skipped. */
+async function sermonUrls() {
+  const ids = new Set(PREACHERS.map((p) => p.id));
+  const out = new Set();
+  for (const p of PREACHERS) {
+    try {
+      const r = await fetch(SITE + p.href);
+      if (!r.ok) continue;
+      out.add(p.href);
+      for (const m of (await r.text()).matchAll(/href="([a-z0-9-]+\.html)"/g)) if (!ids.has(m[1].slice(0, -5))) out.add('/study/sermons/' + m[1]);
+    } catch (e) { console.warn('Sermon index unreadable:', p.href, e.message); }
+  }
+  console.log(`Sitemap: ${out.size} sermon pages`);
+  return [...out].sort();
+}
+
+/** Spell out the few book abbreviations used in outline file names ("Gen 10" → "Genesis 10"), so titles,
+    headings and descriptions match what people search for. Slugs keep the original wording, so URLs don't change. */
+function fullBooks(p) {
+  return String(p || '').replace(/\bGen\b\.?/g, 'Genesis').replace(/\bChron\b\.?/g, 'Chronicles').replace(/\bMatt\b\.?/g, 'Matthew');
+}
+
 async function loadLibrary(API) {
   const lib = await getJson(API + '?action=library');
   if (!lib.series || !lib.series.length) throw new Error('Library is empty; refusing to build.');
@@ -84,7 +107,7 @@ async function loadLibrary(API) {
       let slug = slugify((date ? date + ' ' : '') + passage) || id;
       if (used.has(slug)) { let n = 2; while (used.has(slug + '-' + n)) n++; slug += '-' + n; }
       used.add(slug);
-      return { id, date, passageRaw: passage, passage: dash(passage), heading: heading || '', modified: modified || '',
+      return { id, date, passageRaw: passage, passage: dash(fullBooks(passage)), heading: heading || '', modified: modified || '',
         series: s.title, seriesSlug: s.slug, slug, url: `/lessons/${slug}/` };
     });
   }
@@ -549,7 +572,13 @@ function homePage(lib, all, lang = 'en') {
     `<p>${esc(S.appP)}</p>` +
     `<p class="muted small">${S.appHow}</p></div>` +
     `<a class="btn" href="/study/#/app/install">${esc(S.getApp)}</a></section>`;
-  return layout({ path: P + '/', title: '', nav: 'home', body, lang, og: 'site', description: S.homeDesc });
+  // Tells search engines the site's name (shown above results) and who publishes it.
+  const head = `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'WebSite', name: S.brand, alternateName: lang === 'en' ? undefined : SITE_NAME,
+    url: SITE + P + '/', inLanguage: htmlLang(lang), description: S.homeDesc,
+    publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE + '/', logo: SITE + '/icon-512.png' },
+  }).replace(/</g, '\\u003c')}</script>`;
+  return layout({ path: P + '/', title: '', nav: 'home', body, head, lang, og: 'site', description: S.homeDesc });
 }
 
 function seriesPage(s) {
@@ -899,7 +928,8 @@ async function main() {
     .concat(all.map((l) => [l.url, lastmod(l)]))
     .concat([...TR_PAGES.values()].flatMap((m) => Object.values(m)).map((u) => [u]))
     .concat(Object.keys(RESOURCES).map((id) => [`/resources/${id}/`]))
-    .concat(bibleUrls.map((u) => [u]));
+    .concat(bibleUrls.map((u) => [u]))
+    .concat((await sermonUrls()).map((u) => [u]));
   await write('/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls.map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n');
   // api.php fetches the licensed translations (NIV, ESV, NASB, CSB …) for readers. Crawlers that run the
