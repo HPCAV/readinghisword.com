@@ -1,0 +1,56 @@
+# Nightly Gemini drafts of the Gesenius lexicon (free tier; see src/gesenius/gemini/run.py).
+# Output goes to the branch "gesenius-gemini" (src/gesenius/gemini/out/), never to main.
+# Claude proofreads the drafts and commits finished leaves to src/gesenius/tx/ separately.
+name: Gesenius drafts (Gemini)
+
+on:
+  schedule:
+    - cron: '17 9 * * *'   # 09:17 UTC, after Gemini's daily free quota resets at midnight Pacific
+  workflow_dispatch:
+    inputs:
+      max_leaves:
+        description: 'Leaves to draft this run'
+        default: '18'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gesenius-gemini
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the drafts branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin gesenius-gemini >/dev/null; then
+            git fetch --depth 1 origin gesenius-gemini
+            git worktree add drafts origin/gesenius-gemini
+            git -C drafts checkout -B gesenius-gemini
+          else
+            git worktree add -b gesenius-gemini drafts HEAD
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow numpy
+      - name: Draft leaves with Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OUT: ${{ github.workspace }}/drafts/src/gesenius/gemini/out
+          MAX_LEAVES: ${{ inputs.max_leaves || '18' }}
+        run: python3 src/gesenius/gemini/run.py
+      - name: Save the drafts
+        if: always()
+        run: |
+          cd drafts
+          git add src/gesenius/gemini/out
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -q -m "Gesenius: Gemini drafts $(date -u +%F)"
+          git push origin gesenius-gemini
