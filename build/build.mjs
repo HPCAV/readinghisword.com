@@ -25,6 +25,7 @@ const RHWPop = createRequire(import.meta.url)('../study/refpop.js');
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, '_site');
 const CACHE = join(ROOT, '.cache', 'lessons');
+const TR_CACHE = join(ROOT, '.cache', 'outlines-tr');
 const OG_CACHE = join(ROOT, '.cache', 'og');
 const SITE = 'https://readinghisword.com';
 const SITE_NAME = 'Reading His Word';
@@ -120,13 +121,26 @@ async function loadTranslations(lessons) {
   for (const lang of TR_LANGS) {
     const base = `${SITE}/study/data/outlines/${lang}/`;
     const have = new Set(await getJson(base + 'index.json'));
+    await mkdir(join(TR_CACHE, lang), { recursive: true });
     let n = 0;
     await mapLimit(lessons.filter((l) => have.has(l.url)), 8, async (l) => {
       const key = l.url.replace(/^\/|\/$/g, '').replace(/\//g, '~');
+      // Cached with the server's Last-Modified, so hourly builds mostly get a short "304 Not Modified".
+      const file = join(TR_CACHE, lang, key + '.json');
+      let c = null;
+      if (existsSync(file)) { try { c = JSON.parse(await readFile(file, 'utf8')); } catch { c = null; } }
       for (let t = 0; t < 4; t++) {
         try {
-          const r = await fetch(base + key + '.html');
-          if (r.ok) { const h = await r.text(); if (h.includes('outline')) { (l.tr = l.tr || {})[lang] = h; n++; } return; }
+          const r = await fetch(base + key + '.html', { headers: c && c.lm ? { 'If-Modified-Since': c.lm } : {} });
+          if (r.status === 304 && c) { (l.tr = l.tr || {})[lang] = c.html; n++; return; }
+          if (r.ok) {
+            const h = await r.text();
+            if (h.includes('outline')) {
+              (l.tr = l.tr || {})[lang] = h; n++;
+              await writeFile(file, JSON.stringify({ lm: r.headers.get('last-modified') || '', html: h }));
+            }
+            return;
+          }
           if (r.status === 404) return;
         } catch { /* retry */ }
         await new Promise((res) => setTimeout(res, 1500 * (t + 1)));
@@ -195,35 +209,54 @@ const altsFor = (path) => (LOCALIZED.includes(path)
    The AI translations made for the Study Tools' commentary panel (/study/data/outlines/<lang>/, see
    claude/readinghisword-setup.md) also become /<lang>/lessons/<slug>/ and /<lang>/series/<slug>/ pages.
    TR_LANGS lists the languages that get them; TR_PAGES maps an English path to its translated copies. */
-const TR_LANGS = ['hi'];
+const TR_LANGS = ['es', 'fr', 'de', 'zh', 'pt', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ar'];
 const TR_PAGES = new Map();
 const TR = {
-  hi: {
-    note: 'यह रूपरेखा अंग्रेज़ी से AI द्वारा अनूदित है; अंग्रेज़ी रूपरेखा मूल है।',
-    bible: 'बाइबल के उद्धरण: <cite>पवित्र बाइबल, इंडियन रिवाइज्ड वर्ज़न (IRV) हिन्दी</cite>, 2019, Bridge Connectivity Solutions, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>।',
-    english: 'अंग्रेज़ी में पढ़ें', inSeries: 'इस शृंखला में', prev: '← पिछला', next: 'अगला →', use: 'इस पाठ का उपयोग करें',
-    study: '{ref} का अध्ययन करें', print: 'रूपरेखा छापें', series: 'शृंखला {n}', enOnly: 'केवल अंग्रेज़ी में',
-    seriesNote: 'जिन पाठों का हिन्दी अनुवाद है वे हिन्दी में खुलते हैं; बाकी अंग्रेज़ी में।',
-    plan: 'पठन योजना', planP: 'इस शृंखला के बाकी पाठ ईमेल से (अंग्रेज़ी में), यहाँ से आरम्भ करके।', planBtn: 'इस पाठ से आरम्भ करें',
-  },
+  es: { note: 'Traducido del inglés con IA; el bosquejo en inglés es el original.', english: 'Leer en inglés', inSeries: 'En esta serie', prev: '← Anterior', next: 'Siguiente →', use: 'Usar esta lección', study: 'Estudiar {ref}', print: 'Imprimir bosquejo', series: 'Serie {n}', enOnly: 'solo en inglés', seriesNote: 'Las lecciones traducidas se abren en español; las demás, en inglés.', plan: 'Plan de lectura', planP: 'Reciba el resto de esta serie por correo (en inglés), a partir de aquí.', planBtn: 'Empezar desde esta lección' },
+  fr: { note: 'Traduit de l’anglais par IA ; le plan anglais est l’original.', english: 'Lire en anglais', inSeries: 'Dans cette série', prev: '← Précédent', next: 'Suivant →', use: 'Utiliser cette leçon', study: 'Étudier {ref}', print: 'Imprimer le plan', series: 'Série {n}', enOnly: 'en anglais seulement', seriesNote: 'Les leçons traduites s’ouvrent en français ; les autres en anglais.', plan: 'Plan de lecture', planP: 'Recevez la suite de cette série par e-mail (en anglais), à partir d’ici.', planBtn: 'Commencer à cette leçon' },
+  de: { note: 'Mit KI aus dem Englischen übersetzt; die englische Gliederung ist das Original.', english: 'Auf Englisch lesen', inSeries: 'In dieser Reihe', prev: '← Zurück', next: 'Weiter →', use: 'Diese Lektion verwenden', study: '{ref} studieren', print: 'Gliederung drucken', series: 'Reihe {n}', enOnly: 'nur auf Englisch', seriesNote: 'Übersetzte Lektionen öffnen sich auf Deutsch, die übrigen auf Englisch.', plan: 'Leseplan', planP: 'Den Rest dieser Reihe per E-Mail erhalten (auf Englisch), ab hier.', planBtn: 'Ab dieser Lektion beginnen' },
+  zh: { note: '由人工智能从英文翻译；英文大纲为原文。', english: '阅读英文版', inSeries: '本系列', prev: '← 上一课', next: '下一课 →', use: '使用本课', study: '研读{ref}', print: '打印大纲', series: '第{n}系列', enOnly: '仅有英文', seriesNote: '已翻译的课程以中文打开，其余以英文打开。', plan: '读经计划', planP: '从这里开始，通过电子邮件（英文）接收本系列其余课程。', planBtn: '从本课开始' },
+  pt: { note: 'Traduzido do inglês com IA; o esboço em inglês é o original.', english: 'Ler em inglês', inSeries: 'Nesta série', prev: '← Anterior', next: 'Próxima →', use: 'Usar esta lição', study: 'Estudar {ref}', print: 'Imprimir esboço', series: 'Série {n}', enOnly: 'só em inglês', seriesNote: 'As lições traduzidas abrem em português; as demais, em inglês.', plan: 'Plano de leitura', planP: 'Receba o restante desta série por e-mail (em inglês), a partir daqui.', planBtn: 'Começar por esta lição' },
+  it: { note: 'Tradotto dall’inglese con l’IA; lo schema inglese è l’originale.', english: 'Leggi in inglese', inSeries: 'In questa serie', prev: '← Precedente', next: 'Successiva →', use: 'Usa questa lezione', study: 'Studia {ref}', print: 'Stampa lo schema', series: 'Serie {n}', enOnly: 'solo in inglese', seriesNote: 'Le lezioni tradotte si aprono in italiano, le altre in inglese.', plan: 'Piano di lettura', planP: 'Ricevi il resto di questa serie per e-mail (in inglese), a partire da qui.', planBtn: 'Inizia da questa lezione' },
+  nl: { note: 'Met AI uit het Engels vertaald; de Engelse schets is het origineel.', english: 'Lees in het Engels', inSeries: 'In deze reeks', prev: '← Vorige', next: 'Volgende →', use: 'Deze les gebruiken', study: '{ref} bestuderen', print: 'Schets afdrukken', series: 'Reeks {n}', enOnly: 'alleen in het Engels', seriesNote: 'Vertaalde lessen openen in het Nederlands, de overige in het Engels.', plan: 'Leesplan', planP: 'Ontvang de rest van deze reeks per e-mail (in het Engels), vanaf hier.', planBtn: 'Beginnen bij deze les' },
+  pl: { note: 'Przetłumaczono z angielskiego przy pomocy AI; oryginałem jest konspekt angielski.', english: 'Czytaj po angielsku', inSeries: 'W tej serii', prev: '← Poprzednia', next: 'Następna →', use: 'Użyj tej lekcji', study: 'Studiuj {ref}', print: 'Drukuj konspekt', series: 'Seria {n}', enOnly: 'tylko po angielsku', seriesNote: 'Przetłumaczone lekcje otwierają się po polsku, pozostałe po angielsku.', plan: 'Plan czytania', planP: 'Otrzymuj resztę tej serii e-mailem (po angielsku), zaczynając od tego miejsca.', planBtn: 'Zacznij od tej lekcji' },
+  uk: { note: 'Перекладено з англійської за допомогою ШІ; оригінал — англійський конспект.', english: 'Читати англійською', inSeries: 'У цій серії', prev: '← Попередній', next: 'Наступний →', use: 'Використати цей урок', study: 'Вивчати {ref}', print: 'Надрукувати конспект', series: 'Серія {n}', enOnly: 'лише англійською', seriesNote: 'Перекладені уроки відкриваються українською, інші — англійською.', plan: 'План читання', planP: 'Отримуйте решту цієї серії електронною поштою (англійською), починаючи звідси.', planBtn: 'Почати з цього уроку' },
+  vi: { note: 'Được dịch từ tiếng Anh bằng AI; dàn ý tiếng Anh là bản gốc.', english: 'Đọc bằng tiếng Anh', inSeries: 'Trong loạt bài này', prev: '← Bài trước', next: 'Bài sau →', use: 'Dùng bài học này', study: 'Nghiên cứu {ref}', print: 'In dàn ý', series: 'Loạt bài {n}', enOnly: 'chỉ có tiếng Anh', seriesNote: 'Các bài đã dịch mở bằng tiếng Việt; các bài khác bằng tiếng Anh.', plan: 'Kế hoạch đọc', planP: 'Nhận phần còn lại của loạt bài này qua email (bằng tiếng Anh), bắt đầu từ đây.', planBtn: 'Bắt đầu từ bài này' },
+  sw: { note: 'Imetafsiriwa kutoka Kiingereza kwa AI; muhtasari wa Kiingereza ndio asili.', english: 'Soma kwa Kiingereza', inSeries: 'Katika mfululizo huu', prev: '← Iliyotangulia', next: 'Inayofuata →', use: 'Tumia somo hili', study: 'Jifunze {ref}', print: 'Chapisha muhtasari', series: 'Mfululizo {n}', enOnly: 'kwa Kiingereza tu', seriesNote: 'Masomo yaliyotafsiriwa yanafunguka kwa Kiswahili; mengine kwa Kiingereza.', plan: 'Mpango wa kusoma', planP: 'Pokea masomo yaliyobaki ya mfululizo huu kwa barua pepe (kwa Kiingereza), kuanzia hapa.', planBtn: 'Anza kwa somo hili',
+    bible: 'Nukuu za Biblia: <cite>Neno: Biblia Takatifu</cite> © Biblica, Inc., <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.' },
+  ht: { note: 'Tradui soti nan angle avèk IA; plan an angle a se orijinal la.', english: 'Li l an angle', inSeries: 'Nan seri sa a', prev: '← Anvan', next: 'Apre →', use: 'Sèvi ak leson sa a', study: 'Etidye {ref}', print: 'Enprime plan an', series: 'Seri {n}', enOnly: 'an angle sèlman', seriesNote: 'Leson ki tradui yo louvri an kreyòl; lòt yo an angle.', plan: 'Plan lekti', planP: 'Resevwa rès seri sa a pa imèl (an angle), kòmanse isit la.', planBtn: 'Kòmanse ak leson sa a' },
+  hi: { note: 'यह रूपरेखा अंग्रेज़ी से AI द्वारा अनूदित है; अंग्रेज़ी रूपरेखा मूल है।', english: 'अंग्रेज़ी में पढ़ें', inSeries: 'इस शृंखला में', prev: '← पिछला', next: 'अगला →', use: 'इस पाठ का उपयोग करें', study: '{ref} का अध्ययन करें', print: 'रूपरेखा छापें', series: 'शृंखला {n}', enOnly: 'केवल अंग्रेज़ी में', seriesNote: 'जिन पाठों का हिन्दी अनुवाद है वे हिन्दी में खुलते हैं; बाकी अंग्रेज़ी में।', plan: 'पठन योजना', planP: 'इस शृंखला के बाकी पाठ ईमेल से (अंग्रेज़ी में), यहाँ से आरम्भ करके।', planBtn: 'इस पाठ से आरम्भ करें',
+    bible: 'बाइबल के उद्धरण: <cite>पवित्र बाइबल, इंडियन रिवाइज्ड वर्ज़न (IRV) हिन्दी</cite>, 2019, Bridge Connectivity Solutions, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>।' },
+  ar: { note: 'تُرجم من الإنجليزية بالذكاء الاصطناعي؛ المخطط الإنجليزي هو الأصل.', english: 'اقرأ بالإنجليزية', inSeries: 'في هذه السلسلة', prev: '→ السابق', next: 'التالي ←', use: 'استخدم هذا الدرس', study: 'ادرس {ref}', print: 'اطبع المخطط', series: 'السلسلة {n}', enOnly: 'بالإنجليزية فقط', seriesNote: 'الدروس المترجمة تُفتح بالعربية، والباقي بالإنجليزية.', plan: 'خطة القراءة', planP: 'استلم بقية هذه السلسلة بالبريد الإلكتروني (بالإنجليزية) بدءًا من هنا.', planBtn: 'ابدأ من هذا الدرس' },
 };
 // Book names in each language, from the Study Tools' language packs (study/i18n.js), for headings like "रोमियों 1".
 const TR_BOOKS = {};
 {
-  // The first book-name table whose Genesis is written in the language's own script.
-  const SCRIPT = { hi: '\\u0900-\\u097F' };
   const I = await readFile(join(ROOT, 'study', 'i18n.js'), 'utf8');
-  for (const code of TR_LANGS) {
-    const m = SCRIPT[code] && I.match(new RegExp('\\{\\s*"Gen":\\s*"[^"]*[' + SCRIPT[code] + '][^}]*\\}'));
-    if (m) TR_BOOKS[code] = JSON.parse(m[0]);
-  }
+  const i = I.indexOf('/*PACKS*/') + 9;
+  let d = 0, j = i;
+  for (; j < I.length; j++) { if (I[j] === '{') d++; else if (I[j] === '}' && --d === 0) break; }
+  const PK = JSON.parse(I.slice(i, j + 1));
+  for (const code of TR_LANGS) if (PK[code] && PK[code].books) TR_BOOKS[code] = PK[code].books;
+  const es = I.slice(I.indexOf('var BOOKS = {'), I.indexOf('var PACKS'));
+  const m = es.match(/es:\s*\{([\s\S]*?)\}/);
+  if (m) TR_BOOKS.es = Object.fromEntries([...m[1].matchAll(/"?([0-9A-Za-z]{3})"?:\s*"([^"]+)"/g)].map((x) => [x[1], x[2]]));
 }
 /** A translated outline's own title (its first bold line), e.g. "प्रिय रोमियों", or '' if none. */
 function trHeading(l, lang) {
   const h = l.tr && l.tr[lang];
   const m = h && h.match(/<strong>([^<]{2,120})<\/strong>/);
   const t = m ? m[1].trim() : '';
-  return t && t !== trPassage(lang, l.passage) ? t : '';
+  return t && t !== trMain(l, lang) ? t : '';
+}
+/** Main title of a translated lesson: the passage with translated book names, or, for a topical
+ *  lesson whose "passage" has no book name to translate, the outline's own translated title. */
+function trMain(l, lang) {
+  const p = trPassage(lang, l.passage);
+  if (p !== l.passage || /\d/.test(l.passage)) return p;
+  const h = l.tr && l.tr[lang];
+  const m = h && h.match(/<strong>([^<]{2,120})<\/strong>/);
+  return m ? m[1].trim() : p;
 }
 function trPassage(lang, passage) {
   const B = TR_BOOKS[lang];
@@ -348,7 +381,7 @@ function lessonRow(l, showSeries, lang = 'en') {
   return `<li><a class="lesson-row" href="${href}"${lang !== 'en' && href === l.url ? ' hreflang="en"' : ''}>` +
     `<span class="date">${esc(dateIn(lang, l.date, true))}</span>` +
     `<span class="title"${lang !== 'en' ? ' lang="en"' : ''}>${showSeries ? `<span class="series-name">${esc(l.series)}</span>` : ''}` +
-    (href !== l.url ? `<strong lang="${htmlLang(lang)}">${esc(trPassage(lang, l.passage))}</strong>${trHeading(l, lang) ? ` <span lang="${htmlLang(lang)}">— ${esc(trHeading(l, lang))}</span>` : ''}` :
+    (href !== l.url ? `<strong lang="${htmlLang(lang)}">${esc(trMain(l, lang))}</strong>${trHeading(l, lang) ? ` <span lang="${htmlLang(lang)}">— ${esc(trHeading(l, lang))}</span>` : ''}` :
       `<strong>${esc(l.passage)}</strong>${l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? ` <span>— ${esc(l.heading)}</span>` : ''}`) + '</span>' +
     '<span class="arrow" aria-hidden="true">→</span></a></li>';
 }
@@ -607,13 +640,13 @@ function trLessonPage(l, lang, prev, next) {
   const T = TR[lang], S = strings(lang), P = prefix(lang);
   const url = (x) => (x.tr && x.tr[lang] ? P + x.url : x.url);
   let pn = '';
-  if (prev) pn += `<a href="${url(prev)}"><small>${esc(T.prev)}</small>${esc(trPassage(lang, prev.passage))}</a>`;
-  if (next) pn += `<a href="${url(next)}"><small>${esc(T.next)}</small>${esc(trPassage(lang, next.passage))}</a>`;
+  if (prev) pn += `<a href="${url(prev)}"><small>${esc(T.prev)}</small>${esc(trMain(prev, lang))}</a>`;
+  if (next) pn += `<a href="${url(next)}"><small>${esc(T.next)}</small>${esc(trMain(next, lang))}</a>`;
   const ref = l.passage.split(/\s*[,&;]\s*/)[0];
-  const title = trPassage(lang, l.passage);
+  const title = trMain(l, lang);
   const body = `<div class="page-head"><div class="crumbs"><a href="${P}/lessons/">${esc(S.lessons)}</a> › <a href="${P}/series/${esc(l.seriesSlug)}/" lang="en">${esc(l.series)}</a></div>` +
     `<h1>${esc(title)}</h1><p><time datetime="${esc(l.date)}">${esc(dateIn(lang, l.date))}</time></p>` +
-    `<p class="muted small tr-note">${esc(T.note)} <a href="${l.url}" hreflang="en">${esc(T.english)} →</a></p></div>` +
+    `<p class="muted small tr-note">${esc(T.note)} <a href="${l.url}" hreflang="en">${esc(T.english)} ${lang === 'ar' ? '←' : '→'}</a></p></div>` +
     `<div class="reader">${l.tr[lang]}` +
     '<aside class="side">' +
     (pn ? `<div class="card pn"><h4>${esc(T.inSeries)}</h4>${pn}</div>` : '') +
@@ -621,7 +654,7 @@ function trLessonPage(l, lang, prev, next) {
     `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(ref)}&amp;comm=dick">${esc(T.study.replace('{ref}', trPassage(lang, ref)))}</a>` +
     `<a class="btn ghost block" href="${l.url}" hreflang="en">${esc(T.english)}</a>` +
     `<button class="btn ghost block js-only" type="button" data-print>${esc(T.print)}</button>` +
-    `<p class="muted small use-note">${T.bible}</p></div>` +
+    (T.bible ? `<p class="muted small use-note">${T.bible}</p>` : '') + '</div>' +
     `<div class="card"><h4>${esc(T.plan)}</h4><p style="margin:0 0 12px;font-size:14px" class="muted">${esc(T.planP)}</p>` +
     `<a class="btn block" href="${P}/subscribe/?start=${esc(l.id)}">${esc(T.planBtn)}</a></div>` +
     '</aside></div>';
@@ -636,7 +669,7 @@ function trSeriesPage(s, lang) {
     const tr = l.tr && l.tr[lang];
     return `<li><a class="lesson-row" href="${tr ? P + l.url : l.url}"${tr ? '' : ' hreflang="en"'}>` +
       `<span class="date">${esc(dateIn(lang, l.date, true))}</span>` +
-      `<span class="title"><strong>${esc(trPassage(lang, l.passage))}</strong>` +
+      `<span class="title"><strong>${esc(trMain(l, lang))}</strong>` +
       (tr ? (trHeading(l, lang) ? ` <span>— ${esc(trHeading(l, lang))}</span>` : '') :
         ` <span class="muted small">(${esc(T.enOnly)})</span>${l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? ` <span lang="en">— ${esc(l.heading)}</span>` : ''}`) + '</span>' +
       '<span class="arrow" aria-hidden="true">→</span></a></li>';
