@@ -562,10 +562,11 @@ function sermonsPage(lang = 'en') {
   const en = lang !== 'en' ? ' lang="en"' : '';
   const body = `<div class="page-head"><h1>${esc(S.sermonsTitle)}</h1><p class="lede">${esc(S.sermonsLede)}${S.sermonsEn ? ' ' + esc(S.sermonsEn) : ''}</p></div>` +
     '<div class="preacher-list">' + PREACHERS.map((x) =>
-      `<a class="card preacher" href="${x.href}"${lang !== 'en' ? ' hreflang="en"' : ''}>` +
-      `<span class="eyebrow">${esc(fmt(S.sermonsCount, num(x.count)))}</span>` +
-      `<h2${en}>${esc(x.name)} <span class="muted">${esc(x.years)}</span></h2>` +
-      `<p${en}>${x.blurb}</p><span class="go">${esc(S.sermonsGo)}</span></a>`).join('') + '</div>' +
+      `<div class="card preacher"><img class="preacher-img" src="/study/preachers/${x.id}-portrait.jpg" alt="" width="84" height="104" loading="lazy">` +
+      `<div class="preacher-main"><span class="eyebrow">${esc(fmt(S.sermonsCount, num(x.count)))}</span>` +
+      `<h2${en}><a href="${x.href}"${lang !== 'en' ? ' hreflang="en"' : ''}>${esc(x.name)}</a> <span class="muted">${esc(x.years)}</span></h2>` +
+      `<p${en}>${x.blurb}</p><p class="preacher-links"><a class="go" href="${x.href}"${lang !== 'en' ? ' hreflang="en"' : ''}>${esc(S.sermonsGo)}</a>` +
+      `<a class="bio" href="/study/preachers/${x.id}.html"${lang !== 'en' ? ' hreflang="en"' : ''}>${esc(S.aboutPreacher || 'About the preacher')}</a></p></div></div>`).join('') + '</div>' +
     `<section class="card prose sermons-study"><h2>${esc(S.sermonsPassH)}</h2>` +
     `<p>${esc(S.sermonsPassP).replace('{study}', `<a href="/study/">${esc(S.studyTools)} →</a>`)}</p></section>`;
   return layout({ path: P + '/sermons/', title: S.sermonsTitle, nav: 'sermons', body, lang, og: 'site', description: S.sermonsDesc });

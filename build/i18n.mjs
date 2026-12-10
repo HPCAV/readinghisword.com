@@ -20,6 +20,7 @@ export const locale = (code) => LOCALE[code] || code;
 
 const S = {
   en: {
+    aboutPreacher: "About the preacher",
     sermons: "Sermons",
     sermonsTitle: "Classic sermons",
     sermonsDesc: "Classic sermons by Spurgeon, Maclaren, Whitefield and Wesley, free to read and arranged by the Bible passage each one preaches on.",
@@ -111,6 +112,7 @@ const S = {
   },
 
   es: {
+    aboutPreacher: "Sobre el predicador",
     sermons: "Sermones",
     sermonsTitle: "Sermones clásicos",
     sermonsDesc: "Sermones clásicos de Spurgeon, Maclaren, Whitefield y Wesley, gratis y ordenados según el pasaje bíblico que predica cada uno.",
@@ -203,6 +205,7 @@ const S = {
   },
 
   fr: {
+    aboutPreacher: "À propos du prédicateur",
     sermons: "Sermons",
     sermonsTitle: "Sermons classiques",
     sermonsDesc: "Sermons classiques de Spurgeon, Maclaren, Whitefield et Wesley, gratuits et classés selon le passage biblique que chacun prêche.",
@@ -295,6 +298,7 @@ const S = {
   },
 
   de: {
+    aboutPreacher: "Über den Prediger",
     sermons: "Predigten",
     sermonsTitle: "Klassische Predigten",
     sermonsDesc: "Klassische Predigten von Spurgeon, Maclaren, Whitefield und Wesley, kostenlos und nach dem Bibeltext geordnet, über den jede gepredigt wurde.",
@@ -387,6 +391,7 @@ const S = {
   },
 
   zh: {
+    aboutPreacher: "关于这位讲道者",
     sermons: "讲道",
     sermonsTitle: "经典讲道",
     sermonsDesc: "司布真、麦拉伦、怀特菲尔德和卫斯理的经典讲道，免费阅读，按每篇所讲的经文排列。",
@@ -479,6 +484,7 @@ const S = {
   },
 
   pt: {
+    aboutPreacher: "Sobre o pregador",
     sermons: "Sermões",
     sermonsTitle: "Sermões clássicos",
     sermonsDesc: "Sermões clássicos de Spurgeon, Maclaren, Whitefield e Wesley, gratuitos e organizados pela passagem bíblica que cada um prega.",
@@ -571,6 +577,7 @@ const S = {
   },
 
   'pt-PT': {
+    aboutPreacher: "Sobre o pregador",
     vwH: "A Bíblia em muitas línguas",
     vwMore: "Outra língua",
     sermons: "Sermões",
@@ -663,6 +670,7 @@ const S = {
   },
 
   it: {
+    aboutPreacher: "Il predicatore",
     sermons: "Sermoni",
     sermonsTitle: "Sermoni classici",
     sermonsDesc: "Sermoni classici di Spurgeon, Maclaren, Whitefield e Wesley, gratuiti e ordinati secondo il passo biblico su cui ciascuno predica.",
@@ -755,6 +763,7 @@ const S = {
   },
 
   nl: {
+    aboutPreacher: "Over de prediker",
     sermons: "Preken",
     sermonsTitle: "Klassieke preken",
     sermonsDesc: "Klassieke preken van Spurgeon, Maclaren, Whitefield en Wesley, gratis en geordend naar het Bijbelgedeelte waarover elke preek gaat.",
@@ -847,6 +856,7 @@ const S = {
   },
 
   pl: {
+    aboutPreacher: "O kaznodziei",
     sermons: "Kazania",
     sermonsTitle: "Klasyczne kazania",
     sermonsDesc: "Klasyczne kazania Spurgeona, Maclarena, Whitefielda i Wesleya, bezpłatne i ułożone według fragmentu Biblii, o którym każde jest wygłoszone.",
@@ -939,6 +949,7 @@ const S = {
   },
 
   uk: {
+    aboutPreacher: "Про проповідника",
     sermons: "Проповіді",
     sermonsTitle: "Класичні проповіді",
     sermonsDesc: "Класичні проповіді Сперджена, Макларена, Вайтфілда та Веслі, безкоштовно й упорядковані за біблійним уривком, на який виголошено кожну.",
@@ -1031,6 +1042,7 @@ const S = {
   },
 
   vi: {
+    aboutPreacher: "Về nhà giảng đạo",
     sermons: "Bài giảng",
     sermonsTitle: "Bài giảng kinh điển",
     sermonsDesc: "Bài giảng kinh điển của Spurgeon, Maclaren, Whitefield và Wesley, đọc miễn phí và sắp xếp theo phân đoạn Kinh Thánh mà mỗi bài giảng giải.",
@@ -1123,6 +1135,7 @@ const S = {
   },
 
   sw: {
+    aboutPreacher: "Kuhusu mhubiri",
     sermons: "Mahubiri",
     sermonsTitle: "Mahubiri ya kale",
     sermonsDesc: "Mahubiri ya kale ya Spurgeon, Maclaren, Whitefield na Wesley, bure kusoma na yamepangwa kwa kifungu cha Biblia kinachohubiriwa.",
@@ -1215,6 +1228,7 @@ const S = {
   },
 
   ht: {
+    aboutPreacher: "Sou predikatè a",
     sermons: "Prèch",
     sermonsTitle: "Prèch klasik",
     sermonsDesc: "Prèch klasik Spurgeon, Maclaren, Whitefield ak Wesley, gratis pou li epi ranje dapre pasaj Bib la chak prèch preche sou li.",
@@ -1307,6 +1321,7 @@ const S = {
   },
 
   hi: {
+    aboutPreacher: "उपदेशक के बारे में",
     sermons: "उपदेश",
     sermonsTitle: "शास्त्रीय उपदेश",
     sermonsDesc: "स्पर्जन, मैक्लेरन, व्हाइटफ़ील्ड और वेस्ली के शास्त्रीय उपदेश, निःशुल्क, और हर उपदेश जिस बाइबल अंश पर है उसके अनुसार क्रमबद्ध।",
@@ -1399,6 +1414,7 @@ const S = {
   },
 
   ar: {
+    aboutPreacher: "عن الواعظ",
     sermons: "عظات",
     sermonsTitle: "عظات كلاسيكية",
     sermonsDesc: "عظات كلاسيكية لسبرجن وماكلارين ووايتفيلد وويسلي، مجانية ومرتبة بحسب المقطع الكتابي الذي تعظ عنه كل منها.",
