@@ -1525,6 +1525,9 @@
   /* Sermons on this chapter (Dick, Dec 5, 2026): data/sermons/<book-slug>.json, {"<ch>": [{id,title,ref,v1,v2,vol,no}]};
      each sermon is a static page sermons/<id>.html. Sermons on the chosen verse are listed first. */
   var sermonCache = {};
+  // Hindi translations of sermons (Dick, Dec 9, 2026): study/sermons/hi/, listed in data/sermons/hi.json
+  var hiSerm = {}, hiSermP = null;
+  function hiSermLoad() { if (!hiSermP) hiSermP = fetch("data/sermons/hi.json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (a) { (a || []).forEach(function (id) { hiSerm[id] = 1; }); }); return hiSermP; }
   function renderSermons() {
     var card = $("sermonCard"), body = $("serBody");
     if (!card || !body || !state.chapter) return;
@@ -1541,7 +1544,8 @@
         // Spurgeon sermons in our original-wording edition have no url; the rest still open at CCEL (x.url).
         var href = x.url || ("sermons/" + encodeURIComponent(x.id) + ".html");
         return '<li><a href="' + esc(href) + '"' + (x.url ? ' target="_blank" rel="noopener"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(x.ref || "") +
-          " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? "No. " : "") + esc(x.no) : "") + (x.url ? " · CCEL" : "") + "</small></li>";
+          " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? "No. " : "") + esc(x.no) : "") + (x.url ? " · CCEL" : "") +
+          (hiSerm[x.id] ? ' · <a href="sermons/hi/' + esc(x.id) + '.html" lang="hi">हिन्दी</a>' : "") + "</small></li>";
       };
       // Dick, Dec 9, 2026: a short list, so the commentary above stays beside the text; the rest open on request
       var all = on.concat(other).slice(0, 60), top = all.slice(0, 3), rest = all.slice(3);
@@ -1554,8 +1558,9 @@
     };
     body.dataset.pending = key;
     if (sermonCache[slug]) { show(sermonCache[slug][c]); return; }
-    fetch("data/sermons/" + slug + ".json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
-      .then(function (d) { sermonCache[slug] = d || {}; show(sermonCache[slug][c]); });
+    Promise.all([fetch("data/sermons/" + slug + ".json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+      hiSermLoad()])
+      .then(function (d) { sermonCache[slug] = d[0] || {}; show(sermonCache[slug][c]); });
   }
   function renderCommentary() {
     var body = $("commBody");
@@ -1876,7 +1881,7 @@
       box.className = "hw-box";
       box.innerHTML = "<h3>हिंदी शब्दकोश</h3>" + ids.slice(0, 6).map(function (id, i) {
         return '<details class="lex hw-art" data-hw="' + esc(id) + '"' + (i === 0 ? " open" : "") + "><summary>" + esc(ix.t[id] || id) + '</summary><div class="lex-body"></div></details>';
-      }).join("") + '<p class="lic">Bridge Connectivity Solutions, Door43 · CC BY-SA 4.0</p>';
+      }).join("") + '<p class="hw-gl"><a href="glossary/">मसीही शब्दावली (अंग्रेज़ी–हिन्दी) →</a></p><p class="lic">Bridge Connectivity Solutions, Door43 · CC BY-SA 4.0</p>';
       tp.insertBefore(box, tp.firstChild);
       var load = function (d) {
         var b = d.querySelector(".lex-body"); if (b.dataset.done) return; b.dataset.done = "1";
