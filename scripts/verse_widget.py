@@ -5,7 +5,7 @@ Public domain (CC0)."""
 import json, os, re, sys
 S = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/rhw/demo'
 REPO = os.path.join(os.path.dirname(__file__), '..')
-REFS = [('Jhn', 11, 35, 'john'), ('1Th', 5, 16, '1-thessalonians'), ('Gen', 1, 1, 'genesis'), ('1Jn', 4, 19, '1-john'), ('Jhn', 3, 16, 'john')]
+REFS = [('Jhn', 11, 35, 'john'), ('1Th', 5, 16, '1-thessalonians'), ('Gen', 1, 1, 'genesis'), ('1Jn', 4, 19, '1-john')]
 # one Bible per language: code, folder, label (CC BY-SA ones carry their licence)
 BIBLES = [('en', 'kjv', 'KJV'), ('es', 'rv1909', 'RVR 1909'), ('fr', 'lsg', 'Louis Segond 1910'), ('de', 'lut1912', 'Luther 1912'),
           ('zh', 'cuvs', '和合本'), ('pt', 'alm', 'Almeida 1911'), ('it', 'riv', 'Riveduta 1927'), ('nl', 'sv', 'Statenvertaling'),
@@ -23,7 +23,7 @@ for code, d, label in BIBLES:
         t = re.sub(r'^(\w)(\w+)', lambda m: m.group(1) + m.group(2).lower() if m.group(0).isupper() and len(m.group(0)) > 1 else m.group(0), t)   # RV 1909's "EN el principio"
         t = re.sub(r'[;:,·，；：]$', '', t)                                 # a verse that runs on into the next
         if code == 'uk': t = re.sub(r'(?<![A-Za-z])I(?![A-Za-z])', 'І', t)   # the file has a Latin I for the Cyrillic І
-        if len(t) <= 140: out.append({'l': code, 'b': label, 'r': [b, c, v], 't': t})
+        out.append({'l': code, 'b': label, 'r': [b, c, v], 't': t})
 def orig(slug, c, v, ed=None):
     ch = json.load(open(f'{S}/data/{slug}/{c}.json', encoding='utf-8'))
     w = [x for x in ch['verses'] if x['v'] == v][0]['words']
