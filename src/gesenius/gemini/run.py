@@ -23,7 +23,7 @@ BOXQ = ('Three images follow, labelled {a}, {b}, {c}: parts of one column of a s
         'For EACH image separately, find every Hebrew word on it (Hebrew script with its vowel points; words joined by maqqef ־ count as one item; '
         'not Arabic, Syriac or Greek). Return one JSON object {{"{a}": [...], "{b}": [...], "{c}": [...]}}; each list is in reading order '
         '(top line first; within a line, in the order the words occur when the line is read as English, left to right). '
-        'Each item: {"t": the Hebrew word as printed, "box_2d": [ymin, xmin, ymax, xmax]} with coordinates normalized to 0-1000 '
+        'Each item: {{"t": the Hebrew word as printed, "box_2d": [ymin, xmin, ymax, xmax]}} with coordinates normalized to 0-1000 '
         'relative to THAT image. Include every Hebrew word, even inside English sentences.')
 
 class Quota(Exception): pass
