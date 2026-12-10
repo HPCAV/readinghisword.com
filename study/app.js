@@ -489,6 +489,26 @@
       return t.innerHTML;
     } catch (e) { return html; }
   }
+  /* Dick, Dec 9, 2026: the same linked references, with the verses in a pop-up, in the commentaries, starting with
+     Matthew Henry (his abbreviations, "Sa1 3:4", are in refpop.js). */
+  var COMM_LINK = { henry: 1 };
+  var commScan = null;
+  function linkComm(html, cid) {
+    if (!COMM_LINK[cid] || !window.RHWPop || !meta) return html;
+    if (!commScan) {
+      commScan = window.RHWPop.scanner({ names: window.RHWPop.commNames(), lang: "en" });
+    }
+    try {
+      var t = document.createElement("template"); t.innerHTML = html;
+      window.RHWPop.linkify(t.content, commScan, function (h) {
+        var a = document.createElement("a"), g = window.RHWPop.parse(h.r), b = g && bookById(g.id);
+        a.className = "ref xref"; a.setAttribute("data-r", h.r);
+        if (b) a.href = "#/" + b.slug + "/" + g.c1 + "/" + (g.v1 || 1);
+        return a;
+      });
+      return t.innerHTML;
+    } catch (e) { return html; }
+  }
   function popBible() {   // English: the reader's first free Bible (KJV, BSB…); other languages: the language's own, else KJV
     var own = I18N.defaultTr ? I18N.defaultTr() : [], ids = I18N.lang && I18N.lang !== "en" ? own.concat(trList()) : trList().concat(own);
     for (var i = 0; i < ids.length; i++) if (plainDir(ids[i])) return { dir: plainDir(ids[i]), label: ids[i] };
@@ -1579,7 +1599,7 @@
     var label = esc(c.intro ? T("introTo", curName() + " " + state.c) : T("onX", curName() + " " + c.range.replace("-", "–")));
     if (!c.covers) label += " · " + esc(T("nearestComm"));
     body.innerHTML = '<p class="comm-top"><a href="' + hashFor(state.c, 0, "", "", "chapter") + '">' + esc(T("commOnAll", info ? info.name : cid, curName() + " " + state.c)) + "</a></p>" +   /* [MODES] */
-      '<p class="comm-ref">' + label + "</p>" + clean(c.html) +
+      '<p class="comm-ref">' + label + "</p>" + linkComm(clean(c.html), cid) +
       (info && info.license ? '<p class="lic">' + esc(info.name) + " · " + esc(info.license) + "</p>" : "");
   }
   /* [MODES] chapter mode: the commentator's whole chapter in verse order, introduction first.
@@ -1617,7 +1637,7 @@
         esc(T("commOn", info ? info.name : cid, routeLabel())) + ' · <a href="' + hashFor(rc1, 0, "", "", "chapter") + '">' + esc(T("wholeChapter")) + "</a>") +
         ' <span class="c-jump-wrap" hidden>· <button type="button" class="linkish" id="commJump"></button></span></p>' +
         (items.length ? items.map(function (x) {
-          return '<div class="c-item" data-s="' + x.s + '" data-e="' + x.e + '"><p class="comm-ref">' + esc(x.label) + "</p>" + clean(x.html) + "</div>";
+          return '<div class="c-item" data-s="' + x.s + '" data-e="' + x.e + '"><p class="comm-ref">' + esc(x.label) + "</p>" + linkComm(clean(x.html), cid) + "</div>";
         }).join("") : '<p class="note">' + esc(T("noNotesHere")) + "</p>") +
         (info && info.license ? '<p class="lic">' + esc(info.name) + " · " + esc(info.license) + "</p>" : "");
       body.dataset.key = key; commChapterObj = state.chapter;

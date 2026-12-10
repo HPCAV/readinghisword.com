@@ -69,6 +69,14 @@
     });
     ALSO.pl += " " + out.join(" ");
   })();
+  /* The commentaries from e-Sword/SWORD (Matthew Henry first) abbreviate book names: "Rom 8:1", "Sa1 3:4", "Joh 3:16".
+     Those short forms count only with a verse ("Mar 3" stays plain). Dick, Dec 9, 2026. */
+  var SWORD_ABBR = "Gen Exo Lev Num Deu Jos Jdg Rut Sa1:1Sa Sa2:2Sa Kg1:1Ki Kg2:2Ki Ch1:1Ch Ch2:2Ch Ezr Neh Est Job Psa Pro Ecc Sol:Sng " +
+    "Isa Jer Lam Eze:Ezk Dan Hos Joe:Jol Amo Oba Jon Mic Nah:Nam Hab Zep Hag Zac:Zec Mal Mat Mar:Mrk Luk Joh:Jhn Act Rom Co1:1Co Co2:2Co " +
+    "Gal Eph Phi:Php Col Th1:1Th Th2:2Th Ti1:1Ti Ti2:2Ti Tit Plm:Phm Heb Jam:Jas Pe1:1Pe Pe2:2Pe Jo1:1Jn Jo2:2Jn Jo3:3Jn Jde:Jud Rev";
+  function commNames() {
+    return EN_NAMES.concat(SWORD_ABBR.split(" ").map(function (x) { var p = x.split(":"); return [p[0], p[1] || p[0], true]; }));
+  }
   // the names to look for in an outline in this language: the Study Tools' book names, then the forms above
   function namesFor(lang, books, psalm) {
     var out = [];
@@ -309,6 +317,6 @@
     window.addEventListener("resize", function () { if (!pop.hidden) hide(); });
   }
 
-  var api = { scanner: scanner, names: namesFor, linkify: linkify, init: init, parse: parseR, books: BOOKS, en: EN };
+  var api = { scanner: scanner, names: namesFor, commNames: commNames, linkify: linkify, init: init, parse: parseR, books: BOOKS, en: EN };
   if (typeof module === "object" && module.exports) module.exports = api; else root.RHWPop = api;
 })(typeof self !== "undefined" ? self : this);
