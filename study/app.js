@@ -501,7 +501,7 @@
     return n + " " + a + "–" + (g.c2 !== g.c1 ? g.c2 + (g.v2 ? sep + g.v2 : "") : g.v2);
   }
   if (window.RHWPop) window.RHWPop.init({
-    sel: "a.ref[data-r]", base: "", bible: popBible, label: popLabel,
+    sel: "a.ref[data-r], a.xref[data-r]", base: "", bible: popBible, label: popLabel,
     href: function (g) { var b = bookById(g.id); return b ? "#/" + b.slug + "/" + g.c1 + "/" + (g.v1 || 1) : null; },
     text: { open: T("openInStudy"), more: "…", err: T("dataErr") }
   });
