@@ -588,3 +588,15 @@ a.dict:hover, a.dict:focus { color: #1f3a5f; text-decoration-style: solid; }
 .comm-names { font-size: .9rem; line-height: 1.6; }
 /* Five-item menu on narrow phones (Dec 6) */
 @media (max-width: 430px) { .masthead .sitenav { gap: 2px 12px; } .masthead .sitenav a { font-size: .8rem; } }
+
+/* Hindi notes, study questions and dictionary (Dec 9, 2026) */
+.comm-body .hin-q { margin: .6em 0 .2em; font: 600 .95rem/1.4 var(--serif, Georgia), serif; color: var(--navy, #1f3a5f); }
+.comm-body .hin-q [lang="he"] { font-family: var(--hebrew, serif); font-size: 1.1rem; }
+.comm-body h4, .comm-body h5, .comm-body h6 { font-family: var(--ui, Inter, sans-serif); color: var(--navy, #1f3a5f); margin: .9em 0 .35em; }
+.comm-body h4 { font-size: 1rem; } .comm-body h5 { font-size: .92rem; } .comm-body h6 { font-size: .85rem; }
+.hin-tq { margin: .7em 0 .2em; padding: 8px 10px; background: #fbf6ea; border: 1px solid #eadfc4; border-radius: 8px; }
+.hin-tq-h { margin: 0 0 4px; font: 600 .72rem/1.3 var(--ui, Inter, sans-serif); letter-spacing: .06em; text-transform: uppercase; color: #8a6d2c; }
+.hin-tq details { margin: 2px 0; } .hin-tq summary { cursor: pointer; } .hin-tq details p { margin: .2em 0 .4em 1.1em; color: #4a4a4a; }
+.hw-box { margin: 0 0 14px; } .hw-box h3 { font-size: 1.05em; margin: 0 0 .4em; } .hw-box .lic { font-size: .75rem; color: #777; }
+@media print { .hin-tq details { display: block; } .hin-tq details > p { display: block; } }
+.comm-bio-line [hidden] { display: none !important; }
