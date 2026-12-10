@@ -113,6 +113,30 @@ async function loadOutlines(API, lessons) {
   console.log(`Outlines: ${fetched} fetched, ${reused} from cache`);
 }
 
+/** The translated outlines (TR_LANGS) from the Study Tools server: l.tr[lang] = the outline's HTML.
+    A missing translation just means no translated page for that lesson. If the index can't be read at all,
+    the build stops rather than deploy a site that has lost its translated pages. */
+async function loadTranslations(lessons) {
+  for (const lang of TR_LANGS) {
+    const base = `${SITE}/study/data/outlines/${lang}/`;
+    const have = new Set(await getJson(base + 'index.json'));
+    let n = 0;
+    await mapLimit(lessons.filter((l) => have.has(l.url)), 8, async (l) => {
+      const key = l.url.replace(/^\/|\/$/g, '').replace(/\//g, '~');
+      for (let t = 0; t < 4; t++) {
+        try {
+          const r = await fetch(base + key + '.html');
+          if (r.ok) { const h = await r.text(); if (h.includes('outline')) { (l.tr = l.tr || {})[lang] = h; n++; } return; }
+          if (r.status === 404) return;
+        } catch { /* retry */ }
+        await new Promise((res) => setTimeout(res, 1500 * (t + 1)));
+      }
+      throw new Error(`Could not fetch the ${lang} outline for ${l.url}`);
+    });
+    console.log(`Translated outlines (${lang}): ${n} of ${lessons.length}`);
+  }
+}
+
 /* ------------------------------------------------------------------ */
 /* Figures: maps, charts, pictures and lexicon notes made for the      */
 /* outlines (study/data/dick-figures.json, built with the Study Tools). */
@@ -164,7 +188,51 @@ const CC0_FULL = '<a href="https://creativecommons.org/publicdomain/zero/1.0/" t
 /** The pages that exist in every interface language (English path → localized path). */
 const LOCALIZED = ['/', '/lessons/', '/sermons/', '/subscribe/', '/about/', '/good-news/'];
 const altsFor = (path) => (LOCALIZED.includes(path)
-  ? Object.fromEntries(LANGS.map((l) => [l.code, prefix(l.code) + path])) : null);
+  ? Object.fromEntries(LANGS.map((l) => [l.code, prefix(l.code) + path]))
+  : TR_PAGES.has(path) ? { en: path, ...TR_PAGES.get(path) } : null);
+
+/* Translated outlines on the lesson pages (Dick, Dec 9, 2026: "put my Hindi outlines on the Hindi lesson pages").
+   The AI translations made for the Study Tools' commentary panel (/study/data/outlines/<lang>/, see
+   claude/readinghisword-setup.md) also become /<lang>/lessons/<slug>/ and /<lang>/series/<slug>/ pages.
+   TR_LANGS lists the languages that get them; TR_PAGES maps an English path to its translated copies. */
+const TR_LANGS = ['hi'];
+const TR_PAGES = new Map();
+const TR = {
+  hi: {
+    note: 'यह रूपरेखा अंग्रेज़ी से AI द्वारा अनूदित है; अंग्रेज़ी रूपरेखा मूल है।',
+    bible: 'बाइबल के उद्धरण: <cite>पवित्र बाइबल, इंडियन रिवाइज्ड वर्ज़न (IRV) हिन्दी</cite>, 2019, Bridge Connectivity Solutions, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>।',
+    english: 'अंग्रेज़ी में पढ़ें', inSeries: 'इस शृंखला में', prev: '← पिछला', next: 'अगला →', use: 'इस पाठ का उपयोग करें',
+    study: '{ref} का अध्ययन करें', print: 'रूपरेखा छापें', series: 'शृंखला {n}', enOnly: 'केवल अंग्रेज़ी में',
+    seriesNote: 'जिन पाठों का हिन्दी अनुवाद है वे हिन्दी में खुलते हैं; बाकी अंग्रेज़ी में।',
+    plan: 'पठन योजना', planP: 'इस शृंखला के बाकी पाठ ईमेल से (अंग्रेज़ी में), यहाँ से आरम्भ करके।', planBtn: 'इस पाठ से आरम्भ करें',
+  },
+};
+// Book names in each language, from the Study Tools' language packs (study/i18n.js), for headings like "रोमियों 1".
+const TR_BOOKS = {};
+{
+  // The first book-name table whose Genesis is written in the language's own script.
+  const SCRIPT = { hi: '\\u0900-\\u097F' };
+  const I = await readFile(join(ROOT, 'study', 'i18n.js'), 'utf8');
+  for (const code of TR_LANGS) {
+    const m = SCRIPT[code] && I.match(new RegExp('\\{\\s*"Gen":\\s*"[^"]*[' + SCRIPT[code] + '][^}]*\\}'));
+    if (m) TR_BOOKS[code] = JSON.parse(m[0]);
+  }
+}
+/** A translated outline's own title (its first bold line), e.g. "प्रिय रोमियों", or '' if none. */
+function trHeading(l, lang) {
+  const h = l.tr && l.tr[lang];
+  const m = h && h.match(/<strong>([^<]{2,120})<\/strong>/);
+  const t = m ? m[1].trim() : '';
+  return t && t !== trPassage(lang, l.passage) ? t : '';
+}
+function trPassage(lang, passage) {
+  const B = TR_BOOKS[lang];
+  if (!B) return passage;
+  const names = Object.entries(RHWPop.en).concat([['Psa', 'Psalm'], ['Sng', 'Song of Solomon']]).sort((a, b) => b[1].length - a[1].length);
+  let out = passage;
+  for (const [id, name] of names) if (B[id]) out = out.replace(new RegExp('\\b' + name.replace(/ /g, '\\s+') + '\\b', 'g'), B[id]);
+  return out;
+}
 
 /** First visit: follow the reader's saved language (shared with the Study Tools as rhw.lang), or on an
     English page the browser's language, and go to that language's copy of this page. Same rules as
@@ -198,7 +266,7 @@ function layout({ path, title, description, nav = '', body, type = 'website', no
   const ogImg = OG.has(og) ? `${SITE}/og/${og}.png` : `${SITE}/icon-512.png`;
   const big = OG.has(og);
   const navLink = (href, label, key) => `<a href="${href}"${nav === key ? ' class="active" aria-current="page"' : ''}>${esc(label)}</a>`;
-  const hreflang = alts ? LANGS.map((l) => `<link rel="alternate" hreflang="${htmlLang(l.code)}" href="${SITE}${alts[l.code]}">`).join('\n  ') +
+  const hreflang = alts ? LANGS.filter((l) => alts[l.code]).map((l) => `<link rel="alternate" hreflang="${htmlLang(l.code)}" href="${SITE}${alts[l.code]}">`).join('\n  ') +
     `\n  <link rel="alternate" hreflang="x-default" href="${SITE}${alts.en}">` : '';
   const tr = lang === 'en' ? '' : `<script>window.RHW_T=${JSON.stringify({
     invalid: S.msgInvalid, sending: S.msgSending, net: S.msgNet, btn: S.subBtn, from: S.fromLesson, noMatch: S.noMatch, searchDown: S.searchDown,
@@ -272,11 +340,16 @@ ${body}
 /* Components                                                          */
 /* ------------------------------------------------------------------ */
 
+/** Where a lesson or series link goes for a reader of `lang`: its translated page if there is one. */
+const trHref = (path, lang) => (lang !== 'en' && TR_PAGES.get(path) && TR_PAGES.get(path)[lang]) || path;
+
 function lessonRow(l, showSeries, lang = 'en') {
-  return `<li><a class="lesson-row" href="${l.url}"${lang !== 'en' ? ' hreflang="en"' : ''}>` +
+  const href = trHref(l.url, lang);
+  return `<li><a class="lesson-row" href="${href}"${lang !== 'en' && href === l.url ? ' hreflang="en"' : ''}>` +
     `<span class="date">${esc(dateIn(lang, l.date, true))}</span>` +
     `<span class="title"${lang !== 'en' ? ' lang="en"' : ''}>${showSeries ? `<span class="series-name">${esc(l.series)}</span>` : ''}` +
-    `<strong>${esc(l.passage)}</strong>${l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? ` <span>— ${esc(l.heading)}</span>` : ''}</span>` +
+    (href !== l.url ? `<strong lang="${htmlLang(lang)}">${esc(trPassage(lang, l.passage))}</strong>${trHeading(l, lang) ? ` <span lang="${htmlLang(lang)}">— ${esc(trHeading(l, lang))}</span>` : ''}` :
+      `<strong>${esc(l.passage)}</strong>${l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? ` <span>— ${esc(l.heading)}</span>` : ''}`) + '</span>' +
     '<span class="arrow" aria-hidden="true">→</span></a></li>';
 }
 
@@ -343,7 +416,7 @@ function lessonsPage(lib, all, lang = 'en') {
     (S.enNote ? `<p class="muted small">${esc(S.enNote)}</p>` : '') +
     `<a class="btn" href="${P}/subscribe/">${esc(S.emailCta)}</a></div>`;
   if (latest) {
-    body += `<a class="card feature" href="${latest.url}">` +
+    body += `<a class="card feature" href="${trHref(latest.url, lang)}">` +
       `<div><span class="badge">${esc(S.latest)}</span><h2${en}>${esc(latest.heading || latest.passage)}</h2>` +
       `<div class="passage"${en}>${esc(latest.passage)}</div>` +
       `<div class="muted" style="margin-top:6px;font-size:14px"><span${en}>${esc(latest.series)}</span> · ${esc(dateIn(lang, latest.date))}</div></div>` +
@@ -358,14 +431,14 @@ function lessonsPage(lib, all, lang = 'en') {
   const extras = lib.series.filter((s) => s.order >= 900);
   body += '<div id="series-grid"><div class="grid">' + numbered.map((s) => {
     const range = yearRange(s);
-    return `<a class="card series-card" href="/series/${esc(s.slug)}/">` +
+    return `<a class="card series-card" href="${trHref(`/series/${esc(s.slug)}/`, lang)}">` +
       (s === current ? `<span class="badge">${esc(S.current)}</span>` : '') +
       `<div class="num">${esc(s.order)}</div>` +
       `<h3${en}>${esc(s.title)}</h3>` +
       `<div class="meta">${esc(countLessons(lang, s.lessons.length))}${range ? ' · ' + range : ''}</div></a>`;
   }).join('') + '</div>' +
     // Unnumbered groups (e.g. "Other Lessons") sit below the series as a slim strip.
-    extras.map((s) => `<a class="card series-strip" href="/series/${esc(s.slug)}/">` +
+    extras.map((s) => `<a class="card series-strip" href="${trHref(`/series/${esc(s.slug)}/`, lang)}">` +
       `<span><strong${en}>${esc(s.title)}</strong><span class="meta">${esc(S.standalone)}</span></span>` +
       `<span class="meta">${esc(countLessons(lang, s.lessons.length))}${yearRange(s) ? ' · ' + yearRange(s) : ''} <span aria-hidden="true">→</span></span></a>`).join('') +
     '</div>';
@@ -528,6 +601,52 @@ function lessonPage(l, prev, next, chapters = []) {
     og: 'lesson-' + l.slug, ogAlt: `${l.passage}${l.heading && l.heading !== l.passageRaw ? ': ' + l.heading : ''}, a Sunday School lesson from Reading His Word` });
 }
 
+/** A translated lesson page (/hi/lessons/<slug>/): the outline in the reader's language, with a note that the
+    English is the original, the Bible credit, and links to the English page and the Study Tools. */
+function trLessonPage(l, lang, prev, next) {
+  const T = TR[lang], S = strings(lang), P = prefix(lang);
+  const url = (x) => (x.tr && x.tr[lang] ? P + x.url : x.url);
+  let pn = '';
+  if (prev) pn += `<a href="${url(prev)}"><small>${esc(T.prev)}</small>${esc(trPassage(lang, prev.passage))}</a>`;
+  if (next) pn += `<a href="${url(next)}"><small>${esc(T.next)}</small>${esc(trPassage(lang, next.passage))}</a>`;
+  const ref = l.passage.split(/\s*[,&;]\s*/)[0];
+  const title = trPassage(lang, l.passage);
+  const body = `<div class="page-head"><div class="crumbs"><a href="${P}/lessons/">${esc(S.lessons)}</a> › <a href="${P}/series/${esc(l.seriesSlug)}/" lang="en">${esc(l.series)}</a></div>` +
+    `<h1>${esc(title)}</h1><p><time datetime="${esc(l.date)}">${esc(dateIn(lang, l.date))}</time></p>` +
+    `<p class="muted small tr-note">${esc(T.note)} <a href="${l.url}" hreflang="en">${esc(T.english)} →</a></p></div>` +
+    `<div class="reader">${l.tr[lang]}` +
+    '<aside class="side">' +
+    (pn ? `<div class="card pn"><h4>${esc(T.inSeries)}</h4>${pn}</div>` : '') +
+    `<div class="card use"><h4>${esc(T.use)}</h4>` +
+    `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(ref)}&amp;comm=dick">${esc(T.study.replace('{ref}', trPassage(lang, ref)))}</a>` +
+    `<a class="btn ghost block" href="${l.url}" hreflang="en">${esc(T.english)}</a>` +
+    `<button class="btn ghost block js-only" type="button" data-print>${esc(T.print)}</button>` +
+    `<p class="muted small use-note">${T.bible}</p></div>` +
+    `<div class="card"><h4>${esc(T.plan)}</h4><p style="margin:0 0 12px;font-size:14px" class="muted">${esc(T.planP)}</p>` +
+    `<a class="btn block" href="${P}/subscribe/?start=${esc(l.id)}">${esc(T.planBtn)}</a></div>` +
+    '</aside></div>';
+  return layout({ path: P + l.url, title, type: 'article', body, nav: 'lessons', lang,
+    description: `${title}: ${T.note}`, og: 'lesson-' + l.slug, ogAlt: title });
+}
+
+/** A translated series page: the series' lessons, opening in the reader's language where translated. */
+function trSeriesPage(s, lang) {
+  const T = TR[lang], S = strings(lang), P = prefix(lang);
+  const row = (l) => {
+    const tr = l.tr && l.tr[lang];
+    return `<li><a class="lesson-row" href="${tr ? P + l.url : l.url}"${tr ? '' : ' hreflang="en"'}>` +
+      `<span class="date">${esc(dateIn(lang, l.date, true))}</span>` +
+      `<span class="title"><strong>${esc(trPassage(lang, l.passage))}</strong>` +
+      (tr ? (trHeading(l, lang) ? ` <span>— ${esc(trHeading(l, lang))}</span>` : '') :
+        ` <span class="muted small">(${esc(T.enOnly)})</span>${l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? ` <span lang="en">— ${esc(l.heading)}</span>` : ''}`) + '</span>' +
+      '<span class="arrow" aria-hidden="true">→</span></a></li>';
+  };
+  const body = `<div class="page-head"><div class="crumbs"><a href="${P}/lessons/">${esc(S.lessons)}</a>${s.order < 900 ? ' › ' + esc(T.series.replace('{n}', s.order)) : ''}</div>` +
+    `<h1 lang="en">${esc(s.title)}</h1><p>${esc(countLessons(lang, s.lessons.length))}</p><p class="muted small">${esc(T.seriesNote)}</p></div>` +
+    '<ul class="card lesson-list">' + s.lessons.map(row).join('') + '</ul>';
+  return layout({ path: `${P}/series/${s.slug}/`, title: s.title, body, nav: 'lessons', lang, og: 'series-' + s.slug, description: `${s.title}: ${countLessons(lang, s.lessons.length)}` });
+}
+
 /** The outline as plain text, with a short header and footer. */
 function lessonTextFile(l) {
   const head = [l.passage + (l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? ' — ' + l.heading : ''),
@@ -629,6 +748,13 @@ async function main() {
   const lib = await loadLibrary(API);
   const all = lib.series.flatMap((s) => s.lessons);
   await loadOutlines(API, all);
+  await loadTranslations(all);
+  for (const l of all) for (const lang of Object.keys(l.tr || {})) {
+    const P = prefix(lang);
+    TR_PAGES.set(l.url, { ...(TR_PAGES.get(l.url) || {}), [lang]: P + l.url });
+    const sp = `/series/${l.seriesSlug}/`;
+    TR_PAGES.set(sp, { ...(TR_PAGES.get(sp) || {}), [lang]: P + sp });
+  }
   await loadFigures();
 
   const missing = all.filter((l) => !l.html);
@@ -692,6 +818,14 @@ async function main() {
       await write(`/l/${l.id}/`, redirectPage(l.url));
     }
   }
+  for (const lang of TR_LANGS) for (const s of lib.series) {
+    if (!s.lessons.some((l) => l.tr && l.tr[lang])) continue;
+    await write(`${prefix(lang)}/series/${s.slug}/`, trSeriesPage(s, lang));
+    for (let i = 0; i < s.lessons.length; i++) {
+      const l = s.lessons[i];
+      if (l.tr && l.tr[lang]) await write(prefix(lang) + l.url, trLessonPage(l, lang, s.lessons[i - 1], s.lessons[i + 1]));
+    }
+  }
   for (const [id, r] of Object.entries(RESOURCES)) await write(`/resources/${id}/`, resourcePage(id, r, lib));
 
   // Bible chapter pages (/bible/…), plain HTML for readers without JavaScript and for search engines.
@@ -730,6 +864,7 @@ async function main() {
     .concat([['/study/']])
     .concat(lib.series.map((s) => [`/series/${s.slug}/`, s.lessons.map(lastmod).filter(Boolean).sort().pop()]))
     .concat(all.map((l) => [l.url, lastmod(l)]))
+    .concat([...TR_PAGES.values()].flatMap((m) => Object.values(m)).map((u) => [u]))
     .concat(Object.keys(RESOURCES).map((id) => [`/resources/${id}/`]))
     .concat(bibleUrls.map((u) => [u]));
   await write('/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
