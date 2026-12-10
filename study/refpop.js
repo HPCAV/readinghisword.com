@@ -94,6 +94,26 @@
   function commNames() {
     return EN_NAMES.concat(COMM_ABBR.map(function (x) { var p = x.split(":"); return [p[0], p[1] || p[0], true]; }));
   }
+  /* "Jud" (Dick, Dec 10, 2026). Every English commentator who writes "Jud" means Judges by it and writes Jude out in full
+     (Barnes, Geneva, Spurgeon's Treasury of David, People's NT, Family Bible Notes), with one exception: in Barnes's notes
+     on Jude itself, "Jud 1:9" is Jude. So "Jud" is Judges, except in a commentary on Jude. Clarke never uses it for
+     either book (he writes Jdg and Jde); his one "Jud." is Josephus. "Bell. Jud." and "Antiq. Jud." (Josephus's Jewish
+     War and Antiquities) are never Scripture. */
+  var JOSEPHUS = /(?:Bell|Antiq?|Ant)\.?[\s\u00a0]*$/;
+  function commScanner(cid, book) {
+    var names = commNames();
+    if (cid !== "clarke") names = names.concat([["Jud", book === "Jud" ? "Jud" : "Jdg", true]]);
+    var scan = scanner({ names: names, lang: "en" });
+    return function (text) {
+      var out = [], drop = false;
+      scan(text).forEach(function (h) {
+        if (/^\d/.test(h.text)) { if (!drop) out.push(h); return; }      // a list item goes with the reference before it
+        drop = /^Jud\b/.test(h.text) && JOSEPHUS.test(text.slice(Math.max(0, h.start - 12), h.start));
+        if (!drop) out.push(h);
+      });
+      return out;
+    };
+  }
   // the names to look for in an outline in this language: the Study Tools' book names, then the forms above
   function namesFor(lang, books, psalm) {
     var out = [];
@@ -216,6 +236,18 @@
     });
   }
 
+  /* Links that came with a commentary's own text (Spurgeon's Treasury of David has them) get the same Josephus check:
+     "Bell. Jud 6:5, 1" is unlinked, together with its list item. */
+  function commFix(el) {
+    var drop = false;
+    Array.prototype.forEach.call(el.querySelectorAll("a[data-r]"), function (a) {
+      var prev = a.previousSibling, before = prev && prev.nodeType === 3 ? prev.nodeValue : "";
+      if (/^Jud\b/.test(a.textContent)) drop = JOSEPHUS.test(before.slice(-12));
+      else if (!(/^\d/.test(a.textContent) && /^[\s,;\u00a0]*$/.test(before))) drop = false;
+      if (drop) a.parentNode.replaceChild(el.ownerDocument.createTextNode(a.textContent), a);
+    });
+  }
+
   function parseR(r) {
     var p = String(r || "").split("-"), a = p[0].split("."), b = (p[1] || p[0]).split(".");
     var g = { id: a[0], c1: +a[1] || 0, v1: +a[2] || 0, c2: +b[1] || +a[1] || 0, v2: +b[2] || 0 };
@@ -334,6 +366,6 @@
     window.addEventListener("resize", function () { if (!pop.hidden) hide(); });
   }
 
-  var api = { scanner: scanner, names: namesFor, commNames: commNames, linkify: linkify, init: init, parse: parseR, books: BOOKS, en: EN };
+  var api = { scanner: scanner, names: namesFor, commNames: commNames, commScanner: commScanner, commFix: commFix, linkify: linkify, init: init, parse: parseR, books: BOOKS, en: EN };
   if (typeof module === "object" && module.exports) module.exports = api; else root.RHWPop = api;
 })(typeof self !== "undefined" ? self : this);
