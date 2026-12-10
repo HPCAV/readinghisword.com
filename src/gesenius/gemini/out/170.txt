@@ -1,0 +1,32 @@
+=== LEAF 170 ===
+@@ cont | ? | ? | גָּאוֹן
+<p>(2) <i>ornament, glory, splendour</i>, Isa. 4:2; 60:15, “I will make thee גְּאוֹן עוֹלָם a perpetual glory.” Isa. 13:19, תִּפְאֶרֶת גְּאוֹן כַּשְׂדִּים “the splendid glory of the Chaldeans,” said of the city of Babylon. Isa. 14:11. Ps. 47:5, גְּאוֹן יַעֲקֹב “the glory of Jacob,” i. e. the Holy Land; also, God himself, Amos 8:7. גְּאוֹן הַיַּרְדֵּן “the glory of Jordan,” poet. used of its green and shady banks, beautifully clothed with willows, tamarisks, and cane, where lions used to lie hid amongst the reeds, Jer. 12:5; 49:19; 50:44; Zec. 11:3; comp. Jerome on Zec. loc. cit.; Relandi Palæstina, page 274.</p>
+<p>(3) i. q. גַּאֲוָה No. 3, <i>pride, arrogance</i>. Pro. 16:18, “pride goeth before a fall.” גְּאוֹן יַעֲקֹב “the pride of Jacob,” Am. 6:8; Nah. 2:3; Job 35:12; Isa. 13:11; 16:6. It is also ascribed to the waves, Job 38:11. Compare גֵּאוּת No. 4.</p>
+@@ new | ? | ? | גֵּאוּת
+<p><b>גֵּאוּת</b> (with Tzere impure), from the root גָּאָה—</p>
+<p>(1) <i>a lifting up, something lifted up</i>. Isa. 9:17, גֵּאוּת עָשָׁן “a column of smoke.”</p>
+<p>(2) <i>majesty</i>, of God, Ps. 93:1.</p>
+<p>(3) <i>glory, splendour</i>, Isa. 28:1, 3. Concr. Isa. 12:5.</p>
+<p>(4) <i>pride, arrogance</i>, Ps. 17:10; 89:10.</p>
+@@ new | ? | ? | גַּאֲיוֹן
+<p><b>גַּאֲיוֹן</b> adj. <i>proud, arrogant</i>, Ps. 123:4, כתיב. קרי, גֵּאֵי יוֹנִים <i>the proud ones of the oppressors</i>. [Root גָּאָה.]</p>
+@@ new | ? | ? | גֵּאָיוֹת
+<p><b>גֵּאָיוֹת</b> <i>vallies</i>; see the root גַּיְא.</p>
+@@ new | ? | ? | I. גָּאַל
+<p>I. <b>גָּאַל</b> fut. יִגְאַל.—(1) <span class="sc">to redeem, buy back</span>, as a field or farm sold, Lev. 25:25; Ruth 4:4, 6; a thing consecrated to God, Lev. 27:13, 15, 19, 20, 31; a slave, Lev. 25:48, 49. Part. גֹּאֵל redeemer (of a field), Lev. 25:26. Very frequently used of God as redeeming men, and specially Israel, as out of the slavery of Egypt, Ex. 6:6; from the Babylonish captivity [or other dispersions], Isa. 43:1; 44:22; 48:20; 49:7, etc. Const. absol. also followed by מִן Ps. 72:14; מִיַּד Ps. 106:10. Part. pass. גְּאוּלִים, גְּאֻלֵי יְהוָֹה <i>those redeemed by God</i>, Isa. 35:9; 51:10; Job 19:25, אֲנִי יָדַעְתִּי גֹּאֲלִי חָי “I know (that) my Redeemer liveth,” that God himself will free me from these calamities [in the resurrection, see the context. The Redeemer here is Christ].—Job 3:5, in the imprecations cast on the day of his birth, יִגְאָלֻהוּ חֹשֶׁךְ וְצַלְמָוֶת “let darkness and the shadow of death redeem it” for themselves, let them retake possession of it.</p>
+<p>(2) Followed by דָּם; <i>to require blood</i>, i. e. <i>to avenge bloodshed, to require the penalty of bloodshed from any one</i>; only in part. גֹּאֵל הַדָּם <i>avenger of blood</i>, Num. 35:19, seq.; Deu. 19:6, 12; Josh. 20:3; 2 Sa. 14:11; and without הַדָּם Nu. 35:12.</p>
+<p>(3) Since both the right of redemption (No. 1), and the office of avenging bloodshed (No. 2) belonged to the nearest kinsman, גֹּאֵל denotes, <i>near of kin, near relative</i>, Num. 5:8; Lev. 25:25; Ruth 3:12; with art. הַגֹּאֵל “the nearest kinsman,” Ruth 4:1, 6, 8; compare 3:9, 12. The one next after him is called מִגֹּאֵל Ruth 2:20; compare 4:4. Pl. גֹּאֲלִים <i>relatives</i>, 1 Ki. 16:11. (So to the Hebrew שְׁאֵר i. e. <i>near kinsman</i>, answers the Arab. ثَائِرٌ <i>avenger of blood</i>, and وَلِيٌّ denotes both a friend, kinsman, and a protector, avenger of blood.)</p>
+<p>(4) Since by the law of Moses it was also the office of the next of kin, when a man died without children, to marry his widow (see יָבָם, יִבֵּם); the verb גָּאַל is also transferred to this right and office of a relation, where it is denom from גֹּאֵל. See Ruth 3:13, where Boaz says, אִם־יִגְאָלֵךְ טוֹב יִגְאָל וְאִם־לֹא יַחְפֹּץ לְגָאֳלֵךְ וּגְאַלְתִּיךְ אָנֹכִי “if he will marry thee by right of relationship, let him marry thee, but if he will not, I will marry thee;” compare Tob. 3:17.</p>
+<p><span class="sc">Niphal</span>, pass. of Kal No. 1, <i>to be redeemed</i>, of a field and farm, Lev. 25:30; of consecrated things, Lev. 27:20, 27, 28, 33; of a slave, Lev. 25:54; reflex. <i>to redeem oneself</i>, ib., verse 49.</p>
+<p>Derivatives גְּאוּלִים, גְּאֻלָּה and pr. n. יִגְאָל.</p>
+@@ new | ? | ? | II. גָּאַל
+<p>II. <b>גָּאַל</b> a word of the later [?] Hebrew, not used in Kal, <i>to be polluted, impure</i>, i. q. Chald. גְּאַל, גְּעַל; Ithpe. אֶתְגְּעַל to be polluted.</p>
+<p><span class="sc">Piel</span> גֵּאַל <i>to pollute, to defile</i>, Mal. 1:7.</p>
+<p><span class="sc">Pual</span>.—(1) <i>to be polluted</i>; part. מְגֹאָל <i>polluted, impure, unclean</i>, of food, Mal. 1:12.</p>
+<p>(2) <i>declared impure</i>, i. e. <i>to be removed, as a priest from sacred ministry</i>, Ezr. 2:62; Neh. 7:64; compare Syriac ܢܓܰܠ to cast away, reject, and גָּעַל Hiphil.</p>
+<p><span class="sc">Niphal</span> נִגְאַל Zeph. 3:1, and נֹגְאַל Isa. 59:3; Lam. 4:14 (which form is like the passive Conj. VII. in Arabic (اُنْقُبِلَ), <i>polluted, defiled, stained</i>.</p>
+<p><span class="sc">Hiphil</span>, <i>to pollute, to stain</i>, as a garment with blood, Isa. 63:3. The form אֶגְאֳלְתִּי for הֶגְאֲלְתִּי imitates the Syriac.</p>
+<p><span class="sc">Hithpael</span>, <i>to pollute oneself</i>, with unclean food, Dan. 1:8. Hence —</p>
+@@ new | ? | ? | גֹּאַל
+<p><b>גֹּאַל</b> pl. const. גָּאֳלֵי <i>defilings</i>, Neh. 13:29.</p>
+=== END LEAF 170 ===
