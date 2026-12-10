@@ -69,13 +69,30 @@
     });
     ALSO.pl += " " + out.join(" ");
   })();
-  /* The commentaries from e-Sword/SWORD (Matthew Henry first) abbreviate book names: "Rom 8:1", "Sa1 3:4", "Joh 3:16".
-     Those short forms count only with a verse ("Mar 3" stays plain). Dick, Dec 9, 2026. */
-  var SWORD_ABBR = "Gen Exo Lev Num Deu Jos Jdg Rut Sa1:1Sa Sa2:2Sa Kg1:1Ki Kg2:2Ki Ch1:1Ch Ch2:2Ch Ezr Neh Est Job Psa Pro Ecc Sol:Sng " +
+  /* The commentaries abbreviate book names in several house styles: e-Sword/SWORD ("Rom 8:1", "Sa1 3:4", "Joh 3:16":
+     Henry, JFB, Keil & Delitzsch), Clarke ("1Kgs 2:3"), Barnes ("Mt 5:3", "Jn 3:16"), the Treasury of Scripture Knowledge
+     style ("Ge 1:1", "Mr 2:3", "1Jo 1:9": People's NT, Family Bible Notes, Geneva, Spurgeon) and Roman numerals
+     ("I Sam. 2:3": Rashi, Luther). These short forms count only with a verse ("Mar 3" stays plain). "Jud" is left out:
+     it means Judges in some and Jude in others. Dick, Dec 9-10, 2026. */
+  var COMM_ABBR = ("Gen Exo Lev Num Deu Jos Jdg Rut Sa1:1Sa Sa2:2Sa Kg1:1Ki Kg2:2Ki Ch1:1Ch Ch2:2Ch Ezr Neh Est Job Psa Pro Ecc Sol:Sng " +
     "Isa Jer Lam Eze:Ezk Dan Hos Joe:Jol Amo Oba Jon Mic Nah:Nam Hab Zep Hag Zac:Zec Mal Mat Mar:Mrk Luk Joh:Jhn Act Rom Co1:1Co Co2:2Co " +
-    "Gal Eph Phi:Php Col Th1:1Th Th2:2Th Ti1:1Ti Ti2:2Ti Tit Plm:Phm Heb Jam:Jas Pe1:1Pe Pe2:2Pe Jo1:1Jn Jo2:2Jn Jo3:3Jn Jde:Jud Rev";
+    "Gal Eph Phi:Php Col Th1:1Th Th2:2Th Ti1:1Ti Ti2:2Ti Tit Plm:Phm Heb Jam:Jas Pe1:1Pe Pe2:2Pe Jo1:1Jn Jo2:2Jn Jo3:3Jn Jde:Jud Rev " +
+    // Clarke, Barnes, Burkitt
+    "Exod:Exo Deut:Deu Josh:Jos Judg:Jdg Ruth:Rut 1Sam:1Sa 2Sam:2Sa 1Kgs:1Ki 2Kgs:2Ki 1Chr:1Ch 2Chr:2Ch Esth:Est Prov:Pro Eccl:Ecc " +
+    "Song:Sng Ezek:Ezk Obad:Oba Zeph:Zep Zech:Zec Matt:Mat Mt:Mat Mk:Mrk Lk:Luk Jn:Jhn Acts:Act 1Cor:1Co 2Cor:2Co Phil:Php " +
+    "1Thess:1Th 2Thess:2Th 1Thes:1Th 2Thes:2Th 1Tim:1Ti 2Tim:2Ti 1Timm:1Ti Phlm:Phm 1Pet:1Pe 2Pet:2Pe 1John:1Jn 2John:2Jn 3John:3Jn " +
+    "Jas Php Ex:Exo Nu:Num Jhn 1Jn 2Jn 3Jn " +
+    // the Treasury of Scripture Knowledge style
+    "Ge:Gen Le:Lev De:Deu Ru:Rut 1Sa 2Sa 1Ki 2Ki 1Ch 2Ch Ne:Neh Es:Est Ps:Psa Pr:Pro Ec:Ecc So:Sng La:Lam Da:Dan Ho:Hos " +
+    "Am:Amo Ob:Oba Na:Nam Zec Mr:Mrk Lu:Luk Ac:Act Ro:Rom 1Co 2Co Ga:Gal 1Th 2Th 1Ti 2Ti Phm He:Heb 1Pe 2Pe 1Jo:1Jn 2Jo:2Jn " +
+    "3Jo:3Jn Re:Rev").split(" ").concat(
+    // Roman numerals: "I Sam. 2:3", "II Kings 4:1"
+    ["I Sam:1Sa", "II Sam:2Sa", "I Samuel:1Sa", "II Samuel:2Sa", "I Kings:1Ki", "II Kings:2Ki", "I Chron:1Ch", "II Chron:2Ch",
+     "I Chronicles:1Ch", "II Chronicles:2Ch", "I Cor:1Co", "II Cor:2Co", "I Corinthians:1Co", "II Corinthians:2Co", "I Thess:1Th",
+     "II Thess:2Th", "I Tim:1Ti", "II Tim:2Ti", "I Pet:1Pe", "II Pet:2Pe", "I Peter:1Pe", "II Peter:2Pe", "I John:1Jn", "II John:2Jn",
+     "III John:3Jn", "I Jn:1Jn", "1 Jn:1Jn", "I Thes:1Th", "1 Ti:1Ti", "2 Ti:2Ti", "Is:Isa", "Eccles:Ecc", "Canticles:Sng"]);
   function commNames() {
-    return EN_NAMES.concat(SWORD_ABBR.split(" ").map(function (x) { var p = x.split(":"); return [p[0], p[1] || p[0], true]; }));
+    return EN_NAMES.concat(COMM_ABBR.map(function (x) { var p = x.split(":"); return [p[0], p[1] || p[0], true]; }));
   }
   // the names to look for in an outline in this language: the Study Tools' book names, then the forms above
   function namesFor(lang, books, psalm) {

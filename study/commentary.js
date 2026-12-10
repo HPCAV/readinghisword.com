@@ -67,10 +67,10 @@
       window.scrollTo(0, 0);
     }, function () { $("caBody").innerHTML = '<p class="note">This chapter could not be loaded.</p>'; });
   }
-  /* Scripture references in the commentary, linked, with the verses in a pop-up (refpop.js); Matthew Henry first. */
-  var LINKED = { henry: 1 }, scan = null;
+  /* Scripture references in the commentary, linked, with the verses in a pop-up (refpop.js): every English commentary. */
+  var NOLINK = { rieger: 1, kant: 1 }, scan = null;
   function linkRefs(cid) {
-    if (!LINKED[cid] || !window.RHWPop) return;
+    if (NOLINK[cid] || !window.RHWPop) return;
     if (!scan) scan = window.RHWPop.scanner({ names: window.RHWPop.commNames(), lang: "en" });
     var byId = {}; books().forEach(function (b) { byId[b.id] = b; });
     try {
@@ -83,7 +83,7 @@
     } catch (e) { /* the text stays plain */ }
   }
   if (window.RHWPop) window.RHWPop.init({
-    sel: "a.xref[data-r]", base: "", bible: function () { return { dir: "kjv", label: "KJV" }; },
+    sel: "a.ref[data-r], a.xref[data-r]", base: "", bible: function () { return { dir: "kjv", label: "KJV" }; },
     label: function (g) {
       var b = books().filter(function (x) { return x.id === g.id; })[0], n = b ? b.name : g.id, a = g.c1 + (g.v1 ? ":" + g.v1 : "");
       if (g.c2 === g.c1 && g.v2 === g.v1) return n + " " + a;

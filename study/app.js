@@ -489,12 +489,12 @@
       return t.innerHTML;
     } catch (e) { return html; }
   }
-  /* Dick, Dec 9, 2026: the same linked references, with the verses in a pop-up, in the commentaries, starting with
-     Matthew Henry (his abbreviations, "Sa1 3:4", are in refpop.js). */
-  var COMM_LINK = { henry: 1 };
+  /* Dick, Dec 9-10, 2026: the same linked references, with the verses in a pop-up, in every English commentary (the
+     commentators' abbreviations, "Sa1 3:4", "1Kgs 2:3", "Mr 2:3", are in refpop.js). Not the German and Dutch ones. */
+  var COMM_NOLINK = { rieger: 1, kant: 1 };
   var commScan = null;
   function linkComm(html, cid) {
-    if (!COMM_LINK[cid] || !window.RHWPop || !meta) return html;
+    if (COMM_NOLINK[cid] || !window.RHWPop || !meta) return html;
     if (!commScan) {
       commScan = window.RHWPop.scanner({ names: window.RHWPop.commNames(), lang: "en" });
     }
