@@ -1,0 +1,32 @@
+=== LEAF 187 ===
+@@ new | ? | ? | גִּיְא
+<p><b>גִּיְא</b> [“or <b>גָּיְא</b>”], i. q. גָּאָה No. II, <i>to flow together as water</i>. Hence—</p>
+@@ new | ? | ? | גַּיְא
+<p><b>גַּיְא</b> more rarely <b>גֵּיא</b> Zec. 14:4, and <b>גֵּי</b> Isa. 40:4; by omission of Aleph גַּי, const. גֵּיא and גֵּי; pl. pr. גֵּיאוֹת (read גֵּיָאוֹת) 2 Ki. 2:16; Eze. 6:3 כתיב, but more often transp. גֵּאָיוֹת, with suffix גֵּיאוֹתֶיךָ Eze. 35:8 c. (m. Zec. 14:5, f. verse 4), <i>a valley, so called from the water flowing together there; hence a flat, low region</i>. (The learned may enquire whether Gr. γαῖα, γῆ, Goth. <i>gauje</i>, Dutch <i>gaw</i>, Germ. Gau, are cognate). It differs from נַחַל, which denotes a valley watered by a torrent, also from בִּקְעָה and עֵמֶק, which denote larger plains and level ground (see Relandi Palæst. 348, seq.); and hence it is used of some particular valleys, just as others are called נַחַל, בִּקְעָה, עֵמֶק. This name is applied to—</p>
+<p>(a) גֵּי, גֵּיא בֶן־הִנֹּם [the valley of the son of Hinnom], Jer. 7:32; 19:2, 6; גֵּי בְנֵי הִנֹּם 2 Ki. 23:10 כתיב; גֵּי הִנֹּם Josh. 15:8, to the south and east [? west] of Jerusalem, through which ran the southern boundary of Benjamin, and the northern of Judah (Josh. 15:8; 18:16), remarkable for the human sacrifices offered to Moloch (2 Kings, Jer. l. l. c. c.); also called תֹּפֶת, and κατ᾽ ἐξοχὴν הַגַּיְא Jer. 2:23.</p>
+<p>(b) גֵּי חֲרָשִׁים and with the art. גֵּי הַחֲרָשִׁים (<i>the valley of craftsmen</i>), Neh. 11:35, on the borders of Judea, with a village of the same name.</p>
+<p>(c) גֵּי יִפְתַּח־אֵל (<i>the valley which God opened</i>), on the northern borders of the tribe of Zebulon, Josh. 19:14, 27.</p>
+<p>(d) גֵּיא מֶלַח Ps. 60:2; 2 Sa. 8:13, <i>the valley of salt</i>, near the Dead Sea.</p>
+<p>(e) גֵּי הָעֹבְרִים <i>the valley of passers by</i>, Eze. 39:11; to the east of the sea of Galilee.</p>
+<p>(f) גֵּי הַצְּבֹעִים <i>the valley of hyænas</i>, in the tribe of Benjamin, 1 Sa. 13:18.</p>
+<p>(g) גֵּיא צְפַתָה in the plain country of the tribe of Judah, 2 Ch. 14:9.</p>
+<p>(h) גַּיְא with art. הַגַּיְא (the valley), a place on Mount Pisgah, over against Beth-peor, in the land of Moab, a station of the Israelites, Num. 21:20; Deu. 3:29; 4:46.</p>
+@@ new | ? | ? | גִּיד
+<p><b>גִּיד</b> an unused root, having the signification <i>to bind, to couple</i>, like the Arab. قَادَ Med. Ye Conj. II. to bind with fetters, قَيْدٌ a bond, a fetter, a thong, and with a prefixed guttural עָקַד, אָכַד, اكد, אָגַד (perhaps אָחַד, אָחַז). In the western languages compare the root <i>gaden, gatten</i>, i. e. <i>to couple</i>; whence Gatte, Gattung, Kette, (<i>catena</i>), etc. Hence—</p>
+@@ new | ? | ? | גִּיד
+<p><b>גִּיד</b> m.—(1) <i>a thread, a thong</i>, Isa. 48:4, of a stiff-necked people, גִּיד בַּרְזֶל עָרְפֶּךָ “thy neck is an iron thread,” or rod.</p>
+<p>(2) <i>a nerve, tendon</i>, Ch. גִּידָא, Syr. ܓܝܕܐ, Gen. 32:33; pl. Eze. 37:8; Job 10:11; 40:17.</p>
+@@ new | ? | ? | גּוּחַ
+<p><b>גּוּחַ</b> &amp; <b>גִּיחַ</b> (Micah 4:10), fut. יָגִיחַ, with Vav conv. וַיָּגַח.</p>
+<p>(1) <span class="sc">to break out, to burst forth</span>, used of a river breaking out from its source, Job 40:23; of a child issuing from the womb, ib. 38:8; of a soldier rushing to battle, Eze. 32:2. (Syriac ܓܚ to break forth as water, as a child from the womb; Ch. id., especially to rush forth to battle.)</p>
+<p>(2) <i>trans. to cause to break forth, or to come forth, as an infant, to bring him forth from the womb</i>; Ps. 22:10, כִּי־אַתָּה גֹחִי מִבָּטֶן “for thou didst take me from the womb;” גֹּחִי is a rare form of the participle; comp. Lehrg. 402. Of a mother, <i>to bring forth</i>, Mic. 4:10.</p>
+<p><span class="sc">Hiphil</span>, <i>to issue forth from hiding-places</i>; part. מֵגִיחַ Jud. 20:33. Hence גִּיחוֹן.</p>
+@@ new | ? | ? | גּוּחַ
+<p><b>גּוּחַ</b> or <b>גִּיחַ</b> Ch. <span class="sc">Aphel</span> <i>to break, burst forth, as wind, as if to battle</i>, Dan. 7:2; see above, the Hebrew root No. 1.</p>
+@@ new | ? | ? | גִּיחַ
+<p><b>גִּיחַ</b> (“breaking forth,” sc. of a fountain), [<i>Giah</i>], pr. n. of a place near Gibeon, 2 Sa. 2:24.</p>
+@@ new | ? | ? | גִּיחוֹן
+<p><b>גִּיחוֹן</b> prop. <i>a river</i>, so called from its <i>bursting forth from its fountains</i>, compare Job 40:23. To this answers the Arab. جَيْحَانُ and جَيْحُونُ, which the Arabs commonly use of larger rivers, as the Ganges, Araxes. In Hebrew it is pr. n.—</p>
+<p>(1) Of a fountain, with a stream and ponds, near Jerusalem, called elsewhere שִׁלֹחַ [But this is a mistake, they were different], 1 Ki. 1:33, 38; 2 Ch. 32:30; 33:14.</p>
+<p>(2) The second of the four rivers of Paradise, which is said to surround the land of כּוּשׁ (Æthiopia), Gen. 2:13. Some who follow the Arabic use of the word جَيْحُون understand the Araxes, and they take כּוּשׁ in this place in a signification entirely different from that which it commonly has; but this is improbable. On the other hand it was the constant opinion of the ancients that the <i>Nile</i> was intended; see Jer. 2:18; LXX. Sir. 24:37; Joseph. Arch. i. 1, § 3; and I expect that the Æthiopic Nile was particularly meant, which may in fact be said <i>to surround Æthiopia</i>. I have discussed this more at length in 'Thesaur. pages 281, 282.</p>
+=== END LEAF 187 ===

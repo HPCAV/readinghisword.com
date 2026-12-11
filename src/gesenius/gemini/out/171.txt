@@ -1,0 +1,40 @@
+=== LEAF 171 ===
+@@ new | ? | ? | גְּאֻלָּה
+<p><b>גְּאֻלָּה</b> f.—(1) <i>the redemption of a field and farm</i>, Lev. 25:24; Ruth 4:6;, hence—(a) <i>the right of redemption</i>, more fully מִשְׁפַּט הַגְּאֻלָּה Jer. 32:7, comp. 8 (see בְּכוֹרָה); Lev. 25:29, 31, 48; גְּאֻלַּת עוֹלָם <i>the right of redeeming for ever</i>, Lev. 25:32.—(b) followed by a gen. <i>a field to be redeemed by any one by right of relationship</i>, Ruth 4:6.—(c) <i>price of redemption</i>, Lev. 25:26, 51, 52.</p>
+<p>(2) <i>relationship, kindredship</i> (see root I, 3). Eze. 11:15, אַנְשֵׁי גְאֻלָּתֶךָ <i>thy kindred</i>.</p>
+@@ new | ? | ? | גַּב
+<p><b>גַּב</b> with suffix גַּבִּי, pl. גַּבִּים and גַּבּוֹת (see No. 5, 6) from the root גָּבַב No. 1, pr. <i>something gibbous, something curved like an arch or a bow</i>.</p>
+<p>(1) <i>the back of animals</i>, Eze. 10:12; <i>and of men</i>, Ps. 129:3, עַל גַּבִּי חָרְשׁוּ חֹרְשִׁים “the plowers plowed upon my back,” i. e. they cut my back with stripes as the ground is cut with a plough.</p>
+<p>(2) <i>back, boss of a shield</i> (comp. Arab. جَوْبٌ shield, and French <i>bouclier</i> from <i>boucle</i>). Job 15:26, it is said proverbially, יָרוּץ אֵלָיו ... בַּעֲבִי גַּבֵּי מָגִנָּיו “he rushes upon him ... with thick bosses of shields,” a metaphor taken from soldiers, who join their shields closely together like a testudo, and so make an onset. Comp. Schult. ad loc. cit.; Har. Cons. xxiii. p. 231; xl. 454, ed. de Sacy. Hence—</p>
+<p>(3) <i>bulwark, fortress</i>, Job 13:12, גַּבֵּי חֹמֶר גַּבֵּיכֶם “fortresses of clay (are) your fortresses.” This is to be understood of the weak and feeble arguments with which the adversaries are defending themselves (comp. Isa. 41:21). So Arab. ظَهْر back for bulwark.</p>
+<p>(4) <i>a vaulted house, a vault, specially used of a brothel or chamber, where harlots prostituted themselves (like the Lat. fornix, Juven. iii. 156)</i>, Eze. 16:24, 31, 39. LXX. οἴκημα πορνικόν, πορνεῖον.</p>
+<p>(5) <i>rim, circumference of wheels</i>. Plur. גַּבִּים 1 Ki. 7:33; גַּבּוֹת Eze. 1:18.</p>
+<p>(6) <i>the eyebrow, as if the bow of the eye</i>. Pl. גַּבֹּת Lev. 14:9. Arab. جَبَّةٌ the bone above which the eyebrow grows.</p>
+<p>(7) <i>back, i. e. surface of the altar</i>. Eze. 43:13. LXX. τὸ ὕψος τοῦ θυσιαστηρίου. So the Gr. νῶτος used of the surface of the sea, land, &amp;c. Equivalent to this is גַּג הַמִּזְבֵּחַ Ex. 30:3; 37:26; so that it may be doubted whether it should not be so read.</p>
+@@ new | ? | ? | גַּב
+<p><b>גַּב</b> Ch. i. q. Heb. <i>back</i>, pl. <i>backs</i>, for sing. like the Gr. τὰ νῶτα. Dan. 7:6 כתיב, “and that beast had four wings עַל גַּבַּיּהּ on its back.” קרי גַּבַּהּ. LXX. ἐπάνω αὐτῆς. Theod. ὑπεράνω αὐτῆς. Vulg. <i>super se</i>.</p>
+@@ new | ? | ? | גֵּב
+<p><b>גֵּב</b> pl. גֵּבִים 2 Ki. 25:12 כתיב; see the root גּוּב No. 3.</p>
+@@ new | ? | ? | גֵּב
+<p>I. <b>גֵּב</b> m. (1) <i>a board</i>, so called from the idea of cutting. Pl. גֵּבִים 1 Ki. 6:9.</p>
+<p>(2) <i>a well</i>. Pl. גֵּבִים Jer. 14:3. Root גּוּב.</p>
+@@ new | ? | ? | גֵּב
+<p>II. <b>גֵּב</b> (for גֶּבֶה from the root גָּבָה) <i>a locust</i>. Pl. גֵּבִים Isa. 33:4. LXX. ἀκρίδες.</p>
+@@ new | ? | ? | גֻּב
+<p><b>גֻּב</b> Ch. emph. גֻּבָּא <i>a den</i>, where lions were kept, Dan. 6:8, seq. In Targ. for the Hebrew בּוֹר, Syriac ܓܽܘܒܳܐ, ܓܽܘܒܬܳܐ, Arabic جُبٌّ, Æthiopic ግብ፡ id. [Root גּוּב.]</p>
+@@ new | ? | ? | גֹּב
+<p><b>גֹּב</b> &amp; <b>גּוֹב</b> (“pit, cistern”), [<i>Gob</i>], pr. n. of a place otherwise unknown, 2 Sa. 21:18, 19, for which there is in the parallel place, 1 Ch. 20:4, גֶּזֶר.</p>
+@@ new | ? | ? | גָּבָא
+<p><b>גָּבָא</b> an unused root, i. q. Arab. جَبَا ult. Waw and Ye, <i>to gather together</i>, specially water into a reservoir, <i>to collect tribute</i>, جَبَا IV. <i>to gather together, to collect</i>. Hence—</p>
+@@ new | ? | ? | גֶּבֶא
+<p><b>גֶּבֶא</b> m.—(1) <i>a reservoir for water, a cistern</i>. Isa. 30:14. Vulg. <i>fovea</i>.</p>
+<p>(2) <i>a marsh, a pool</i>, Eze. 47:11.</p>
+@@ new | ? | ? | גָּבַב
+<p><b>גָּבַב</b> has a double power; the one proper, the other derived. The proper is—</p>
+<p>(1) <i>to be curved, hollow, like an arch or vault</i>, whence גַּב <i>something gibbous</i>; this sense is widely extended in the kindred roots, as גּוּ, גָּוָה, whence גֵּו, גְּוִיָּה; גָּפַף, whence גַּף; גּוּף, whence גּוּפָה, also כָּפַף (where see more) and כָּפָה; קָבַב, قَابَ, and also קָבַב. To this answer <i>gibbus</i>, Giebel, Gipfel. Also the roots גָּבַע, גָּבַן, גָּבַח, גָּבָה.</p>
+<p>(2) The other is borrowed from גּוּב, יָגַב <i>to cut, to dig</i>; Arab. جَبَّ <i>to cut, to cut out</i>; comp. جَابَ Med. Waw and Ye id. and Conj. VIII. <i>to dig a well</i>. Whence Ch. גּוּב <i>a well</i>.</p>
+@@ new | ? | ? | גָּבָה
+<p><b>גָּבָה</b> an unused root, i. q. Arab. جَبَا <i>to go out from the earth, as a serpent from its hiding place</i>; hence جَابٍ for جَابِي <i>locusts, so called as issuing from the earth when hatched</i>; comp. Æth. አንበጠ፡ a very large locust, from نَبَطَ <i>to emerge from the water</i>, comp. Plin. xi. 29, § 35. Bochart, Hieroz. ii. p. 443. Hence גֵּב No. II, גּוֹבַי.</p>
+@@ new | ? | ? | גָּבַהּ
+<p><b>גָּבַהּ</b> inf. גְּבֹהַּ, once גַּבְהָה Zeph. 3:11 fut. יִגְבַּהּ, 3 pl. fem. irregularly תִּגְבְּהֶינָה Eze. 16:50</p>
+=== END LEAF 171 ===

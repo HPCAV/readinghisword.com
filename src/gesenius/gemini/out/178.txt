@@ -1,0 +1,39 @@
+=== LEAF 178 ===
+@@ new | ? | ? | גַּדִּיאֵל
+<p><b>גַּדִּיאֵל</b> (“<span class="sp">fortune of God</span>,” i. e. sent from God), [<i>Gaddiel</i>], pr. n. m. Nu. 13:10.</p>
+@@ new | ? | ? | גַּדְיָה
+<p><b>גַּדְיָה</b> or <b>גְּדִיָה</b> shore. Pl. גַּדְיוֹתָיו or גְּדִיוֹתָיו 1 Ch. 12:15 כתיב.</p>
+@@ new | ? | ? | גְּדִיָּה
+<p><b>גְּדִיָּה</b> f. <i>a female goat</i>. Plur. גְּדִיּוֹת Cant. 1:8. Compare גְּדִי.</p>
+@@ new | ? | ? | גְּדִיל
+<p><b>גְּדִיל</b> only in pl. גְּדִלִים m. <i>intertwined threads, twisted work</i>, see the Root No. 1. (Chald. גְּדִילָא thread, cord; Syr. ܓܕܽ̈ܘܠܶܐ plaited locks; Arab. جَدِيلٌ a rein of plaited thongs). Used—</p>
+<p>(1) of the fringes (צִיצִת) which were according to the law to be made on the borders of garments, Deu. 22:12.</p>
+<p>(2) <i>festoons</i> on the capitals of columns; 1 K. 7:17.</p>
+@@ new | ? | ? | גָּדִישׁ
+<p><b>גָּדִישׁ</b> m. (from the root גָּדַשׁ).—(1) <i>a heap of sheaves in the field</i>. Ex. 22:5; Jud. 15:5; Job 5:26. (Syr. Ch. ܓܕܺܝܫܳܐ, גְּדִישָׁא id. Arab. especially amongst the Moors جَدِيس, جَدَسٌ; comp. جَدَّسَ to heap up.</p>
+<p>(2) <i>a sepulchral heap</i>, Job 21:32; comp. Arab. جَدَثٌ sepulchre.</p>
+@@ new | ? | ? | גָּדַל
+<p><b>גָּדַל</b>—(1) pr. <span class="sc">to twist together, to bind together</span>, like the Arab. جَدَلَ to twist, to twine a cord, Ch. גְּדַל, Syr. ܓܕܰܠ to twist, to twine, whence Heb. גְּדִילִים threads twisted together. This primary power is partly in the cognate languages applied to <i>wrestling</i>, whence جَادَلَ to wrestle, and Æthiopic ገደለ : to wrestle, to contend;—partly to <i>strength</i> and <i>force</i>, like other verbs of binding and twisting, קָשַׁר, כָּבַר, חָבַל, חוּל, whence Arabic جَدْلٌ strength. Hence the intrans. signification which is almost the only one in Hebrew—</p>
+<p>(2) <i>to be or become great, to grow</i>, pret. E, Job 31:18; fut. יִגְדַּל. (A trace of a transitive power is found in the pr. n. גְּדַלְיָה which see.) Gen. 21:8; 25:27; 38:14; Exod. 2:10, 11; Job 31:18, גְּדֵלַנִי כְאָב “the orphan grew up to me as a father,” i. e. with me, under my care. The suffix is to be taken as a dative. It is applied to <i>riches</i> and <i>power</i>, Gen. 26:13, עַד כִּי־גָדַל מְאֹד “until he became very great,” i. e. very rich; 24:35; 48:19; 41:40, “only in the throne will I be greater than thou,” I will only be above thee in the royal dignity.</p>
+<p>(3) <i>to be greatly valued</i>, 1 Sa. 26:24 (compare verse 21). Also <i>to be celebrated with praises</i>, Ps. 35:27, יִגְדַּל יְהוָֹה “praised be Jehovah;” 40:17; 70:5; 2 Sa. 7:26.</p>
+<p><span class="sc">Piel</span> גִּדֵּל, in the end of a clause גִּדֵּל (Josh. 4:14; Est. 3:1). [“Compare Lehrg. § 93, n. 1; Heb. Gram. § 51, n. 1.”]</p>
+<p>(1) <i>to cause and to take care that any thing shall grow, and become great</i>, hence, to nourish, to train, as the hair, Num. 6:5; to nourish plants, trees; used of the rain, Isa. 44:14; Eze. 31:4; to bring up children, 2 Kings 10:6; Isa. 1:2; 23:4. Figuratively, <i>to make rich and powerful</i>, Josh. 3:7; Esth. 3:1; 5:11; 10:2; Gen. 12:2.</p>
+<p>(2) <i>to make much of, to value highly</i>, Job 7:17, “what is man כִּי תְגַדְּלֶנּוּ that thou makest so much of him?” Hence <i>to praise, to celebrate</i>, Ps. 69:31; followed by לְ 34:4.</p>
+<p><span class="sc">Pual</span>, pass. of Piel No. 1, <i>to be brought up, caused to grow</i>. Part. Ps. 144:12.</p>
+<p><span class="sc">Hiphil</span>.—(1) <i>to make great</i>, Gen. 19:19; Isa. 9:2; 28:29; הִגְדִּיל לַעֲשׂוֹת to act nobly, to perform great actions, used of God, Joel 2:21; and without לַעֲשׂוֹת 1 Sa. 12:24; but see below. An ellipsis of another gerund is found, 1 Sam. 20:41, “they both wept עַד־דָּוִד הִגְדִּיל (followed by לִבְכּוֹת) until David wept most violently.” The phrase is taken in a bad sense, הִגְדִּיל פֶּה Obad. 12; הִגְדִּיל בְּפֶה Eze. 35:13, <i>to speak arrogantly, proudly</i>, also הִגְדִּיל לַעֲשׂוֹת <i>to act arrogantly</i>, Joel, 2:20; and simply הִגְדִּיל Lam. 1:9; Zeph. 2:8; followed by עַל Ps. 35:26; 38:17. Compare גָּבַר <span class="sc">Hithpael</span>.</p>
+<p>(2) <i>to make high, to lift up</i>, Ps. 41:10.</p>
+<p><span class="sc">Hithpael</span>.—(1) <i>to shew oneself great and powerful</i>, Eze. 38:23.</p>
+<p>(2) <i>to act arrogantly</i>; followed by עַל Isa. 10:15; Dan. 11:36, 37.</p>
+<p>Derivatives מִגְדָּל, גְּדִילִים, גְּדוּלָה, גָּדוֹל and pr. n יִגְדַּלְיָה, מִגְדֹּל or מִגְדּוֹל. The rest follow immediately</p>
+@@ new | ? | ? | גָּדֵל
+<p><b>גָּדֵל</b> m. part. or verbal adj. <i>growing, growing up</i>, 1 Sa. 2:26; Gen. 26:13; <i>great</i>, Ez. 16:26.</p>
+@@ new | ? | ? | גֹּדֶל
+<p><b>גֹּדֶל</b> with suff. גָּדְלוֹ, once גָּדְלוֹ Ps. 150:2.</p>
+<p>(1) <i>magnitude, greatness</i>, Eze. 31:7.</p>
+<p>(2) <i>magnificence, majesty</i>, as of a king. Eze. 31:2, 18; of God, Deu. 3:24; 5:21.</p>
+<p>(3) גֹּדֶל לֵבָב <i>arrogance, insolence</i>, Isa. 9:8; 10:12.</p>
+@@ new | ? | ? | גִּדֵּל
+<p><b>גִּדֵּל</b> (perhaps “too great,” “giant”), of the form of adjectives expressing bodily defects, as גִּבֵּן, חֵרֵשׁ, פִּסֵּחַ, etc., [<i>Giddel</i>], pr. n. m.—(a) Ezr 2:47; Neh. 7:49.—(b) Ezr. 2:56; Neh. 7:58.</p>
+@@ new | ? | ? | גָּדַל
+<p><b>גָּדַל</b> see גָּדוֹל.</p>
+=== END LEAF 178 ===

@@ -1,0 +1,38 @@
+=== LEAF 173 ===
+@@ cont | ? | ? | גִּבּוֹר
+<p>(3) in a bad sense, <i>proud</i>, <i>a tyrant</i>, Ps. 52:3; like the Arab. جَبَّارٌ.</p>
+@@ new | ? | ? | גְּבוּרָה
+<p><b>גְּבוּרָה</b> f. (from the root גָּבַר)—(1) <i>strength</i>, Ecc. 9:16, טוֹבָה חָכְמָה מִגְּבוּרָה “wisdom is better than strength;” 10:17, “Happy land !... whose princes eat in due season, בִּגְבוּרָה וְלֹא בַשְּׁתִי for strength (to strengthen the body), not for drunkenness.” Pl. Ps. 90:10, “we live seventy years, וְאִם בִּגְבוּרוֹת שְׁמוֹנִים שָׁנָה and if by reason of strength eighty years;” Job 4:4. Specially—</p>
+<p>(2) <i>fortitude</i>, <i>military virtue</i>, Jud. 8:21; Isa. 36:5. It is also applied to the horse, Job 39:19; it is once applied to the strong and intrepid soul of a prophet, Mic. 3:8. Sometimes in concr. for mighty deeds, 1 Ki. 15:23, “and the rest of the things done by Asa, וְכָל־גְּבוּרָתוֹ וְכָל־אֲשֶׁר עָשָׂה and his mighty deeds and all that he did,” etc.; 16:27; 22:46; [“concr.”] also for גִּבּוֹרִים strong men, heroes, Isa. 3:25.</p>
+<p>(3) <i>power</i>, Isa. 30:15; especially of God, Ps. 21:14; 54:3; 66:7; 71:18; 89:14. Pl. גְּבוּרוֹת יְהוָֹה “mighty deeds of God,” Deu. 3:24; Ps. 106:2; Job 26:14.</p>
+<p>(4) <i>victory</i>, Ex. 32:18; compare the verb, chap. 17:11.</p>
+@@ new | ? | ? | גְּבוּרָה
+<p><b>גְּבוּרָה</b> Ch. emph. גְּבוּרְתָא <i>power</i>, <i>might</i>, of God, Dan. 2:20.</p>
+@@ new | ? | ? | גָּבַח
+<p><b>גָּבַח</b> i. q. גָּבַהּ <i>to be high</i>, but specially used of <i>stature</i>, and <i>of the forehead</i>, Ch. גְּבִיחַ a man who is too tall, Arabic أَجْبَهُ having a tall forehead, جَبْهَةٌ forehead. Hence—</p>
+@@ new | ? | ? | גִּבֵּחַ
+<p><b>גִּבֵּחַ</b> m. adj. <i>one who has too high a forehead</i>, (nouns of the form קִטֵּל indicating some defect of body), hence <i>bald on the front part of the head</i>, <i>forehead-bald</i>, Lev. 13:41. LXX. ἀναφάλαντος. Opp. to קֵרֵחַ i. e. bald on back of the head.</p>
+@@ new | ? | ? | גַּבַּחַת
+<p><b>גַּבַּחַת</b> f. <i>baldness on the front part of the head</i>, Lev. 13:42, 43. It is applied to a bald or bare place on the outer or right side of garments and clothes, Lev. 13:55. Opp. to קָרַחַת baldness of the back of the head, and of the back part of cloths.</p>
+@@ new | ? | ? | גַּבַּי
+<p><b>גַּבַּי</b> i. q. Syr. ܓܰܒܳܝܳܐ (“<span class="sp">an exactor of tribute</span>”), [<i>Gabbai</i>], pr. n. of a man, Neh. 11:8.</p>
+@@ new | ? | ? | גֵּבִים
+<p><b>גֵּבִים</b> (“<span class="sp">cisterns</span>,” Jer. 14:3, or “<span class="sp">locusts</span>,” Isa. 33:4), [<i>Gebim</i>], pr. n. of a small town not far from Jerusalem, towards the north, Isa. 10:31.</p>
+@@ new | ? | ? | גְּבִינָה
+<p><b>גְּבִינָה</b> f. <i>curdled milk</i>, <i>cheese</i>, Job 10:10; from the root גָּבַן No. 3. Arab. جبن IV. to curdle as milk; V. to be curdled, جُبْنٌ, جُبُنٌ, Æth. ግባት፡ Syr. ܓܰܒܢܳܐ cheese.</p>
+@@ new | ? | ? | גָּבִיעַ
+<p><b>גָּבִיעַ</b> m. (from the root גָּבַע).—(1) <i>a cup</i>, <i>bowl</i>, Gen. 44:2, seq.; <i>a large bowl of wine</i>, Jer. 35:5, distinguished from כּוֹס the smaller cups into which the wine was poured from this.</p>
+<p>(2) <i>calix of flowers</i>, in the ornaments of the holy candlestick. Ex. 25:31, seq.; 37:17, 19, compare Arab. قُבْعَةٌ calix of flowers; Heb. קֻבַּעַת cup, bowl.</p>
+@@ new | ? | ? | גְּבִיר
+<p><b>גְּבִיר</b> m. <i>lord</i>, so called from the idea of power, found twice, Gen. 27:29, 37. Root גָּבַר.</p>
+@@ new | ? | ? | גְּבִירָה
+<p><b>גְּבִירָה</b> f. <i>lady</i>, <i>mistress</i>, everywhere used of a <i>queen</i>, specially of the wife of a king, 1 Ki. 11:19; 2 Ki. 10:13; of the mother of a king, 1 Ki. 15:13; 2 Ch. 15:16.</p>
+@@ new | ? | ? | גָּבִישׁ
+<p><b>גָּבִישׁ</b> (from גָּבַשׁ) pr. <i>ice</i> (see אֶלְגָּבִישׁ); trop. used for <i>crystal</i>, which is like ice, and was in fact regarded as ice (Plin. H. N. xxxvii. 2), compare Gr. κρύσταλλος, and Æth. አብነ፡ በረድ፡ hailstone and crystal. It occurs once, Job 28:18.</p>
+@@ new | ? | ? | גָּבַל
+<p><b>גָּבַל</b>—(1) <span class="sc">to twist, to twist together, to wreathe</span> as a rope (kindred to חָבַל, כָּבַל, compare also جَمَلٌ a rope), hence מִגְבָּלֹת, גַּבְלֻת wreathen work, and גְּבוּל prop. a line by which boundaries were measured, then used of the <i>boundary</i> itself (compare <i>finis</i> and <i>funis</i>, Engl. <i>line</i>, both cord and boundary), and from the signification of limit, جَبَلٌ a mountain, a chain of mountains, as being the natural limit of regions, comp. ὅρος and ὄρος, and Heb. גַּבְלִי, גְּבַל. Denominative from גְּבוּל is—</p>
+<p>(2) <i>to bound</i>, <i>to limit</i>—(<i>a</i>) used of the boundary itself. Josh. 18:20, וְהַיַּרְדֵּן יִגְבֹּל־אוֹתוֹ “and Jordan was its border.”—(<i>b</i>) with an acc. of the boundary, <i>to set</i>, <i>to determine</i>. Deut. 19:14, “Remove not the boundaries of thy neighbour אֲשֶׁר גָּבְלוּ רִאשֹׁנִים which those of old have set.”</p>
+<p>(3) Followed by בְּ <i>to border upon</i>, <i>to be adjacent to</i>, Zec. 9:2.</p>
+<p><span class="sc">Hiphil</span>, <i>to set bounds to any thing</i>, <i>to limit</i>. Ex. 19:23, הַגְבֵּל אֶת־הָהָר “set bounds round the mountain;” Ex. 19:12, וְהִגְבַּלְתָּ אֶת־הָעָם “and set bounds to the people.”</p>
+<p>Derivatives, see Kal No. 1.</p>
+=== END LEAF 173 ===

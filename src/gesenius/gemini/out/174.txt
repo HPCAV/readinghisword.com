@@ -1,0 +1,28 @@
+=== LEAF 174 ===
+@@ new | ? | ? | גְּבַל
+<p><b>גְּבַל</b> (i. q. جَبَلٌ “mountain” [“see the root גָּבַל No. 1.”]), [<i>Gebal</i>], pr. n. of a city of the Phœnicians, between Tripoli and Berytus, situated not far from the sea, <i>in a lofty place</i> (Strabo xvi. p. 755, Casaub.), whose inhabitants were skilful as sailors (Eze. 27:9) and as architects (1 Ki. 5:32). It was called by the Greeks, Βύβλος (see Strabo, Ptol., Steph. Byz.), rarely Βίβλος, by the Arabs to this day جُبْلَة, and dimin. جُبَيْل, i. e. little mountain. Gent. n. גִּבְלִי [<i>Giblites, stone-squarers</i>], pl. גִּבְלִים 1 Ki. 5:32.</p>
+@@ new | ? | ? | גְּבַל
+<p><b>גְּבַל</b> m. (“mountain”), [<i>Gebal</i>], Ps. 83:8, <i>Gebalene</i>, pr. n. of a mountainous region inhabited by the Edomites, extending southward from the Dead Sea to Petra, now called جِبَال <i>Jebâl</i>, Judith 3:1 (Lat. Vers.); in the historians of the crusades, <i>Syria Sobal</i>; by Josephus, Eusebius, Steph. Byz., Γοβολῖτις, Γεβαληνή, Γάβαλα.</p>
+@@ new | ? | ? | גְּבָל
+<p><b>גְּבָל</b> see גְּבוּל.</p>
+@@ new | ? | ? | גַּבְלֻת
+<p><b>גַּבְלֻת</b> f. <i>wreathen work</i>, like a rope twisted and wreathed; see the root Kal No. 1. Ex. 28:22, “and thou shalt make for the breastplate, שַׁרְשֹׁת גַּבְלֻת מַעֲשֵׂה עֲבֹת זָהָב טָהוֹר wreathen chains, with twisted work of pure gold.” Well rendered by the LXX. κροσσοὺς συμπεπλεγμένους, Ex. 39:15. As to the same thing, Ex. 28:14, “and two chains of pure gold, מִגְבָּלֹת תַּעֲשֶׂה אֹתָם מַעֲשֵׂה עֲבֹת wreathen thou shalt make them, of twisted work.” LXX. καταμεμιγμένα (ἐν ἄνθεσι). If I understand this, small chains are meant, made of double threads of gold, twisted like a rope, schnurenförmige Kettchen, Goldschnur, and מַעֲשֵׂה עֲבֹת specifies it more accurately, by epexegesis.</p>
+@@ new | ? | ? | גָּבַן
+<p><b>גָּבַן</b>—(1) [an unused root] <i>to be curved, gibbous</i> (see under גַּב No. 1), of the body (see גִּבֵּן), of a mountain (see גַּבְנֻנִּים), of the eyebrow curved as a bow (Syr. and Ch. גְּבִינָא).</p>
+<p>(2) it is applied to the body when <i>horror-stricken, and contracting itself</i> (zusammenfahren), جَبَنَ and جَبُنَ to be timid, cowardly, act. to terrify.</p>
+<p>(3) used of milk which curdles (Germ. die Milch fährt zusammen, die Milch erschrickt, for die Milch gerinnt), whence גְּבִינָה curdled milk, cheese.</p>
+@@ new | ? | ? | גִּבֵּן
+<p><b>גִּבֵּן</b> m. adj. <i>gibbous, hump-backed</i>, Lev. 21:20; see the root גָּבַן No. 1.</p>
+@@ new | ? | ? | גַּבְנֻנִּים
+<p><b>גַּבְנֻנִּים</b> m. pl. <i>summits</i>, as if humps of a mountain; Psal. 68:16, הַר־גַּבְנֻנִּים הַר־בָּשָׁן “a mountain of summits, the mountain of Bashan;” and verse 17, by apposition, הָרִים גַּבְנֻנִּים “mountains (which are) summits,” i. e. abound in summits. (Compare Talm. גַּבְנוּנִית head summit, Syriac ܓܰܒܢܳܐ summit of a mountain, eyebrow, Arab. جَبَّانَةٌ rough and uneven country (prop. abounding with humps), a cemetry, so called from the sepulchral mounds.</p>
+@@ new | ? | ? | גָּבַע
+<p><b>גָּבַע</b> a root not used as a verb, kindred to the roots גָּבַב (which see), גָּבָה, גָּבַח etc., having the sense of <i>elevation</i>, like a mountain or hill; specially, round like a cup or the head (see גָּבִיעַ, גִּבְעֹל, מִגְבָּעָה); compare قُبٌّ head (prince), κεφαλή, <i>caput, capo</i>, all of which come from the same primary stock.</p>
+<p>[Derivatives, the following words, also גָּבִיעַ, מִגְבָּעָה.]</p>
+@@ new | ? | ? | גֶּבַע
+<p><b>גֶּבַע</b> (“hill”), [<i>Geba, Gibeah, Gaba</i>], pr. n. of a Levitical city in the tribe of Benjamin (Josh. 18:24; 21:17), situated on the northern limits of the kingdom of Judah (2 Kings 23:8; Zec. 14:10); more fully גֶּבַע בִּנְיָמִין 1 Sa. 13:16.</p>
+@@ new | ? | ? | גִּבְעָא
+<p><b>גִּבְעָא</b> (“hill”), [<i>Gibea</i>], pr. n. m., 1 Ch. 2:49.</p>
+@@ new | ? | ? | גִּבְעָה
+<p><b>גִּבְעָה</b> pl. גְּבָעוֹת f.—(1) <i>a hill</i>, 2 Sa. 2:25; Isa. 40:12; 41:15; Cant. 2:8, etc.; גִּבְעַת עוֹלָם the ancient hills, the same from the creation of the world to this day, Gen. 49:26; Job 15:7, לִפְנֵי גְבָעוֹת חוֹלָלְתָּ “wast thou born before the hills?” Pro. 8:25; גִּבְעַת יְהוָֹה “the hill of Jehovah,” Zion, Eze. 34:26; compare Isa. 31:4. Many of the hills of Palestine were designated by proper names (חֲכִילָה, גָּרֵב, אַמָּה), in other places the name of hill is applied—</p>
+<p>(2) To a town situated on a <i>hill</i> (compare <i>dunum</i> in the ancient cities of Germany, Gaul, and Britain, which in Celtic signifies a <i>hill</i> [rather a <i>fortress</i>], <i>Augustodunum, Cæsarodunum, Lugdunum</i>, etc.), [<i>Gibeah, the hill</i>], as—(a) גִּבְעַת בִּנְיָמִין 1 Sa. 13:15; ג׳ בְנֵי בִנְיָמִין 2 Sa. 23:29, “Gibeah of the Benjamites;” also גִּבְעַת שָׁאוּל 1 Sa. 11:4; גִּבְעַת הָאֱלֹהִים 1 Sa. 10:5; compare 10, κατʼ ἐξοχὴν הַגִּבְעָה Hos. 5:8; 9:9; 10:9; and גִּבְעָה 1 Sa. 10:26, etc., a town of the Benjamites where Saul was born, infamous for an outrage of the inhabitants (Jud. 19:12, seq.; 20:4, seq.), but equally with Bethel reckoned among the ancient sanctuaries of Palestine [???] (1 Sa. 10:5, 6). Gent. n. גִּבְעָתִי 1 Ch. 12:3. [This town is now prob. called Jeba', جَبَع Rob. ii. 114.]—(b) גִּבְעַת פִּינְחָס (hill of Phinehas) in Mount Ephraim, Josh. 24:33.—(c) גִּבְעָה a town in the tribe of Judah, Josh. 15:57.</p>
+=== END LEAF 174 ===

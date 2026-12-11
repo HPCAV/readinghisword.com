@@ -1,0 +1,31 @@
+=== LEAF 182 ===
+@@ cont | ? | ? | גּוֹי
+<p>9:2; 26:2; 49:7; Gen. 35:11; 12:2; Psal. 33:12. In pl. however גּוֹיִם specially is used of <i>the</i> (other) <i>nations besides Israel</i> (compare אָדָם No. 1, <i>a</i>; especially Jer. 32:20; also אַרְצוֹת p. lxxxi, B); Neh. 5:8, often with the added notion of being foes and barbarians, Psal. 2:1, 8; 9:6, 16, 20, 21; 10:16; 59:6, 9; 79:6, 10; 106:47 (comp. זָרִים), etc.; or of being profane persons, strangers to the true religion, i. e. <i>Gentiles</i> (see below), Jer. 31:10; Eze. 23:30; 30:11; Psal. 135:15, etc. גְּלִיל הַגּוֹיִם “the circle of the Gentiles,” i. e. Galilee of the Gentiles (see גָּלִיל); אִיֵּי הַגּוֹיִם “isles of the Gentiles” (compare אִי); collect. גּוֹי for גּוֹיִם Isa. 14:32. It is sometimes opposed to עַם, הָעָם, which is more commonly used of Israel; Isa. 42:6, אֶתֶּנְךָ לִבְרִית עָם לְאוֹר גּוֹיִם “I will make thee a covenant of the people, a light (i. e. a teacher) of the Gentiles;” comp. ver. 1, Isa. 49:6; Deu. 26:18, 19; 32:43. Hence it is very rarely found followed by a gen., and with suff. גּוֹי יְהוָֹה, גּוֹיִי (Zeph. 2:9); very frequently עַם יְהוָֹה, עַמִּי, עַמּוֹ; LXX. pretty constantly render עַם λαός, גּוֹי ἔθνος; Vulg. <i>gens</i>, whence also in New Test. τὰ ἔθνη are opposed to τῷ λαῷ Θεοῦ Ἰσραήλ, Lu. 2:32.</p>
+<p>(2) Poet. applied to herds and troops of animals, Joel 1:6; Zeph. 2:14. Comp. עַם Prov. 30:25, 26; Gr. ἔθνεα χηνῶν, γεράνων, μυιάων, μελισσάων, χοίρων, Homer’s Il. ii. 87, 458, 469; Od. xiv. 73; <i>equorum gentes</i>, Virg. Georg. iv. 430.</p>
+<p>(3) Sometimes גּוֹיִם <i>Gentiles</i>, very nearly approaches to the nature of a pr. n. Josh. 12:23, מֶלֶךְ גּוֹיִם לְגִלְגָּל “king of the Gentiles at Gilgal.” For Gentiles seem there, as in Galilee, to have afterwards settled amongst the Hebrews. [But what could this have to do with the previous name?] It is more uncertain where we should seek for גּוֹיִם Gen. 14:1, waging war against Sodom. <i>Le Clerc</i> understands a nation of Galilee, comparing גְּלִיל הַגּוֹיִם Isa. 8:23; comp. Gen. 10:5, “the nations of the west” might be understood. Not amiss an anonymous translator, βασιλεὺς Παμφυλίας.</p>
+@@ new | ? | ? | גְּוִיָּה
+<p><b>גְּוִיָּה</b> f.—(1) <i>body</i> (pr. belly, like the Syr. ܓܰܘܳܐ Leib). Eze. 1:11, 23; Dan. 10:6. Gen. 47:18, “nothing remains … בִּלְתִּי אִם־גְּוִיָּתֵנוּ וְאַדְמָתֵנוּ but our bodies and our lands.” Neh. 9:37, מֹשְׁלִים עַל־גְּוִיֹּתֵנוּ וּבִבְהֶמְתֵּנוּ “they have dominion over our bodies and our cattle.”</p>
+<p>(2) <i>a dead body</i>, <i>corpse</i>, both of men, 1 Sa. 31:10, 12; Nah. 3:3; and of beasts, Jud. 14:8, 9.</p>
+@@ new | ? | ? | גּוּל
+<p><b>גּוּל</b> to rejoice, see <b>גִּיל</b>.</p>
+@@ new | ? | ? | גּוֹלָה
+<p><b>גּוֹלָה</b> f.—(1) part. act. f. of the verb גָּלָה No. 2; collect. <i>a band of exiles</i>, <i>exiles</i> (comp. sing. גּוֹלֶה an exile, 2 Sa. 15:19), Ezr. 1:11; 9:4; Jer. 28:6, Eze. 1:1; 3:11, 15; 11:24, 25; and used also of those who have again returned into their country, Ezr. 10:8 (Arab. جَالَةٌ and جَالِيَةٌ exiles).</p>
+<p>(2) abstr. <i>exile</i>, <i>migration</i>. 1 Chr. 5:22, עַד־הַגּוֹלָה “until the exile.” כְּלֵי הַגּוֹלָה “equipment for exile,” Eze. 12:7. הָלַךְ בַּגּוֹלָה Jer. 29:16, etc. “to go into exile.” בְּנֵי הַגּוֹלָה exiles; also, those who have returned from captivity, Ezr. 4:1; 6:19; 8:35.</p>
+@@ new | ? | ? | גּוֹלָן
+<p><b>גּוֹלָן</b> (“exile”), [<i>Golan</i>], pr. n. of a city of Bashan, afterwards in the tribe of Manasseh; a city of refuge, allotted to the Levites, Deut. 4:43; Josh. 20:8; 21:27 (where there is כתיב גּוֹלוֹן); 1 Ch 6:56. Josephus mentions both the city (calling it Γαυλάνη, Bell. Jud. i. 4, § 4, 8) and the adjoining region, Γαυλανῖτις, Archæol. viii. 2, § 3, 13, § 4, etc., which he places by the spring of Jordan and the sea of Galilee; elsewhere he comprehends it under the name of Batanea [Bashan]. This region is now called <i>Jaulân</i>.</p>
+@@ new | ? | ? | גּוּמָץ
+<p><b>גּוּמָץ</b> m. <i>a pit</i>; once found, Eccl. 10:8. (Syriac ܓܽܘܡܳܨܳܐ id.; Chald. גּוּמְצָא, כּוּמְצָא id., the letter ג being interchanged with כ.) The root גמץ is used in Syriac and Chaldee in the signification of <i>digging</i>.</p>
+@@ new | ? | ? | גּוּן
+<p><b>גּוּן</b> an unused root. Syr. ܓܽܘܢ colour, Ch. גְּוַן to colour, to dye. Hence—</p>
+@@ new | ? | ? | גּוּנִי
+<p><b>גּוּנִי</b> (“painted with colours”), [<i>Guni</i>], pr. n. m.—(1) Gen. 46:24; whence patron. of the same form (for גּוּנִיִּי), Nu. 26:48.—(2) 1 Ch. 5:15.</p>
+@@ new | ? | ? | גָּוַע
+<p><b>גָּוַע</b> inf. גְּוֹעַ and גּוֹעַ, fut. יִגְוַע, <span class="sc">to expire</span>, <span class="sc">to breathe out one’s life</span>, Gen. 6:17; 7:21; Nu. 17:27; especially poet. Job 3:11; 10:18; 13:19; 14:10; 27:5, etc.; sometimes with the addition of מוּת Gen. 25:8.</p>
+@@ new | ? | ? | גּוּף
+<p><b>גּוּף</b> i. q. Arab. جَافَ to be hollow (see under נָבַב No. 1). V. id. and to be, or to be hid away in the midst of any thing, Conj. II., <i>to shut a door</i> (pr. to cause that any thing within be hid away). So—</p>
+<p><span class="sc">Hiphil</span>, <i>to shut doors</i>, Neh. 7:3. Hence—</p>
+@@ new | ? | ? | גּוּפָה
+<p><b>גּוּפָה</b> f. <i>a body</i>, <i>corpse</i>, so called from the idea of being hollow, 1 Ch. 10:12, for גְּוִיָּה in the parallel place, 1 Sa. 31:12. Arab. جَوْفٌ cavity, belly, جِيفَةٌ corpse Rabbin. גּוּף body, person.</p>
+@@ new | ? | ? | גּוּר
+<p><b>גּוּר</b> i. q. Arab. جَارَ prop. <span class="sc">to turn aside from the way</span>, like זור; hence to turn aside to any one and in the common use of the language—</p>
+=== END LEAF 182 ===

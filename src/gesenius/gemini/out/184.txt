@@ -1,0 +1,33 @@
+=== LEAF 184 ===
+@@ cont | ? | ? | גּוֹרָל
+<p>prop. a little stone, pebble, κλῆρος, specially such as were used in casting lots.</p>
+<p>(1) <i>a lot</i>, Lev. 16:8, seq. Of casting lots, there are used the verbs נָתַן, הִטִּיל, הִפִּיל, הִשְׁלִיךְ, יָדַד, יָרָה (which see); of a lot cast, נָפַל Jon. 1:7; Eze. 24:6; of a lot coming forth from the shaken urn, there is said, עָלָה גוֹרָל עַל Lev. 16:9, and יָצָא גוֹרָל לְ Nu. 33:54; Josh. 19:1, seq. A thing concerning which lots are cast is construed with עַל Ps. 22:19; אֶל Joel 4:3.</p>
+<p>(2) <i>what falls to any one by lot, especially part of an inheritance, land which falls to any one by inheritance</i>; Jud. 1:3, עֲלֵה אִתִּי בְגוֹרָלִי “come up with me into my lot,” my portion received by lot, Isa. 57:6; Ps. 125:3. Metaph. <i>used of the lots assigned by God to men</i>, Ps. 16:5; Dan. 12:13, וְתַעֲמֹד לְגֹרָלְךָ “and thou shalt rise that thou mayest share in thy lot at the end of the days,” in the kingdom of the Messiah (compare Apoc. 20:6).</p>
+@@ new | ? | ? | גּוּשׁ, גִּישׁ
+<p><b>גּוּשׁ</b>, <b>גִּישׁ</b> <span class="sc">a clod</span> of earth, of dust. Once found in the Old Test. Job 7:5, קרי, לָבַשׁ בְּשָׂרִי רִמָּה וְגוּשׁ עָפָר כתיב, גִּישׁ “worms and clods of earth clothe (i. e. cover) my body;” referring to the ashy skin of a sick person, which being rough, and as it were scaly, may seem as if sprinkled with clods of earth; LXX. βώλακες γῆς; Vulg. <i>sordes pulveris</i>. The Talmudists use the same word of <i>a clod</i>, and <i>a lump resembling a clod</i>, Mishn. Tehor. 3, § 2, 5, § 1; see more in Thes. p. 276. Hence is derived denom. הִתְגּוֹשֵׁשׁ to wrestle, prop. to stir up the dust in wrestling (see נֶאֱבַק). The etymology is very obscure; Jo. Simonis thought גּוּשׁ and גִּישׁ were for נְגוּשׁ, נְגִישׁ from the root نَجِسَ to be unclean, filthy; whence نَجَاسَةٌ filth; I prefer regarding גּוּשׁ as i. q. نَجْس, whence also pr. n. גִּישָׁן.</p>
+@@ new | ? | ? | גֵּז
+<p><b>גֵּז</b> m. (from the root גָּזַז), pl. const. גִּזֵּי.—(1) [“<i>a shearing, meton.</i>”] <i>shorn wool of sheep, a fleece</i>; Deu. 18:4, רֵאשִׁית גֵּז צֹאנְךָ “the firstfruits of the fleece of thy sheep,” Job 31:20; compare גִּזָּה.</p>
+<p>(2) [“<i>a mowing, e. g.</i>”] <i>a mown meadow</i>, Ps. 72:6, Am. 7:1, גִּזֵּי הַמֶּלֶךְ “the king’s mowings.” This apparently signifies the firstfruits of the hay, which the kings of Israel perhaps required.</p>
+@@ new | ? | ? | גִּזְבָּר
+<p><b>גִּזְבָּר</b> m., Ezr. 1:8, <i>a treasurer</i>, the officer who had the charge of the royal treasures amongst the Persians, see under גַּנְזַךְ. Pl. Ch. גִּזְבָּרִין Ezr. 7:21; and by extruding the sibilant, גִּדָּבְרִין Dan. 3:2, 3; to this answers the Syriac ܓܰܙܳܒܳܪܳܐ, ܓܰܙܰܒܪܳܐ, ܓܰܢܙܰܒܪܳܐ, Pers. گنجوار, all of which are composed of גַּז, גַּנְז and the Persic syllable وار, ور (Germ. bar, in ehrbar, achtbar) which is used to form possessives.</p>
+@@ new | ? | ? | גָּזָה
+<p><b>גָּזָה</b> prop. <span class="sc">to cut</span>, like גָּזַז (which see); specially—</p>
+<p>(1) <i>to cut a stone, to form by cutting</i>, whence גָּזִית (Syr. ܓܙܳܐ to prune, to shear.)</p>
+<p>(2) Metaph. <i>to give, to divide out</i>, which is derived from the idea of cutting and sectioning out (Germ. zuschneiden, for zutheilen), just as ταμίας from τέמνειν. Especially like the syn. גָּמַל, used of favours conferred on any one; Ps. 71:6, מִמְּעֵי אִמִּי אַתָּה גוֹזִי “from my mother’s womb thou hast conferred favours upon me.” (Arab. جَزَا to give back; to pay, جَزَاءٌ retribution, penalty, reward.)</p>
+<p>Derivatives גָּזִית, and pr. n. גִּזּוֹן, גֹּזָה.</p>
+@@ new | ? | ? | גִּזָּה
+<p><b>גִּזָּה</b> f. i. q. גֵּז No. 1, <i>a fleece</i>, Jud. 6:39, 40; more fully גִּזַּת הַצֶּמֶר verse 37; Arab. جَزَّةٌ fleece.</p>
+@@ new | ? | ? | גֹּזָה
+<p><b>גֹּזָה</b> (of the form גֹּלָה, שִׁילֹה, perhaps “stone quarry”), pr. name of a place otherwise unknown, whence is derived Gent. גִּיזֹנִי [<i>Gizonite</i>], 1 Ch. 11:34, like גִּילֹנִי from גֹּלָה, שִׁילֹנִי from שִׁילֹה.</p>
+@@ new | ? | ? | גָּזַז
+<p><b>גָּזַז</b> <span class="sc">to cut</span>, as hay (see גֵּז); specially <span class="sc">to shear</span> a flock, Gen. 31:19; 38:12; 1 Sa. 25:4, 7; the hair, as in mourning, Job 1:20; Mic. 1:16; Syr., Ch., and Arab. جَزَّ id. (Kindred roots, all of which have the primary power of cutting, are גָּזָה, גָּזַם, גָּזַע, גָּזַל, גָּזַר and transp. גָּרַז, see under קָצַץ, חָצַץ, גָּדַד, חָדַד.) וַיָּגָז Nu. 11:31; see under the root גּוּז.</p>
+<p><span class="sc">Niphal</span> נָגֹז; pl. נָגֹזּוּ <i>to be shorn</i>, used of enemies, i. e. to be cut off, to be slain, Nah. 1:12; compare as to the metaphor, Isa. 7:20.</p>
+<p>Derivatives גֵּז, גִּזָּה, and —</p>
+@@ new | ? | ? | גָּזֵז
+<p><b>גָּזֵז</b> (“shearer”), [<i>Gazez</i>], pr. n. of two men, 2 Ch. 2:46.</p>
+@@ new | ? | ? | גָּזִית
+<p><b>גָּזִית</b> (from the root גָּזָה) <i>a cutting of stones</i>. Whence אַבְנֵי גָזִית 1 Kings 5:31, and simply גָּזִית <i>cut stones, especially squared</i>, Isa. 9:9; 1 Ki. 6:36; 7:9, 11, 12; Ex. 20:25.</p>
+@@ new | ? | ? | גָּזַל
+<p>I. <b>גָּזַל</b> fut. יִגְזֹל (kindred to גָּזַר).—(1) prop. <span class="sc">to strip off</span>, as skin from flesh, <span class="sc">to flay</span>, Mic. 3:2. (Arab. جَزَلَ to be galled and wounded, used of a beast of burden, geschunden seyn.) Hence—</p>
+<p>(2) <i>to pluck off, or away</i>, like Syr. transp. ܓܠܰܙ—(a) by open force, 2 Sa. 23:21, וַיִּגְזֹל אֶת־הַחֲנִית מִיַּד הַמִּצְרִי “he plucked the spear from the hand of the</p>
+=== END LEAF 184 ===

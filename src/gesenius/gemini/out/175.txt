@@ -1,0 +1,30 @@
+=== LEAF 175 ===
+@@ new | ? | ? | גִּבְעוֹן
+<p><b>גִּבְעוֹן</b> (“pertaining to a hill,” i. e. built on a hill), <i>Gibeon</i>, a great town of the Hivites (Josh. 10:2; 11:19), afterwards of the Benjamites (Josh. 18:25; 21:17), to be distinguished from the neighbouring towns Geba (גֶּבַע) and Gibeah (גִּבְעָה), and situated to the north [or rather <i>west</i>] of both. In the reigns of David and Solomon the holy tabernacle was there (1 Ki. 3:4, 5; 9:2). Gent. n. גִּבְעֹנִי 2 Sa. 21:1, seq. [now prob. el-Jîb الجيب Rob. ii. 137].</p>
+@@ new | ? | ? | גִּבְעֹל
+<p><b>גִּבְעֹל</b> quadril. m. <i>calix, corolla, of flowers</i> (Blüthenknospe), i. q. גָּבִיעַ <i>calix</i>, with ל added at the end, which sometimes appears to have a diminutive force; compare כַּרְמֶל, חַרְגֹּל (from חָרַג). Once used of flax, Ex. 9:31, “for the barley was in the ear וְהַפִּשְׁתָּה גִבְעֹל and the flax in the corolla,” i. e. the flax had the corollas of flowers. It is also used in the Mishnah in speaking of the <i>corollas of flowers</i> on the top of the stalks of hyssop, which almost look like ears (of corn), Para xi. § 7, 9, xii. § 2, 3, where the more learned of the Hebrews have long ago interpreted it rightly (see farther remarks in Thes. p. 261). The signification of <i>stalk</i> has been incorrectly attributed to this word in the Mishnah (after Buxtorf) by A. Th. Hartmann (Supplem. ad Lex. Nostr. ex Mischna, p. 10).</p>
+@@ new | ? | ? | גִּבְעַת
+<p><b>גִּבְעַת</b> (“hill”), a town of the tribe of Judah, Josh. 18:28 [see גִּבְעָה <i>c</i>].</p>
+@@ new | ? | ? | גָּבַר
+<p><b>גָּבַר</b> &amp; <b>גָּבֵר</b> 2 Sa. 1:23; fut. יִגְבַּר <span class="sc">to be strong, to prevail</span>. (The primary power is that of <i>binding</i>, kindred to כָּבַל, like جَبَرَ I., VII., VIII., to bind up anything broken, to make firm; this signification is applied to power and strength, as Conj. V., <i>to be strong, strengthened</i>; Syr. ܓܒܰܪ, ܐܶܬܓܰܒܰܪ to show oneself strong; Æth. ገብረ፡ to work, to make, which appears to be derived from power and strength. A cognate root is כָּבַר, كَبُرَ.) Const. abs. of an enemy prevailing, Ex. 17:11; of waters prevailing, Gen. 7:18, 19, 20, 24; of wealth, Job 21:7; followed by מִן <i>to be stronger than</i> any one, 2 Sa. 1:23; also followed by עַל Gen. 49:26.</p>
+<p><span class="sc">Piel</span>, <i>to make strong; robust, to strengthen</i>; Zec. 10:6, 12; Ecc. 10:10, חֲיָלִים יְגַבֵּר “to exert one’s strength.”</p>
+<p><span class="sc">Hiphil</span>.—(1) <i>to make strong, firm, to confirm</i>; Dan. 9:27, הִגְבִּיר בְּרִית לָרַבִּים “he shall confirm a covenant with many.”</p>
+<p>(2) intrans. <i>to prevail</i> (prop. to put forth strength; compare synn. הֶחֱזִיק, הֶאֱמִיץ and Lat. <i>robur facere</i>, Hirt. Bell. Afr. 85; Ital. <i>far forze</i>); Ps. 12:5, לִלְשֹׁנֵנוּ נַגְבִּיר “with our tongue will we prevail” (compare Isa. 28:15).</p>
+<p><span class="sc">Hithpael</span>—(1) <i>to show oneself strong</i>, followed by עַל Isa. 42:13.</p>
+<p>(2) <i>to be proud, insolent</i>, ὑβρίζειν, Job 36:9; followed by אֶל against any one, ib. 15:25. Arab. V. to be proud, contumacious, جَبَّارٌ proud, contumacious.</p>
+<p>[Derivatives, the following words, also גְּבוּרָה, גִּבּוֹר, Ch. גְּבִיר and גְּבִירָה.]</p>
+@@ new | ? | ? | גֶּבֶר
+<p><b>גֶּבֶר</b> pl. גְּבָרִים m.—(1) <i>a man, vir</i>, so called from strength, i. q. אִישׁ, a word with few exceptions (Deu. 22:5; 1 Ch. 24:4; 26:12; compare לִגְבָרִים), found only in poetry; in the Aramæan (גְּבַר, ܓܒܰܪ, ܓܰܒܪܳܐ) it is very widely used. Ps. 34:9, אַשְׁרֵי הַגֶּבֶר יֶחֱסֶה־בּוֹ “blessed is the <span class="sp">man</span> who trusteth in him;” Ps. 52:9; 94:12, etc.; לַגְּבָרִים, לִגְבָרִים man by man, Josh. 7:14, 17; 1 Ch. 23:3. Specially—(a) opp. to a woman, <i>a male</i>, Deu. 22:5; Jer. 30:6; 31:22; and even used of male offspring newly born; Job 3:3, “the night which said הֹרָה גָבֶר a <span class="sp">male</span> is conceived;” compare אִישׁ 1, <i>a</i>.—(b) opp. to wife, <i>a husband</i>, Prov. 6:34. Sometimes—(c) it denotes <i>the strength of a man</i>, Isa. 22:17, “behold Jehovah will cast thee טַלְטֵלָה גָבֶר with the casting of a man,” i. e. with a strong, most violent propulsion; Job 38:3; 40:7; Ps. 88:5; comp. אִישׁ 1, <i>d</i>.—(d) <i>man, homo</i>, opp. to God; compare אִישׁ 1, <i>e</i>, Job 4:17; 10:5; 14:10, 14.—(e) <i>a soldier</i> (compare אִישׁ 1, <i>l</i>), Jud. 5:30; compare Jer. 41:16, גְּבָרִים אַנְשֵׁי מִלְחָמָה.</p>
+<p>(2) i. q. אִישׁ No. 4, <i>every one, each</i>. Joel 2:8, גֶּבֶר בִּמְסִלָּתוֹ יֵלֵכוּן “each one shall go on in his own way.” Lam. 3:39 (in the second hemistich).</p>
+<p>(3) [<i>Geber</i>], pr. n. m. 1 Ki. 4:19; comp. 13.</p>
+@@ new | ? | ? | גְּבַר
+<p><b>גְּבַר</b> i. q. גֶּבֶר <i>a man</i>, in the Chaldee form, Ps. 18:26; in the parallel place, 2 Sa. 22:26, there is גִּבּוֹר.</p>
+@@ new | ? | ? | גְּבַר
+<p><b>גְּבַר</b> Ch. id. <i>a man</i>, Dan. 2:25; 5:11. Pl. גֻּבְרִין, גֻּבְרַיָּא (as if from גֻּבְרָא) <i>men</i>, Dan. 3:8, seq.; 6:6, seq.; etc.</p>
+@@ new | ? | ? | גִּבָּר
+<p><b>גִּבָּר</b> Ch. i. q. גִּבּוֹר pl. const. גִּבָּרֵי m. <i>a hero, a soldier</i>, Daniel 3:20. Also, Ezra 2:20 [<i>Gibbar</i>], apparently as the name of a town, for גִּבְעוֹן, compare Neh. 7:25.</p>
+@@ new | ? | ? | גַּבְרִיאֵל
+<p><b>גַּבְרִיאֵל</b> (“man of God”), <i>Gabriel</i>, one of the highest angels, Dan. 8:16; 9:21, comp. Luke 1 19.</p>
+@@ new | ? | ? | גְּבֶרֶת
+<p><b>גְּבֶרֶת</b> with suff. גְּבִרְתִּי (from the masc. גְּבִיר, for גְּבִירֶת), f. <i>lady, mistress</i>, opp. to handmaid, Gen</p>
+=== END LEAF 175 ===

@@ -1,0 +1,41 @@
+=== LEAF 179 ===
+@@ new | ? | ? | גְּדִלֵי
+<p><b>גְּדִלֵי!</b> (the actually occurring form), see [<b>גָּדִיל</b>].</p>
+@@ new | ? | ? | גְּדֻלָּה
+<p><b>גְּדֻלָּה</b> see <b>גְּדוּלָּה</b>.</p>
+@@ new | ? | ? | גְּדַלְיָה
+<p><b>גְּדַלְיָה</b> (“<span class="sp">whom Jehovah has made great</span>,” or strengthened, see the root No. <b>2</b>), <i>Gedaliah</i>, pr. n.—(1) of a governor of the Jews, appointed by Nebuchadnezzar, 2 Ki. 25:22, seq.; Jer. 40:5, seq.; 41:1, seq.; elsewhere גְּדַלְיָהוּ 39:14.—(2) Ezr. 10:18.—(3) Zep. 1:1.</p>
+@@ new | ? | ? | גְּדַלְיָהוּ
+<p><b>גְּדַלְיָהוּ</b> (id.), [<i>Gedaliah</i>], pr. n.—(1) m., Jer. 38:1.—(2) 1 Ch. 25:3, 9.—(3) see גְּדַלְיָה No. 1.</p>
+@@ new | ? | ? | גִּדַּלְתִּי
+<p><b>גִּדַּלְתִּי</b> [<i>Giddalti</i>], pr. n. of a son of Heman, 1 Ch. 25:4, 29.</p>
+@@ new | ? | ? | גָּדַע
+<p><b>גָּדַע</b> fut. יִגְדַּע.—(1) <span class="sc">to cut</span>, <span class="sc">to cut down</span>, <span class="sc">to prune</span>, prop. trees (see <span class="sc">Pual</span>), applied also to the slaughter of men, Isa. 10:33; Jud. 21:6. (Arabic جَدَعَ to cut off the hand, nose, ears, أَجْدَعُ mutilated. Kindred is גָּזַע, see more under גָּדַד). Once used of the beard of mourners as cut off, Isa. 15:2, כָּל־זָקָן גְּדוּעָה “<span class="sp">every beard cut off</span>,” or mutilated. In the place where this is copied, Jer. 48:37,we read, גְּרוּעָה <i>shorn</i>, but there is no need to regard this as the true reading in Isaiah, though it is found in 80 MSS.; for Jeremiah, as usual, substitutes for a word in little use another appropriate to the purpose. See my Comment on the passage. Comp. Gesch. d. Hebr. Sprache, p. 37, and above in שִׁישַׁק see p. <span class="sc">lxxxv</span>, A.</p>
+<p>(2) <i>to break</i> as a rod, Zec. 11:10, 14. <i>To break</i> any one’s <i>arm</i> (said of God), 1 Sa. 2:31; and any one’s <i>horn</i>, Lam. 2:3 (compare Ps. 75:11), figuratively <i>for to break his strength</i>, as also in Arabic.</p>
+<p><span class="sc">Niphal</span>, <i>to be cut down</i>, Isa. 14:12; 22:25; also <i>to be broken</i>, of horns, Jer. 48:25; of statues, Eze. 6:6.</p>
+<p><span class="sc">Piel</span> גִּדַּע, with distinct. acc. גִּדֵּעַ <i>to break, to break in pieces</i>, as bars, bolts, Isa. 45:2; horns, Ps. 75:11; the statues of idols, Deu. 7:5; 12:3.</p>
+<p><span class="sc">Pual</span>, <i>to be cut down</i> as a tree, Isa. 9:9.</p>
+<p>The Derivatives all follow immediately.</p>
+@@ new | ? | ? | גִּדְעוֹן
+<p><b>גִּדְעוֹן</b> (perhaps, “<span class="sp">cutter down</span>,” i. e. brave soldier, comp. Isa. 10:33), [<i>Gideon</i>], pr. n. of a judge of Israel, who delivered the people from the Midianitish bondage. Jud. chap. 6—8. <span class="sc">lxx</span>. Γεδεών.</p>
+@@ new | ? | ? | גִּדְעֹם
+<p><b>גִּדְעֹם</b> (“<span class="sp">cutting down</span>”), [<i>Gidom</i>], pr. n. of a place in the tribe of Benjamin, Jud. 20:45.</p>
+@@ new | ? | ? | גִּדְעֹנִי
+<p><b>גִּדְעֹנִי</b> (id. of the form יִדְעֹנִי), [<i>Gideoni</i>], pr. n. m. Num. 1:11; 2:22.</p>
+@@ new | ? | ? | גָּדַף
+<p><b>גָּדַף</b> pr. i. q. Arab. جَدَفَ to cut off (compare under גָּדַד), figuratively <span class="sc">to cut with opprobrious words</span>. So—</p>
+<p><span class="sc">Piel</span> גִּדֵּף <i>to reproach, to revile</i>. (Arab. Conj. II. Syr. Pael id.)—(<i>a</i>) men (see גְּדוּפִים), especially—(<i>b</i>) God, 2 Ki. 19:6, 22; Isa. 37:6, 23; Ps. 44:17. This may not only be done by words but also in action, when men, by boldly and determinedly sinning, mock God and his law. Num. 15:30; Eze. 20:27.</p>
+<p>Derivatives גְּדוּפָה, גְּדוּפִים.</p>
+@@ new | ? | ? | גָּדַר
+<p><b>גָּדַר</b> <span class="sc">to surround with a fence</span>, <span class="sc">hedge</span>, <span class="sc">wall</span>, hence <i>to erect a wall</i>. (Arab. جَدَرَ id. The primary sense is that of surrounding, fencing, see the kindred roots חָדַר ,חָצַר, &amp;c. under the word אָזַר page <span class="sc">xxvii</span>, A. Also אָטַר ,כָּתַר. The same stock is widely extended in the western languages, sometimes designating that which fences, and sometimes the space fenced off. Comp. in the Latin of the middle ages, <i>cadarum</i>, Ital. <i>catarata</i>, Germ. Gatter, Gitter; but more frequently with the letter <i>r</i> transposed, Gr. χόρτος, <i>hortus</i>, <i>cors</i>, <i>chors</i>, <i>cohors</i>, Germ. Garten, Gard, i. e. a fortified space, a fortress, as in the pr. n. <i>Stuttgard</i>, etc., Curt, Hürde, Slav. <i>gorod</i>, i. e. a fortified city [“comp. Russ. <i>Novogorod</i>”], etc. etc.) Part. גֹּדְרִים builders of the wall, 2 Ki. 12:13. Often used figuratively—(<i>a</i>) גָּדַר גָּדֵר עַל <i>to fortify with a wall</i>, to wall around, i. e. to set any one in safety, Eze. 13:5; comp. 22:30.—(<i>b</i>) גָּדַר בְּעַד פ׳ <i>to obstruct any one’s way</i> so that he cannot go out, Lam. 3:7, 9; Job 19:8; Hos. 2:8.</p>
+<p>Derivatives all follow immediately.</p>
+@@ new | ? | ? | גָדֵר
+<p><b>גָדֵר</b> c. (m. Eze. 42:7, f. Ps. 62:4).</p>
+<p>(1) <i>a wall</i>, Eze. 13:5; wall of a vineyard, Num. 22:24; Isa. 5:5.</p>
+<p>(2) <i>a place fortified with a wall</i>, Ezr. 9:9. (Arab. جِدْرٌ ,جِدَارٌ, hedge, wall, جَدِيرٌ, a place surrounded by a wall.)</p>
+@@ new | ? | ? | גֶּדֶר
+<p><b>גֶּדֶר</b> m.—(1) i. q. גָדֵר <i>wall, fence</i>. Twice found in const. state (comp. Lehrg. p. 565), Prov. 24:31; Eze. 42:10.</p>
+<p>(2) [<i>Geder</i>], pr. n. of a royal city of the Canaanites, Josh. 12:13; perhaps the same as גְּדֵרָה. [Gent. noun גְּדֵרִי 1 Ch. 27:28.]</p>
+@@ new | ? | ? | גְּדוֹר
+<p><b>גְּדוֹר</b> (“<span class="sp">hedge</span>,” “<span class="sp">wall</span>”), [<i>Gedor</i>], pr. n.—(1) of a town in the mountains of Judah, Josh. 15:58. [Now Jedûr, جُدُור Rob.ii. 338.]—(2) m. 1 Ch. 8:31; 9:37.</p>
+=== END LEAF 179 ===

@@ -1,0 +1,42 @@
+=== LEAF 180 ===
+@@ new | ? | ? | גְּדֵרָה
+<p><b>גְּדֵרָה</b> f. const. גִּדְרַת pl. const. גִּדְרוֹת, with suff. גִּדְרֹתָיו Ps. 89:41 (with Tzere impure comp. جَدِيرَةٌ).</p>
+<p>(1) <i>the wall of a city</i>, Ps. loc. cit.; more frequently <i>the fence of a vineyard</i>, Jer. 49:3; Nah. 3:17. It differs from a living hedge (מְשׂוּכָה), Isa. 5:5.</p>
+<p>(2) <i>a place fortified with a wall</i>, and i. q. Arab. جَدِيرَةٌ a fold for flocks, i. e. a stall erected in the fields, open above, walled all around, fully גִּדְרוֹת צֹאן Num. 32:16, 24, 36. As to the thing, compare Hom. Od. ix. 185. Hence with art. הַגְּדֵרָה [<i>Gederah</i>], pr. n. of a town in the plain country of the tribe of Judah, Josh. 15:36, perhaps the same as is elsewhere called בֵּית גָּדֵר. [“Comp. Pun. גדר i. e. <i>Gades</i> in Spain, see Monumm. Phœn. p. 304, seq.; also Γαδαρά a city of Peræa, Γαδαρηνὸς, Mat. 8:28.”] Gent. n. is גְּדֵרָתִי 1 Ch. 12:4.</p>
+@@ new | ? | ? | גְּדֵרוֹת
+<p><b>גְּדֵרוֹת</b> (“<span class="sp">folds</span>”), [<i>Gederoth</i>], Josh. 15:41, and with art. הַגְּדֵרוֹת 2 Ch. 28:18; also pr. n. of a town in the tribe of Judah.</p>
+@@ new | ? | ? | גְּדֵרוֹתַיִם
+<p><b>גְּדֵרוֹתַיִם</b> (“<span class="sp">two sheep-folds</span>,” comp. מִשְׁפְּתַיִם), [<i>Gederothaim</i>], pr. n. of a town in the plain country of the tribe of Judah, Josh. 15:36.</p>
+@@ new | ? | ? | גְּדֵרִי
+<p><b>גְּדֵרִי</b> [<i>Gederite</i>], Gent. n. from בֵּית־גָּדֵר or from גְּדֵר which see. 1 Ch. 27:28.</p>
+@@ new | ? | ? | גָּדַשׁ
+<p><b>גָּדַשׁ</b> i. q. Chald. גְּדַשׁ <span class="sc">to heap up, to fill</span>. Hence גָּדִישׁ which see.</p>
+@@ new | ? | ? | גֵּה
+<p><b>גֵּה</b> Eze. 47:13, an erroneous reading for זֶה as in verse 15, which is expressed in translating by the LXX., Vulg., Chald., and found in 14 MSS. Comp. under זֶה.</p>
+@@ new | ? | ? | גָּהָה
+<p><b>גָּהָה</b> pr. <span class="sc">to thrust away, to remove</span>, specially the bandage of a wound [“<i>to cure</i>”]. Hos. 5:13, וְלֹא־יִגְהֶה מִכֶּם מָזוֹר “he (the king of Assyria) shall not thrust away from you (the Jews) the bandage,” i. e. he shall not heal you, as in the other hemistich. (Syr. ܓܗܳܐ to withdraw, to flee. Aphel, to rest, to liberate; Arab. جَهَّ to repel.) The Hebrews explain גָּהָה by רָפָא. Hence—</p>
+@@ new | ? | ? | גֵּהָה
+<p><b>גֵּהָה</b> f. <i>removal of bandage</i>, i. e. <i>healing of a wound</i>. Prov. 17:22, לֵב שָׂמֵחַ יֵיטִיב גֵּהָה “a joyful heart gives a happy healing.” LXX. εὐεκτεῖν ποιεῖ. Comp. 16:24.</p>
+@@ new | ? | ? | גָּהַר
+<p><b>גָּהַר</b> <span class="sc">to bow oneself down, to prostrate neself, to lay oneself down</span>. 2 Ki. 4:34, 35, used of Elisha in the raising of the dead child, וַיִּגְהַר עָלָיו “and he bowed himself upon him.” 1 Ki. 18:42, וַיִּגְהַר אַרְצָה “and he cast himself down on the ground.” This signification, which the context almost demands, is expressed by all the ancient interpreters (except the Ch. and Arabic, 2 Ki.). The Syriac has the same word under the letters ܓܗܰܪ Ethpeal, to which answers the Ch. גְּהַן; see examples of the interchange of the letters ר and ן under the letter Nun.</p>
+@@ new | ? | ? | גֵּו
+<p><b>גֵּו</b> with suff. גֵּוִי m. <i>the back</i> (from the root גָּוָה No. I); in one phrase הִשְׁלִיךְ אַחֲרֵי גֵוֹ “to cast behind one’s back,” i. e. to neglect, to despise. 1 Ki. 14:9; Eze. 23:35; Neh. 9:26; comp. הִשְׁלִיךְ. The same is often used in Arabic, نبذ ورا ظهره, جعل بظهره.</p>
+@@ new | ? | ? | גֵּו
+<p><b>גֵּו</b> Chald. const. גּוֹ and גּוֹא with suff. גַּוֵּהּ, גַּוַּהּ mas. <i>middle, midst</i>, see גְּוָה No. I. (Syr. ܓܰܘ id. Arab. جَوّ inner part of a house, جَوّاً within.) Hence</p>
+<p>(a) בְּגוֹ, בְּגוֹא i. q. בְּתוֹךְ <i>in the midst</i>, and simply <i>in</i>. בְּגוֹ נוּרָא in the fire, Dan. 3:25; 4:7; 7:15. בְּגַוַּהּ in it, Ezr. 4:15. Ezr. 6:2, כֵּן כְּתִיב בְּגַוַּהּ דִּכְרוֹנָה “so in it (the book) was written a commentary.” Ezr. 5:7.
+—(b) לְגוֹא <i>into</i>, Dan. 3:6, 11, 15.—(c) מִן־גּוֹא “out of the midst,” Dan. 3:26.</p>
+@@ new | ? | ? | גַּו
+<p><b>גַּו</b> (for גָּוֶה, like בַּן for בָּנֶה from the root גָּוָה No. I.), const. גַּו; with suff. גַּוִּי, גַּוֶּךָ m.</p>
+<p>(1) <i>back</i>, Pro. 10:13; 19:29; 26:3; Isa. 50:6; 51:23; הִשְׁלִיךְ אַחֲרֵי גֵו Isa. 38:17; see under גֵּו.</p>
+<p>(2) [“<i>prop. belly</i>”], <i>middle, midst</i>; Job 30:5, מִן־גַּו יְגֹרָשׁוּ “they are driven from among (men).”</p>
+@@ new | ? | ? | גּוֹא
+<p><b>גּוֹא</b> see גֵּו Chald.</p>
+@@ new | ? | ? | גּוּב
+<p><b>גּוּב</b>—(1) i. q. جَابَ Med. Waw and Ye; <span class="sc">to cleave, to cut</span>; whence גַּב a plank. Hence—</p>
+<p>(2) <i>to dig a well</i>, like the Arab. Conj. VIII.; see גֵּב No. 2.</p>
+<p>(3) i. q. יָגַב <i>to plough, to cut</i> the ground with a plough; hence 2 Ki. 25:12 כתיב, גבים (גֹּבִים) <i>ploughmen</i>, in קרי, יֹוגְבִים.</p>
+@@ new | ? | ? | גּוֹב
+<p><b>גּוֹב</b> <i>a locust</i> (from גָּבָה which see), Nah. 3:17; pl. (or collect.) גּוֹבַי and גֹּבַי (for גּוֹבִים Lehrg. p. 523), Amos 7:1; Nah. 3:17, גּוֹב גּוֹבַי “the locust of locusts,” of a great abundance of them. Chald. גּוֹבָא, גּוּבָּא, גּוֹבַי; pl. גּוֹבָאֵי.</p>
+@@ new | ? | ? | גּוֹב
+<p><b>גּוֹב</b> (“<span class="sp">pit</span>”), [<i>Gob</i>], pr. n. of a place otherwise unknown, where David fought with the Philistines, 2 Sa. 21:18, 19.</p>
+=== END LEAF 180 ===

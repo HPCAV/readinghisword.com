@@ -1,0 +1,46 @@
+=== LEAF 188 ===
+@@ new | ? | ? | גִּיל
+<p><b>גִּיל</b> rarely <b>גּוּל</b> or <b>גּוֹל</b> (Pro. 23:24 כְּתִיב), fut. יָגִיל, apoc. יָגֶל, prop. <span class="sc">to go in a circle</span> (comp. גָּלַל, whence גִּיל), like the Arabic جَال Med. Waw <i>to dance</i> (compare חוּל and חָגַג); hence—</p>
+<p>(1) <i>to leap for joy, to rejoice</i>; poet. Job 3:22, הַשְּׂמֵחִים אֱלֵי־גִיל “those who rejoice even to exultation;” Isa. 49:13; 65:18, seq.; followed by בְּ of pers. or thing, concerning which we are glad, Psal. 9:15; 13:6; 21:2; 31:8; 149:2; also עַל Zeph. 3:17; גִּיל בַּיהוָֹה to rejoice in Jehovah, i. e. to delight in Him, especially on account of benefits bestowed by him, Isa. 29:19; 41:16; Joel 2:23; Ps. 35:9; 89:17. Rejoicing aud leaping for joy are sometimes ascribed also to inanimate things, Ps. 96:11; Isa. 35:1.</p>
+<p>(2) <i>to tremble</i>, as accompanied by the leaping and palpitation of the heart (see Job 37:1; Psal. 29:6; compare the roots חָגַג and חוּל. So Gr. ὀρχεῖται καρδία φόβῳ, Æschyl. Choeph. 164, 1022; ἡ καρδία πάλλει, πάλλει φόβῳ, Seidl. ad Eurip. Electr. 433; Lat. <i>cor salit</i>, Plaut.; and on the other hand פָּחַד, of the mind trembling for joy, Isa. 60:5; Jer. 33:9). Ps. 2:11, גִּילוּ בִּרְעָדָה “tremble with fear” [there is no need to depart from the common meaning]; Hos. 10:5, “for the people shall mourn on account of it (the calf), וּכְמָרָיו עָלָיו יָגִילוּ and the priests shall tremble for it.”</p>
+<p>The derivatives follow immediately.</p>
+@@ new | ? | ? | גִּיל
+<p><b>גִּיל</b> see אֲבִיגַיִל.</p>
+@@ new | ? | ? | גִּיל
+<p><b>גִּיל</b> m.—(1) prop. <i>a circle</i>, hence <i>age</i>, and meton. <i>cotemporaries</i>, i. q. דּוֹר, compare זְמָן; Dan. 1:10, הַיְלָדִים אֲשֶׁר כְּגִילְכֶם “the young men of your age.”</p>
+<p>Arab. جِيلٌ or جُيْلٌ i. q. דּוֹר, γενεά. In the Talmud, בֶּן גִּיל is, “a man born in the same hour, and with the same star as I.”</p>
+<p>(2) <i>exultation, rejoicing</i>, Hos. 9:1; Isa. 16:10; Jer. 48:33.</p>
+@@ new | ? | ? | גִּילָה
+<p><b>גִּילָה</b> f. i. q. גִּיל No. 2, <i>exultation, rejoicing</i>, Ps. 65:13; Isa. 35:2, גִּילַת וְרַנֵּן “rejoicing and shouting;” const. state for the absolute.</p>
+@@ new | ? | ? | גִּינַת
+<p>[<b>גִּינַת</b> <i>Ginath</i>, pr. n. m., 1 Ki. 16:22.]</p>
+@@ new | ? | ? | גִּיר
+<p><b>גִּיר</b> an unused root. Arab. جَارَ Med. Ye appears to have signified <i>to be hot, to boil up</i>; whence جَايِرٌ heat of the breast from anger, hunger, thirst. To this answers <i>gähren</i>, in other dialects <i>gohren, giehren</i>. Hence—</p>
+@@ new | ? | ? | גִּיר
+<p><b>גִּיר</b>, <b>גִּר</b> m. <i>lime</i>, so called from its effervescing when slacked, Isa. 27:9. Arab. جِيرٌ and جِيَّارٌ <i>quick lime</i>.</p>
+@@ new | ? | ? | גִּיר
+<p><b>גִּיר</b> Ch. emphat. גִּירָא id. Dan. 5:5; compare Isa 27:9; Amos 2:1, Targ.</p>
+@@ new | ? | ? | גִּיר
+<p><b>גִּיר</b> <i>a stranger</i>, i. q. גֵּר, 2 Ch. 2:16.</p>
+@@ new | ? | ? | גִּישׁ
+<p><b>גִּישׁ</b> see גּוּשׁ.</p>
+@@ new | ? | ? | גֵּישָׁן
+<p><b>גֵּישָׁן</b> (“filthy,” see גּוּשׁ), [<i>Gesham</i>], pr. n. m. 1 Ch. 2:47.</p>
+@@ new | ? | ? | גַּל
+<p><b>גַּל</b> m. pl. גַּלִּים (from the root גָּלַל).—(1) <i>a heap</i> of stones, commonly with the addition of אֲבָנִים Josh. 7:26. Often used of ruins, Isa. 25:2; pl. <i>heaps, ruins</i>; Jer. 9:10, נָתַתִּי אֶת־יְרוּשָׁלַ͏ִם לְגַלִּים “and I will make Jerusalem into ruins;” Jer. 51:37.</p>
+<p>(2) <i>fountain, spring, scaturigo</i>, Engl. <i>a well</i>, Cant. 4:12; see גָּלַל Niph. No. 2. Pl. <i>waves</i>, Wellen, Ps 42:8; 89:10; 107:25, 29. (Syr. ܓܰܠܳܐ a wave.)</p>
+@@ new | ? | ? | גֻּל
+<p><b>גֻּל</b> m., <i>bowl, oil-vessel</i> of a lamp, so called from its being round, i. q. גֻּלָּה No. 2, Zech. 4:2. Root גָּלַל to roll.</p>
+@@ new | ? | ? | גָּלָא
+<p><b>גָּלָא</b> see גָּלָה.</p>
+@@ new | ? | ? | גָּלַב
+<p><b>גָּלַב</b> an unused root, softened from גָּרַב <i>to scratch, to scrape the beard</i> (like the Germ. Balbier for Barbier), kindred to جَلَفَ <i>to scrape, to scrape off</i>, جَلَمَ <i>to shear wool</i>. Hence—</p>
+@@ new | ? | ? | גַּלָּב
+<p><b>גַּלָּב</b> m., <i>a barber</i>, Eze. 5:1. (Syriac ܓܰܠܳܒܳܐ a razor.)</p>
+@@ new | ? | ? | גִּלְבֹּעַ
+<p><b>גִּלְבֹּעַ</b> (“bubbling fountain,” from גַּל and בּוּעַ ebullition; see the root בּוּעַ), <i>Gilboa</i>, pr. n. of a mountain, or mountainous region, in the tribe of Issachar, where Saul was defeated and killed by the Philistines, 1 Sa. 28:4; 31:1; 2 Sa. 1:6, 21. From the etymology it would appear not improbable that this was properly the name of a fountain (Tubania), or of a village near a fountain, from which the neighbouring mountain had its name. Eusebius mentions a village called Γεβουέ (read Γελβουέ). [A village stands, on what appear to be these mountains, called Jelbôn جلبون, Rob. iii. 157.]</p>
+@@ new | ? | ? | גַּלְגַּל
+<p><b>גַּלְגַּל</b> pl. גַּלְגִּלִּים (from the root גָּלַל).—(1) <i>a wheel</i>, of a chariot, Isa. 5:28; Eze. 10:2, 6; 23:24; 26:10; of a well to draw water, Ecc. 12:6.</p>
+<p>(2) <i>a whirlwind</i>, Ps. 77:19; Eze. 10:13. (Syr. ܓܰܠܓܠܳܐ). Hence—</p>
+<p>(3) <i>straw, chaff, husk</i>, which is driven by a</p>
+=== END LEAF 188 ===

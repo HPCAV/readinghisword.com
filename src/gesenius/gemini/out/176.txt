@@ -1,0 +1,29 @@
+=== LEAF 176 ===
+@@ cont | ? | ? | גְּבֶרֶת
+<p>16:4, 8, 9; 2 Ki. 5:3; Prov. 30:23. גְּבֶרֶת מַמְלָכוֹת the lady of kingdoms, Isa. 47:5, 7.</p>
+@@ new | ? | ? | גָּבַשׁ
+<p><b>גָּבַשׁ</b> a root not used as a verb, i. q. Arab. جَبَسَ, جَمَسَ <i>to congeal, to freeze with cold</i>; whence אֶלְגָּבִישׁ and גָּבִישׁ. [Also, pr. n. מִגְבִּישׁ.]</p>
+@@ new | ? | ? | גִּבְּתוֹן
+<p><b>גִּבְּתוֹן</b> (“<span class="sp">a lofty place</span>,” “<span class="sp">an acclivity</span>,” compare Chald. גִּבְּתָא), [<i>Gibbethon</i>], pr. n. of a town of the Philistines, situated in the tribe of Dan, Josh. 19:44; 21:23; 1 Ki. 15:27; called by Eusebius, Γαβαθὼν τῶν Ἀλλοφύλων, by Josephus, Γαβαθώ.</p>
+@@ new | ? | ? | גָּג
+<p><b>גָּג</b> const. גַּג with suff. גַּגִּי, with ה parag. גַּגָּה Josh. 2:6; pl. גַּגּוֹת m.</p>
+<p>(1) <span class="sc">the roof</span> of a house, flat, as is usual in the East, Josh. 2:6, 8; 1 Sa. 9:25, 26; Prov. 21:9, etc. Used of the roof of a tower, Jud. 9:51; of a temple, Jud. 16:27.</p>
+<p>(2) <i>the surface of the altar</i>, Ex. 30:3; 37:26.—Some derive it from جَجَّ <i>to spread out</i>, but this root originates in an error of Golius and Castell, who wrote جَجَّ for جَحَّ <i>to spread out</i>, see the Kamûs, p. 269; Calc. comp. page 223. I suppose, however, that גָּגַג had nearly the same meaning as נָחַח, جَحَّ, whence جَحٌّ a plain, the plain surface of any thing; comp. سَطْحٌ a roof, from سَطَحَ to spread out.</p>
+<p>[“Note. The suggestion of Redslob is not improbable, that גָּג may be for גַּנְגַּ גַּנְגָּ, and this from גָּנַן; as שָׁרְשָׁה from שָׁרְשְׁרָה; כַּרְךְ, كرك, from כַּרְכָּר; Γολγοθᾶ, Arab. جلجة, from גֻּלְגֹּלֶת.”]</p>
+@@ new | ? | ? | גַּד
+<p><b>גַּד</b> m.—(1) <i>coriander seed</i>, so called from its furrowed and striped grains; see the root גָּדַד No. 1, Ex. 16:31; Nu. 11:7; LXX., Vulg. κόριον, κορίανον, <i>coriandrum</i>; and so the other Eastern interpreters, except Ch., Sam.; and similar to this was the Punic usage, of which Dioscorides says (iii. 64), Αἰγύπτιοι ὄχιον, ”Ἄφροι (i. e. Pœni) Γοίδ.</p>
+<p>(2) i. q. גָּד No. 1, <i>fortune</i>; with art., specially <i>the divinity of Fortune</i>, worshipped by the Babylonians and by the Jews exiled among them; elsewhere called Baal (see בַּעַל, בֵּל), i. e. the planet Jupiter, regarded in all the East as the giver of good fortune (السعد الاكبر the greater good fortune). Isa. 65:11. In the other hemistich, there is mentioned מְנִי, prob. the planet Venus, called in the East, the lesser good fortune; see under this word. I have treated of these religions at greater length on Isa. vol. ii. p. 283, seq. 335, seq. Well rendered by the LXX. Τύχη. Vulg. <i>Fortuna</i>. Compare בַּעַל גָּד page cxxxi, B.</p>
+@@ new | ? | ? | גָּד
+<p><b>גָּד</b> m.—(1) <i>fortune</i>, i. q. גַּד No. 2; compare the root No. 3. (Arab. جَدٌّ and Syr. ܓܰܕܳܐ id. جَدَّ to be fortunate, rich; جَدِيدٌ fortunate.) Gen. 30:11. כתיב, בָּגָד. LXX. ἐν τύχῃ. Vulg. <i>feliciter</i>, sc. this happens to me. קרי, בָּא גָד “<span class="sp">fortune has come</span>.”</p>
+<p>(2) <i>Gad</i>, pr. n.—(a) of a son of Jacob, taking his name from good fortune (Gen. 30:11); although, Gen. 49:19, allusion is made to another signification of it. [The Scripture account <i>must be the correct one</i>.] He was the ancestor of the tribe of the same name, whose limits are described in the mountains of Gilead (Deut. 3:12, 16), between Manasseh and Reuben, Josh. 13:24—28; compare Nu. 32:34, 35, 36; Eze. 48:27, 28. נַחַל הַגָּד “<span class="sp">the stream of Gad</span>,” i. e. Jabbok (not Arnon), 2 Sa. 24:5. Gent. noun is גָּדִי (different from גְּדִי), mostly collect. הַגָּדִי Gadites, Deu. 3:12; Josh. 22:1.—(b) a prophet who flourished in the time of David, 1 Sa. 22:5; 2 Sa. 24:11, seq.</p>
+@@ new | ? | ? | גְּדָבְרִין
+<p><b>גְּדָבְרִין</b> Ch. see below גִּזְבָּר.</p>
+@@ new | ? | ? | גַּדְגַּד
+<p><b>גַּדְגַּד</b> quadril. Æthiop. <i>guadguada</i>, to beat, to thunder. Hence—</p>
+@@ new | ? | ? | גֻּדְגֹּדָה
+<p><b>גֻּדְגֹּדָה</b> (perhaps, “<span class="sp">thunder</span>”), [<i>Gidgad</i>], pr. n. whence חֹר הַגֻּדְגֹּד Nu. 33:32, name of a station of the Israelites, i. q. גֻּדְגֹּדָה Deu. 10:7.</p>
+@@ new | ? | ? | גָּדַד
+<p><b>גָּדַד</b> fut. יָגֹד—(1) <span class="sc">to cut into, to cut</span>; Arab. جَدَّ <i>to prune a vine, to cut cloth from the loom</i>. Compare Ch. גְּדַד. (Kindred roots are גָּדָה, גָּדַע. This signification of cutting, hewing, belongs to the syllable גד in common with the sibilated זד, see זָדַד, from which it springs, by taking the sibilant away: both of these are softened forms from the harsher syllables קץ, קש, כס, חץ, חז, and (with the sibilant taken away) קט, קד, כט, חד; in all of which there is the power of cutting : see the roots גָּזַז, קָצַץ, חָצַץ, קָדַד, חָדַד. In the Indo-Germanic languages, compare <i>cædo</i>, <i>scindo</i>, σχίζω for σχίδω, Pers. چيدن <i>to cleave</i>, خودن i. q. Engl. <i>to cut</i>.) From the idea of cutting is—</p>
+<p>(2) <i>to penetrate, to break in upon</i>, i. q. גּוּד. Ps. 94:21, followed by עַל. Hence גְּדוּד and <span class="sc">Hithpoel</span>.</p>
+<p>From the idea of cutting off, defining, is—</p>
+=== END LEAF 176 ===

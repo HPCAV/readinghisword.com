@@ -1,0 +1,37 @@
+=== LEAF 186 ===
+@@ cont | ? | ? | גְּזַר
+<p>of birth, by various arts of computation and divining (Numeri Babylonii, Hor. Carm. i. 11, 2), determined the fate of individuals. Dan. 2:27; 4:4; 5:7, 11. Comp. Ch. גְּזֵירָא decree, in the Rabb. used of the divine decree, fate. גְּזִירָן the art of casting nativities, on which comp. my Comment. on Isa. vol. ii. p. 349.</p>
+<p><span class="sc">Ithpeal</span>, <i>to be cut off</i>, 3 pret. fem. אִתְגְּזֶרֶת Dan. 2:45, and in the Hebrew manner, הִתְגְּזֶרֶת verse 34.</p>
+@@ new | ? | ? | גֶּזֶר
+<p><b>גֶּזֶר</b> (1) <i>a piece, a part</i>, pl. גְּזָרִים <i>parts of victims</i>, Gen. 15:17; <i>the parts of the divided sea</i>, Psalm 136:13.</p>
+<p>(2) <i>Gezer</i> [<i>Gazer</i>], (prob. “<span class="sp">place cut off</span>,” “<span class="sp">precipice</span>”), pr. n. of a city, formerly a royal city of the Canaanites (Josh. 10:33; 12:12); situated in the western border of the tribe of Ephraim (Joshua 16:3); allotted to the Levites (Josh. 21:21); although the ancient inhabitants were not expelled (Joshua 16:10; Jud. 1:29). Laid waste by the Egyptians, but restored by Solomon (1 Ki. 9:15—17).</p>
+@@ new | ? | ? | גְּזֵרָה
+<p><b>גְּזֵרָה</b> f. once found Lev. 16:22, אֶל־אֶרֶץ גְּזֵרָה “into a desert land.” The same thing is expressed in verses 10, 21, and 22, fin. הַמִּדְבָּרָה. LXX. εἰς γῆν ἄβατον. Vulg. <i>in terram solitariam</i>. It properly denotes, <i>land eaten off, naked, devoid of herbage</i>, from the signification of eating (see the root No. 3); like the Arabic جَرْزٌ, جَرَزٌ, see Kamûs, p. 699, Syriac ܓܰܙܪܳܐ barren.</p>
+@@ new | ? | ? | גְּזֵרָה
+<p><b>גְּזֵרָה</b> const. גְּזֵרַת Ch. f. <i>decree, sentence of God, of angels</i> [?], Dan. 4:14, 21. Frequently in Targ. Comp. the root No. 4, and Syr. ܓܙܳܪܬܳܐ.</p>
+@@ new | ? | ? | גִּזְרָה
+<p><b>גִּזְרָה</b> f.—(1) <i>the form, figure of a man</i>, so called from cutting and forming; comp. קֶצֶב from קָצַב, and French <i>taille</i>. Lam. 4:7. To this answers Arabic جَرْزٌ.</p>
+<p>(2) <i>a part of the sanctuary at Jerusalem</i>; as far as may be collected from the not very clear words, Eze. 41:12—15; 42:1, 10, 13; <i>an area or inclosure in the northern part of the temple, a hundred cubits long and broad, surrounded with a particular building</i> (בִּנְיָה, בִּנְיָן), <i>with cells</i> (לְשָׁכוֹת) <i>at the side</i>. LXX. τὸ ἀπόλοιπον.</p>
+@@ new | ? | ? | גִּזְרִי
+<p><b>גִּזְרִי</b> 1 Sa. 27:8 קרי (גרזי כתיב), [<i>Gizrites</i>], pr. n. of a people defeated by David while he sojourned amongst the Philistines, prob. inhabitants of the city Gezer (גֶּזֶר).</p>
+@@ new | ? | ? | גָּחוֹן
+<p><b>גָּחוֹן</b> m. <i>the belly</i> of reptiles, Lev. 11:42; of serpents, Genesis 3:14, so called from its being bent, curved (see the root גָּחַן), comp. Germ. Bauch, from <i>beugen, bücken</i>.</p>
+@@ new | ? | ? | גֵּיחֲזִי
+<p><b>גֵּיחֲזִי</b>, <b>גֵּחֲזִי</b> (“<span class="sp">valley of vision</span>”), [<i>Gehazi</i>], pr. n. of the servant of Elisha, 2 Ki. 4:12, seq.; 5:20, seq.</p>
+@@ new | ? | ? | גָּחַל
+<p><b>גָּחַל</b> an unused root, prob. i. q. Arabic جَحَمَ (ל and מ being interchanged), <i>to light a fire</i>, Med. Damma <i>to burn, to flame</i>, whence جَحِيمٌ <i>a great fire burning vehemently</i>, Gehenna, from the primary stock חַם, חָמַם. Hence—</p>
+@@ new | ? | ? | גַּחֶלֶת
+<p><b>גַּחֶלֶת</b> f. pl. גֶּחָלִים, גַּחֲלֵי (f. Eze. 1:13), <i>a live coal</i> (different from פֶּחָם a black coal, Prov. 26:21). Job 41:13; Prov. 6:28; Isa. 44:19, fully גַּחֲלֵי אֵשׁ Lev. 16:12. Poet. <i>live coals</i> are used for <i>lightnings</i>, 2 Sa. 22:9, 13. Hence used of punishments sent by God, Ps. 140:11. “Live coals upon the head,” a proverbial expression for any thing very troublesome, which gives any one very great pain and torment. Prov. 25:21, “if thine enemy hunger, feed him; if he thirst, give him drink. 22. ... thou wilt heap coals of fire on his head;” i. e. so thou wilt overwhelm him with very heavy cares, and he will be ashamed of his enmity against thee; comp. Rom. 12:20. In like manner the Arabs say figuratively “coals of the heart, fire of the liver,” to denote burning cares, and a mind heated and suffused with shame. Compare my remarks on this expression in Rosenmüller, Rep. i. page 140, and in the Lond. Classical Journal, No. 54, p. 244. Elsewhere <i>a live coal</i>, which alone remains to keep in fire, like the Gr. ζώπυρον, denotes the only hope of a race almost destroyed, 2 Sa. 14:7.</p>
+@@ new | ? | ? | גַּחַם
+<p><b>גַּחַם</b> i. q. Arabic جَحَمَ <i>to flame</i> (see גָּחַל); whence—</p>
+@@ new | ? | ? | גַּחַם
+<p><b>גַּחַם</b> [<i>Gaham</i>], pr. n. of a son of Nahor, Gen. 22:24, perh. called i. q. أَجْحَمُ <i>having flaming eyes</i>.</p>
+@@ new | ? | ? | גָּחַן
+<p><b>גָּחַן</b> i. q. Ch. גְּחַן, Syr. ܓܗܰܢ <i>to bend, to bow oneself down</i>. Hence גָּחוֹן.</p>
+@@ new | ? | ? | גַּחַר
+<p><b>גַּחַר</b> an unused root. Arab. جَحَرَ <i>to hide oneself</i>, جُحْرٌ <i>a hiding-place</i>. Hence—</p>
+@@ new | ? | ? | גַּחַר
+<p><b>גַּחַר</b> (“<span class="sp">hiding-place</span>”), [<i>Gahar</i>], pr. n. m. Ezr. 2:47; Neh. 7:49.</p>
+@@ new | ? | ? | גַּי
+<p><b>גַּי</b> see גַּיְא.</p>
+=== END LEAF 186 ===

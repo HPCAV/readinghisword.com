@@ -1,0 +1,40 @@
+=== LEAF 177 ===
+@@ cont | ? | ? | גָּדַד
+<p>(3) the signification of <i>lot</i> and <i>fortune</i> (compare מָנָה No. 2), whence, Heb. גַּד, גָּד <i>fortune</i>.</p>
+<p><span class="sc">Hithpoel</span>—(1) <i>to cut oneself, to make incisions on one’s skin</i>, as in mourning, Jer. 16:6; 41:5; 47:5; or as afflicting the body for any cause, Deut. 14:1; 1 Ki. 18:28.</p>
+<p>(2) reflect. of Kal No. 2, sich drängen, zusammendrängen, <i>to crowd in great numbers into one place</i>, Jer. 5:7; Mic. 4:14.</p>
+<p>Derivatives, גַּד, גָּד, גְּדוּד, and pr. n. גָּד, גַּדִּיאֵל, מִגְדּוֹ.</p>
+@@ new | ? | ? | גְּדַד
+<p><b>גְּדַד</b> Ch. <i>to cut, to cut down a tree</i>. Imp. גֻּדּוּ Dan. 4:11, 20. Comp. Heb. No. 1.</p>
+@@ new | ? | ? | גָּדָה
+<p><b>גָּדָה</b> see חֲצַר גַּדָּה.</p>
+@@ new | ? | ? | גָּדָה
+<p><b>גָּדָה</b> an unused root, which had the sense of <i>cutting, cutting off</i>, and <i>plucking away</i>, like the kindred גָּדַד, which see. Hence גְּדִי a kid, so called from cropping, and—</p>
+@@ new | ? | ? | גָּדָה
+<p><b>גָּדָה</b> or <b>גֶּדָה</b> pl. constr. גְּדוֹת <i>banks</i> (of a river), Josh. 3:15; 4:18; Isa. 8:7, so called because they are torn away and broken down by the water. Comp. חָפַף and חֹף, حَافَّة shore, from חָפַף to rub away, to wash off, جَلَمَة bank, from جَلَم to cut off (whence also, جَلَم a kid), comp. Gr. ἀκτή, ἀγή, from ἄγνυμι, ῥηγμίν, ῥαχία, from ῥήγνυμι. (Chald. גּוּדָא wall, stone wall, also bank, as if wall of the sea. Arab. جَدٌّ shore, also called from the idea of cutting off.)</p>
+@@ new | ? | ? | גְּדוּד
+<p><b>גְּדוּד</b> pl. גְּדוּדִים and גְּדוּדוֹת m.</p>
+<p>(1) <i>incision, cutting</i> (from the root גָּדַד).—(<i>a</i>) of the skin, Jer. 48:37.—(<i>b</i>) of a field, <i>a furrow</i>, Ps. 65:11.</p>
+<p>(2) <i>a troop, band of soldiers</i> (pr. a cutting in), so called from the form [“as intended to cut or break in upon the enemy”], like the Lat. <i>acies</i>, especially of light armed troops foraging. Gen. 49:19, גָּד גְּדוּד יְגוּדֶנּוּ “troops shall invade Gad.” This is to be understood of the nomadic Arabs in the neighbourhood of Gad. 2 Ki. 5:2, אֲרָם יָצְאוּ גְדוּדִים “the Syrians had made an incursion in bands.” 1 Sa. 30:8, 15, 23; 2 Sa. 3:22. בְּנֵי הַגְּדוּד “sons, i. e. soldiers, of a band,” 2 Ch. 25:13; poet. בַּת גְּדוּד Mic. 4:14. Used of a troop of robbers, Hos. 7:1; 1 Ki. 11:24. גְּדוּדֵי יְהוָֹה “the bands of Jehovah,” used of angels, Job 25:3; of the troops of ills sent by him, Job 19:12.</p>
+<p>Syr. ܓܽܘܕܳܐ a troop, a band of soldiers.</p>
+@@ new | ? | ? | גָּדוֹל
+<p><b>גָּדוֹל</b> rarely defect. גָּדֹל Gen. 1:16; constr. גְּדוֹל, גְּדַל, three times in קרי גְּדָל־ Psal. 145:8; Nah. 1:3 Pro. 19:19.</p>
+<p>(1) <i>great, of magnitude and extent</i>, הַיָּם הַגָּדוֹל Nu. 34:6 [“הָאָדָם הַגָּדוֹל בָּעֲנָקִים <i>a large (tall) man among the Anakim</i>, Josh. 14:15”]; <i>of number and multitude</i>, as גּוֹי גָּדוֹל Gen. 12:2; <i>of violence, as of joy</i>, Neh. 8:12 ; .<i>of mourning</i>, Gen. 50:10; <i>of importance</i>, Gen. 39:9; Joel 2:11; Gen. 29:7, עוֹד הַיּוֹם גָּדוֹל “as yet the day is great,” i. e. there is yet much day left. French, <i>grand jour</i>; Germ. hoch am Tage; LXX. ἔτι ἐστὶν ἡμέρα πολλή. Subst. גְּדֹל זְרוֹעֲךָ <i>magnitude of thy arm</i>; Ex. 15:16. Plur. גְּדֹלוֹת <i>great actions, things done nobly, especially of God</i>, Job 5:9; 9:10; 37:5.</p>
+<p>Specially—(<i>a</i>) <i>elder, eldest</i>. Gen. 10:21, אֲחִי יֶפֶת הַגָּדוֹל “the <span class="sp">eldest</span> brother of Japhet” [this should be, “the brother of Japhet the eldest;” see the accents]; Gen. 27:1, בְּנוֹ הַגָּדֹל “his eldest son;” Gen. 27:42.—(<i>b</i>) <i>great of power, nobility, wealth, powerful</i>. Ex. 11:3; 2 K. 5:1; Job 1:3. הַכֹּהֵן הַגָּדוֹל “the great (i. e. the high) priest,” Hag. 1:1, 12, 14. Pl. גְּדֹלִים <i>nobles</i>, Pro. 18:16; גְּדֹלֵי הָעִיר 2 Ki. 10:6, 11.</p>
+<p>(2) <i>proud</i>, compare <span class="sc">Hithpael</span>, No. 2. Ps. 12:4, לָשׁוֹן מְדַבֶּרֶת גְּדֹלוֹת “a tongue speaking <span class="sp">proud</span> things,” i. e. magniloquent, impious things (compare Dan. 7:8, 11, 20; 11:36; Apoc. 13:5, and Gr. μέγα εἰπεῖν, Od. xvi. 243, xxii. 288).</p>
+@@ new | ? | ? | גְּדוּלָּה
+<p><b>גְּדוּלָּה</b>, <b>גְּדוּלָה</b> (for copies differ, see J. H. Mich. on 2 Sam. 7:23; 1 Ch. 17:19), and <b>גְּדֻלָּה</b> f. a word especially belonging to the later Hebrew.</p>
+<p>(1) prop. <i>magnitude, greatness</i>, concr. <i>great actions</i>, 2 Sa. 7:23; 1 Ch. 17:19. Pl. גְּדֻלּוֹת 1 Ch. 17:19, 21 and Ps. 145:6 כתיב.</p>
+<p>(2) <i>magnificence, majesty</i> of God, Ps. 145:3; of a king, Est. 1:4; Ps. 71:21.</p>
+@@ new | ? | ? | גִּדּוּף
+<p><b>גִּדּוּף</b> only in plur. גִּדּוּפִים Isa. 43:28; Zeph. 2:8, and גְּדֻפוֹת Isa. 51:7, <i>reproaches</i>. Root גָּדַף.</p>
+@@ new | ? | ? | גְּדוּפָה
+<p><b>גְּדוּפָה</b> f. id. Eze. 5:15.</p>
+@@ new | ? | ? | גָּדִי
+<p><b>גָּדִי</b>—(1) patron. from גָּד <i>a Gadite</i>, see גָּד No. 2, <i>a</i>.</p>
+<p>(2) <i>Gadi</i>, pr. n. m. 2 Ki. 15:14.</p>
+@@ new | ? | ? | גַּדִּי
+<p><b>גַּדִּי</b> (“fortunate,” from גַּד, גָּד), [<i>Gaddi</i>], pr. n. m. Nu. 13:11.</p>
+@@ new | ? | ? | גְּדִי
+<p><b>גְּדִי</b> m. <i>a kid</i>, so called from cropping the herbage; see the root גָּדָה. (Arab. جَدْىٌ id. جَدْيَةٌ a female goat), Gen. 38:23; Ex. 23:19; Deut. 14:21; more fully called גְּדִי עִזִּים “a kid of the goats,” Gen. 38:17, 20. Pl. גְּדָיִים 1 Sa. 10:3; גְּדָיֵי עִזִּים Gen. 27:9, 16.</p>
+=== END LEAF 177 ===

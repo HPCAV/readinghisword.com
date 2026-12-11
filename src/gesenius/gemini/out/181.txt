@@ -1,0 +1,30 @@
+=== LEAF 181 ===
+@@ new | ? | ? | גּוֹג
+<p><b>גּוֹג</b> <i>Gog</i>, pr. n.—(1) of the prince of the land of Magog (אֶרֶץ הַמָּגוֹג), Eze. 38:2, 3, 14, 16, 18; 39:1, 11; also of the Rossi, Moschi, and Tibareni, who is to come with great forces from the extreme north (38:15; 39:2), after the exile (38:8, 12), to invade the holy land, and to perish there, as prophesied by Ezekiel; see מָגוֹג. Otherwise Apoc. 20:8, Γώγ equally with Magog, seems to be the name of a region not of a prince, as amongst the Arabians يَاجُوج. [Gog and Magog in Apoc. belong to a different time to those spoken of in Ezekiel, so that it is in vain to point out a discrepancy.]—(2) of a Reubenite, 1 Ch. 5:4.</p>
+@@ new | ? | ? | גּוּד
+<p><b>גּוּד</b> i. q. גָּדַד No. 2, <span class="sc">to press</span>, <span class="sc">urge</span> upon any one, <span class="sc">to invade</span> him, Gen. 49:19; Hab. 3:16.</p>
+@@ new | ? | ? | גָּוָה
+<p>I. <b>גָּוָה</b> &amp; <b>גָּוַו</b> an unused root, of the same sense as גָּבַב <i>to be elevated, to rise up, like a back or hump</i>. For the derivatives which partly follow the analogy of verbs ע״ע, partly of verbs ל״ה (גֵּו, גֵּוִי; גַּו for גְּוָה, גְּוִיָּה, גַּבָּה), have the signification both of <i>back</i> (see גַּב) and of <i>belly</i> (see גּוֹ), which latter is applied to <i>middle</i> (compare بَطْنٌ belly middle, interior, بَاطِنٌ within) [“From the belly comes then the word for <i>body</i>; see גֵּוָה, גְּוִיָּה, and this idea is then transferred to the signification of <i>people</i>, see גּוֹי.” Ges. add ]</p>
+@@ new | ? | ? | גָּוָה
+<p>II. <b>גָּוָה</b>, <b>גָּיָה</b> &amp; <b>גָּיַא</b> roots also unused [omitted in Ges. corr.], which appear to have had the sense of <i>flowing together</i>; transferred from water to men, whence גּוֹי people, prop. confluence of men [but see above]; גַּיְא, גַּי a valley so called from the confluence of water there. Kindred are the Arab. جَوَى seq. ب and Conj. IV. to gather camels together to the water, جِوَاءٌ, valley, level country, also جَاءَ to come, جَأْجَأَ to gather camels together to the water, جَيَّةٌ, جَيْئَةٌ, contr. جَيَّةٌ a place where water flows together, a valley, a low region.</p>
+@@ new | ? | ? | גֵּוָה
+<p>I. <b>גֵּוָה</b> f., i. q. גֵּו <i>body</i>, Job 20:25. Root גָּוָה No. I.</p>
+@@ new | ? | ? | גֵּוָה
+<p>II. <b>גֵּוָה</b> f. contr. for גַּאֲוָה (from the root גָּאָה).—(1) <i>lifting up, exaltation</i>; Job 22:29, כִּי הִשְׁפִּילוּ וַתֹּאמֶר גֵּוָה “when (men) act humbly, thou commandest lifting up,” i. e. thou liftest up the modest, meek men. Commonly rendered, “when thy ways are humbled (verse 28), thou shalt say, lifting up,” i. e. thou presently perceivest thy state, from the lowest to become most prosperous.</p>
+<p>(2) <i>pride, arrogance</i>, Jer. 13:17; Job 33:17.</p>
+@@ new | ? | ? | גֵּוָה
+<p><b>גֵּוָה</b> Ch. <i>pride</i>, Dan. 4:34.</p>
+@@ new | ? | ? | גּוּז
+<p><b>גּוּז</b> (kindred to גָּזַז) pr. to cut in pieces; hence—</p>
+<p>(1) <span class="sc">to pass through, to pass over, or away</span>, i. q. Arab. جَازَ Med. Waw, Syr. ܓܳܙ to pass away, to fail; Ps. 90:10, כִּי־גָז חִישׁ וַנָּעֻפָה “for it (human life) soon passes away, and we fly away.”</p>
+<p>(2) caus. <i>to cause to pass away, to bring over</i>; Num. 11:31, “a wind went forth from Jehovah וַיָּגָז שַׂלְוִים מִן־הַיָּם and brought quails from the sea;” LXX. ἐξεπέρασεν, Vulg. <i>detulit</i>, the Hebrew interpreters, <i>and cut off from the sea</i>; compare גָּזַז. As to the word גּוֹזִי Ps. 71:6, see the root גָּזָה.</p>
+@@ new | ? | ? | גּוֹזָל
+<p><b>גּוֹזָל</b> m., <i>a young bird</i>, of a dove, Gen. 15:9; of an eagle, Deu. 32:11, both so called from chirping (see the root גָּזַל No. II.). Arab. جَوْزَلٌ the young of a dove and other birds of that kind, Syriac transp. ܙܽܘܓ݂ܠܳܐ.</p>
+@@ new | ? | ? | גּוֹזָן
+<p><b>גּוֹזָן</b> (from the root גּוּז, as גּוֹלָן from גָּלָה, perhaps “stone quarry”), <i>Gozan</i>, <i>Gauzanitis</i>, a region of Mesopotamia subject to the Assyrians (2 Ki. 19:12; Isa. 37:12), situated on the river Habor (2 Ki. 17:6; 18:11; 1 Ch. 5:26), whither a part of the ten tribes were carried away by Shalmanezar; Greek Γαυζανῖτις, now called <i>Kaushan</i>, 2 Ki. 17:6; compare Ptol. v. 18; 1 Ch. loc. cit. indeed in the word— ‘וַיְבִיאֵם לַחְלַח וְחָבוֹר וְהָרָא וּנְהַר גּוֹזָן Habor is separated from the river of Gozan, by the word וְהָרָא, so that it might seem to be different; but I have no doubt that this is to be attributed to the negligence of the writer. [If this means the writer of the book, it is not to be borne, for no inspired writer can be safely thus charged; <i>transcribers</i> may err.]</p>
+@@ new | ? | ? | גּוֹחַ
+<p><b>גּוֹחַ</b> see גִּיחַ.</p>
+@@ new | ? | ? | גּוֹי
+<p><b>גּוֹי</b> with suff. 1 pers., once גּוֹיִי Zeph. 2:9; pl. גּוֹיִם; const. גּוֹיֵי; sometimes in כתיב, גֹּיִים Ps. 79:10; Gen. 25:23, m.</p>
+<p>(1) <i>a people</i>, prop. a confluence of men, from the root גָּוָה No. II. [“Prop. it would seem <i>body</i>, <i>corpus</i>, from the root גָּוָה which see; and then transferred to a <i>body politic</i>, or <i>whole people</i>; compare Lat. <i>corpus reipublicæ</i>, <i>populi</i>, <i>civitatis</i>, in Cicero and Livy.”] The word is general, and used of the nations at large, and also (which should not have been doubted by some interpreters) of the Israelites, e. g. Isaiah 1:4</p>
+=== END LEAF 181 ===
