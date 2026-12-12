@@ -2,7 +2,7 @@
 //
 // The text of each language is in build/gospel/<code>.json, all with the same structure as en.json.
 // Scripture is quoted word for word from a public-domain Bible in each language (Neno for Swahili and
-// the IRV for Hindi and Tamil are CC BY-SA 4.0, credited on the page). English quotes the Berean Standard Bible.
+// the IRV for Hindi, Tamil and Telugu are CC BY-SA 4.0, credited on the page). English quotes the Berean Standard Bible.
 // Every Scripture reference links to that passage in the Study Tools (/study/?ref=…).
 // The page is static and reads fine without JavaScript; the bridge drawing is inline SVG so it prints
 // and works offline. Public domain (CC0).
