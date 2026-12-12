@@ -336,11 +336,14 @@ html:not(.js) .js-only { display: none !important; }
 .lang-menu summary svg, .lang-pop svg { display: block; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.15); flex: none; }
 .lang-menu .car { font-size: 11px; }
 .lang-pop { position: absolute; right: 0; top: calc(100% + 6px); z-index: 50; background: #fff; border: 1px solid var(--line); border-radius: 12px;
-  box-shadow: 0 12px 32px rgba(17,31,51,.18); padding: 6px; min-width: 220px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+  box-shadow: 0 12px 32px rgba(17,31,51,.18); padding: 6px; min-width: 220px; column-count: 3; column-gap: 2px; width: max-content;
+  max-width: calc(100vw - 24px); max-height: calc(100vh - 90px); overflow-y: auto; }
+/* Dick, Dec 12, 2026: languages run down in columns (keeps the regional order) and never run off the screen */
+.nav .lang-pop a { break-inside: avoid; }
 .nav .lang-pop a { display: flex; align-items: center; gap: 9px; padding: 8px 10px; border-radius: 8px; color: var(--ink); font-size: 14px; font-weight: 500; white-space: nowrap; }
 .nav .lang-pop a:hover { background: var(--paper); color: var(--navy); }
 .nav .lang-pop a[aria-current] { background: #eef2f7; color: var(--navy); font-weight: 600; }
-@media (max-width: 560px) { .lang-pop { position: fixed; top: auto; left: 10px; right: 10px; min-width: 0; margin-top: 6px; } .nav .lang-pop a { white-space: normal; } }
+@media (max-width: 560px) { .lang-pop { position: fixed; top: auto; left: 10px; right: 10px; min-width: 0; margin-top: 6px; column-count: 2; width: auto; max-height: calc(100vh - 120px); } .nav .lang-pop a { white-space: normal; } }
 @media print { .lang-menu { display: none !important; } }
 
 /* "Use this lesson": study, print, copy, download */
