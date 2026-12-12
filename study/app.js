@@ -954,13 +954,15 @@
     { id: "BSA", name: "Bib Sen An (Haitian Creole)", live: true, lang: "ht", notice: "Bib Sen An, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "IRV", name: "इंडियन रिवाइज्ड वर्जन (Hindi IRV)", live: true, lang: "hi", notice: "Indian Revised Version (Hindi) © Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "HCV", name: "सरल हिन्दी बाइबल (Hindi Contemporary Version)", live: true, lang: "hi", notice: "Biblica® Open Hindi Contemporary Version™ © 1978, 2009, 2016, 2019 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
+    { id: "TAIRV", name: "இண்டியன் ரிவைஸ்டு வெர்ஸன் (Tamil IRV)", live: true, lang: "ta", notice: "Indian Revised Version (Tamil) © 2017, 2019 Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
+    { id: "TEIRV", name: "ఇండియన్ రివైజ్డ్ వెర్షన్ (Telugu IRV)", live: true, lang: "te", notice: "Indian Revised Version (Telugu) © 2017, 2019 Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "AVD", name: "ترجمة فاندايك (Smith–Van Dyck, Arabic)", live: true, lang: "ar", notice: "ترجمة سميث وفاندايك (1865): ملك عام (public domain)." },
     { id: "ONAV", name: "كتاب الحياة (Arabic Contemporary Version)", live: true, lang: "ar", notice: "Biblica® Open New Arabic Version (Ketab El Hayat) © 1988, 1997, 2012 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." }
   ];
   // Live translations need the server-side api.php (on the real site), not the private preview.
   var LIVE_OK = !/claude|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname);
   function trShort(id) { return id === "NASB20" ? "NASB 2020" : id === "RVR1995" ? "RVR 1995" : id === "RVR1909" ? "RVR 1909" : id === "JND" ? "Darby (FR)" : id === "LUT1912" ? "Luther 1912" : id === "ELB1905" ? "Elberfelder" : id === "OCCB" ? "当代译本" : id === "OCCBT" ? "當代譯本" : id === "BLT" ? "Bíblia Livre" : id === "DB1885" ? "Diodati" : id === "PCV1939" ? "Canisius 1939" : id === "SV" ? "Statenvertaling" : id === "UBG" ? "Biblia Gdańska" : id === "ALM1911" ? "Almeida 1911" : id === "KP1905" ? "Куліш–Пулюй" : id === "ONPU" ? "НПУ 2022" : id === "VI1934" ? "KT 1934" : id === "OVCB" ? "Hiện Đại" : (TR_SHORT[id] || id); }
-  var TR_SHORT = {"LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
+  var TR_SHORT = {"TAIRV": "IRV தமிழ்", "TEIRV": "IRV తెలుగు", "LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
   function isLive(id) { return LIVE.some(function (t) { return t.id === id; }); }
   // Public-domain Bibles kept on this server as study/<dir>/<Book>.json: read directly (not through api.php), so the
   // service worker can store them and they work offline once a book is saved (Dec 5, 2026, for readers in China).
@@ -968,7 +970,7 @@
     // Dec 5, 2026: the free (public-domain and open-licence) versions that used to come only through API.Bible, now as
     // files from eBible.org. A book a file lacks (BLT's Old Testament, Canisius' Daniel) still comes through api.php.
     "RVR1909": "rv1909", "JND": "jnd", "LUT1912": "lut1912", "ELB1905": "elb1905", "OCCB": "occb", "OCCBT": "occbt", "BLT": "blt", "DB1885": "db1885",
-    "PCV1939": "pcv1939", "UBG": "ubg", "ONPU": "onpu", "VI1934": "vi1934", "OVCB": "ovcb", "ONEN": "onen", "BSA": "bsa", "IRV": "irv", "HCV": "hcv", "ONAV": "onav"};
+    "PCV1939": "pcv1939", "UBG": "ubg", "ONPU": "onpu", "VI1934": "vi1934", "OVCB": "ovcb", "ONEN": "onen", "BSA": "bsa", "IRV": "irv", "HCV": "hcv", "ONAV": "onav", "TAIRV": "tairv", "TEIRV": "teirv"};
   // The Bibles built into the chapter data, also as plain per-book files, so any free version can be downloaded on its own
   var BUILTINDIR = {"KJV": "kjv", "BSB": "bsb", "WEB": "web", "ASV": "asv", "YLT": "ylt", "Darby": "darby", "Geneva": "geneva", "DRC": "drc"};
   function plainDir(id) { return LOCALDIR[id] || BUILTINDIR[id] || null; }
