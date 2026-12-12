@@ -33,7 +33,7 @@ const STATIC_FILES = ['style.css', 'site.js', 'config.js', 'favicon.svg', 'favic
   'icon-512.png', 'favicon.ico', 'manifest.json', 'dick-clark.jpg', 'LICENSE',
   'icons/icon-96.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png', 'icons/maskable-512.png',
   // email header graphics, one per language (backend/Code.gs EMAIL_HEADERS_)
-  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ar.png'];
+  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-ar.png'];
 // The whole site is one installable app: /manifest.json and /sw.js (scope /) cover /, /lessons/, /series/ and
 // /study/ (the Study Tools, deployed separately to the same docroot; nothing here writes or deletes /study/).
 
@@ -143,7 +143,18 @@ async function loadOutlines(API, lessons) {
 async function loadTranslations(lessons) {
   for (const lang of TR_LANGS) {
     const base = `${SITE}/study/data/outlines/${lang}/`;
-    const have = new Set(await getJson(base + 'index.json'));
+    let idx;
+    try { idx = await getJson(base + 'index.json'); }
+    catch (e) {
+      // A language whose translations aren't published yet (a 404, and none ever cached) just gets no pages;
+      // any other failure still stops the build.
+      const dir = join(TR_CACHE, lang);
+      if (/HTTP 404/.test(e.message) && !(existsSync(dir) && (await readdir(dir)).length)) {
+        console.log(`Translated outlines (${lang}): none published yet`); continue;
+      }
+      throw e;
+    }
+    const have = new Set(idx);
     await mkdir(join(TR_CACHE, lang), { recursive: true });
     let n = 0;
     await mapLimit(lessons.filter((l) => have.has(l.url)), 8, async (l) => {
@@ -232,7 +243,7 @@ const altsFor = (path) => (LOCALIZED.includes(path)
    The AI translations made for the Study Tools' commentary panel (/study/data/outlines/<lang>/, see
    claude/readinghisword-setup.md) also become /<lang>/lessons/<slug>/ and /<lang>/series/<slug>/ pages.
    TR_LANGS lists the languages that get them; TR_PAGES maps an English path to its translated copies. */
-const TR_LANGS = ['es', 'fr', 'de', 'zh', 'pt', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ar'];
+const TR_LANGS = ['es', 'fr', 'de', 'zh', 'pt', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ta', 'ar'];
 const TR_PAGES = new Map();
 const TR = {
   es: { note: 'Traducido del inglés con IA; el bosquejo en inglés es el original.', english: 'Leer en inglés', inSeries: 'En esta serie', prev: '← Anterior', next: 'Siguiente →', use: 'Usar esta lección', study: 'Estudiar {ref}', print: 'Imprimir bosquejo', series: 'Serie {n}', enOnly: 'solo en inglés', seriesNote: 'Las lecciones traducidas se abren en español; las demás, en inglés.', plan: 'Plan de lectura', planP: 'Reciba el resto de esta serie por correo (en inglés), a partir de aquí.', planBtn: 'Empezar desde esta lección' },
@@ -250,6 +261,8 @@ const TR = {
   ht: { note: 'Tradui soti nan angle avèk IA; plan an angle a se orijinal la.', english: 'Li l an angle', inSeries: 'Nan seri sa a', prev: '← Anvan', next: 'Apre →', use: 'Sèvi ak leson sa a', study: 'Etidye {ref}', print: 'Enprime plan an', series: 'Seri {n}', enOnly: 'an angle sèlman', seriesNote: 'Leson ki tradui yo louvri an kreyòl; lòt yo an angle.', plan: 'Plan lekti', planP: 'Resevwa rès seri sa a pa imèl (an angle), kòmanse isit la.', planBtn: 'Kòmanse ak leson sa a' },
   hi: { note: 'यह रूपरेखा अंग्रेज़ी से AI द्वारा अनूदित है; अंग्रेज़ी रूपरेखा मूल है।', english: 'अंग्रेज़ी में पढ़ें', inSeries: 'इस शृंखला में', prev: '← पिछला', next: 'अगला →', use: 'इस पाठ का उपयोग करें', study: '{ref} का अध्ययन करें', print: 'रूपरेखा छापें', series: 'शृंखला {n}', enOnly: 'केवल अंग्रेज़ी में', seriesNote: 'जिन पाठों का हिन्दी अनुवाद है वे हिन्दी में खुलते हैं; बाकी अंग्रेज़ी में।', plan: 'पठन योजना', planP: 'इस शृंखला के बाकी पाठ ईमेल से (अंग्रेज़ी में), यहाँ से आरम्भ करके।', planBtn: 'इस पाठ से आरम्भ करें',
     bible: 'बाइबल के उद्धरण: <cite>पवित्र बाइबल, इंडियन रिवाइज्ड वर्ज़न (IRV) हिन्दी</cite>, 2019, Bridge Connectivity Solutions, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>।' },
+  ta: { note: 'இந்தக் குறிப்புரை AI மூலம் ஆங்கிலத்திலிருந்து மொழிபெயர்க்கப்பட்டது; ஆங்கிலக் குறிப்புரையே மூலம்.', english: 'ஆங்கிலத்தில் வாசியுங்கள்', inSeries: 'இந்தத் தொடரில்', prev: '← முந்தையது', next: 'அடுத்தது →', use: 'இந்தப் பாடத்தைப் பயன்படுத்துங்கள்', study: 'ஆய்வு செய்யுங்கள்: {ref}', print: 'குறிப்புரையை அச்சிடுங்கள்', series: 'தொடர் {n}', enOnly: 'ஆங்கிலத்தில் மட்டும்', seriesNote: 'மொழிபெயர்க்கப்பட்ட பாடங்கள் தமிழில் திறக்கும்; மற்றவை ஆங்கிலத்தில்.', plan: 'வாசிப்புத் திட்டம்', planP: 'இந்தத் தொடரின் மீதமுள்ள பாடங்களை இங்கிருந்து தொடங்கி மின்னஞ்சலில் (ஆங்கிலத்தில்) பெறுங்கள்.', planBtn: 'இந்தப் பாடத்திலிருந்து தொடங்குங்கள்',
+    bible: 'வேதாகம மேற்கோள்கள்: <cite>இண்டியன் ரிவைஸ்டு வெர்ஸன் (IRV) தமிழ்</cite>, 2019, Bridge Connectivity Solutions, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.' },
   ar: { note: 'تُرجم من الإنجليزية بالذكاء الاصطناعي؛ المخطط الإنجليزي هو الأصل.', english: 'اقرأ بالإنجليزية', inSeries: 'في هذه السلسلة', prev: '→ السابق', next: 'التالي ←', use: 'استخدم هذا الدرس', study: 'ادرس {ref}', print: 'اطبع المخطط', series: 'السلسلة {n}', enOnly: 'بالإنجليزية فقط', seriesNote: 'الدروس المترجمة تُفتح بالعربية، والباقي بالإنجليزية.', plan: 'خطة القراءة', planP: 'استلم بقية هذه السلسلة بالبريد الإلكتروني (بالإنجليزية) بدءًا من هنا.', planBtn: 'ابدأ من هذا الدرس' },
 };
 // Book names in each language, from the Study Tools' language packs (study/i18n.js), for headings like "रोमियों 1".
@@ -455,6 +468,7 @@ const AUTHOR_LINK = {
   'pt-PT': 'Sobre o autor, Dick Clark →', it: 'L’autore, Dick Clark →', nl: 'Over de auteur, Dick Clark →',
   pl: 'O autorze, Dick Clark →', uk: 'Про автора, Дік Кларк →', vi: 'Về tác giả, Dick Clark →',
   sw: 'Kuhusu mwandishi, Dick Clark →', ht: 'Konsènan otè a, Dick Clark →', hi: 'लेखक के बारे में, डिक क्लार्क →',
+  ta: 'ஆசிரியரைப் பற்றி, டிக் கிளார்க் →',
   ar: 'عن الكاتب، ديك كلارك ←',
 };
 function lessonsPage(lib, all, lang = 'en') {
