@@ -1,0 +1,47 @@
+=== LEAF 195 ===
+@@ cont | ? | ? | גַּן
+<p>seq. גַּן יָרָק a garden of herbs, Deut. 11:10; 1 Ki. 21:2. גַּן עֵדֶן the garden of Eden planted by God, Gen. 3:24; Joel 2:3; also called גַּן אֱלֹהִים Eze. 28:13; 31:8, 9; and גַּן יְהוָֹה Gen. 13:10; Isa. 51:3. <i>A garden enclosed</i>, Cant. 4:12; figuratively used of a chaste woman. Plur. גַּנִּים Cant. 4:15; 6:2.</p>
+@@ new | ? | ? | גָּנַב
+<p><b>גָּנַב</b> fut. יִגְנֹב — (1) <span class="sc">to steal, to take away by theft, secretly</span>. (This verb appears to be denominative from the Arab. جَنْبٌ a side, Ch. גַּב and prop. equivalent to, <i>to put aside</i>; Germ. auf die Seite bringen.) [“Compare Sanscrit <i>parçvaka</i> thief, from <i>parçva</i> side.”] Hence جنب has many significations taken from the idea of side, to break a side, to take from the side.) Followed by an acc. of thing, Gen. 31:19, 30, 33; and person, 2 Sa. 19:42; Deu. 24:7; Job 21:18, וּכְמֹץ גְּנָבַתּוּ סוּפָה “and like the chaff, which the wind driveth away;” 27:20. Part. pass. with Yod parag. גְּנֻבְתִי Gen. 31:39.</p>
+<p>(2) <i>to deceive</i>, like the Gr. κλέπτειν. Gen. 31:27, וַתִּגְנֹב אֹתִי “thou hast deceived me.” Especially followed by לֵב prop. <i>to deceive any one’s heart</i>, i. e. understanding, like κλέπτειν νόον, Hom. Il. xiv. 227. Gen. 31:20, וַיִּגְנֹב יַעֲקֹב אֶת־לֵב לָבָן “and Jacob deceived Laban;” verse 26. See L. de Dieu, on Gen. loc. cit., and John 10:24.</p>
+<p><span class="sc">Niphal</span> pass. of No. 1, Ex. 22:11.</p>
+<p><span class="sc">Piel</span> i. q. Kal.—(1) <i>to steal</i>, Jer. 23:30.</p>
+<p>(2) followed by לֵב <i>to deceive</i>, 2 Sa. 15:6.</p>
+<p><span class="sc">Pual</span> pass. Job 4:12, אֵלַי דָּבָר יְגֻנָּב “an oracle was brought to me by stealth,” or secretly. Inf. absol. גֻּנֹּב Gen. 40:15.</p>
+<p><span class="sc">Hithpael</span>, <i>to do by stealth</i>, followed by a gerund, 2 Sa. 19:4, וַיִּתְגַּנֵּב הָעָם בַּיּוֹם הַהוּא לָבוֹא הָעִיר “and the people that day went by stealth into the city.” (Syr. ܐܶܬܓܢܶܒ to steal oneself away.) Hence—</p>
+@@ new | ? | ? | גַּנָּב
+<p><b>גַּנָּב</b> m. <i>a thief</i>, Ex. 22:1, 6, 7. Also—</p>
+@@ new | ? | ? | גְּנֵבָה
+<p><b>גְּנֵבָה</b> f. <i>something stolen, theft</i>, Ex. 22:3.</p>
+@@ new | ? | ? | גְּנֻבַת
+<p><b>גְּנֻבַת</b> (“theft”), [<i>Genubath</i>], pr. n. m. 1 Ki. 11:20.</p>
+@@ new | ? | ? | גַּנָּה
+<p><b>גַּנָּה</b> fem. from גַּן <i>a garden</i>, Isa. 1:30; Job 8:16. Pl. גַּנּוֹת Am. 4:9; 9:14. Root גָּנַן.</p>
+@@ new | ? | ? | גִּנָּה
+<p><b>גִּנָּה</b> fem. id., but only found in the later Hebrew [?]. Est. 1:5; 7:7, 8; Cant. 6:11. Root גָּנַן.</p>
+@@ new | ? | ? | גָּנַז
+<p><b>גָּנַז</b> an unused root, i. q. Arab. جنز and Ch. גְּנַז to hide, to lay up in store. Kindred roots are כָּנַס, כנז, כנס, כָּנַשׁ, and transp. נָכַס, סָכַן, חָסַן, خَزَنَ. Hence—</p>
+@@ new | ? | ? | גְּנָזִים
+<p><b>גְּנָזִים</b> const. st. גִּנְזֵי — (1) <i>treasures</i>, Esther 3:9; 4:7.</p>
+<p>(2) <i>chests</i>, in which precious wares are kept, Eze. 27:24.</p>
+@@ new | ? | ? | גִּנְזִין
+<p><b>גִּנְזִין</b> Ch. pl. m. <i>treasures</i>, Ezr. 7:20. בֵּית גִּנְזַיָּא <i>treasury</i>. Ezr. 5:17; 6:1. Compare גִּזְבַּר.</p>
+@@ new | ? | ? | גַּנְזַךְ
+<p><b>גַּנְזַךְ</b> m. pl. ־ִים <i>treasuries</i> of the temple, 1 Ch. 28:11. (The termination ָךְ, ַךְ is found also in other Chaldee words, as דָּךְ, אֲלַךְ. Comp. Lehrg. p. 516.)</p>
+@@ new | ? | ? | גָּנַן
+<p><b>גָּנַן</b> (kindred to כָּנַן, עָנַן), prop. <span class="sc">to cover, to cover over</span>, i. q. Arabic جَنَّ, figuratively, <i>to protect</i>; always used of God as protecting men, followed by עַל, like verbs of covering (see עַל No. 2, <i>a</i>). 2 Ki. 20:6, וְגַנּוֹתִי עַל־הָעִיר הַזֹּאת “and I will protect this city,” Isa. 37:35; 38:6; אֶל 2 Ki. 19:34. Pret. וְגַנּוֹתִי; inf. absol. גָּנוֹן Isa. 31:5.</p>
+<p><span class="sc">Hiphil</span>, fut. יָגֵן, i. q. Kal, Isa. 31:5; Zec. 9:15 (followed by עַל); 12:8 (followed by בְּעַד, see בְּעַד No. 4).</p>
+<p>Derivatives, גַּן, גַּנָּה, גִּנָּה, מָגֵן, מְגִנָּה.</p>
+@@ new | ? | ? | גְּנַף
+<p><b>גְּנַף</b> see Ch. גַּף.</p>
+@@ new | ? | ? | גִּנְּתוֹן
+<p><b>גִּנְּתוֹן</b> (“gardener”), [<i>Ginnethon</i>], pr. n. m. Neh. 10:7; 12:16. Verse 4, incorrectly reads גִּנְּתוֹי.</p>
+@@ new | ? | ? | גָּעָה
+<p><b>גָּעָה</b> <span class="sc">to low</span> as an ox, an onomatopoetic root, 1 Sa. 6:12; Job 6:5. Talmud, id. Syr. ܓܥܳܐ to cry out, to vociferate. To this answers the Gr. γοάω, Sanscr. <i>gau</i>, Malab. <i>ko</i>, Persic کاو ,گاو <i>kau</i>, <i>gau</i>, ox; Latin <i>ceva</i>, i. e. <i>vacca</i>, Columella, vi. 24, fin. In the Germanic languages, Ko, Cow, Kuh, a cow, from its lowing. Hence—</p>
+@@ new | ? | ? | גֹּעָה
+<p><b>גֹּעָה</b> (“lowing”), [<i>Goath</i>], pr. n. of a place near Jerusalem, Jer. 31:39.</p>
+@@ new | ? | ? | גָּעַל
+<p><b>גָּעַל</b> <span class="sc">to loathe, to reject with loathing, to cast away</span> (Ch. Ithpeal, <i>to be unclean, impure</i>, see גָּאַל No. II.; whence the notion of loathing may be derived, that is, to regard as impure, foul, comp. זָהַם). There often occurs גָּעֲלָה נַפְשִׁי אֵת “my soul loatheth any thing,” Lev. 26:11, 15, 30, 43; followed by בְּ Jer. 14:19; and without נֶפֶשׁ Lev. 26:44; Eze. 16:45.</p>
+<p><span class="sc">Niphal</span>, <i>to be cast away</i>. 2 Sa. 1:21, כִּי שָׁם נִגְעַל מָגֵן גִּבּוֹרִים “for there the shield of the mighty was cast away;” “<i>ibi enim abjectus est clypeus heroum</i>,’ as well in the Vulg., LXX. προσωχθίσθη.</p>
+<p><span class="sc">Hiphil</span> i. q. Kal, Job 21:10, שׁוֹרוֹ עִבַּר וְלֹא יַגְעִל “his cow conceiveth and casteth not,” does not suffer</p>
+=== END LEAF 195 ===

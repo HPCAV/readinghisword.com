@@ -1,0 +1,30 @@
+=== LEAF 196 ===
+@@ cont | ? | ? | גָּעַל
+<p>abortion. Vulg. “<i>bos eorum concepit, et non abortivit;</i>” so also Aqu., Symm., LXX. I prefer however, “<i>taurus ejus init vaccam, neque abjicit,</i>” sc. <i>semen;</i> i. e. the coitus is not fruitless, the cows conceive; so that the fruitful breeding would be spoken of in the former hemistich, in the latter the prosperous birth.</p>
+@@ new | ? | ? | גַּעַל
+<p><b>גַּעַל</b> (“<span class="sp">loathing</span>”), [<i>Gaal</i>], pr. n. m. Jud. 9:26, 28, 30.</p>
+@@ new | ? | ? | גֹּעַל
+<p><b>גֹּעַל</b> <i>loathing;</i> Eze. 16:5, בְּגֹעַל נַפְשֵׁךְ “with the loathing of thy soul,” i. e. so that thou mightest loathe thyself, i. q. בְּגָעֳלֵךְ; not as others take it, “with the loathing of thy life.”</p>
+@@ new | ? | ? | גָּעַר
+<p><b>גָּעַר</b> fut. יִגְעַר <span class="sc">to rebuke, to reprove</span> any one, as a father a son, Gen. 37:10, וַיִּגְעַר בּוֹ אָבִיו “and his father reproved him.” Ruth 2:16; Jer. 29:27. Const. with an acc. and בְּ. (Syr. ܓܥܰܪ id., Æth. ገዐረ፡ <i>to cry out.</i> Allied is the Arab. جَارَ <i>to low</i>, to ask with a loud voice, to entreat with groans and cries.) Often used of God rebuking his enemies, Isa. 17:13; 54:9; Ps. 9:6; 68:31; 119:21; especially that he may restrain them and deter them from wicked efforts, Zec. 3:2, יִגְעַר יְהוָֹה בְּךָ הַשָּׂטָן “the Lord rebuke thee, Satan!” i. e. restrain, deter thee; Mal. 3:11, גָּעַרְתִּי לָכֶם בָּאֹכֵל “I have rebuked for you (for your benefit) the devourer,” i. e. voracious and hurtful animals; Mal. 2:3, הִנְנִי גֹעֵר לָכֶם אֶת־הַזֶּרַע “behold I will rebuke for you the seed,” i. e. I will prohibit the seed from entering into your barns: I will refuse you your harvest. It is also applied to the sea, which, when rebuked by God, dries up, Ps. 106:9; Nah. 1:4. Hence מִגְעֶרֶת and—</p>
+@@ new | ? | ? | גְּעָרָה
+<p><b>גְּעָרָה</b> <i>rebuke, reproof</i>, Pro. 13:1; 17:10; Ecc. 7:5; Isa. 30:17; also used of God rebuking enemies and preparing destruction for them, Ps. 76:7; 80:17; restraining the sea, so that it dries up, Ps. 104:7; Isa. 50:2.</p>
+@@ new | ? | ? | גָּעַשׁ
+<p><b>גָּעַשׁ</b> prop. <span class="sc">to push, to thrust</span>, Germ. stoßen. (Syr. ܓܥܰܫ to push with the horn, stoßen.) Hence in the passive conjugations, <i>to be concussed, moved</i>, prop. hin- und hergestoßen werden; and once also in Kal, Ps. 18:8, וַתִּגְעַשׁ וַתִּרְעַשׁ הָאָרֶץ “and the earth shook and trembled.” In the parallel place, 2 Sam. 22:8, it is Hithpael [כ׳ Kal], in which this signification is more frequent; the writer however appears to have used Kal intransitively, on account of the paronomasia of the verbs תִּגְעַשׁ, תִּרְעַשׁ.</p>
+<p><span class="sc">Pual</span> גֹּעַשׁ id.; Job 34:20, יְגֹעֲשׁוּ עָם וְיַעֲבְרוּ “the people shall be <span class="sp">moved</span>,” (i. e. shall totter) “and perish.”</p>
+<p><span class="sc">Hithpael</span>, <i>to be moved</i>, used of the earth, Ps. 18:8, and 2 Sam. 22:8, fin.; of the waves, Jer. 5:22; 46:7.</p>
+<p><span class="sc">Hithpoel</span>, <i>to stagger, to reel</i>, as a drunken man, Jer. 25:16.</p>
+@@ new | ? | ? | גַּעַשׁ
+<p><b>גַּעַשׁ</b> (“<span class="sp">shaking</span>,” “<span class="sp">earthquake</span>”) [<i>Gaash</i>], pr. n. of a mountain in Mount Ephraim, Josh. 24:30; Jud. 2:9. Hence נַחֲלֵי גַעַשׁ “the valleys of Gaash,” those under the mountain, 2 Sam. 23:30; 1 Chron 11:32.</p>
+@@ new | ? | ? | גַּעְתָּם
+<p><b>גַּעְתָּם</b> (“<span class="sp">their touch</span>”), [<i>Gatam</i>], pr. n., Gen. 36:11, 16.</p>
+@@ new | ? | ? | גַּף
+<p><b>גַּף</b> m. (from the root גָּפַף).—(1) <i>back</i>, i. q. גַּב; עַל גַּפֵּי upon the back, i. e. upon, i. q. Ch. עַל גַּבֵּי, Pro. 9:3.</p>
+<p>(2) <i>body</i>. Hence בְּגַפּוֹ with his body (only), i. e. without his wife and children, Exod. 21:3, 4; LXX. μόνος.</p>
+@@ new | ? | ? | גַּף
+<p><b>גַּף</b> Chald. <i>a wing;</i> plur. גַּפִּין Dan. 7:4, 6, Syriac ܓܶܦܳܐ; compare above Heb. אֲגַפִּים. The signification of back is applied in Hebrew to any surface whatever, and particularly to the side; from the signification of side comes that of wing. Secondary are the roots Med. Nun נָגַף, Arab. جَنَفَ to turn to the side.</p>
+@@ new | ? | ? | גָּפַף
+<p><b>גָּפַף</b> an unused root, i. q. כָּפַף <i>to be bent, bowed</i>. Hence in Arab. جَفْنٌ the eyelashes, also a short twig, Weinrebe, so called from being bent. See more as to this root which has been incorrectly treated by etymologists, in Thes. p. 298.</p>
+@@ new | ? | ? | גֶּפֶן
+<p><b>גֶּפֶן</b> with suff. גַּפְנִי; pl. גְּפָנִים comm. (m. rarely Hos. 10:1; 2 Ki. 4:39), <i>a twig</i>, and <i>a plant which has twigs, especially a vine</i>, which however [“comp. <i>salix</i> = ἕλιξ prop. a rod, switch”], when more exactness was needed, as in the laws, is called גֶּפֶן הַיַּיִן Nu. 6:4; Jud. 13:14; rarely used of other similar plants, as גֶּפֶן שָׂדֶה 2 Kings 4:39, a wild vine, on which wild cucumbers grew. Hence most commonly it simply denotes <i>a vine</i>, Gen. 40:9; Isa. 7:23; 24:7; 32:12; Jud. 9:13, seq. <i>A noble vine</i> figuratively denotes men of more noble qualities, Jer 2:21 (compare Isa. 5:2); and on the other hand, <i>a wild vine, vine of Sodom</i> (Jer. loc. cit.; Deut. 32:32), denotes men of ignoble and degenerate qualities; as to the latter, see on the apples of Sodom, Jos. Bell. Jud. iv. 8, § 4.</p>
+=== END LEAF 196 ===

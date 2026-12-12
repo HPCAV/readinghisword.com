@@ -1,0 +1,29 @@
+=== LEAF 193 ===
+@@ cont | ? | ? | גַּם
+<p>pronouns, הִיא גַם הִיא <i>she herself also</i>, Gen. 20:5; בְּפִיו גַּם הוּא <i>in his mouth also</i>, 2 Sa. 17:5; Prov. 23:15; Gen. 27:34 (comp. Gram. § 92, 1; [119, 4]; Lehrg. § 191); used with verbs, Gen. 46:4, וְאָנֹכִי אַעַלְךָ גַם עָלֹה “and I will <span class="sp">also</span> come up with thee.” Gen. 31:15; 1 Sa. 1:6. It is sometimes put at the beginning of a sentence, referring not to the nearest word, but to one more remote. Gen. 16:13, הֲגַם הֲלֹם רָאִיתִי אַחֲרֵי רֹאִי “do I here see (i. e. live) <span class="sp">also</span> after the vision (of God)?” Prov. 19:2; 20:11; Isa. 30:33. (Observe the same thing of the part. אַף Isa. 34:14; כֵּן Isa. 28:19.) Poet. used sometimes for the simple וְ (compare Dan. <i>og</i> and); Joel 1:12; Jud. 5:4; Psa. 137:1. גַּם... גַּם <i>also... also, both, and</i>, Gen. 24:25; 43:8; Ex. 12:31; <i>that... so</i>, Jer. 51:12; and even put three times, Isa. 48:8; וְגַם... גַּם Gen. 24:44.</p>
+<p>(2) Not unfrequently it is used as an intensive, <i>even</i> (see אַף No. 1). Prov. 14:20; 17:26; Joel 3:2; with a particle of negation, <i>not even</i>, Psal. 14:3; 53:4; 2 Sa. 17:12, 13 (comp. עַד No. 3, <i>a</i>).</p>
+<p>(3) It often only serves to make a sentence emphatic, and sometimes may be rendered <i>yea, indeed, truly</i>, or else it shews that the next word takes a considerable emphasis. Job 18:5, גַּם אוֹר רְשָׁעִים יִדְעָךְ “yea, the light of the wicked shall be put out.” 1 Sa. 24:12, רָאֵה גַּם רָאֵה <span class="sp">see, yea, see</span> (siehe, siehe doch!). Gen. 29:30, “and he loved Rachel more than Leah.” Job 2:10, “shall we receive good from the Lord, and shall we not,” etc. Hos. 9:12, “for woe to them!” Gen. 42:22; Job 13:16; 16:19; Isa. 66:4. So גַּם שְׁנַיִם alle beyde, <i>both together</i>, Gen. 27:45; Prov. 17:15; 20:10, 12; 1 Sa. 4:17, גַּם כֹּל <i>all together</i>, alle zusammen; 2 Sa. 19:31; Ps. 25:3. גַּם עַתָּה Germ. nun gut, Gen. 44:10.</p>
+<p>(4) גַּם־כִּי <i>even if</i>, followed by a fut. Isa. 1:15; Hos. 8:10; 9:16; and without כִּי Isa. 49:15; Ps. 95:9. There also occurs גַּם כִּי Eccl. 4:14; 8:12.</p>
+<p>(5) advers. <i>however, but</i>, chiefly followed by a negative part. Ps. 129:2; Eccl. 4:16; Eze. 16:28.</p>
+@@ new | ? | ? | גָּמָא
+<p><b>גָּמָא</b> not used in <span class="sc">Kal</span>, <span class="sc">to absorb, to drink up, to swallow</span>, i. q. Ch.</p>
+<p><span class="sc">Piel</span> poet. applied to a horse as it were swallowing the ground in his rapid course. Job 39:24, יְגַמֶּא אֶרֶץ “he swallows the ground,” i. q. he runs away with it. (The same metaphor is of frequent use in Arabic in the verb لَهَمَ to swallow up, as الْתَهَمَ الاَرْضَ ; see Schultens ad h. l. and Bochart, Hieroz. i. p. 142—148.)</p>
+<p><span class="sc">Hiphil</span>, <i>to give to be drunk or absorbed</i>, Gen. 24:17. Hence—</p>
+@@ new | ? | ? | גֹּמֶא
+<p><b>גֹּמֶא</b> m. <i>a marsh rush, specially papyrus nilotica</i>, so called because it absorbs and drinks moisture (comp. <i>bibula papyrus</i>, Lucan. iv. 136). Job 8:11; Isa. 35:7. The Egyptians used this to make garments, shoes, baskets, and vessels of various kinds, especially boats (Plin. xiii. 21—26). Ex. 2:3, תֵּבַת גֹּמֶא “an ark,” or “skiff of papyrus.” Isa. 18:2.</p>
+@@ new | ? | ? | גָּמַד
+<p><b>גָּמַד</b> an unused root, the true sense of which has been altogether neglected by etymologists. Pr. it is <i>to cut, to cut down boughs, or trees</i>, like the Æthiopic ገመደ፡ and Arab. جَمَدَ Kamûs p. 353, comp. transp. גָּדַם, ܩܕܰܡ. Hence is formed—(1) גֹּמֶד a branch, a staff, hence a cubit; the same verb is applied to brave warriors who <i>cut down</i> enemies like trees; hence—(2) Arabic جَمَدَ and Syriac <span class="sc">Aphel</span>, <i>to be fierce as a soldier</i>. Hence the word which has greatly perplexed interpreters—</p>
+@@ new | ? | ? | גַּמָּדִים
+<p><b>גַּמָּדִים</b> m. pl. Eze. 27:11, <i>brave, bold soldiers</i>. Jerome, <i>bellatores</i>. The vain and unlearned conjectures of interpreters are wearying (see Thes. p. 292), and—</p>
+@@ new | ? | ? | גֹּמֶד
+<p><b>גֹּמֶד</b> m. pr. <i>a staff, rod</i>, so called from being cut off (Zab. ܓܽܘܪܡܕܳܐ a staff; the letter ר being inserted, and also ז and ד interchanged, Ch. גּוּרְמֵיזָא); hence <i>a cubit</i>, as the German dealers, in selling silk, use Stab for the measure of two cubits. Jud. 3:16. (Syr. ܓܽܘܡܕܳܐ a cubit, ܓܽܘܡܕܳܢܳܐ, ܐܰܓܽܘܡܕܳܢܳܐ id.)</p>
+@@ new | ? | ? | גָּמוּל
+<p><b>גָּמוּל</b> (“weaned”), [<i>Gamul</i>], pr. n. m. 1 Chron. 24:17. Comp. בֵּית גָּמוּל.</p>
+@@ new | ? | ? | גְּמוּל
+<p><b>גְּמוּל</b> m.—(1) <i>action, work, any thing well or ill done</i>, more fully גְּמוּל יָדַיִם Jud. 9:16; Proverbs 12:14; Isa. 3:11; in a good sense, <i>a benefit</i>, Ps. 103:2. הֵשִׁיב גְּמוּלוֹ לְ <i>to repay actions to any one</i>, i. e. his deeds. Ps. 28:4, הָשֵׁב גְּמוּלָם לָהֶם; Proverbs 12:14; followed by עַל Psalm 94:2. שִׁלֵּם גְּמוּל לְ id. Ps. 137:8; Prov. 19:17; followed by עַל Joel 4:4.</p>
+<p>(2) <i>retribution, recompense</i>, Isa. 35:4. Root גָּמַל.</p>
+@@ new | ? | ? | גְּמוּלָה
+<p><b>גְּמוּלָה</b> i. q. גְּמוּל Nos. 1, 2. 2 Sa. 19:37; Isaiah 59:18.</p>
+@@ new | ? | ? | גָּמַז
+<p><b>גָּמַז</b> an unused root, prob. i. q. גָּמַד <i>to cut off</i>, whence Arab. جَمِيزٌ <i>acute-minded</i>, and جُمَّيْزٌ <i>a sycamore, so called from being cut</i> (see בָּלַס). Hence—</p>
+=== END LEAF 193 ===

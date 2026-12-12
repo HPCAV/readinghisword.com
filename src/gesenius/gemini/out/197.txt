@@ -1,0 +1,43 @@
+=== LEAF 197 ===
+@@ new | ? | ? | גָּפַף
+<p><b>גָּפַף</b> an unused root, i. q. <b>גָּבַב</b> <i>to be bowed as a hump</i>. Hence <b>גַּף</b>, <b>אַגַּפִּים</b>.</p>
+@@ new | ? | ? | גָּפַר
+<p><b>גָּפַר</b> an unused root, prob. i. q. כָּפַר and غَفَرَ <i>to cover, to overspread</i>. Hence ἅπαξ λεγόμ.—</p>
+@@ new | ? | ? | גֹּפֶר
+<p><b>גֹּפֶר</b> Gen. 6:14; prop. <i>pitch</i>, i. q. כֹּפֶר as I suppose; and I interpret עֲצֵי גֹפֶר <i>pitch trees, resinous trees</i>, such as the pine, fir, cypress, cedar, and other trees of the kind used in ship-building; see גָּפְרִית. Of the moderns, Bochart (Phaleg. i. 4) and Celsius (Hierob. 328) are not amiss in understanding specially κυπάρισσος, <i>the cypress</i>; not without reason appealing also to the similarity of letters.</p>
+@@ new | ? | ? | גָּפְרִית
+<p><b>גָּפְרִית</b> f., prop. I believe, <i>pitch</i>, the name of which was afterwards transferred to other inflammable materials; specially <i>sulphur</i>. (Syr. ܟܽܘܦܪܺܝܬܳܐ and ܟܶܒܪܺܝܬܳܐ, Arab. كِبْرِيت whence كَبْرَتَ to smear with sulphur, Ch. כּוּבְרִיתָא, גּוּפְרִיתָא, גָּפְרִיתָא id.) Gen. 19:24; Deu. 29:22; Isa. 30:33; 34:9; Job 18:15.</p>
+@@ new | ? | ? | גָּר
+<p><b>גָּר</b> f. גֵּרָה <i>a sojourner</i>; see the root גּוּר No. 1.</p>
+@@ new | ? | ? | גֵּר
+<p><b>גֵּר</b> m. [Root גּוּר], <i>a sojourner, stranger, foreigner, a person living out of his own country</i>. Gen. 15:13; Ex. 2:22; 18:3; 22:20, etc. Often joined with the syn. תּוֹשָׁב <i>a stranger</i> (compare Mich. on the Laws of Moses, ii. § 38), Gen. 23:4; opp. to אֶזְרָח <i>a native</i>, Ex. 12:19. Isa. 5:17 גֵּרִים appear to be foreign shepherds and nomadic tribes wandering about with their flocks in the land; such as the Hebrews had formerly been in the land of Canaan, and the Rechabites were in the time of Jeremiah. [But the word loc. cit. is גָּרִים.] With suffix גֵּרְךָ, גֵּרוֹ <i>thy</i> or <i>his sojourner, stranger</i>, i. e. living in thy or his country (not house). Ex. 20:10; Deut. 5:14; 24:14; 31:12.</p>
+@@ new | ? | ? | גִּר
+<p><b>גִּר</b> <i>lime</i>, see גִּיר.</p>
+@@ new | ? | ? | גֻּר
+<p><b>גֻּר</b> <i>a lion’s whelp</i>, see גּוּר.</p>
+@@ new | ? | ? | גֵּרָא
+<p><b>גֵּרָא</b> (i. q. גֵּרָה “a grain”), [<i>Gera</i>], pr. n.—(1) of a son of Benjamin, Gen. 46:21.—(2) Jud. 3:15. (3) 1 Ch. 8:7.—(4) 1 Ch. 8:3, 5.—(5) 2 Sa. 16:5.</p>
+@@ new | ? | ? | גָּרַב
+<p><b>גָּרַב</b> an unused root, pr. <i>to scratch, to scrape</i>, a notion found in many roots beginning with גר, as imitating the sound of scraping, see גָּרַע, גָּרַן, גָּרַם, גָּרַד, גָּרַר. It is afterwards applied to roughness (see גָּרָה, גָּרַל). Arab. جَرِبَ to be scabby, جَرَبٌ scab; Syr. ܓܰܪܒܳܐ leprosy; Germ. Krätze, kratzen.</p>
+@@ new | ? | ? | גָּרָב
+<p><b>גָּרָב</b> m. <i>scab, scurvy</i>, perhaps of a malignant kind. Leviticus 21:20; 22:22. LXX. ψώρα ἀγρία. Vulg. <i>scabies jugis</i>.</p>
+@@ new | ? | ? | גָּרֵב
+<p><b>גָּרֵב</b> (“scabby”), [<i>Gareb</i>], pr. n.—(1) of one of David’s captains, 2 Sa. 23:38; 1 Ch. 11:40.</p>
+<p>(2) of a hill near Jerusalem, Jer. 31:39.</p>
+@@ new | ? | ? | גַּרְגַּר
+<p><b>גַּרְגַּר</b> pl. גַּרְגְּרִים m. <i>a berry</i>, so called from its round and rolling form, see גָּרַר No. 5, i. q. גָּלָל. Isaiah 17:6. In Mishnah id. Arab. جِرْجِرٌ.</p>
+@@ new | ? | ? | גַּרְגְּרוֹת
+<p><b>גַּרְגְּרוֹת</b> pl. f. <i>throat, gullet</i> (comp. <i>gurges</i>, Gurgel), i. q. גָּרוֹן, always, however, used of the outside of the neck. Proverbs 1:9; 3:3, 22; 6:21. (Sing. גַּרְגֶּרֶת occurs in the Mishnah, Cholin ii. 4, iii. 3.)</p>
+@@ new | ? | ? | גִּרְגַּשׁ
+<p><b>גִּרְגַּשׁ</b> an unused quadril. Ch. גִּירְגִּשְׁתָּא <i>clay, clod</i>; Syriac ܓܰܪܓܶܫܬܳܐ; Arabic جِرْجِسٌ black mud. Hence—</p>
+@@ new | ? | ? | גִּרְגָּשִׁי
+<p><b>גִּרְגָּשִׁי</b> (“dwelling in a clayey soil”), a <i>Girgashite</i>, collect. <i>Girgashites</i>, a Canaanitish people, whose location does not appear from the Old Test. Genesis 10:16; 15:21; Josh. 24:11. LXX. with Josephus, Ant. i. 6, § 2, Γεργεσαῖος. Euseb. in Onom. under the word Γεργασεί, says that they dwelt beyond Jordan.</p>
+@@ new | ? | ? | גָּרַד
+<p><b>גָּרַד</b> not used in Kal; Chald., Syr., Arab. גְּרַד <span class="sc">to scratch, to scrape</span>, a root imitating the sound; compare חָרַת, חָרַשׁ, חָרַס, חָרַט, χαράττω, خاریدن, غرشیدن; and in the western languages, <i>grattare, gratter</i>, to <i>grate</i>, to <i>scratch</i>, kratzen. Compare under גָּרַב.</p>
+<p><span class="sc">Hithpael</span>, <i>to scrape oneself</i> (with a potsherd), <i>to allay itching</i>. Job 2:8.</p>
+@@ new | ? | ? | גָּרָה
+<p><b>גָּרָה</b> not used in Kal, pr. <span class="sc">to be rough</span> (from the idea of scraping, comp. the roots beginning with גר), specially of roughness of the throat, i. q. גָּרַר No. 3 (whence גָּרוֹן throat); it is then applied to moroseness, austerity, proneness to anger; Arab. غَرِىَ to give way to anger, IV. to provoke, e. g. a dog (Aram. גְּרִי, ܓܰܪܺܝ, ܓܪܳܐ to irritate; comp. Germ. kratzig, griesgramig, used of a morose person).</p>
+<p><span class="sc">Piel</span>, גֵּרָה <i>to stir up, excite</i> strife. Prov. 15:18, אִישׁ חֵמָה יְגָרֶה מָדוֹן “an angry man stirreth up strife.” Prov. 28:25; 29:22.</p>
+<p><span class="sc">Hithpael</span>, pr. <i>to excite, stir up oneself to anger, to strife</i>, or <i>to battle</i>. Hence—</p>
+<p>(1) <i>to be irritated, angry</i>, Prov. 28:4, שֹׁמְרֵי תוֹרָה
+=== END LEAF 197 ===

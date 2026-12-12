@@ -1,0 +1,32 @@
+=== LEAF 192 ===
+@@ cont | ? | ? | גָּלָל
+<p>(2) <i>circumstance, cause, reason;</i> Germ. Umstand; comp. as to the etymology סִבָּה, אוֹדוֹת, whence בִּגְלָל, with suffix בִּגְלָלְךָ, בִּגְלָלְכֶם, prep. <i>because of</i>. Gen. 39:5; Deu. 15:10; 18:12; Jer. 11:17; 15:4. To this answers the Arabic من جلك and من اجلك (with Elif prosthetic).</p>
+<p>(3) [<i>Galal</i>], pr. n. of two men (perh. “<span class="sp">weighty</span>,” “<span class="sp">worthy</span>,” as اَجَلَّ)—(a) 1 Chr. 9:15.—(b) 1 Chr. 9:16; Neh. 11:17.</p>
+@@ new | ? | ? | גְּלָל
+<p><b>גְּלָל</b> m. Ch. pr. <i>rolling;</i> hence <i>weight, magnitude</i> (see the root, note under Kal), Ezra 5:8; 6:4, אֶבֶן גְּלָל “<span class="sp">great, heavy, squared stones</span>,” such as were rolled, not carried. In German, a book of large size, such as might be <i>rolled</i> sooner than carried, according to the present custom, in a bag, is called jocosely ein Wälzer. Talm. גללא without אבן is used of a large stone (Buxt. page 433).</p>
+@@ new | ? | ? | גֵּלֶל
+<p><b>גֵּלֶל</b> m. i. q. גָּלָל No. 1, <i>dung</i> of men. In sing. once, Job 20:7, כְּגֶלְלוֹ לָנֶצַח יֹאבַד according to Chald. and Vulg. rightly, “<i>sicut stercus suum in æternum peribit;</i>” as to this comparison, by which ignominious destruction is denoted, see 1 Ki. 14:10.</p>
+<p>Pl. גְּלָלִים <i>dung</i>, pr. globules of dung, Zeph. 1:17; specially human, Eze. 4:12, 15.</p>
+@@ new | ? | ? | גִּלֲלַי
+<p><b>גִּלֲלַי</b> (perhaps “<span class="sp">dungy</span>”), [<i>Gilalai</i>], pr. n. of a man, Neh. 12:36.</p>
+@@ new | ? | ? | גָּלַם
+<p><b>גָּלַם</b> fut. יִגְלֹם <span class="sc">to roll together</span>. Found once 2 Ki. 2:8. See the root גָּלַל and the note there under Kal. Hence the nouns גְּלוֹם, and—</p>
+@@ new | ? | ? | גֹּלֶם
+<p><b>גֹּלֶם</b> [with suffix גָּלְמִי], m. prop. <i>something rolled together;</i> hence, <i>rude and unformed matter</i>, not yet wrought, the parts of which are not yet unfolded and developed. Thus of an embryo, Psalm 139:16. [Rather, of the mystical body of Christ.] (It is often used in the Talmud of anything not yet wrought and developed, see Chelim xii. § 6; and it is applied to an ignorant man, Pirke Aboth v. § 7.)</p>
+@@ new | ? | ? | גָּלְמַד
+<p><b>גָּלְמַד</b> quadril. not used; compounded of جمد and جلد each of which roots have the signification of <i>hardness</i>. Hence—</p>
+@@ new | ? | ? | גַּלְמוּד
+<p><b>גַּלְמוּד</b> adj. quadril. <i>hard;</i> Arabic جَلْمُودٌ hence <i>sterile</i>, prop. used of hard stony ground (comp. στεῤῥός, <i>sterilis</i>); hence used of a woman, Isa. 49:21; poet. of a night in which one is born, Job 3:7; <i>lean</i>, and emaciated with hunger (verhungert), Job 15:34; 30:3.</p>
+@@ new | ? | ? | גָּלַע
+<p><b>גָּלַע</b> a root not used in Kal. Arab. Conj. III. <i>to quarrel with any one, especially in dice, drinking or in dividing an inheritance</i>. So the Hebrew—</p>
+<p><span class="sc">Hithpael</span>, <i>to become angry, irritated</i> (in strife) Pro. 20:3, “<span class="sp">it is an honour to a man to leave off strife</span>, וְכָל־אֱוִיל יִתְגַּלָּע <span class="sp">but every fool becomes angry</span>.” Followed by בְּ of the thing, Prov. 18:1. It is also used of strife itself, as becoming warmer, Pro. 17:14.</p>
+@@ new | ? | ? | גָּלְעַד
+<p><b>גָּלְעַד</b> an unused quadril. root; Arabic جَلْعَدٌ <i>hard, rough</i>. Hence—</p>
+@@ new | ? | ? | גִּלְעָד
+<p><b>גִּלְעָד</b> [<i>Gilead</i>], pr. n.—(1) of several men, as—(a) a son of Machir, grandson of Manasseh, Nu. 26:29, 30. Hence patronym. גִּלְעָדִי Jud. 11:1; 12:7.—(b) Jud. 11:1, 2.—(c) 1 Ch. 5:14.</p>
+<p>(2) with the art. הַגִּלְעָד (“<span class="sp">hard, stony region</span>;” according to Gen. 31:21, i. q. גַּלְעֵד “<span class="sp">hill of witness</span>” [which is of course the true etymology]), <i>Gilead</i>, a region of Palestine beyond Jordan. It properly designates the mountain district to the south of the river Jabbok (Gen. 31:21—48; Cant. 4:1), with a city of the same name (Hos. 6:8; comp. Jud. 12:7, LXX. which appears to be the same as רָמוֹת גִּלְעָד), where there are now two mountains (<i>Jebel Jelâd</i> and <i>Jelûd</i>), with the ruins of cities of the same names (see Burckhardt’s Travels, Germ. edit. ii. page 599). It is hence applied to the whole mountain tracts between Arnon and Bashan, inhabited by the tribes of Gad, Reuben, and the half tribe of Manasseh (now called البلقاع [<i>el-Belka’</i>] and جبل عجلون [<i>Jebel ’Ajlûn</i>]) Nu. 32:26, 29; Deu. 3:12; Josh. 12:2, 5; 13:10, 11, 31; Am. 1:3, 13. It is therefore used for the tribes of Gad and Reuben, Ps. 60:9; 108:9; for the tribe of Gad, Jud. 5:17, comp. 5:16; although also, from the variety of usage in any thing of the kind, 1 Sa. 13:7, the land of Gad and Gilead are spoken of together. It once comprehends even Bashan, and extends to the northern boundary of Palestine, Deu. 34:1.</p>
+@@ new | ? | ? | גָּלַשׁ
+<p><b>גָּלַשׁ</b> i. q. Arabic جَلَسَ <span class="sc">to sit, to sit down, to lie down</span>. Cant. 4:1, “<span class="sp">thy locks are as a flock of goats</span> שֶׁגָּלְשׁוּ מֵהַר גִּלְעָד <span class="sp">which lie down on mount Gilead</span>.” Cant. 6:5. Prop. lie down, as if hanging from mount Gilead, from its side, see מִן No. 3. Jerome 4:1, “<i>quæ ascenderunt.</i>” LXX. 6:5, Complut. ἀνέβησαν; compare جلس Conj. II. to go up.</p>
+@@ new | ? | ? | גַּם
+<p><b>גַּם</b> prop. subst. <i>addition, accumulation;</i> hence part. indicating accession, like אַף (which see).—(1) <i>also</i>, Gen. 3:6, 22; 7:3; 19:21, 35; 30:15; 35:17, etc. It is prefixed to the words to which it refers, like the Lat. <i>etiam;</i> but when words are repeated for the sake of emphasis, it is put between them; as with</p>
+=== END LEAF 192 ===

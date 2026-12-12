@@ -1,0 +1,30 @@
+=== LEAF 199 ===
+@@ cont | ? | ? | גָּרָל
+<p>transp. ΚΛῆΡος, Lat. <i>GLaRea</i>, and Arab. جَرَلَ to be stony, Kamûs p. 1412, which is derived from the noun جَرَلٌ stones, whence also جَرِلٌ a stony place.</p>
+@@ new | ? | ? | גְּרָל
+<p><b>גְּרָל</b> <i>rough, morose</i> (grämlich, grollig, grillig; from the same stock, Prov. 19:19 כתיב, גְּרָל־חֵמָה <i>morose of anger</i>, i. e. of morose anger, angry, rough. All the Verss. express the קרי, גְּדָל חֵמָה, which however appears too feeble.</p>
+@@ new | ? | ? | גֹּרָל
+<p><b>גֹּרָל</b> see גּוֹרָל.</p>
+@@ new | ? | ? | גָּרַם
+<p><b>גָּרַם</b> pr. <span class="sc">to cut off</span>, like the Syr. ܓܪܰܡ, and Arab. جَرَمَ. In the Old Testament once followed by a dat. [“<i>to cut off for</i>”] <i>to reserve, to lay up</i>. Zeph. 3:3, לֹא גָרְמוּ לַבֹּקֶר “they lay up nothing for the morrow.” Well rendered by the LXX. οὐχ ὑπελίποντο. Vulg. <i>non relinquebant ad mane</i>. Comp. אָצַל לְ Gen. 27:36, also جَزَم Koran 11:87.</p>
+<p><span class="sc">Piel</span> גֵּרֵם (denom. from גֶּרֶם), <i>to gnaw bones</i>. Nu. 24:8, “he shall devour the nations his enemies, וְעַצְמֹתֵיהֶם יְגָרֵם and he shall gnaw their bones.” Hence figuratively, Eze. 23:34, “thou shalt drink and suck it (the cup) out, וְאֶת־חֲרָשֶׂיהָ תְּגָרֵמִי and thou shalt gnaw the sherds,” i. e. thou shalt lick, lest a single drop of wine be left therein.</p>
+@@ new | ? | ? | גֶּרֶם
+<p><b>גֶּרֶם</b> m.—(1) <i>a bone</i>, i. q. עֶצֶם, but more rarely, and only poet. Pro. 17:22; 25:15. Pl. Job 40:18. Syr., Ch. ܓܰܪܡܳܐ, גַּרְמָא, Sam. ࠂࠓࠌ id., Arab. جِرْمٌ body. The letter <i>r</i>, and the sibilant being interchanged, it is kindred to גֶּשֶׁם, جِسْمٌ and עֶצֶם itself.</p>
+<p>(2) <i>body</i>, as in Arabic. Gen. 49:14, חֲמוֹר גֶּרֶם “an ass of a great and powerful body,” i. e. powerful, robust. Vulg. <i>asinus fortis</i>. So also in Arab. جِرْمٌ <i>body</i>, is used of a beast of burden, as فَرَسٌ جِرْمٌ a horse of a large body, حِمَارٌ جِرْمٌ a strong ass; and the same is expressed with the peculiar adjective جَرِيمٌ.</p>
+<p>(3) <i>substance of a thing, a thing itself</i>, like עֶצֶם a bone, himself. 2 Ki. 9:13, “and they took every one their garments and put them under him אֶל־גֶּרֶם הַמַּעֲלוֹת upon the steps themselves.”</p>
+@@ new | ? | ? | גְּרַם
+<p><b>גְּרַם</b> Ch. <i>a bone</i>, Dan. 6:25.</p>
+@@ new | ? | ? | גַּרְמִי
+<p><b>גַּרְמִי</b> (“<span class="sp">bony</span>”), [<i>Garmite</i>], pr. n. of a man, 1 Ch. 4:19.</p>
+@@ new | ? | ? | גָּרַן
+<p><b>גָּרַן</b> an unused root. Arab. جَرَنَ <i>to make smooth, to sweep away</i>, a kindred root to גָּרַם, and others beginning with גר.</p>
+@@ new | ? | ? | גֹּרֶן
+<p><b>גֹּרֶן</b> with suff. גָּרְנִי, with ה parag. גֹּרְנָה Mic. 4:12. Pl. גְּרָנוֹת Joel 2:24, constr. גָּרְנוֹת Hos. 9:1, m. <i>a level place</i>, pr. a place levelled, made smooth. (Arab. جُرْنٌ, جَرِينٌ, مِجْرَنٌ id.). Used—(<i>a</i>) of an open place before the gates of cities, elsewhere called רְחוֹב 1 Ki. 22:10; 2 Ch. 18:9.—(<i>b</i>) especially used of a floor on which corn is trodden out. Ru. 3:2, seq.; Jud. 6:37, etc. תְּבוּאַת גֹּרֶן the produce of the floor, i. e. threshed corn. Nu. 18:30; Isa. 21:10, בֶּן־גָּרְנִי “son of my floor,” i. e. O people of my country, who are now trodden down and broken, like grain on a floor. Parall. מְדֻשָׁתִי my threshing. Compare Mic. 4:12, 13. Met. used of corn itself; Job 39:12.</p>
+@@ new | ? | ? | גָּרַס
+<p><b>גָּרַס</b> <span class="sc">to break in pieces by scraping, rubbing, and generally to crush</span>, especially into largish pieces (comp. דָּכָא, דָּכַךְ). So Syr. ܓܪܰܣ, Arab. جَرَشَ, compare Heb. עָרַס, whence עֲרִיסָה meal, Gries, Grütze. In the Old Testament once intrans. Ps. 119:20, גָּרְסָה נַפְשִׁי לְתַאֲבָה “my soul is crushed for longing.”</p>
+<p><span class="sc">Hiphil</span>, <i>to crusn, to break in pieces</i>, Lam. 3:16, וַיַּגְרֵס בֶּחָצָץ שִׁנָּי “and he has broken my teeth with gravel,” figuratively for a condition very calamitous and unhappy. See below גָּרַשׂ.</p>
+@@ new | ? | ? | גָּרַע
+<p><b>גָּרַע</b> fut. יִגְרַע <span class="sc">to scratch, to scrape</span> (like very many verbs beginning with גר), hence—</p>
+<p>(1) <i>to scrape off</i> the beard (like the Syr. ܓܪܰܥ), Jer. 48:37; according to some copies, Isa. 15:2 (see under גָּדַע). To this answers the Gr. κείρω, scheeren. Hence—</p>
+<p>(2) generally <i>to take away, to withhold</i> (cogn. χῆρος, and intrans. <i>careo</i>). Jer. 26:2, אַל תִּגְרַע דָּבָר “take not away any thing (from it),” followed by מִן Job 36:7. Often גָּרַע מִן is equal to, <i>to take away</i> (something) <i>from</i> any thing, but so that the acc. of the part taken away is omitted. Compare opp. הוֹסִיף No. 2, Deut. 4:2; 13:1; Exod. 5:8, 19; Ecc. 3:14. Hence with an acc. <i>to diminish</i>, prop. to take away from.—Exod. 21:10; Eze. 16:27; Job 15:4, תִּגְרַע שִׂיחָה לִפְנֵי אֵל “and thou withholdest prayer before God.” Followed by אֶל <i>to take in</i>, i. e. <i>to lay up, to put in store for oneself;</i> für sich behalten, compare גָּרַם Job 15:8, “hast thou hearkened in the council of God, וְתִגְרַע אֵלֶיךָ חָכְמָה and hast thou taken in all knowledge?” Cognate is the Arabic usage, in which جَرَعَ is to absorb, to swallow down.</p>
+=== END LEAF 199 ===
