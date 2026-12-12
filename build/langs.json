@@ -76,6 +76,11 @@
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"4.67\" fill=\"#ff9933\"/><rect y=\"4.67\" width=\"21\" height=\"4.67\" fill=\"#fff\"/><rect y=\"9.33\" width=\"21\" height=\"4.67\" fill=\"#138808\"/><circle cx=\"10.5\" cy=\"7\" r=\"1.9\" fill=\"none\" stroke=\"#000080\" stroke-width=\".45\"/><circle cx=\"10.5\" cy=\"7\" r=\".35\" fill=\"#000080\"/></svg>"
   },
   {
+   "code": "ta",
+   "name": "தமிழ்",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"4.67\" fill=\"#ff9933\"/><rect y=\"4.67\" width=\"21\" height=\"4.67\" fill=\"#fff\"/><rect y=\"9.33\" width=\"21\" height=\"4.67\" fill=\"#138808\"/><circle cx=\"10.5\" cy=\"7\" r=\"1.9\" fill=\"none\" stroke=\"#000080\" stroke-width=\".45\"/><circle cx=\"10.5\" cy=\"7\" r=\".35\" fill=\"#000080\"/></svg>"
+  },
+  {
    "code": "ar",
    "name": "العربية",
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2.5\" fill=\"#1f3a5f\"/><text x=\"10.5\" y=\"10\" font-size=\"7.4\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\">عربي</text></svg>"
@@ -381,6 +386,26 @@
     "Rom": "रोमियों"
    },
    "psalmWord": "भजन"
+  },
+  "ta": {
+   "brand": "அவருடைய வசனத்தை வாசித்தல்",
+   "badge": "ஆய்வு",
+   "home": "முகப்பு",
+   "studyTools": "ஆய்வுக் கருவிகள்",
+   "lessons": "பாடங்கள்",
+   "about": "அறிமுகம்",
+   "langLabel": "மொழி",
+   "refPh": "யோவான் 3:16, ஆதி 1, ரோமர் 8:28–39",
+   "psalm": "“உம்முடைய வசனம் என்னுடைய கால்களுக்குத் தீபமும், என்னுடைய பாதைக்கு வெளிச்சமுமாக இருக்கிறது.”",
+   "psalmCite": "சங்கீதம் 119:105 (IRV 2019)",
+   "getApp": "செயலியைப் பெறுங்கள்",
+   "readingPlan": "வாசிப்புத் திட்டம்",
+   "books": {
+    "Psa": "சங்கீதங்கள்",
+    "Jhn": "யோவான்",
+    "Rom": "ரோமர்"
+   },
+   "psalmWord": "சங்கீதம்"
   },
   "ar": {
    "brand": "قراءة كلمته",
