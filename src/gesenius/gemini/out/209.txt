@@ -1,0 +1,32 @@
+=== LEAF 209 ===
+@@ new | ? | ? | דָּגָן
+<p><b>דָּגָן</b> const. state דְּגַן [with suff. דְּגָנִי] m. <i>corn</i>, from דָּגַן to multiply, like נָדָן from נָדָה. [But see the preceding root.] Gen. 27:28, 37; Nu. 18:27; Deut. 28:51; used of bread, Lam. 2:12. (Arab. دَاجِنٌ, but it is only found in the Arabic versions of the Bible.)</p>
+@@ new | ? | ? | דָּגַר
+<p><b>דָּגַר</b> like the Ch. דְּגַר <span class="sc">to brood as a bird over</span> her eggs or young; pr. apparently to cover (see under דָּגַל, דָּגָה). Jer. 17:11, קֹרֵא דָגַר וְלֹא יָלָד “the partridge sits upon eggs which she has not laid; (to which is similar), he who gathers riches but not by right.” LXX. πέρδιξ συνήγαγεν ἃ οὐκ ἔτεκεν. Isa. 34:15, of a serpent brooding its young, not eggs. Vulg. in each place, <i>fovere</i>. The incorrect remarks of J. D. Michaëlis as to this root, have been already well refuted by Rosenm. on Bochart, Hieroz. ii. 632, seq.</p>
+@@ new | ? | ? | דַּד
+<p><b>דַּד</b> i. q. שַׁד, תַּד (which see) <span class="sc">breast, pap</span>. Only found in dual. const. דַּדֵּי, with suffix דַּדֶּיהָ <span class="sc">breasts</span>, Eze. 23:3, 8, 21; Prov. 5:19.</p>
+@@ new | ? | ? | דָדָה
+<p><b>דָדָה</b> <span class="sc">to go slowly</span>, a secondary root contracted from the fuller دَأْدَأَ .II. to delay, loiter, to go on slowly, to waver or totter in going. [The comparison with this Arabic root is spoken of doubtfully in Thes.] Ch. and Talmud. דְּדָא to lead slowly, e. g. a little child.</p>
+<p><span class="sc">Hithpael</span> הִדַּדָּה (for הִתְדַּדָּה), Isa. 38:15, אֶדַּדֶּה כָל־שְׁנוֹתַי “all my years I will go slowly” (i. e. submissively, comp. הָלַךְ אַט 1 Ki. 21:27), i. e. I will act modestly and submissively, as if, I would never cease to lament. Hence used of the solemn slowness of a procession, Psalm 42:5, אֶדַּדֵּם עַד בֵּית אֱלֹהִים “I went with them to the house of God.” The suffix םֵ־ is for לָהֶם; and the dative is to be referred to this, that the Poet [Psalmist], as leader of the choir as it were, made way for the people.</p>
+@@ new | ? | ? | דְּדָן
+<p><b>דְּדָן</b> (1) [<i>Dedan</i>], prop. name of a people, with a country of the like name, sprung from Raamah, Gen. 10:7; Eze. 27:15. Raamah (Ῥέγμα) is to be sought (as I shall shew) on the shore of the Persian gulf; and Dedan is likewise to be sought for in the same part, in which with Bochart (Phal. iv. 6) and J. D. Michaëlis we may recognize Daden دَادَن, an island of the Persian gulf, called by the Syrians ܕܕܝܢ. [See also Forster’s Geog. of Arabia, i. 38, 63.] Most of the islands of this gulf were the seats of Phœnician colonies, comp. Heeren, Ideen, i. 2, p. 227. [But this people were not Phœnicians].</p>
+<p>(2) a people of northern Arabia, descended from Keturah, Gen. 25:3; bordering on the Edomites, Jer. 49:8; 25:23; Eze. 25:13; also carrying on traffic, Isa. 21:13; according to Eusebius not far from the city Phœno; perhaps these are to be taken as a colony of the former (No. 1), or else vice versâ. [But the different ancestry of the two, proves this last remark to be impossible. See Forster’s Geog. of Arabia, i. p. 328.]</p>
+@@ new | ? | ? | דֹּדָנִים
+<p><b>דֹּדָנִים</b> [<i>Dodanim</i>], m. pl. Gen. 10:4, pr. n. of a nation descended from Javan, i. e. from the Greeks. If this reading be correct, one cannot avoid comparing this with Dodona, a city of Epirus. [In corr. Gesenius suggests <i>the Dardani</i>, i. e. Trojans דָּרְדָּנִים. For ר thus softened into a vowel, see Monumenta Phœn. p. 432.] The preferable reading, however, is רֹדָנִים <i>Rhodians</i>, which is found in the Samaritan copy, LXX., and the Hebrew text itself, 1 Chr. 1:7. See the word רֹדָנִים.</p>
+@@ new | ? | ? | דְּהַב
+<p><b>דְּהַב</b> m. Chald. emphat. דַּהֲבָא, דַּהְבָּא <span class="sc">gold</span>, i. q. Heb. זָהָב. Dan. 2:32; 3:1, 5, 7. Hence מַדְהֵבָה.</p>
+@@ new | ? | ? | דַּהֲיָא
+<p><b>דַּהֲיָא</b> according to כתיב דֶּהָוָא m. pl. Ch. <i>Dahi</i>, [<i>Dehavites</i>], pr. n. of a people from which a colony was brought to Samaria, Ezr. 4:9. They seem to have been the Δάοι, Herod. i. 125 (prob. villagers from Pers. ده <i>deh</i>, <i>dih</i>, a village), a Persian tribe [near the Caspian sea, Strab. xi. p. 480, Plin. H. N. xi. 17], of which a farther account is given in Lorsbach Archiv. ii. p. 274. Mention is also made of this people in the Zendavesta.</p>
+@@ new | ? | ? | דָּהַם
+<p><b>דָּהַם</b> a root unused in Kal, which I believe means, <span class="sc">to be dumb, to become dumb</span>, like בָּהַם, an idea which is applied to <span class="sc">stupor</span>, as in שָׁמַם, הָמָה.</p>
+<p>Arab. دهم is to come upon suddenly, pr. to amaze, to confound, دَهِيم foolish, stupid, دَهِيمٌ sudden calamity, pr. stupifying.</p>
+<p><span class="sc">Niphal</span>, participle נִדְהָם <i>amazed, confounded by sudden misfortune</i>. Jer. 14:9.</p>
+@@ new | ? | ? | דָּהַר
+<p><b>דָּהַר</b> i. q. דּוּר <span class="sc">to go in a circle</span>, especially <span class="sc">quickly</span> (comp. also דָּרַר). Hence—</p>
+<p>(1) <i>to be borne on swiftly, to press on swiftly</i>, used of a horse and rider, Nah. 3:2, pr. to go in a circle, as is the custom of those who break in or exercise horses. See the noun דָּהֲרָה.</p>
+<p>(2) [“to go in a circle, hence”] <i>to endure long</i>. Hence תִּדְהָר, and—</p>
+@@ new | ? | ? | דָּהֲרָה
+<p><b>דָּהֲרָה</b> f. <i>rapid course of a horse</i>. Jud. 5:22. (See Bochart, Hieroz. part i. p. 97. Michaëlis, Suppl. p. 401.)</p>
+@@ new | ? | ? | דּוֹב
+<p><b>דּוֹב</b> i. q. דֹּב a bear, which see.</p>
+=== END LEAF 209 ===

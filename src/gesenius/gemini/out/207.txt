@@ -1,0 +1,35 @@
+=== LEAF 207 ===
+@@ cont | ? | ? | דָּבָר
+<p>أَمْرٌ and خَطْبٌ). דִּבְרֵי שְׁלֹמֹה the actions of Solomon, the notable deeds, 1 Ki. 11:41; דִּבְרֵי הַיָּמִים commentaries of actions performed, journals, 1 Ch. 27:24; Est. 6:1; הַדָּבָר הַזֶּה this thing, this, Gen. 20:10; 21:11, 26; כָּל־הַדְּבָרִים הָאֵלֶּה all these things, Gen. 20:8; כַּדָּבָר הַזֶּה Gen. 18:25; 32:20; 44:7; and כַּדְּבָרִים הָאֵלֶּה Gen. 24:28; 39:17, 19; in this manner, thus, אַחַר הַדְּבָרִים הָאֵלֶּה (LXX. μετὰ τὰ ῥήματα ταῦτα), after these things, when they were accomplished, Gen. 15:1; 22:1; 39:7; דְּבַר יוֹם daily matter; hence דְּבַר יוֹם בְּיוֹמוֹ a daily matter in its day, i. e. daily, day by day, Ex. 5:13, 19; 16:4; Lev. 23:37; 1 Ki. 8:59; also בִּדְבַר יוֹם בְּיוֹם 2 Chron. 8:13; and לִדְבַר יוֹם בְּיוֹמוֹ verse 14; 31:16. More often it stands pleon. like the Gr. χρῆμα; 1 Sa. 10:2, נָטַשׁ אָבִיךָ אֶת־דִּבְרֵי הָאֲתֹנוֹת “thy father has left the matters of the asses,” has ceased to care for them; prop. die Angelegenheit, die Geschichte mit den Eselinnen; Ps. 65:4, דִּבְרֵי עֲוֹנוֹת גָּבְרוּ מֶנִּי “iniquities prevail against me;” Psalm 105:27; 145:5. Hence—</p>
+<p>(3) <i>anything, something</i>, Gen. 18:14; אֵין דָּבָר, לֹא דָבָר <i>nothing</i>; 1 Sam. 20:21, אֵין דָּבָר “there is nothing,” sc. to fear; Jud. 18:7, 28, וְדָבָר אֵין־לָהֶם עִם־אָדָם “and they had no concern (or business) with (other) men;” כָּל־דָּבָר <i>everything, anything</i>, Num. 31:23; Deu. 17:1; דְּבַר טָמֵא <i>anything unclean</i>, Lev. 5:2; דְּבַר עֶרְוַת <i>anything filthy</i>, Deu. 23:15; 24:1; compare 2 Kings 4:41; 1 Sam. 20:2. Also pl. דְּבָרִים טוֹבִים 2 Ch. 12:12.</p>
+<p>(4) <i>a cause, reason</i>, Josh. 5:4. Hence עַל דְּבַר on account of, Gen. 12:17; 20:11; 43:18; עַל דִּבְרֵי id., Deu. 4:21; Jer. 7:22; 14:1; עַל דְּבַר אֲשֶׁר followed by a verb, because that, Deu. 22:24; 23:5; 2 Sam. 13:22 (compare דִּבְרָה No. 2).</p>
+<p>(5) <i>cause</i>, in a forensic sense; Ex. 18:16, כִּי־יִהְיֶה לָהֶם דָּבָר “if they have a cause,” verse 22; 22:8, עַל־כָּל־דְּבַר־פֶּשַׁע “in every cause (suit) of trespass;” Ex. 24:14, בַּעַל דְּבָרִים “one who has causes, suits.”</p>
+@@ new | ? | ? | לֹא דְבָר
+<p>[<b>לֹא דְבָר</b> see pr. n. לֹא דְבָר.]</p>
+@@ new | ? | ? | דֶּבֶר
+<p><b>דֶּבֶר</b> m. pl. דְּבָרִים (Hos. 13:14), prop. <i>destruction, death</i>, like the Arab. دَبْرٌ (see the root No. 4, and <span class="sc">Piel</span> No. 3); hence <i>a plague</i> (compare מָוֶת No. 3), Ex. 9:3; Lev. 26:25; Deu. 28:21; 2 Sa. 24:13; 1 Ki. 8:37, etc.; LXX. commonly θάνατος; compare Sir. 39:29.</p>
+@@ new | ? | ? | דִּבֵּר
+<p>[“<b>דִּבֵּר</b> i. q. דַּבֵּר Jer. 5:13.”]</p>
+@@ new | ? | ? | דֹּבֶר
+<p><b>דֹּבֶר</b> [with suff. דָּבְרוֹ], i. q. מִדְבָּר <i>a pasture</i>, whither cattle is driven; see the root No. 2, Mic. 2:12; Isa. 5:17. (Syr. ܕܶܒܪܳܐ and ܕܰܒܪܳܐ, Arab. دَبْرٌ a meadow.)</p>
+@@ new | ? | ? | דִּבְרוֹת
+<p><b>דִּבְרוֹת</b> pl. f. <i>floats, rafts</i>, as brought by sea; see the root No. 2, 1 Ki. 5:23.</p>
+@@ new | ? | ? | דִּבְרָה
+<p><b>דִּבְרָה</b> pl. f. דִּבְרוֹת <i>words, precepts</i>, found once Deu. 33:3, יִשָּׂא מִדַּבְּרֹתֶיךָ rightly rendered by LXX. and Vulg. (<i>Israel</i>) <i>accipit de verbis tuis</i> (<i>Jehovæ</i>). “Israel shall receive thy words (Jehovah’s)”. As to the use of the prep. מִן in this place, see מִן No. 1. Further, Dagesh in דַּבְּרָה may be regarded as euphonic, so that דַּבְּרָה may be i. q. דִּבְרָה, דָּבָר, and not a verbal of <span class="sc">Piel</span>. The conjecture of Vater is needless, who would read it with other vowels יִשָּׂא מִדְבָּרָתְךָ “(Jehovah) will undertake thy guidance” מִדְבָּרָה, which he regards as meaning <i>guidance, rule</i>. [In Thes. this word is referred to <span class="sc">Hithpa.</span> part. of the verb, “(Israel) will receive the things which thou hast spoken.”]</p>
+@@ new | ? | ? | דִּבְרָה
+<p><b>דִּבְרָה</b> f. i. q. דָּבָר, but principally found in the later Hebrew [but see the occurrences].</p>
+<p>(1) [“thing, i. e.”] <i>manner, mode</i> (see דָּבָר No. 1, fin.), Ps. 110:4, “thou art a priest for ever עַל דִּבְרָתִי מַלְכִּי צֶדֶק according to the manner of Melchisedec;” (־ִי is paragogic. Lehrg. § 127, 2).</p>
+<p>(2) i. q. דָּבָר No. 4, <i>cause, reason</i>. Hence עַל דִּבְרַת “on account of,” Ecc. 3:18; 8:2; עַל דִּבְרַת שֶׁ־ “to the end that,” 7:14.</p>
+<p>(3) i. q. דָּבָר No. 5, <i>cause</i>, in a forensic sense, Job 5:8.</p>
+@@ new | ? | ? | דִּבְרָה
+<p><b>דִּבְרָה</b> Ch. f. <i>cause, reason</i>, Dan. 2:30, עַל דִּבְרַת דִּי “to the end that.”</p>
+@@ new | ? | ? | דִּבְרִי
+<p>[“<b>דִּבְרִי</b> (perhaps “eloquent”), [<i>Dibri</i>], pr. n. m., Lev. 24:11.</p>
+@@ new | ? | ? | דָּבְרַת
+<p>[“<b>דָּבְרַת</b> [<i>Dabareh, Daberath</i>], pr. n. of a town in the tribe of Issachar, Josh. 21:28.”]</p>
+@@ new | ? | ? | דָּבַשׁ
+<p>[“<b>דָּבַשׁ</b> an unused verb, prop. i. q. Gr. and Lat. δέψω, δεψέω, <i>depso</i>, <i>to work up a mass</i>, to make it soft by kneading it. Kindred are דּוּשׁ and לוּשׁ.” Hence—]</p>
+@@ new | ? | ? | דְּבַשׁ
+<p><b>דְּבַשׁ</b> with suff. דִּבְשִׁי m., <span class="sc">honey</span> [“so called as being soft like a kneaded mass”]. Arab. دِبْسٌ, Syr. ܕܶܒܫܳܐ id. Maltese <i>dibsi</i>, yellow, i. e. honey colour, No verb from which this noun can come exists in the Phœnicio-Shemitic languages; but there is also formed from such a verb, Gr. τιθαιβώσσω to make honey, Od. xiii. 106. Specially it is—</p>
+<p>(1) <i>honey of bees</i>, Lev. 2:11; 1 Sam. 14:26, 27, 29, 43; Prov. 16:24; 24:13, etc. Used of wild or wood honey, Deut. 32:13; Psal. 81:17, מִצּוּר דְּבַשׁ</p>
+=== END LEAF 207 ===

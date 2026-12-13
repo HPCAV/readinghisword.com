@@ -1,0 +1,32 @@
+=== LEAF 200 ===
+@@ cont | ? | ? | גָּרַע
+<p><span class="sc">Piel</span> i. q. Kal No. 2, <i>to draw in</i>. Job 36:27, כִּי יְגָרַע נִטְפֵי־מַיִם “after (God) attracts, (draws up) the drops of water.”</p>
+<p><span class="sc">Niphal</span>—(1) pass. of Kal No. 2, <i>to be taken away, withheld</i>. Construed either so that the thing to be taken away is expressly marked, Nu. 27:4; 36:3; or so that it is supplied, נִגְרַע מִן <i>there is taken away from any thing, a thing is lessened</i>, Nu. 36:3, fin.; Ex. 5:11; Lev. 27:18. Hence—</p>
+<p>(2) <i>to be put back, made less of</i>, Nu. 9:7.</p>
+<p>Derivative מִגְרָעוֹת.</p>
+@@ new | ? | ? | גָּרַף
+<p><b>גָּרַף</b>—(1) <span class="sc">to snatch away, to sweep away</span>. (There is something onomatopoetic in this root, both in the letters גר, which convey the notion of scratching, scraping (see under the root גָּרַב), as well as in the syllable רף; compare <i>rapere</i>, raffen. Arab. جَرَفَ to sweep away, to clear off, as mud with a shovel. Conj. II, to carry away, to wear away, as a river part of a bank, جُرْفٌ, جُرُفٌ a stone worn away by the flow of water. Æthiop. ገራፈ፡ a drag net. Ch. and Talmudic to sweep. Syr. ܓܪܰܦ, used of water carrying away whatever it meets with.) Once in the Old Test. Jud. 5:21, נַחַל קִישׁוֹן גְּרָפָם “the river Kishon carried them away.” LXX ἐξέσυρεν. Vulg. <i>traxit cadavera eorum</i>.</p>
+<p>(2) <i>to grasp</i>, whence אֶגְרוֹף the fist; see also מֶגְרָפָה.</p>
+@@ new | ? | ? | גָּרַר
+<p><b>גָּרַר</b> an onomatopoetic root, prop. expressing, <span class="sc">to scrape, to sweep, to saw</span>, and similar rough sounds, such as those which proceed from the throat; comp. Gr. σαίρω, σαρόω, σύρω, Lat. <i>sario</i>, <i>sarrio</i>, <i>serro</i>, <i>verro</i>, <i>garrio</i>; Germ. zerren, scharren, schüren, scheuern, kehren (see also אָגַר). Specially—</p>
+<p>(1) <i>to drag or snatch away</i>, pr. so as to sweep the ground. Germ. zerren. (Syriac and Arabic id.) Hab. 1:15; Pro. 21:7; see <span class="sc">Hithpoel</span>.</p>
+<p>(2) <i>to saw, to cut with a saw</i>. In Syriac and Arabic this signification is expressed by the cognate form נָגַר. Hence מְגֵרָה <i>a saw</i>. See <span class="sc">Poal</span>.</p>
+<p>(3) <i>to gargle, to produce rough sounds in the throat</i>. Compare Arabic غَرْغَرَ ,جَرْجَرَ which denote various guttural sounds, whether made by a liquid or by the voice, schlürfen, schnarren, schnarchen, gurgeln, γαργαρίζω, <i>gargariser</i>.</p>
+<p>(4) <i>to ruminate</i>, i. e. <i>to bring up the food again through the throat and to eat it again</i> [“which is usually attended with a gurgling noise”]. So fut. יִגַּר Lev. 11:7, Arab. جَرَّ IV. and VIII., Syriac ܡܰܓܰܪ. This may either be taken as Kal in a Chaldee form, or for Niphal, just as in Syriac and Arabic they express this by passive or reflective forms, prop. <i>to ruminate with oneself</i>.</p>
+<p>(5) Sometimes this root loses part of its proper force, and also expresses the softer sound of <i>rolling</i>, elsewhere proper to the kindred root גָּלַל. So Æth. አንገርገረ፡ to roll oneself, Syriac ܡܰܓܰܪܬܳܐ i. q. ܡܰܪܟܰܒܬܳܐ a chariot, and in the Old Test. גַּרְגַּר for גַּלְגַּל (as is found in the Talmud), a berry; compare כָּרַר, דָּרַר and the Lat. <i>currere</i>.</p>
+<p><span class="sc">Niphal</span>—(1) <i>to be scraped together, used of riches</i> (compare the kindred root אָגַר, which is also used of gain collected and scraped together from every quarter). So no doubt we should understand part. pl. נִגָּרוֹת (of the Chald. form); Job 20:28, “wealth scraped together,” <i>i. q.</i> יְבוּל in the other hemistich. The entire verse should be rendered, <i>the provision of his house vanishes, his wealth vanishes in the day of his anger</i>.</p>
+<p>(2) <i>to ruminate</i>, see under Kal No. 4.</p>
+<p><span class="sc">Poal</span>, <i>to be cut with a saw</i>, 1 Kings 7:9; compare Kal No. <b>2</b>.</p>
+<p><span class="sc">Hithpoel</span>, i. q. Kal No. 1; used of a whirlwind sweeping away as it were everything, Jer. 30:23.</p>
+<p>Derivatives מְגֵרָה, גַּרְגְּרוֹת, גָּרוֹן [and also גַּרְגַּר; pr. n. מִגְרוֹן].</p>
+@@ new | ? | ? | גְּרָר
+<p><b>גְּרָר</b> (according to Simonis, “sojourning,” “lodging-place,” from the root גָּרַר i. q. גּוּר; compare Gen. 20:1; perhaps also <i>water-pots</i>, Arab. جِرَارٌ), [<i>Gerar</i>], pr. n. of a city, formerly the abode of the kings of the Philistines; in the time of the patriarchs, subject to king Abimelech, Gen. 20:1; 26:6; נַחַל גְּרָר “the valley of Gerar,” Gen. 26:17.</p>
+@@ new | ? | ? | גָּרַשׂ
+<p><b>גָּרַשׂ</b> i. q. גָּרַס which see; hence—</p>
+@@ new | ? | ? | גֶּרֶשׂ
+<p><b>גֶּרֶשׂ</b> with suff. גִּרְשִׂי <i>something crushed</i>, Lev. 2:14, 16.</p>
+@@ new | ? | ? | גָּרַשׁ
+<p><b>גָּרַשׁ</b> prop. <span class="sc">to drive, to thrust</span> (like the Ch.). In Kal specially—</p>
+<p>(1) <i>to expel, as people from a land</i>, Ex. 34:11. But in this signification much more use is made of Piel. Used of inanimate things, Isaiah 57:20, “the wicked are like the troubled sea which cannot rest, וַיִּגְרְשׁוּ מֵימָיו רֶפֶשׁ וָטִיט whose waters cast forth mire and dirt.” Also <i>to put away, to divorce a wife</i>. Part. pass. גְּרוּשָׁה a (wife) put away, Lev. 21:7, 14; 22:13; Nu. 30:10; Eze. 44:22.</p>
+<p>(2) <i>to plunder, to spoil</i>; Eze. 36:5, לְמַעַן מִגְרָשָׁהּ לָבַז “that they may spoil it (the land) for prey”</p>
+=== END LEAF 200 ===

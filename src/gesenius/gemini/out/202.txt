@@ -1,0 +1,38 @@
+=== LEAF 202 ===
+@@ cont | ? | ? | גֹּשֶׁן
+<p>’Αραβίας, Gen. 45:10, and ’Ηρώων πόλις ἐν γῇ ’Ραμεσσῆ, Gen. 46:28. The opinions of others are given in Thes. p. 307.</p>
+<p>(2) a city with a neighbouring district in the mountains of the tribe of Judah, Josh. 10:41; 11:16; 15:51.</p>
+@@ new | ? | ? | גָּשַׁף
+<p><b>גָּשַׁף</b> an unused root. Syr. ܓܰܫ to soothe tenderly. Hence—</p>
+@@ new | ? | ? | גִּשְׁפָּא
+<p><b>גִּשְׁפָּא</b> pr. n. m. (“<span class="sp">soothing</span>”), [<i>Gispa</i>], Neh. 11:21.</p>
+@@ new | ? | ? | גָּשַׁר
+<p><b>גָּשַׁר</b> an unused root. Arab. جَسَرَ <i>to construct a bridge</i> (pr. to join, comp. קָשַׁר?); also to be daring, since to construct a bridge, especially in war, and where the river is rapid, is the act of a bold and daring man. Syr. :ܓܰܫ id. Hence גְּשׁוּר.</p>
+@@ new | ? | ? | גָּשַׁשׁ
+<p><b>גָּשַׁשׁ</b>? a root only used in Piel, <span class="sc">to feel</span>, <span class="sc">to seek by feeling</span>, <span class="sc">to grope</span>, with acc. Isa. 59:10. (Arab. جَسَّ, Aram. ܓܰܫ and ܓܶܫ id., but generally trop. to explore.) Kindred to מִשֵּׁשׁ.</p>
+@@ new | ? | ? | גַּת
+<p><b>גַּת</b> (contr. from גֶּנֶת, of the form בַּת, בֶּנֶת, for יֶנֶת from the root יָנַן), pl. גִּתּוֹת f. [From נָגַן in Thes.]</p>
+<p>(1) <i>a wine-press</i>, or rather <i>the trough</i> in which the grapes were trodden with the feet, whence the juice flowed into a vat (יֶקֶב) placed near, as it was squeezed from the grapes. Joel 4:13. דָּרַךְ גַּת to tread a winepress, Neh. 13:15; Lam. 1:15.</p>
+<p>(2) [<i>Gath</i>], pr. name of a city of the Philistines, where Goliath was born. Josh. 13:3; 1 Sa. 6:17; 21:11; 1 Ki. 2:39, 40. Hence patron. גִּתִּי. [<i>Gittite</i>].</p>
+<p>(3) גַּת חֵפֶר (“<span class="sp">wine-press of the well</span>”), [<i>Gath-hepher</i>], a town of the tribe of Zebulon (with ה local, גִּתָּה חֵפֶר), Josh. 19:13, celebrated as the birth-place of Jonah the prophet.</p>
+<p>(4) גַּת רִמּוֹן (“<span class="sp">wine-press of the pomegranate</span>”), [<i>Gath-rimmon</i>], a town of the tribe of Dan, Josh. 19:45. [See Robinson, ii. 421].</p>
+@@ new | ? | ? | גִּתִּי
+<p><b>גִּתִּי</b> a <i>Gittite</i>, Gent. n. from גַּת No. 2. 2 Samuel 6:10, 11; 15:18. Hence fem. גִּתִּית Ps. 8:1; 81:1; 84:1, a kind of <i>musical instrument</i>, either used by the people of Gath, or as it were ἐπιλήνιον, as used in the vintage with the songs of the wine-dressers and press-treaders.</p>
+@@ new | ? | ? | גִּתַּיִם
+<p><b>גִּתַּיִם</b> (“<span class="sp">two wine-presses</span>”), [<i>Gittaim</i>], pr. n. of a town of the Benjamites, Neh. 11:33.</p>
+@@ new | ? | ? | גֶּתֶר
+<p><b>גֶּתֶר</b> Gen. 10:23 [<i>Gether</i>], pr. n. of a district of the Aramæans, whose boundaries are altogether unknown.</p>
+@@ new | ? | ? | ד
+<p><i>Daleth</i> (דָּלֶת), the fourth letter of the alphabet; when used as a numeral, <i>four</i>. The name signifies <i>a door</i>, which appears to have been the most ancient form of this letter.</p>
+<p>In sound, Daleth is kindred--(1) to the harder dentals, as ט, ת, with which it is not unfrequently interchanged, see דָּבַב, טָבַב; טָפַף; בָּדַל, בָּתַל, بتل; בָּתַק, בָּדַק. More rarely also it changes to ל, see אוֹד.—(2) to the sibilant ז, as to which see below [at that letter].</p>
+@@ new | ? | ? | דָּא
+<p><b>דָּא</b> Ch. i. q. Heb. זֹה and זֹאת <i>this</i>, fem. and neut. (elsewhere דֵּךְ, דְּנָה). Dan. 4:27; 5:6, דָּא לְדָא “<span class="sp">this to that</span>,” together. [“Found in the Targums with ה prefixed הֲדָא, הָדָא; Syr. ܗܳܕܶܐ. Sam. ࠄࠃࠀ. Nasor. ܗܕܐ.” Thes.]</p>
+@@ new | ? | ? | דָּאַב
+<p><b>דָּאַב</b> <span class="sc">to melt away</span>, <span class="sc">to melt</span>, hence <span class="sc">to pine</span>, <span class="sc">to languish</span>. (The signification of melting or pining is widely extended amongst cognate verbs, as דָּבָא, אָדַב, Syr. ܕܳܐܒ, Arab. ذَابَ, ذَأَبَ, דָּוָה, דּוּב, and the idea is variously applied either to the languor of a sick or old person, or to fear. The primary idea is that of melting with heat, <i>zerschmelzen</i>, <i>zerfließen</i>, comp. דּוּךְ. Amongst the Indo-Germanic languages this may be compared with Pers. تَاب heat, تَفْتَن, تَافْتَن to warm, to kindle, = θάπτω, تَبَاهِيدَن to melt away; Sansc. <i>tapa</i>, Lat. <i>tepeo</i>. Kindred is τήκω, דָּאַךְ.) It is applied to the eye, pining away with grief, Ps. 88:10 (see עָשֵׁשׁ, כָּלָה); to the soul (נֶפֶשׁ), Jer. 31:25; to the person himself, Jer. 31:12. Hence—</p>
+@@ new | ? | ? | דְּאָבָה
+<p><b>דְּאָבָה</b> f. <i>fear</i>, <i>terror</i> (wrongly explained by Simonis, even in the last edition [Winer’s] <i>sollicitudo</i>, <i>moeror</i>), so called from the idea of melting away (see מָסַס). Job 41:14. Also—</p>
+@@ new | ? | ? | דְּאָבוֹן
+<p><b>דְּאָבוֹן</b> const. דִּאֲבוֹן m. <i>pining</i>, <i>wasting</i>, <i>languor</i> of soul, Deut. 28:65 (comp. Jer. 31:25).</p>
+@@ new | ? | ? | דָּאג
+<p><b>דָּאג</b> i. q. דָּג <i>a fish</i>, Neh. 13:16. As Kametz in this word (signifying a fish and not a fisherman) is</p>
+=== END LEAF 202 ===

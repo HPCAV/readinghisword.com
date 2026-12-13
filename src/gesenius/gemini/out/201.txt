@@ -1,0 +1,39 @@
+=== LEAF 201 ===
+@@ cont | ? | ? | גָּרַשׁ
+<p>מִגְרָשׁ is here an infinitive of the Aramæan form. In the derivatives also—</p>
+<p>(3) <i>to put forth fruit</i>; see גֶּרֶשׁ, and—</p>
+<p>(4) <i>to drive cattle to pasture</i>; see מִגְרָשׁ.</p>
+<p><span class="sc">Piel</span> גֵּרֵשׁ <i>to expel, to drive out</i>, with an accusat. of pers. Gen. 3:24; 4:14; 21:10; and מִן of the place from which any one is driven, Ex. 11:1; Jud. 11:7; גֵּרֵשׁ מִפְּנֵי פ׳ <i>to drive out before one</i>, i. e. so that thou mayest put him to flight, e. g. God, the Canaanites before Israel, Ex. 23:29, 31; Jud. 2:3.</p>
+<p><span class="sc">Pual</span> גֹּרַשׁ pass. Ex. 12:39.</p>
+<p><span class="sc">Niphal</span>—(1) <i>to be expelled</i>, Jon. 2:5.</p>
+<p>(2) <i>to be carried off by the violence of water</i>, Am. 8:8, נִגְרְשָׁה וְנִשְׁקָה כִּיאֹר מִצְרַיִם “it is carried off and inundated as by the river of Egypt.”</p>
+<p>(3) <i>to be driven, agitated</i>, as the sea; Isa. 57:20, יָם נִגְרָשׁ “the troubled sea.”</p>
+<p>Hence are derived מִגְרָשׁ and the words immediately following.</p>
+@@ new | ? | ? | גֶּרֶשׁ
+<p><b>גֶּרֶשׁ</b> m. prop. what is propelled, put forth, hence <i>produce</i>; Deu. 33:14, גֶּרֶשׁ יְרָחִים “the produce of the months,” i. e. what each month produces from the earth; compare the root No. 3.</p>
+@@ new | ? | ? | גְּרֻשָׁה
+<p><b>גְּרֻשָׁה</b> f., <i>expulsion, driving out</i>; specially of persons from their possessions, Eze. 45:9.</p>
+@@ new | ? | ? | גֵּרְשׁוֹן
+<p><b>גֵּרְשׁוֹן</b> (“<span class="sp">expulsion</span>”), pr. n. <i>Gershon</i>, a son of Levi, ancestor of the Levitical house of Gershonites, Gen. 46:11; Ex. 6:16; Nu. 3:17, seq. Hence patron. גֵּרְשֻׁנִּי a Gershonite, and collect. <i>Gershonites</i>, Nu. 3:23; 26:57.</p>
+@@ new | ? | ? | גֵּרְשֹׁם
+<p><b>גֵּרְשֹׁם</b> (“<span class="sp">expulsion</span>,” i. q. גֵּרְשׁוֹן), pr. n.—(1) of a son of Moses and Zipporah, Ex. 2:22; 18:3. In the former place the etymology of this name is alluded to in such a manner that it appears that the writer took it for גֵּרְשָׁם i. q. גֵּר שָׁם <i>a stranger there</i> [this is of course the true etymology; Moses wrote by inspiration, and he knew very well why he gave this name to his own son] (compare ثَمَّ i. q. שָׁם); hence the LXX., that they might express this etymology more distinctly, have put Γηρσάμ.—(2) of a son of Levi, who is elsewhere called גֵּרְשׁוֹן which see.—(3) Jud. 18:30.—(4) Ezr. 8:2.</p>
+@@ new | ? | ? | גְּשׁוּר
+<p><b>גְּשׁוּר</b> (“<span class="sp">bridge</span>,” Arab. جِسْرٌ, Syriac ܓܶܫܪܳܐ), pr. n. <i>Geshur</i>, a region of Syria, subject to king Tolmai, whose daughter David took to wife, 2 Sa. 3:3; 13:37; 15:8. From the words 1 Ch. 2:23, it may be gathered that <i>Geshur</i> is to be sought in the neighbourhood of Gilead, and that the Geshurites are not different from the גְּשׁוּרִים, mentioned immediately under גְּשׁוּרִי.</p>
+@@ new | ? | ? | גְּשׁוּרִי
+<p><b>גְּשׁוּרִי</b> <i>Geshurite</i>, Gent n.—(1) of a people living at the foot of Hermon, near Maachah, to the north of Bashan and Argob, inclosed within the boundaries of the Holy Land, but not subject to the dominion of the Hebrews, Deut. 3:14; Josh. 12:5; 13:13; 1 Chron. 2:23; compare גְּשׁוּר. A bridge is now found in that region (<i>Jisr beni Yakûb</i>), where the Jordan is crossed.—(2) of a people near the Philistines, Josh. 13:2; 1 Sa. 27:8.</p>
+@@ new | ? | ? | גָּשַׁם
+<p><b>גָּשַׁם</b> not used in <span class="sc">Kal</span>, <span class="sc">to rain</span>, especially with violence, gießen.</p>
+<p>[“<span class="sc">Pual</span>, Eze. 22:24; see גֻּשַׁם.”]</p>
+<p><span class="sc">Hiphil</span>, <i>to cause to rain</i>, Jer. 14:22.</p>
+<p>[Hence the three following words.]</p>
+@@ new | ? | ? | גֶּשֶׁם
+<p><b>גֶּשֶׁם</b> m. pl. גְּשָׁמִים, const. גִּשְׁמֵי.</p>
+<p>(1) <i>rain, violent rain, heavy shower</i>, different from מָטָר, which denotes any rain. Hence מְטַר גֶּשֶׁם “shower of rain,” Regenguß, Zec. 10:1, and גֶּשֶׁם מָטָר Job 37:6. The same is also apparent from the epithets, as גֶּשֶׁם גָּדוֹל 1 Kings 18:45; ג׳ שׁוֹטֵף Eze. 13:11, 13.</p>
+<p>(2) [<i>Geshem</i>], pr. n. m. Neh. 2:19; 6:1, 2, which is also written גַּשְׁמוּ.</p>
+@@ new | ? | ? | גֻּשַׁם
+<p><b>גֻּשַׁם</b> id. With suff. גֻּשְׁמָהּ. Eze. 22:24. [“But it is better to write without Mappik גֻּשְׁמָה for גֻּשָׁמָה Pual of גָּשַׁם <i>is rained upon</i>, Vulg. <i>compluta est</i>.”]</p>
+@@ new | ? | ? | גְּשֵׁם
+<p><b>גְּשֵׁם</b> with suff. גִּשְׁמֵהּ, גִּשְׁמְהוֹן Ch. <i>body</i>. Daniel 4:30; 5:21. (Syriac ܓܽܘܫܡܳܐ, ܓܰܫܡܳܐ; Arabic جِسْمٌ and جُثْمَانٌ id. Comp. under גָּרַם.)</p>
+@@ new | ? | ? | גֹּשֶׁן
+<p><b>גֹּשֶׁן</b> pr. n. <i>Goshen</i>—(1) a region of Egypt, in which the Hebrews dwelt from the time of Jacob to that of Moses (i. e. during four hundred and thirty years [only two hundred and fifteen, see Gal. 3:17]). Gen. 45:10; 46:28, 34; 47:27; 50:8; Ex. 9:26. As the name of this region is never mentioned by Greek geographers, interpreters and investigators of ancient geography have formed various opinions. To me it appears sufficiently plain that Goshen is a name given to the region of lower Egypt, situated to the east of the Pelusiac branch of the Nile, between Heliopolis and the Heroopolitan gulf. And that such was its situation—(<i>a</i>) is not obscurely signified by not a few passages of the Old Test.; see Gen. 46:29; Ex. 13:17; 1 Chron. 7:21. Also—(<i>b</i>) there is the authority of the LXX., who well render גֹּשֶׁן by Γεσὲμ</p>
+=== END LEAF 201 ===

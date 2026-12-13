@@ -1,0 +1,38 @@
+=== LEAF 204 ===
+@@ cont | ? | ? | ?
+<p>דָּבָא, דָּבָה = דָּאַב, דּוּב to flow; comp. ῥεῦμα γαστρός, διάῤῥοια, diarrhœa.</p>
+@@ new | ? | ? | דְּבִיר
+<p><b>דְּבִיר</b> m.—(1) <i>the inmost recess, adytum</i>, of Sclomon’s temple, elsewhere called קֹדֶשׁ קָדָשִׁים 1 Ki. 6:5, 19—22; 8:6, 8; 2 Chr. 3:16; 4:20; 5:7, 9. Jerome translates it “<i>oraculum, oraculi sedes</i>” (from דָּבַר to speak [a far better rendering than the one proposed by Gesenius]); but it can hardly be doubted but that it properly is <i>the hinder part</i>, i. e. the western (see אָחוֹר No. 2), as has been rightly observed by Iken, in Dissert. Philol. Theol. part i. p. 214.</p>
+<p>(2) [<i>Debir</i>], pr. n.—(a) of a town in the tribe of Judah, elsewhere called Kirjath Sepher, Jud. 1:11. —[“(b) of a town in the south of the tribe of Gad. —(c) of a king of Eglon.”]</p>
+@@ new | ? | ? | דָּבַךְ
+<p><b>דָּבַךְ</b> an unused root; prob. i. q. דָּבַק to cleave together, and trans. <i>to join together</i>, see נִדְבָּךְ.</p>
+@@ new | ? | ? | דָּבַל
+<p><b>דָּבַל</b> (kindred to זָבַל), <span class="sc">to press together into a mass, especially a round mass</span>. Hence Arab. دُبَالٌ ,دَبْلَةٌ ball of dung (compare זָבָל), ذُבْلَةٌ, زِبْلَةٌ ,ܙܶܒܠܳܐ dung; دِبْلَةٌ ,دُبْلَةٌ a round morsel. Hence—</p>
+@@ new | ? | ? | דְּבֵלָה
+<p><b>דְּבֵלָה</b> f. const. דְּבֶלֶת plur. דְּבֵלִים <i>cakes made of dried figs, pressed together in lumps</i>; Gr. παλάθη (from דְּבַלְתָּא, ܒܶܠܬܳܐ, the Daleth being omitted), 1 Sam. 25:18; 1 Chron. 12:40; with the addition of תְּאֵנִים 2 Ki. 20:7. See Celsii Hierobot. vol. ii. page 377—79; J. E. Faber on Harmer’s Observations, i. page 389, seq.</p>
+@@ new | ? | ? | דִּבְלָה
+<p><b>דִּבְלָה</b> Ezek. 6:14, [<i>Diblath</i>], no doubt erroneously written for רִבְלָה, which is a town in the northern confines of Palestine, see below [רִבְלָה].</p>
+@@ new | ? | ? | דִּבְלַיִם
+<p>[“<b>דִּבְלַיִם</b> (“two cakes”), [<i>Diblaim</i>], pr. n. of the father-in-law of Hosea the prophet, Hos. 1:3.”]</p>
+@@ new | ? | ? | דִּבְלָתַיִם
+<p><b>דִּבְלָתַיִם</b> (“two cakes,” a name probably derived from the form of the town), [<i>Diblathaim</i>], Num. 33:46, and בֵּית דִּבְלָתַיִם Jer. 48:22, pr. n. of a town of the Moabites. Jerome says (Onomast. s. v. Jassa), “<i>et usque hodie ostenditur inter Medabam et Deblatai.</i>”</p>
+@@ new | ? | ? | דָּבַק
+<p><b>דָּבַק</b> and <b>דָּבֵק</b> fut. יִדְבַּק inf. דָּבְקָה.</p>
+<p>(1) <span class="sc">to cleave, to adhere</span>, specially firmly, as if with glue, <span class="sc">to be glued</span>, ankleben, anbacken. (Arab. دَبِقَ, Syr. ܕܒܶܩ id. A kindred root is طَبَخَ to cook, backen the primary syllable is בג, which has the sense of cooking; compare בַּג, Pers. باو, باج, بختن, پختن <i>bukhten, pukhten</i>. See also בָּבַג). Const. followed by בְּ Job 19:20; אֶל Jer. 13:11; לְ Ps. 102:6, intrans. Lam. 4:4, דָּבַק לְשׁוֹן יוֹנֵק אֶל־חִכּוֹ “the tongue of the sucking child clave to the roof of its mouth” (from thirst, drought). Ps. 22:16 [<span class="sc">Hophal</span>]. The same expression is used of one who is silent out of reverence, Job 29:10; Psa. 137:6 (comp. <span class="sc">Hiphil</span>, Eze. 3:26). Deut. 13:18, “let nothing cleave to thy hands,” i. e. take nothing by stealth. Job 31:7. Trop. to follow any one, to cleave to him, Ruth 2:8, 21; followed by בְּ verse 23. Hence, <i>to be attached to any one, to be lovingly devoted</i> (κολλᾶσθαι τινί), e. g. to a king, to God, to a wife, followed by בְּ and לְ Deu. 10:20; 11:22; 2 Sa. 20:2; 1 Ki. 11:2; Josh. 23:12; Gen. 2:24; 34:3; followed by אַחֲרֵי Psa. 63:9, דָּבְקָה נַפְשִׁי אַחֲרֶיךָ “my soul cleaveth to thee.”</p>
+<p>(2) [“to attach cneself to any thing”], <i>to come upon, to reach any one</i>, followed by an acc.; בְּ and אַחֲרֵי Gen. 19:19; Deu. 28:60. Jer. 42:16, יִדְבַּק שָׁם אַחֲרֵיכֶם “there it (famine) shall overtake you.” Synon. הִשִּׂיג see <span class="sc">Hiphil</span> No. 3.</p>
+<p><span class="sc">Pual</span>, pass. <i>to be glued together, to adhere firmly</i>, Job 38:38; 41:9.</p>
+<p><span class="sc">Hiphil</span>—(1) causat. of Kal No. 1, <i>to cause to adhere, to make to cleave</i>, Eze. 3:26; 29:4; Jer. 13:11.</p>
+<p>(2) <i>to follow hard</i>, followed by an acc. Jud. 18:22; 2 Sa. 1:6, and אַחֲרֵי. Jud. 20:45, וַיַּדְבִּיקוּ אַחֲרָיו “and they followed hard after him;” 1 Sa. 14:22; 31:2.</p>
+<p>(3) <i>to come upon, to reach any one</i> (like Kal No. 3), Gen. 31:23; Jud. 20:42; also causat. <i>to cause to reach</i>, Deu. 28:21.</p>
+<p><span class="sc">Hophal</span>, <i>to cleave fast</i>, Ps. 22:16.</p>
+<p>The derivatives follow.</p>
+@@ new | ? | ? | דְּבַק
+<p><b>דְּבַק</b> Ch. id. [“followed by עִם”], Dan. 2:43.</p>
+@@ new | ? | ? | דָּבֵק
+<p><b>דָּבֵק</b> verbal adj. <i>cleaving, adhering</i>, Prov. 18:24; Deu. 4:4.</p>
+@@ new | ? | ? | דֶּבֶק
+<p><b>דֶּבֶק</b> m.—(1) <i>soldering</i> of metals, Isa. 41:7.</p>
+<p>(2) plur. דְּבָקִים 1 Ki. 22:34; 2 Chr. 18:33, prob. <i>the joinings of a coat of mail</i>. So Chald. Others understand armpits; comp. Ch. יַדְבְּקֵי יְדָךְ Jer. 38:12, Targ.</p>
+@@ new | ? | ? | דָּבַר
+<p><b>דָּבַר</b>. This root has various significations, of which several are only found in the derivatives [in Hebrew], but which in the cognate languages also</p>
+=== END LEAF 204 ===

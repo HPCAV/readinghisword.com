@@ -1,0 +1,43 @@
+=== LEAF 203 ===
+@@ cont | ? | ? | ?
+<p>pure (from זָכָה), the letter א which is omitted in very many MSS. (as the Masora observes) is a redundant <i>mater lectionis</i>, as in מַלְאכִים 2 Sa. 11:1.</p>
+@@ new | ? | ? | דָּאַג
+<p><b>דָּאַג</b> prop. i. q. דָּאַב to melt, Greek τήκω. It is applied to terror and fear (comp. מוּג, מָסַס), <i>to fear</i>, <i>to be afraid</i>, Jer. 17:8; followed by an acc. 38:19; Isa. 57:11; מִן Jer. 42:16; also לְ of the person for whom we fear, 1 Sa. 9:5; 10:2; and מִן of the thing, on account of which one is afraid, Ps. 38:19. Hence the following words—</p>
+@@ new | ? | ? | דֹּאֵג
+<p><b>דֹּאֵג</b> (“<span class="sp">fearful</span>”), [<i>Doeg</i>], pr. n. of an Edomite, chief of the herdsmen in the court of Saul, 1 Sam. 21:8; 22:9; Ps. 52:2. In כתיב 1 Sam. 22:18, 22, it is דּוֹיֵג, according to the Syriac pronunciation.</p>
+@@ new | ? | ? | דְּאָגָה
+<p><b>דְּאָגָה</b> f. i. q. דְּאָבָה <i>fear</i>, <i>dread</i>, <i>anxious care</i>, Eze. 4:16; 12:18, 19; Pro. 12:25. [“Ascribed to the sea as agitated;”] Jer. 49:23.</p>
+@@ new | ? | ? | דָּאָה
+<p><b>דָּאָה</b> fut. יִדְאֶה apoc. יִדֶא Psal. 18:11, <span class="sc">to fly</span>; used of the rapid flight of birds of prey, Deut. 28:49; Jer. 48:40; 49:22; of God, Ps. 18:11, וַיֵּדֶא עַל־כַּנְפֵי־רוּחַ “and he <span class="sp">flew</span> upon the wings of the wind.” (For 2 Ki. 17:21 see נָדָא.) Hence דַּיָּה and—</p>
+@@ new | ? | ? | דָּאָה
+<p><b>דָּאָה</b> f. only found in Levit. 11:14 (as in the parallel place, Deu. 14:13 there is רָאָה, by mistake of transcribers); <i>some bird of prey which flies rapidly</i>. LXX. γύψ. Vulg. <i>milvus</i>. Comp. Bochart, Hieroz. t. ii. p. 191.</p>
+@@ new | ? | ? | דָּאֵל
+<p><b>דָּאֵל</b> see יִדְאֲלָה.</p>
+@@ new | ? | ? | דָּאַר
+<p><b>דָּאַר</b> see דּוּר.</p>
+@@ new | ? | ? | דֹּב
+<p><b>דֹּב</b> and <b>דּוֹב</b> masc. epicœne <i>a bear</i>, so called from its slow pace (see the root דָּבַב), 1 Sa. 17:34, 36, 37; 2 Sa 17:8; Pro. 17:12; Hos. 13:8, דֹּב שַׁכּוּל “a bear (i. e. she bear) robbed of its whelps.” Plur. דֻּבִּים f. she bears, 2 Ki. 2:24. (Arab. دُبٌّ, دُبَّةٌ, a he bear, a she bear.)</p>
+@@ new | ? | ? | דֹּב
+<p><b>דֹּב</b> Ch. id. Dan. 7:5.</p>
+@@ new | ? | ? | דָּבָא
+<p><b>דָּבָא</b> an unused root, i. q. Arab. دَبَأَ to be quiet, to rest, prop. to languish, to pine; kindred to the root דָּאַב and the others there cited. Hence—</p>
+@@ new | ? | ? | דֹּבֶא
+<p><b>דֹּבֶא</b> m. <i>languor</i>, <i>rest</i>, poetically used of death. Once found Deu. 33:25, כְּיָמֶיךָ דָּבְאֶךָ “as thy days (thy life) so thy <span class="sp">death</span>,” [“Ges. corr. ‘as thy days so shall thy rest be,’ as long as thy life endures, so long shall thy condition of rest continue, q. d. thy prosperity.”] Vulg. <i>senectus tua</i>; not amiss, as far as the etymology is concerned, but old age is not very well put in opposition to life. Another trace of this root is found in the pr. n. מֵידְבָא (“water of rest”).</p>
+@@ new | ? | ? | דָּבַב
+<p><b>דָּבַב</b>, Arab. دَبَّ — (1) pr. <span class="sc">to go slowly and gently</span>, <span class="sc">to creep</span>; an onomatopoetic root, like the German <i>tappen</i>, French <i>tapper</i>. Nearly connected is טָפַף, used of a gentle but quick progress, such as in German is expressed by the diminutive verb <i>trippeln</i>; compare further נָתַב whence נָתִיב, Gr. στείβω. Elsewhere in the signification of <i>treading</i>, the Phœnicio-Shemitic languages commonly use transp. <i>pat</i>, see the root בּוּס. Hence דֹּב a bear.</p>
+<p>(2) <i>to creep about</i>, used of a slanderer, hence simply <i>to slander</i>, whence דִּבָּה; compare רָגַל and הָלַךְ רָכִיל.</p>
+<p>(3) of liquids, <i>to flow gently</i>, as of wine, Cant. 7:10. Comp. as to this passage under the root יָשַׁן. [Derivatives (as given above), דֹּב and דִּבָּה.]</p>
+@@ new | ? | ? | דָּבָה
+<p>[“<b>דָּבָה</b> an unused root. Hence דִּבְיוֹנִים.”]</p>
+@@ new | ? | ? | דִּבָּה
+<p><b>דִּבָּה</b> f. (root דָּבַב No. 2) <i>slander</i>, <i>calumny</i>. הוֹצִיא דִבָּה to spread slander, Num. 14:36; Prov. 10:18. The genitive which follows has either an active sense [i. e. of the slanderer], e. g. Ps. 31:14, כִּי שָׁמַעְתִּי דִּבַּת רַבִּים “for I heard the <span class="sp">slander</span> of many,” Jer. 20:10; or a passive [of the person slandered], Nu. 13:32; 14:37; Gen. 37:2; Pro. 25:10, וְדִבָּתְךָ לֹא תָשׁוּב “(so) that thine <span class="sp">infamy</span> turn not away from thee.” (Arab. دَبُوبٌ a secret slanderer, one who spreads calumnies. Syr. ܛܶܒܳܐ report, rumour, and ܐܰܛܶܒ to spread a rumour. Ch. טִבָּא reproach).</p>
+@@ new | ? | ? | דְּבוֹרָה
+<p><b>דְּבוֹרָה</b> f.—(1) <i>a bee</i>, Isa. 7:18; plur. דְּבֹרִים Jud. 14: 8; Psa. 118:12. Syr. ܕܰܒܽܘܪܳܐ a bee, a wasp. Arabic دَبْرٌ collect. a swarm of bees, or wasps, <i>qs. exagimen, ab exagendo</i>, see דָּבַר No. 2 (like <i>agmen qs. agimen, also ab agendo</i>). The Hebrew word, however, is a noun of unity, from the unused דְּבוֹר=دَبْرٌ.</p>
+<p>(2) [<i>Deborah</i>], pr. n. of a prophetess of the Israelites, Jud. 4:4, 5; 5:1. [Also another, Gen. 35:8.]</p>
+@@ new | ? | ? | דְּבַח
+<p><b>דְּבַח</b> Chald. <span class="sc">to sacrifice</span>, i. q. Heb. זָבַח. [Part. דָּבְחִין], Ezr. 6:3. Hence מַדְבַּח an altar, and—</p>
+@@ new | ? | ? | דְּבַח
+<p><b>דְּבַח</b> pl. דִּבְחִין Ch. <i>a sacrifice</i>, Ezr. 6:3.</p>
+@@ new | ? | ? | דִּבְיוֹנִים
+<p><b>דִּבְיוֹנִים</b> m. pl. 2 Ki. 6:25 קרי, <i>dove’s dung</i>; an euphemism for חֲרֵי יוֹנִים, which stands in the כתיב, pr. the flowing or discharge of doves, from the verb</p>
+=== END LEAF 203 ===

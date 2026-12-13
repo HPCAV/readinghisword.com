@@ -1,0 +1,36 @@
+=== LEAF 210 ===
+@@ new | ? | ? | דּוּב
+<p><b>דּוּב</b> i. q. דָּאַב which see, <span class="sc">to pine away, to languish</span>.</p>
+<p><span class="sc">Hiphil</span>, causat. <i>to cause to pine away, or to languish</i>. Lev. 26:16. Hence דִּיבוֹן pr. n.</p>
+@@ new | ? | ? | דּוּג
+<p><b>דּוּג</b> &amp; <b>דִּיג</b> a secondary root denom. from דָּג, <span class="sc">to fish</span>. Jer. 16:16, וְדִיגוּם “and they shall fish them;” hence דּוּגָה, דַּיָּג and דַּוָּג a fisher.</p>
+@@ new | ? | ? | דַּוָּג
+<p><b>דַּוָּג</b> m. <i>a fisher</i>, Ez. 47:10, and Jer. 16:16 כתיב.</p>
+@@ new | ? | ? | דּוּגָה
+<p><b>דּוּגָה</b> fem. <i>fishing, fishery</i>. סִירוֹת דּוּגָה <i>fish-hooks, harpoons</i>. Am. 4:2, “ye shall be drawn with hooks, וְאַחֲרִיתְכֶן בְּסִירוֹת דּוּגָה and your posterity with fishing-hooks,” an image drawn from taming beasts, into the noses of which hooks and rings were put. Comp. Isa. 37:29, “I will put my hook into thy nose … and will turn thee back whence thou camest.” The reason why fishing-hooks should be mentioned is shewn by Ezekiel 29:4; Job 40:26; comp. Oedmann, Verm. Samml. aus d. Naturkunde, v 5. The larger fishes, when taken, used to have rings put into their nostrils by which they were again let down into the water.</p>
+@@ new | ? | ? | דּוּד
+<p><b>דּוּד</b> an unused root. i. q. זוּד, זִיד pr. <i>to boil up as water</i>, hence generally—</p>
+<p>(1) <i>to be troubled, disturbed</i>. Syr. Pa. ܕܰܘܸܕ <i>to disturb, to agitate</i>. Hence דּוּד a pot, Syr. ܕܰܘܕܳܐ a kettle.</p>
+<p>(2) <i>to love</i>, i. q. יָדַד, وَدَّ. Hence דּוֹד love, דּוֹדָאִים, and the pr. n. דּוֹד, אֶלְדָּד (“<span class="sp">whom God loves</span>”), דּוֹדוֹ, דּוֹדַי.</p>
+@@ new | ? | ? | דּוֹד
+<p><b>דּוֹד</b> with suff. also defect. דֹּדִי, דֹּדְךָ m.</p>
+<p>(1) <i>love</i>, only used in the plur. דֹּדִים, especially between the sexes, Cant. 1:2, 4; 4:10; Eze. 16:8; 23:17, מִשְׁכַּב דֹּדִים “bed of love;” Prov. 7:18, לְכָה נִרְוֶה דֹדִים “come let us take our fill of love.” In some places tokens of love, caresses, kisses, are supposed to be the meaning, by Driessen in Dissertatt. Lugd. p. 1101, seq.</p>
+<p>(2) as a concrete, <i>object of love, one beloved</i>, (compare وَدٌّ, حِبٌّ, حُבٌّ love, and one loved, a friend, מוֹדַע acquaintance, for an acquaintance, German, meine erste Liebe, Bekanntschaft, English, <i>a relation of mine</i>), Cant. 1:13, 14, 16; 2:3, 8, 9, 10, 16, 17; 5:5.</p>
+<p>(3) <i>a friend</i>, Isa. 5:1. Specially a father’s brother, <i>uncle by the father’s side</i>; Syr. ܕܳܕܳܐ, κατ’ ἐξοχὴν called the friend of the family, like the Ch חֲבִיבָא a friend, hence a paternal uncle; comp. חֲבִיבְתָא a mother-in-law; Germ. Freund, used of a relation; Latin <i>amita</i> qs. <i>amata</i>. Lev. 10:4; 20:20; 1 Sa. 10:14, 15, 16; Est. 2:15; Jer. 32:7, 8, 9. In verse 12, indeed, it seems to be put for בֶּן דּוֹד.</p>
+@@ new | ? | ? | דּוּד
+<p><b>דּוּד</b> m.—(1) <i>a pot</i>, see the root No. 1. Job 41:12; 1 Sa. 2:14. Plur. דּוּדִים 2 Ch. 35:13. (Syr. ܕܰܘܕܳܐ a large pot, ܕܰܘܕܳܐ a kettle, Sam. דודיה pots.)</p>
+<p>(2) <i>a basket</i>, Jer. 24:2; Psal. 81:7. Plur. דּוּדִים 2 Ki. 10:7.</p>
+@@ new | ? | ? | דָּוִד
+<p><b>דָּוִד</b>, in the Chronicles, Ezra, Nehemiah, Zechariah, more rarely in the more ancient books (Hos. 3:5)</p>
+<p><b>דָּוִיד</b> (“<span class="sp">beloved</span>,” part. pass. from דּוּד i. q. יָדַד), [<i>David</i>], pr. n. of a son of Jesse, the second of the kings of the Israelites, 1055—1015, B.C.; very celebrated on account of his wars successfully waged, and not less so on account of his sacred songs. As to his life, see especially 1 Sa. 16, to the end of 2 Sa. 1 Ch. 12—30. This name denotes <i>Messiah the son of David</i>, i. q. בֶּן דָּוִד Eze. 34:23, 24; 37:24, elsewhere i. q. בְּנֵי דָוִד [?] Hos. 3:5. עִיר דָּוִד the city of David, i. e. Zion, 1 Ki. 3:1; 8:1; 9:24. בֵּית דָּוִד the family, the descendants of David, Isa. 7:2, 13; Jer. 21:12.</p>
+@@ new | ? | ? | דּוֹדָה
+<p><b>דּוֹדָה</b> f. <i>aunt, father’s sister</i>, Ex. 6:20; also <i>an uncle’s wife</i>; Lev. 18:14; 20:20.</p>
+@@ new | ? | ? | דּוֹדוֹ
+<p>[“<b>דּוֹדוֹ</b> (“<span class="sp">belonging to love</span>”), [<i>Dodo</i>], one of David’s captains, 1 Ch. 11:12; also others, Jud. 10:1, etc.”]</p>
+@@ new | ? | ? | דֹּדָוָהוּ
+<p>[“<b>דֹּדָוָהוּ</b> (“<span class="sp">love of Jehovah</span>”), [<i>Dodavah</i>], pr. n. m., 2 Ch. 20:37.”]</p>
+@@ new | ? | ? | דּוֹדַי
+<p><b>דּוֹדַי</b> pr. adj. with the Ch. termination ־ַי i. q. ־ִי (from the root דּוּד) in sing. not used. Pl. דּוּדָאִים.</p>
+<p>(1) <i>boiling, cooking</i>, hence <i>a cooking pot</i>, i. q. דּוּד No. 1, hence <i>a basket</i>, Jer. 24:1.</p>
+<p>(2) <i>loving, amatory</i> (from the root No. 2), plur. <i>love apples</i>, Liebesäpfel, Gen. 30:14, seq., i. e. the apples of the Mandragora (<i>Atropa Mandragora</i>, Linn.), a herb resembling the Belladonna, with a root like a carrot, having white and reddish blossoms of a sweet smell (Cant. 7:14), and with yellow odoriferous apples which commonly are ripe from May to July. To these, Oriental superstition attributes still a sexual power (Gen. loc. cit.) See Dioscorid. iv. 76, Μανδραγόρας……οἱ δὲ Κιρκαίαν καלוῦσι, ἐπειדὴ δοκεῖ ἡ ῥίζα φίλτρων εἶναι ποιητική. ……καὶ παρ’ αὐτὰ (φύλλα) μῆλα, οὔοις (sorbis) ἐμφερῆ, ὠχρά, εὐώδη, ἐν οἷς καὶ καρπός, ὥσπερ ἀπίου. Schulzii Leitungen d. Höchsten
+=== END LEAF 210 ===
