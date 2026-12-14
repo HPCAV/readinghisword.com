@@ -1,0 +1,31 @@
+=== LEAF 221 ===
+@@ cont | ? | ? | דָּם
+<p>בֵּין־דָּם לָדָם. Nu. 35:27, אֵין לוֹ דָם “he is not guilty of blood.”</p>
+<p>(3) <i>blood of the grape</i> is used of wine, which in Palestine is red; compare αἷμα τῆς σταφυλῆς, Sir. 39:26. Gen. 49:11; Deu. 32:14.</p>
+<p>Plur. דָּמִים—(1) <i>blood</i>, specially as shed, Isa. 9:4. אִישׁ דָּמִים <i>a bloody man</i>, Ps. 5:7; 26:9; 55:24.</p>
+<p>(2) <i>slaying</i>, <i>the guilt of slaughter</i>. בֵּית, עִיר דָּמִים <i>a house</i>, <i>a city guilty of slaughter</i>, 2 Sa. 21:1; Eze. 22:2; 24:6. דָּמָיו בּוֹ Lev. 20:9; Eze. 18:13. דְּמֵיהֶם בָּם Lev. 20:11, seq., he is, they are, guilty of slaughter.</p>
+@@ new | ? | ? | דָּם
+<p>II. <b>דָּם</b> <i>likeness</i> (from דָּמָה). So perhaps in the doubtful passage, Eze. 19:10, “thy mother is like a vine,” בְּדָמְךָ, which Kimchi explains בִּדְמוּתְךָ “in thy likeness,” like thee. Compare also Targ. See more in Rosenm. on the passage. [“Calmet כְּגֶפֶן כַּרְמְךָ <i>as a vine of thy vineyard</i>.” This is only a conjecture.]</p>
+@@ new | ? | ? | דָּמָה
+<p>I. <b>דָּמָה</b> (Aram. דְּמָא, ܕܡܳܐ), [fut. יִדְמֶה], <span class="sc">to be like</span>, <span class="sc">to become like</span>, followed by לְ, Ps. 102:7; 144:4; Cant. 2:9; 7:8; אֶל Ezekiel 31:8. With a pleonast. dat. Cant. 2:17, דְּמֵה־לְךָ דוֹדִי לִצְבִי “<span class="sp">be thou like</span>, my love, to a hart.” Cant. 8:14.</p>
+<p><span class="sc">Niphal</span>, <i>to become like</i>, followed by לְ, Ps. 49:13, 21, acc. Eze. 32:2. [In Thes. all the occurrences in Niphal, except the last cited, are referred to No. II.]</p>
+<p><span class="sc">Piel</span> דִּמָּה—(1) <i>to compare</i>, <i>to liken</i>, followed by אֶל Isa. 40:18, 25; לְ 46:5; Cant. 1:9; Lam. 2:13, מָה אֲדַמֶּה־לָּךְ “what shall I <span class="sp">compare</span> to thee?” Hence <i>to use parables</i>, i. q. מָשַׁל, מִשֵּׁל. Hos. 12:11, בְּיַד הַנְּבִיאִים אֲדַמֶּה “through the prophets I have used parables” (it is better to take it thus as required by the context, than “I have destroyed,” i. e. announced destruction).</p>
+<p>(2) <i>to liken in one’s mind</i>, <i>to imagine</i>, <i>to think</i>. Ps. 50:21, דִּמִּיתָ הֱיוֹת־אֶהְיֶה כָמוֹךָ “thou thoughtest I was altogether such a one as thyself,” Esth. 4:13; Isa. 10:7.</p>
+<p>(3) <i>to think</i>, <i>to purpose</i>, <i>to meditate doing something</i>, Num. 33:56; Jud. 20:5, אֹתִי דִמּוּ לַהֲרֹג “they thought to have slain me.” Isa. 14:24; 2 Sa. 21:5, הָאִישׁ אֲשֶׁר כִּלָּנוּ וַאֲשֶׁר דִּמָּה לָנוּ “the man who destroyed us and who meditated (evil) against us.”</p>
+<p>(4) <i>to remember</i>, Ps. 48:10, דִּמִּינוּ אֱלֹהִים חַסְדֶּךָ “we have remembered, O God, thy loving kindness.”</p>
+<p><span class="sc">Hithpael</span>, 1 fut. אֶדַּמֶּה Isa. 14:14, <i>to make oneself like</i>.</p>
+<p>Derivatives דָּם No. II, דִּמְיוֹן, דְּמוּת.</p>
+<p>This signification of resemblance appears to be proper to this root; but it has another borrowed from the cognate stock דּוּם, דָּמַם namely—</p>
+@@ new | ? | ? | דָּמָה
+<p>II. <b>דָּמָה</b>—(1) <span class="sc">to be silent</span>, <span class="sc">to be quiet</span>, <span class="sc">to rest</span>, <span class="sc">to cease</span>; Jer. 14:17, “my eyes are poured out in tears, day and night, and they do not cease;” Lam. 3:49.</p>
+<p>(2) causat. <i>to make an end of any thing</i>, hence <i>to destroy</i> (compare כָּלָה No. 4, הִשְׁבִּית, הִכְחִיד, הֵדַם), especially <i>to lay waste</i>, <i>to desolate</i>, Hos. 4:5, דָּמִיתִי אִמֶּךָ “I <span class="sp">destroy</span> thy mother,” that is, lay waste thy country; Jer. 6:2, דָּמִיתִי בַּת־צִיּוֹן “I lay waste the daughter of Zion,” i. e. thee.</p>
+<p><span class="sc">Niphal</span>, <i>to be cut off</i>, <i>to perish</i>, used of men; Hos. 10:15, בַּשַּׁחַר נִדְמֹה נִדְמָה מֶלֶךְ יִשְׂרָאֵל “to morrow shall the king of Israel be cut off;” Isa. 6:5, אוֹי־לִי כִי־נִדְמֵיתִי “alas for me! for I <span class="sp">perish</span>;” used of nations, Zeph. 1:11; Hos. 4:6; of cities, countries, Isa. 15:1; Jer. 47:5; Hos. 10:7. [See also Ps. 49:13, 21.] (In all these examples the preterite occurs, in the future the forms used are יִדְּמוּ, תִּדְּמוּ from syn. דָּמַם.) Hence דֳּמִי, דְּמִי.</p>
+@@ new | ? | ? | דְּמָה
+<p><b>דְּמָה</b> Ch. <i>to be like</i>, Dan. 3:25; 7:5.</p>
+@@ new | ? | ? | דָּמָה
+<p><b>דָּמָה</b> f. (from the root דָּמַם), <i>laying waste</i>, and concr. <i>that which is laid waste</i>, Eze. 27:32, מִי כְצֹור כְּדֻמָה “who was like unto Tyrus, like the <span class="sp">destroyed</span>?” but it is not unaptly conjectured by Houbigant that the true reading is נִדְמָה. [In Thes. the common reading is explained by reference to כְּ B, 4, <i>so utterly destroyed</i>.] More satisfactorily than Houbigant, a learned writer [Hitzig] in Ephem. Jan. 1830, IV. p. 373, has conjectured that for כְּדֻמָה we should read מְדֻמָּה. But the common reading may also be tolerated if the prep. כְּ be taken in the manner explained under כְּ No. 4.</p>
+@@ new | ? | ? | דְּמוּת
+<p><b>דְּמוּת</b> f. (from the root דָּמָה No. I).—(1) <i>similitude</i>, <i>likeness</i>, <i>image</i>, i. q. Syr. ܕܡܽܘܬܳܐ. Gen. 1:26, “let us make man .... כִּדְמוּתֵנוּ according to our image;” compare 5:1, 3, “he begat a son בִּדְמוּתוֹ כְּצַלְמוֹ according to his likeness, after his image;” 2 Chr. 4:3, דְּמוּת בְּקָרִים “images of oxen,” cast, molten oxen; Isa. 40:18, מַה־דְּמוּת תַּעַרְכוּ לוֹ “what image will ye compare to him?”</p>
+<p>(2) <i>model</i>, <i>pattern</i>, 2 Ki. 16:10.</p>
+<p>(3) <i>appearance</i>, Eze. 1:16, דְּמוּת אֶחָד לְאַרְבַּעְתָּן “those four had one appearance.” Followed by a genitive, <i>the appearance of any thing</i>, that is, <i>an appearance resembling something</i>, when any thing seen in a dream or vision is described as not clearly seen; Eze. 1:5, וּמִתּוֹכָהּ דְּמוּת אַרְבַּע חַיּוֹת “and in the midst of it was the appearance of four living</p>
+=== END LEAF 221 ===

@@ -1,0 +1,27 @@
+=== LEAF 214 ===
+@@ new | ? | ? | דָּחָה
+<p><b>דָּחָה</b> <span class="sc">to thrust, to push, to throw</span> down, stoßen, umstoßen. (Arabic دَحَا id., see Jeuhari in Schultens, on Job p. 1101; also <i>de coitu</i>, like ضَرَبَ and other verbs of thrusting, see דּוּחַ. Syriac and Ch. ܕܚܳܐ, דְּחָא id. The idea of thrusting, pushing, knocking, impelling, is found in many verbs, whose primary syllable is דח, as דּוּחַ, דָּחַח, דָּחַף, דָּחַק, נָדַח, دَحَبَ, دَحَمَ, دَحَرَ, דָּחַם, ܕܚܰܦ, compare similar families under the words דָּכַךְ and רָצַץ.) Ps. 35:5; 118:13, דָּחֹה דְחִיתַנִי לִנְפֹּל “thou hast thrust at me that I might fall;” 140:5. Ps. 62:4, גָּדֵר הַדְּחוּיָה “an overturned wall.”</p>
+<p><span class="sc">Niphal</span>, pass. of Kal <i>to be thrust away</i>, Pro. 14:32, “the wicked is driven away in his wickedness,” i. e. perishes, rushes to destruction. Compare יִדַּחוּ (prop. from דָּחַח), Jer. 23:12. But the part. plur. constr. נִדְחֵי, as נִדְחֵי יִשְׂרָאֵל, is more correctly referred to נָדַח which see.</p>
+<p><span class="sc">Pual</span>, pret. דֹּחוּ “they are thrown down,” Ps. 36:13.</p>
+<p>Derivatives מִדְחֶה, דְּחִי and—</p>
+@@ new | ? | ? | דַּחֲוָה
+<p><b>דַּחֲוָה</b> f. pl. דַּחֲוָן, Ch. <i>a concubine</i> (from the root דְּחָה, Arabic دحا and ذحا subegit feminam). Dan. 6:19, וְדַחֲוָן לָא־הַנְעַל קָדָמוֹהִי “nor did he allow concubines to be brought in to him.” Theodot. and the Syriac arbitrarily interpret it <i>food</i>; the Hebrew interpreters better, “musical instruments,” especially such as were struck.</p>
+@@ new | ? | ? | דָּחַח
+<p><b>דָּחַח</b> i. q. דָּחָה whence fut. Niph. יִדַּחוּ Jer. 23:12. But if written יִדָּחוּ it may be referred to דָּחָה.</p>
+@@ new | ? | ? | דְּחִי
+<p><b>דְּחִי</b> in pause דֶּחִי m. (from the root דָּחָה) <i>a thrusting down, overthrowing</i>, Ps. 56:14; 116:8.</p>
+@@ new | ? | ? | דְּחַל
+<p><b>דְּחַל</b> Ch. <i>to fear</i>, i. q. Hebr. זָחַל prop. to creep along, to go with a quiet gait, like timid persons, furchtsam heranschleichen. To this corresponds the Syr. ܕܚܶܠ to fear. Arab. دحل to flee, to withdraw, pr. sich davonschleichen, to withdraw oneself secretly. Constr. followed by מִן קֳדָם (compare יָרֵא מִפְּנֵי), Dan. 5:19. Part. דָּחִיל terrible, Dan. 2:31; 7:7.</p>
+<p><span class="sc">Pael</span> דַּחֵל <i>to make afraid, terrify</i>. Dan. 4:2.</p>
+@@ new | ? | ? | דָּחַן
+<p><b>דָּחַן</b> an unused root, Arabic دَخَنَ <i>to smoke</i>, hence used of a smoky, dusky colour; whence apparently—</p>
+@@ new | ? | ? | דֹּחַן
+<p><b>דֹּחַן</b> m. Arabic دُخْنٌ Ezekiel 4:9, <i>millet</i> (<i>holcus dochna</i>, Linn.), Germ. Meerhirsen, a kind of corn, of which many species are grown in Italy, Syria, and Egypt; partly used for green fodder, for which the leaves serve, and partly for the grain, which is of a dusky, blackish colour when ripe, and is used for bread, pottage, etc. Comp. Oedmann, Verm. Samml. aus der Naturkunde, vol. v. p. 92, Germ. vers. Forskål Flora Ægyptio-Arab. p. 174. Niebuhr’s Arabia, p. 295. [Some of] the ancient versions translate it <i>panicum</i>, see Celsii Hierob. i. 453, seq.</p>
+@@ new | ? | ? | דָּחַף
+<p><b>דָּחַף</b> <span class="sc">to thrust, to impel, to urge</span>, see the root דָּחָה. Part. pass. <i>impelled, hastened, urged on</i>. Est. 3:15; 8:14.</p>
+<p><span class="sc">Niphal</span> נִדְחַף <i>to impel oneself, to hasten</i>. 2 Ch. 26:20; Est. 6:12. Hence מַדְחֵפוֹת.</p>
+@@ new | ? | ? | דָּחַק
+<p><b>דָּחַק</b> <span class="sc">to thrust, to push</span>, as is done in a great crowd, Joel 2:8 (Arabic دَحَقَ to repel, to drive away, دَحِيق cast aside, whence the quadriliteral دَحْقَسَ to push from behind, compounded of دَحَقَ and عَقَبَ. Aram. ܕܚܰܩ, דְּחַק i. q. Heb. With this accords the Gr. διώκω). Part. דֹּחֵק an oppressor (of a people). Jud. 2:18.</p>
+@@ new | ? | ? | דַּי
+<p><b>דַּי</b> const. state דֵּי, suffix דַּיִּי—(1) subst. <i>sufficiency, a large enough quantity</i>, hence adverb, <i>enough</i>. The form is as if from the verb דָּיָה=דָּיַי (like חַי, حَىٌّ from حَىَّ), which, according to Simonis, has the same meaning as أَدَى to be many. It may also be said that דַּי is put by aphæresis for אֲדַי, of the form לְשַׁד, לְשַׁדִּי; זְמָן, זְמַנִּי.—Esther 1:18, וּכְדַי בִּזָּיוֹן וָקָצֶף “and there will be enough of contempt and anger.” Mal. 3:10, “I will pour you out a blessing עַד בְּלִי דָי until (there is) not sufficiency,” until all my abundance be exhausted, and as this never can be, it means, for ever; comp. Ps. 72:6. (Jo. Simonis renders it well as to the sense, <i>ultra quam satis est</i>, but how he draws this from the words I cannot at all see.) The genitive which follows this word, commonly signifies the thing or person <i>for whom</i> something suffices. Prov. 25:16, דַּיֶּךָּ “which is sufficient for thee.” Ex. 36:7, דַּיָּם “sufficient for them.” Obad. 5; Jer. 49:9. Lev. 5:7, דֵּי שֶׂה “enough for (i. e. to buy) a lamb” (not as given by Simonis ed. 1—4: so many persons as were enough to eat a lamb). Lev. 12:8; 25:26, כְּדֵי גְאֻלָּתוֹ “enough to redeem him.” Neh. 5:8, כְּדֵי בָנוּ “so far as was in us,” according to our power. The genitive more rarely signifies that of which there is enough. Prov. 27:27, דֵּי חֲלֵב עִזִּים “enough goat’s milk ”</p>
+=== END LEAF 214 ===

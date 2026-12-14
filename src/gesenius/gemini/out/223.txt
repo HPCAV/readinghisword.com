@@ -1,0 +1,38 @@
+=== LEAF 223 ===
+@@ new | ? | ? | דָּמַן
+<p><b>דָּמַן</b> an unused root; Arab. دَمَنَ to <i>dung</i>, to <i>manure</i>, whence, besides the words immediately following, מַדְמֵן, מַדְמֵנָה, מַדְמַנָּה.</p>
+@@ new | ? | ? | דֶּמֶן
+<p><b>דֶּמֶן</b> m. <i>dung</i>. (Arab. دِمْنٌ and دِمَانٌ.) 2 Ki. 9:37; Jer. 8:2; 16:4; 25:33.</p>
+@@ new | ? | ? | דִּמְנָה
+<p><b>דִּמְנָה</b> (“<span class="sp">dunghill</span>”), [<i>Dimnah</i>], pr. n. of a town in the tribe of Zebulon, Josh. 21:35.</p>
+@@ new | ? | ? | דָּמַע
+<p><b>דָּמַע</b> <span class="sc">to weep</span>, <span class="sc">to shed tears</span>, Jerem. 13:17; Aram. and Arab. id. Hence—</p>
+@@ new | ? | ? | דֶּמַע
+<p><b>דֶּמַע</b> m. <i>a tear</i>, metaph. used of that of olives and grapes, i. e. of wine and must (comp. Greek δάκρυον τῶν δένδρων, Theophr.; <i>arborum lacrimæ</i>, Plin. xi. 6). Ex. 22:28, מְלֵאָתְךָ וְדִמְעֲךָ, LXX. ἀπαρχὰς ἅלωνος καὶ ληנוῦ.</p>
+@@ new | ? | ? | דִּמְעָה
+<p><b>דִּמְעָה</b> f. <i>a tear</i>, commonly coll. <i>tears</i>. (Arab. دَمْعٌ <i>tears</i>, دَمْعَةٌ <i>a single tear</i>. In like manner in Greek δάκρυ is commonly used by the poets collect.) Psal. 6:7; 39:13; 56:9. The plur. however occurs דְּמָעוֹת Ps. 80:6; Lam. 2:11. As to the expression of Jeremiah, יָרַד עֵינִי דִּמְעָה “<span class="sp">my eye runs down with tears</span>,” see under the word יָרַד.</p>
+@@ new | ? | ? | דָּמַר
+<p><b>דָּמַר</b> an unused root, whence תַּדְמֹר, which see.</p>
+@@ new | ? | ? | דָּמְשֶׂק
+<p><b>דָּמְשֶׂק</b> unused quadril. Arab. دَمْشَقَ <i>to be hasty, active</i>, دِمْشِقٌ ,دَمْשَقٌ <i>quick, active, alert</i>. Hence perhaps pr. n.—</p>
+@@ new | ? | ? | דַּמֶּשֶׂק
+<p><b>דַּמֶּשֶׂק</b> Arab. دِمَشْקُ and دِمِשْקُ (“<span class="sp">alertness</span>,” perhaps industry with regard to traffic), sometimes דּוּמֶּשֶׂק, דַּרְמֶשֶׂק which see.</p>
+<p>(1) <i>Damascus</i>, metropolis of Damascene Syria, situated on the river Chrysorrhoas, in a large and fertile plain at the foot of Antilibanus, Gen. 14:15; 15:2. It was taken by David, 2 Sa. 8:6, but recovered its liberty in the reign of Solomon, 1 Ki. 11:24, and was governed by its own kings until Tiglath-Pileser, king of Assyria, subjected it to his rule, 2 Ki. 16:9; Isa. 7:4, 8; 8:4; 10:9. At present Damascus is one of the richest cities of hither Asia.</p>
+<p>(2) Gen. 15:2, i. q. אִישׁ דַּמֶּשֶׂק, or בֶּן דַּמֶּשֶׂק, like כְּנַעַן Hos. 12:8, for כְּנַעֲנִי. This form, and not דַּמַּשְׁקִי, was doubtless chosen by the writer in allusion to the preceding מֶשֶׁק; compare Lehrg. § 164, 3.</p>
+@@ new | ? | ? | דְּמֶשֶׁק
+<p><b>דְּמֶשֶׁק</b> (according to pretty many MSS. דַּמֶּשֶׂק, דָּמֶשֶׂק, see De Rossi, Schol. Crit.), <i>Damascene cloth</i>, made of silk curiously wrought, which still in the western languages bears the name of that city; Engl. and Danish, <i>Damask</i>; Ital. <i>Damasco</i>; Fr. <i>Damas</i>; Germ. Damast. Am. 3:12. The same word, but with the letters variously changed and transposed, is found in Arabic, namely, دِعْقِسٌ according to the Kamûs, page 760, silk, especially that made from the cocoons out of which the butterflies have already come (Floretseide), floss silk; according to others, white silk; also, دِمْقَاسٌ ,دِمْقَصٌ ,دِمْقَاصٌ. Silk worms are still much kept about the foot of Lebanon.</p>
+@@ new | ? | ? | דָּן
+<p><b>דָּן</b> (“<span class="sp">judge</span>”), [<i>Dan</i>], pr. name—(1) of a son of Jacob, and of the tribe bearing his name; the boundaries of whose land are described, Josh. 19:40—48. [Whence the Gentile noun דָּנִי Jud. 13:2].</p>
+<p>(2) of a town on the northern limit of Palestine (otherwise called לַיִשׁ), Joshua 19:47; Jud. 18:29, which took its name from a colony of the Danites. In the words דָּנָה יַעַן 2 Sa. 24:6, there appears to be a transcriptural error, and we should probably read יַעַר. Vulg. <i>silvestria</i>.</p>
+<p>[For דָּן see under ו.]</p>
+@@ new | ? | ? | דֵּן
+<p><b>דֵּן</b> Ch. emphat. st. דְּנָה pron. demonstr. i. q. Hebr. זֶה, זֹאת comm. <i>this</i>, Dan. 2:18, 28, 30, 36, 43, 47, etc. כִּדְנָה <i>like this, so</i>. Ezr. 5:7, כִּדְנָה כְתִיב “<span class="sp">so it was written</span>.” Jer. 10:11. Dan. 2:10, מִלָּה כִדְנָה “<span class="sp">such a word</span>.” עַל דְּנָה <i>therefore</i>, Dan. 3:16; Ezr. 4:14, 15. אַחֲרֵי דְנָה <i>afterwards</i>. Dan. 2:29. (In the Targums this word is commonly written fully דֵּין, הָדֵין, דֵּיכֵן for Heb. זֶה; כְּדֵין thus).</p>
+@@ new | ? | ? | דָּנַג
+<p><b>דָּנַג</b> an unused root, which has, I imagine, the signification of <i>tenacity</i>, see the root דָּנַן. [In Thes. Gesenius supposes <i>melting</i> to be the primary idea.] [Derivative, דּוֹנַג.]</p>
+@@ new | ? | ? | דָּנָּה
+<p><b>דָּנָּה</b> (“<span class="sp">a low place</span>,” from the root דָּנַן), [<i>Dannah</i>], pr. n. of a town in the tribe of Judah, Josh. 15:49.</p>
+@@ new | ? | ? | דִּנְהָבָה
+<p><b>דִּנְהָבָה</b> (perhaps for דִּי יְהָבָה master of (i. e. a place of) plundering, i. e. a lurking place of robbers, comp. نَهَبَ to plunder), [<i>Dinhabah</i>] pr. n. of a town of the Edomites, Gen. 36:32; 1 Ch. 1:43.</p>
+@@ new | ? | ? | דָּנִיֵּאל
+<p><b>דָּנִיֵּאל</b> (“<span class="sp">God’s judge</span>,” i. e. who delivers judgment in the name of God), [<i>Daniel</i>], pr. n. especially that of a Hebrew prophet and wise man, who lived at the Babylonian court. Dan. 1:6. Also דָּנִאֵל Eze. 14:14, 20; 28:3.</p>
+=== END LEAF 223 ===

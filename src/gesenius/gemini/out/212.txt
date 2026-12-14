@@ -1,0 +1,31 @@
+=== LEAF 212 ===
+@@ cont | ? | ? | דּוּמָה
+<p>the same as is now called دَوْمَةُ الجَنْדَل stony Dumah, and دَوْمَةُ السامية Syrian Dumah; situated in Arabia on the borders of the Syrian Desert; a place fortified with a citadel; in D'Anville's map placed 58° longit., 29°, 30' latitude; Δουμαίθα of Ptolemy. See Abulfeda's Arabia, edit. Gagnier, page 50, and Jakut as there cited; Michaëlis' Supplem. page 419; Niebuhr's Arabia, page 344; my Comment. on Isaiah, loc. cit.</p>
+@@ new | ? | ? | דּוּמִיָּה
+<p><b>דּוּמִיָּה</b> f. (pr. adj. f. from the unused דּוּמִי silent, taciturn, of abstr. signif. like nouns in ־ִית).</p>
+<p>(1) <i>silence</i>, and adv. <i>silently</i>, Psa. 39:3; <i>rest, quiet, ease</i> from pain, Ps. 22:3.</p>
+<p>(2) <i>the silent expectation of divine aid, confidence</i> placed in God. Ps. 62:2, אַךְ אֶל־אֱלֹהִים דּוּמִיָּה נַפְשִׁי “upon God alone my soul is confident” [referred in Thes. to the primary meaning, <i>silence</i>]. Ps. 65:2, לְךָ דֻמִיָּה תְהִלָּה “to thee (belongs) silence (confident waiting), praise.”</p>
+@@ new | ? | ? | דּוּמָם
+<p><b>דּוּמָם</b> (1) subst. <i>silence</i>. Hab. 2:19, אֶבֶן דּוּמָם the dumb silent stone. It may however be taken adverbially in this place also, compare חִנָּם.</p>
+<p>(2) <i>silently</i>, Isa. 47:5. Lam. 3:26, “happy is he who waits וְדוּמָם even silently.” A noun of this form never has an adjectivial power.</p>
+@@ new | ? | ? | דּוּמֶשֶׂק
+<p><b>דּוּמֶשֶׂק</b> pr. n. 2 Ki. 16:10, a rare form, but also used in Syriac for דַּמֶּשֶׂק or דַּרְמֶשֶׂק <i>Damascus</i>.</p>
+@@ new | ? | ? | דּוּן
+<p><b>דּוּן</b> or <b>דִּין</b> prob. i. q. دَانَ Med. Waw intrans. <span class="sc">to be low, depressed, inferior</span>, whence [“perhaps”] דִּין (according to Ewald, Heb. Gramm. p. 418, for הָדִין) trans. <i>to subject to one's self, to rule, to judge</i>. A kindred root is אָדַן, which see; hence is derived אָדוֹן lord. [But see that word.] It occurs once, Gen. 6:3, לֹא־יָדוֹן רוּחִי בָאָדָם לְעוֹלָם “my spirit (i. e. my superior and divine nature) shall not be always humbled in men,” i. e. shall not dwell in a mortal body, descending from heaven and having to do with earth. [What can any one make of this theology?] (comp. verses 1, 2). Well rendered according to the sense by the ancient versions, as the LXX., οὐ μὴ καταמείνῃ τὸ πνεῦμά μου κ.τ.λ.; Vulg. “<i>non permanebit</i>;” Syr., Arab. “shall not dwell;” there is no occasion for supposing them to have had a different reading, such as יָדוּם = يدوم shall continue, יָדוּר shall dwell. It will be seen that I have returned, in interpreting this passage, to the opinion proposed in the first edition of my larger Lexicon. In the smaller Lexicon, I explained יָדוֹן = יָדִין “my spirit shall not always rule in man;” so also Rosenm.; others, shall judge, i. e. shall strive [very preferable]. Others take it variously. Compare Michaëlis' Suppl. page 422; Rosenmüller De Vers. Pent. Pers. page 19.</p>
+<p>[“<span class="sc">Niphal</span> נָדוֹן <i>to strive, t contend.</i> Part. 2 Sa. 19:10.”]</p>
+@@ new | ? | ? | דּוּן
+<p><b>דּוּן</b> Job 19:29 קרי i. q. דִּין כתיב, <i>judgment</i>.</p>
+@@ new | ? | ? | דּוֹנַג
+<p><b>דּוֹנַג</b> Ps. 97:5, and <b>דּוֹנָג</b> masc. <i>wax</i>, Psa. 22:15; 68:3; Mic. 1:4. Root דָּנַג which see.</p>
+@@ new | ? | ? | דּוּץ
+<p><b>דּוּץ</b> <span class="sc">to leap, to dance</span>. Job 41:14, וּלְפָנָיו תָּדוּץ דְּאָבָה “before him dances terror.” The trepidation of terror is thus well compared to skipping; comp. Psa. 29:6. To this answers the Arabic دَاصَ Med. Waw and Ye, see Schult. on the passage; Syr. ܕܳܨ in New Test. for σκιρτᾶν; Chald. דַּוֵּץ, whence דַּיְצָא a wild goat, Lacon. δίζα. Kindred roots are דּוּשׁ, דָּרַשׁ. These are contracted or softened from דנץ (like הוּךְ from הָלַךְ, אִיץ from אָלַץ, עוּק from עָנַק), by which dancing is expressed in the Slavonic and German languages, <i>tanz, danza, taniec</i>, see Adelung, iv. 530, 31.</p>
+@@ new | ? | ? | דּוּק
+<p><b>דּוּק</b> an unused root. Chald. and Syriac, <i>to look round, to look forward, to look out</i>. Hence דָּיֵק.</p>
+@@ new | ? | ? | דּוּק
+<p><b>דּוּק</b> Ch. i. q. דְּקַק, but intrans. <i>to be broken to pieces</i>. Plur. דָּקוּ Dan. 2:35 [referred in Thes. to דְּקַק].</p>
+@@ new | ? | ? | דּוּר
+<p><b>דּוּר</b>—(1) pr. i. q. Arabic دَارَ <span class="sc">to go around, to go in a circle</span>; whence دَوْرٌ and دَائِرَةٌ a circle, دَايِرٌ round. Kindred roots are תּוּר, טוּר, דָּרַר, דָּהַר; and with a dental changed into a sibilant, זוּר, סוּר, שׁוּר; all of which have the idea of going round, turning oneself, girding, variously applied. Hence דּוֹר No. 1, and דּוּר [also מְדוּרָה].</p>
+<p>(2) <i>to remain, to delay, to inhabit</i> (like the Ch. דּוּר), Psa. 84:11, either because the first habitations were of a round form (which is the opinion of Jo. Simonis), or (as I prefer) that the idea of going round and turning oneself was applied to turning aside to lodge (compare גּוּר, אָוָה). In the western languages this may be compared with δηρός, δηρόν, a long time, δηρὸς χρόνος; Lat. <i>durus, durare</i>; Germ. <i>dauern</i>, anciently <i>duren, turen</i>.</p>
+@@ new | ? | ? | דּוּר
+<p><b>דּוּר</b> Ch. <i>to dwell, to inhabit</i>, Dan. 4:9, 18. Part. דָּיְרִין Dan. 2:38; 3:31; 6:26; דָּאֲרִין קרי; whence מְדָר, תְּדִירָא, מְדוּרָה, מְדוֹר.</p>
+=== END LEAF 212 ===

@@ -1,0 +1,27 @@
+=== LEAF 215 ===
+@@ cont | ? | ? | דַּי
+<p>(2) Prepositions are often prefixed to דַּי the const. state, and thus new compound prepositions are formed; in all of which, however, the idea of sufficiency and plenty is more or less preserved.</p>
+<p>(a) כְּדֵי <i>according to the plenty of, according as</i>. Jud. 6:5, <i>innumerable</i>, כְּדֵי אַרְבֶּה לָרֹב. Deut. 25:2, כְּדֵי רִשְׁעָתוֹ “according to the amount of his wickedness.”</p>
+<p>(b) מִדֵּי idem, <i>according to the multitude, or abundance</i> (comp. מִן 2, letter <i>d</i>); whence with an inf. following, <i>as often as, whenever</i>. 1 Sa. 18:30, וַיְהִי מִדֵּי צֵאתָם “and it came to pass as often as they went out;” comp. 1 Sa. 1:7. 1 Ki. 14:28, וַיְהִי מִדֵּי בוֹא הַמֶּלֶךְ “and it came to pass as often as the king came,” etc. Isaiah 28:19; Jer. 31:20; 2 Ki. 4:8. Also followed by a finite verb, when אֲשֶׁר is understood. Jer. 20:8, מִדֵּי אֲדַבֵּר “as often as I speak;” also followed by a noun where there is an ellipsis, as, מִדֵּי חֹדֶשׁ בְּחָדְשׁוֹ Isa. 66:23, i. e. “as often as month (comes) in its month,” i. e. in its own time; <i>every month</i>; and so מִדֵּי שָׁנָה בְשָׁנָה <i>yearly</i>, 1 Sa. 7:16; Zec. 14:16.</p>
+<p>(c) בְּדֵי—(α) <i>according to abundance of</i>, i. q. כְּדֵי and מִדֵּי (compare בְּ B, 7), hence <i>as often as</i>. Job 39:25, בְּדֵי שֹׁפָר “as often as the trumpet is blown.”</p>
+<p>—(β) <i>to what is sufficient for any one</i> (comp. בְּ B, 4), i. e. until he have enough for some one, properly used when food is mentioned. Nah. 2:13, בְּדֵי גֹרוֹתָיו “enough for his whelps.” In the other hemistich, לִלְבִאֹתָיו. Habak. 2:13, “the people labour בְּדֵי אֵשׁ as food for fire, and the nations labour בְּדֵי רִיק for nought,” vainly. Jer. 51:58 (where there are the same words). German, für das Feuer, für Nichts. Jo. Simonis absurdly renders בְּדֵי רִיק <i>quantum requiritur, ut aliquid frustra sit</i>, and בְּדֵי אֵשׁ <i>quantum materiæ ignis requirit</i>: which to my surprise has not been corrected even in the last edition [Winer’s].—בְּדֵי is never, as <i>Vater</i> formerly laid down, a mere poetic form for בְּ.</p>
+@@ new | ? | ? | דִּי
+<p><b>דִּי</b> Ch.—(A) relat. pronoun, <i>qui, quæ, quod, who, which, that</i>, i. q. Hebrew אֲשֶׁר. (This relative has sprung from the demonstrative דָּה, Arab. ذُو, ذِى, which latter word is commonly rendered lord, master, e. g. ذُو القرنين possessor of two horns, <i>bicornis</i>, but still it is nothing but a pronoun, and is also used in the Tayitic dialect for the relative الذى. So pl. اولو and اولى commonly lords, masters, but pr. i. q. اولا, אֵלֶּה <i>who</i>; comp. דִּי זָהָב and Schultens ad Florileg. Sentent. p. 182; ad Haririi Consessus, t. ii. p. 75. Hence in Syriac and Chaldee is formed the shortened prefix דְּ. See more under אֲשֶׁר page <span class="sc">lxxxviii</span>, A,</p>
+<p>As to the use of the relative, it is to be observed—</p>
+<p>(1) it is often put for <i>he who, that which</i>, Dan. 2:23; more fully, מָה דִי Dan. 2:28, 43. In some places it is—</p>
+<p>(2) <i>a mere mark of relation</i>. דִּי תַמָּה <i>where</i> Ezr. 6:1. דִּי מְדָרְהוֹן <i>whose habitation</i>, Dan. 2:11 דִּי אִנִּין <i>who</i>, Dan. 7:17.</p>
+<p>(3) It is the <i>mark of the genitive</i> (compare אֲשֶׁר לְ), e. g. שַׁלִּיטָא דִי מַלְכָּא “the king’s captain,” prop. who was of the king, Dan. 2:15; in such a case the substantive is put in emphat. state, Dan. loc. cit., or in const. נְהַר דִּי נוּר Dan. 7:10; or with pleon. suff. שְׁמֵהּ דִּי אֱלָהָא the name of God (Germ. Gottes sein Name), Dan. 2:20, קַרְצֵיהוֹן דִּי יְהוּדָיֵא accusations of the Jews, Dan. 3:8. A genitive of material is found, Dan. 2:32, רֵאשֵׁהּ דִּי דְהַב טָב “his head was of fine gold,” Ezr. 6:4.</p>
+<p>(4) Through the verbosity of the Chaldee, it is sometimes redundant before the prepositions בְּ, מִן; הֵיכְלָא דִי בִירוּשְׁלֶם “the temple (which is) at Jerusalem;” Dan. 5:2, בִּירְתָא דִי בְמָדַי “the palace (which is) in Media,” Ezr. 6:2; Dan. 6:14; especially Dan 2:34; compare Est. 1:12, with verse 15.</p>
+<p>(B) It becomes <i>a conjunction</i>, like the Heb. אֲשֶׁר letter B, and denotes—</p>
+<p>(1) <i>that</i>, Dan. 2:23; <i>in that, because that, because</i>, Dan. 4:15.</p>
+<p>(2) <i>that, so that</i>, Dan. 2:16, 47.</p>
+<p>(3) It is prefixed to direct discourse, like כִּי, ὅτι, Dan. 2:25, “he said thus to him, דִּי הַשְׁכַּחַת גְּבַר a man is found,” etc.; verse 37; 5:7; 6:6, 14. דִּי הֵן Dan. 2:9 = Heb. כִּי אִם. Well rendered by Theod. ἐὰν οὖν.</p>
+<p>It is compounded with prefixes—(1) כְּדִי i. q. כַּאֲשֶׁר <i>when</i>, Dan. 3:7; 5:20; 6:11, 15.</p>
+<p>(2) מִן־דִּי <i>from what</i> (time), Dan 4:23: Ezr. 5:12.</p>
+<p>(3) כָּל־קֳבֵל־דִּי; see קֳבֵל.</p>
+@@ new | ? | ? | דִּי זָהָב
+<p><b>דִּי זָהָב</b> (“a place abounding with gold,” compare Ch. דִּי No. 1), [<i>Dizahab</i>], pr. n. of a place in the desert of Sinai, so called apparently from its abundance of gold, Deu. 1:1. I have no doubt but that it is the same place as that now called <i>Dehab</i> on the western shore of the Ælanitic gulf, where there are many palms; see Burckhardt’s Travels in Syria, p. 847, and 1075, my edit., LXX. Καταχρύσεα; compare Euseb. and Jerome in Onom. on this word.</p>
+@@ new | ? | ? | דִּיבוֹן
+<p><b>דִּיבוֹן</b> (“pining,” see the root דּוּב), [<i>Dibon</i>], pr. n.—</p>
+<p>(1) Of a town on the borders of Moab, on the</p>
+=== END LEAF 215 ===

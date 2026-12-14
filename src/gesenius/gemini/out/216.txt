@@ -1,0 +1,44 @@
+=== LEAF 216 ===
+@@ cont | ? | ? | דִּיבוֹן
+<p>northern shore of Arnon, built, i. e. restored by the Gadites (Nu. 32:34), whence called Dibon-Gad (Nu. 33:45), afterwards granted to the Reubenites (Josh. 13:9, 17), afterwards again occupied by the Moabites (Isa. 15:2; Jerem. 48:18, 22). It is now called <i>Dhîbân</i>, see Burckhardt’s Travels, ii. p. 633. Once (Isa. 15 · 9), by a change of the letters מ and ב it is written דִּימוֹן, so as to form a paronomasia with the word דָּם.</p>
+<p>(2) Of a town in the tribe of Judah, Neh. 11:25, called דִּימוֹנָה Josh. 15:22.</p>
+@@ new | ? | ? | דִּיג
+<p><b>דִּיג</b> <i>to fish</i>, see דּוּג. Hence—</p>
+@@ new | ? | ? | דַּיָּג
+<p><b>דַּיָּג</b> m., <i>a fisherman</i>; Isaiah 19:8; and Jeremiah 16:16 קרי.</p>
+@@ new | ? | ? | דָּיָה
+<p><b>דָּיָה</b> an unused and uncertain root.—(I) Perhaps i. q. Ch. דְּהָה <i>to be dark</i>; whence דְּיוֹ ink.</p>
+<p>(II) <i>to be much</i>, <i>to be sufficient</i>; see דַּי.</p>
+@@ new | ? | ? | דַּיָּה
+<p><b>דַּיָּה</b> f., Deu. 14:13; Isa. 34:15, some <i>bird of prey</i>, dwelling amongst ruins. According to Bochart, the <i>black vulture</i>; compare דְּיוֹ. I prefer the <i>falcon</i>, or <i>kite</i>, called from its swift flight, so that דַּיָּה may be from דָּאָה (א doubled being changed into י like the Syr. ܫܰܐܶܠ Pa. ܫܰܝܶܠ). LXX. ἰκτῖνος, Vulg. <i>milvus</i>.</p>
+@@ new | ? | ? | דְּיוֹ
+<p><b>דְּיוֹ</b> m. (of the form כְּלִי), <i>ink</i>, Jer. 36:18; Aram. דְּיוּתָא, ܕܰܝܘܽܬܳܐ, Arab. دَوَاةٌ inkstand, Pers. دويت id.</p>
+@@ new | ? | ? | דִּימוֹן
+<p><b>דִּימוֹן</b> see דִּיבוֹן No. 1, 2.</p>
+@@ new | ? | ? | דִּין
+<p><b>דִּין</b> fut. יָדִין pret. דָּן.—(1) <span class="sc">to rule</span>, <span class="sc">to regulate</span>. (Prop. apparently, <i>to subdue</i>, <i>to subjugate</i>, causat. of the root דּוּן which see, as if for הָדִין.) Const. with acc. 1 Sam. 2:10; Zec. 3:7, “thou shalt rule my house.”</p>
+<p>(2) <i>to judge</i>, i. q. שָׁפַט, but more often in poetic language. As the ideas of ruling and judging are in practice closely joined in the East, so also are they closely connected in the languages; compare שָׁפַט also دَانَ and حَكَمَ. Gen. 49:16, דָּן יָדִין עַמּוֹ “Dan shall judge his people;” more often used of God as the judge of the nations, Ps. 7:9; 9:9; 50:4; 72:2; 96:10; Isa. 3:13. <i>To judge</i> any one is specially used for—(<i>a</i>) <i>to condemn</i>, <i>to punish</i> the guilty, κατακρίνειν, Gen. 15:14; Job 36:31, seq.; followed by בְּ Ps. 110:6.—(<i>b</i>) <i>to defend the right</i> of any one, <i>to cause him to obtain his right</i>; spoken of a just judge, especially of God; Pro. 31:9, דִּין עָנִי וְאֶבְיוֹן “judge the poor and needy;” Gen. 30:6, דָּנַנִי אֱלֹהִים “God has judged my cause;” Ps. 54:3, וּבִגְבוּרָתְךָ תְדִינֵנִי “according to thy might judge me,” i. e. avenge me. More fully, Jer. 5:28; 22:16, דָּן דִּין עָנִי וְאֶבְיוֹן “he has judged the cause of the poor and needy;” Jer. 30:13.</p>
+<p>(3) Followed by עִם, <i>to contend with</i> any one, like Niphal, Ecc. 6:10.</p>
+<p><span class="sc">Niphal</span> נָדוֹן recipr. <i>to contend together</i> [דּוּן in Thes.], 2 Sam. 19:10; compare syn. נִשְׁפַּט. (Arab. حَكَمَ to judge, III., IV., to strive). Hence besides the words immediately following, דָּן, מָדוֹן, מְדָנִים, מְדִינָה and the pr. n. דָּנִיֵּאל, מְדָן, מִדְיָן.</p>
+@@ new | ? | ? | דִּין
+<p><b>דִּין</b> and <b>דּוּן</b> Chald.—id. part. Ezr. 7:25.</p>
+@@ new | ? | ? | דִּין
+<p><b>דִּין</b> m.—(1) <i>judgment</i> (hence in the western languages I consider to be derived Hom. δήνεα), Ps. 76:9; כִּסֵּא דִין <i>tribunal</i>, Pro. 20:8.</p>
+<p>(2) <i>a cause which is judged</i>; Deu. 17:8, בֵּין דִּין לְדִין “between one cause and another,” Prov. 29:7; עָשָׂה דִין Psal. 140:13, i. q. דָּן דִּין to judge, or protect any one’s cause; Est. 1:13; כָּל־יֹדְעֵי דָּת וָדִין “all who knew law and right;” Job 36:17, דִּין and מִשְׁפָּט are opposed to one another, like crime and punishment.</p>
+<p>(3) <i>strife</i>, <i>controversy</i>, see the root No. 3, and Niph. Pro. 22:10.</p>
+@@ new | ? | ? | דִּין
+<p><b>דִּין</b> Chald.—(1) <i>judgment</i>, meton. used for <i>supreme tribunal</i>; compare دِيوَان the highest tribunal; Dan. 7:10, דִּינָא יְתִב “the judgment was set,” verse 26.</p>
+<p>(2) <i>right</i>, <i>justice</i>; Dan. 4:34, אָרְחָתֵהּ דִּין “his ways are justice;” Dan. 7:22, וְדִינָא יְהִב לְקַדִּישֵׁי עֶלְיוֹנִין “and (until) justice was done to the saints of the most high.”</p>
+<p>(3) <i>penalty</i>, Ezr. 7:26.</p>
+@@ new | ? | ? | דַּיָּן
+<p><b>דַּיָּן</b> m.—(1) <i>a judge</i>; 1 Sa. 24:16.</p>
+<p>(2) <i>a defender</i>, <i>an advocate</i>; Ps 68:6. Chald. Ezr. 7:25.</p>
+@@ new | ? | ? | דִּינָה
+<p><b>דִּינָה</b> (“judged,” i. e. acquitted, vindicated), [<i>Dinah</i>], pr. n. of Jacob’s daughter, Gen. 30:21; 34:1, seq.</p>
+@@ new | ? | ? | דִּינָיֵא
+<p><b>דִּינָיֵא</b> Ch. m. pl. [<i>Dinaites</i>], pr. n. of an Assyrian people transplanted into Samaria, Ezr. 4:9.</p>
+@@ new | ? | ? | דִּיפַת
+<p><b>דִּיפַת</b> [<i>Riphath</i>, marg. <i>Diphath</i>], 1 Ch. 1:6, a various reading for רִיפַת in the parallel place, Gen. 10:3, where however many MSS. together with the Greek and Latin translators, have <i>Riphat</i>, which see.</p>
+@@ new | ? | ? | דָּיֵק
+<p><b>דָּיֵק</b> (from the Ch. and Syr. root דּוּק to look out), m. <i>a watch-tower</i>, <i>place to look out</i>, as erected by</p>
+=== END LEAF 216 ===

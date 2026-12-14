@@ -1,0 +1,36 @@
+=== LEAF 217 ===
+@@ cont | ? | ? | דָּיֵק
+<p>besiegers, i. q. דַּיָּק and Syr. ܕܳܝܩܳܐ, commonly collect. 2 Ki. 25:1; Jer. 52:4; Eze. 4:2; 17:17; 21:27; 26:8 There is often said בָּנָה דָּיֵק, once נָתַן Eze. 26:8. J. D. Michaëlis, whom I formerly followed, understood it to be <i>a wall of circumvallation</i>, cast up by besiegers, Circumvallationslinie (LXX. in the book of Kings, περίτειχος); but compare Rosenm. on Eze. 4:2; also Barhebr. p. 206; he erected a tower ܕܽܘܩܳܐ for looking out, keeping watch.</p>
+@@ new | ? | ? | דִּישׁ
+<p><b>דִּישׁ</b> i. q. דּוּשׁ <i>to thresh</i>, which see. Hence—</p>
+@@ new | ? | ? | דַּיִשׁ
+<p><b>דַּיִשׁ</b> m. <i>threshing time</i>, Lev. 26:5.</p>
+@@ new | ? | ? | דִּישׁוֹן
+<p><b>דִּישׁוֹן</b> m.—(1) <i>a species of gazelle</i>, so called from its leaping and bounding; from the root דּוּשׁ pr. to tread, but prob. also i. q. דּוּץ to leap, whence דִּיצָא, دَيْزَ wild goat, gazelle (comp. Bochart, Hieroz. ii. page 270 and Rosenm. on the place), Deut. 14:5. LXX. πύγαργος, Syr. and Targ. ܕܺܝܨܳܐ, both the Arab. الروى, all of which words denote a kind of gazelle.</p>
+<p>(2) [<i>Dishon</i>], pr. n.—(a) of a son of Seir, also the name of a district in Edom, so called from him. Gen. 36:21, 30; 1 Ch. 1:38.—(b) a grandson of Seir, Gen. 36:25; 1 Ch. 1:41.</p>
+@@ new | ? | ? | דִּישָׁן
+<p>[<b>דִּישָׁן</b> pr. n. m. <i>Dishan</i>, Gen. 36:21, etc.]</p>
+@@ new | ? | ? | דַּךְ
+<p><b>דַּךְ</b> m. adj. (from דָּכַךְ)—(1) <i>crushed</i>, hence <i>dejected</i>, <i>afflicted</i>, <i>wretched</i>, Psal. 9:10; 10:18; 74:21. It seems once to be used in an active signification for <i>crushing</i>, i. e. <i>chastising</i>, <i>reproving</i>. Thus I understand with Luther and Geier, Pro. 26:28, לְשׁוֹן שֶׁקֶר יִשְׂנָא דַכָּיו “a lying tongue (i. e. <i>a liar</i>) hates those who correct him.” Verbal adjectives of the form דַּךְ, דָּךְ are commonly, indeed, intransitive, and are derived from intransitive verbs, as רַב, דַּל, חַם and many others; yet this does not hinder that words of the same form derived from a transitive verb, such as דָּכַךְ, may also be taken transitively; דַּךְ contr. דַּךְ, דָּךְ = דָּכָךְ; and that this is the case sometimes, is shewn by פַּח, שַׁח. LXX. render this passage well as to the sense, γλῶσσα ψευδὴς μισεῖ ἀλήθειαν, and this is favoured by the other hemistich, “a flattering mouth worketh ruin.” I formerly interpreted this with Dathe, <i>lingua mendax odit a se atterendos</i>, those whom it wishes to destroy; but I unhesitatingly prefer the former.</p>
+@@ new | ? | ? | דֵּךְ
+<p><b>דֵּךְ</b> m. Ch. <i>this</i>, Ezr. 5:16, 17; 6:7, 8, דָּךְ fem. Ezr. 4:15, 16, 19, 5:8. (To this answers the Arab. ذَاكَ; and both are from the simple demonstrative ذَا = זֶה, with a pleonastic suffix of the second person ذَاكَ pr. <i>this to thee</i>; also ذَلِكَ, and when we speak with many, ذَالِكُمْ, <i>this to you</i>. Often used in the Targums for the Heb. זֶה, זֹאת, דֵּיךְ, דֵּיכִי, דִּיכִי.</p>
+@@ new | ? | ? | דָּכָא
+<p><b>דָּכָא</b> i. q. דָּכָה <span class="sc">to be broken in pieces</span>, <span class="sc">crushed</span>, not used in Kal. Compare דָּכַךְ.</p>
+<p><span class="sc">Piel</span> דִּכָּא—(1) <i>to break in pieces</i>, <i>to crush</i>. Ps. 72:4, וִידַכֵּא עוֹשֵׁק “and he shall break in pieces the oppressor;” Psal. 89:11; 143:3; Job 6:9, וְיֹאֵל אֱלוֹהַּ וִידַכְּאֵנִי “and oh! that God would crush me!” Metaph. Job 19:2, וּתְדַכְּאוּנַנִי בְמִלִּים “and (how long) will you break me in pieces with words?”</p>
+<p>(2) <i>to trample</i> (with the feet). Lam. 3:34, and hence to oppress (an inferior), Isa. 3:15; Psal. 94:5; especially in the administration of justice, Pro. 22:22.</p>
+<p><span class="sc">Niphal</span>, part. <i>oppressed</i>, <i>broken in spirit</i>, Isa. 57:15.</p>
+<p><span class="sc">Pual</span>—(1) <i>to be broken</i>, <i>broken to pieces</i>, used of the arm, Job 22:9.</p>
+<p>(2) <i>to be bruised</i>, <i>smitten</i> (with stripes), Isa. 53:5.</p>
+<p>(3) <i>to be crushed</i>, <i>humbled</i>, <i>broken in spirit</i> through grief, Isa. 19:10; Jer. 44:10.</p>
+<p><span class="sc">Hithpael</span> הִדַּכָּא pass. of Piel No. 2, Job 5:4; 34:25.</p>
+<p>The derivatives follow.</p>
+@@ new | ? | ? | דַּכָּא
+<p><b>דַּכָּא</b> adj. [pl. const. דַּכְּאֵי], intensive from the root דָּכָא (of the form קַטָּל)—(1) <i>very much crushed</i>, <i>broken very small</i>, hence as a subst. <i>that which is very small</i>, poet. for <i>dust</i>. (Arab. دُكَّةُ dust [rejected in Thes.].) Ps. 90:3, תָּשֵׁב אֱנוֹשׁ עַד־דַּכָּא “thou turnest man to dust.”</p>
+<p>(2) <i>broken in spirit</i>, <i>cast down</i>, Isa. 57:15; Ps. 34:19.</p>
+@@ new | ? | ? | דַּכָּא
+<p><b>דַּכָּא</b> m. with suffix דַּכְאוֹ and with Dag. forte euphon. (Lehrg. p. 87), דַּכְּאוֹ <i>bruising</i>, <i>wound</i>. Isa. 53:10, יְהוָֹה חָפֵץ דַּכְּאוֹ הֶחֱלִי “it pleased Jehovah to sicken his wound,” i. e. to wound him severely. The construction is asynthetic. [This word is taken in Thes. as inf. from דָּכָא.]</p>
+@@ new | ? | ? | דָּכָה
+<p><b>דָּכָה</b> i. q. דָּכָא <span class="sc">to be broken to pieces</span>, <span class="sc">to be crushed</span>, once found in Kal, Ps. 10:10 כתיב, וְדָכָה יָשֹׁחַ “and crushed he crouches down.” קרי, יִדְכֶּה id.</p>
+<p><span class="sc">Piel</span>, <i>to break to pieces</i>, <i>to crush</i>. Psal. 44:20; 51:10, תָּגֵלְנָה עֲצָמוֹת דִּכִּיתָ “that the bones (which) thou hast broken may rejoice,” i. e. broken by a consciousness of guilt.</p>
+<p><span class="sc">Niphal</span>, pass. <i>to be broken</i>, <i>crushed</i>, Psal. 38:9;</p>
+=== END LEAF 217 ===

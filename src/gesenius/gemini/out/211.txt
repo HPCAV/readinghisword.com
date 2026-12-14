@@ -1,0 +1,33 @@
+=== LEAF 211 ===
+@@ cont | ? | ? | דּוּדַאי
+<p>vol. 5, page 197; D'Herbelot Biblioth. Orientale, p. 17. LXX. μῆλα μανδραγορῶν. Ch. יַבְרוּחִין which is the same in meaning; compare Arab. تَبْرُوح, see Sprengel, Hist. Rei Herbariæ, i. 215, ed. 2. In defining this plant, interpreters have differed exceedingly. Celsius (Hierobot. i. p. 1, seq.) understands it to be <i>Sidra</i> or <i>lotus Cyrenaica</i>, and has been refuted by J. D. Mich. in Suppl. p. 410, seq. Oedmann, Verm. Samml. fasc. v. p. 94, seq. J. E. Faber (in Rosenmüller's Morgenland, on this passage) conjectures that we should understand a species of small and odoriferous cucumber or melon (Arab. <i>luffahh</i>); others have taken it variously, whose opinions see in Jo. Simonis, in a particular dissertation on this word annexed to <i>Arcanum formarum</i>. G. T. Steger (Rosenmüller Repert. ii. 45, seq.) brings forward his opinion denying altogether that any plant is to be understood.</p>
+@@ new | ? | ? | דּוֹדַי
+<p>[“<b>דּוֹדַי</b> (i. q. דּוֹדִי), [<i>Dodai</i>], pr. n. m. 1 Ch. 27:4.”]</p>
+@@ new | ? | ? | דָּוָה
+<p><b>דָּוָה</b> i. q. דָּאַב which see, <span class="sc">to languish</span>, <span class="sc">to be sick</span> (Arab. دَوًى and دَاءَ for دَوِأَ), especially used of women in menstruation. Lev. 12:2, “the uncleanness of her menstruation;” compare Lev. 15:33.</p>
+<p>(2) <i>to be sad</i> [“sick at heart”]. Comp. דָּוֶה No. 2. Hence דָּוֶה, דַּוָּי, דְּוַי, מַדְוֶה.</p>
+@@ new | ? | ? | דָּוֶה
+<p><b>דָּוֶה</b> f. דָּוָה adj.—(1) <i>languid, sick</i>, used of women in menstruation. Lev. 15:33, דָּוָה בְּנִדָּתָהּ; Lev. 20:18. Hence דָּוָה Isa. 30:22, a menstruous garment, i. e. polluted by the menses.</p>
+<p>(2) <i>sick of mind, sad</i>, Lam. 5:17.</p>
+<p>(3) <i>afflicted, wretched</i>, Lam. 1:13. (Syr. ܕܘܳܐ to grieve, to be unfortunate. Aph. to afflict, to make unhappy. ܕܰܘܳܝܳܐ unfortunate, unhappy. ܕܰܘܳܝܽܘܬܳܐ misfortune, misery.)</p>
+@@ new | ? | ? | דּוּחַ
+<p><b>דּוּחַ</b> not used in Kal, i. q. דָּחָה, נָדַח <span class="sc">to thrust out, to cast away</span>. Arab. دَاخَ to render abject, and intrans. to be vile, abject. VI. to cast forth.</p>
+<p><span class="sc">Hiphil</span> הֵדִיחַ—(1) <i>to thrust out, to cast away</i>, Jer. 51:34.</p>
+<p>(2) <i>to wash away, to purge the altar</i>, 2 Ch. 4:6; Eze. 40:38; the crime of bloodshed, Isa. 4:4.</p>
+@@ new | ? | ? | דְּוַי
+<p><b>דְּוַי</b> m. (from the root דָּוָה, of the form קְטָל)—(1) <i>languishing, disease</i>, Ps. 41:4. [Hence used of]—</p>
+<p>(2) <i>uncleanness, something unclean, causing loathing</i> (see דָּוָה No. 2). Job 6:6, “can that which is unsavoury be eaten without salt, or is there taste in the insipid herb?” verse 7, ‘My soul refuseth to touch them, הֵמָּה כִּדְוֵי לַחְמִי they are as the loathsome things of my food.” Loathsome insipid food is applied to an intolerable evil. According to a common Oriental figure, one is said <i>to eat, to taste any thing</i>, meaning to experience this or that fortune; comp. אָכַל בְּטוֹבָה Job 21:25, γεύεσθαι θανάτου, Syr. ܢܶܛܥܰܡ ܡܰܘܬܳܐ, Arab. ذَاقَ الموتَ Koran 3:182, Pers. غم خوردن to eat cares, i. e. to experience them, عذاب خوردن to eat torments, دِيارى خوردن to eat judgment. Comp. in the New Test. κρίμα ἐσθίει, 1 Cor. 11:29. [But this refers to <i>actually eating the bread</i>.] Some have suggested what is quite inadmissible, that כִּדְוֵי in this passage is put for כְּדֵי <i>so as</i>; for דֵּי is properly constr. st. of the word דַּי <i>satis, enough</i> (which see): much less can it be compared with ذات substance; for this word is properly fem. from ذُو, and answers to the Hebrew זֶה, זֹאת. Comp. Allg. Lit. Zeit. 1825, No. 258.</p>
+@@ new | ? | ? | דַּוָּי
+<p><b>דַּוָּי</b> m. (of the form קַטָּל) <i>sick of mind</i>, Isa. 1:5; Jer. 8:18; Lam. 1:22. Root דָּוָה.</p>
+@@ new | ? | ? | דָּוִיד
+<p><b>דָּוִיד</b> see דָּוִד.</p>
+@@ new | ? | ? | דּוּךְ
+<p><b>דּוּךְ</b> i. q. דָּכַךְ <span class="sc">to pound, to beat to powder</span>; Nu. 11:8. (Arab. دَاكَ <i>id.</i>) Hence מְדֹכָה a mortar.</p>
+@@ new | ? | ? | דּוּכִיפַת
+<p><b>דּוּכִיפַת</b> fem. Lev. 11:19; Deu. 14:18, <i>some unclean bird</i>; according to the LXX., Vulg., Saad., <i>the hoopoe</i>; according to the Targ. <i>gallus montanus, mountain cock</i> [“<i>Tetrao urogallus</i>”]; which latter explanation may be confirmed by a comparison with דּוּ=ذُو lord [or “דּוּךְ=دِيكٌ cock”], and כִּיפַת=Ch. כֵּיפָא a rock; compare Bochart, Hieroz vol. ii page 346. No difficulty need be made as to the termination תַ־ for תָ־, as to which see Lehrg. page 467. Jo. Simonis, in defending the signification of <i>hoopoe</i>, less aptly supposes דּוּכִיפַת to be compounded of דּוּךְ=دِيكٌ a cock, and פַת, to which he ascribes the idea of dung, comparing فَتَأَ to void dung.</p>
+@@ new | ? | ? | דּוּם
+<p><b>דּוּם</b> an unused root, i. q. דָּמַם No. 1, <i>to be silent, to be dumb</i>. Arab. دَامَ to be quiet, to remain. II. to quiet, to allay. Hence the three nouns which follow.</p>
+@@ new | ? | ? | דּוּמָה
+<p><b>דּוּמָה</b> fem.—(1) <i>silence, place of silence</i>, <i>poet.</i> used of Hades, Ps. 94:17; 115:17.</p>
+<p>(2) [<i>Dumah</i>], pr. n. of an Ishmaelite tribe and a region in Arabia, Gen. 25:14; Isa. 21:11; no doubt</p>
+=== END LEAF 211 ===

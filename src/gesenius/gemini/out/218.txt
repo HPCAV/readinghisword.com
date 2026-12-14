@@ -1,0 +1,39 @@
+=== LEAF 218 ===
+@@ cont | ? | ? | דָּכָה
+<p>used of the heart, Psal. 51:19, לֵב נִשְׁבָּר וְנִדְכֶּה “a broken and a contrite heart.” Hence דֳּכִי.</p>
+@@ new | ? | ? | דַּכָּה
+<p><b>דַּכָּה</b> f. <i>a crushing</i> (from the root דָּכָה). Deut. 23:2, פְּצוּעַ דַּכָּה “mutilated (or castrated) by crushing,” sc. the testicles. There can be no doubt that a peculiar mode of castration is here alluded to; which as we learn from Greek physicians, was customary in the East; in this mode the testicles of very young boys were softened with hot water, and were extirpated by rubbing. Such a eunuch was called by the Greeks θλαδίας, from θλάω. Well rendered by the Vulg. <i>eunuchus attritis testiculis</i>.</p>
+@@ new | ? | ? | דֳּכִי
+<p><b>דֳּכִי</b> from דָּכָה m. <i>crushing, dashing</i> (of waves), hence roaring noise; Ps. 93:3, יִשְׂאוּ נְהָרוֹת דָּכְיָם “the floods lift up their roaring.” (Arab. دكا to beat, to thrust, VI. to dash together; compare دَوَاكَ VI. to press on one another in the tumult of battle; دَوْكَةٌ tumult, conflict.)</p>
+@@ new | ? | ? | דָּכַךְ
+<p><b>דָּכַךְ</b> an unused root, Arab. دَكَّ <i>to break very small, to break in pieces, to crush</i>, i. q. דָּכָא, דָּכָה, דּוּךְ, whence דַּךְ, דַּכָּה; compare דָּקַק and the remarks on דָּחָה. In the western languages I compare this with Gr. δάκω, δάκνω.</p>
+@@ new | ? | ? | דֵּכְן
+<p><b>דֵּכְן</b> Ch. <i>this</i>, i. q. דֵּךְ. Dan. 2:31; 7:20.</p>
+@@ new | ? | ? | דְּכַר
+<p><b>דְּכַר</b> Ch. i. q. Hebr. זָכַר <i>to remember</i>, whence דִּכְרוֹן, דָּכְרָן.</p>
+@@ new | ? | ? | דְּכַר
+<p><b>דְּכַר</b> pl. דִּכְרִין Chald. <i>a ram</i>, Ezr. 6:9, 17; 7:17. Prop. it signifies <i>a male</i>, like the Heb. זָכָר, specially used of <i>the male of sheep</i>, like Gr. ἄῤῥην, <i>a male</i>, ἄρην, ἄρης, <i>a ram</i>.</p>
+@@ new | ? | ? | דִּכְרוֹן
+<p><b>דִּכְרוֹן</b> (from the root דְּכַר) m. emph. דִּכְרוֹנָה Ch. <i>a memorial</i>, ὑπόμνημα, <i>a record, a document</i>, Ezr. 6:2.</p>
+@@ new | ? | ? | דָּכְרָן
+<p><b>דָּכְרָן</b> m. Ch. id., Ezr. 4:15, סְפַר דָּכְרָנַיָּא <i>the book of records, or memorials</i>, i. e. the public acts of the kingdom compiled by the chancellor (Hebr. מַזְכִּיר) by public authority. Syriac ܕܽܘܟ݂ܪܳܢܳܐ memorial, e.g. used of the memorials of martyrs.</p>
+@@ new | ? | ? | דַּל
+<p><b>דַּל</b> (I) (from the root דָּלָה), pr. <i>something hanging, swinging</i>, hence <i>the leaf of a door</i> as being hung up, and swinging both ways. Once used metaph. <i>the door of the lips</i>, for mouth, Ps. 141:3 (compare Mic. 7:5, and πύλαι στόματος, Eurip. Hippol. 882). By far more frequent is fem. דֶּלֶת <i>a door</i>, which see.</p>
+<p>(II.) plur. דַּלִּים, fem. דַּלּוֹת <i>feeble</i> (from the root דָּלַל) <i>weak, powerless</i>. 2 Sa. 3:1, “David became continually stronger וּבֵית שָׁאוּל הֹלְכִים וְדַלִּים and the house of Saul grew weaker and weaker;” specially—(a) <i>lean</i>, Gen. 41:19; 2 Sa. 13:4, מַדּוּעַ אַתָּה כָּכָה דַּל “why art thou so lean?”—(b) <i>weak, low, ignoble</i>. Often in plur. דַּלִּים Ex. 23:3; Levit. 14:21; 19:15, 1 Sa. 2:8; Ruth 3:10; Ps. 41:2; 72:13; Prov. 10:15; 14:31; 19:4; Isa. 14:30; 25:4; 26:6.</p>
+@@ new | ? | ? | דָּלַג
+<p><b>דָּלַג</b> <span class="sc">to leap, to spring</span>, found once in <span class="sc">Kal</span>, Zeph. 1:9.</p>
+<p><span class="sc">Piel</span> id. Isa. 35:6, אָז יְדַלֵּג כָּאַיָּל פִּסֵּחַ “then shall the lame man leap as the hart;” followed by עַל Cant. 2:8; followed by an acc. Ps. 18:30, בֵּאלֹהַי אֲדַלֶּג־שׁוּר “by my God I have leaped over a wall.” Ch. id.</p>
+@@ new | ? | ? | דָּלָה
+<p><b>דָּלָה</b>—(1) i. q. דָּלַל <span class="sc">to hang down, to be pendulous</span>, compare Arabic دلى Conj. V used of branches hanging down, and Æth. ደለወ: to wave, to hang down, see דָּלִית.</p>
+<p>(2) <i>to make to hang down, i. e. to let down, a bucket into a well, to draw water</i>. (Arab. دَلَا and دَلَى, Syr. ܕܠܳܐ, id. Hence Gr. τλάω, and the compound ἀν-τλάω, Lat. <i>antlare</i>) Exod. 2:16, 19. Metaph. Pro. 20:5, “counsel in the heart of a man is as deep water, וְאִישׁ תְּבוּנָה יִדְלֶנָּה but a man of understanding will draw it out.”</p>
+<p><span class="sc">Piel</span>, <i>to draw, to take out</i> (from a well), metaph. <i>to set free</i>, Ps. 30:2, אֲרוֹמִמְךָ כִּי דִלִּיתָנִי “I will extol thee, for thou hast set me free.” As to the form דַּלְיוּ Pro. 26:7, see דָּלַל.</p>
+<p>Hence דַּל No. I, דָּלִי, דֳּלִי, דֶּלֶת, דָּלִית and the pr. n. דְּלָיָה, דְּלָיָהוּ.</p>
+@@ new | ? | ? | דָּלָה
+<p><b>דָּלָה</b> i. q. דֶּלֶת <i>a door</i>, see דַּל No. I, Isa. 26:20 [דְּלָתֶיךָ], קרי whence dual דְּלָתַיִם, see the word דֶּלֶת.</p>
+@@ new | ? | ? | דַּלָּה
+<p><b>דַּלָּה</b> f. (from דָּלַל), pr. <i>something hanging down, slender</i>, specially—</p>
+<p>(1) <i>slender thread</i>, specially <i>the thrum</i> by which the web is fastened to the weaver’s beam; Isa. 38:12, מִדַּלָּה יְבַצְּעֵנִי “he has cut me off from the thrum,” an image of death, taken from a weaver who cuts off his finished work from the beam. (Ch. דְּלִיל the web).</p>
+<p>(2) <i>hair, locks</i> hanging down, Cant. 7:6; where the Vulg. has <i>coma capitis</i>.</p>
+<p>(3) <i>slenderness, poverty</i> for the concr. <i>the poor</i>, 2 Ki. 24:14; 25:12. Plur. דַּלּוֹת הָעָם Jer. 52:15, and ד׳ הָאָרֶץ verse 16 id.</p>
+@@ new | ? | ? | דָּלַח
+<p><b>דָּלַח</b> <span class="sc">to disturb</span> water with the feet. Eze. 32:2, 13. (Syr. ܕܠܰܚ id.=== END LEAF 218 ===
