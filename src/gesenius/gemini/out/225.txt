@@ -1,0 +1,42 @@
+=== LEAF 225 ===
+@@ cont | ? | ? | דִּקְלָה
+<p>tories of the Joktanites. [But Ges. overlooks that Jerah, the son of Joktan, is commonly called in Arab. اَبُو يَمَنٍ <i>the father of Yemen</i>; see Forster i. 115.] I therefore prefer following Bochart, who (Phaleg. ii. 22) understands it to be the district of the Minæi, which was rich in palm trees (Plin. vi. 28).</p>
+@@ new | ? | ? | דָּקַק
+<p><b>דָּקַק</b> pret. דַּק, fut. יָדֹק i. q. דָּכַךְ (which see), and Arab. دَقَّ an onomatopoetic root—(1) <span class="sc">to crush</span>, <span class="sc">to beat small</span>, <span class="sc">to break in pieces</span>, specially by threshing. Isa. 41:15, “behold I will make thee a new sharp threshing wain……תָּדוּשׁ הָרִים וְתָדֹק thou shalt thresh the mountains and break them to pieces.” There is a paronomasia on the two-fold signification, Isa. 28:28, לֶחֶם יוּדָק כִּי לֹא לָנֶצַח אָדוֹשׁ יְדוּשֶׁנּוּ……לֹא יְדֻקֶּנּוּ “wheat is beaten out, but he does not continue threshing it,……nor does he beat it small.” The former יוּדָק is i. q. יוּדַשׁ verse 27 (unless indeed it ought to be so read) to beat out with a wain or horses, opp. to יֵחָבֶט verse 27, יְדֻקֶּנּוּ denotes the bruising of the grains, which must be avoided.</p>
+<p>(2) <i>to be beaten small, crushed</i>. Exod. 32:20, וַיִּטְחַן עַד אֲשֶׁר־דָּק “and he ground (it) till it became small like dust;” Deu. 9:21.</p>
+<p><span class="sc">Hiphil</span>, הֵדַק i. q. Kal No. 1, <i>to beat small</i>, e. g. altars, idols, 2 Ki. 23:6, 15; 2 Ch. 15:16; 34:4, 7. Inf. הָדֵק adv. <i>very small</i> (like dust). Exod. 30:36. Metaph. Mic. 4:13, “thou shalt beat to pieces many people.” Inf. הָדֵק 2 Ch. 34:7. Fut. with suff. אֲדִיקֵם for אֲדַקֵּם 2 Sa 22:43.</p>
+<p><span class="sc">Hophal</span>, pass. Isa. 28:28, see Kal No. 1. Hence דַּק, דֹּק.</p>
+@@ new | ? | ? | דְּקַק
+<p><b>דְּקַק</b> Ch. id. <i>to be crushed, to be beaten small</i>, in Peal only דַּק Dan. 2:35, a form derived from דּוּק. Aphel הַדֵּק <i>to beat small</i>, in 3 pret. fem. הַדֶּקֶת Dan. 2:34, 45, fut. תַּדֵּק, תַּדִּק, part. מְהַדֵּק f. מְהַדְּקָה Dan. 7:7, 19.</p>
+@@ new | ? | ? | דָּקַר
+<p><b>דָּקַר</b> fut. O. <span class="sc">to thrust through</span>, <span class="sc">to pierce</span>, as with a sword or spear. Aram. ܕܩܰܪ, דְּקַר id. Nu. 25:8; Jud. 9:54; 1 Sa. 31:4.</p>
+<p><span class="sc">Niphal</span>, pass. Isa. 13:15.</p>
+<p><span class="sc">Pual</span> id. Jer. 37:10; 51:4; Lam. 4:9, “happier are those slain by the sword than by famine, שֶׁהֵם יָזֻבוּ מְדֻקָּרִים מִתְּנוּבוֹת שָׂדָי for these waste away, pierced through, (i. e. slain) for want of the produce of the field.” מְדֻקָּרִים is put in this place by a bold figure as to those who perish from famine, as in the former member חַלְלֵי רָעָב is opposed to חַלְלֵי חֶרֶב (comp. Isa. 22:2). Vulg. <i>contabuerunt consumti a sterilitate terræ</i>.</p>
+<p>Hence, בִּדְקַר, מַדְקָרוֹת and—</p>
+@@ new | ? | ? | דֶּקֶר
+<p><b>דֶּקֶר</b> (“piercing through”), [<i>Deker</i>], pr. n. of a man, 1 Ki 4:9.</p>
+@@ new | ? | ? | דַּר
+<p><b>דַּר</b> m. Esth. 1:6, commonly taken as i. q. Arabic دُرٌّ, دُرَّةٌ <i>a pearl</i>, especially a large one, from the root דָּרַר to shine. Nor would pavements inlaid with pearls be foreign from Asiatic luxury (see Bochart, Hieroz. ii. 780, seq.); I prefer, however, to understand <i>a stone like a pearl</i>, perhaps mother-of-pearl (Perlenmutter), or the kind of alabaster, called in German Perlenmutterstein.</p>
+@@ new | ? | ? | דָּר
+<p><b>דָּר</b> Ch. i. q. דּוֹר <i>generation, age</i>, Dan. 3:33; 4:31.</p>
+@@ new | ? | ? | דָּר
+<p><b>דָּר</b> see דּוּר.</p>
+@@ new | ? | ? | דָּרָא
+<p><b>דָּרָא</b> an unused root. Arabic دَرَأَ i. q. دَرَهَ, دَرَعَ to repel from oneself, especially evil, whence—</p>
+@@ new | ? | ? | דֵּרָאוֹן
+<p><b>דֵּרָאוֹן</b> m. <i>abhorring, abomination</i>, Dan. 12:2, “these to shame לְדִרְאוֹן עוֹלָם to eternal contempt” (Theod. αἰσχύνη. Syr. ܫܽܘܥܪܳܐ). And—</p>
+@@ new | ? | ? | דֵּרָאוֹן
+<p><b>דֵּרָאוֹן</b> m. Isa. 66:24, <i>that which is abhorred</i>.</p>
+@@ new | ? | ? | דָּרַב
+<p><b>דָּרַב</b> an unused root, i. q. Arabic دَرِبَ to <i>be sharp</i>, whence—</p>
+@@ new | ? | ? | דָּרְבוֹן
+<p><b>דָּרְבוֹן</b> only in pl. דָּרְבוֹנוֹת (read <i>dŏrvōnōth</i>, compare Lehrg. p. 43) <i>goads</i>, Ecc. 12:11.</p>
+@@ new | ? | ? | דָּרְבָן
+<p><b>דָּרְבָן</b> m. (read <i>dŏrvān</i>, as to the Metheg see Lehrg p. 43) <i>an ox goad</i>, βούκεντρον. 1Sa.13:21. The opinion that these two forms should be pronounced not <i>dorbon</i>, <i>dorban</i> (of the form קָרְבָּן), but <i>dā-r'bon</i>, <i>dā-r'ban</i>, was brought forward by Ewald, in Heb. Gram. p. 143; but he has since tacitly given it up in his smaller Grammar, § 159, 214. Indeed, Dag. lene is not more necessary in דָּרְבָן than in אַבְדָן Est. 8:6 (erroneously אָבְדָן, which is found in the last edition of Simonis Lexicon), and in מַלְכוּת, יַלְדוּת.</p>
+@@ new | ? | ? | דָּרַג
+<p><b>דָּרַג</b> an unused root. Arab. دَرَجَ <i>to go on, especially by steps, and so to ascend</i>, cogn. דָּרַךְ. Hence מַדְרֵגָה.</p>
+@@ new | ? | ? | דַּרְדַּע
+<p><b>דַּרְדַּע</b> (“pearl of wisdom,” comp. of דַּר, دَرٌّ, and דַּע = דֵּעַ, דַּעַת wisdom), [<i>Darda</i>], pr. n. of a wise man contemporary with Solomon, or else living a little previously, 1 Ki. 5:11; in the parallel place, 1 Ch. 2:6 (contractedly or corruptedly), דַּרַע.</p>
+@@ new | ? | ? | דַּרְדַּר
+<p><b>דַּרְדַּר</b> m. <i>a luxuriantly growing, but useless plant</i>, Gen. 3:18; Hos. 10:8. (Syr. ܕܰܪܕܪܳܐ for the Gr. τρίβολος, see L. De Dieu, on Gen 3:18. Arabic دَرْدَر id.) From the root דָּרַר No. 2</p>
+=== END LEAF 225 ===

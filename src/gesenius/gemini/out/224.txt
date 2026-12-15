@@ -1,0 +1,43 @@
+=== LEAF 224 ===
+@@ new | ? | ? | דָּנַן
+<p><b>דָּנַן</b> an unused root. Arab. <span lang="ar">دَانَ</span> = <span lang="ar">دَنَّ</span> Med. Waw, <i>to be low</i> [in Thes. “Arab. <span lang="ar">دَنَّ</span> <i>to whisper</i>”]; whence דָּנָה.</p>
+@@ new | ? | ? | דֵּעַ
+<p><b>דֵּעַ</b> m. inf. used as a noun, root יָדַע, <i>what one knows, knowledge, opinion</i>. Job 32:10, אַחֲוֶּה דֵּעִי אַף־אָנִי “and I also will show my opinion.” Job 32:6, 17; 36:3. Plur. תְּמִים דֵּעִים <i>he who is perfect of wisdom</i>. Job 37:16.</p>
+@@ new | ? | ? | דֵּעָה
+<p><b>דֵּעָה</b> pl. דֵּעוֹת f. <i>knowledge, knowing</i>, followed by an acc. [“like an inf.”], Isa. 11:9, דֵּעָה אֶת־יְהוָֹה “the knowledge of Jehovah.” Isai. 28:9; Psalm 73:11; Job 36:4.</p>
+@@ new | ? | ? | דֵּעָה
+<p><b>דֵּעָה</b> Prov. 24:14, see Analyt. Ind.</p>
+@@ new | ? | ? | דָּעָה
+<p><b>דָּעָה</b> an unused root, i. q. Arab. <span lang="ar">دَعَا</span> <i>to call</i>, traces of which are found in the pr. n. אֶלְדָּעָה and—</p>
+@@ new | ? | ? | דְּעוּאֵל
+<p><b>דְּעוּאֵל</b> (“invocation of God”), [<i>Deuel</i>], pr. n. m. Num. 1:14; 7:42, for which Num. 2:14, is found רְעוּאֵל.</p>
+@@ new | ? | ? | דָּעַךְ
+<p><b>דָּעַךְ</b> i. q. Syr. <span lang="syr">ܕܥֶܟ</span> <i>to be extinguished</i>, pr. of a lantern, or lamp, Prov. 13:9, נֵר רְשָׁעִים יִדְעָךְ “the lamp of the wicked shall be put out,” i. e. their good fortune shall perish; compare the Arabic proverb, <span lang="ar">اطفا الدهر سراجى</span> ill fortune has put out my lamp. Pro. 20:20; 24:20; Job 18:5, 6; 21:17. Applied to the destruction of enemies, Isa. 43:17, and to the drying up of water, see <span class="sc">Niphal</span>.</p>
+<p><span class="sc">Niphal</span>, <i>to become extinct</i>, i. e. to dry up (when spoken of water), (comp. <i>exstinguere aquam</i>, Liv. v. 15; <i>succum</i>, Curt. vi. 4; <i>mammas</i>, Plin. xxiii. 2). Job 6:17.</p>
+<p><span class="sc">Pual</span>, <i>to be extinct</i>, applied to enemies, Ps. 118:12.</p>
+@@ new | ? | ? | דָּעַל
+<p>[<b>דָּעַל</b> an unused root, see תִּדְעָל.]</p>
+@@ new | ? | ? | דַּעַת
+<p><b>דַּעַת</b> inf. f. used of a noun, from the verb יָדַע (like דֵּעַ and דֵּעָה)—</p>
+<p>(1) <i>knowledge, knowing</i>, sometimes followed by an acc. Jer. 22:16, הַדַּעַת אֹתִי <i>knowing me, the knowledge of me</i>; דַּעַת אֱלֹהִים, Hos. 4:1; 6:6, and κατ' ἐξοχὴν, הַדַּעַת Hosea 4:6, <i>knowledge</i> (of God). בִּבְלִי דַעַת <i>through ignorance, unawares</i> (opp. to “of set purpose, advisedly”), Deut. 4:42; 19:4; Josh. 20:3. מִבְּלִי דַעַת Isa. 5:13, is not “unexpectedly, suddenly” (the interpretation which I defended in my commentary on this passage); but by comparison with Hos. 4:6 (where once there is מִבְּלִי הַדַּעַת), “for want of the knowledge of God,” i. e. of religion. Rightly therefore rendered by LXX. διὰ τὸ μὴ εἰδέναι αὐτοὺς τὸν Κύριον. Deu. 4:42; 19:4; Josh. 20:3.</p>
+<p>(2) <i>intelligence, understanding, wisdom</i>, i. q. חָכְמָה, תְּבוּנָה Prov. 1:4; 2:6; 24:5, etc. בִּבְלִי דַעַת <i>foolishly</i>, Job 35:16; 36:12; 38:2; 42:3. יֹדֵעַ דַּעַת <i>to be possessed of wisdom</i>, Pro. 17:27.</p>
+@@ new | ? | ? | דָּפָה
+<p><b>דָּפָה</b> an unused root. Arabic <span lang="ar">دَفَا</span>, <span lang="ar">دَفَى</span> <i>to thrust, to push</i>, so as to make to fall, to wound, also to slay (compare the kindred roots דָּדַף, <span lang="ar">دَفَّ</span>, <span lang="ar">دَفَعَ</span>, דָּפַק). Hence—</p>
+@@ new | ? | ? | דֹּפִי
+<p><b>דֹּפִי</b> in pause <b>דֹּפִי</b> m. Ps. 50:20, prob. <i>ruin, destruction</i>. LXX. and Vulg. σκάνδαλον, <i>offendiculum</i>, which may very well be drawn from the etymology. The Hebrew interpreters explain it badly by a conjecture drawn from the other member, דִּבָּה רָעָה <i>evil report, slander</i>.</p>
+@@ new | ? | ? | דָּפַק
+<p><b>דָּפַק</b>—(1) <span class="sc">to knock at</span> a door, Cant. 5:2; compare <span class="sc">Hithpael</span>.</p>
+<p>(2) <i>to drive a flock hard, to overdrive</i>, Gen. 33:13. (Arab. <span lang="ar">دَفَقَ</span> <i>to go quickly</i>, pr. to be thrust forward.)</p>
+<p><span class="sc">Hithpael</span>, part. מִתְדַּפְּקִים <i>knocking in rivalry at a door</i> (this seems to me to be the signification of the conj. Hithpael in this place), Jud. 19:22. Hence—</p>
+@@ new | ? | ? | דָּפְקָה
+<p><b>דָּפְקָה</b> [<i>Dophkah</i>], pr. n. of a station of the Israelites in the desert; Nu. 33:12. Seetzen (in v. Zach. monatl. Correspond. xxvii. p. 71) compares a place called <i>el Tobbachâ</i>.</p>
+@@ new | ? | ? | דַּק
+<p><b>דַּק</b> adj. f. דַּקָּה (from the root דָּקַק)—(1) <i>beaten small, fine, minute</i>, pr. used of dust. Isa. 29:5, אָבָק דַּק “fine dust.” Lev. 16:12, hence subst. <i>something small</i> or <i>fine, dust, particle</i>, Exod. 16:14; Isa. 40:15.</p>
+<p>(2) <i>slender, thin</i>, used of slender, thin hair, Lev. 13:30; of lean kine and thin ears of corn, Gen. 41:3, seq.; of a man too much emaciated, or having a withered limb, Lev. 21:20; <i>light, gentle</i>, of a gale, 1 Ki. 19:12.</p>
+@@ new | ? | ? | דֹּק
+<p><b>דֹּק</b> m. pr. infin. verb דָּקַק <i>thinness, fineness, something fine</i>, hence thin fine cloth, Isa. 40:22.</p>
+@@ new | ? | ? | דָּקַל
+<p><b>דָּקַל</b> an unused root. Arab. <span lang="ar">دَقَلٌ</span>, Aram. דִּקְלָא, <span lang="syr">ܕܶܩܠܳܐ</span> <i>palm tree</i>.</p>
+@@ new | ? | ? | דִּקְלָה
+<p><b>דִּקְלָה</b> [m. <i>Diklah</i>, pr. n. of a son of Joktan, Gen. 10:27.] Gen. 10:27 [<i>Diklah</i>], pr. n. f. of a region of Joktanite Arabia, probably abounding in palm trees; of such places there are many in Arabia. [See Forster’s Geog. of Arabia i. 147, where the Duklaite tribe in Yemen is compared with this pr. n.] There was one celebrated place of palm trees situated at the entrance to Arabia Felix, called in Gr. Φοινίκων (Ptol. vi. 7), but this would be too far from the other terri</p>
+=== END LEAF 224 ===

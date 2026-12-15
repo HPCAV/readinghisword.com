@@ -1,0 +1,36 @@
+=== LEAF 229 ===
+@@ cont | ? | ? | דָּרַשׁ
+<p><i>to care for, to take the care of any thing</i> (compare No. 1 and פָּקַד). Deu. 11:12, אֶרֶץ אֲשֶׁר דֹּרֵשׁ יְיָ אֹתָהּ “a land which the Lord careth for.” Job 3:4; Ps. 142:5; Eze. 34:6. Hence דָּרַשׁ אֶת יְיָ <i>to care for</i> (<i>regard</i>) <i>God</i> (i. q. יָדַע אֶת יְיָ), i. e. <i>to reverence, to worship</i>, Ps. 14:2; Hos. 10:12; Isa. 58:2. (For the other senses of this expression see No. 1, 3.)</p>
+<p><span class="sc">Niphal</span> נִדְרַשׁ inf. absolute אִדָּרֵשׁ (for הִדָּרֵשׁ), Eze. 14:3, 1 fut. אֶדָּרֵשׁ—(1) pass. of No. 1, <i>to allow one’s self to be approached, to give access to any one</i>, followed by לְ; hence <i>to hear and answer</i> any one (used of God). Eze. 14:3, הַאִדָּרֵשׁ אֶדָּרֵשׁ לָהֶם “shall I give access to them;” Eze. 20:3, 31; Isa. 65:1, נִדְרַשְׁתִּי לְלוֹא שָׁאָלוּ “I have listened to those who asked not.” With the addition of an acc. of the thing granted to those who seek it, Eze. 36:37 (comp. עָנָה with acc. gewähren).</p>
+<p>(2) pass. of No. 2, <i>to be sought for</i>, 1 Ch. 26:31.</p>
+<p>(3) <i>to be required</i> (as blood), pass. of No. 4, Gen. 42:22.</p>
+<p><span class="sc">Piel</span>, inf. דְּרִיּוֹשׁ Ezr. 10:16, if this be the true reading, for דְּרוֹשׁ, comp. under the root דָּלַל. Hence מִדְרָשׁ.</p>
+@@ new | ? | ? | דָּשָׁא
+<p><b>דָּשָׁא</b> <span class="sc">to sprout, to be green</span> (of vegetation), Joel 2:22. (In Arabic this signification is found in the cognate root وَدَسَ, whence وَدَسٌ sprouts of the earth), Joel 2:22.</p>
+<p><span class="sc">Hiphil</span>, <i>to bring forth herbage</i>, used of the earth, Gen. 1:11; comp. הוֹצִיא verse 12. Hence—</p>
+@@ new | ? | ? | דֶּשֶׁא
+<p><b>דֶּשֶׁא</b> m. <i>first sprouts of the earth, tender grass, tender herb</i>, Gr. <span class="greek">χλόη</span> (so five times LXX.), Isa. 66:14; as clothing the meadows, Deut. 32:2; 2 Sa. 23:4; as the food which beasts like, Job 6:5; יֶרֶק דֶּשֶׁא greenness of herbage, Psal. 37:2. It is different from חָצִיר grass ripe for mowing, Pro. 27:25; and from עֵשֶׂב the more mature herbage, when already in seed, Gen. 1:11, 12. (Chald. דִּתְאָה, Syr. transp. ܬܶܕܐܳ, Zab. ܙܳܕܳܐ.)</p>
+@@ new | ? | ? | דָּשֵׁן
+<p><b>דָּשֵׁן</b> <span class="sc">to be fat, to become fat</span>, Deut. 31:20. (Arab. دَسِمَ id., ם and ן being interchanged.)</p>
+<p><span class="sc">Piel</span>—(1) <i>to make any thing fat, marrowy</i>. Prov. 15:30, שְׁמוּעָה טוֹבָה תְּדַשֶּׁן־עָצֶם “good tidings make the bones fat,” as if, fills them with marrow, imparts strength. Hence <i>to anoint</i>, Ps. 23:5.</p>
+<p>(2) <i>to pronounce fat</i>. Psal. 20:4, עוֹלָתְךָ יְדַשְּׁנֶה “pronounce thy burnt-offering fat,” i. e. accept it. (As to הָ־ parag. comp. 1 Sa. 28:15.) According to Kimchi (denom. from דֶּשֶׁן compare No. 3), <i>turn to ashes</i>, i. e. by sending fire down from heaven, comp. 1 Ki. 18:24, 36.</p>
+<p>(3) (denom. from דֶּשֶׁן) <i>to clear from ashes</i>, Ex. 27:3; Nu. 4:13.</p>
+<p><span class="sc">Pual</span>, pass. of Piel No. 1, but figuratively, <i>to be satiated abundantly</i>. Prov. 13:4, נֶפֶשׁ חָרֻצִים תְּדֻשָּׁן “the soul of the diligent shall be abundantly filled;” Pro. 28:25.</p>
+<p><span class="sc">Hothpael</span> הֻדַּשְׁנָה for הֻתְדַּשְׁנָה <i>to be anointed with fatness, to be smeared</i>, used of a sword, Isa. 34:6.</p>
+<p>The derived nouns follow immediately.</p>
+@@ new | ? | ? | דָּשֵׁן
+<p><b>דָּשֵׁן</b> adj. [pl. דְּשֵׁנִים const. דִּשְׁנֵי]—(1) <i>fat, rich</i>, [“comp. שָׁמֵן”], (used of a soil), Isa. 30:23.</p>
+<p>(2) <i>juicy, full of sap</i> (used of trees), Ps. 92:15.</p>
+<p>(3) <i>rich, wealthy</i> (used of persons), Ps. 22:30. Comp. שָׁמֵן.</p>
+@@ new | ? | ? | דֶּשֶׁן
+<p><b>דֶּשֶׁן</b> m. with suff. דִּשְׁנִי—(1) <i>fatness</i>, Jud. 9:9, meton. used of fat and sumptuous food, Job 36:16; Isa. 55:2; Jer. 31:14; <i>fertility, abundance</i>, Psal. 65:12.</p>
+<p>(2) <i>ashes, as fat ashes</i> from the victims burned on the altar (Lev. 1:16; 4:12; 6:3, 4; 1 Ki. 13:3), and from corpses burned on a funeral pile (Jer. 31:40), Fettasche. It differs as to use, from אֵפֶר which see. Ashes were also used by the ancients for fattening, manuring the fields. See Plin. xvii. 9.</p>
+@@ new | ? | ? | דָּת
+<p><b>דָּת</b> f. constr. דַּת, pl. דָּתִים, constr. דָּתֵי a word belonging to the later Hebrew and Chaldee (see below [Specially Deu. 33:2]); prob. of Persic origin, i. q. Heb. חֹק <i>a statute, pr. something set</i>; Satz, Satzung, Gesetz; Pers. داد right, justice, from دادن to give, to set, to command; Pehlev. <i>Dadha, Dadestan</i>; Zend. <i>Daetie</i>; Arm. դատ judgment (Syr. ܕܳܬܳܐ, ܕܳܬ <i>placitum</i>). [In Thes. it is suggested that this word may be from יָדָה in the sense <i>to shew, to point out</i>.] In the Old Test. it denotes—</p>
+<p>(1) <i>a law</i>, Esth. 1:13, 15, 19; 2:12, כְּדַת הַיּוֹם “according to the law of to-day,” as to day; 9:13.</p>
+<p>(2) <i>a royal mandate, an edict</i>, Est. 3:14; 8:13; 9:14. To this I also refer the words, Deu. 33:2, מִימִינוֹ אֵשׁ דָּת לָמוֹ “at his (Jehovah’s) right hand fire, to be a rule for them (Israel) in journeying,” referring to the pillar of fire. Others render it <i>a fire of law, a law given with fire</i>. Vulg. <i>lex ignea</i>, and similarly Syr., Chald., Arab.</p>
+@@ new | ? | ? | דָּת
+<p><b>דָּת</b> Chald. f.</p>
+<p>(1) <i>law</i>, Dan. 6:9, 13, 16. דָּתָא דִי־אֱלָהּ “the law of God;” Ezr. 7:12, 21.</p>
+<p>(2) <i>religion, system of religion</i>, Dan. 6:6, בְּדָת</p>
+=== END LEAF 229 ===

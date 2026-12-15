@@ -1,0 +1,40 @@
+=== LEAF 235 ===
+@@ cont | ? | ? | הִגָּיוֹן
+<p>musical sign. LXX. ᾠδὴ διαψάλματος, similarly Symm., Aqu., Vulg. [But Symm. μέλος διαψάλματος. Aqu. ᾠδὴ ἀεί. Vulg. vacat. See סֶלָה.]</p>
+<p>(2) <i>a meditation</i>, Ps. 19:15; <i>a device, plot</i>, Lam. 3:62 (compare Ps. 2:1).</p>
+@@ new | ? | ? | הָגִין
+<p><b>הָגִין</b> m. adj. <i>convenient, suitable</i>, i. q. Talmud. הָגוּן and מְהֻגָּן. Eze. 42:12. From the root—</p>
+@@ new | ? | ? | הָגַן
+<p><b>הָגַן</b> a root which is not found in this signification [that of the preceding derivative], in any of the cognate languages.</p>
+@@ new | ? | ? | הָגַר
+<p><b>הָגַר</b> an unused root. Arab. هَجَرَ to flee, whence هِجْرَةٌ [<i>Hejrah</i>], the flight of Mahomet. Cognate חָרַג. Whence—</p>
+@@ new | ? | ? | הָגָר
+<p><b>הָגָר</b> (“<span class="sp">flight</span>”), pr. n. <i>Hagar</i>, the handmaid of Sarah, an Egyptian by birth; the mother of Ishmael, afterwards put to flight by her mistress, Gen. 16:1; 25:12.</p>
+@@ new | ? | ? | הַגְרִי
+<p><b>הַגְרִי</b> (“<span class="sp">fugitive</span>”), [<i>Haggeri, Hagarite</i>], 1 Ch. 11:38; 27:31. Pl. הַגְרִים Ps. 83:7, and הַגְרִיאִים 1 Chr. 5:10, 19, 20 [<i>Hagarites, Hagarenes</i>], pr. n. of an Arabian people, with which the tribes who lived beyond Jordan waged war. Doubtless this corresponds to the Arab. هَجَرٌ, whence the Gent. n. هَاجِرِى a people and district near the Persian gulf, Ἀγραῖοι ap. Strab. xvi. p. 767 Casaub., Ἀγρέες Dionys. Perieg. 956, in the province now called <i>Bahhrein</i>.</p>
+@@ new | ? | ? | הֵד
+<p><b>הֵד</b> m. i. q. הֵידָד <i>shout for joy, rejoicing</i>, Eze. 7:7; compare Isa. 16:9, 10. Root הָדַד.</p>
+@@ new | ? | ? | הַדָּבְרִין
+<p><b>הַדָּבְרִין</b> m. pl. Ch. <i>the friends or the ministers of the king, Staatsräthe, viziers</i>. Dan. 3:24; 4:33; 6:8, and הַדָּבְרֵי מַלְכָּא 3:27, “the king’s highest friends.” As to the etymology, I can scarcely doubt but that this is the Chald. דַּבָּרִין <i>leaders, governors</i>, with the Hebrew article prefixed, which coalesces into one word, just as the Arabic article does with some Hebr. words; [“So Lee.”] see אֶל p. xlv. A. Formerly, from the syllable בַּר (by comparison with גִּזְבָּר, דָּתָבָר) I conjectured this word to be of Persic origin, like the other official names in these chapters, but as to what הַד might mean, it had to be left undetermined.</p>
+@@ new | ? | ? | הָדַד
+<p><b>הָדַד</b> an unused root. Arabic هَدَّ pr. <i>to break</i> (kindred to חָתַת), in Hebrew figuratively <i>to break into joyful sounds</i> (compare רָנָה, פָּצַח), whence הֵד, הֵידָד. There is a similar figurative application to sound in Arabic, compare هَدٌّ cry of the camel, a heavy thick voice, هَدٌّ the sound of the waves breaking on the shore, هَدَّةٌ crashing.</p>
+<p>[Derivatives הֵד, הֵידָד, and pr. n. הֲדַד, הֲדַדְעֶזֶר, הַדַּי, הֲדַדְרִמּוֹן.]</p>
+@@ new | ? | ? | הֲדַד
+<p><b>הֲדַד</b> [<i>Hadad</i>], pr. n. of a king of Edom, Gen. 36:35; 1 Ch. 1:46, compare 50. Used elsewhere as the name of a Syrian idol. See בֶּן־הֲדַד p. cxxvii. A.</p>
+@@ new | ? | ? | הֲדַדְעֶזֶר
+<p><b>הֲדַדְעֶזֶר</b> pr. n. (“whose help is Hadad,” i. e. Adodus; see under בֶּן־הֲדַד) <i>Hadadezer</i>, king of Syria of Zobah, a cotemporary of David, 2 Sam. 8:3, sqq. In other places there occurs הֲדַרְעֶזֶר 10:16, 19; 1 Ch. 19:16, 19; but however, in all the passages, there are MSS. which contain the former reading, which is far preferable.</p>
+@@ new | ? | ? | הֲדַדְרִמּוֹן
+<p><b>הֲדַדְרִמּוֹן</b> [<i>Hadadrimmon</i>], pr. n. of a town situated in the plain near Megiddon, Zec. 12:11, called afterwards, according to Jerome, <i>Maximianopolis</i>. Both <i>Hadad</i> and <i>Rimmon</i> are the names of Syrian idols.</p>
+@@ new | ? | ? | הָדָה
+<p><b>הָדָה</b> i. q. יָדָה (comp. נָדָה and נָדַד), <span class="sc">to stretch out</span>, <span class="sc">to direct</span> (the hand to any thing), found once Isa. 11:8. (Arab. هَدَى to guide aright, to shew the way. Syr. ܗܕܳܐ, هَدِيَّةٌ way, manner, Gr. ὁδός.)</p>
+@@ new | ? | ? | הֹדּוּ
+<p><b>הֹדּוּ</b> (for הֹנְדּוּ), Syr. ܗܶܢܕܽܘ, Arab. هِنْدٌ <i>India</i>. Est. 1:1; 8:9. In Zend and Pehlvi it is <i>Heando</i>.</p>
+@@ new | ? | ? | הֲדוֹרָם
+<p><b>הֲדוֹרָם</b> [<i>Hadoram</i>], Gen. 10:27; pr. n. of a Joktanite tribe in Arabia Felix. They seem to be the Ἀδραμῖται, <i>Atramitæ</i> of Ptolemy vi. 7, and of Pliny vi. 28 s. 32, dwelling between the Homerites (Himyarites), and the Sachalites, on the southern shore of Arabia.</p>
+@@ new | ? | ? | הִדַּי
+<p><b>הִדַּי</b> [<i>Hiddai</i>], pr. n. m., 2 Sa. 23:30 [“for הֲדָיָה, הֲדָיָה the rejoicing of Jehovah”]; for which in the parallel place, 1 Ch. 11:32, there is חוּרַי.</p>
+@@ new | ? | ? | הָדַךְ
+<p><b>הָדַךְ</b> <span class="sc">to tread down</span> to the ground, <span class="sc">to trample</span>; once found Job 40:12. Kindred roots are דָּכָא, דָּכָה, דָּכַךְ. Arab. هَدَكَ to destroy (a house).</p>
+@@ new | ? | ? | הָדַם
+<p><b>הָדַם</b> an unused root. Arab. هَدَمَ to overturn, to destroy (houses), pr. <i>to level with the ground</i> [“perhaps to tread down, intrans. to be trodden</p>
+=== END LEAF 235 ===

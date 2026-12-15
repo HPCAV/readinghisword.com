@@ -1,0 +1,41 @@
+=== LEAF 236 ===
+@@ cont | ? | ? | ?
+<p>down, whence trop. <i>to serve, to wait upon</i>. Arab. خدم”], whence הֲדֹם a footstool, pr. the ground.</p>
+@@ new | ? | ? | הֲדַם
+<p><b>הֲדַם</b> Ch. Pael הַדַּם, Syr. ܗܰܕ݁ܶܡ to cut in pieces; Syr. ܐܶܬ݂ܗܰܕ݁ܰܡ pass. Comp. Arab. هدم to cut quickly, to cut in haste (<i>einhauen</i>). Hence—</p>
+@@ new | ? | ? | הַדָּם
+<p><b>הַדָּם</b> Ch. <i>a fragment, a piece</i>; Syriac ܗܳܕܳܡܳܐ <i>a member</i> [“Comp. Pers. اندام, هندام a member”]. עֲבַד הַדָּמִין Dan. 2:5; Gr. μέλη ποιεῖν, 2 Macc. 1:16, <i>to cut in pieces</i>, a mode of punishment in use amongst many ancient nations. Comp. ܗܰܕ݁ܶܡ Barhebr. p. 218.</p>
+@@ new | ? | ? | הֲדֹם
+<p><b>הֲדֹם</b> always followed by רַגְלַיִם <i>stool for the feet</i>, always used metaph. Isa. 66:1, “the earth is my footstool.” Ps. 110:1, “until I make thy enemies thy footstool.” Specially, <i>the footstool of God</i> is a name given to the ark of the covenant above which his presence was believed to be [It was believed to be so, because it really was so], 1 Chr. 28:2; Psa. 99:5; 132:7; Lam. 2:1.</p>
+@@ new | ? | ? | הָדַס
+<p><b>הָדַס</b> an unused root. Talmud. to spring, to leap, to hasten.</p>
+<p>[Derivatives, the two following.]</p>
+@@ new | ? | ? | הֲדַס
+<p><b>הֲדַס</b> pl. הֲדַסִּים m. <i>myrtle</i>, so called (as some suppose), because it springs, i.e. grows rapidly, like <i>salix</i>; according to Verrius, <i>a saliendo</i> [“though Salix really is from ἕλιξ”], see Isid. Origg. xvii. 7. Neh. 8:15; Isa. 41:19; 55:13; Zech. 1:8, 10, 11. See Celsii Hierob. vol. ii. page 17, seqq. (Arabic هَدَسٌ id. in the dialect of the Yemenites; amongst the other Arabs, this tree is called آسٌ).</p>
+@@ new | ? | ? | הֲדַסָּה
+<p><b>הֲדַסָּה</b> (“myrtle”), [<i>Hadassah</i>], pr. n. by which the Jewish virgin was called, who afterwards bore the name of Esther, Est. 2:7.</p>
+@@ new | ? | ? | הָדַף
+<p><b>הָדַף</b> fut. יֶהְדֹּף—(1) <span class="sc">to thrust</span>, <span class="sc">to push</span> (Ch. הֲדַף id.; comp. דָּפָה, דָּפַק), Nu. 35:20, 22; Eze. 34:21. Job 18:18, יֶהְדְּפֻהוּ מֵאוֹר אֶל־חֹשֶׁךְ “they shall thrust him from light into darkness;” hence, <i>to thrust down, to prostrate</i> (umstoßen), Jer. 46:15.</p>
+<p>(2) <i>to repel, to thrust away</i> (zurückstoßen), 2 Ki. 4:27; Pro. 10:3.</p>
+<p>(3) <i>to expel</i> (verstoßen, ausstoßen), Deu. 6:19; 9:4; Josh. 23:5.</p>
+@@ new | ? | ? | הָדַר
+<p><b>הָדַר</b>—(1) pr. like the cognate אָדַר, <span class="sc">to be large</span>, <span class="sc">swollen</span>, <span class="sc">tumid</span>, and trans. <span class="sc">to make tumid</span>. (Arab. أَهْدَرُ tumid, هدر to become tumid.) Part pass. הָדוּר <i>swollen, tumid</i>. Isa. 45:2, הֲדוּרִים אֲיַשֵּׁר “I will level the tumid (lofty) places.” LXX. ὄρη; but perhaps they read הָרָרִים. (<i>Tumidos montes</i> occurs in Ovid. Amor. ii. 16:51.)</p>
+<p>It is applied—(2) to pride [rather, to splendour], Isa. 63:1, הָדוּר בִּלְבוּשׁוֹ “swollen (i. e. proud) in his apparel,” sich brüstend in seinem Gewande. [But see the context; Christ is the person spoken of.]</p>
+<p>(3) to ornament, (the more costly Oriental garments being very large); hence <i>to decorate, to adorn</i> (pr. used of the adorning of garments, see הָדָר), <i>to honour</i>, constr. with an acc. Ex. 23:3; followed by פְּנֵי פ׳ <i>to honour any one’s countenance</i>, Lev. 19:32; used <i>for to favour any one, rashly to take his part</i> (in judgment), like נָשָׂא פָנִים Ex. 23:3; Lev. 19:15.</p>
+<p><span class="sc">Niphal</span>, pret. pl. in pause נֶהְדָּרוּ <i>were honoured</i>, Lam. 5:12 (compare <span class="sc">Kal</span> No. 3).</p>
+<p><span class="sc">Hithpael</span>, <i>to act proudly, to boast</i>, Pro. 25:6.</p>
+<p>The derivatives follow.</p>
+@@ new | ? | ? | הֲדַר
+<p><b>הֲדַר</b> Ch. Pael הַדַּר <i>to honour</i>, Dan. 4:31, 34.</p>
+@@ new | ? | ? | הָדָר
+<p><b>הָדָר</b> m.—(1) [const. הֲדַר, with suff. הֲדָרִי, pl. const. הַדְרֵי], <i>ornament, adorning, decoration</i>, Ps. 45:4; 96:6. Eze. 16:14. הַדְרֵי קֹדֶשׁ “holy ornaments,” Ps. 110:3. Pro. 20:29, הֲדַר זְקֵנִים שֵׂיבָה “the adorning of old men is hoariness.” Levit. 23:40, עֵץ הָדָר “ornamental trees.” Specially used of the <i>majesty of God</i>. Ps. 104:1, הוֹד וְהָדָר לָבָשְׁתָּ “thou art clothed with honour and majesty.” Job 40:10. Ps. 29:4, קוֹל יְהוָֹה בֶּהָדָר “the voice of Jehovah is in majesty.”</p>
+<p>(2) <i>honour</i>, Ps. 149:9.</p>
+@@ new | ? | ? | הֶדֶר
+<p><b>הֶדֶר</b> m. <i>ornament</i>. Dan. 11:20, מַעֲבִיר נוֹגֵשׂ הֶדֶר מַלְכוּת “sending the exactor through the glory (through the ornament) of the kingdom,” i. e. Palestine, the most excellent part of the kingdom, like אֶרֶץ הַצְּבִי verse 16; comp. Zec. 8:6. As to the matter, see 2 Macc. 3:1, seq. [That is, on the assumption that it is of this that the prophet speaks.] Some understand, tribute, census, like the Greek τιμή; but see my observations in Gesch. d. Heb. Sprache, p. 64.</p>
+@@ new | ? | ? | הֲדַר
+<p>[“<b>הֲדַר</b> Ch. i. q. Heb. הָדָר, with suffix הַדְרִי Dan. 4:27. This word is omitted in Lexicons and Concordances.” Thes. Inserted in Englishman’s Heb. and Chald. Concord.]</p>
+@@ new | ? | ? | הֲדַר
+<p>[“<b>הֲדַר</b> pr. n. see הֲדַד No. 2.”]</p>
+@@ new | ? | ? | הֲדָרָה
+<p><b>הֲדָרָה</b> f. const. הַדְרַת i. q. הָדָר <i>ornament, adorning</i>, Prov. 14:28. הַדְרַת קֹדֶשׁ “holy ornaments,’</p>
+=== END LEAF 236 ===

@@ -1,0 +1,32 @@
+=== LEAF 234 ===
+@@ new | ? | ? | הָבַן
+<p><b>הָבַן</b> an unused root, i. q. אָבַן, hence—</p>
+@@ new | ? | ? | הָבְנִי
+<p><b>הָבְנִי</b> pr. stony (as if אַבְנִי, from אֶבֶן, אָבֶן a stone), hence pl. הָבְנִים Eze. 27:15, קרי in כתיב הוֹבְנִים <i>ebony wood</i>, <i>ebony</i>, pr. as if stony wood, Steinholz, so called from its hardness; (an etymology so manifest, that there is no need to seek any other, especially from a foreign language). The Phœnicio-Shemitic name is retained in Gr. and Lat. ἔβενος, <i>ebenum</i> (see Bochart, Hieroz. ii. page 141); from the Greek it has been received, retaining its Greek termination in Arab. and Pers., where it is written ابنوٗس, ابنوٗش. The plural is used in Hebrew, because wood of such a kind was exported, cut up into pieces (called in Gr. φάλαγγες); comp. עֲצִים, אַלְגֻמִּים.</p>
+@@ new | ? | ? | הָבַר
+<p><b>הָבַר</b> <span class="sc">to cut, to cut up, to divide out</span>, i. q. Arab. هَبَرَ. It occurs once Isa. 47:13, קרי הֹבְרֵי שָׁמַיִם “those who divide the heavens,” for purposes of augury, taking a horoscope, i. e. augurs, astrologers; LXX. ἀστρολόγοι τοῦ οὐρανοῦ. Vulg. <i>augures cæli</i>. (אֲשֶׁר) הָבְרוּ שׁ׳, כתיב. See my Comment. on Isa. ii. 351, seq. Others take הָבַר as i. q. خَبَرَ to know; while others would read חֹבְרֵי, comparing חֲבָרַיִךְ ver. 10.</p>
+@@ new | ? | ? | הֵגָא
+<p>[“<b>הֵגָא</b>” Esth. 2:3, and <b>הֵגַי</b> verses 8, 15 (<i>Hege</i>, <i>Hegai</i>), pr. n. of a eunuch in the court of Xerxes.” Thes. “Benfey compares âgà, eunuch; Monatsnamen, page 192.”]</p>
+@@ new | ? | ? | הָגַג
+<p><b>הָגַג</b> a root unused in Hebrew. Arab. هَجَّ IV. to kindle, هَجِيجٌ heat. Hence הָגִיג.</p>
+@@ new | ? | ? | I. הָגָה
+<p>I. <b>הָגָה</b> fut. יֶהְגֶּה—(1) <span class="sc">to murmur, to mutter, to growl</span>, (almost the same in meaning as הָמָה); used of the growl of a lion over his prey (Gr. ὑποβρυχάομαι: <i>to roar</i> is שָׁאַג, βρυχάομαι), Isa. 31:4; of low thunder (see הֶגֶה Job 37:2); of the muttering of enchanters (see <span class="sc">Hiphil</span>); of the sound of a harp when struck (see הִגָּיוֹן Ps. 9:17; 92:4); of the cooing of doves, Isa. 38:14; 59:11; of the groaning and sighing of men (οἰμώζειν), Isa. 16:7; Jer. 48:31.</p>
+<p>(2) poetically, <i>to speak</i>.—(<i>a</i>) absolutely (<i>to utter sound</i>), Ps. 115:7.—(<i>b</i>) with an acc. of the thing, Job 27:4; Ps. 37:30; Isa. 59:3; Pro. 8:7; hence <i>to sing</i>, <i>to celebrate</i> (like <i>to say</i>, אָמַר). Psal. 35:28, לְשׁוֹנִי תֶּהְגֶּה צִדְקֶךָ “my tongue shall celebrate thy righteousness;” Ps. 71:24.</p>
+<p>(3) <i>to meditate</i> (prop. to speak with oneself, murmuring and in a low voice, as is often done by those who are musing, compare No. 1 and אָמַר בְּלִבּוֹ), followed by בְּ, to meditate on any thing (über etwas nachdenken). Josh. 1:8, וְהָגִיתָ בּוֹ יוֹמָם וָלַיְלָה “and thou shalt meditate thereon (on the law) day and night;” Ps. 1:2; 63:7; 77:13, וְהָגִיתִי בְכָל־פָּעֳלֶךָ “and I will meditate on all thy works;” Ps. 143:5. (Syn. שִׂיחַ). Pro. 15:28, לֵב צַדִּיק יֶהְגֶּה לַעֲנוֹת “the heart of the righteous will meditate what to answer.” Also <i>to remember any thing</i>, followed by an acc., Isa. 33:18, לִבְּךָ יֶהְגֶּה אֵימָה “thy heart shall remember the terror.” And in a bad sense, <i>to plot</i>, <i>to plan</i>, <i>to devise</i>. Psal. 2:1, לְאֻמִּים יֶהְגּוּ רִיק “(why) do the nations devise vain things?” i. e. vain sedition; Pro. 24:2; Isa. 59:13. [Poel] (Syr. ܗܓܐ to meditate, to read syllable by syllable. <span class="sc">Pael</span>, to meditate, to contemplate. <span class="sc">Ethpael</span>, to read. Comp. Æth. ነበበ፡ to murmur, to utter an inarticulate sound, to speak, to meditate; Conj. IV. to read. Arabic نَبَّ to mutter.)</p>
+<p><span class="sc">Poel</span>, inf. הֹגוֹ i. q. Kal No. 2, Isa. 59:13.</p>
+<p><span class="sc">Hiphil</span>, part. plur. מַהְגִּים <i>those who mutter</i>, i. e. soothsayers murmuring their songs; or <i>those groaning, sighing</i>, i. e. necromancers imitating the low and slender voice of the shades of the dead, Isa. 8:19.</p>
+<p>Hence are derived, הִגָּיוֹן, הָגוּת, הֶגֶה.</p>
+@@ new | ? | ? | II. הָגָה
+<p>II. <b>הָגָה</b> i. q. יָגָה No. II, <i>to be removed, taken away</i> (comp. הָלַךְ, and יָלַךְ), transit. <i>to remove, to take away</i>, Pro. 25:4, הָגוֹ סִיגִים מִכָּסֶף “<span class="sp">take away</span> the dross from the silver.” Inf. absol. with an imperative signification. Symm. κάθαιρε. Vulg. <i>aufer</i>; verse 5. (Others read in this place הָגֵו i. e. Hiph. of יָגָה). Hither also, apparently, must be referred Isa. 27:8, הָגָה בְּרוּחוֹ הַקָּשָׁה בְּיוֹם קָדִים “he takes (them) away by his strong wind in the day of his east wind.” Well explained by Kimchi, הֵסִיר.</p>
+@@ new | ? | ? | הֶגֶה
+<p><b>הֶגֶה</b> m (1) <i>growling</i> of thunder, Job 37:2.</p>
+<p>(2) <i>sighing, mourning</i>, Eze. 2:10.</p>
+<p>(3) <i>thought, meditation</i>, Ps. 90:9; comp. הָגוּת. Root הָגָה No. I.</p>
+@@ new | ? | ? | הָגוּת
+<p><b>הָגוּת</b> f. (with Kametz impure) <i>thought, meditation</i>, Ps. 49:4. Root הָגָה No. I.</p>
+@@ new | ? | ? | הָגִיג
+<p><b>הָגִיג</b> (from the root הָגַג) <i>heat, fervour of mind</i>, Psal. 39:4, בַּהֲגִיגִי תִבְעַר אֵשׁ “in my fervour, fire kindled.” Hence a fervent cry, Ps. 5:2.</p>
+@@ new | ? | ? | הִגָּיוֹן
+<p><b>הִגָּיוֹן</b> m. constr. הֶגְיוֹן, with suff. הֶגְיוֹנִי Ps. 19:15; Lam. 3:62.</p>
+<p>(1) <i>the sound of the harp when struck</i> (see the root הָגָה I, 1. Compare הֶמְיָה Isa. 14:11). Ps. 92:4, עֲלֵי הִגָּיוֹן בְּכִנּוֹר “with the sounding of the harp.” LXX. μετ’ ᾠδῆς ἐν κιθάρᾳ. Ps. 9:17, הִגָּיוֹן סֶלָה is a</p>
+=== END LEAF 234 ===

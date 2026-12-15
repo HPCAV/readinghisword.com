@@ -1,0 +1,30 @@
+=== LEAF 233 ===
+@@ cont | ? | ? | הֲ
+<p><i>num? … et . .</i> (not <i>utrum … an?</i> [<i>whether … or?</i>]), although a kind of disjunctive relation is contained even in these cases; but however it is rather in words than in sense that the distinction of the questions is observable. Job 4:17, הַאֱנוֹשׁ מֵאֱלוֹהַ יִצְדָּק אִם מֵעֹשֵׂהוּ יִטְהַר גָּבֶר comp. Job 6:5, 6; 8:3; 10:4, 5; 11:2, 7; 22:3. Thus it is that a simple copula often in such cases precedes the second hemistich. וְ … הֲ Job 6:26; 10:3; 13:7; 15:7, 8, 11; 18:4; comp. especially Job 13:7 and 8; and even the copula itself is omitted, Job 22:4.</p>
+<p>(2) in an indirect interrogation, <i>num</i>, German <i>ob</i>, <i>whether</i> (comp. אִם No. B, 2), after verbs of proving, Ex. 16:4; Jud. 2:22; seeing, Ex. 4:18; Gen. 8:8; trying, Deut. 8:2; 13:4 (compare <i>dubito an</i>). In a disjunctive proposition followed by אִם Gen. 18:21; or הֲ Nu. 13:18, “and see the land and the people, הֶחָזָק הוּא הֲרָפֶה הַמְעַט הוּא אִם־רָב whether they be strong or weak, whether they be many or few.”</p>
+<p>It is prefixed to other particles, as הַאִם, see אִם; הֲכִי, see כִּי; הֲלֹא, see לֹא.</p>
+<p><i>Note.</i> This interrogative particle, like ה demonstrative, is derived from הַל, اَلْ demonstrative; just as many interrogative words in other languages are properly affirmatives or negatives, which are afterwards used in an interrogative sense; comp. the Heb. affirmatives אִם, הֵן, Syr. ܗܳܐ, Arabic اَلَا, Gr. ἦ (see Passow h. v.); the negatives אַל (from אַיִן, see that word), Lat. <i>ne</i>, Germ. nicht wahr?</p>
+<p>As to the form—(<i>a</i>) before letters which are neither gutturals nor have a simple Sh’va, ה interrogative takes Chateph-Pathach, הֲזֶה, הֲתַחַת (the vividness of interrogation causing the word to be even more curtailed than the demonstrative); rarely—(<i>b</i>) it has the same form as the art. ה, הַיִּיטַב Lev. 10:19, but this is principally before letters which have Sh’va, הַלְבֶן Gen. 17:17; 18:21; 37:32. So also it corresponds in form with the art.—(<i>c</i>) before gutturals, הַאֵלֵךְ, and—(<i>d</i>) before gutturals which have Kametz, הֶאָנֹכִי, הֶחָזָק. See very many examples in Nold. Concordd. part. p. 856, seq.</p>
+@@ new | ? | ? | הָא
+<p><b>הָא</b> Ch. interj. <span class="sc">lo! behold!</span> Dan. 3:25. Syr. ܗܳܐ, Arab. هَا id.</p>
+@@ new | ? | ? | הֵא
+<p><b>הֵא</b> Heb. and Ch. id. Gen. 47:23; Eze. 16:43. In Ch. pleon. Dan. 2:43, הֵא כְדִי <i>behold as</i>, etc. So often the Syr. ܗܳܐ.</p>
+@@ new | ? | ? | הֶאָח
+<p><b>הֶאָח</b> interj. imitating a cry of joy, <i>Aha!</i> Germ. juchhe! Isaiah 44:16; Psalm 35:21, 25; also used in glorying over an enemy’s misfortune, Psalm 40:16; Eze. 25:3.</p>
+@@ new | ? | ? | הַב
+<p><b>הַב</b> imp. of the verb יָהַב which see.</p>
+@@ new | ? | ? | הַבְהָבִים
+<p><b>הַבְהָבִים</b> m. pl. Hos. 8:13, <i>gifts</i>, in this place offerings, for יְהָבְהָבִים from the root יָהַב to give.</p>
+@@ new | ? | ? | הָבַל
+<p><b>הָבַל</b> fut. יֶהְבַּל pr.—(1) <span class="sc">to breathe, to exhale</span> (compare as to the signification of breathing in the syllable הב under the root אָהַב), hence הֶבֶל breath, often used of something vain, vanity.</p>
+<p>(2) <i>to act, or speak vainly</i>. 2 Ki. 17:15, וַיֵּלְכוּ אַחֲרֵי הַהֶבֶל וַיֶּהְבָּלוּ “and they followed vanity (i. e. idolatry), and acted vainly;” Jer. 2:5; Job 27:12, לָמָּה־זֶּה הֶבֶל תֶּהְבָּלוּ “why then do ye speak so vainly?” Also <i>to have a vain hope</i>; Psal. 62:11, בְּגָזֵל אַל־תֶּהְבָּלוּ “set not a vain hope on robbery.”</p>
+<p><span class="sc">Hiphil</span>, <i>to seduce to vanity</i>, i. e. to the worship of idols, Jer. 23:16.</p>
+<p>[The derivatives follow.]</p>
+@@ new | ? | ? | הֶבֶל
+<p><b>הֶבֶל</b> with suff. הֶבְלִי, pl. הֲבָלִים constr. הַבְלֵי.</p>
+<p>(1) <i>breath, breathing</i>, used of a gentle breeze, Isa. 57:13. (Well rendered by the Vulg. <i>aura</i>. Less correctly by the LXX. καταιγίς.) More often used <i>of the breath of the mouth</i> (Kimchi, איד שיצא מפה. Aqu. ἀτμίς, Symm. ἀτμός, which word, Sap. vii. 25, Syr. is rendered ܡܰܗܓܳܐ). Commonly used of any thing transitory, evanescent, frail. Job 7:16, כִּי הֶבֶל יָמָי “for my days are a breath;” Prov. 13:11, הוֹן מֵהֶבֶל יִמְעָט “riches vanish more quickly than a breath;” Ecc. 11:10, “childhood and youth are vanity;” Pro. 21:6; 31:30; Ps. 39:6; Ecc. 1:2, 14; 2:11, 17, 23; 4:4, 8; 5:9; 6:9, etc. Hence arises the signification <i>something vain and empty</i>, Lam. 4:17; Jer. 10:3, 8, and adv. <i>vainly, emptily, in vain</i>; Job 9:29; 21:34; 35:16; Isa. 30:7; Ps. 39:7. Specially used of idols as being vain and impotent, also used of their worship, 2 Ki. 17:15; Jer. 2:5. Plur. Ps. 31:7, הַבְלֵי שָׁוְא “vain idols.” Jon. 2:9.</p>
+<p>(2) <i>exhalation, vapour, mist, darkness</i>, which cannot be seen through. Ecc. 6:4, of an abortion; “for it comes in a mist, and goes away in vanity,” seen by no one; Ecc. 11:8, כָּל־שֶׁבָּא הֶבֶל “all that is coming is a mist,” i. e. involved in darkness; Ecc. 8:14.</p>
+<p>(3) pr. n. <i>Abel</i> (LXX. Ἄβελ), the second son of Adam; prob. so called from the shortness of his life [but he had this name from his birth]; Gen. 4:2, seq.</p>
+@@ new | ? | ? | הֲבֵל
+<p><b>הֲבֵל</b> i. q. הֶבֶל No. 1, <i>breath</i>, hence <i>vanity</i>, a Chaldaizing form. הֲבֵל הֲבָלִים Ecc. 1:2; 12:8.</p>
+=== END LEAF 233 ===

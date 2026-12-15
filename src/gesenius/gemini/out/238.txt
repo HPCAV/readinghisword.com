@@ -1,0 +1,35 @@
+=== LEAF 238 ===
+@@ cont | ? | ? | הוֹד
+<p>Job 40. 10.—(<i>b</i>) of princes and kings, 1 Ch. 29:25; Dan. 11:21; compare Nu. 27:20.—(<i>c</i>) of a voice, Isa. 30:30; Job 39:20.</p>
+<p>(2) <i>splendour</i>, <i>freshness</i>, <i>beauty</i>; Dan. 10:8, הוֹדִי נֶהְפַּךְ עָלַי “my freshness (i. e. the lively colour of my face) was changed in me,” ich verfärbte mich (vor Schrecken); Hos. 14:7, כְּזַיִת הוֹדוֹ “his freshness like an olive tree.” Used of ornaments, Zech. 10:3; 6:13.</p>
+<p>(3) [<i>Hod</i>], pr. n. 1 Ch. 7:37.</p>
+@@ new | ? | ? | הוֹדַוְיָה
+<p><b>הוֹדַוְיָה</b> (perhaps הוֹדוּיָה “praise ye Jehovah” [“or for הוֹדוֹ יָה Jehovah his glory”]), [<i>Hodaviah</i>], pr. n. m.—(1) 1 Ch. 5:24.—(2) 1 Ch. 9:7.—(3) Ezr. 2:40.</p>
+@@ new | ? | ? | הוֹדַוְיָהוּ
+<p><b>הוֹדַוְיָהוּ</b> [<i>Hodaviah</i>], (id.), 1 Ch. 3:24.</p>
+@@ new | ? | ? | הוֹדְוָה
+<p><b>הוֹדְוָה</b> (“majesty of God”), [<i>Hodevah</i>], pr. n. = הוֹדַוְיָה No. 2, Neh. 7:43.</p>
+@@ new | ? | ? | הוֹדִיָּה
+<p><b>הוֹדִיָּה</b> (id.), [<i>Hodijah</i>], pr. n. of certain Levites, Neh. 8:7; 9:5; 10:11, 14, 19.</p>
+@@ new | ? | ? | הָוָה
+<p><b>הָוָה</b> prop. <span class="sc">to breathe</span> (هوى to blow, as the wind, هواء air, breeze), like the cognate roots אָבָה, אָהַב which see. This primary signification is applied—(1) to the breath of living creatures; hence, <i>to live</i> (see חָוָה, חָיָה), and in the use of the language, <i>to be</i>, i. q. the common word הָיָה. In Aramæan this form of the verb is the most in use for the verb substantive (הֲוָה, ܗܘܳܐ), in Hebrew it is peculiar to the poets and the more recent writers [but see the occurrences], and it is found but rarely. That it is older than the common form הָיָה and itself primitive, may be seen, both from the Vav conversive (see ·וַ) derived from it, and also from this form being originally onomatopoetic; הָיָה therefore has its origin from הָוָה, like חָיָה from חָוָה, which latter indeed appears to be a primary word. Part. הוֹוֶה Neh. 6:6; Ecc. 2:22. Imp. הֱוֵה, הֱוֵי Gen. 27:29; Isa. 16:4. Fut. apoc. יֱהוּא Ecc. 11:3, for יְהוּ from יִהְוֶה.</p>
+<p>(2) <i>to breathe after anything</i>, <i>to desire</i>, <i>to long</i>, i. q. אָוָה (Arabic هوى to desire, to love, to will), whence הַוָּה No. 1, <i>desire</i>. This signification, when more intensitive, becomes—</p>
+<p>(3) <i>to rush headlong upon anything</i>, <i>to fall headlong</i>, <i>to perish</i>, i. q. هوى Job 37:6, כִּי לַשֶּׁלֶג יֹאמַר הֱוֵא אָרֶץ “for he saith to the snow, fall down upon the earth,” Vulg. <i>ut descendat in terram</i> (LXX. according to signif. 1, γίνου ἐπὶ γῆς).</p>
+<p>[The derivatives (except יְהוָֹה) follow.]</p>
+@@ new | ? | ? | הֲוָה
+<p><b>הֲוָה</b> &amp; <b>הֲוָא</b> Ch. <i>to be</i>, i. q. Heb. הָיָה. Fut. יֶהֱוֵה and יֶהֱוֵא. To this future there is sometimes prefixed the particle לְ, which then means <i>that</i>, <i>in order that</i>, and the preformative of the future is commonly omitted, as לֶהֱוֹן <i>that they may be</i>, <i>that they might be</i>, Dan. 2:43; 6:2, 3; לֶהֱוְיָן Dan. 5:17; compare Winer Ch. Gramm. § 44, 4. It is often joined with the participle of another verb, and thus forms a commonly used circumlocution for the aorist; חָזֵה הֲוַיְתָ “thou wast seeing,” Dan. 4:7, 10; 7:2, 4, etc.</p>
+@@ new | ? | ? | הַוָּה
+<p><b>הַוָּה</b> f. verbal of <span class="sc">Piel</span>, from הָוָה—(1) <i>desire</i>, <i>cupidity</i>, from the root No. 2, Prov. 10:3, הַוַּת רְשָׁעִים יֶהְדֹּף “he casts away the desire of the wicked.” Parall. נֶפֶשׁ צַדִּיק. Comp. אַוָּה. (Arab. هوى <i>desire</i>, <i>will</i>), Prov. 19:13; Job 6:2; 30:13 (in these two latter places the כתי: is הַיָּה). [See also No. 2, to which these three passages are also referred; in Thes. they are omitted under No. 1.]</p>
+<p>(2) <i>ruin</i>, <i>fall</i> (Arab. هُوَةٌ), from the root No. 3. Hence <i>calamity</i>, <i>destruction</i>. Ps. 57:2, עַד־יַעֲבֹר הַוּוֹת “until destruction be past;” Psal. 91:3, דֶּבֶר הַוּוֹת “the destroying pestilence;” Ps. 94:20; Pro. 19:13; Job 6:2; 30:13. Hence also, destruction which any one brings upon another, <i>injury</i>, <i>mischief</i>, <i>wickedness</i>. Psal. 5:10, קִרְבָּם הַוּוֹת “their inward part is very wickedness;” Ps. 38:13, דִּבְּרוּ הַוּוֹת “they speak of mischiefs;” Ps. 52:4, 9; 55:12; Prov. 11:6; 17:4, מֵזִין עַל־לְשׁוֹן הַוֹּת “listening to a mischievous tongue;” Job 6:30.</p>
+@@ new | ? | ? | הֹוָה
+<p><b>הֹוָה</b> i. q. הַוָּה No. 2, <i>misfortune</i>, <i>calamity</i>. Isa. 47:11; Eze. 7:26.</p>
+@@ new | ? | ? | הוֹהָם
+<p><b>הוֹהָם</b> (prob. for יְהוֹהָם, “whom Jehovah impels”), [<i>Hoham</i>], pr. n. of a king of Hebron, Josh. 10:3.</p>
+@@ new | ? | ? | הוֹי
+<p><b>הוֹי</b> interj. onomatopoet., like אוֹי—</p>
+<p>(1) of threatening, <i>ho! woe! hei</i>, <i>oï</i>, <i>vae!</i> followed by an acc. [“nom. for a voc., see LXX.”], Isa. 1:4, הוֹי גּוֹי חֹטֵא “woe to the sinful nation;” Isa. 5:8, 11, 18, 20, 21; 10:5; 28:1; 29:1, 15; 30:1; 31:1; אֶל Jer. 48:1; עַל Jer. 50:27; Eze. 13:3; לְ Eze. 13:18.</p>
+<p>(2) of lamenting, <i>alas!</i> 1 Ki. 13:30, הוֹי אָחִי “alas! my brother!” Isa. 17:12.</p>
+<p>(3) of admonishing, <i>ho! heus! he!</i> Zec. 2:10; Isa. 18:1; 55:1.</p>
+@@ new | ? | ? | הוּךְ
+<p><b>הוּךְ</b> Ch. <span class="sc">to go</span>, a form softened from הֲלַךְ, comp. דָּרַשׁ and דּוּשׁ, אָלַץ and א֫וּץ, עָנַק and עוּק, and in the more modern languages, Engl. <i>talk</i>, <i>walk</i>, <i>dark</i>, <i>warm</i> (in which the <i>r</i> is omitted in pronunciation [probably</p>
+=== END LEAF 238 ===
