@@ -1,0 +1,107 @@
+=== LEAF 255 ===
+@@ cont | ? | ? | ו
+<p>where even a copulative Vav is found at the begin-
+ning; for in these books the histories of the pre-
+ceding books are continued. [In some cases, how-
+ever (such as Ezra), it would be a question, what
+book ought to precede, whether the Hebrew or Greek
+order should be followed.]</p>
+<p>[In Thes. Ges. <i>inclines to the opinion that</i> ו <i>con-
+versive does not differ in origin from</i> ו <i>copulative,
+only that it is more emphatic as including a note of
+time; and in Corr. he appears entirely to adopt this
+view: whether he has done so on just grounds may
+fairly be questioned, as the fact of the apocopated or
+paragogic future being used after it shews that it has
+a kind of subjunctive power. See Thes. p. 398.</i>]</p>
+@@ new | ? | ? | וְדָן
+<p><b>וְדָן</b> pr. n. of a place in Arabia. Eze. 27:19. It was
+rightly observed by Michaëlis that ו is radical and not
+copulative (Spicileg. Geog. Heb. p. 274). Nor is there
+any need that we should read וָדָן. But Bochart and
+Forster suppose that <i>Dan</i> is spoken of as trading
+to foreign lands. [“Very probably the prophet here
+speaks of the city and mart עֲדָן عدن ‘Aden, in
+connection with which Edrisi enumerates these very
+wares,” wrought iron, cassia,and spices, “T. i. p. 51, ed.
+Jaubert. The town of Aden is small, but renowned
+on account of its port, whence vessels sail to Sind,
+India, and China. From the latter of these countries
+they bring merchandize, such as iron, Damascus sword
+blades, cardamum, cinnamon ... Indian plums ... vari-
+ous kinds of cloth woven with grass, and others rich and
+made like velvet. The text ought, therefore, probably
+to read עֲדָן or וְעֶדֶן unless perhaps וְדָן is for וְעֲדָן the ע
+being dropped, and then ו is the copula.” Ges. add.]</p>
+@@ new | ? | ? | וָהֵב
+<p><b>וָהֵב</b> a doubtful word, found Nu. 21:14. Some
+take it to be the name of a place, according to Le
+Clerc i. q. מַתָּנָה Verse 18, comp. وهب, to give, i. q.
+נָתַן. But Kimchi found in MSS. אֶתְוָהֵב in one word,
+which would be Aram. Ethpa. of the verb وهب
+= יְהַב: <i>Jehovah dedit se in turbine.</i> However, the
+whole passage is abrupt and very obscure.</p>
+@@ new | ? | ? | וָו
+<p><b>וָו</b> pl. וָוִים m. (with Kametz impure), <i>a peg, a nail,
+a hook</i>, only occurring Ex. 26; 27; 36; 38; used of
+the hooks by which the curtains of the holy taber-
+nacle were hung. The etymology is obscure.</p>
+@@ new | ? | ? | וָזָר
+<p><b>וָזָר</b> Arabic وَزَرَ <span class="sc">to carry</span> (whence وَزِيرٌ <i>Wezîr</i>,
+pr. laden with public affairs, comp. <i>bajulus</i>, used by
+writers of the middle ages for a royal envoy, <i>chargé
+d’affaires</i>, whence the Germ. Baillif, Ital. <i>bailo</i>), in pass.
+<i>to be borne down with punishment</i>. In Phœnicio-
+Shemitic idiom [and in actual Scripture truth both
+of the O. and N. T.] sin is a burden lying upon the
+wicked (Ps. 38:4; Isai. 53:11), whence also נָשָׂא,
+αἱρέω, to take away, for, to pardon. [This is not
+the only meaning of the phrase; <i>Christ bore our sins
+for us by dying vicariously</i>.] Hence—</p>
+@@ new | ? | ? | וָזָר
+<p><b>וָזָר</b> m. <i>laden with guilt</i>. Prov. 21:8.</p>
+@@ new | ? | ? | וַיְזָתָא
+<p><b>וַיְזָתָא</b> (Pers. ویژه pure pr. white, see בּוּץ), [<i>Va-
+jezatha</i>], Pers. pr. n. of the youngest son of Haman.
+Esth. 9:9.</p>
+@@ new | ? | ? | וָלָד
+<p><b>וָלָד</b> i. q. יָלַד <span class="sc">to bear, bring forth</span>. Arabic
+ولد. Hence—</p>
+@@ new | ? | ? | וָלָד
+<p><b>וָלָד</b> m. <i>offspring</i>. Gen. 11:30, and—</p>
+@@ new | ? | ? | וֶלֶד
+<p><b>וֶלֶד</b> m. id. 2 Sa. 6:23. קרי and the western MSS.
+have יֶלֶד.</p>
+@@ new | ? | ? | וָנָה
+<p>[“<b>וָנָה</b> an unused root, i. q. ونى to be torpid, weak,
+meek.” Hence—]</p>
+@@ new | ? | ? | וַנְיָה
+<p><b>וַנְיָה</b> [<i>Vaniah</i>], pr. n. of a man. Ezr. 10:36.</p>
+@@ new | ? | ? | וָפְסִי
+<p><b>וָפְסִי</b> (perh. i. q. יָפְסִי “<span class="sp">my addition</span>”), [<i>Voph-
+si</i>], pr. n. m. Nu. 13:14.</p>
+@@ new | ? | ? | וַשְׁנִי
+<p><b>וַשְׁנִי</b> [<i>Vashni</i>], pr. n. m. 1 Ch. 6 13, apparently
+a corrupt form; for verse 18, and 1 Sa. 8:2, for the
+same there is יוֹאֵל. [“Probably this should be הַשֵּׁנִי.
+The whole passage is, הַבְּכוֹר יוֹאֵל הַשֵּׁנִי אֲבִיָּה; see
+Mover's Chron. p. 54.” Ges. add.]</p>
+@@ new | ? | ? | וַשְׁתִּי
+<p><b>וַשְׁתִּי</b> (Pers. وشتى “<span class="sp">beautiful woman</span>”), <i>Vash-
+ti</i>, pr. n. the wife of Xerxes. Est. 1:9.</p>
+@@ new | ? | ? | ז
+<p>The seventh letter of the alphabet called זַיִן, i. e. Syr.
+ܙܰܝܢܳܐ <i>a weapon</i>, which this letter resembles in form
+in all the more ancient alphabets. [“As a numeral
+it denotes 7.”]</p>
+<p>In Arabic there are two letters which answer to
+this, which somewhat differ in pronunciation. ذ <i>dh</i>,
+and ز <i>dz</i>; as זָבַח ذَبَحَ to slaughter; זֶרַע زَرْعٌ seed.
+When this letter corresponds to the former, it be-
+comes in Aramæan ד, when to the latter, ז is re-
+tained; thus ܕܒܰܚ, זְבַח to slaughter; ܕܰܪܥܳא, זְרַע to
+sow, etc. Comp. the letter ד.</p>
+<p>Also ذ and ز are interchanged amongst themselves;
+e. g. עָזַר, عزر and عذر to help; גָּזַם, جذم and جزم
+to cut off.</p>
+=== END LEAF 255 ===

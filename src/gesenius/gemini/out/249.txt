@@ -1,0 +1,40 @@
+=== LEAF 249 ===
+@@ cont | ? | ? | הָסָה
+<p><span class="sc">Piel</span>, imper. apoc. הַס <span class="sc">be silent</span> <span class="sc">silence!</span> an onomatopoetic expression for commanding silence; like the Germ. st! pst! from which have been formed the roots הָכָה ,חָשָׁה; Hab. 2:20; Zeph. 1:7; Zec. 2:17; Jud. 3:19; Amos 6:10. Adv. <i>silently</i>, Amos 8:3. <span class="font-style:normal">LXX</span>. σιωπήν. Plur. הַסּוּ Neh. 8:11.</p>
+<p><span class="sc">Hiphil</span>, <i>to command to be silent</i>, <i>to still</i> (a people), Nu. 13:30.</p>
+@@ new | ? | ? | הֲפוּגָה
+<p><b>הֲפוּגָה</b> fem. <i>remission</i>, <i>cessation</i>, Lam. 3:49. Root פוּג.</p>
+@@ new | ? | ? | הָפַךְ
+<p><b>הָפַךְ</b> fut. יַהֲפֹךְ (Aram. ܗܦܟ, Arab. اَفَكَ)—</p>
+<p>(1) <span class="sc">to turn</span>, as a cake, Hos. 7:8; a dish, 2 Ki. 21:13; הָפַךְ יָדְךָ <i>turn thy hand</i>, or <i>thy side</i>, i. e. turn back, return; 1 Ki. 22:34; 2 Ch. 18:33. Comp. 2 Ki. 9:23. הָפַךְ עֹרֶף לִפְנֵי to turn the neck to any one, Josh. 7:8. Also intrans. (like στρέφεσθαι, and in Hom. sometimes also στρέφειν), <i>to turn oneself</i>, 2 Ki. 5:26; hence <i>to turn back</i>, <i>to flee</i>, Jud. 20:39, 41; Ps. 78:9.</p>
+<p>(2) <i>to overturn</i>, <i>to overthrow</i> (as cities), Gen. 19:21, 25; Deut. 29:22; followed by בְּ Amos 4:11. (Arab. المُؤْتَفِكَاتُ the overthrown, κατ’ ἐξοχὴν, a name for Sodom and Gomorrha.)</p>
+<p>(3) <i>to turn</i>, <i>to convert</i>, <i>to change</i>, Ps. 105:25; followed by לְ into something, Psal. 66:6; 105:29; 114:8; Jerem. 31:13. Intrans. (like No. 1) <i>to be changed</i>, followed by an acc., into something. Lev. 13:3, שֵׂעָר בַּנֶּגַע הָפַךְ לָבָן “the hair in the plague is turned white;” verse 4, 10, 13, 20.</p>
+<p>(4) <i>to pervert</i>, e. g. any one’s words, Jer. 23:36. Intrans. <i>to be perverse</i>. Isa. 29:16, הַפְכְּכֶם “O your perverseness!” [As a noun in Thes.]</p>
+<p><span class="sc">Niphal</span> נֶהְפַּךְ inf. absol. נַהֲפוֹךְ.</p>
+<p>(1) <i>to turn oneself about</i>, as an army, Josh. 8:20. Pro. 17:20, נֶהְפָּךְ בִּלְשׁוֹנוֹ “he who has a tongue that turns about.” Followed by בְּ to turn oneself against any one, Job 19:19; עַל to any one, Isa. 60:5. 1 Sam. 4:19, נֶהֶפְכוּ עָלֶיהָ צָרֶיהָ “her pains turned themselves unto her,” i. e. took hold of her. Also followed by לְ, Lam. 5:2.</p>
+<p>(2) <i>to be overthrown</i>, Jon. 3:4.</p>
+<p>(3) <i>to be turned</i>, i. e. <i>to be changed</i>, followed by לְ Ex. 7:15; Lev. 13:16, 17; followed by an acc. Lev. 13:25. Specially, <i>to be changed for the worse</i>, i. e. <i>to degenerate</i>, Jer. 2:21 (comp. Ps. 32:4; Dan. 10:8).</p>
+<p><span class="sc">Hophal</span>, הֻהְפַּךְ followed by עַל, <i>to turn oneself</i>, <i>to be turned against</i> any one, <i>to assail</i> him, Job 30:15.</p>
+<p><span class="sc">Hithpael</span>—(1) <i>to turn</i>, <i>to turn oneself</i>. Gen. 3:24, חֶרֶב מִתְהַפֶּכֶת “a sword (continually) turning itself,” i. e. flashing, brandished. Used of a cloud turning itself, i. e. as it were walking across the sky Job 37:12.</p>
+<p>(2) <i>to turn</i>, i. e. <i>to change oneself</i>, <i>to be turned</i>, Job 38:14.</p>
+<p>(3) <i>to roll oneself on</i>, <i>to tumble</i>, Jud. 7:13.</p>
+<p>Derivatives besides those which immediately follow, מַהְפֵּכָה, מַהְפֶּכֶת, תַּהְפֻּכָה.</p>
+@@ new | ? | ? | הֶפֶךְ
+<p><b>הֶפֶךְ</b> and <b>הֵפֶךְ</b> m. <i>the reverse</i>, i. e. <i>the contrary</i>, Eze. 16:34.</p>
+@@ new | ? | ? | הֶפֶךְ
+<p>[“<b>הֶפֶךְ</b> <i>perverseness</i>, <i>folly</i>, with suff. Isa. 29:16, הַפְכְּכֶם “O your perverseness.” Others (so Ges. in Manuale) regard this as an inf. used in the sense of a noun, which however the dagesh lene in כ prevents.”]</p>
+@@ new | ? | ? | הֲפֵכָה
+<p><b>הֲפֵכָה</b> f. <i>overturning</i>, <i>overthrow</i>, Gen. 19:29. See the root No. 2.</p>
+@@ new | ? | ? | הֲפַכְפַּךְ
+<p><b>הֲפַכְפַּךְ</b> adj. <i>crooked</i>, <i>twisted</i>, Pro. 21:8. Opp. to יָשָׁר.</p>
+@@ new | ? | ? | הַצָּלָה
+<p><b>הַצָּלָה</b> f. verbal of Hiph. from the root נָצַל, <i>escape</i>, <i>liberation</i>, Est. 4:14.</p>
+@@ new | ? | ? | הָצַן
+<p><b>הָצַן</b> an unused root, prob. i. q. حَصَنَ and حَصِنَ (ה and ח being interchanged), <i>to be strong and fortified</i>, whence حِصْنٌ defence, weapons; Æth. ኀፀን፡ <i>iron</i>, pl. <i>instruments of iron</i>. Hence—</p>
+@@ new | ? | ? | הֹצֶן
+<p><b>הֹצֶן</b> Eze. 23:24 (where however many copies have חֹצֶן), <i>weapons</i>, <i>arms</i>, as well explained by the Targum and Kimchi.</p>
+@@ new | ? | ? | הַר
+<p><b>הַר</b> m. with art. הָהָר, with ה local הָהָרָה Gen. 12:8; 19:17, 19, etc. Once הָרָה Gen. 14:10. Plur. הָרִים constr. הָרֵי, with art. הֶהָרִים m.</p>
+<p><span class="sc">a mountain</span>, a primitive noun as if from a verb, Med. Gem. [so derived in Thes.], whence also הָרָר ,הֶרֶר, also הוֹר which see. (Corresponding to this are Greek ὄρος, Slav. <i>gora</i>.) A word of very frequent occurrence; it often means <i>a mountain tract of country</i>, Gen. 14:10; hence הַר יְהוּדָה the mountainous district of the tribe of Judah, Josh. 11:21; 20:7; also κατ’ ἐξοχὴν, הָהָר Josh. 10:40; 11:16; ἡ ὀρεινή, Luke 1:39, 65; הַר אֶפְרַיִם the mountainous district of Ephraim (see אֶפְרַיִם). הַר הָאֱלֹהִים the mount of God, a name of—</p>
+<p>(<i>a</i>) Sinai, as the abode of Jehovah [at the giving of the law], Ex. 3:1; 4:27; 18:5.—(<i>b</i>) Zion, Ps. 24:3; Isa. 2:3; often called also <i>the holy mountain of God</i> (commonly הַר קָדְשׁוֹ, הַר קָדְשִׁי, so used that the suffix refers to God), Isa. 11:9; 56 7; 57:13; Psal. 2:6; 15:1; 43:3; Obad. 16; Ezek. 20:40. More fully</p>
+=== END LEAF 249 ===

@@ -1,0 +1,30 @@
+=== LEAF 242 ===
+@@ cont | ? | ? | הֵילֵל
+<p>Nor is this a bad rendering, for there is added בֶּן־שַׁחַר and in the Chaldee also Lucifer [the morning star], is called כּוֹכַב נָגְהָה, in Arab. زُهَرَةٌ i. e. splendid star. According to this opinion הֵילֵל would be derived from the root הָלַל to shine; as a participial noun of the conj. קִיטֵל, (comp. Arab. بَيْطَرَ, Syr. ܦܰܝܛܰܪ and the like), or else of a quadriliteral verb הִילֵל, comp. הֵיכָל, הֵידָד. However, הֵילֵל itself is not unfrequently Imper. Hiph. of the verb יָלַל in the signification <i>wail, lament</i> (Eze. 21: 17; Zec. 11:2), and this does not appear less suitable, and is adopted by Syr., Aqu. and Jerome. [“This is less suitable.” Ges. corr.]</p>
+@@ new | ? | ? | הִים
+<p><b>הִים</b> see הוּם.</p>
+@@ new | ? | ? | הֵימָם
+<p>[<b>הֵימָם</b> pr. n. see הוֹמָם.]</p>
+@@ new | ? | ? | הֵימָן
+<p><b>הֵימָן</b> (= מְהֵימָן Ch. and Syr. faithful), [<i>Heman</i>] — (1) pr. n. of a certain wise man, who flourished before the days of Solomon (1 Ki. 5:11), of the tribe of Judah, 1 Ch. 2:6. There is a different — (2) Heman, a Levite of the family of the Kohathites, a leader of David’s choir, 1 Chr. 6:18; 15:17; 16:41, 42; Ps. 88:1; compare Thes. p. 117.</p>
+@@ new | ? | ? | הִין
+<p><b>הִין</b> m. <i>a hin</i>, a measure of liquids containing [“the seventh part of a Bath, i. e. twelve Roman sectarii”] 12 לוֹג, 2 Attic χόες (according to Joseph. Ant. iii. 9 § 4). Nu. 15:4, sqq., 28:5, 7, 14; Eze. 4:11. LXX. Εἵν, ἵν, ὕν. Its etymology is doubtful. It may be derived from הוּן as being a <i>light</i>, small measure. [This reason is rejected in Thes.] [“This corresponds to the Egyptian <i>hn</i>, <i>hno</i>, which signifies prop. <i>vessel</i>, and then a small measure, <i>sectarius</i>, Gr. ἴνιον. See Leemans, Lettre a Salvolini, p. 154. Bökh. Metrol. Untersuch. pp. 244, 260. But it is not certain that these Hebr. and Egypt. measures were of the same size.” Ges. add.]</p>
+@@ new | ? | ? | הָכֵי
+<p><b>הָכֵי</b> see כִּי.</p>
+@@ new | ? | ? | הָכַר
+<p><b>הָכַר</b> in <span class="sc">Kal</span> not used. [See added note below.] Arab. هَكَرَ and هَكِرَ <i>to be stupified, to be stunned</i>, Kamûs i. 691, العَجَبُ او اشَدُّهُ <i>admiration, or, most vehement admiration</i>, i. e. <i>stupor</i>. Kimchi, after R. Jonah תמיהה גדלה <i>great admiration</i>. Alb. Schultens (on Job 19:3) thought the original idea to be that of <i>being stiff, rigid</i>, but considered it worthy of more examination; I have no doubt but that it is that of <i>beating, pounding</i>, comparing it with the primitive syllable הַךְ, חַךְ, in which there is the sense of beating, cutting, with a stroke; compare the kindred verbs תָּכַךְ, חָכַךְ, هَتَّ and חָבַל, חָכַם which see.</p>
+<p>[“Once fut. Kal, or (Heb. Gramm. § 52, note 4)”] — <span class="sc">Hiphil</span>, <i>to stun, to stupify</i>; Job 19:3, לֹא תֵבֹשׁוּ תַּהְכְּרוּ לִי “ye are not ashamed, ye stun me,” LXX. οὐκ αἰσχυνόμενοί με ἐπίκεισθέ μοι, Jerome, <i>et non erubescitur opprimentes me</i>; schaamlos übertäubet ihr mich, as rightly given by Cromayer, Schultens in Animadverss. — תַּהְכְּרוּ seems to stand for תַּהֲכִירוּ (compare וַיַּדְרְכוּ Jer. 9:2). It may even be taken for the fut Kal, but on account of the dative לִי, which particularly often follows verbs in Hiphil (Lehrg. p. 817), the common opinion appears to me to be preferable.</p>
+<p>[“Better perhaps to assign to הָכַר the force of Arab. حَكَرَ <i>to injure, to litigate pertinaciously</i>; whence in Job l. c. <i>shameless ye injure me</i>. Several MSS. read תַּחְכְּרוּ.” Ges. corr.]</p>
+@@ new | ? | ? | הַכָּרָה
+<p><b>הַכָּרָה</b> f. (Verbal of Hiph. from the root נָכַר, of the form הַצָּלָה, see Gr. § 74, 29, § 75, I. [83, 28; 84, 1]), <i>a knowing, taking knowledge of</i> [“<i>a beholding</i>”]; Isa. 3:9, הַכָּרַת פְּנֵיהֶם “the <span class="sp">knowledge</span> of their countenance,” i. e. what may be known by their faces, what they manifestly shew [“<i>the beholding of their persons</i>, i. e. respect of persons, partiality in a judge; compare the phrase הִכִּיר פָּנִים in נָכַר Hiphil”].</p>
+@@ new | ? | ? | הַל
+<p><b>הַל</b> — (1) the article, Arab. أَلْ, Heb. הַ, ל being inserted [by a compensative Dagesh] in the next letter; see Lehrg. p. 197, and above, p. <span class="sc">ccxiii</span>.</p>
+<p>(2) A particle of interrogation, Arab. هَلْ, whence is taken הֲ interrogative, which see. The full form is once found, Deu. 32:6, according to the reading of the Nehardeenses, who thus divide הַ לְיְהוָֹה, which others join together הַלְיְהוָֹה. If the former be correct, גָּמַל is joined with an accusative, as is often the case.</p>
+@@ new | ? | ? | הָלָא
+<p><b>הָלָא</b> <span class="sc">to remove, or to be removed</span>, unused in Kal. (Nearly connected is the Syr. ܗܰܠܶܠ to put far, to remove, and Arab. هَلَّ II. to stay away, to go away, to recede.)</p>
+<p>[In Thes. this is not given as a verb; the Niphal is made denom. from הָלְאָה.]</p>
+<p><span class="sc">Niphal</span>, partic. נַהֲלָאָה <i>removed, far off</i>, collectively, the far removed, the remote, Micah 4:7</p>
+<p>Hence —</p>
+@@ new | ? | ? | הֶלֶא
+<p><b>הֶלֶא</b> (segol. form, like מָוֶת, אֶרֶץ), subst. <i>distance, remoteness</i>, always with ה parag. הָלְאָה (Milêl, and on that account without Metheg), adverb <i>far off, farther</i>.</p>
+=== END LEAF 242 ===

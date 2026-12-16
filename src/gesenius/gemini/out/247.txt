@@ -1,0 +1,27 @@
+=== LEAF 247 ===
+@@ cont | ? | ? | הֲמֻלָּה
+<p>noise [was heard] like the sound of a host.” (Comp. קוֹל הָמוֹן Isa. 13:4; 33:3; 1 Ki. 20:13, 28; especially Dan. 10:6.) Jer. 11:16.</p>
+@@ new | ? | ? | הָמַם
+<p><b>הָמַם</b> fut. יָהֹם i. q. הוּם pr. <span class="sc">to put in motion</span>, in Bewegung setzen; hence—</p>
+<p>(1) <i>to impel, to drive</i>. Isa. 28:28, הָמַם גַּלְגַּל עֶגְלָתוֹ “he drives the wheels of his threshing wain.” (Comp. Arab. حَمَّ to urge on a beast.)</p>
+<p>(2) <i>to disturb, to put in commotion, to put to flight</i>, e.g. when used of God, his enemies, Ex. 14:24; 23:27; Josh. 10:10. Psalm 144:6, שְׁלַח חִצֶּיךָ וּתְהֻמֵּם “send forth thine arrows, and put them (the enemies) to flight.” Ps. 18:15. 2 Ch. 15:6, אֱלֹהִים הֲמָמָם בְּכָל־צָרָה “God disturbed them with every misery.” Hence—</p>
+<p>(3) <i>to destroy utterly, to make extinct</i>, Deut. 2:15; Est. 9:24 (where it is joined with אִבֵּד). Jer. 51:34 (with אָכַל).</p>
+<p>[Derivative, pr. n. הוֹמָם.]</p>
+@@ new | ? | ? | הָמַן
+<p><b>הָמַן</b> ἅπαξ λεγόμ. i. q. הָמָה, הָמַל, הָמַר <span class="sc">to make a noise, to rage</span>. Inf. Eze. 5:7, יַעַן הֲמָנְכֶם מִן־הַגּוֹיִם “because that ye raged yet more (against God) than the nations (which are around).” Compare הָמָה Ps. 83:3; 46:7. It may also be that הָמַן is a secondary root, formed from הָמוֹן. The Hebrew interpreters regard הֲמָנְכֶם as being for הֲמוֹנְכֶם, and that this is the verbal noun הָמוֹן itself. [So Ges. in Thes. and Corr.]</p>
+@@ new | ? | ? | הָמָן
+<p><b>הָמָן</b> [<i>Haman</i>], pr. n. of a noble of Persia, celebrated on account of his plots against the Jews, Est. 3:1, seq. (With regard to the etymology of this word, I formerly followed Jo. Simonis, who compares it with Pers. همان, which he translates <i>alone, solitary</i>. But همان is nothing but an adv. <i>so, only, but</i>. Perhaps a better comparison will be Pers. همام <i>homâm</i>, magnificent, illustrious; or Sanscr. <i>hêman</i>, the planet Mercury.)</p>
+@@ new | ? | ? | הַמְנִיךְ
+<p><b>הַמְנִיךְ</b> or according to כתיב <b>הַמְנוּךְ</b> Chald. Daniel 5:7, 16, 29, <i>a necklace, neckchain, monile</i>. To this corresponds Syr. ܗܶܡܢܺܝܟܳܐ, ܗܰܡנוּכܳܐ, and Greek μανιάκης, μανίακον, μάννος: also μανάκιον, μαννάκιον: all of which are diminutives from μάνος, μάννος, μόννος, the words being chiefly Doric; whence also the Lat. <i>monile</i> (see Polyb. ii. 31; Pollux v. 16, the Greek interpreters of the O. T. in Biel and Schleusner). ה in Ch. and Syr. is a prosthetic letter, and ךְ or יךְ־ is a diminutive termination familiar to the Persians and Greeks. If the etymology of the syllable מַן <i>μάνος</i> be further traced, the idea of many is not improbable that it properly signifies the moon, and that <i>μανιάκη</i> is properly i. q. <i>μηνίσκος</i>, a little moon worn round the neck (compare שַׂהֲרוֹן). Indeed in modern Persic the moon is called ماه, but the primitive Nun is shown to be omitted by the Greek <i>μήν</i>, <i>μήνη</i>, Dor. <i>μάνα</i>, Goth. <i>mana</i>, Lat. <i>mensis</i>, Germ. Mahn, Mond. Geddes on Ex. 25:22, compares th Lat. <i>manica</i> from <i>manus</i>, and supposes המ׳ properl- to mean an armlet. [“Comp. also Sanscr. <i>mani</i>, a gem, a pearl.”]</p>
+@@ new | ? | ? | הָמַס
+<p><b>הָמַס</b> an unused root, i. q. همس, همش, which are used of <i>a gentle noise of various kinds</i> (comp. הָמָה, הָמַל, הָמַן, הָמַר), as of persons walking, of small branches and twigs mixed together and breaking one another (Knicken des Reisholzes); compare transp. هشم to break any thing dry, as brushwood, هشيم brushwood. Hence—</p>
+@@ new | ? | ? | הֲמָסִים
+<p><b>הֲמָסִים</b> m. pl. Isa. 64:1, <i>brushwood</i>. Saadiah has well retained الهمس. See Schult. in Origg. i. p. 68, 69.</p>
+@@ new | ? | ? | הָמַר
+<p><b>הָמַר</b> a root not used in Hebrew. Arab. هَمَرَ <i>to flow in a rapid stream</i> (of water) هَمْرَةٌ <i>rain, shower</i>. The original idea is no doubt that of making a noise (comp. הָמָה), as in הָמַל, a root which is formed from this, the letter ר being softened. Of the same origin are Gr. ὄμβρος, Lat. <i>imber</i>. A kindred root is מָרַר.</p>
+<p>Derivative מַהֲמֹרוֹת.</p>
+@@ new | ? | ? | הֵן
+<p>I. <b>הֵן</b> pers. pron. 3 pers. pl. fem. <span class="sc">they, those</span>. Only with pref. בָּהֵן Gen. 19:29; 30:26; כָּהֵן Ezek. 18:14; מֵהֵן Eze. 16:47; לָהֵן (therefore) Ruth 1:13. The separate pronoun always has ה parag. הֵנָּה, which see.</p>
+@@ new | ? | ? | הֵן
+<p>II. <b>הֵן</b> followed by Makk. הֶן־—(1) demonstrative adv. or interj. <span class="sc">lo! behold!</span> (Cognate words are אִם which see, let. A., Arab. إِنْ behold, هَنَّا ,هَنَا here, Gr. ἤν, ἠνί = הִנֵּה, ἠνίδε, Lat. <i>en</i>, also Chal. הֵן, הֲהֵן, אֲהֵן the demonstrative pronoun, this. Pronouns and demonstrative adverbs are often expressed by the same or a similar word; comp. إِذَا, إِذْ behold, and هٰذَا this; אַי where, and أَىٌّ who?) Gen. 3:22; 4:14; 11:6; 15:3; 19:34; 27:11; 29:7; 30:34; 29:8; 47:23; Job 8:19, etc. Of yet more frequent</p>
+=== END LEAF 247 ===

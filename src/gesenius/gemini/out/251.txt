@@ -1,0 +1,45 @@
+=== LEAF 251 ===
+@@ new | ? | ? | הֲרִיסָה
+<p><b>הֲרִיסָה</b> f. (from the root הָרַס), that which is <i>destroyed</i>, ruined or destroyed houses, Am. 9:11.</p>
+@@ new | ? | ? | הֲרִיסוּת
+<p><b>הֲרִיסוּת</b> f. <i>destruction</i>, Isa. 49:19.</p>
+@@ new | ? | ? | הָרַם
+<p><b>הָרַם</b> an unused root, i. q. רוּם, אָרַם <i>to be high, lofty</i>. Arab. هَرَمَ to make great, to lift up; whence هَرَمٌ a pyramid, a lofty edifice. Hence הַרְמוֹן and—</p>
+@@ new | ? | ? | הֹרָם
+<p><b>הֹרָם</b> (“<span class="sp">height</span>,” of the form עוֹלָם, or “<span class="sp">mountainous</span>,” from הַר with the addition of ָם-), [<i>Horam</i>], pr. n. of a Canaanitish king, Josh. 10:33.</p>
+@@ new | ? | ? | הָרֻם
+<p><b>הָרֻם</b> (“<span class="sp">made high</span>”), [<i>Harum</i>], pr. n. m., 1 Ch. 4:8.</p>
+@@ new | ? | ? | הַרְמוֹן
+<p><b>הַרְמוֹן</b> i. q. אַרְמוֹן <i>a fortress, palace</i>, used of a hostile fortress, Am. 4:3. Root הָרַם. Some understand this to be a women’s apartment, and some Armenia, but the explanation already given is alone correct.</p>
+@@ new | ? | ? | הָרָן
+<p><b>הָרָן</b> (“<span class="sp">mountaineer</span>,” from הָר), [<i>Haran</i>], pr. n.
+—(<i>a</i>) of a brother of Abraham, Gen. 11:26, 27;—
+(<i>b</i>) 1 Ch. 23:9. בֵּית הָרָן see p. cxvii, B.</p>
+@@ new | ? | ? | הָרַס
+<p><b>הָרַס</b> fut. יַהֲרֹס Ps. 28:5; Isa. 22:19, and יֶהֱרֹס Ex. 15:7; 2 Ki. 3:25.</p>
+<p>(1) <i>to pull down, to destroy</i>, einreißen, niederreißen. The primary signification lies in the syllable רס, which like רץ and Gr. ῥήσσω, ῥήττω, Germ. reißen, has the meaning of tearing, pulling down, and is itself onomatopoetic. Compare רָצַץ, רָצַח, also פָּרַץ, פָּרַס, עָרַץ etc. (Arab. هَرَسَ, هَرَدَ is, to tear, to tear to pieces). This verb is properly and commonly <i>to pull down</i> houses, cities, walls, 1 Ki. 18:30; 19:10; Isa. 14:17; Jer. 1:10; 45:4; Lam. 2:2; Eze. 13:14; 16:39; Micah 5:10; etc. Elsewhere it is <i>to break out</i> teeth, Psal. 58:7; <i>to pull down</i> any one from his station (herunterreißen), Isaiah 22:19, <i>to destroy</i> a people, Exod. 15:7; and hence a kingdom, Prov. 29:4, “a king by justice establisheth the land, וְאִישׁ תְּרוּמוֹת יֶהֱרְסֶנָּה but he who loveth gifts (i. e. the king when he is unjust), destroys it,” pulls it down. The meaning of the passage was clearly overlooked by those who ascribe to the verb הָרַס h. l. the meaning of <i>corrupting manners</i>. A kingdom is compared to a building, which is established by a just king, but is subverted and destroyed by one who is unjust.</p>
+<p>(2) intrans. <i>to break through, to break in</i>, Exod. 19:21, פֶּן יֶהֶרְסוּ אֶל־יְיָ “lest they break through to the Lord;” verse 24.</p>
+<p><span class="sc">Niphal</span>, <i>to be broken down, destroyed</i>, Ps. 11:3; Joel 1:17; Eze. 30:4, etc.; used also of mountains 38:20.</p>
+<p><span class="sc">Piel</span> i. q. <span class="sc">Kal</span> No. 1, Ex. 23:24; Isa. 49:17.</p>
+<p>Derivatives הֲרִיסָה, הֲרִיסוּת, and—</p>
+@@ new | ? | ? | הֶרֶס
+<p><b>הֶרֶס</b> ἅπαξ λεγόμ. [<i>Destruction</i>], a word of doubtful authority, Isa. 19:18, where in most copies, MSS. and printed, as also Aqu., Theod., Syr., is found עִיר הַהֶרֶס יֵאָמֵר לְאַחַת according to the common use of the languages “one (of these five cities) shall be called the city of destruction,” i. e. according to the idiom of Isaiah “one of these cities shall be destroyed;” compare אָמַר <span class="sc">Niphal</span>. The Jews of Palestine who approved of this reading, applied it to Leontopolis and the temple there, which they hated, and the destruction of which they supposed to be here foretold. The name of the city was supposed by <i>Iken</i>, to be figuratively expressed in these words (Dissertatt., Philol. Crit., No. XVI), comp. هِرْسٌ <i>dilacerator</i>, i. e. a lion. The more probable reading, however, is חֶרֶס which see. I have made further observations on this in Comment. on the place.</p>
+@@ new | ? | ? | הָרַר
+<p>[“<b>הָרַר</b>” an unused root; prob. <i>to swell</i>, kindred to הָרָה <i>to become pregnant</i>, prop. to swell, to become tumid. Chald. הַרְהַר id. Hence הֲרָרִי, הָרָר, הַר, הָרֵר.” Ges. add.]</p>
+@@ new | ? | ? | הָרָר
+<p><b>הָרָר</b> once with suff. הֲרָרִי Jer. 17:3; and <b>הֶרֶר</b>, only with suff. הַרְרִי Ps. 30:8; plur. constr. הַרְרֵי, with suff. הַרְרֵיהֶם Deu. 8:9 i. q. הַר <i>mountain</i>, but commonly poet. Jerem. loc. cit. הֲרָרִי בַשָּׂדֶה ... לָבַז אֶתֵּן “I will give my mountain (i. e. Zion) with the field … for a prey;” in the parallel member בָּמוֹתֶיךָ בְּחַטָּאת “thy high places with sin,” i. e. with idols.</p>
+@@ new | ? | ? | הֲרַר
+<p><b>הֲרַר</b> Chald. unused in <span class="sc">Kal</span>, kindred to the Hebr. הָרָה <i>to conceive</i>. <span class="sc">Palp</span>. הַרְהַר <i>to conceive in the mind, to think</i>. Hence הַרְהֹר.</p>
+@@ new | ? | ? | הֲרָרִי
+<p><b>הֲרָרִי</b> 2 Sa. 23:33, and <b>הָרָרִי</b> ver. 11 [<i>Hararite</i>], a mountaineer, either of Ephraim or of Judæa.</p>
+@@ new | ? | ? | הָשֵׁם
+<p><b>הָשֵׁם</b> (perhaps i. q. חָשִׁים “<span class="sp">fat</span>”), [<i>Hashem</i>], pr. n. m., 1 Ch. 11:34; in the parallel place יָשֵׁן 2 Sa. 23:32.</p>
+@@ new | ? | ? | הַשְׁמָעוּת
+<p><b>הַשְׁמָעוּת</b> verbal of <span class="sc">Hiph</span>. from the root שָׁמַע i. q. inf. Eze. 24:26, לְהַשְׁמָעוּת אָזְנָיִם “that the ears may hear.”</p>
+@@ new | ? | ? | הִתּוּךְ
+<p><b>הִתּוּךְ</b> verb. of <span class="sc">Hiph</span>. from נָתַךְ, <i>a melting</i>, Eze. 22:22.</p>
+@@ new | ? | ? | הֲתָךְ
+<p><b>הֲתָךְ</b> pr. n. [<i>Hatach</i>], of a eunuch in the court of Xerxes, Est. 4:5. Bohlen compares هده truth.</p>
+@@ new | ? | ? | הָתַל
+<p><b>הָתַל</b> in <span class="sc">Kal</span> not used; a secondary root formed from the Hiph. of the verb תָּלַל [to which in <i>Thes.</i> it</p>
+=== END LEAF 251 ===

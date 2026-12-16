@@ -1,0 +1,30 @@
+=== LEAF 245 ===
+@@ new | ? | ? | הָלַל
+<p><b>הָלַל</b>—(1) <span class="sc">to be clear, to be brilliant</span>, hell seyn, pr. used of a clear, sharp tone or sound. [“In Ethiopia the women on occasions of public rejoicing are accustomed to repeat the sounds <i>ellelell-ellelell</i>; whence <i>to make ellell</i>, is i. q. <i>to rejoice</i>; see Isenberg Amhar. Lex. p. 112.” Ges. add.] Comp. hallen, and the kindred roots gellen, צָלַל, schallen. See <span class="sc">Piel</span>. It is applied—</p>
+<p>(2) <i>to brightness of light</i>, Arab. هَلَّ (like the Germ. helle Farben). See <span class="sc">Hiphil</span>, and the noun הֵילֵל. Hence—</p>
+<p>(3) <i>to make a show</i>, used both of external appearance, and of grandiloquent words, glänzen wollen, prahlen, Ps. 75:5. Part. הוֹלְלִים <i>the proud, the insolent</i>, Ps. 5:6; 73:3; 75:5. Hence—</p>
+<p>(4) <i>to be foolish</i>. See <span class="sc">Poel</span>. In the sacred writers, the more any one boasts, the more is he regarded as being foolish; just as, on the other hand, a modest person is looked upon as wise and pious. Comp. נָבָל.</p>
+<p><span class="sc">Piel</span>, pr. <i>to sing</i> (see <span class="sc">Kal</span> No. 1), especially any one’s praises; hence, <i>to praise, to celebrate</i>, especially God, with an acc. הַלְלוּ־יָהּ “<span class="sp">praise ye Jehovah</span>.” Psal. 117:1; 145:2; in the later writers with לְ (properly to sing to God), 1 Ch. 16:36; 25:3; 2 Ch. 20:21; 30:21; Ezr. 3:11; with בְּ Psal. 44:9. Also simply <i>to praise</i>, Prov. 27:2; 28:4; followed by אֶל <i>to praise some one to another, to commend</i>, Gen. 12:15.</p>
+<p>(2) intrans. <i>to glory</i>. Psal. 56:5, בֵּאלֹהִים אֲהַלֵּל “<span class="sp">in God I will glory</span>.” Comp. Ps. 10:3.</p>
+<p><span class="sc">Pual</span>, <i>to be praised, celebrated</i>, Eze. 26:17. Part. מְהֻלָּל worthy to be praised (God), Psal. 18:4; 96:4; 145:3. Ps. 78:63, וּבְתוּלֹתָיו לֹא הוּלָּלוּ according to the present vocalization, “<span class="sp">and their virgins were not celebrated</span>” (had no nuptial song); comp. Ch. הִלּוּלָא epithalamium. But this does not accord sufficiently with verse 64, and I prefer reading יֻלָּלוּ, for הֵילִילוּ <i>lamented</i>.</p>
+<p><span class="sc">Poel</span> הוֹלֵל fut. יְהוֹלֵל causat. of Kal No. 4, <i>to make foolish</i>, Ecc. 7:7; also <i>to shew to be foolish, to make ashamed</i>. Job 12:17; Isa. 44:25, קֹסְמִים יְהוֹלֵל “<span class="sp">he shews the diviner. to be fools</span>.”</p>
+<p><span class="sc">Poal</span> part. מְהוֹלָל <i>mad</i>, pr. smitten with fury. Ps. 102:9, מְהוֹלָלַי “<span class="sp">those who are mad against me</span>” (like קָמַי). Ecc. 2:2.</p>
+<p><span class="sc">Hiphil</span>—(1) causat. of Kal No. 1, <i>to make bright or shining</i>, Isa. 13:10; Job 41:10. I would with Ewald (Hebr. Gramm. p. 471), place here [in Thes. put under Kal 2], Job 29:3, בְּהִלּוֹ נֵרוֹ for בְּהַהִלּוֹ נֵרוֹ (by the omission of ה preformative), “<span class="sp">when God made his light to shine</span>.” Those who do not thus admit the syncope of the letter ה, take הִלּוֹ to be inf. Kal of the form שֵׁת, with a pleonastic suffix; so that it should be rendered, “<span class="sp">when it shined</span>,” sc. his light; compare Job 33:20; Eze. 10:3.</p>
+<p>(2) <i>to shine, to give light</i>, i. q. הֵאִיר No. 2, Licht verbreiten, leuchten, Job 31:26.</p>
+<p><span class="sc">Hithpael</span>—(1) pass. of Piel 1, <i>to be praised</i>, Prov. 31:30.</p>
+<p>(2) <i>to glory, to boast oneself</i>. 1 Ki. 20:11; Pro. 20:14, אֹזֵל לוֹ אָז יִתְהַלָּל “<span class="sp">he goeth away, and then he boasteth (of his bargain)</span>.” With בְּ of that in which one glories, Prov. 25:14; 27:1; especially used of God, Ps. 34:3; 64:11; 105:3. Once with עַל Ps. 106:5.</p>
+<p><span class="sc">Hithpoel</span>—(1) <i>to be mad, to be foolish</i>. Jer. 25:16; 51:7; Nah. 2:5, יִתְהוֹלְלוּ הָרֶכֶב “<span class="sp">the chariots are mad</span>,” they are driven impetuously; Jer. 50:38, בָּאֵימִים יִתְהוֹלָלוּ used in a pregnant sense, “<span class="sp">they madly confide in idols</span>.”</p>
+<p>(2) <i>to feign madness</i>, 1 Sa. 21:14.</p>
+<p>Derivatives, הִלּוּל, הִילֵּל, הוֹלֵלָה, הוֹלֵלוּת, מַהֲלָל, תְּהִלָּה, תַּהֲלָה, pr. n. יְהַלֶּלְאֵל, מַהֲלַלְאֵל and—</p>
+@@ new | ? | ? | הִלֵּל
+<p><b>הִלֵּל</b> [“<span class="sp">singing</span>,” “<span class="sp">praising</span>”], <i>Hillel, pr. n.</i> of a man, Jud. 12:13, 15.</p>
+@@ new | ? | ? | הָלַם
+<p><b>הָלַם</b> fut. יַהֲלֹם (Psal. 74:6)—(1) <span class="sc">to beat, to strike, to smite</span>. Jud. 5:26, הָלְמָה סִיסְרָא “<span class="sp">she smote Sisera</span>;” Ps. 74:6; 141:5; Isa. 41:7, הוֹלֶם פַּעַם who smote the anvil, pr. הוֹלֵם פַּעַם. As to the change of the accent, see Lehrg. p. 175, 308. Used of the hoof of a horse striking the ground, Jud. 5:22. Metaph. הֲלוּמֵי יַיִן Isa. 28:1, <i>smitten by wine, drunkards</i>; compare Gr. οἰνοπλήξ, Lat. <i>percussus tempora Baccho</i>. Tibull. As to similar expressions in Arabic, see my Comment. on Isa. loc. cit.</p>
+<p>(2) <i>to smite in pieces, to break</i>, Isa. 16:8.</p>
+<p>(3) <i>to be dissolved, to break up</i> (intrans.) as an army, <i>to be scattered</i>; Germ. sich zerschlagen. 1 Sa. 14:16, וַיֵּלֶךְ וַהֲלֹם “<span class="sp">and (the hosts) were scattered more and more</span>.”</p>
+<p>Derivatives, besides those which immediately follow, מַהֲלֻמוֹת, יַהֲלֹם.</p>
+@@ new | ? | ? | הֲלֹם
+<p><b>הֲלֹם</b> adv. of place.—(1) <i>hither</i>, Ex. 3:5; Jud. 18:3; 1 Sa. 10:22; עַד־הֲלֹם <i>hitherto</i>. 2 Sa. 7:18.</p>
+<p>To this answers the Arab. هَلُمَّ (not هَلُمْ, as given in the former editions and by Winer) <i>come hither</i>, which is inflected like an imperative; whence the fem. هَلُمِّי.</p>
+<p>Perhaps the Hebrew word also, was originally an imperative signifying <i>come hither</i>; from הָלַם to strike</p>
+=== END LEAF 245 ===

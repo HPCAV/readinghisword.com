@@ -1,0 +1,38 @@
+=== LEAF 250 ===
+@@ cont | ? | ? | הַר
+<p>Zion [Moriah rather] is called הַר בֵּית יְיָ Isa. 2:2. (c) once the mountain of Bashan, i. e. Hermon, Psal. 68:16, as being a very lofty mountain.—(d) the holy land, as being mountainous [?] Isa. 57:13; more often in plur. mountains of God, Isa. 14:25; 65:9. Farther, as to the religion of the ancients, especially of the Hebrews [?], who regarded mountains as holy, and as the abodes of deities, see my remarks in Comment. on Isa. vol. ii. p. 316, seq.; and in pref. to Gramberg’s book, Die Religionsideen des A. T. page xv. seq. [’This would have much more to do with superstition and idolatry, than with revealed religion.]</p>
+<p>הַר הַמַּשְׁחִית the mountain, i. e. the fortress of the destroyer, used of Babylon, Jer. 51:25.</p>
+<p>In proper names—(a) הַר חֶרֶס (“<span class="sp">mount of the sun</span>”), a city of [the territory afterwards belonging to] the Samaritans, Jud. 1:35.—(b) הַר יְעָרִים, see יַעַר.</p>
+@@ new | ? | ? | הֹר
+<p><b>הֹר</b> see הוֹר.</p>
+@@ new | ? | ? | הָרָא
+<p><b>הָרָא</b> (“<span class="sp">mountainous</span>”), [<i>Hara</i>], pr. n. of a country in the kingdom of Assyria, prob. <i>Media magna</i>, now عراق عجمی, also called الجبال <i>mountainous</i>, 1 Ch. 5:26. See Bochart, Phaleg. iii. c. 14.</p>
+@@ new | ? | ? | הַרְאֵל
+<p><b>הַרְאֵל</b> (“<span class="sp">mount of God</span>”), used of the altar of burnt offerings, Ezek. 43:15, ibid. and verse 16, called אֲרִיאֵל which see.</p>
+@@ new | ? | ? | הָרַג
+<p><b>הָרַג</b> fut. יַהֲרֹג <span class="sc">to kill</span>—(a) persons, used not only of private homicide (for which רָצַח is more frequently used), Gen. 4:8, seq.; Ex. 2:14, but also of the slaughter of enemies in war, Isa. 10:4; 14:20; Josh. 10:11; 13:22; also of any slaying, 1 Ki. 19:10, seq.; 2 Ki. 11:18; Est. 9:6; whether by the sword, Ex. 22:23; 2 Sa. 12:9; Am. 4:10; or by throwing a stone, Jud. 9:54. Hence it is applied also to a pestilence, Jer. 18:21; to a viper, Job 20:16; and even poet. to grief, Job 5:2.—(b) to kill animals, Isa. 27:1; hence <i>to slay for food</i>, Isa. 22:13. Metaph. (c) it is applied even to plants. Ps. 78:47, יַהֲרֹג בַּבָּרָד גַּפְנָם “<span class="sp">he killed their vines with hail</span>.” Comp. מוּת Job 14:8, and the observations on that word, Virg. Georg. iv. 330; <i>felices interfice messes</i>. Constr. commonly with acc., rarely followed by לְ 2 Sa. 3:30; Job 5:2; and followed by בְּ, to make a slaughter <i>amongst</i>, 2 Ch. 28:9; Ps. 78:31. Comp. בְּ A. 2.</p>
+<p><span class="sc">Niphal</span>, pass. <i>to be killed</i>, Eze. 26:6, 15.</p>
+<p><span class="sc">Pual</span>, id. Isa. 27:7; Ps. 44:23.</p>
+<p>Derivatives the following words.</p>
+@@ new | ? | ? | הֶרֶג
+<p><b>הֶרֶג</b> m. <i>a killing, a slaughter</i>, Isa. 27:7; 30:25; Eze. 26:15; Est. 9:5; Pro. 24:11, and—</p>
+@@ new | ? | ? | הֲרֵגָה
+<p><b>הֲרֵגָה</b> f. id. צֹאן הַהֲרֵגָה sheep for the slaughter, Zec. 11:4, 7 (comp. the verb Isa. 22:13). גֵּיא הַהֲרֵגָה the valley of slaughter, Jer. 19:6</p>
+@@ new | ? | ? | הָרָה
+<p><b>הָרָה</b>—(1) <span class="sc">to conceive</span> (as a woman), <span class="sc">to become pregnant</span> [“The etymology seems to lie in the idea of <i>swelling</i>; kindred to הָרַר ,הֲרָר.” Ges. add.], Gen. 4:1, 17; 16:4; 21:2; 25:21; 29:32; followed by לְ of the man by whom she conceives, Gen. 38:18. Part. הֹרָה <i>she who conceives</i>; hence used poet. for a mother, Cant. 3:4; Hos. 2:7. The Hebrew interpreters also consider the plur. הוֹרִים to be as if by zeugma (comp. Arabic اَبَانِ <i>both fathers</i>, for parents), to be put for parents, Gen. 49:26; but see under the word הוֹר.</p>
+<p>(2) metaph. <i>to conceive</i> in the mind; hence <i>to plan, to devise</i> any thing. Ps. 7:15, הָרָה עָמָל וְיָלַד שֶׁקֶר “<span class="sp">he conceived mischief, and brought forth falsehood</span>;” Job 15:35; Isa. 33:11; 59:4.</p>
+<p><span class="sc">Pual</span> הֹרָה pass. <i>to be conceived</i>. Job 3:3, “and (let) the night (perish, which) said הֹרָה גָבֶר <span class="sp">there is a man child conceived</span>.” Well explained by Schultens, “<i>Inducitur nox illa (in qua Jobus conceptus sit) quasi conscia mysterii et exultans ob spem prolis virilis.</i>”</p>
+<p>It is altogether without ground that some have also ascribed to this verb, the signification of bringing forth, appealing to 1 Ch. 4:17, וַתַּהַר אֶת־מִרְיָם, for all that the passage shews is that the mention of the birth is omitted.</p>
+<p><span class="sc">Poel</span>, inf. absol. הוֹרוֹ Isa. 59:13, i. q. Kal No. 2.</p>
+<p>The derived nouns are הֵרוֹן ,הָרִי ,הֵרָיוֹן [and the following]—</p>
+@@ new | ? | ? | הָרָה
+<p><b>הָרָה</b> adj. only found in fem. הָרָה <i>pregnant, with child</i>, Gen. 16:11; 38:24, 25; Ex. 21:22, etc. [“followed by לְ, by whom”]. הָרָה לָלַת <i>with child, near to be delivered</i>, 1 Sa. 4:19. הֲרַת עוֹלָם <i>always with child</i>, Jer. 20:17. Pl. הָרוֹת Am. 1:13. With suff. הָרוֹתֵיהֶם ,הָרוֹתֵיהָ (forms which regularly take dagesh, as if from Piel), 2 Ki. 8:12; 15:16.</p>
+@@ new | ? | ? | הַרְהֹר
+<p><b>הַרְהֹר</b> Chald. <i>a thought</i>, from הַרְהַר to think; see הָרַר. Pl. Dan. 4:2, where it is used of night visions; like the syn. רַעְיוֹן Dan. 2:29, 30; 4:16. Syr. ܪܶܗܪܳܢܳܐ a phantasm or imagination.</p>
+@@ new | ? | ? | הֵרוֹן
+<p><b>הֵרוֹן</b> m. (from הָרָה) <i>conception</i>, Gen. 3:16. With tzere impure.</p>
+@@ new | ? | ? | הָרִי
+<p><b>הָרִי</b> i. q. הָרָה fem. הָרִיָּה, whence הָרִיּוֹתָיו Hos. 14:1.</p>
+@@ new | ? | ? | הֵרָיוֹן
+<p><b>הֵרָיוֹן</b> m. <i>conception</i> (from הָרָה) Ru. 4:13; Hos. 9:11.</p>
+=== END LEAF 250 ===

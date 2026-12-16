@@ -1,0 +1,42 @@
+=== LEAF 246 ===
+@@ cont | ? | ? | הֲלֹם
+<p>the ground with one’s foot (comp. פַּעַם). As to the sense, comp. also Gr. δεῦρο, δευρί, pl. δεῦτε.</p>
+<p>(2) <i>here</i>, Gen. 16:13. [In Thes. this word is said to mean pr. a stroke of the foot on the ground, as an indication whence one has come.]</p>
+@@ new | ? | ? | הֵלֶם
+<p><b>הֵלֶם</b> (“<span class="sp">stroke</span>”), [<i>Helem</i>], pr. n. of a man, 1Ch. 7:35.</p>
+@@ new | ? | ? | הַלְמוּת
+<p><b>הַלְמוּת</b> f. <i>hammer</i>, Jud. 5:26, so called from striking. See the root.</p>
+@@ new | ? | ? | חָם
+<p><b>חָם</b> or <b>הָם</b> [<i>Ham</i>], pr. n. of a region otherwise unknown, where the nation of the Zuzim lived; probably in the land of Ammon, or in the bordering country; Gen. 14:5.</p>
+@@ new | ? | ? | הָם
+<p><b>הָם</b> or <b>הֶם</b> only in pl. with suffix הֶמֵהֶם for הֲמֵיהֶם <i>their riches</i>. Eze. 7:11, לֹא מֵהֶם וְלֹא מֵהֲמוֹנָם וְלֹא מֵהֶמֵהֶם “nothing of them (shall remain), neither of their multitude, nor of their wealth.” The paronomasia of the words מֵהֶם, מֵהֲמֹנָם, מֵהֶמֵהֶם appears to have given occasion for the use of this new or at least uncommon form.</p>
+@@ new | ? | ? | הֵם
+<p><b>הֵם</b> &amp; <b>הֵמָּה</b> pers. pron. pl. m. <span class="sc">they</span>, <span class="sc">those</span>; sometimes it is incorrectly put for the feminine, <i>ex.</i> Zec. 5:10; Ru. 1:22.—With the article it becomes the demonstrative, <i>these</i>; see <b>הוּא</b>.—Not unfrequently it takes in a manner the place of the verb substantive, 1 Ki. 8:40; 9:20; Gen. 25:16; even with feminines, Cant. 6:8; and for the second person, Zeph. 2:12, “you also, O Cushites, חַלְלֵי חַרְבִּי הֵמָּה shall be stricken through with my sword.” Compare <b>הוּא</b>.</p>
+@@ new | ? | ? | הָמָה
+<p><b>הָמָה</b> fut. יֶהֱמֶה onomatop. root, <span class="sc">to hum</span>; Germ. brummen, summen, or rather the old hummen; Engl. <i>to hum</i>, used of the sound made by bees; whence the Germ. Hummel, Arabic هَمْهَمَ, زَمْזَمَ, هَمَسَ. It is nsed—</p>
+<p>(1) of the noise made by certain animals, as of the growl of the bear, Isa. 59:11; of a snarling dog, Ps. 59:7, 15; of the cooing of a turtle dove, Eze. 7:16. It is applied to the sighings of men, Ps. 55:18; 77:4; which are compared to the sounds uttered by bears and doves (Eze. 7:16; Isa. 59:11).</p>
+<p>(2) used of the sound of the harp (compare Germ. Hummel of a particular kind of harp), Isa. 16:11 (compare 14:11), and of other instruments of music, Jer. 48:36; the noise made by a shower, 1 Ki. 18:41 [A derivative is found in this passage]; the waves, Ps. 46:4; Isa. 51:15; Jer. 5:22; 31:35; 51:55; of disturbed and tumultuous people, Ps. 46:7; 59:7; 83:3; Isa. 17:12. Hence הוֹמִיּוֹת poet. noisy places, i. e. the streets, Pro. 1:21. Pro. 20:1, לֵץ הַיַּיִן הֹמֶה שֵׁכָר “wine is a mocker, and strong drink (is) raging.” Comp. Zec. 9:15.</p>
+<p>(3) used of <i>internal emotion</i>, from disquiet of mind arising from cares, solicitude, pity, Psal. 42:6, 12; Jer. 4:19; 31:20; comp. Cant. 5:4. This internal emotion is sometimes compared poetically with the sounding of musical instruments (No. 2), just as Forster narrates that in some of the islands of the Pacific they call pity, the barking of the bowels. Isa. 16:11, מֵעַי לְמוֹאָב כַּכִּנּוֹר יֶהֱמוּ “my bowels shall sound like a harp for Moab.” Jer. 48:36, לִבִּי לְמוֹאָב כַּחֲלִלִים יֶהֱמֶה “my heart shall sound for Moab like pipes.” Hence—</p>
+<p>(4) used of a person wandering about from inquietude of mind; as the adulterous woman, Pro. 7:11; 9:13. Similar in signification is הָנָה.</p>
+<p>Derivatives הָם or הֶם, הֶמְיָה, הָמוֹן [הֲמוֹנָה].</p>
+@@ new | ? | ? | הֵמָּה
+<p><b>הֵמָּה</b> see <b>הֵם</b>.</p>
+@@ new | ? | ? | הִמּוֹ
+<p><b>הִמּוֹ</b> &amp; <b>הִמּוֹן</b> Ch. pers. pron. pl. <i>they</i>, <i>those</i>, Dan. 2:34; Ezr. 4:10, 23, i. q. Heb. <b>הֵם</b>.</p>
+@@ new | ? | ? | הָמוֹן
+<p><b>הָמוֹן</b> (from the root הָמָה), m. (f. in one passage, Job 31:34).</p>
+<p>(1) <i>the sound</i>, <i>noise</i> of a shower, 1 Ki. 18:41; of singers, Eze. 26:13; Am. 5:23; especially of a multitude, 1 Sa. 4:14; 14:19; Job 39:7. Hence—</p>
+<p>(2) <i>a multitude of men itself</i>. קוֹל הָמוֹן the noise of a multitude, Isa. 13:4; 33:3; Dan. 10:6. הֲמוֹן גּוֹיִם Gen. 17:4, 5. ה׳ עַמִּים Isa. 17:12, many peoples. הֲמוֹן נָשִׁים a multitude of women, 2 Ch. 11:23. Especially used of hosts of soldiers, Jud. 4:7; Dan. 11:11, 12, 13. Also, plenty of water, Jer. 10:13; 51:16.</p>
+<p>(3) <i>plenty</i>, <i>wealth</i>, <i>riches</i>, Ps. 37:16; Ecc. 5:9; Isa. 60:5.</p>
+<p>(4) <i>emotion of mind</i>. Isa. 63:15, הֲמוֹן מֵעֶיךָ pr. “commotion of thy bowels,” i. e. thy mercy; comp the root No. 3.</p>
+@@ new | ? | ? | הִמּוֹן
+<p><b>הִמּוֹן</b> see <b>הִמּוֹ</b>.</p>
+@@ new | ? | ? | הֲמוֹנָה
+<p><b>הֲמוֹנָה</b> (“<span class="sp">multitude</span>”), [<i>Hamonah</i>], prophetic name of a city, to be situated in the valley where the slaughter of Magog is to take place, Eze. 39:16.</p>
+@@ new | ? | ? | הֶמְיָה
+<p><b>הֶמְיָה</b> f. <i>sound of a harp</i>, Isa. 14:11. Root הָמָה.</p>
+@@ new | ? | ? | הָמַל
+<p><b>הָמַל</b> a root not used. Arab. هَمَلَ to rain incessantly; kindred to the Heb. הָמַר. The original idea appears to be that of making a noise; compare הָמָה used of the noise of showers, 1 Ki. 18:41. Hence—</p>
+@@ new | ? | ? | הֲמוּלָּה
+<p><b>הֲמוּלָּה</b> &amp; <b>הֲמֻלָּה</b> f. <i>noise</i>, <i>sound</i>, i. q. הָמוֹן. Eze. 1:24, בְּלֶכְתָּם קוֹל הֲמֻלָּה כְּקוֹל מַחֲנֶה “as they went, a</p>
+=== END LEAF 246 ===

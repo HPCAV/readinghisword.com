@@ -1,0 +1,106 @@
+=== LEAF 231 ===
+@@ cont | ? | ? | הַ
+<p>just so in the modern languages, great differences are
+found as to the use of the article in this respect; in
+French for instance, by a peculiar idiom, the article
+is frequently prefixed in places in which it could not
+be used in German. Thus in French it is correct to
+say “<i>nous aurons aujourd'hui la pluie, soyez le bien
+venu, il a la mémoire bonne, l'esprit inquiet</i>,”
+in all of which expressions, the definite article could
+not in German [or English] be even tolerated. The
+peculiarities in the Hebrew usage, in this matter, may
+be arranged in certain classes, almost all of which,
+however, rest on the principle that the article is pre-
+fixed to <i>known</i> things. (Apollon. de Synt. i. 6, τὸ
+ἄρθρον προϋφεστῶσαν γνῶσιν δηלוῖ, and ibid. ἄρθρον,
+οὗ ἐξαίρετός ἐστιν ἡ ἀναφορά cf. 2, 3, ἰδίωμα ἀνα-
+φορᾶς προκατειλεγμένου προσώπου δεύτερα γνῶσις.
+See some excellent remarks in Harris's Hermes, B. II.
+c. i.). Hence in a manner differing from our usage,
+the article is appended—</p>
+<p>(<i>a</i>) to nouns which denote <i>objects and classes of
+things which are known to all</i>, allgemein bekannte Mate-
+rien und Gattungsbegriffe, as הַצֹּאן ,הַזָּהָב ,הַכֶּסֶף ,הַמַּיִם;
+Gen. 13:2, “Abraham was very rich בַּמִּקְנֶה בַּכֶּסֶף
+וּבַזָּהָב;” Deut. 14:26, “and thou shalt lay out the
+money בַּבָּקָר וּבַצֹּאן וּבַיַּיִן וּבַשֵּׁכָר;” Ex. 31:4, לַעֲשׂוֹת
+בַּזָּהָב וּבַכֶּסֶף in Gold und Silber zu arbeiten; Lam. 4:2,
+מְסֻלָּאִים בַּפָּז; Isa. 1:22, “wine מָהוּל בַּמָּיִם;” Ex. 2:3,
+“and she daubed [the ark of bulrushes] בַּחֵמָר וּבַזֶּפֶת
+with bitumen and pitch;” 2 Ki. 9:30, וַתָּשֶׂם בַּפּוּךְ עֵינֶיהָ
+sie legte ihre Augen in die Schminke; compare Isa. 28:7;
+40:19; 43:24 [“compare Heb. Gramm. § 107, 12”].
+Similarly the article is used with—</p>
+<p>(<i>b</i>) abstract nouns, like Greek τὸ πολιτικόν, τὸ
+ἱππικόν, for instance before the names of virtues and
+vices (compare in French, <i>la modestie convient à la
+jeunesse; la superstition engendre l'erreur</i>, where we
+commonly omit the article). הָלֹךְ בַּשֶּׁקֶר Jerem. 23:14;
+compare Jer. 51:19; 16:4, 5; Isaiah 29:21; Prov.
+25:5, יִכּוֹן בַּצֶּדֶק כִּסְאוֹ (although in these cases the ar-
+ticle is often omitted); it is especially used before the
+names of evils and calamities, as מוּת בַּצָּמָא to perish
+with thirst, Isa. 41:17; 50:2; Jud. 15:18; הַסַּנְוֵרִים
+blindness (in German indefinitely Blindheit, but defi-
+nitely die Pest, die Blattern [so in English]), Gen. 19:
+11, “he smote them בַּסַּנְוֵרִים;” Isa. 45:16, יַחְדָּו הָלְכוּ
+בַכְּלִמָּה (in die Schmach, as in German, in das Verderben);
+compare Isa. 32:19, בַּשִּׁפְלָה תִּשְׁפַּל הָעִיר (in die Nied-
+rigkeit sinkt die Stadt); Isa. 46:2, נַפְשָׁם בַּשְּׁבִי הָלָכָה; Isa.
+47:5, בָּאִי בַחֹשֶׁךְ; compare Isa. 60:2.</p>
+<p>(<i>c</i>) But [in such cases] by far the most frequent
+use of the article is after כְּ, the particle of compari-
+son; inasmuch as we can only use as objects with
+which to compare those which are well known; com-
+pare the German flink wie der Vogel in der Luft, wie der
+Fisch im Wasser, weiß wie der gefallene Schnee. [And so in
+English.] So כַּצֹּאן Isa. 53:6; Ps. 49:15; כַּשֶּׂה Isa
+53:7; כַּבָּקָר Isa. 11:7; 65:25; Job 40:15; כַּצֶּמֶר Isa.
+1:18; 51:8; כַּצֵּל Job 14:2; כַּשָּׁנִים ,כַּתּוֹלָע scarlet,
+Isa. 1:18. To shew to what an extent this is car-
+ried, it will be enough to give the following exam-
+ples taken from the single book of Isaiah, 5:24,
+יִהְיֶה כַמָּק; verse 25, כַּסּוּחָה; verse 28, כַּצַּר and כַּסּוּפָה
+(compare Isa. 66:15; Jer. 4:13); Isa. 10:14, כַּקֵּן; Isa.
+13:8; כַּיּוֹלֵדָה (and always with this word, Ps. 48:7;
+Isa. 42:14; Jer. 6:24; 30:6; 49:24; Mic. 4:9, 10);
+Isa. 14:17, כַּמִּדְבָּר (compare Isa. 27:10; Jer. 9:11;
+Hos. 2:5); Isa. 22:18, כַּדּוּר like a ball (compare Isa.
+29:3); Isa. 24:20, כַּשִּׁכּוֹר like a drunkard, etc.; see
+Isa. 30:17, 29; 34:4; 35:6; 38:14; 41:15; 42:13;
+43:17; 44:22. One thing has to be observed, that
+the article is commonly omitted when the noun,
+which is made the standard of comparison, is made suf-
+ficiently definite, either by having an adjective or any
+other adjunct; comp. כַּקֵּן Isa. 10:14, but כְּקֵן מְשֻׁלָּח
+[incorrectly cited], Isa. 16:2; כַּמֹּץ Ps. 1:4, but כְּמֹץ
+עֹבֵר Isa. 29:5; כְּנַחַל שׁוֹטֵף Isa. 30:28; כִּצְפִיחִת בִּדְבַשׁ
+Ex. 16:31.</p>
+<p>Better known is the use of the article—(<i>d</i>) as pre-
+fixed to collectives (Lehrg. p. 653 [Heb. Gramm. § 107,
+12])—(<i>e</i>) also it is rightly noticed by some that the
+article is used in such cases when a suffix would de-
+fine the noun more accurately (see de Sacy, Gramm.
+Arabe ii. § 482, 1); as when a woman calls her hus-
+band κατʼ ἐξοχήν, <i>the husband</i>; a slave his master, der
+Herr, <i>the master</i>. So Isa. 9:6, לְמַרְבֵּה הַמִּשְׂרָה for מִשְׂרָתוֹ;
+verse 2, הַשִּׂמְחָה for שִׂמְחָתוֹ; so too we must probably
+explain הָעַלְמָה Isa. 7:14, which, with the Hebrew in-
+terpreters and Grotius, I take as עַלְמָתִי. [But this
+contradicts the New Testament; see עַלְמָה, also Matt.
+1:23.]</p>
+<p>After these remarks it is needless to state that
+there is no noun, which has the article, which both
+cannot and even ought not to be taken definitely.
+As to the instances which I formerly brought forward
+in contradiction to this (Lehrg. p. 655), they may be
+explained as follows: הָאֲרִי 1 Sam. 17:34, the lion, as
+the known and continual enemy of the flock; com-
+pare ὁ λύκος, John 10:12; Arabic اَلذِّئْبُ ,اَلْغُولُ;
+הַבְּאֵר Ex. 2:15, the well of that district; הַנַּעַר Num.
+11:27, the young man who attended him in the camp;
+and in like manner הַפָּלִיט Gen. 14:13, the fugitive,
+namely, the one who had escaped. So 1 Sam. 17:8,
+“behold I am הַפְּלִשְׁתִּי,” namely, he who has come
+=== END LEAF 231 ===
