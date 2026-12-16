@@ -1,0 +1,44 @@
+=== LEAF 239 ===
+@@ cont | ? | ? | הֲלַךְ
+<p>it was intended to refer to the <i>l</i> in the two former words;—the two latter are wholly misplaced in this comparison]). The French <i>doux</i>, from <i>dulcis</i>; <i>faux</i> from <i>falsus</i>. Fut. (the only instance of fut. A. in verbs ע״י) יְהָךְ Ezr. 5:5; 6:5; 7:13. Infin. מְהָךְ Ezr. 7:13.</p>
+@@ new | ? | ? | הוֹלֵלָה
+<p><b>הוֹלֵלָה</b> f. plur. הוֹלֵלוֹת <i>folly</i>. Ecc. 1:17; 2:12. Verbal from הָלַל in Poel.</p>
+@@ new | ? | ? | הוֹלֵלוּת
+<p><b>הוֹלֵלוּת</b> f. id. Ecc. 10:13.</p>
+@@ new | ? | ? | הוֹלֶם
+<p><b>הוֹלֶם</b> m. (Milêl) Isa. 41:7, see הָלַם.</p>
+@@ new | ? | ? | הוּם
+<p><b>הוּם</b> <span class="sc">to put into motion, to disturb</span>; kindred to the roots הָמַם, הָמָה. Deu. 7:23, הָמַם מְהוּמָה גְדֹלָה “he brings upon them great disturbance.” Whence תְּהוֹם pr. the sea in commotion.</p>
+<p><span class="sc">Niphal</span>, fut. יֵהוֹם <i>to be disturbed, to be in commotion</i>, as a city, land, Ru. 1:19; 1 Sa. 4:5; 1 Ki. 1:45.</p>
+<p><span class="sc">Hiphil</span>, <i>to make a commotion</i>, Lermen machen, toben (comp. הִשְׁקִיט Ruhe halten), used of a multitude making a noise, Mic. 2:12; of an uneasy mind (Toben im Innern), Ps. 55:3.</p>
+<p>Derivatives, תְּהוֹם, מְהוּמָה.</p>
+@@ new | ? | ? | הוֹמָם
+<p><b>הוֹמָם</b> (“destruction,” root הָמַם), [<i>Homam</i>], pr. n. m. 1 Ch. 1:39, for which, Gen. 36:22, there is found הֵימָם.</p>
+@@ new | ? | ? | הוּן
+<p><b>הוּן</b> i. q. Arab. هَانَ to be light, easy, compare cogn. אָן, אִין. Hence—</p>
+<p>(1) <span class="sc">to be of little moment</span>. Arab. Conj. II. IV. X. to esteem of little worth, to contemn. So <span class="sc">Hiphil</span>, Deut. 1:41, וַתָּהִינוּ לַעֲלוֹת “ye thought it but little to go up,” i. e. ye acted lightly and rashly in that ye went up. Others take it “contemning (the command of God) ye went up.” Comp. Nu. 14:44.</p>
+<p>(2) <i>to be in easy circumstances, to live comfortably, to be rich</i>. Compare אָוֶן No. 2, 3. Hence are derived הִין, and—</p>
+@@ new | ? | ? | הוֹן
+<p><b>הוֹן</b> m.—(1) <i>riches, substance</i>. Prov. 1:13; 6:31; 8:18; Ps. 44:13, בְּלֹא הוֹן <i>gratis</i>, for no price. Plur. הוֹנִים Eze. 27:33.</p>
+<p>(2) adv. <i>enough</i>. Prov. 30:15, 16. So LXX. (ἀρκεῖ), Chald., Syr., Arab. (Arab. هَوْنٌ facility, comfort; compare أَنَّ Med. Waw to live comfortably, quietly; أَوْنٌ quiet, wealth; אָוֶן wealth, substance).</p>
+@@ new | ? | ? | הוֹר
+<p><b>הוֹר</b> &amp; <b>הֹר</b>—(1) an ancient word, in but little use, i. q. הַר <i>a mountain</i>, Gr. ὄρος. Gen. 49:26, עַד הוֹרַי (I read הוֹרֵי עַד), “everlasting mountains;” in the other hemistich גִּבְעוֹת עוֹלָם “the eternal hills.” The Masorites have indeed pointed these words, עַד הוֹרַי, and they seem to have indicated the interpretation which the Vulg. and Chald. have embraced; taking הוֹרַי as the part. of the verb הָרָה, <i>my parents</i>; עַד is thus referred to what follows. [This gives a very good sense, so that we have no need to conjecture another meaning.] But this sense is contrary to the similar passages, Deu. 33:15; Hab. 3:6 [an unsafe ground to rest a conjecture upon], and also to the parallelism of the members. [This would be carrying the idea of parallelism of Hebrew poetry very far.]</p>
+<p>(2) [<i>Hor</i>], pr. n. of two mountains, of which—(<i>a</i>) one is on the borders of Edom, one day’s journey and a half southward of the Dead Sea; at the foot of which Petra stood. It is now called from Aaron, who died there, جبل نبی هارون, <i>Jebel Neby Hârûn</i> (“the mountain of Aaron the prophet”), or سيدنا هارون (“our lord Aaron”). See my Comment. on Isa. 16:1. Nu. 20:22; 33:37.—(<i>b</i>) the other belongs to Lebanon, towards the north, Nu. 34:7, 8.</p>
+@@ new | ? | ? | הוֹשָׁמָע
+<p><b>הוֹשָׁמָע</b> (for יְהוֹשָׁמָע, “whom Jehovah hears”), [<i>Hoshama</i>], pr. n. m. 1 Ch. 3:18.</p>
+@@ new | ? | ? | הוֹשֵׁעַ
+<p><b>הוֹשֵׁעַ</b> (“welfare” [salvation]), [<i>Oshea</i>, <i>Hoshea</i>], <i>Hosea</i>, pr. n.</p>
+<p>(1) this was the original name of Joshua, the minister and successor of Moses [as leader of Israel], Nu. 13:8, 16.</p>
+<p>(2) a king of Israel, 2 Ki. 15:30; 17:1, seq; 18:1, seq.</p>
+<p>(3) a prophet. LXX. Ὡσηέ. Hos. 1:1, 2.</p>
+@@ new | ? | ? | הוֹשַׁעְיָה
+<p><b>הוֹשַׁעְיָה</b> (“whom Jehovah aids” [“whom Jehovah has set free”]), [<i>Hoshaiah</i>], pr. n. of several men—(1) Nehem, 12:32.—(2) Jer. 42:1; 43:2.</p>
+@@ new | ? | ? | הוּת
+<p><b>הוּת</b> see הָתַת.</p>
+@@ new | ? | ? | הָזָה
+<p><b>הָזָה</b> <span class="sc">to dream, to talk</span> in one’s dreams, Isa. 56:10. Kindred is חָזָה, and the original idea is that of nocturnal vision. LXX. ἐνυπνιαζόμενοι. Aqu. φανταζόμενοι. Symm. ὁραματισταί. (Arab. هَذَى and هَذَا to talk ramblingly, to be delirious, especially through illness, and so commonly amongst the Talmudists.)</p>
+@@ new | ? | ? | הִי
+<p><b>הִי</b> (for נְהִי from the verb נָהָה, as בּוּל for יְבוּל) <i>lamentation</i>, Eze. 2:10.</p>
+@@ new | ? | ? | הִיא
+<p><b>הִיא</b>—(1) pron. 3 pers. sing. fem <i>she</i>, neut. <i>it</i>. Syr. ܗܺܝ, Arab. هِيَ. Compare הוּא. Sometimes in</p>
+=== END LEAF 239 ===
