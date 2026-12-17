@@ -8,7 +8,7 @@ REPO = os.path.join(os.path.dirname(__file__), '..')
 REFS = [('Jhn', 11, 35, 'john'), ('1Th', 5, 16, '1-thessalonians'), ('Gen', 1, 1, 'genesis'), ('1Jn', 4, 19, '1-john')]
 # one Bible per language: code, folder, label (CC BY-SA ones carry their licence)
 BIBLES = [('en', 'kjv', 'KJV'), ('es', 'rv1909', 'RVR 1909'), ('fr', 'lsg', 'Louis Segond 1910'), ('de', 'lut1912', 'Luther 1912'),
-          ('zh', 'cuvs', '和合本'), ('pt', 'alm', 'Almeida 1911'), ('it', 'riv', 'Riveduta 1927'), ('nl', 'sv', 'Statenvertaling'),
+          ('zh', 'cuvs', '和合本'), ('zh-TW', 'cuvt', '和合本'), ('pt', 'alm', 'Almeida 1911'), ('it', 'riv', 'Riveduta 1927'), ('nl', 'sv', 'Statenvertaling'),
           ('pl', 'ubg', 'UBG'), ('uk', 'ogi', 'Огієнко'), ('vi', 'vi1934', 'Kinh Thánh 1934'), ('sw', 'onen', 'Neno, CC BY-SA 4.0'),
           ('ht', 'bsa', 'Bib Sen An'), ('hi', 'irv', 'IRV, CC BY-SA 4.0'),
           ('ta', 'tairv', 'IRV, CC BY-SA 4.0'), ('te', 'teirv', 'IRV, CC BY-SA 4.0'), ('ko', 'krv', '개역한글'), ('ar', 'avd', 'فاندايك')]
