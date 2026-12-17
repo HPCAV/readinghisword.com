@@ -30,11 +30,13 @@ Italic slants; letter-spaced type is upright with gaps between letters. Don't co
 
 SCRIPTS AND CHARACTERS
 - Hebrew: full Unicode with every vowel point and dagesh that is printed. Do not add, drop or "correct" pointing, and do not normalize to the Masoretic text you know: Gesenius sometimes prints unusual pointing or Kethiv forms. Maqqef is ־. Write Kethiv/Qere notes like (כ׳) as printed.
-- YOUR KNOWN MISTAKES on this book, from a test against a proofread page. Do not repeat them:
-  * You "correct" words toward the Hebrew Bible text you remember. Don't. Copy the printed letters only: if the page prints בְּרִיחֶהָ, do not write בְּרִיחֶיהָ (no added yod or vav); if it prints בְּבֵיתוֹ with dagesh, keep the dagesh.
+- YOUR KNOWN MISTAKES on this book, found by proofreading your drafts against the scans (latest first). Do not repeat them:
+  * LETTER-SPACING is your most frequent error (9 misses on leaf 170). Inside quoted English translations, the key word is usually printed upright with wide gaps between its letters: “I will make thee … a perpetual g l o r y,” “p r i d e goeth before a fall,” “a c o l u m n of smoke,” “my R e d e e m e r liveth,” “let darkness … r e d e e m it,” “the n e a r e s t  k i n s m a n,” “by right of r e l a t i o n s h i p.” Mark each such word: <span class="sp">glory</span>. Check every quotation for it.
+  * ITALIC vs ROMAN: only slanted type is <i>. Upright text after Hebrew is often plain roman, e.g. “גְּאֻלֵי יְהוָֹה those redeemed by God,” “Pl. גֹּאֲלִים relatives,” “Arab. ثَائِرٌ avenger of blood” were all upright: no <i>. Spaced italic (s p l e n d o u r in a slanted face) is still just <i>.
+  * You "correct" words toward the dictionary or Bible forms you know. Don't. Copy the printed letters and points only. Leaf 170 examples: printed גָּיָא (two qamets) not גַּיְא; printed גְּאֻלִים (qibbuts) not גְּאוּלִים; printed אִתְגְּעַל (hireq) not אֶתְגְּעַל; printed נְגֹאַל not נֹגְאַל; printed אֶגְאַלְתִּי for הִגְאַלְתִּי not אֶגְאֳלְתִּי for הֶגְאֲלְתִּי. Earlier: printed בְּרִיחֶהָ, not בְּרִיחֶיהָ (no added yod or vav).
+  * ORDER of Hebrew words inside English: write them in the order they are read in the English sentence, left to right, keeping each word's comma after it. Printed “Derivatives גְּאֻלָּה, גְּאוּלִים and pr. n.” — the word with the comma right after it comes first.
   * The divine name is printed יְהוָֹה with a holem dot. Keep the holem; never write יְהוָה.
-  * You confuse qamets ָ with shewa ְ and patah ַ under the first letter (בָּרִיחַ vs בְּרִיחַ). Look at each first vowel in the zoomed image.
-  * You drop letter-spacing. In this book, English words inside quotation marks are very often printed letter-spaced (wide gaps between letters). Mark every such word with <span class="sp">…</span>.
+  * You confuse qamets ָ with shewa ְ and patah ַ, and hireq (one dot) with segol (three dots), under the first letter. Look at each first vowel.
 - Letters easily confused at this size, look twice: ב/כ, ג/נ, ד/ר, ה/ח, ו/ז/ן, ט/מ, ס/ם, and the final forms ך ם ן ף ץ at line ends.
 - Vowels easily confused: patah/qamets (the commonest error), segol/tsere, hireq vs. a speck of dirt, holem on ו vs. shureq, and a dagesh in ב ג ד כ פ ת.
 - Arabic: Arabic script with the vowel signs you can see. Syriac: Syriac script (consonants are enough). Ethiopic: Ethiopic script. Greek: polytonic, as printed.
