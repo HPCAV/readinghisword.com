@@ -33,7 +33,7 @@ const STATIC_FILES = ['style.css', 'site.js', 'config.js', 'favicon.svg', 'favic
   'icon-512.png', 'favicon.ico', 'manifest.json', 'dick-clark.jpg', 'LICENSE',
   'icons/icon-96.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png', 'icons/maskable-512.png',
   // email header graphics, one per language (backend/Code.gs EMAIL_HEADERS_)
-  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-zh-tw.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-ar.png'];
+  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-zh-tw.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-am.png', 'email/header-ar.png'];
 // The whole site is one installable app: /manifest.json and /sw.js (scope /) cover /, /lessons/, /series/ and
 // /study/ (the Study Tools, deployed separately to the same docroot; nothing here writes or deletes /study/).
 
@@ -477,6 +477,7 @@ const AUTHOR_LINK = {
   ta: 'ஆசிரியரைப் பற்றி, டிக் கிளார்க் →',
   te: 'రచయిత గురించి, డిక్ క్లార్క్ →',
   ko: '저자 딕 클라크 소개 →',
+  am: 'ስለ ጸሐፊው፣ ዲክ ክላርክ →',
   ar: 'عن الكاتب، ديك كلارك ←',
 };
 function lessonsPage(lib, all, lang = 'en') {
@@ -539,7 +540,8 @@ function verseWidget(lang, S) {
   try { names = new Intl.DisplayNames([htmlLang(lang)], { type: 'language' }); } catch { names = null; }
   // Simplified and Traditional Chinese are one language in two scripts, so neither is "another language" for the other.
   const zhPair = (l) => l === 'zh' || l === 'zh-TW';
-  const items = VW.verses.filter((v) => v.l !== pl && !(zhPair(v.l) && zhPair(pl)) && mine[key(v)]).map((v) => {
+  // The Amharic Bible is a draft (Dec 17, 2026): it quotes on the Amharic home page only, not in other languages' cards.
+  const items = VW.verses.filter((v) => v.l !== pl && !(zhPair(v.l) && zhPair(pl)) && (v.l !== 'am' || pl === 'am') && mine[key(v)]).map((v) => {
     let ln = v.l === 'grc' ? (pl === 'en' ? 'Koine Greek' : '') : (names ? names.of(v.l) : '');
     if (!ln || ln === v.l) ln = v.l === 'grc' ? 'Ἑλληνική' : v.l;
     ln = ln.charAt(0).toLocaleUpperCase(htmlLang(lang)) + ln.slice(1);
