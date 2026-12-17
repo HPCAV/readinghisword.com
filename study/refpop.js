@@ -37,6 +37,8 @@
       "Sl:Psa! Pv:Pro! Is:Isa! Jr:Jer! Ez:Ezk! Mt:Mat! Mc:Mrk! Lc:Luk! Jo:Jhn! Rm:Rom! Hb:Heb! Ap:Rev! Salmo:Psa",
     zh: "创:Gen! 出:Exo! 利:Lev! 民:Num! 申:Deu! 书:Jos! 士:Jdg! 撒上:1Sa! 撒下:2Sa! 王上:1Ki! 王下:2Ki! 代上:1Ch! 代下:2Ch! 诗:Psa! 箴:Pro! 赛:Isa! " +
       "耶:Jer! 结:Ezk! 但:Dan! 太:Mat! 可:Mrk! 路:Luk! 约:Jhn! 罗:Rom! 来:Heb! 启:Rev! 诗篇:Psa",
+    "zh-TW": "創:Gen! 出:Exo! 利:Lev! 民:Num! 申:Deu! 書:Jos! 士:Jdg! 撒上:1Sa! 撒下:2Sa! 王上:1Ki! 王下:2Ki! 代上:1Ch! 代下:2Ch! 詩:Psa! 箴:Pro! 賽:Isa! " +
+      "耶:Jer! 結:Ezk! 但:Dan! 太:Mat! 可:Mrk! 路:Luk! 約:Jhn! 羅:Rom! 來:Heb! 啟:Rev! 詩篇:Psa",
     hi: "उत्प:Gen! निर्ग:Exo! लैव्य:Lev! गिन:Num! व्यव:Deu! 1_शमू:1Sa! 2_शमू:2Sa! 1_राजा:1Ki! 2_राजा:2Ki! 1_इति:1Ch! 2_इति:2Ch! भजन:Psa! यशा:Isa! यिर्म:Jer!",
     ar: "المزمور:Psa مزمور:Psa تك:Gen! خر:Exo! تث:Deu! 1_أخ:1Ch! 2_أخ:2Ch! 1_مل:1Ki! 2_مل:2Ki! إر:Jer!",
     uk: "Івана:Jhn 1_Івана:1Jn 2_Івана:2Jn 3_Івана:3Jn Матвія:Mat Марка:Mrk Луки:Luk Римлян:Rom Євреїв:Heb Ісаї:Isa Єремії:Jer Ефесян:Eph Галатів:Gal " +
