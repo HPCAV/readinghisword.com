@@ -197,6 +197,9 @@
       .replace(/[\u06F0-\u06F9]/g, function (d) { return String(d.charCodeAt(0) - 0x06F0); })
       .replace(/\u060C/g, ",").replace(/\u061B/g, ";");   // Arabic comma, semicolon
     if (CJK_RE.test(raw)) { var cj = parseCJK(raw, books); if (cj) return cj; }
+    if (/[\uac00-\ud7a3]/.test(raw)) raw = raw   // Korean: 요한복음 3장 16절, 시편 23편, 롬 8:28~39, 요한1서
+      .replace(/(\d+)\s*장\s*(\d+)\s*절?/g, "$1:$2").replace(/(\d+)\s*[장편]/g, "$1").replace(/(\d+)\s*절/g, "$1")
+      .replace(/[~～]/g, "-").replace(/요한\s*([123])\s*서/, function (m, n) { return "요한" + "일이삼"[n - 1] + "서"; });
     raw = raw.replace(/^j[óò](?=[\s.\d]|$)/i, "Job");   // Portuguese "Jó" = Job; "Jo" = João (John)
     if (!raw) return { ok: false, msg: "Type a passage, like John 3:16." };
     var p = splitInput(raw);
@@ -282,7 +285,7 @@
   };
   function addAliases(aliases, numbered) {
     Object.keys(aliases || {}).forEach(function (id) {
-      if (!ALIASES[id]) return;
+      if (!ALIASES[id]) ALIASES[id] = [];   // 1/2/3 books have no English list; Korean 삼상, 고전, 요일… need one
       aliases[id].forEach(function (a) { if (CJK_RE.test(a)) CJK[a] = id; });
       aliases[id].forEach(function (a) { a = key(a) || String(a); if (a && ALIASES[id].indexOf(a) < 0) ALIASES[id].push(a); });
     });

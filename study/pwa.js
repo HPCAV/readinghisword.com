@@ -1095,7 +1095,7 @@
       var fv = (s && s.freeVersions) ? s.freeVersions() : [], svv = sv.versions || {};
       if (fv.length && sz.local) {
         var ui = String((window.RHWI18N && RHWI18N.lang) || "en").split("-")[0], groups = {}, order = [];
-        var LANGN = { en: "English", es: "Español", fr: "Français", de: "Deutsch", zh: "中文", pt: "Português", it: "Italiano", nl: "Nederlands", pl: "Polski", uk: "Українська", vi: "Tiếng Việt", sw: "Kiswahili", ht: "Kreyòl ayisyen", hi: "हिन्दी", ar: "العربية" };
+        var LANGN = { en: "English", es: "Español", fr: "Français", de: "Deutsch", zh: "中文", pt: "Português", it: "Italiano", nl: "Nederlands", pl: "Polski", uk: "Українська", vi: "Tiếng Việt", sw: "Kiswahili", ht: "Kreyòl ayisyen", hi: "हिन्दी", ar: "العربية", ta: "தமிழ்", te: "తెలుగు", ko: "한국어" };
         fv.forEach(function (v) { var l = v.lang || "en"; if (!groups[l]) { groups[l] = []; order.push(l); } groups[l].push(v); });
         order.sort(function (a, b) { return (a === ui ? -1 : 0) - (b === ui ? -1 : 0) || (a === "en" ? -1 : 0) - (b === "en" ? -1 : 0); });
         html += '<div class="card"><h2 class="app-h2">' + esc(T("bibleVersions")) + "</h2><p>" + esc(T("versionsP")) + "</p>" +
