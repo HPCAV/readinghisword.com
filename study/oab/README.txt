@@ -1,4 +1,4 @@
-ክፍት የአማርኛ መጽሐፍ ቅዱስ (ረቂቅ) — Open Amharic Bible (draft), ReadingHisWord.com, December 17, 2026.
+የአማርኛ ULB (የተሻሻለ) — Amharic Unlocked Literal Bible, Revised, ReadingHisWord.com, December 17, 2026.
 
 Based on the Amharic Unlocked Literal Bible (am_ulb) v7.2, issued 2020-12-27. Original work available at https://door43.org/.
 License: Creative Commons Attribution-ShareAlike 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . This text is an exception to
@@ -12,5 +12,5 @@ Changes made by ReadingHisWord.com (full lists in CHANGES.txt):
 - Ethiopic full stops written as two colons (፡፡ or ::) are written as ። .
 - A space is added after Ethiopic punctuation (። ፣ ፤ ፥) where the source had none (1457 verses), and one word join is split (1 John 4:19).
 
-This is a draft. It has not yet been reviewed by a fluent Amharic reader.
+It has not yet been reviewed by a fluent Amharic reader.
 One JSON per book: {chapter: {verse: text}}, KJV verse numbers. Served through api.php as translation OAB.
