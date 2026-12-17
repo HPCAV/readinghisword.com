@@ -33,7 +33,7 @@ const STATIC_FILES = ['style.css', 'site.js', 'config.js', 'favicon.svg', 'favic
   'icon-512.png', 'favicon.ico', 'manifest.json', 'dick-clark.jpg', 'LICENSE',
   'icons/icon-96.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png', 'icons/maskable-512.png',
   // email header graphics, one per language (backend/Code.gs EMAIL_HEADERS_)
-  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-ar.png'];
+  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-zh-tw.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-ar.png'];
 // The whole site is one installable app: /manifest.json and /sw.js (scope /) cover /, /lessons/, /series/ and
 // /study/ (the Study Tools, deployed separately to the same docroot; nothing here writes or deletes /study/).
 
@@ -243,13 +243,15 @@ const altsFor = (path) => (LOCALIZED.includes(path)
    The AI translations made for the Study Tools' commentary panel (/study/data/outlines/<lang>/, see
    claude/readinghisword-setup.md) also become /<lang>/lessons/<slug>/ and /<lang>/series/<slug>/ pages.
    TR_LANGS lists the languages that get them; TR_PAGES maps an English path to its translated copies. */
-const TR_LANGS = ['es', 'fr', 'de', 'zh', 'pt', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ta', 'te', 'ko', 'ar'];
+const TR_LANGS = ['es', 'fr', 'de', 'zh', 'zh-TW', 'pt', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ta', 'te', 'ko', 'ar'];
 const TR_PAGES = new Map();
 const TR = {
   es: { note: 'Traducido del inglés con IA; el bosquejo en inglés es el original.', english: 'Leer en inglés', inSeries: 'En esta serie', prev: '← Anterior', next: 'Siguiente →', use: 'Usar esta lección', study: 'Estudiar {ref}', print: 'Imprimir bosquejo', series: 'Serie {n}', enOnly: 'solo en inglés', seriesNote: 'Las lecciones traducidas se abren en español; las demás, en inglés.', plan: 'Plan de lectura', planP: 'Reciba el resto de esta serie por correo (en inglés), a partir de aquí.', planBtn: 'Empezar desde esta lección' },
   fr: { note: 'Traduit de l’anglais par IA ; le plan anglais est l’original.', english: 'Lire en anglais', inSeries: 'Dans cette série', prev: '← Précédent', next: 'Suivant →', use: 'Utiliser cette leçon', study: 'Étudier {ref}', print: 'Imprimer le plan', series: 'Série {n}', enOnly: 'en anglais seulement', seriesNote: 'Les leçons traduites s’ouvrent en français ; les autres en anglais.', plan: 'Plan de lecture', planP: 'Recevez la suite de cette série par e-mail (en anglais), à partir d’ici.', planBtn: 'Commencer à cette leçon' },
   de: { note: 'Mit KI aus dem Englischen übersetzt; die englische Gliederung ist das Original.', english: 'Auf Englisch lesen', inSeries: 'In dieser Reihe', prev: '← Zurück', next: 'Weiter →', use: 'Diese Lektion verwenden', study: '{ref} studieren', print: 'Gliederung drucken', series: 'Reihe {n}', enOnly: 'nur auf Englisch', seriesNote: 'Übersetzte Lektionen öffnen sich auf Deutsch, die übrigen auf Englisch.', plan: 'Leseplan', planP: 'Den Rest dieser Reihe per E-Mail erhalten (auf Englisch), ab hier.', planBtn: 'Ab dieser Lektion beginnen' },
   zh: { note: '由人工智能从英文翻译；英文大纲为原文。', english: '阅读英文版', inSeries: '本系列', prev: '← 上一课', next: '下一课 →', use: '使用本课', study: '研读{ref}', print: '打印大纲', series: '第{n}系列', enOnly: '仅有英文', seriesNote: '已翻译的课程以中文打开，其余以英文打开。', plan: '读经计划', planP: '从这里开始，通过电子邮件（英文）接收本系列其余课程。', planBtn: '从本课开始' },
+  'zh-TW': { note: '由人工智慧從英文翻譯；英文大綱為原文。', english: '閱讀英文版', inSeries: '本系列', prev: '← 上一課', next: '下一課 →', use: '使用本課', study: '研讀{ref}', print: '列印大綱', series: '第{n}系列', enOnly: '僅有英文', seriesNote: '已翻譯的課程以中文開啟，其餘以英文開啟。', plan: '讀經計畫', planP: '從這裡開始，透過電子郵件（英文）接收本系列其餘課程。', planBtn: '從本課開始',
+    bible: '聖經引文：<cite>和合本</cite>（1919）。' },
   pt: { note: 'Traduzido do inglês com IA; o esboço em inglês é o original.', english: 'Ler em inglês', inSeries: 'Nesta série', prev: '← Anterior', next: 'Próxima →', use: 'Usar esta lição', study: 'Estudar {ref}', print: 'Imprimir esboço', series: 'Série {n}', enOnly: 'só em inglês', seriesNote: 'As lições traduzidas abrem em português; as demais, em inglês.', plan: 'Plano de leitura', planP: 'Receba o restante desta série por e-mail (em inglês), a partir daqui.', planBtn: 'Começar por esta lição' },
   it: { note: 'Tradotto dall’inglese con l’IA; lo schema inglese è l’originale.', english: 'Leggi in inglese', inSeries: 'In questa serie', prev: '← Precedente', next: 'Successiva →', use: 'Usa questa lezione', study: 'Studia {ref}', print: 'Stampa lo schema', series: 'Serie {n}', enOnly: 'solo in inglese', seriesNote: 'Le lezioni tradotte si aprono in italiano, le altre in inglese.', plan: 'Piano di lettura', planP: 'Ricevi il resto di questa serie per e-mail (in inglese), a partire da qui.', planBtn: 'Inizia da questa lezione' },
   nl: { note: 'Met AI uit het Engels vertaald; de Engelse schets is het origineel.', english: 'Lees in het Engels', inSeries: 'In deze reeks', prev: '← Vorige', next: 'Volgende →', use: 'Deze les gebruiken', study: '{ref} bestuderen', print: 'Schets afdrukken', series: 'Reeks {n}', enOnly: 'alleen in het Engels', seriesNote: 'Vertaalde lessen openen in het Nederlands, de overige in het Engels.', plan: 'Leesplan', planP: 'Ontvang de rest van deze reeks per e-mail (in het Engels), vanaf hier.', planBtn: 'Beginnen bij deze les' },
@@ -468,7 +470,7 @@ const yearRange = (s) => {
 /** The Lessons page's link to Dick Clark's commentator biography in the Study Tools (one per language). */
 const AUTHOR_LINK = {
   en: 'About the author, Dick Clark →', es: 'Sobre el autor, Dick Clark →', fr: 'À propos de l’auteur, Dick Clark →',
-  de: 'Über den Autor, Dick Clark →', zh: '关于作者迪克·克拉克 →', pt: 'Sobre o autor, Dick Clark →',
+  de: 'Über den Autor, Dick Clark →', zh: '关于作者迪克·克拉克 →', 'zh-TW': '關於作者迪克·克拉克 →', pt: 'Sobre o autor, Dick Clark →',
   'pt-PT': 'Sobre o autor, Dick Clark →', it: 'L’autore, Dick Clark →', nl: 'Over de auteur, Dick Clark →',
   pl: 'O autorze, Dick Clark →', uk: 'Про автора, Дік Кларк →', vi: 'Về tác giả, Dick Clark →',
   sw: 'Kuhusu mwandishi, Dick Clark →', ht: 'Konsènan otè a, Dick Clark →', hi: 'लेखक के बारे में, डिक क्लार्क →',
@@ -535,7 +537,9 @@ function verseWidget(lang, S) {
   const mine = {}; VW.verses.filter((v) => v.l === pl).forEach((v) => { mine[key(v)] = v; });
   let names;
   try { names = new Intl.DisplayNames([htmlLang(lang)], { type: 'language' }); } catch { names = null; }
-  const items = VW.verses.filter((v) => v.l !== pl && mine[key(v)]).map((v) => {
+  // Simplified and Traditional Chinese are one language in two scripts, so neither is "another language" for the other.
+  const zhPair = (l) => l === 'zh' || l === 'zh-TW';
+  const items = VW.verses.filter((v) => v.l !== pl && !(zhPair(v.l) && zhPair(pl)) && mine[key(v)]).map((v) => {
     let ln = v.l === 'grc' ? (pl === 'en' ? 'Koine Greek' : '') : (names ? names.of(v.l) : '');
     if (!ln || ln === v.l) ln = v.l === 'grc' ? 'Ἑλληνική' : v.l;
     ln = ln.charAt(0).toLocaleUpperCase(htmlLang(lang)) + ln.slice(1);
