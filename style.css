@@ -354,6 +354,8 @@ html:not(.js) .js-only { display: none !important; }
 .nav .lang-pop a[aria-current] { background: #eef2f7; color: var(--navy); font-weight: 600; }
 @media (max-width: 560px) { .lang-pop { position: fixed; top: auto; left: 10px; right: 10px; min-width: 0; margin-top: 6px; column-count: 2; width: auto; max-height: calc(100vh - 120px); } .nav .lang-pop a { white-space: normal; } }
 @media print { .lang-menu { display: none !important; } }
+/* Right-to-left pages (Arabic): the menu sits at the left end of the bar, so the list opens rightward from it */
+@media (min-width: 561px) { [dir="rtl"] .lang-pop { right: auto; left: 0; } }
 
 /* "Use this lesson": study, print, copy, download */
 .side .use .btn + .btn { margin-top: 8px; }
