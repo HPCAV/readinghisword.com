@@ -45,12 +45,21 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OUT: ${{ github.workspace }}/drafts/src/gesenius/gemini/out
           MAX_LEAVES: ${{ inputs.max_leaves || '18' }}
-        run: python3 src/gesenius/gemini/run.py
+          FIRST: '169'
+          FORCE: '169'
+          # Claude's daily review keeps Gemini's instructions and a worked example on the drafts branch
+          PROMPT_FILE: ${{ github.workspace }}/drafts/src/gesenius/gemini/prompt.txt
+          TXDIR: ${{ github.workspace }}/drafts/src/gesenius/tx
+        run: |
+          EXAMPLE=$(ls drafts/src/gesenius/gemini/example/*.proofed.txt 2>/dev/null | head -1)
+          export EXAMPLE=${EXAMPLE:+$GITHUB_WORKSPACE/$EXAMPLE}
+          python3 src/gesenius/gemini/run.py
       - name: Save the drafts
         if: always()
         run: |
           cd drafts
-          git add src/gesenius/gemini/out
+          git add -A src/gesenius/gemini/out
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -q -m "Gesenius: Gemini drafts $(date -u +%F)"
+          git pull -q --rebase --depth 1 origin gesenius-gemini || git pull -q --rebase origin gesenius-gemini
           git push origin gesenius-gemini
