@@ -243,7 +243,7 @@ const altsFor = (path) => (LOCALIZED.includes(path)
    The AI translations made for the Study Tools' commentary panel (/study/data/outlines/<lang>/, see
    claude/readinghisword-setup.md) also become /<lang>/lessons/<slug>/ and /<lang>/series/<slug>/ pages.
    TR_LANGS lists the languages that get them; TR_PAGES maps an English path to its translated copies. */
-const TR_LANGS = ['es', 'fr', 'de', 'zh', 'zh-TW', 'pt', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ta', 'te', 'ko', 'ar'];
+const TR_LANGS = ['es', 'fr', 'de', 'zh', 'zh-TW', 'pt', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ta', 'te', 'ko', 'ar', 'am'];
 const TR_PAGES = new Map();
 const TR = {
   es: { note: 'Traducido del inglés con IA; el bosquejo en inglés es el original.', english: 'Leer en inglés', inSeries: 'En esta serie', prev: '← Anterior', next: 'Siguiente →', use: 'Usar esta lección', study: 'Estudiar {ref}', print: 'Imprimir bosquejo', series: 'Serie {n}', enOnly: 'solo en inglés', seriesNote: 'Las lecciones traducidas se abren en español; las demás, en inglés.', plan: 'Plan de lectura', planP: 'Reciba el resto de esta serie por correo (en inglés), a partir de aquí.', planBtn: 'Empezar desde esta lección' },
@@ -269,6 +269,8 @@ const TR = {
     bible: 'లేఖన ఉల్లేఖనాలు: <cite>ఇండియన్ రివైజ్డ్ వెర్షన్ (IRV) తెలుగు</cite>, 2019, Bridge Connectivity Solutions, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.' },
   ko: { note: '영어 원문을 AI로 번역했습니다. 원본은 영어 개요입니다.', english: '영어로 읽기', inSeries: '이 시리즈의 공과', prev: '← 이전 공과', next: '다음 공과 →', use: '이 공과 활용하기', study: '{ref} 공부하기', print: '개요 인쇄', series: '시리즈 {n}', enOnly: '영어로만 제공', seriesNote: '번역된 공과는 한국어로, 나머지는 영어로 열립니다.', plan: '읽기 계획', planP: '이 시리즈의 나머지 공과를 여기서부터 이메일로(영어) 받으십시오.', planBtn: '이 공과부터 시작하기',
     bible: '성경 인용: <cite>개역한글판</cite>(1961).' },
+  am: { note: 'ከእንግሊዝኛው በሰው ሠራሽ አስተውሎት (AI) የተተረጎመ ነው፤ ዋናው የእንግሊዝኛው አስተዋጽኦ ነው።', english: 'በእንግሊዝኛ ያንብቡ', inSeries: 'በዚህ ተከታታይ ውስጥ', prev: '← ያለፈው ትምህርት', next: 'የሚቀጥለው ትምህርት →', use: 'ይህን ትምህርት ይጠቀሙ', study: 'ያጥኑ፦ {ref}', print: 'አስተዋጽኦውን ያትሙ', series: 'ተከታታይ {n}', enOnly: 'በእንግሊዝኛ ብቻ', seriesNote: 'የተተረጎሙት ትምህርቶች በአማርኛ፣ የቀሩት በእንግሊዝኛ ይከፈታሉ።', plan: 'የንባብ ዕቅድ', planP: 'የዚህን ተከታታይ ቀሪ ትምህርቶች ከዚህ ጀምሮ በኢሜይል (በእንግሊዝኛ) ይቀበሉ።', planBtn: 'ከዚህ ትምህርት ይጀምሩ',
+    bible: 'የመጽሐፍ ቅዱስ ጥቅሶች፦ <cite>የአማርኛ ULB (የተሻሻለ)</cite>፣ <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>።' },
   ar: { note: 'تُرجم من الإنجليزية بالذكاء الاصطناعي؛ المخطط الإنجليزي هو الأصل.', english: 'اقرأ بالإنجليزية', inSeries: 'في هذه السلسلة', prev: '→ السابق', next: 'التالي ←', use: 'استخدم هذا الدرس', study: 'ادرس {ref}', print: 'اطبع المخطط', series: 'السلسلة {n}', enOnly: 'بالإنجليزية فقط', seriesNote: 'الدروس المترجمة تُفتح بالعربية، والباقي بالإنجليزية.', plan: 'خطة القراءة', planP: 'استلم بقية هذه السلسلة بالبريد الإلكتروني (بالإنجليزية) بدءًا من هنا.', planBtn: 'ابدأ من هذا الدرس' },
 };
 // Book names in each language, from the Study Tools' language packs (study/i18n.js), for headings like "रोमियों 1".
