@@ -11,7 +11,7 @@ BIBLES = [('en', 'kjv', 'KJV'), ('es', 'rv1909', 'RVR 1909'), ('fr', 'lsg', 'Lou
           ('zh', 'cuvs', '和合本'), ('pt', 'alm', 'Almeida 1911'), ('it', 'riv', 'Riveduta 1927'), ('nl', 'sv', 'Statenvertaling'),
           ('pl', 'ubg', 'UBG'), ('uk', 'ogi', 'Огієнко'), ('vi', 'vi1934', 'Kinh Thánh 1934'), ('sw', 'onen', 'Neno, CC BY-SA 4.0'),
           ('ht', 'bsa', 'Bib Sen An'), ('hi', 'irv', 'IRV, CC BY-SA 4.0'),
-          ('ta', 'tairv', 'IRV, CC BY-SA 4.0'), ('te', 'teirv', 'IRV, CC BY-SA 4.0'), ('ar', 'avd', 'فاندايك')]
+          ('ta', 'tairv', 'IRV, CC BY-SA 4.0'), ('te', 'teirv', 'IRV, CC BY-SA 4.0'), ('ko', 'krv', '개역한글'), ('ar', 'avd', 'فاندايك')]
 out = []
 for code, d, label in BIBLES:
     for b, c, v, _ in REFS:
