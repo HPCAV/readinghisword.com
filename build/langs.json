@@ -86,6 +86,11 @@
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2.5\" fill=\"#9e1b1b\"/><text x=\"10.5\" y=\"10.3\" font-size=\"7.6\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\">中文</text></svg>"
   },
   {
+   "code": "zh-TW",
+   "name": "繁體中文",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2.5\" fill=\"#1f3a5f\"/><text x=\"10.5\" y=\"10.3\" font-size=\"7.6\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\">繁中</text></svg>"
+  },
+  {
    "code": "ko",
    "name": "한국어",
    "flag": "<svg viewBox=\"-36 -24 72 48\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect x=\"-36\" y=\"-24\" width=\"72\" height=\"48\" fill=\"#fff\"/><g transform=\"rotate(-56.31)\"><path d=\"M-6-25H6M-6-22H6M-6-19H6M-6 19H6M-6 22H6M-6 25H6\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M0 17v10\" stroke=\"#fff\"/><circle r=\"12\" fill=\"#cd2e3a\"/><path d=\"M0-12A6 6 0 0 0 0 0A6 6 0 0 1 0 12A12 12 0 0 1 0-12Z\" fill=\"#0047a0\"/></g><g transform=\"rotate(-123.69)\"><path d=\"M-6-25H6M-6-22H6M-6-19H6M-6 19H6M-6 22H6M-6 25H6\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M0-23.5v3M0 17v3.5M0 23.5v3\" stroke=\"#fff\"/></g></svg>"
@@ -156,6 +161,26 @@
     "Rom": "罗马书"
    },
    "psalmWord": "诗篇"
+  },
+  "zh-TW": {
+   "brand": "讀祂的話語",
+   "badge": "研經",
+   "home": "首頁",
+   "studyTools": "研經工具",
+   "lessons": "課程",
+   "about": "關於本站",
+   "langLabel": "語言",
+   "refPh": "約翰福音 3:16、創 1、羅 8:28–39",
+   "psalm": "「你的話是我腳前的燈，是我路上的光。」",
+   "psalmCite": "詩篇 119:105（和合本）",
+   "getApp": "取得應用程式",
+   "readingPlan": "讀經計畫",
+   "books": {
+    "Psa": "詩篇",
+    "Jhn": "約翰福音",
+    "Rom": "羅馬書"
+   },
+   "psalmWord": "詩篇"
   },
   "pt": {
    "brand": "Lendo a Sua Palavra",
