@@ -11,9 +11,9 @@
   --ink: #23211d;
   --muted: #5f5a50;
   --sel: #f0e2bd;
-  --display: "Cormorant Garamond", "Garamond", Georgia, serif;
-  --body: "Source Serif 4", "Source Serif Pro", Georgia, serif;
-  --ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Cormorant Garamond", "Garamond", Georgia, "Noto Serif Ethiopic", "Abyssinica SIL", Nyala, Kefa, "Noto Serif KR", "Nanum Myeongjo", AppleMyungjo, Batang, serif;
+  --body: "Source Serif 4", "Source Serif Pro", Georgia, "Noto Serif Ethiopic", "Abyssinica SIL", Nyala, Kefa, "Noto Serif KR", "Nanum Myeongjo", AppleMyungjo, Batang, serif;
+  --ui: "Inter", system-ui, -apple-system, "Segoe UI", "Noto Sans Ethiopic", Ebrima, Nyala, Kefa, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
   --greek: "Gentium Plus", "Noto Serif", "Source Serif 4", "Times New Roman", serif;
   --hebrew: "SBL Hebrew", "Noto Serif Hebrew", "Ezra SIL", "Times New Roman", serif;
   --radius: 10px;
@@ -448,10 +448,21 @@ select[lang="he"] { font-family: var(--hebrew); }
 .langbtn svg, .langpop svg { display: block; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.15); flex: none; }
 .langpop { display: none; position: absolute; right: 0; top: calc(100% + 6px); z-index: 60; min-width: 160px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 10px 30px rgba(31,58,95,.18); padding: 4px; }
 .langmenu.open .langpop { display: block; }
+/* Dick, Dec 12, 2026: the language list runs in columns (top to bottom, so the regional order reads down) and never runs off the screen */
+.langpop { column-count: 3; column-gap: 4px; width: max-content; max-width: calc(100vw - 24px); max-height: calc(100vh - 90px); overflow-y: auto; }
+.langpop button { break-inside: avoid; white-space: nowrap; }
+@media (max-width: 699px) { .langpop { column-count: 2; width: calc(100vw - 24px); } .langpop button { white-space: normal; } }
 .langpop button { display: flex; gap: 10px; align-items: center; width: 100%; border: 0; background: none; padding: 7px 8px; font: .9rem var(--ui); color: var(--ink, #222); text-align: left; border-radius: 6px; cursor: pointer; }
 .langpop button:hover { background: #f6f1e7; }
 .langpop button[aria-checked="true"] { font-weight: 600; }
 @media print { .langmenu { display: none !important; } }
+/* Right-to-left pages (Arabic): the menu button sits at the left end of the masthead, so the list opens rightward from it */
+@media (min-width: 700px) { [dir="rtl"] .langpop { right: auto; left: 0; } }
+[dir="rtl"] .langpop button { text-align: right; }
+/* Right-to-left pages can scroll to anything off the LEFT edge, so park the skip link off the right instead, and open dropdowns from their right edge */
+[dir="rtl"] .skip { left: auto; right: -999px; }
+[dir="rtl"] .skip:focus { right: .5rem; }
+[dir="rtl"] .menu-pop { left: auto; right: 0; }
 
 /* Translation picker: several columns so the list doesn't run off the page */
 #trList.menu-pop { width: min(760px, calc(100vw - 24px)); columns: 3 200px; column-gap: 22px; }
@@ -608,3 +619,10 @@ a.dict:hover, a.dict:focus { color: #1f3a5f; text-decoration-style: solid; }
 .pr-card b { color: #1f3a5f; } .pr-card small { color: #8a6d2c; }
 .sermon-preacher { display: flex; gap: 14px; align-items: center; margin: 0 0 1em; padding: 10px; border: 1px solid #e6d8b8; border-radius: 10px; background: #fffdf8; }
 .sermon-preacher img { width: 64px; height: 80px; object-fit: cover; object-position: top; border-radius: 6px; flex: none; }
+/* Door43 notes in Telugu and Tamil: a note's phrase quoted in the reader's language (Dec 11, 2026) */
+.comm-body .hin-gq { margin: .6em 0 .2em; font: 600 .95rem/1.4 var(--serif, Georgia), serif; color: var(--navy, #1f3a5f); }
+/* Korean (Dec 12, 2026): Hangul fonts come after the Latin ones in the stacks above; break lines between words, not inside them */
+:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+/* Amharic (Dec 17, 2026): Ethiopic fonts follow the Latin ones in the stacks above; Ethiopic has no italic, and its letters need a little more line height */
+:lang(am) { font-style: normal !important; }
+:lang(am) .verse-text, :lang(am) .comm-body, :lang(am) .tr-text { line-height: 1.75; }

@@ -61,6 +61,11 @@
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#1a1a1a\"/><text x=\"10.5\" y=\"10.9\" font-size=\"10.55\" text-anchor=\"middle\" fill=\"#fcd116\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"sw\">SW</text></svg>"
   },
   {
+   "code": "am",
+   "name": "አማርኛ",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fcdd09\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.4H0V2a2 2 0 0 1 2-2z\" fill=\"#078930\"/><path d=\"M0 11.6h21V12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#da121a\"/><text x=\"10.5\" y=\"9.1\" font-size=\"6.13\" text-anchor=\"middle\" fill=\"#0f47af\" font-family=\"Inter, 'Noto Sans Ethiopic', 'Nyala', 'Ebrima', 'Kefa', sans-serif\" font-weight=\"700\" lang=\"am\">አማርኛ</text></svg>"
+  },
+  {
    "code": "ar",
    "name": "العربية",
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#007a3d\"/><text x=\"10.5\" y=\"9.6\" font-size=\"8.57\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ar\">عربي</text></svg>"
@@ -481,6 +486,26 @@
     "Rom": "로마서"
    },
    "psalmWord": "시편"
+  },
+  "am": {
+   "brand": "ቃሉን ማንበብ",
+   "badge": "ጥናት",
+   "home": "መነሻ",
+   "studyTools": "የጥናት መሣሪያዎች",
+   "lessons": "ትምህርቶች",
+   "about": "ስለ እኛ",
+   "langLabel": "ቋንቋ",
+   "refPh": "ዮሐ 3:16, ዘፍ 1, ሮሜ 8:28–39",
+   "psalm": "«ቃልህ ለእግሬ መብራት ለመንገዴም ብርሃን ነው።»",
+   "psalmCite": "መዝሙር 119:105 (ክፍት የአማርኛ መጽሐፍ ቅዱስ)",
+   "getApp": "መተግበሪያውን ያግኙ",
+   "readingPlan": "የንባብ ዕቅድ",
+   "books": {
+    "Psa": "መዝሙረ ዳዊት",
+    "Jhn": "ዮሐንስ",
+    "Rom": "ሮሜ"
+   },
+   "psalmWord": "መዝሙር"
   },
   "ar": {
    "brand": "قراءة كلمته",
