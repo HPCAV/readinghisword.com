@@ -33,7 +33,7 @@ const STATIC_FILES = ['style.css', 'site.js', 'config.js', 'favicon.svg', 'favic
   'icon-512.png', 'favicon.ico', 'manifest.json', 'dick-clark.jpg', 'LICENSE',
   'icons/icon-96.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png', 'icons/maskable-512.png',
   // email header graphics, one per language (backend/Code.gs EMAIL_HEADERS_)
-  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ar.png'];
+  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-ar.png'];
 // The whole site is one installable app: /manifest.json and /sw.js (scope /) cover /, /lessons/, /series/ and
 // /study/ (the Study Tools, deployed separately to the same docroot; nothing here writes or deletes /study/).
 
@@ -243,7 +243,7 @@ const altsFor = (path) => (LOCALIZED.includes(path)
    The AI translations made for the Study Tools' commentary panel (/study/data/outlines/<lang>/, see
    claude/readinghisword-setup.md) also become /<lang>/lessons/<slug>/ and /<lang>/series/<slug>/ pages.
    TR_LANGS lists the languages that get them; TR_PAGES maps an English path to its translated copies. */
-const TR_LANGS = ['es', 'fr', 'de', 'zh', 'pt', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ta', 'te', 'ar'];
+const TR_LANGS = ['es', 'fr', 'de', 'zh', 'pt', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ta', 'te', 'ko', 'ar'];
 const TR_PAGES = new Map();
 const TR = {
   es: { note: 'Traducido del inglés con IA; el bosquejo en inglés es el original.', english: 'Leer en inglés', inSeries: 'En esta serie', prev: '← Anterior', next: 'Siguiente →', use: 'Usar esta lección', study: 'Estudiar {ref}', print: 'Imprimir bosquejo', series: 'Serie {n}', enOnly: 'solo en inglés', seriesNote: 'Las lecciones traducidas se abren en español; las demás, en inglés.', plan: 'Plan de lectura', planP: 'Reciba el resto de esta serie por correo (en inglés), a partir de aquí.', planBtn: 'Empezar desde esta lección' },
@@ -265,6 +265,8 @@ const TR = {
     bible: 'வேதாகம மேற்கோள்கள்: <cite>இண்டியன் ரிவைஸ்டு வெர்ஸன் (IRV) தமிழ்</cite>, 2019, Bridge Connectivity Solutions, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.' },
   te: { note: 'ఈ రూపురేఖ AI సహాయంతో ఇంగ్లీషు నుండి అనువదించబడింది; ఇంగ్లీషు రూపురేఖే మూలం.', english: 'ఇంగ్లీషులో చదవండి', inSeries: 'ఈ శ్రేణిలో', prev: '← మునుపటిది', next: 'తరువాతిది →', use: 'ఈ పాఠాన్ని ఉపయోగించండి', study: '{ref} అధ్యయనం చేయండి', print: 'రూపురేఖను ముద్రించండి', series: 'శ్రేణి {n}', enOnly: 'ఇంగ్లీషులో మాత్రమే', seriesNote: 'అనువదించిన పాఠాలు తెలుగులో తెరుచుకుంటాయి; మిగతావి ఇంగ్లీషులో.', plan: 'పఠన ప్రణాళిక', planP: 'ఈ శ్రేణిలోని మిగతా పాఠాలను ఇక్కడి నుండి మొదలుపెట్టి ఈమెయిల్‌లో (ఇంగ్లీషులో) పొందండి.', planBtn: 'ఈ పాఠం నుండి ప్రారంభించండి',
     bible: 'లేఖన ఉల్లేఖనాలు: <cite>ఇండియన్ రివైజ్డ్ వెర్షన్ (IRV) తెలుగు</cite>, 2019, Bridge Connectivity Solutions, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.' },
+  ko: { note: '영어 원문을 AI로 번역했습니다. 원본은 영어 개요입니다.', english: '영어로 읽기', inSeries: '이 시리즈의 공과', prev: '← 이전 공과', next: '다음 공과 →', use: '이 공과 활용하기', study: '{ref} 공부하기', print: '개요 인쇄', series: '시리즈 {n}', enOnly: '영어로만 제공', seriesNote: '번역된 공과는 한국어로, 나머지는 영어로 열립니다.', plan: '읽기 계획', planP: '이 시리즈의 나머지 공과를 여기서부터 이메일로(영어) 받으십시오.', planBtn: '이 공과부터 시작하기',
+    bible: '성경 인용: <cite>개역한글판</cite>(1961).' },
   ar: { note: 'تُرجم من الإنجليزية بالذكاء الاصطناعي؛ المخطط الإنجليزي هو الأصل.', english: 'اقرأ بالإنجليزية', inSeries: 'في هذه السلسلة', prev: '→ السابق', next: 'التالي ←', use: 'استخدم هذا الدرس', study: 'ادرس {ref}', print: 'اطبع المخطط', series: 'السلسلة {n}', enOnly: 'بالإنجليزية فقط', seriesNote: 'الدروس المترجمة تُفتح بالعربية، والباقي بالإنجليزية.', plan: 'خطة القراءة', planP: 'استلم بقية هذه السلسلة بالبريد الإلكتروني (بالإنجليزية) بدءًا من هنا.', planBtn: 'ابدأ من هذا الدرس' },
 };
 // Book names in each language, from the Study Tools' language packs (study/i18n.js), for headings like "रोमियों 1".
@@ -472,6 +474,7 @@ const AUTHOR_LINK = {
   sw: 'Kuhusu mwandishi, Dick Clark →', ht: 'Konsènan otè a, Dick Clark →', hi: 'लेखक के बारे में, डिक क्लार्क →',
   ta: 'ஆசிரியரைப் பற்றி, டிக் கிளார்க் →',
   te: 'రచయిత గురించి, డిక్ క్లార్క్ →',
+  ko: '저자 딕 클라크 소개 →',
   ar: 'عن الكاتب، ديك كلارك ←',
 };
 function lessonsPage(lib, all, lang = 'en') {
