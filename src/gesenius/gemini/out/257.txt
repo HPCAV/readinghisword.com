@@ -1,0 +1,39 @@
+=== LEAF 257 ===
+@@ cont | ? | ? | זָבַח
+<p>(2) specially <i>to slay in sacrifice, to sacrifice, to immolate</i>, 1 Sa. 1:4; followed by לְ (1 Ki. 8:63), and לִפְנֵי (ibid. verse 62; 2 Ch. 7:4; Lev. 9:4), before the name of him to whom the sacrifice is offered. It is not used of priests slaying victims, but of private persons who brought sacrifices at their own charge.</p>
+<p><span class="sc">Piel</span> זִבַּח fut. יְזַבֵּחַ <i>to sacrifice</i>, i. q. Kal No. 2, 1 Ki. 12:32; 2 Ki. 12:4. It is frequently used iteratively of the custom of sacrificing (like the Arab. ذَبَّحَ to sacrifice much or frequently), 1 Ki. 3:2, 3; 11:8; Hos. 4:14, etc.</p>
+<p>Derivatives, מִזְבֵּחַ and—</p>
+@@ new | ? | ? | זֶבַח
+<p><b>זֶבַח</b> m. with suff. זִבְחִי, pl. זְבָחִים, const. זִבְחֵי once זִבְחוֹת Hos. 4:19.</p>
+<p>(1) pr. <i>a slaying</i>; hence <i>the flesh of slain animals, feasts</i>, Gen. 31:54; Eze. 39:17; Pro. 17:1, זִבְחֵי־רִיב <i>contentious feasts</i>.</p>
+<p>(2) <i>a sacrifice</i> [“whether the act of sacrificing or”], <i>an offering, a victim</i>. Opposed both to מִנְחָה a bloodless offering [when so contrasted], 1 Sa. 2:29; Psal. 40:7, and to עוֹלָה a burnt offering, holocaust; so that זֶבַח denotes sacrifices of which but a part were consumed, such as expiatory or eucharistic offerings, etc., Ex. 10:25; Lev. 17:8; Nu. 15:5, זֶבַח שְׁלָמִים a eucharistic offering, Lev. 3:1; 4:10, etc. It is also used in speaking generally of great and solemn sacrifices, and sacrificial feasts. זֶבַח הַיָּמִים an annual sacrifice, 1 Sam. 1:21; 20:6. זֶבַח מִשְׁפָּחָה a family sacrifice, 20:29; compare 9:12, 13; 16:3.</p>
+<p>(3) [<i>Zebah</i>], pr. n. of a Midianite king, Jud. 8:5; Ps. 83:12.</p>
+@@ new | ? | ? | זַבַּי
+<p><b>זַבַּי</b> [<i>Zabbai</i>], pr. n. m., Ezr. 10:28; Neh. 3:20 כתיב perhaps it is erroneously written for זַכַּי, which is found Ezr. 2:9; Neh. 7:14.</p>
+@@ new | ? | ? | זְבִידָה
+<p><b>זְבִידָה</b> see זְבוּדָּה.</p>
+@@ new | ? | ? | זְבִינָה
+<p><b>זְבִינָה</b> (“bought”), [<i>Zebinah</i>], pr. n. m., Ezr. 10:43.</p>
+@@ new | ? | ? | זָבַל
+<p><b>זָבַל</b>—(1) properly in my opinion, i. q. דָּבַל <span class="sc">to be round, to make round</span>, whence the Talmudic זֶבֶל, זָבָל round or globular dung, such as that of goats, or camels, Syr. and Arab. ܐܶܙܒܳܠ, زِبْلَةٌ.</p>
+<p>(2) <i>to inhabit</i> [to dwell with], (comp. דּוּר No. 2). Gen. 30:20, יִזְבְּלֵנִי “he will <span class="sp">inhabit</span> (together with) me,” i. e. he (my husband) will dwell with me; the idea of conjugal intercourse being conjoined: for verbs of dwelling joined with an accusative, imply dwelling together, see גּוּר, שָׁכַן.</p>
+<p>Derivatives, זְבוּל, זְבוּלוּן.</p>
+@@ new | ? | ? | זֶבֶל
+<p><b>זֶבֶל</b> see זְבוּל.</p>
+@@ new | ? | ? | זְבֻלוּן
+<p><b>זְבֻלוּן</b> see זְבוּלוּן.</p>
+@@ new | ? | ? | זְבַן
+<p><b>זְבַן</b> Chald. to procure for oneself, <span class="sc">to buy</span> (so Syr. and Samar.) Dan. 2:8, דִּי עִדָּנָא אַנְתּוּן זָבְנִין “that ye will gain the time,” i. e. ye seek delay (compare זְמָן). Hence pr. n. זְבִינָא.</p>
+@@ new | ? | ? | זָג
+<p><b>זָג</b> m. Nu. 6:4, <i>the skin of a grape</i>, clear and transparent. Its root is the following word.</p>
+@@ new | ? | ? | זָגַג
+<p><b>זָגַג</b> [an unused root] <span class="sc">to be clear, transparent</span>, compare Samar. זגג i. q. זָכַךְ <i>to be pure</i>, the Arabic زُجَاجٌ <i>glass</i>, i. q. זְכוֹכִית, Ch. זְגַג to be clear, transparent. [Derivative זָג.]</p>
+@@ new | ? | ? | זֵד
+<p><b>זֵד</b> m. (verb. adj. from זוּד, זִיד) <i>proud</i> (properly <i>swelling up, inflated</i>), with the connected idea of insolence and impiety (compare הָלַל No. 3, 4). Isa. 13:11; Jer. 43:2; Psal. 19:14; 119:21, 51, 69, 78, 85, 122.</p>
+@@ new | ? | ? | זָדוֹן
+<p><b>זָדוֹן</b> constr. זְדוֹן (as if from the root זָדָה=זִיד), with suff. זְדֹנְךָ, 1 Sa. 17:28; Jer. 49:16, <i>swelling, pride</i>; as joined with insolence and arrogance, <i>haughtiness</i>. Prov. 11:2; 13:10; 21:24, זְדוֹן לִבְּךָ “the haughtiness of the heart;” Jer. 49:16; Obad. 3; Deut. 17:12. As a concrete used of Babylon, as the mos haughty, Jer. 50:31, 32.</p>
+@@ new | ? | ? | זֶה
+<p><b>זֶה</b> with prefix בָּזֶה, לָזֶה, f. זֹאת, more rarely זֹה Ecc. 2:2; 5:15, 18; 7:23; 9:13; זוֹ Hosea 7:16; Psal. 132:12 (and in this place instead of the relative), once זֹאתָה Jer. 26:6 כתיב, plur. אֵלֶּה (which see).</p>
+<p>(1) <i>this</i>, a demonstrative pronoun, <i>hic, hæc, hoc</i>. Arabic ذَا, هٰذَا hic, Syr. ܗܳܕܶܐ hæc, Æth. ዝ፡ fem. ዛ፡ ዛት፡ Hence have sprung the Aramæan דִּי, דְּ and Æth. ዘ፡, which have become relatives. Corresponding to the Sanscrit <i>sas, sa, tat</i>. With regard to demonstratives generally beginning with the demonstrative letter <i>d</i>, or with the same sound sibilated, see above p. xc, A. [in the note after אֲשֶׁר] and to these may be added the German da.</p>
+<p>זֶה is placed either separately, or with a substantive; if the latter, it commonly, like an adjective, follows the substantive, and it has the article prefixed whenever the substantive itself has; as הַדָּבָר הַזֶּה this word; בַּיּוֹם הַזֶּה “in this day,” Gen. 7:11. In other places זֶה without the article is prefixed to a noun, and this takes place—(<i>a</i>) where the predicate of a proposition is contained in this pronoun, זֶה הַדָּבָר “this (is) the word, Ex. 35:4; Jud. 4:14.—(<i>b</i>) where the pronoun is</p>
+=== END LEAF 257 ===

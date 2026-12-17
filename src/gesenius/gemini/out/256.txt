@@ -1,0 +1,45 @@
+=== LEAF 256 ===
+@@ cont | ? | ? | ז
+<p>ז is interchanged—(a) with צ (<i>ts</i>) in זָעַק and צָעַק to cry out; עָלַז and עָלַץ to exult, to shout aloud; זָהָב gold; comp. צָהֹב tawny, yellow.—(b) with ס, שׂ, as זוּר and סוּר to go away; עָלַז, עָלַס to exult; בָּזָה, Syr. ܒܙܳܐ to despise; אָסוֹן damage, from אָסָה, أذَى to hurt. [Also with ד, e. g. בָּזַק and בָּדַק. Thes.]</p>
+@@ new | ? | ? | זָאַב
+<p><b>זָאַב</b> an unused root. Arab. ذَأَبَ to terrify, [“which I consider to be the same as צָהַב, זָהַב to be yellow or tawny, like gold.” Thes.], whence perh. זְאֵב.</p>
+@@ new | ? | ? | זְאֵב
+<p><b>זְאֵב</b> (with Tsere impure) m.—(1) <i>a wolf</i>, because it frightens the flock (unless the verb be a denominative). [“So called from its tawny and yellow colour.” Thes.] Arab. ذِئْبٌ, Syr. ܕܺܐܒܳܐ. Gen. 49:27; Isa. 11:6; 65:25; Jer. 5:6, זְאֵבֵי עֶרֶב “evening wolves,” those which go forth to prowl at evening. Hab. 1:8; Zeph. 3:3, comp. λύκοι νυκτερινοί, Oppian. Cyneget. iii. 206, νυκτιπόροι ibid. i. 440.</p>
+<p>(2) [<i>Zeeb</i>], pr. n. of a Midianite prince, Jud. 7:25; 8:3; Ps. 83:12.</p>
+@@ new | ? | ? | זֹאת
+<p><b>זֹאת</b> <i>this</i>, fem. of the pronoun זֶה, which see.</p>
+@@ new | ? | ? | זָבַב
+<p><b>זָבַב</b> an unused root [“onomatopoetic i. q. דָּמַם to murmur, to hum, to buzz; Germ. summen; whence זְבוּב a fly, from its buzzing; like Lat. <i>musca</i>, from μύζω, <i>musso</i> (<i>mussito</i>); Bochart compares”] Arab. ذَبَّ to float, to hover, to move oneself about in the air; as applied to flying insects, compare דָּבַב to creep on the ground, used of reptiles. The former may be expressed in German, in der Luft wimmeln (schwärmen), the latter auf der Erde wimmeln. [“But this Arabic root is secondary.” Thes.]</p>
+<p>Hence are derived זְבוּב, זְבַי.</p>
+@@ new | ? | ? | זָבַד
+<p><b>זָבַד</b> once, Gen. 30:20, <span class="sc">to endow, to bestow a gift</span>; rightly rendered by the LXX. δεδώρηται. Vulg. <i>dotavit</i>. Comp. Ch., Saad., Abulw. In Arab. زَبَدَ has the same signification, see Jeuhari in Schult. Origg. Hebr. tom. i. page 49. Schultens is not to be followed in supposing this word to be only used by the Arabs of a gift of small value, and thus he has devised a new and abstruse explanation. This root is not found as such in Syriac, (see however Palmyr. Inscr. No. 4, line 5,) but the Zabians have the noun ܐܺܝܙܒܳܕܳܐ gift, see Cod. Nasar. iii. p. 26. The many proper names derived from this word, manifest its more frequent use in Hebrew.</p>
+<p>Besides the words which follow immediately, see זָבוּד, זְבוּדָּה, יוֹזָבָד, אֶלְזָבָד.</p>
+@@ new | ? | ? | זֶבֶד
+<p><b>זֶבֶד</b> m. <i>a gift, dowry</i>, ibid.</p>
+@@ new | ? | ? | זָבָד
+<p><b>זָבָד</b> (“<i>gift</i>”), [<i>Zabad</i>], pr. n. m.—(1) 1 Ch. 2:36.—(2) 1 Ch. 7:21.—(3) ibid. 11:41.—(4) 2 Ch. 24:26. In the parallel passage, 2 Ki. 12:22, it is יוֹזָכָר.</p>
+@@ new | ? | ? | זַבְדִּי
+<p><b>זַבְדִּי</b> (probably for זְבַדְיָה “the gift of Jehovah”), [<i>Zabdi</i>], pr. n. m.—(1) Josh. 7:1, in the parallel passage, 1 Ch. 2:6, זִמְרִי.—(2) 1 Ch. 8:19.—(3) 1 Ch. 27:27.—(4) Neh. 11:17.</p>
+@@ new | ? | ? | זַבְדִּיאֵל
+<p><b>זַבְדִּיאֵל</b> (“the gift of God”), [<i>Zabdiel</i>], pr. n. m. Neh. 11:14; comp. Σαβδιήλ, 1 Mac. 11:17.</p>
+@@ new | ? | ? | זְבַדְיָה
+<p><b>זְבַדְיָה</b> (“the gift of Jehovah”), <i>Zebediah</i> (Gr. Ζεβεδαῖος), pr. n. of several men, 1 Ch. 8:15, 17; 12:7; 27:7; Ezr. 8:8; 10:20.</p>
+@@ new | ? | ? | זְבַדְיָהוּ
+<p><b>זְבַדְיָהוּ</b> (<i>id.</i>) pr. n. m.—(1) 1 Ch. 26:2.—(2) 2 Ch. 17:8.—(3) 2 Ch. 19:11.</p>
+@@ new | ? | ? | זְבוּב
+<p><b>זְבוּב</b> m. <i>a fly</i>, from the root זָבַב. Isa. 7:18; Ecc. 10:1, זְבוּבֵי מָוֶת “flies of death,” i. e. deadly, or poisonous [“<i>dead</i>, not poisonous, which is not in accordance with the context.” Thes.]; בַּעַל זְבוּב the lord of flies, see בַּעַל No. 5, letter <i>b</i>. [“Arab. ذُبَابٌ, Ch. דִּבָּבָא <i>id.</i>”]</p>
+@@ new | ? | ? | זָבוּד
+<p><b>זָבוּד</b> (“given,” [“a gift bestowed, sc. by God”]), [<i>Zabud</i>], pr. n. m. 1 Ki. 4:5.</p>
+@@ new | ? | ? | זַבּוּד
+<p><b>זַבּוּד</b> (<i>id.</i>) [<i>Zabbud</i>], Ezr. 8:14 כתיב.</p>
+@@ new | ? | ? | זְבוּדָה
+<p><b>זְבוּדָה</b> (“given”), [<i>Zebudah</i>], pr. n. f. 2 Ki. 23:36 קרי, but כתיב is זְבִידָה.</p>
+@@ new | ? | ? | זְבֻל
+<p><b>זְבֻל</b> and <b>זְבוּל</b> [root זָבַל], m.—(1) <i>habitation, residence</i>, especially of God. 1 Ki. 8:13; 2 Ch. 6:2; Ps. 49:15; Isa. 63:15; Hab. 3:11, שֶׁמֶשׁ יָרֵחַ עָמַד זְבֻלָה “the sun (and) moon stand still in their <span class="sp">habitation</span>,” i. e. retain their place in the heavens [“i. e. hide themselves, do not shine”]. Compare what has been said under מַזָּלוֹת.</p>
+<p>(2) [<i>Zebul</i>], pr. n. m. Jud. 9:28.</p>
+@@ new | ? | ? | זְבוּלוּן
+<p><b>זְבוּלוּן</b>, <b>זְבוּלֻן</b>, <b>זְבֻלוּן</b> (“habitation”), Gen. 30:20, [<i>Zebulun</i>], pr. n.—(1) of the tenth son of Jacob whom he had by Leah.—(2) of the tribe of Zebulun, whose limits are described Josh. 19:10—16. The Gentile noun is זְבוּלֹנִי from the form זְבוּלוּן, Num. 26:27.</p>
+@@ new | ? | ? | זָבַח
+<p><b>זָבַח</b> (a root kindred to טָבַח, Arab. ذَبَحَ, Syr. ܕܒܰܚ, Zab. ܕܒܰܚ and ܐܶܕܒܰܚ, Æth. ዝብሐ : Perhaps the same root is found in the Greek σφάσσω, σφάζω, i. e. ΣΦΑΓ). [fut. יִזְבַּח].</p>
+<p>(1) <span class="sc">to slaughter animals</span>, Gen. 31:54; 1 Sa. 28:24; 1 Ki. 19:21; Eze. 39:17.</p>
+=== END LEAF 256 ===

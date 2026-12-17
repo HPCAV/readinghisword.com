@@ -1,0 +1,38 @@
+=== LEAF 169 ===
+@@ cont | ? | ? | בַּת־רַבִּים
+<p>difference, for the pr. n. would be taken from the nature of the place. [Root בָּתַר.]</p>
+@@ new | ? | ? | בָּתַת
+<p><b>בָּתַת</b> an unused root. Arabic بَتَّ I. IV. <i>to cut, to cut off, to break off</i> (comp. under the root בָּדַד No. I.); بَتٌّ <i>something broken off, destroyed</i>; بَتَّةً and اَلْبَتَّةَ <i>quite, altogether</i>. In Hebrew it appears to have denoted—</p>
+<p>(1) <i>to define</i>, i. e. <i>to measure</i>; whence בַּת a measure.</p>
+<p>(2) <i>to cut any thing off, to put an end to a thing, to lay waste altogether</i>, i. q. כָּלָה; whence בָּתָה, בַּתָּה.</p>
+@@ new | ? | ? | ג
+<p><b>ג</b> <i>Gimel</i> (גִּימֶל), the third letter of the alphabet, when used as a numeral, i. q. <i>three</i>. Its name differs only in form from גָּמָל <i>camel</i>; and its figure in the Phœnician monuments (<span class="fig">[figure]</span>, <span class="fig">[figure]</span>), on the coins of the Maccabees, and in the Æthiopic alphabet (ገ), bears a resemblance to the neck of the camel. The Greeks received this letter from the Phœnicians, and by turning the head to the right, made it Γ.</p>
+<p>As being the softest of the palatals (גִיכַק) except Yod, it is often <i>interchanged</i> with the harder ones כ and ק; both within the limits of the Hebrew language itself, and as found by a comparison with cognate languages, see גָּדִישׁ, جَدَسٌ, كَدِيسٌ a heap of sheaves; גָּפְרִית, ܟܶܒܪܺܝܬܳܐ, كِبْرِيتٌ sulphur; גָּנַן and כָּנַן to cover, to protect; גָּנַז and כָּנַס, كَنَزَ to collect, to heap up; רָגַל and רָכַל to run up and down; גָּבִיעַ, قَبْعَةٌ calix of flowers; גָּדַד, جَدَّ and قَدَّ to cut; שָׁקַד, ܫܶܓܕܳܐ almond.</p>
+<p>More rarely it passes over—(2) into <i>gutturals</i>, which are less allied; namely, ע see גָּרָה, גָּמַץ, and ח, as אֶפְרֹחַ, ܦܶܪܚܳܐ young of birds, comp. אָחַח.</p>
+@@ new | ? | ? | גֵּא
+<p><b>גֵּא</b> adj. (for גֵּאֶה, from the root גָּאָה), m. <i>proud, arrogant</i>, Isa. 16:6.</p>
+@@ new | ? | ? | גָּאָה
+<p><b>גָּאָה</b> fut. יִגְאֶה a poetical word.</p>
+<p>(1) <span class="sc">to lift oneself up, to increase</span>, used of water rising up, Eze. 47:5; of a plant growing, Job 8:11.—Job 10:16, וְיִגְאֶה כַּשַּׁחַל תְּצוּדֵנִי “and (if) it (my head) <span class="sp">raise itself up</span>, as a lion thou wouldest hunt me.”</p>
+<p>(2) Metaph. <i>to be exalted, magnificent</i>, of God, Ex. 15:1, 21. In the derivatives it is applied—</p>
+<p>(3) <i>to honour</i> (see גָּאוֹן No. 1), and—</p>
+<p>(4) <i>to pride and arrogance</i>, see גַּאֲוָה and גָּאוֹן No. 3. (Syr. Pael ܐܰܓܺܝ to decorate, to make magnificent. Ethpael, to boast oneself; ܐܰܓܺܝܳܐ, ܐܰܓܳܝܳܐ adorned, magnificent.) In the signification of pride, it accords with the Gr. γαίω.</p>
+<p>Derivatives follow, except גֵּא, גֵּוָה No. II.</p>
+@@ new | ? | ? | גֵּאֶה
+<p><b>גֵּאֶה</b> adj.—(1) <i>lifted up, high</i>, Isa. 2:12. Job 40:11, 12, רְאֵה כָל־גֵּאֶה וְהַשְׁפִּילֵהוּ “behold every thing that is high, and bring it low.”</p>
+<p>(2) <i>proud, arrogant</i>, Jer. 48:29. Pl. גֵּאִים the proud, often with the adjoined notion of impiety; as elsewhere, meekness and a humble spirit include the idea of piety (see עָנָו). Psa. 94:2; 140:6; Pro. 15:25; 16:19. LXX. ὑπερήφανοι, ὑβρισταί.</p>
+@@ new | ? | ? | גֵּאָה
+<p><b>גֵּאָה</b> f. <i>pride, arrogance</i>, Pro. 8:13.</p>
+@@ new | ? | ? | גְּאוּאֵל
+<p><b>גְּאוּאֵל</b> (“majesty of God”), [<i>Geuel</i>], pr. n. m. Nu. 13:15.</p>
+@@ new | ? | ? | גַּאֲוָה
+<p><b>גַּאֲוָה</b> f. pr. elevation (from גָּאָה), hence—</p>
+<p>(1) <i>magnificence, majesty</i>, as of God, Deu. 33:26; Ps. 68:35.</p>
+<p>(2) <i>ornament, splendour</i> (Pracht), Job 41:7; Deu. 33:29.</p>
+<p>(3) <i>pride, arrogancy</i>. Psa. 73:6, לָכֵן עֲנָקַתְמוֹ גַאֲוָה “therefore <span class="sp">pride</span> clothes their neck,” i. e. they are elated with pride. A stiff neck being regarded as the seat of pride. Ps. 31:24; Pro. 14:3; Isa. 9:8; 13:3, 11; 16:6; 25:11. Used of the sea, Psa. 46:4, “the mountains quake at its pride.”</p>
+@@ new | ? | ? | גְּאוּלִים
+<p><b>גְּאוּלִים</b> m. plur. (of the form עֲשׁוּקִים, קְדוּמִים), <i>redemptions, redemption</i>. Isa. 63:4, שְׁנַת גְּאוּלַי “the year of my redemption,” i. e. in which I will redeem my people. So LXX., Vulg., Syr. Commonly taken as “the year of my redeemed ones.”</p>
+@@ new | ? | ? | גָּאוֹן
+<p><b>גָּאוֹן</b> const. גְּאוֹן, once pl. גְּאוֹנִים (from the root גָּאָה), Eze. 16:56, pr. elevation; hence—</p>
+<p>(1) <i>sublimity, majesty</i>, of God, Ex. 15:7; Isa. 2:10, 19, 21; 24:14, בִּגְאוֹן צָהֲלוּ “they sing with joy of the majesty of Jehovah.” Job 37:4, קוֹל גְּאוֹנוֹ “his sublime voice,” thunder. Job 40:10, עֲדֵה־נָא גָאוֹן וָגֹבַהּ “deck thyself, now, with majesty and magnificence.” Mic. 5:3.</p>
+=== END LEAF 169 ===

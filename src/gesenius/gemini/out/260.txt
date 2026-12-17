@@ -1,0 +1,45 @@
+=== LEAF 260 ===
+@@ cont | ? | ? | זוּד
+<p><span class="sc">Hiphil</span>—(1) <i>to cook</i> (see Kal. No. 1), <i>to prepare by cooking</i>. Gen. loc. cit. וַיָּזֶד יַעֲקֹב נָזִיד “and Jacob sod pottage.” LXX. ἔψησε δὲ Ἰακὼβ ἕψημα.</p>
+<p>(2) <i>to act insolently, fiercely, wickedly</i>, especially in speaking of those who sin knowingly and purposely against the precepts of God. Deut. 1:43; 17:13; Neh. 9:16, 29; followed by a gerund, Deut. 18:20; followed by עַל before the person, Ex. 21:14, כִּי־יָזִד אִישׁ עַל־רֵעֵהוּ לְהָרְגוֹ בְעָרְמָה “if a man act fiercely against his neighbour, by slaying him with subtlety.” Neh. 9:10.</p>
+<p>Derivatives זָד, זָדוֹן, זֵידוֹן.</p>
+@@ new | ? | ? | זוּד
+<p><b>זוּד</b> Ch. id. <span class="sc">Aphel</span> inf. הֲזָדָה i. q. Heb. Hiph. No. 2, <i>to act insolently or violently</i>, Dan. 5:20.</p>
+@@ new | ? | ? | זָוָה
+<p><b>זָוָה</b> an unused root. Arab. زَوَى <i>to hide, to conceal</i>, VII. to hide oneself, to betake oneself to a corner; in Hebrew also it probably signified <i>to lay up, to preserve</i>.</p>
+<p>Derivatives זָוִית and מֶזֶו.</p>
+@@ new | ? | ? | זָוַז
+<p><b>זָוַז</b> an unused root.—(1) pr. i. q. Ch. זוּז <i>to move oneself about</i>. [“Talmud. id.”] Hence מְזוּזָה and זִיז No. 1.</p>
+<p>(2) From swiftness of motion it is figuratively applied to shining or radiating (comp. זִיץ and the very similar series of significations of זָרַר), hence <i>to spout forth like rays or in streams</i> (speaking of milk), and the noun זִיז a full breast. [Note, in Thes. the order of these meanings is reversed.]</p>
+@@ new | ? | ? | זוּזִים
+<p><b>זוּזִים</b> Gen. 14:5 [<i>Zuzims</i>], pr. n. of a nation, the aborigines of the land of the Ammonites, inhabiting the borders of Palestine, perhaps the same as the זַמְזֻמִּים (which see). LXX. ἔθνη ἰσχυρά, so also Syr., Onk. Syr. [“Perhaps so called from the fertility of their country.”]</p>
+@@ new | ? | ? | זוֹחֵת
+<p><b>זוֹחֵת</b> [<i>Zoheth</i>], pr. n. m. 1 Ch. 4:20. No root from which this name can be derived is found in Hebrew, or in the cognate dialects.</p>
+@@ new | ? | ? | זָוִיָּה
+<p><b>זָוִיָּה</b> or <b>זָוִית</b> (with Kametz impure), only found in the plural זָוִיּוֹת f. <i>a corner</i>, from the root זָוָה. (Syr. ܙܰܘܺܝܬܳܐ, Arab. زَاوِيَةٌ). It is used in speaking of the corners of the altar, Zec. 9:15, and by metonymy, of the corner columns of a palace [why not of the corner stones themselves?], Psalm 144:12, בְּנוֹתֵינוּ כְזָוִיֹּת מְחֻטָּבוֹת literally “our daughters like corner columns (beautifully) carved.” Caryatides are to be understood, so often found in Egyptian architecture. Aqu. ὡς ἐπιγώνια. Vulg. <i>quasi anguli</i>. [There is no need to suppose in this passage any such allusion to be intended; corner stones of strength and beauty are simply spoken of.]</p>
+@@ new | ? | ? | זוּל
+<p><b>זוּל</b> (1) i. q. אָזַל <span class="sc">to pour out</span>, once, Isa. 46:6, הַזָּלִים זָהָב מִכִּיס “pouring out (i. e. lavishing) gold from the bag.” (Arab. زَالَ IV. to make light of.)</p>
+<p>(2) <i>to remove, to take away</i>, compare Arab. زَالَ Med. Waw and Ye, to take away; intransitively, i. q. <i>to go away, to desist, to fail</i>. Hence זוּלָה.</p>
+<p>[<span class="sc">Hiphil</span> הֵזִיל for הִזִּיל (comp. the roots לִין, נוּחַ, סוּת, מוּל, and Gesen. Gram. § 71, note 9), <i>to make light of, to despise</i>, comp. Kal. No. 1. Lam. 1:8. Thes.]</p>
+@@ new | ? | ? | זוּלָה
+<p><b>זוּלָה</b> f. <i>taking away, putting aside</i>, only found in const. זוּלַת, and with suff. זוּלָתֵךְ, זוּלָתִי as a preposition <i>besides, save, except</i>, e. g. זוּלָתִי <i>besides me</i>, properly <i>I being removed</i>, or more closely still, <i>the removing of me, through the removing of me</i>. 2 Ki. 24:14; Isaiah 45:5, 21, etc. Sometimes with Yod parag. זוּלָתִי for זוּלַת Deut. 1:36; 4:12. Once as a conjunction, for זוּלַת אֲשֶׁר <i>except that, unless that</i>, 1 Ki. 3:18.</p>
+@@ new | ? | ? | זוּן
+<p><b>זוּן</b> unused in Kal. Chald., Syr., and Sam. <span class="sc">to nourish, to feed, to give food</span>.</p>
+<p><span class="sc">Hophal</span>, Jer. 5:8, סוּסִים מוּזָנִים כתיב, <i>fed horses</i>, i. e. fat. The קרי has מְיֻזָּנִים, which, according to Schultens, is derived from וָזַן, وزن in this sense: <i>ponderibus instructi (pondera</i> i. q. <i>testes</i> e. g. Catull. lxii. 5. Stat. Silv. iii. iv. 77), <i>bene vasati</i>. LXX. ἵπποι θηλυμανεῖς. Hence מָזוֹן.</p>
+@@ new | ? | ? | זוּן
+<p><b>זוּן</b> Chald. id.</p>
+<p><span class="sc">Ithpeal</span>, fut. יִתְּזִין pass. Dan. 4:9.</p>
+<p>Derivative מָזוֹן.</p>
+@@ new | ? | ? | זוֹנָה
+<p><b>זוֹנָה</b> f. <i>a harlot, prostitute</i>, part. fem. from the root זָנָה which see.</p>
+@@ new | ? | ? | זוּעַ
+<p><b>זוּעַ</b> (frequently used in Syr., Chald. and Zabian), i. q. Gr. σείω, σεύω (compare נ֫וּעַ <i>νεύω</i>), <i>to shake, to agitate</i> (see Pilpel, and זְוָעָה), in <span class="sc">Kal</span> intransitive <span class="sc">to be shaken</span>, hence—</p>
+<p>(1) <i>to move oneself</i>, Est. 5:9.</p>
+<p>(2) <i>to tremble, to shake</i>, Ecc. 12:3.</p>
+<p><span class="sc">Pilpel</span> part. מְזַעְזֵעַ <i>to agitate, to trouble</i>, Hab. 2:7 (Aram. and Arabic id.)</p>
+<p>The derivatives follow, except יְזַע sweat [which in Thes. is referred to יָזַע; also זֵיעַ].</p>
+@@ new | ? | ? | זוּעַ
+<p><b>זוּעַ</b> Chald. <i>to tremble, to fear</i>, followed by מִן Part. זָאֵיִן or according to קרי זָיְעִין Dan. 5:19; 6:27.</p>
+@@ new | ? | ? | זְוָעָה
+<p><b>זְוָעָה</b> f. (from זוּעַ with the Vav moveable).</p>
+=== END LEAF 260 ===

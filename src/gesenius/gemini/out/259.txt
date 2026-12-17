@@ -1,0 +1,30 @@
+=== LEAF 259 ===
+@@ cont | ? | ? | זָהַר
+<p><span class="sc">Hiphil</span> הִזְהִיר—(1) <i>to make to shine</i>. Metaph.—(a) <i>to teach</i> (lehren), construed with acc. both of person and thing, Ex. 18:20; <i>to warn</i> (belehren), construed with acc. of pers. 2 Ch. 19:10.—(b) <i>to admonish, to dissuade</i> from any thing, 2 Ki. 6:10; followed by מִן (warnen vor etwas), Lev. 15:31. [But see נָזַר Hiphil.] Eze. 3:18, לְהַזְהִיר רָשָׁע מִדַּרְכּוֹ הָרְשָׁעָה “to dehort the wicked from his evil way.” But Eze. 3:17; 33:7, הִזְהַרְתָּ אֹתָם מִמֶּנִּי “thou shalt admonish them from me,” by my authority; Germ. <i>von mir, von meinetwegen</i>. (Syr. Pa. and Aph., Chald. Aph. id.)</p>
+<p>(2) intrans. <i>to shine forth, to be brilliant</i>, properly <i>to give forth light</i>, Dan. 12:3. Ch. אַזְהַר id.</p>
+<p><span class="sc">Niphal</span>, <i>to be taught, to be admonished</i>; also <i>to take warning, to accept admonition</i>, Ecc. 4:13; Eze. 33:4, 5, 6. Followed by מִן Ecc. 12:12.</p>
+@@ new | ? | ? | זְהַר
+<p><b>זְהַר</b> Ch. id. part. pass. זְהִיר <i>admonished, cautious</i>, Ezr. 4:22. (Syr. Ethpe. to take heed, to be watchful about any thing.)</p>
+@@ new | ? | ? | זֹהַר
+<p><b>זֹהַר</b> m. <i>brightness</i> (of the sky), Eze. 8:2; Dan. 12:3.</p>
+@@ new | ? | ? | זִו
+<p><b>זִו</b> m. i. q. זִיו (which indeed is the reading of many copies), for זְהִיו (from the root זָהָה), <i>splendour</i>, especially of flowers, whence comes the name of <i>the second Hebrew month</i>, [<i>Zif</i>], from the new moon of May to that of June, (according to the Rabbins from the new moon of April to that of May), as though it were <i>the month of flowers</i>; 1 Ki. 6:1, 37; Chald. יֶרַח זִיו נִיצָנַיָּא the month of the splendour of flowers. In Chaldee, Syriac and Arabic, the same month is called, אִיָּר, ܐܺܝܳܪ, اَيَّار, also from splendour. Compare German Lenz, Sued. <i>Glenz</i>, spring; likewise named from splendour, brightness.</p>
+@@ new | ? | ? | זֹו
+<p><b>זֹו</b> see זֹה.</p>
+@@ new | ? | ? | זוּ
+<p><b>זוּ</b> comm. i. q. זֶה and זֹאת.</p>
+<p>(1) demonstr. pron. Ps. 12:8; Hab. 1:11, זוּ כֹחוֹ לֵאלֹהוֹ “<span class="sp">this</span> his strength (is) for a god to him.” More frequently also—</p>
+<p>(2) it is used as a relative, Ex. 15:13; Ps. 9:16; 142:4, and thus as a sign of relation, Isa. 43:21; 42:24, זוּ חָטָאנוּ לוֹ “against <span class="sp">whom</span> we have sinned.”</p>
+<p>(In the Talmud זוּ not unfrequently is used for זֶה, and also in its compounded forms. The Tayitic Arabs are accustomed to use ذُو for اَلَّذِى; see Schult. ad Har. ii. p. 75.)</p>
+@@ new | ? | ? | זוּב
+<p><b>זוּב</b> (1) <span class="sc">to flow</span>, properly used of water. Psalm 78:20; 105:41; Isa. 48:21. It is also often used of the female catamenia, Lev. 15:25, or of seminal emission or gonorrhœa of males, Lev. 15:2. <i>To flow with any thing</i> is also, by an idiom of the language, used of things or persons, in or from which any thing flows, as a woman in her menstrual flow, Lev. 15:19; a man suffering from gonorrhœa, Lev. 15:4, seq.; 22:4; Nu. 5:2; 2 Sam. 3:29; it is especially thus used of affluence and abundance, with acc. of the thing with which anything abounds. Ex. 3:8, אֶרֶץ זָבַת חָלָב וּדְבָשׁ “a land flowing with (i. e. abounding in) milk and honey.” Verse 17; 13:5; 33:3; Lev. 20:24; Nu. 13:27; 14:8; 16:14. [“Not followed by an object, Jer. 49:4, זָב עִמְקֵךְ ‘thy valley flows,’ sc. with blood.” Thes.]</p>
+<p>(2) <i>to flow away, to pine away, to die</i>. Lam. 4:9.</p>
+<p>Aram. ܕܽܘܒ, דּוּב to flow, <i>to flow away, to become liquid</i>. Arab. ذَابَ to pine away with hunger or sickness. See under the root דָּאַב.</p>
+@@ new | ? | ? | זוֹב
+<p><b>זוֹב</b> m. <i>a flowing, discharge</i>, as of semen, <i>gonorrhœa benigna</i>, Levit. 15:2—15; of menstrual blood, Lev. 15:19, seq.</p>
+@@ new | ? | ? | זוּד
+<p><b>זוּד</b> or <b>זִיד</b> (1) i. q. the kindred root דּוּד <span class="sc">to boil, to boil over</span> (speaking of water), onomatopoetic like the German <i>sieden</i>, the English <i>to seethe</i>, Greek ζέω, whence ζύθος (Sud, Absud), compare the similar σίζω. See Niph. and Hiph. No. 1. Hence <i>to over-flow</i> (speaking of boiling water).</p>
+<p>(2) Like the Gr. ζέω and Lat. <i>ferveo</i>, it is transferred to the violence or fierceness of a passionate mind (compare רָתַח, Arab. فَارَ and Schultens, Opp. Min. p. 80), and thus to insolence and wickedness. Hence <i>he acted insolently, proudly, or wickedly towards</i> any one, followed by עַל Ex. 18:11; אֶל Jer 50:29. In this signification צָדָה is a kindred root.</p>
+<p>In Arabic both the roots زَادَ Med. Waw and زَادَ Med. Ye, have significations derived from boiling and cooking, but these are only secondary. The former (for زَوَدَ) is, <i>to prepare provision for a journey</i>, زَادٌ food for a journey, from the idea of cooking, vom Zukochen zur Reise; the latter (for زَيَدَ) <i>to increase, to exceed</i>, from the idea of overflowing. [See זוּד in Thes.]</p>
+<p><span class="sc">Niphal</span>, part. נָזִיד (from the form זִיד comp. Lehrg p. 411, for it is by no means necessary to suppose another root נָזַד [although to assume such a root could hardly be regarded as inaccurate]), <i>something cooked, pottage</i>. Gen. 25:29.</p>
+=== END LEAF 259 ===
