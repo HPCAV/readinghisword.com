@@ -110,7 +110,7 @@
   function ilAttrs() { return textLang() === "he" ? ' lang="he" dir="rtl"' : ' lang="grc" dir="ltr"'; }
   // Commentaries offered for the current chapter: only those with something to say on it
   // (a chapter introduction or at least one verse note). Dick Clark's outlines come last,
-  // wherever one of his lessons covers the chapter.
+  // wherever one of his lessons covers the chapter (first, for readers with no commentary in their own language).
   function hasCommHere(cid) {
     var ch = state.chapter;
     if (!ch || ch.missing) return false;
@@ -126,7 +126,10 @@
     // with Dick's outlines at the end of the English group, then the rest; the usual order within each group
     var ul = String(I18N.lang || "en").split("-")[0];
     if ((state.mode === "range" && state.range ? lessonsInRange() : lessonsForChapter()).length) list = list.concat([DICK]);
-    var rank = function (c) { var l = c.lang || "en"; return l === ul ? 0 : l === "en" ? 1 : 2; };
+    // Dick, Dec 17, 2026: where no commentary here is in the reader's language, his (translated) outlines come first,
+    // so every language has at least one free commentary of its own
+    var dickFirst = ul !== "en" && !list.some(function (c) { return c.lang === ul; });
+    var rank = function (c) { if (c === DICK && dickFirst) return -1; var l = c.lang || "en"; return l === ul ? 0 : l === "en" ? 1 : 2; };
     return list.map(function (c, i) { return [rank(c), i, c]; }).sort(function (x, y) { return x[0] - y[0] || x[1] - y[1]; }).map(function (x) { return x[2]; });
   }
   function commInfo(cid) {
@@ -138,7 +141,7 @@
   var DEFAULT_COMM = "henry";   // Dick, Dec 4, 2026: Matthew Henry unless the reader picks another
   function effComm() {
     var list = commsHere(), ul = String(I18N.lang || "en").split("-")[0];
-    var own = list.filter(function (c) { return c.lang && c.lang === ul; })[0];
+    var own = list.filter(function (c) { return c.lang && c.lang === ul; })[0] || (ul !== "en" && list[0] === DICK ? DICK : null);
     var pref = state.comm || (own ? own.id : DEFAULT_COMM);
     if (commOff()) return null;
     if (list.some(function (c) { return c.id === pref; })) return pref;
@@ -186,7 +189,7 @@
       else al.hidden = true;
       return;
     }
-    if (cid === HITN.id) { al.hidden = true; return; }
+    if (isD43(cid) || isRashiTr(cid)) { al.hidden = true; return; }
     al.href = "commentary.html#" + cid + "/" + curBook().slug + "/" + state.c;
     al.textContent = T("readXOn", (info && info.name) || T("thisComm"), curName() + " " + state.c);
     al.hidden = false;
@@ -199,57 +202,140 @@
   // Same site since the move to readinghisword.com/study/; across sites only from the old subdomain or a preview.
   var OUTLINE_SITE = /(^|\.)study\.readinghisword\.com$|claude/.test(location.hostname) || location.protocol === "file:" ? "https://readinghisword.com" : location.origin;
   var DICK = { id: "dick", name: "Dick Clark", author: "Dick Clark", bio: "commentators/dick-clark.html", license: T("pdCC0") };
-  /* ---------- Hindi verse notes and study questions (Dick, Dec 9, 2026: Hindi is a priority, for a seminary in New Delhi) ----------
-     Bridge Connectivity Solutions' translationNotes and translationQuestions (Door43, CC BY-SA 4.0), converted by
-     scripts/hindi_resources.py into data/hi/tn/<book>/<chapter>.json, are merged into the chapter as one more commentary,
-     so the commentary panel, verse highlighting and printing treat them like the others. */
-  var HITN = { id: "hitn", name: "हिंदी टिप्पणियाँ (अनुवाद टिप्पणियाँ)", author: "Bridge Connectivity Solutions", lang: "hi",
-    license: "Bridge Connectivity Solutions, Door43 · CC BY-SA 4.0" };
-  var hiIndex = null;
-  function hiChapters(slug) {
-    if (!hiIndex) hiIndex = getX("data/hi/index.json").then(function (x) { return x || {}; });
-    return hiIndex.then(function (ix) { var e = ix[slug] || { n: [], q: [] }; return e.n.concat(e.q); });
+  /* ---------- Door43 verse notes and study questions in Hindi, Telugu and Tamil ----------
+     (Dick, Dec 9 and 11, 2026: Hindi, Telugu and Tamil are priorities, and the Study Tools must be fully featured in each.)
+     Open translationNotes, translationQuestions and translationWords (Door43, CC BY-SA 4.0), converted by
+     scripts/door43_resources.py into data/<lang>/tn/<book>/<chapter>.json, are merged into the chapter as one more
+     commentary per language, so the commentary panel, verse highlighting and printing treat them like the others.
+     To add a language: build its data/<lang>/, add it here, and give its pack in i18n.js d43Notes, d43Dict and d43Qs. */
+  var D43_BY = { hi: "Bridge Connectivity Solutions", te: "Bridge Connectivity Solutions",
+    ta: "Door43 World Missions Community, Bridge Connectivity Solutions" };
+  var D43_LANGS = Object.keys(D43_BY);
+  function d43Str(l, k) { var p = I18N.STR && I18N.STR[l]; return p && p[k] != null ? p[k] : ""; }
+  function d43Lic(l) { return D43_BY[l] + ", Door43 · CC BY-SA 4.0"; }
+  var D43 = D43_LANGS.map(function (l) {   // ids hitn, tetn, tatn
+    return { id: l + "tn", name: d43Str(l, "d43Notes") || l + " notes", author: D43_BY[l], lang: l, license: d43Lic(l), d43: l };
+  });
+  function isD43(cid) { return D43.some(function (c) { return c.id === cid; }); }
+  var d43Index = {};
+  function d43Chapters(l, slug) {
+    if (!d43Index[l]) d43Index[l] = getX("data/" + l + "/index.json").then(function (x) { return x || {}; });
+    return d43Index[l].then(function (ix) { var e = ix[slug] || { n: [], q: [] }; return e.n.concat(e.q); });
   }
-  function hiNoteHtml(n) {
+  function d43NoteHtml(n) {
     return (n[1] ? '<p class="hin-q"><span lang="' + (curBook().t === "ot" ? "he" : "grc") + '">' + n[1] + "</span></p>" : "") + n[2];
   }
-  function hiQsHtml(qs) {
-    return qs.length ? '<div class="hin-tq"><p class="hin-tq-h">अध्ययन प्रश्न</p>' + qs.map(function (q) {
+  function d43QsHtml(l, qs) {
+    return qs.length ? '<div class="hin-tq"><p class="hin-tq-h">' + esc(d43Str(l, "d43Qs")) + "</p>" + qs.map(function (q) {
       return "<details><summary>" + q[1] + "</summary><p>" + q[2] + "</p></details>";
     }).join("") + "</div>" : "";
   }
-  function hiMerge(ch) {
-    if (!ch || ch.missing || ch.hiDone) return ch;
+  function d43MergeOne(ch, l) {
+    var cid = l + "tn", wrap = function (h) { return '<div lang="' + l + '">' + h + "</div>"; };
     var slug = curBook().slug, rg = ch.verseOnly ? (ch.range || { c1: state.c, c2: state.c }) : { c1: ch.chapter || state.c, c2: ch.chapter || state.c };
-    return hiChapters(slug).then(function (have) {
+    return d43Chapters(l, slug).then(function (have) {
       var cs = []; for (var c = rg.c1; c <= rg.c2; c++) if (have.indexOf(c) >= 0) cs.push(c);
-      if (!cs.length) { ch.hiDone = true; return ch; }
-      return Promise.all(cs.map(function (c) { return getX("data/hi/tn/" + slug + "/" + c + ".json").then(function (d) { return [c, d]; }); })).then(function (got) {
+      if (!cs.length) return;
+      return Promise.all(cs.map(function (c) { return getX("data/" + l + "/tn/" + slug + "/" + c + ".json").then(function (d) { return [c, d]; }); })).then(function (got) {
         got.forEach(function (g) {
           var c = g[0], d = g[1]; if (!d) return;
           var byV = {};
           (d.n || []).forEach(function (n) { (byV[n[0]] = byV[n[0]] || { n: [], q: [] }).n.push(n); });
           (d.q || []).forEach(function (q) { (byV[q[0]] = byV[q[0]] || { n: [], q: [] }).q.push(q); });
           if (ch.verseOnly) {
-            ch.notes = ch.notes || {}; var list = ch.notes.hitn = ch.notes.hitn || [];
+            ch.notes = ch.notes || {}; var list = ch.notes[cid] = ch.notes[cid] || [];
             (ch.verses || []).forEach(function (x) {
               var vc = x.c || c, e = byV[x.v];
               if (vc !== c || !e) return;
-              list.push({ c: c, v: x.v, covers: true, html: e.n.map(hiNoteHtml).join("") + hiQsHtml(e.q) });
+              list.push({ c: c, v: x.v, covers: true, html: wrap(e.n.map(d43NoteHtml).join("") + d43QsHtml(l, e.q)) });
             });
-            if (list.length && (ch.comms || (ch.comms = [])).indexOf("hitn") < 0) ch.comms.push("hitn");
+            if (list.length && (ch.comms || (ch.comms = [])).indexOf(cid) < 0) ch.comms.push(cid);
           } else {
-            if (d.ci) { ch.intro = ch.intro || {}; ch.intro.hitn = d.ci; }
-            if (d.bi && c === 1) { ch.prologue = ch.prologue || {}; ch.prologue.hitn = d.bi; }
+            if (d.ci) { ch.intro = ch.intro || {}; ch.intro[cid] = wrap(d.ci); }
+            if (d.bi && c === 1) { ch.prologue = ch.prologue || {}; ch.prologue[cid] = wrap(d.bi); }
             (ch.verses || []).forEach(function (x) {
               var e = byV[x.v]; if (!e) return;
-              x.comm = x.comm || {}; x.comm.hitn = e.n.map(hiNoteHtml).join("") + hiQsHtml(e.q);
+              x.comm = x.comm || {}; x.comm[cid] = wrap(e.n.map(d43NoteHtml).join("") + d43QsHtml(l, e.q));
             });
           }
         });
-        ch.hiDone = true; return ch;
       });
-    }).catch(function () { return ch; });
+    }).catch(function () { /* that language's notes are simply missing */ });
+  }
+  function d43Merge(ch) {
+    if (!ch || ch.missing || ch.d43Done) return ch;
+    return Promise.all(D43_LANGS.map(function (l) { return d43MergeOne(ch, l); })).then(function () { ch.d43Done = true; return ch; }, function () { return ch; });
+  }
+
+  /* ---------- Rashi in other languages (Dick, Dec 16, 2026) ----------
+     New translations of Rashi (CC0), kept in data/rashi/<lang>/<book>/<chapter>.json as { "<KJV verse>": [paragraphs] },
+     one paragraph for each Hebrew paragraph of the "rashi" commentary on that verse, in the same order. Each language is
+     one more commentary ("rashi-ko" …) that pairs every Hebrew paragraph with its translation in place of the English.
+     Only the reader's own language is fetched (or one the reader picked), so English readers load nothing more.
+     "torah": the translation covers Genesis to Deuteronomy only. To add a language: build its data/rashi/<lang>/ and add it here. */
+  var RASHI_TR = {
+    ko: { name: "라시 (한국어)" }, de: { name: "Raschi (Deutsch)" }, es: { name: "Rashi (español)" },
+    fr: { name: "Rachi (français)" }, uk: { name: "Раші (українською)" },
+    hi: { name: "राशी (हिन्दी)", torah: true }, zh: { name: "拉什（简体中文）", torah: true }
+  };
+  var TORAH = { genesis: 1, exodus: 1, leviticus: 1, numbers: 1, deuteronomy: 1 };
+  var RASHI_L = Object.keys(RASHI_TR).map(function (l) {
+    return { id: "rashi-" + l, name: RASHI_TR[l].name, author: "Rashi", lang: l, scope: "ot", rtl: true,
+      license: T("pdCC0"), bio: "commentators/rashi.html", rashiTr: l };
+  });
+  function isRashiTr(cid) { return /^rashi-[a-z]+$/.test(cid || "") && RASHI_TR.hasOwnProperty(cid.slice(6)); }
+  function rashiLangs() {
+    var ul = String(I18N.lang || "en").split("-")[0], out = [];
+    if (RASHI_TR[ul]) out.push(ul);
+    var pick = isRashiTr(state.comm) ? state.comm.slice(6) : "";
+    if (pick && out.indexOf(pick) < 0) out.push(pick);
+    return out.filter(function (l) { return !RASHI_TR[l].torah || TORAH[curBook().slug]; });
+  }
+  function rashiTrHtml(heHtml, paras, l) {
+    if (!heHtml || !paras || !paras.length) return null;
+    var t = document.createElement("template"); t.innerHTML = heHtml;
+    var he = t.content.querySelectorAll('p[lang="he"]');
+    if (he.length !== paras.length) return null;   // out of step: leave this verse to the Hebrew-English Rashi
+    var h = "";
+    for (var i = 0; i < he.length; i++) h += he[i].outerHTML + (paras[i] ? '<p lang="' + l + '">' + paras[i] + "</p>" : "");
+    return '<div class="rashi">' + h + "</div>";
+  }
+  function rashiMergeOne(ch, l) {
+    var cid = "rashi-" + l, slug = curBook().slug, file = function (c) { return getX("data/rashi/" + l + "/" + slug + "/" + c + ".json"); };
+    if (ch.verseOnly) {
+      var src = (ch.notes && ch.notes.rashi) || [];
+      if (!src.length) return Promise.resolve();
+      var cs = []; src.forEach(function (n) { if (cs.indexOf(n.c) < 0) cs.push(n.c); });
+      return Promise.all(cs.map(file)).then(function (ds) {
+        var byC = {}; cs.forEach(function (c, i) { byC[c] = ds[i]; });
+        var list = [];
+        src.forEach(function (n) {
+          var d = byC[n.c], h = d && rashiTrHtml(n.html, d[n.v], l);
+          if (h) { var m = {}; for (var k in n) m[k] = n[k]; m.html = h; list.push(m); }
+        });
+        if (!list.length) return;
+        ch.notes[cid] = list;
+        if ((ch.comms || (ch.comms = [])).indexOf(cid) < 0) ch.comms.push(cid);
+      });
+    }
+    if (!(ch.verses || []).some(function (x) { return x.comm && x.comm.rashi; })) return Promise.resolve();
+    return file(ch.chapter || state.c).then(function (d) {
+      if (!d) return;
+      (ch.verses || []).forEach(function (x) {
+        var h = x.comm && rashiTrHtml(x.comm.rashi, d[x.v], l);
+        if (!h) return;
+        x.comm[cid] = h;
+        if (x.commRange && x.commRange.rashi) x.commRange[cid] = x.commRange.rashi;
+      });
+    });
+  }
+  function rashiMerge(ch) {
+    if (!ch || ch.missing || ch.plain || curBook().t !== "ot") return ch;
+    var ls = rashiLangs().filter(function (l) { return !(ch.rashiDone && ch.rashiDone[l]); });
+    if (!ls.length) return ch;
+    return Promise.all(ls.map(function (l) {
+      return rashiMergeOne(ch, l).then(function () { (ch.rashiDone = ch.rashiDone || {})[l] = 1; }, function () { /* that language is simply missing */ });
+    })).then(function () { return ch; }, function () { return ch; });
   }
 
   var lessons = null;          // [{u, p, h, d, s, ranges}]
@@ -492,6 +578,7 @@
   /* Dick, Dec 9-10, 2026: the same linked references, with the verses in a pop-up, in every English commentary (the
      commentators' abbreviations, "Sa1 3:4", "1Kgs 2:3", "Mr 2:3", are in refpop.js). Not the German and Dutch ones. */
   var COMM_NOLINK = { rieger: 1, kant: 1 };
+  RASHI_L.forEach(function (c) { COMM_NOLINK[c.id] = 1; });   // Rashi in other languages: references not in English
   var commScans = {};
   function linkComm(html, cid) {
     if (COMM_NOLINK[cid] || !window.RHWPop || !meta) return html;
@@ -733,7 +820,7 @@
     if (bookChanged) buildChapterSelect();
     // Each mode loads only what it shows: the chapter, or just the verse or range (verse.php).
     var token = ++routeSeq;
-    var p = (!reload ? Promise.resolve(state.chapter) : r.mode === "chapter" ? loadChapter(r.c1) : loadVerses(r)).then(hiMerge);
+    var p = (!reload ? Promise.resolve(state.chapter) : r.mode === "chapter" ? loadChapter(r.c1) : loadVerses(r)).then(d43Merge).then(rashiMerge);
     p.then(function (ch) {
       if (token !== routeSeq) return; // a newer route won
       var c = r.c1, v;
@@ -938,7 +1025,7 @@
     { id: "PGR", name: "Perret-Gentil et Rilliet (French)", live: true, lang: "fr", notice: "Bible Perret-Gentil (AT, 1847) et Rilliet (NT, 1858) : domaine public (public domain)." },
     { id: "SBL", name: "Sainte Bible libre pour le monde (French)", live: true, lang: "fr", notice: "Sainte Bible libre pour le monde (eBible.org) : domaine public (public domain)." },
     { id: "CUVS", name: "和合本 Chinese Union Version (Simplified)", live: true, lang: "zh", notice: "和合本 Chinese Union Version (1919): public domain." },
-    { id: "CUVT", name: "和合本 Chinese Union Version (Traditional)", live: true, lang: "zh", notice: "和合本 Chinese Union Version (1919): public domain." },
+    { id: "CUVT", name: "和合本 Chinese Union Version (Traditional)", live: true, lang: "zh", notice: "和合本 Chinese Union Version (1919): public domain. 本站僅在指獨一真神的「神」字前保留敬空（擡頭）；原始資料在別神、神像、神蹟、神人等處也加了空格，另有破折號後的多餘空格，本站已在 253 節經文中刪除。 This site keeps the honorific space only before 神 meaning God; the source text also had it before other gods, idols, 神蹟 (miracles) and 神人, and after some dashes, and this site removed those in 253 verses." },
     { id: "WCB", name: "世界中文圣经 World Chinese Bible", live: true, lang: "zh", notice: "世界中文圣经 World Chinese Bible (eBible.org): public domain." },
     { id: "RIV", name: "Riveduta 1927 (Italian)", live: true, lang: "it", notice: "Bibbia Riveduta (Luzzi, 1927): pubblico dominio (public domain)." },
     { id: "OGI", name: "Біблія Огієнка (Ukrainian)", live: true, lang: "uk", notice: "Біблія в перекладі Івана Огієнка: суспільне надбання (public domain)." },
@@ -954,15 +1041,17 @@
     { id: "BSA", name: "Bib Sen An (Haitian Creole)", live: true, lang: "ht", notice: "Bib Sen An, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "IRV", name: "इंडियन रिवाइज्ड वर्जन (Hindi IRV)", live: true, lang: "hi", notice: "Indian Revised Version (Hindi) © Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "HCV", name: "सरल हिन्दी बाइबल (Hindi Contemporary Version)", live: true, lang: "hi", notice: "Biblica® Open Hindi Contemporary Version™ © 1978, 2009, 2016, 2019 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
-    { id: "TAIRV", name: "இண்டியன் ரிவைஸ்டு வெர்ஸன் (Tamil IRV)", live: true, lang: "ta", notice: "Indian Revised Version (Tamil) © 2017, 2019 Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
-    { id: "TEIRV", name: "ఇండియన్ రివైజ్డ్ వెర్షన్ (Telugu IRV)", live: true, lang: "te", notice: "Indian Revised Version (Telugu) © 2017, 2019 Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
+    { id: "TAIRV", name: "இண்டியன் ரிவைஸ்டு வெர்ஸன் (Tamil IRV)", live: true, lang: "ta", notice: "Indian Revised Version (Tamil) © 2017, 2019 Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication). The text here follows the IRV except in these verses, where this site corrected evident typos in the IRV text (doubled letters, repeated words, misspelled words, stray punctuation and stray verse numbers, many of them in the names கர்த்தர் and யெகோவா): Gen 1:2; 2:1; 3:7; 9:26; 24:48; 36:24; Exod 6:26; 16:7, 23; 20:7; 30:37; Lev 16:8–9, 13; 23:11, 17; Num 6:12; 8:7; 20:13; 23:13; 31:3, 28; Deut 10:16; 13:18; Josh 3:9; 15:11; 1 Sam 1:28; 25:26; 2 Sam 1:19; 5:20; 23:16; 1 Kgs 1:21; 8:13; 10:21; 19:10; 2 Kgs 4:7; 10:16; 19:1; 20:1–5, 8–9, 18–19; 21:5, 7, 9, 12; 22:4, 13, 15, 17–18, 20; 2 Chr 3:14; Ps 7:17; 31:6; 96:5; 132:17; Song 7:9; Isa 65:5; Jer 4:4; 13:23; 28:9; Ezek 12:19; 32:26; 34:30; Mic 5:7; Zech 14:13; Matt 4:10; 20:28; 25:35; 28:6; Mark 3:17; Luke 1:46; 2:38; 16:24; 17:5; 19:8; John 10:31; 11:26; 14:27; 20:2; Acts 1:1; 2:25; 8:24; 9:4, 27; 14:3; 15:16; 20:9; 21:20; Rom 8:36; 9:18; 10:20; 15:11; 1 Cor 1:30; 2:8; 6:14; 7:35; 10:9; 2 Cor 10:17; Eph 5:19; Col 3:16; 1 Thess 1:6; 1 Tim 1:20; 2 Tim 1:8; 2:22; 4:2; Heb 8:11; 12:14; 1 John 3:9; Rev 1:10; 14:13; 21:5. This site also removes the speaker labels (மணவாளன், மணவாளி) in the Song of Songs and the stanza letters in Psalm 119 that the IRV runs into the ends of verses, and, throughout, the stray doubled consonant the IRV left where கர்த்தர் was changed to யெகோவா or before a word that does not take it (e.g. அதைக் யெகோவாவுடைய → அதை யெகோவாவுடைய; அதைக் திருடர்களுடைய → அதைத் திருடர்களுடைய)." },
+    { id: "TEIRV", name: "ఇండియన్ రివైజ్డ్ వెర్షన్ (Telugu IRV)", live: true, lang: "te", notice: "Indian Revised Version (Telugu) © 2017, 2019 Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication). The text here follows the IRV except in these verses, where this site corrected evident errors in the IRV text (a garbled word, stray verse numbers, a reversed name, and words placed under the wrong verse number): 2 Sam 3:7; 6:1–2; Matt 17:20–21; 18:5, 10–12; 23:13–14; Mark 7:15–16; 11:25–26; Luke 17:35–37; Acts 8:37–38; 15:33–34; 28:28–29; 1 Cor 3:6." },
+    { id: "OAB", name: "ክፍት የአማርኛ መጽሐፍ ቅዱስ (ረቂቅ) — Open Amharic Bible (draft)", live: true, lang: "am", notice: "ክፍት የአማርኛ መጽሐፍ ቅዱስ (ረቂቅ) — Open Amharic Bible (draft). Based on the Amharic Unlocked Literal Bible v7.2; original work available at https://door43.org/. License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), an exception to this site’s CC0 dedication. Changed by ReadingHisWord.com: Isaiah 1–12 newly translated from the Hebrew; the divine name ያህዌ rendered እግዚአብሔር throughout (1,567 verses); Joshua, Isaiah 13–66, Jeremiah, Ezekiel, eight chapters of Deuteronomy, 69 other chapters and 283 single verses withheld until they are retranslated. Not endorsed by Door43. A draft: not yet reviewed by a fluent Amharic reader." },
+    { id: "KRV", name: "개역한글판 (Korean Revised Version, 1961)", live: true, lang: "ko", notice: "개역한글판 (Korean Revised Version, 1961), 대한성서공회 (Korean Bible Society). The Korean Bible Society states that its copyright term (저작재산권 보호기간) expired on December 31, 2011." },
     { id: "AVD", name: "ترجمة فاندايك (Smith–Van Dyck, Arabic)", live: true, lang: "ar", notice: "ترجمة سميث وفاندايك (1865): ملك عام (public domain)." },
     { id: "ONAV", name: "كتاب الحياة (Arabic Contemporary Version)", live: true, lang: "ar", notice: "Biblica® Open New Arabic Version (Ketab El Hayat) © 1988, 1997, 2012 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." }
   ];
   // Live translations need the server-side api.php (on the real site), not the private preview.
   var LIVE_OK = !/claude|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname);
   function trShort(id) { return id === "NASB20" ? "NASB 2020" : id === "RVR1995" ? "RVR 1995" : id === "RVR1909" ? "RVR 1909" : id === "JND" ? "Darby (FR)" : id === "LUT1912" ? "Luther 1912" : id === "ELB1905" ? "Elberfelder" : id === "OCCB" ? "当代译本" : id === "OCCBT" ? "當代譯本" : id === "BLT" ? "Bíblia Livre" : id === "DB1885" ? "Diodati" : id === "PCV1939" ? "Canisius 1939" : id === "SV" ? "Statenvertaling" : id === "UBG" ? "Biblia Gdańska" : id === "ALM1911" ? "Almeida 1911" : id === "KP1905" ? "Куліш–Пулюй" : id === "ONPU" ? "НПУ 2022" : id === "VI1934" ? "KT 1934" : id === "OVCB" ? "Hiện Đại" : (TR_SHORT[id] || id); }
-  var TR_SHORT = {"TAIRV": "IRV தமிழ்", "TEIRV": "IRV తెలుగు", "LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
+  var TR_SHORT = {"TAIRV": "IRV தமிழ்", "TEIRV": "IRV తెలుగు", "KRV": "개역한글", "OAB": "ክፍት (ረቂቅ)", "LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
   function isLive(id) { return LIVE.some(function (t) { return t.id === id; }); }
   // Public-domain Bibles kept on this server as study/<dir>/<Book>.json: read directly (not through api.php), so the
   // service worker can store them and they work offline once a book is saved (Dec 5, 2026, for readers in China).
@@ -970,7 +1059,7 @@
     // Dec 5, 2026: the free (public-domain and open-licence) versions that used to come only through API.Bible, now as
     // files from eBible.org. A book a file lacks (BLT's Old Testament, Canisius' Daniel) still comes through api.php.
     "RVR1909": "rv1909", "JND": "jnd", "LUT1912": "lut1912", "ELB1905": "elb1905", "OCCB": "occb", "OCCBT": "occbt", "BLT": "blt", "DB1885": "db1885",
-    "PCV1939": "pcv1939", "UBG": "ubg", "ONPU": "onpu", "VI1934": "vi1934", "OVCB": "ovcb", "ONEN": "onen", "BSA": "bsa", "IRV": "irv", "HCV": "hcv", "ONAV": "onav", "TAIRV": "tairv", "TEIRV": "teirv"};
+    "PCV1939": "pcv1939", "UBG": "ubg", "ONPU": "onpu", "VI1934": "vi1934", "OVCB": "ovcb", "ONEN": "onen", "BSA": "bsa", "IRV": "irv", "HCV": "hcv", "ONAV": "onav", "TAIRV": "tairv", "TEIRV": "teirv", "KRV": "krv", "OAB": "oab"};
   // The Bibles built into the chapter data, also as plain per-book files, so any free version can be downloaded on its own
   var BUILTINDIR = {"KJV": "kjv", "BSB": "bsb", "WEB": "web", "ASV": "asv", "YLT": "ylt", "Darby": "darby", "Geneva": "geneva", "DRC": "drc"};
   function plainDir(id) { return LOCALDIR[id] || BUILTINDIR[id] || null; }
@@ -1548,8 +1637,17 @@
      each sermon is a static page sermons/<id>.html. Sermons on the chosen verse are listed first. */
   var sermonCache = {};
   // Hindi translations of sermons (Dick, Dec 9, 2026): study/sermons/hi/, listed in data/sermons/hi.json
-  var hiSerm = {}, hiSermP = null;
-  function hiSermLoad() { if (!hiSermP) hiSermP = fetch("data/sermons/hi.json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (a) { (a || []).forEach(function (id) { hiSerm[id] = 1; }); }); return hiSermP; }
+  // Telugu translations added Dec 12, 2026: study/sermons/te/, listed in data/sermons/te.json
+  // Korean translations added Dec 12, 2026: study/sermons/ko/, listed in data/sermons/ko.json
+  // Tamil translations added Dec 16, 2026: study/sermons/ta/, listed in data/sermons/ta.json
+  var hiSerm = {}, teSerm = {}, koSerm = {}, taSerm = {}, hiSermP = null;
+  function hiSermLoad() {
+    if (!hiSermP) {
+      var ld = function (lang, into) { return fetch("data/sermons/" + lang + ".json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (a) { (a || []).forEach(function (id) { into[id] = 1; }); }); };
+      hiSermP = Promise.all([ld("hi", hiSerm), ld("te", teSerm), ld("ko", koSerm), ld("ta", taSerm)]);
+    }
+    return hiSermP;
+  }
   function renderSermons() {
     var card = $("sermonCard"), body = $("serBody");
     if (!card || !body || !state.chapter) return;
@@ -1567,7 +1665,10 @@
         var href = x.url || ("sermons/" + encodeURIComponent(x.id) + ".html");
         return '<li><a href="' + esc(href) + '"' + (x.url ? ' target="_blank" rel="noopener"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(x.ref || "") +
           " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? "No. " : "") + esc(x.no) : "") + (x.url ? " · CCEL" : "") +
-          (hiSerm[x.id] ? ' · <a href="sermons/hi/' + esc(x.id) + '.html" lang="hi">हिन्दी</a>' : "") + "</small></li>";
+          (hiSerm[x.id] ? ' · <a href="sermons/hi/' + esc(x.id) + '.html" lang="hi">हिन्दी</a>' : "") +
+          (teSerm[x.id] ? ' · <a href="sermons/te/' + esc(x.id) + '.html" lang="te">తెలుగు</a>' : "") +
+          (koSerm[x.id] ? ' · <a href="sermons/ko/' + esc(x.id) + '.html" lang="ko">한국어</a>' : "") +
+          (taSerm[x.id] ? ' · <a href="sermons/ta/' + esc(x.id) + '.html" lang="ta">தமிழ்</a>' : "") + "</small></li>";
       };
       // Dick, Dec 9, 2026: a short list, so the commentary above stays beside the text; the rest open on request
       var all = on.concat(other).slice(0, 60), top = all.slice(0, 3), rest = all.slice(3);
@@ -1889,25 +1990,26 @@
     }).join("");
     positionScans(tp);
     fillSynonyms(tp, state.word);
-    fillHindiWords(tp, state.word);
+    fillD43Words(tp, state.word);
   }
-  // Hindi readers: the key-term articles of Bridge Connectivity Solutions' translationWords (CC BY-SA 4.0) for this Strong's number
-  function fillHindiWords(tp, s) {
-    if (String(I18N.lang) !== "hi") return;
+  // Hindi, Telugu and Tamil readers: the key-term articles of Door43's translationWords (CC BY-SA 4.0) for this Strong's number
+  function fillD43Words(tp, s) {
+    var l = String(I18N.lang);
+    if (D43_LANGS.indexOf(l) < 0) return;
     var m = /^([GH])0*(\d+)/.exec(s || ""); if (!m) return;
     var key = m[1] + (+m[2]);
-    getX("data/hi/tw/strongs.json").then(function (ix) {
+    getX("data/" + l + "/tw/strongs.json").then(function (ix) {
       var ids = ix && ix.s && ix.s[key];
-      if (!ids || !ids.length || state.word !== s) return;
-      var box = document.createElement("div");
-      box.className = "hw-box";
-      box.innerHTML = "<h3>हिंदी शब्दकोश</h3>" + ids.slice(0, 6).map(function (id, i) {
+      if (!ids || !ids.length || state.word !== s || String(I18N.lang) !== l) return;
+      var box = document.createElement("div"), gl = d43Str(l, "d43Gloss");
+      box.className = "hw-box"; box.lang = l;
+      box.innerHTML = "<h3>" + esc(d43Str(l, "d43Dict")) + "</h3>" + ids.slice(0, 6).map(function (id, i) {
         return '<details class="lex hw-art" data-hw="' + esc(id) + '"' + (i === 0 ? " open" : "") + "><summary>" + esc(ix.t[id] || id) + '</summary><div class="lex-body"></div></details>';
-      }).join("") + '<p class="hw-gl"><a href="glossary/">मसीही शब्दावली (अंग्रेज़ी–हिन्दी) →</a></p><p class="lic">Bridge Connectivity Solutions, Door43 · CC BY-SA 4.0</p>';
+      }).join("") + (gl ? '<p class="hw-gl"><a href="glossary/">' + esc(gl) + "</a></p>" : "") + '<p class="lic">' + esc(d43Lic(l)) + "</p>";
       tp.insertBefore(box, tp.firstChild);
       var load = function (d) {
         var b = d.querySelector(".lex-body"); if (b.dataset.done) return; b.dataset.done = "1";
-        getX("data/hi/tw/" + d.dataset.hw + ".json").then(function (a) { b.innerHTML = a ? clean(a.h) : ""; });
+        getX("data/" + l + "/tw/" + d.dataset.hw + ".json").then(function (a) { b.innerHTML = a ? clean(a.h) : ""; });
       };
       box.querySelectorAll(".hw-art").forEach(function (d) { if (d.open) load(d); d.addEventListener("toggle", function () { if (d.open) load(d); }); });
       box.addEventListener("click", function (e) {   // a link to another article opens it in place
@@ -2229,7 +2331,8 @@
     meta.translations = meta.translations || [];
     initBooks();
     if (LIVE_OK) Array.prototype.splice.apply(meta.translations, [1, 0].concat(LIVE));
-    meta.commentaries = (meta.commentaries || []).concat([HITN]);   // Hindi notes (data/hi/, Dec 9, 2026)
+    meta.commentaries = (meta.commentaries || []).concat(D43);   // Hindi, Telugu and Tamil notes (data/<lang>/, Dec 9 and 11, 2026)
+    meta.commentaries = meta.commentaries.concat(RASHI_L);       // Rashi in Korean, German, Spanish, French, Ukrainian, Hindi, Chinese (data/rashi/, Dec 16, 2026)
     buildToolbar();
     if (readyResolve) readyResolve(meta);   /* [PWA] */
     // A link can choose the commentary for this visit: ?comm=dick from a lesson's "Study …" button, ?comm=rashi from
