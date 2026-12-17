@@ -11,7 +11,8 @@ Changes made by ReadingHisWord.com (full lists in CHANGES.txt):
 - Joshua (the whole book): new translation, made the same way (658 verses; also CC0).
 - Deuteronomy 2-4, 9-12 and 14: new translation, made the same way (259 verses; also CC0).
 - The divine name ያህዌ is rendered እግዚአብሔር throughout, as in the rest of the ULB (1567 verses).
-- Withheld until they are retranslated: 7 chapters under review and 283 single verses.
+- Job 4, 8, 25 and 31, Psalm 136, Matthew 1 and John 3: new translation, made the same way (176 verses; also CC0).
+- Nothing is withheld: every book, chapter and verse is included.
 - Evident errors in the ULB corrected in a few Deuteronomy verses (listed in CHANGES.txt).
 - Ethiopic full stops written as two colons (፡፡ or ::) are written as ። .
 - A space is added after Ethiopic punctuation (። ፣ ፤ ፥) where the source had none (1457 verses), and one word join is split (1 John 4:19).
