@@ -15,10 +15,20 @@ OUT = os.environ.get('OUT', os.path.join(HERE, 'out'))
 MAXL = int(os.environ.get('MAX_LEAVES', '18'))
 FIRST, LAST = int(os.environ.get('FIRST', '170')), int(os.environ.get('LAST', '895'))
 DRY = os.environ.get('DRY_RUN') == '1'
+# Instructions and a worked example live on the drafts branch, where Claude's daily review revises them.
+PROMPT_FILE = os.environ.get('PROMPT_FILE') or os.path.join(HERE, 'prompt.txt')
+EXAMPLE = os.environ.get('EXAMPLE', '')      # a proofread draft, NNN.proofed.txt; its scan is sent with it
+TXDIR = os.environ.get('TXDIR', '')          # folder of proofread leaf-NNN.json files (to know what is still unproofread)
+FORCE = {int(x) for x in os.environ.get('FORCE', '').split(',') if x.strip()}  # draft once even if a leaf file exists (e.g. 169: only its Bet half is done)
+REDO_NEXT = int(os.environ.get('REDO_NEXT', '3'))  # redraft this many next-unproofread leaves if their draft used older instructions
 DRAFT_MODELS = ['gemini-3.8-flash', 'gemini-flash-latest']   # best first; each has its own daily quota
 BOX_MODELS = ['gemini-3.5-flash', 'gemini-3.6-flash', 'gemini-3.7-flash']
 BANDS = ['L1', 'L2', 'L3', 'R1', 'R2', 'R3']
-PROMPT = open(os.path.join(HERE, 'prompt.txt'), encoding='utf-8').read()
+import hashlib
+PROMPT = open(PROMPT_FILE if os.path.exists(PROMPT_FILE) else os.path.join(HERE, 'prompt.txt'), encoding='utf-8').read()
+EX_TEXT = open(EXAMPLE, encoding='utf-8').read() if EXAMPLE and os.path.exists(EXAMPLE) else ''
+EX_LEAF = int(os.path.basename(EXAMPLE)[:3]) if EX_TEXT else None
+VERSION = hashlib.sha256((PROMPT + EX_TEXT).encode()).hexdigest()[:12]
 BOXQ = ('Three images follow, labelled {a}, {b}, {c}: parts of one column of a scanned 19th-century Hebrew lexicon. '
         'For EACH image separately, find every Hebrew word on it (Hebrew script with its vowel points; words joined by maqqef ־ count as one item; '
         'not Arabic, Syriac or Greek). Return one JSON object {{"{a}": [...], "{b}": [...], "{c}": [...]}}; each list is in reading order '
@@ -50,7 +60,7 @@ def bands(leaf):
             t = int(y0 + i * h - (ov if i else 0)); u = int(y0 + (i + 1) * h + (ov if i < nb - 1 else 0))
             cr = ImageOps.autocontrast(im.crop((a, t, b, u)), cutoff=1)
             cr = cr.resize((int(cr.width * sc), int(cr.height * sc)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 80, 2))
-            buf = io.BytesIO(); cr.save(buf, 'PNG'); out[f'{c}{i+1}'] = base64.b64encode(buf.getvalue()).decode()
+            buf = io.BytesIO(); cr.save(buf, 'JPEG', quality=92); out[f'{c}{i+1}'] = base64.b64encode(buf.getvalue()).decode()
     return out, gm
 
 def call(model, parts, system=None, json_out=False):
@@ -73,6 +83,14 @@ def call(model, parts, system=None, json_out=False):
             print(model, 'error', e); time.sleep(30)
     return None, {}
 
+def proofread(leaf):
+    return bool(TXDIR) and os.path.exists(os.path.join(TXDIR, f'leaf-{leaf:03d}.json'))
+
+def stale(leaf):
+    m = os.path.join(OUT, f'{leaf:03d}.meta.json')
+    try: return json.load(open(m)).get('version') != VERSION
+    except Exception: return True
+
 def done(leaf):
     t = os.path.join(OUT, f'{leaf:03d}.txt'); b = os.path.join(OUT, f'{leaf:03d}.boxes.json')
     return os.path.exists(t) and os.path.exists(b)
@@ -80,17 +98,37 @@ def done(leaf):
 def main():
     os.makedirs(OUT, exist_ok=True)
     dm, bm = list(DRAFT_MODELS), list(BOX_MODELS); n = 0
-    for leaf in range(FIRST, LAST + 1):
+    # leaves to work on: first redraft the next few unproofread leaves if their draft used older instructions,
+    # then draft new leaves
+    unproofed = [l for l in range(FIRST, LAST + 1) if l != EX_LEAF and
+                 (not proofread(l) or (l in FORCE and not os.path.exists(os.path.join(OUT, f'{l:03d}.txt'))))]
+    redo = [l for l in unproofed[:REDO_NEXT] if os.path.exists(os.path.join(OUT, f'{l:03d}.txt')) and stale(l)]
+    for l in ([] if DRY else redo):
+        os.remove(os.path.join(OUT, f'{l:03d}.txt'))
+        print(f'leaf {l}: redrafting with instructions {VERSION}')
+    ex_imgs = bands(EX_LEAF)[0] if EX_TEXT and not DRY else None
+    for leaf in unproofed:
         if n >= MAXL or not dm or not bm: break
         if done(leaf): continue
         imgs, gm = bands(leaf); n += 1
-        if DRY: print('dry run', leaf, 'gutter', gm, {k: len(v) for k, v in imgs.items()}); continue
-        meta = {'leaf': leaf, 'gutter': gm}
+        if DRY: print('dry run', leaf, 'gutter', gm, {k: len(v) for k, v in imgs.items()}, 'version', VERSION, 'example', EX_LEAF); continue
+        meta = {'leaf': leaf, 'gutter': gm, 'version': VERSION, 'example': EX_LEAF}
         tp = os.path.join(OUT, f'{leaf:03d}.txt')
-        if not os.path.exists(tp):
-            parts = [{'text': f'Leaf {leaf}. Six images follow in order: {leaf}-L1, L2, L3, R1, R2, R3.'}]
+        if os.path.exists(tp):   # only the positions are missing: keep the draft's own version
+            try: meta.update({k: v for k, v in json.load(open(os.path.join(OUT, f'{leaf:03d}.meta.json'))).items() if k in ('version', 'example', 'draft_model')})
+            except Exception: meta['version'] = None
+        else:
+            parts = []
+            if ex_imgs:
+                parts.append({'text': f'WORKED EXAMPLE. Leaf {EX_LEAF}, six images in order: {EX_LEAF}-L1, L2, L3, R1, R2, R3.'})
+                for b in BANDS:
+                    parts += [{'text': f'Image {EX_LEAF}-{b}:'}, {'inline_data': {'mime_type': 'image/jpeg', 'data': ex_imgs[b]}}]
+                parts.append({'text': 'The correct, proofread transcription of that leaf, exactly as it should be written. '
+                              'Copy its conventions (letter-spacing, italics, pointing, punctuation) when you transcribe the new leaf:\n' + EX_TEXT})
+                parts.append({'text': 'END OF EXAMPLE. Now the leaf to transcribe.'})
+            parts.append({'text': f'Leaf {leaf}. Six images follow in order: {leaf}-L1, L2, L3, R1, R2, R3.'})
             for b in BANDS:
-                parts += [{'text': f'Image {leaf}-{b}:'}, {'inline_data': {'mime_type': 'image/png', 'data': imgs[b]}}]
+                parts += [{'text': f'Image {leaf}-{b}:'}, {'inline_data': {'mime_type': 'image/jpeg', 'data': imgs[b]}}]
             parts.append({'text': f'Transcribe leaf {leaf}.'})
             txt = None
             while dm:
@@ -108,7 +146,7 @@ def main():
             bs = [f'{col}{i}' for i in (1, 2, 3)]
             parts = []
             for b in bs:
-                parts += [{'text': f'Image {b}:'}, {'inline_data': {'mime_type': 'image/png', 'data': imgs[b]}}]
+                parts += [{'text': f'Image {b}:'}, {'inline_data': {'mime_type': 'image/jpeg', 'data': imgs[b]}}]
             parts.append({'text': BOXQ.format(a=bs[0], b=bs[1], c=bs[2])})
             got = None
             while bm and got is None:
