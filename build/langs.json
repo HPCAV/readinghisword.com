@@ -58,37 +58,37 @@
   {
    "code": "sw",
    "name": "Kiswahili",
-   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2.5\" fill=\"#1b6b3a\"/><text x=\"10.5\" y=\"10\" font-size=\"7\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"700\">SW</text></svg>"
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#1a1a1a\"/><text x=\"10.5\" y=\"10.9\" font-size=\"10.55\" text-anchor=\"middle\" fill=\"#fcd116\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"sw\">SW</text></svg>"
   },
   {
    "code": "ar",
    "name": "العربية",
-   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2.5\" fill=\"#1f3a5f\"/><text x=\"10.5\" y=\"10\" font-size=\"7.4\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\">عربي</text></svg>"
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#007a3d\"/><text x=\"10.5\" y=\"9.6\" font-size=\"8.57\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ar\">عربي</text></svg>"
   },
   {
    "code": "hi",
    "name": "हिन्दी",
-   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"4.67\" fill=\"#ff9933\"/><rect y=\"4.67\" width=\"21\" height=\"4.67\" fill=\"#fff\"/><rect y=\"9.33\" width=\"21\" height=\"4.67\" fill=\"#138808\"/><circle cx=\"10.5\" cy=\"7\" r=\"1.9\" fill=\"none\" stroke=\"#000080\" stroke-width=\".45\"/><circle cx=\"10.5\" cy=\"7\" r=\".35\" fill=\"#000080\"/></svg>"
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.3999999999999999H0V2a2 2 0 0 1 2-2z\" fill=\"#ff9933\"/><path d=\"M0 11.6h21V12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#138808\"/><text x=\"10.5\" y=\"9.3\" font-size=\"7.45\" text-anchor=\"middle\" fill=\"#000080\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"hi\">हिन्दी</text></svg>"
   },
   {
    "code": "ta",
    "name": "தமிழ்",
-   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"4.67\" fill=\"#ff9933\"/><rect y=\"4.67\" width=\"21\" height=\"4.67\" fill=\"#fff\"/><rect y=\"9.33\" width=\"21\" height=\"4.67\" fill=\"#138808\"/><circle cx=\"10.5\" cy=\"7\" r=\"1.9\" fill=\"none\" stroke=\"#000080\" stroke-width=\".45\"/><circle cx=\"10.5\" cy=\"7\" r=\".35\" fill=\"#000080\"/></svg>"
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.3999999999999999H0V2a2 2 0 0 1 2-2z\" fill=\"#ff9933\"/><path d=\"M0 11.6h21V12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#138808\"/><text x=\"10.5\" y=\"9.2\" font-size=\"6.23\" text-anchor=\"middle\" fill=\"#000080\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ta\">தமிழ்</text></svg>"
   },
   {
    "code": "te",
    "name": "తెలుగు",
-   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"4.67\" fill=\"#ff9933\"/><rect y=\"4.67\" width=\"21\" height=\"4.67\" fill=\"#fff\"/><rect y=\"9.33\" width=\"21\" height=\"4.67\" fill=\"#138808\"/><circle cx=\"10.5\" cy=\"7\" r=\"1.9\" fill=\"none\" stroke=\"#000080\" stroke-width=\".45\"/><circle cx=\"10.5\" cy=\"7\" r=\".35\" fill=\"#000080\"/></svg>"
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.3999999999999999H0V2a2 2 0 0 1 2-2z\" fill=\"#ff9933\"/><path d=\"M0 11.6h21V12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#138808\"/><text x=\"10.5\" y=\"9.0\" font-size=\"6.43\" text-anchor=\"middle\" fill=\"#000080\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"te\">తెలుగు</text></svg>"
   },
   {
    "code": "zh",
    "name": "简体中文",
-   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2.5\" fill=\"#9e1b1b\"/><text x=\"10.5\" y=\"10.3\" font-size=\"7.6\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\">中文</text></svg>"
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#de2910\"/><text x=\"10.5\" y=\"10.3\" font-size=\"9.21\" text-anchor=\"middle\" fill=\"#ffde00\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"zh-Hans\">中文</text></svg>"
   },
   {
    "code": "zh-TW",
    "name": "繁體中文",
-   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2.5\" fill=\"#1f3a5f\"/><text x=\"10.5\" y=\"10.3\" font-size=\"7.6\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\">繁中</text></svg>"
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#000095\"/><text x=\"10.5\" y=\"10.3\" font-size=\"9.21\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"zh-Hant\">繁中</text></svg>"
   },
   {
    "code": "ko",
