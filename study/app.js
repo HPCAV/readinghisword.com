@@ -802,8 +802,6 @@
   function setRefBox() {
     var i = $("refInput");
     if (i && document.activeElement !== i) i.value = routeLabel();
-    var ib = $("refInputB");
-    if (ib && document.activeElement !== ib) ib.value = routeLabel();
     var c = state.range ? state.range.c1 : state.c;
     document.querySelectorAll(".read-all").forEach(function (a) {
       // verse mode: the button on the verse card; range mode: the one in the toolbar
@@ -1015,6 +1013,15 @@
     { id: "RVR1995", name: "Reina-Valera 1995 (Spanish)", live: true, lang: "es",
       notice: "Texto bíblico: Reina-Valera 95® © Sociedades Bíblicas Unidas, 1995. Used by permission." },
     { id: "RVR1909", name: "Reina-Valera 1909 (Spanish)", live: true, lang: "es", notice: "Reina-Valera 1909: public domain." },
+    // Licensed Spanish and Portuguese texts on the site's API.Bible plan (Dick, Dec 17, 2026): offered, never a default
+    { id: "LBLA", name: "La Biblia de las Américas (Spanish)", live: true, lang: "es",
+      notice: "La Biblia de las Américas Copyright © 1986, 1995, 1997 by The Lockman Foundation Derechos Reservados All Rights Reserved" },
+    { id: "NBLA", name: "Nueva Biblia de las Américas (Spanish)", live: true, lang: "es",
+      notice: "Nueva Biblia de las Américas Copyright © 2005 by The Lockman Foundation La Habra, California 90631 Sociedad no comercial Derechos Reservados (All Rights Reserved) http://www.NuevaBiblia.com (Español) http://www.lockman.org (English) Versión de texto 2019 Texto derivado de La Biblia de las Américas © Copyright 1986, 1995, 1997 by The Lockman Foundation" },
+    { id: "NTV", name: "Nueva Traducción Viviente (Spanish)", live: true, lang: "es",
+      notice: "Santa Biblia, Nueva Traducción Viviente, copyright © 2010 by Tyndale House Foundation. Used by permission of Tyndale House Publishers, a Division of Tyndale House Ministries, Carol Stream, Illinois 60188. All rights reserved." },
+    { id: "DHH", name: "Dios habla hoy, 4ª edición (Spanish)", live: true, lang: "es",
+      notice: "Copyright: Dios habla hoy ®, Cuarta edición © Sociedades Bíblicas Unidas, 2023. Otras ediciones: 1966, 1970, 1979, 1983, 1994. Dios habla hoy ® es una marca registrada de Sociedades Bíblicas Unidas, y puede ser usada solamente bajo licencia." },
     { id: "JND", name: "Bible J.N. Darby (French)", live: true, lang: "fr", notice: "Bible J.N. Darby (1885): texte libre de droits." },
     { id: "LUT1912", name: "Lutherbibel 1912 (German)", live: true, lang: "de", notice: "Lutherbibel 1912: gemeinfrei (public domain)." },
     { id: "ELB1905", name: "Elberfelder Bibel 1905, unrevidiert (German)", live: true, lang: "de", notice: "Elberfelder Bibel (1905): gemeinfrei (public domain)." },
@@ -1024,6 +1031,20 @@
       notice: "Biblica® Open Chinese Contemporary Bible™ (Traditional Script) Copyright © 1979, 2005, 2007, 2012, 2023 by Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "BLT", name: "Bíblia Livre Para Todos (Portuguese)", live: true, lang: "pt",
       notice: "Bíblia Livre Para Todos © Dr. Jonathan Gallagher, CC BY-SA 4.0 (an exception to this site's CC0 dedication)." },
+    { id: "ARA", name: "Almeida Revista e Atualizada (Portuguese)", live: true, lang: "pt",
+      notice: "ARA © 1993 Sociedade Bíblica do Brasil." },
+    { id: "ARC", name: "Almeida Revista e Corrigida (Portuguese)", live: true, lang: "pt",
+      notice: "ARC © 2009 Sociedade Bíblica do Brasil. Todos os direitos reservados." },
+    { id: "RC69", name: "Almeida Revista e Corrigida 1969 (Portuguese)", live: true, lang: "pt",
+      notice: "RC69 © 1969 Sociedade Bíblica do Brasil. Todos os direitos reservados." },
+    { id: "NAA", name: "Nova Almeida Atualizada (Portuguese)", live: true, lang: "pt",
+      notice: "NAA © 2017 Sociedade Bíblica do Brasil." },
+    { id: "NTLH", name: "Nova Tradução na Linguagem de Hoje (Portuguese)", live: true, lang: "pt",
+      notice: "Nova Tradução na Linguagem de Hoje ® Copyright © 2000 Sociedade Bíblica do Brasil. Todos os direitos reservados." },
+    { id: "TB", name: "Tradução Brasileira (Portuguese)", live: true, lang: "pt",
+      notice: "TB © 1917, 2010 Sociedade Bíblica do Brasil. Todos os direitos reservados." },
+    { id: "NVT", name: "Nova Versão Transformadora (Portuguese)", live: true, lang: "pt",
+      notice: "Bíblia Sagrada, Nova Versão Transformadora © 2016 por Editora Mundo Cristão. Copyright atribuído a Tyndale House Foundation, 2021. Todos os direitos reservados." },
     { id: "DB1885", name: "Diodati 1885 (Italian)", live: true, lang: "it", notice: "Bibbia Diodati 1885: pubblico dominio (public domain)." },
     { id: "PCV1939", name: "Petrus Canisius 1939 (Dutch, Catholic)", live: true, lang: "nl", notice: "Petrus Canisiusvertaling (1939): publiek domein (public domain)." },
     { id: "SV", name: "Statenvertaling (Dutch, 1637)", live: true, lang: "nl", notice: "Statenvertaling (1637, spelling 1917): publiek domein (public domain)." },
@@ -1077,7 +1098,7 @@
   // Live translations need the server-side api.php (on the real site), not the private preview.
   var LIVE_OK = !/claude|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname);
   function trShort(id) { return id === "NASB20" ? "NASB 2020" : id === "RVR1995" ? "RVR 1995" : id === "RVR1909" ? "RVR 1909" : id === "JND" ? "Darby (FR)" : id === "LUT1912" ? "Luther 1912" : id === "ELB1905" ? "Elberfelder" : id === "OCCB" ? "当代译本" : id === "OCCBT" ? "當代譯本" : id === "BLT" ? "Bíblia Livre" : id === "DB1885" ? "Diodati" : id === "PCV1939" ? "Canisius 1939" : id === "SV" ? "Statenvertaling" : id === "UBG" ? "Biblia Gdańska" : id === "ALM1911" ? "Almeida 1911" : id === "KP1905" ? "Куліш–Пулюй" : id === "ONPU" ? "НПУ 2022" : id === "VI1934" ? "KT 1934" : id === "OVCB" ? "Hiện Đại" : (TR_SHORT[id] || id); }
-  var TR_SHORT = {"TAIRV": "IRV தமிழ்", "TEIRV": "IRV తెలుగు", "KRV": "개역한글", "OAB": "ULB (የተሻሻለ)", "OYCB": "OYCB", "ASD": "ASD", "ADB": "ADB", "SYN": "СП", "FB": "Библия свободы", "ONBV": "Nueva Biblia Viva", "PDDPT": "Palabra de Dios para ti", "ONBVP": "Nova Bíblia Viva", "OTCV": "TCV தமிழ்", "OTSA": "TCV తెలుగు", "OPLNT": "Słowo Życia", "FEB": "易读圣经", "LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
+  var TR_SHORT = {"LBLA": "LBLA", "NBLA": "NBLA", "NTV": "NTV", "DHH": "DHH", "ARA": "ARA", "ARC": "ARC", "RC69": "RC 1969", "NAA": "NAA", "NTLH": "NTLH", "TB": "TB", "NVT": "NVT", "TAIRV": "IRV தமிழ்", "TEIRV": "IRV తెలుగు", "KRV": "개역한글", "OAB": "ULB (የተሻሻለ)", "OYCB": "OYCB", "ASD": "ASD", "ADB": "ADB", "SYN": "СП", "FB": "Библия свободы", "ONBV": "Nueva Biblia Viva", "PDDPT": "Palabra de Dios para ti", "ONBVP": "Nova Bíblia Viva", "OTCV": "TCV தமிழ்", "OTSA": "TCV తెలుగు", "OPLNT": "Słowo Życia", "FEB": "易读圣经", "LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
   function isLive(id) { return LIVE.some(function (t) { return t.id === id; }); }
   // Public-domain Bibles kept on this server as study/<dir>/<Book>.json: read directly (not through api.php), so the
   // service worker can store them and they work offline once a book is saved (Dec 5, 2026, for readers in China).
@@ -1267,25 +1288,6 @@
     $("prevCh").addEventListener("click", function () { if (state.mode === "chapter") stepChapter(-1); else stepVerse(-1); });
     $("nextCh").addEventListener("click", function () { if (state.mode === "chapter") stepChapter(1); else stepVerse(1); });
     $("prevV").addEventListener("click", function () { stepVerse(-1); });
-    // bottom passage bar: the arrows do what the top ones do; its box hands the text to the top form
-    if ($("prevChB")) {
-      $("prevChB").addEventListener("click", function () { $("prevCh").click(); });
-      $("nextChB").addEventListener("click", function () { $("nextCh").click(); });
-      $("refFormB").addEventListener("submit", function (e) {
-        e.preventDefault();
-        var top = $("refInput"), mb = $("refMsgB");
-        top.value = $("refInputB").value;
-        if (top.form.requestSubmit) top.form.requestSubmit(); else top.form.dispatchEvent(new Event("submit", { cancelable: true }));
-        var m = $("refMsg");
-        mb.hidden = m.hidden; mb.innerHTML = m.hidden ? "" : m.innerHTML;
-        $("refInputB").blur();
-      });
-      $("refMsgB").addEventListener("click", function (e) {
-        var b = e.target.closest("[data-try]"); if (!b) return;
-        $("refInputB").value = b.dataset.try; $("refMsgB").hidden = true;
-        $("refFormB").dispatchEvent(new Event("submit", { cancelable: true }));
-      });
-    }
     $("nextV").addEventListener("click", function () { stepVerse(1); });
 
     // translations picker
@@ -1734,18 +1736,24 @@
     var show = function (list) {
       if (body.dataset.pending !== key) return;
       body.dataset.key = key;
-      if (!list || !list.length) { card.hidden = true; body.innerHTML = ""; return; }
+      // Dick, Dec 17, 2026: only sermons available in the reader's language (chosen, or from the browser).
+      // English readers: the English sermons; hi/te/ko/ta readers: the sermons translated into their language;
+      // other languages: sermons written in that language (x.lang, e.g. "zh" for both Chinese scripts).
+      var rl = String(I18N.lang || "en").split("-")[0], trSet = { hi: hiSerm, te: teSerm, ko: koSerm, ta: taSerm }[rl];
+      list = (list || []).filter(function (x) { return x.lang ? x.lang === rl : (rl === "en" || !!(trSet && trSet[x.id])); });
+      if (!list.length) { card.hidden = true; body.innerHTML = ""; return; }
       var on = [], other = [];
       list.forEach(function (x) { (state.mode === "verse" && v >= (x.v1 || 1) && v <= (x.v2 || x.v1 || 999) ? on : other).push(x); });
       var li = function (x) {
         // Spurgeon sermons in our original-wording edition have no url; the rest still open at CCEL (x.url).
-        var href = x.url || ("sermons/" + encodeURIComponent(x.id) + ".html");
-        return '<li><a href="' + esc(href) + '"' + (x.url ? ' target="_blank" rel="noopener"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(x.ref || "") +
-          " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? "No. " : "") + esc(x.no) : "") + (x.url ? " · CCEL" : "") +
-          (hiSerm[x.id] ? ' · <a href="sermons/hi/' + esc(x.id) + '.html" lang="hi">हिन्दी</a>' : "") +
-          (teSerm[x.id] ? ' · <a href="sermons/te/' + esc(x.id) + '.html" lang="te">తెలుగు</a>' : "") +
-          (koSerm[x.id] ? ' · <a href="sermons/ko/' + esc(x.id) + '.html" lang="ko">한국어</a>' : "") +
-          (taSerm[x.id] ? ' · <a href="sermons/ta/' + esc(x.id) + '.html" lang="ta">தமிழ்</a>' : "") + "</small></li>";
+        var href = (trSet && !x.lang) ? ("sermons/" + rl + "/" + encodeURIComponent(x.id) + ".html") : (x.url || ("sermons/" + encodeURIComponent(x.id) + ".html"));
+        var ext = x.url && !(trSet && !x.lang);
+        return '<li><a href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + (x.lang ? ' lang="' + esc(x.lang) + '"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(x.ref || "") +
+          " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? "No. " : "") + esc(x.no) : "") + (ext ? " · CCEL" : "") +
+          (!trSet && hiSerm[x.id] ? ' · <a href="sermons/hi/' + esc(x.id) + '.html" lang="hi">हिन्दी</a>' : "") +
+          (!trSet && teSerm[x.id] ? ' · <a href="sermons/te/' + esc(x.id) + '.html" lang="te">తెలుగు</a>' : "") +
+          (!trSet && koSerm[x.id] ? ' · <a href="sermons/ko/' + esc(x.id) + '.html" lang="ko">한국어</a>' : "") +
+          (!trSet && taSerm[x.id] ? ' · <a href="sermons/ta/' + esc(x.id) + '.html" lang="ta">தமிழ்</a>' : "") + "</small></li>";
       };
       // Dick, Dec 9, 2026: a short list, so the commentary above stays beside the text; the rest open on request
       var all = on.concat(other).slice(0, 60), top = all.slice(0, 3), rest = all.slice(3);
@@ -2309,22 +2317,33 @@
   /* ---------- desktop sidebar: sticky without an inner scroller ----------
      The sidebar scrolls with the page while it is taller than the window and
      pins once its top (scrolling up) or bottom (scrolling down) comes into view. */
+  /* ---------- sticky toolbar (Dick, Dec 17, 2026: "freeze the nav bar like we freeze the version headers/tabs") ----------
+     The toolbar sticks to the top of the window (style.css); the translation-label row and the sidebar sit just below it,
+     so --tb-h follows the toolbar's height (it wraps on narrow windows and grows when a passage message shows). */
+  function tbHeight() { var t = document.querySelector(".toolbar"); return t ? Math.round(t.getBoundingClientRect().height) : 0; }
+  function setTbVar() { document.documentElement.style.setProperty("--tb-h", tbHeight() + "px"); }
+  setTbVar();
+  if (window.ResizeObserver && document.querySelector(".toolbar")) new ResizeObserver(setTbVar).observe(document.querySelector(".toolbar"));
+  window.addEventListener("resize", setTbVar);
+
   var sb = { top: 16, lastY: window.scrollY };
   function sidebarTick() {
     var aside = $("study");
     if (isSheet()) { aside.style.top = ""; sb.lastY = window.scrollY; return; }
+    var top0 = tbHeight() + 16;   // just below the sticky toolbar
     var h = aside.offsetHeight, vh = window.innerHeight;
-    var min = Math.min(16, vh - h - 16);
+    var min = Math.min(top0, vh - h - 16);
     var dy = window.scrollY - sb.lastY; sb.lastY = window.scrollY;
-    sb.top = Math.max(min, Math.min(16, sb.top - dy));
+    sb.top = Math.max(min, Math.min(top0, sb.top - dy));
     aside.style.top = sb.top + "px";
   }
   function resetSidebar(scrollIntoView) {
-    sb.top = 16; sb.lastY = window.scrollY;
-    $("study").style.top = "16px";
+    var top0 = tbHeight() + 16;
+    sb.top = top0; sb.lastY = window.scrollY;
+    $("study").style.top = top0 + "px";
     if (scrollIntoView && !isSheet()) {
       var r = $("study").getBoundingClientRect();
-      if (r.top < 0) window.scrollBy(0, r.top - 16);
+      if (r.top < top0) window.scrollBy(0, r.top - top0);
     }
   }
   window.addEventListener("scroll", sidebarTick, { passive: true });
