@@ -1,0 +1,165 @@
+{
+"ui": {
+"study": "Bibelstudium",
+"sermons": "Predigten",
+"commons": "Bild bei Wikimedia Commons",
+"trad": "Tradition",
+"onsite": "Predigten auf dieser Website",
+"read": "Lesen",
+"readLink": "Predigten von {0} (auf Englisch), nach Bibelstelle",
+"lic": "Lizenz",
+"pd": "Gemeinfrei",
+"back": "← Zurück zu den Predigten"
+},
+"p": {
+"spurgeon": {
+"name": "Charles Haddon Spurgeon",
+"years": "1834–1892",
+"blurb": "Der „Fürst der Prediger“, Pastor des Metropolitan Tabernacle in London. Seine Predigten aus <cite>The New Park Street Pulpit</cite> und <cite>The Metropolitan Tabernacle Pulpit</cite>; 1257 stehen hier im Wortlaut des Erstdrucks, die übrigen öffnen sich in der Christian Classics Ethereal Library.",
+"lede": "Der „Fürst der Prediger“, dessen Predigten mehr als sechzig Jahre lang jede Woche gedruckt wurden.",
+"alt": "Gemaltes Porträt von Charles Haddon Spurgeon",
+"cap": "Charles Haddon Spurgeon, Porträt von Alexander Melville, 1885.",
+"body": [
+"Charles Spurgeon wurde in Kelvedon in der englischen Grafschaft Essex geboren und wuchs zum Teil im Haus seines Großvaters auf, eines kongregationalistischen Pastors. Im Januar 1850 suchte er in Colchester vor einem Schneesturm Zuflucht in einer Kapelle der Primitive Methodists und hörte dort einen Laienprediger eindringlich über Jesaja 45,22 sprechen: „Wendet euch zu mir, so werdet ihr selig, aller Welt Enden“; da vertraute er sich Christus an. Im Frühjahr darauf wurde er als Gläubiger getauft und wurde Baptist.",
+"Mit siebzehn Jahren war er Pastor einer Dorfkapelle in Waterbeach bei Cambridge. 1854, mit neunzehn, wurde er an die New Park Street Chapel in Southwark (London) berufen, die Gemeinde, der hundert Jahre zuvor John Gill gedient hatte. Bald wurden alle Säle zu klein für die Menschenmengen, und 1861 zog die Gemeinde in das Metropolitan Tabernacle, das rund sechstausend Sitzplätze hatte. Er blieb ihr Pastor bis an sein Lebensende.",
+"Neben dem Predigen gründete er das Pastors’ College zur Ausbildung von Predigern und das Waisenhaus in Stockwell und schrieb <cite>The Treasury of David</cite> über die Psalmen. In der „Downgrade-Kontroverse“ von 1887 trat er aus der Baptist Union aus, weil er sie von der Autorität der Schrift abdriften sah. Er starb 1892 in Menton in Südfrankreich.",
+"Ab 1855 wurde jede Woche eine seiner Predigten gedruckt, zuerst als <cite>The New Park Street Pulpit</cite>, dann als <cite>The Metropolitan Tabernacle Pulpit</cite>; die Reihe erreichte dreiundsechzig Bände und lief noch lange nach seinem Tod weiter."
+],
+"trad": "Particular Baptist (reformierter Baptist)",
+"onsite": "<cite>The New Park Street Pulpit</cite> und <cite>The Metropolitan Tabernacle Pulpit</cite>"
+},
+"maclaren": {
+"name": "Alexander Maclaren",
+"years": "1826–1910",
+"blurb": "Baptistischer Prediger in Manchester. Predigten und Auslegungen aus seinen <cite>Expositions of Holy Scripture</cite>, die die ganze Bibel umfassen.",
+"lede": "Fünfundvierzig Jahre lang Prediger der Union Chapel in Manchester und einer der großen Auslegungsprediger des 19. Jahrhunderts.",
+"alt": "Porträt von Alexander Maclaren",
+"cap": "Alexander Maclaren, nach dem Gemälde von Sir George Reid (Manchester City Art Gallery); Frontispiz zu E. T. McLaren, <cite>Dr. McLaren of Manchester: A Sketch</cite> (London: Hodder and Stoughton, 1911).",
+"body": [
+"Alexander Maclaren wurde in Glasgow als Sohn eines baptistischen Laienpredigers geboren. Er wurde am Stepney College, dem baptistischen College in London, für den Dienst ausgebildet und übernahm mit zwanzig Jahren eine kleine Gemeinde, die Portland Chapel in Southampton, wo er zwölf Jahre blieb.",
+"1858 wurde er Prediger der Union Chapel in Manchester und diente ihr bis 1903. Jede Predigt bereitete er mit großer Sorgfalt aus dem hebräischen und griechischen Text vor, und er predigte ohne Manuskript. Zweimal war er Präsident der Baptist Union, und 1905 leitete er in London den ersten Baptistischen Weltkongress, auf dem der Baptistische Weltbund gegründet wurde.",
+"Seine Predigten erschienen schon zu Lebzeiten in vielen Bänden. In seinen letzten Jahren fasste er sie in den <cite>Expositions of Holy Scripture</cite> zusammen, die die Bibel Buch für Buch durchgehen. Er starb 1910 in Edinburgh."
+],
+"trad": "Baptist",
+"onsite": "<cite>Expositions of Holy Scripture</cite>"
+},
+"whitefield": {
+"name": "George Whitefield",
+"years": "1714–1770",
+"blurb": "Evangelist der Großen Erweckung. Predigten aus Band 5 und 6 seiner <cite>Works</cite> (1772), im ursprünglichen Wortlaut.",
+"lede": "Der große Freiluftevangelist des 18. Jahrhunderts, auf beiden Seiten des Atlantiks.",
+"alt": "Porträt von George Whitefield",
+"cap": "George Whitefield, Porträt von John Russell, um 1770.",
+"body": [
+"George Whitefield wurde im Gasthaus Bell in Gloucester geboren, das seine Mutter führte. Als armer Student am Pembroke College in Oxford schloss er sich dem „Holy Club“ von John und Charles Wesley an und fand 1735 nach langem Ringen Ruhe in der Wiedergeburt durch den Glauben an Christus. 1736 wurde er in der Kirche von England ordiniert.",
+"Als die Kirchen ihm ihre Kanzeln verschlossen, begann er 1739 unter freiem Himmel zu predigen, zuerst den Bergleuten von Kingswood bei Bristol, und überredete John Wesley, es ihm gleichzutun. Seine Stimme erreichte Menschenmengen von vielen Tausenden.",
+"Er überquerte siebenmal den Atlantik und war der führende Prediger der Großen Erweckung in den amerikanischen Kolonien, wo Benjamin Franklin, der nie den Glauben bekannte, sein Drucker und Freund wurde. Er gründete das Waisenhaus Bethesda bei Savannah in Georgia. Anders als Wesley hatte er calvinistische Überzeugungen; darüber trennten sich die beiden, blieben aber Freunde. Er starb 1770 in Newburyport (Massachusetts), am Morgen nach einer Predigt, und ist unter der Kanzel der dortigen Old South Presbyterian Church begraben."
+],
+"trad": "Kirche von England; calvinistischer Methodismus",
+"onsite": "Predigten aus Band 5 und 6 seiner <cite>Works</cite> (1772)"
+},
+"wesley": {
+"name": "John Wesley",
+"years": "1703–1791",
+"blurb": "Die <cite>Sermons on Several Occasions</cite> aus Band 1–3 seiner <cite>Works</cite> (1771), der Ausgabe, die Wesley selbst vorbereitete.",
+"lede": "Begründer des Methodismus, mehr als fünfzig Jahre lang Reiseprediger.",
+"alt": "Gemaltes Porträt von John Wesley",
+"cap": "John Wesley im Alter, Porträt von George Romney, um 1788–1789.",
+"body": [
+"John Wesley wurde in Epworth in Lincolnshire geboren, als fünfzehntes Kind des Pfarrers Samuel Wesley und seiner Frau Susanna. Mit fünf Jahren wurde er aus dem brennenden Pfarrhaus gerettet und nannte sich später „ein Brandscheit, aus dem Feuer gerissen“. Er studierte am Christ Church College in Oxford, wurde Fellow des Lincoln College und leitete mit seinem Bruder Charles den „Holy Club“.",
+"Nach einer unglücklichen Mission in Georgia (1735–1737) spürte er am 24. Mai 1738 bei einer Versammlung in der Aldersgate Street in London, während Luthers Vorrede zum Römerbrief vorgelesen wurde, sein Herz „seltsam erwärmt“ und erhielt die Gewissheit, dass Christus seine Sünden weggenommen hatte. Im Jahr darauf begann er auf Drängen George Whitefields unter freiem Himmel zu predigen.",
+"Für den Rest seines Lebens bereiste er zu Pferd die Britischen Inseln, predigte oft mehrmals am Tag und sammelte die Bekehrten in Gesellschaften, Klassen und Banden. Er blieb Geistlicher der Kirche von England; der Methodismus wurde erst nach seinem Tod eine eigene Kirche. Seine Theologie war arminianisch, mit starkem Gewicht auf der Heilsgewissheit und der Heiligung von Herz und Leben. Er starb 1791 in London.",
+"Seine <cite>Sermons on Several Occasions</cite>, die er selbst zusammenstellte und ordnete, wurden zu einer Lehrnorm der methodistischen Kirchen."
+],
+"trad": "Kirche von England; Methodismus",
+"onsite": "<cite>Sermons on Several Occasions</cite>, aus Band 1–3 seiner <cite>Works</cite> (1771)"
+},
+"moody": {
+"name": "D. L. Moody",
+"years": "1837–1899",
+"blurb": "Amerikanischer Evangelist aus Chicago. Predigten und Ansprachen aus acht seiner Bücher, darunter <cite>Wondrous Love</cite>, <cite>The Way to God</cite> und <cite>Weighed and Wanting</cite>.",
+"lede": "Der führende amerikanische Evangelist des späten 19. Jahrhunderts, nie ordiniert, der Millionen predigte.",
+"alt": "Fotografie von D. L. Moody",
+"cap": "D. L. Moody, Fotografie von Barron Fredricks, New York, veröffentlicht um 1900 (Library of Congress).",
+"body": [
+"Dwight Lyman Moody wurde in Northfield (Massachusetts) geboren. Sein Vater starb, als er vier Jahre alt war, und er verließ früh die Schule. Als er im Schuhgeschäft seines Onkels in Boston arbeitete, wurde er 1855 von seinem Sonntagsschullehrer Edward Kimball, der in den Laden kam, um mit ihm zu sprechen, zu Christus geführt.",
+"In Chicago verkaufte er Schuhe und widmete sich dann ganz einer missionarischen Sonntagsschule für arme Kinder, aus der eine Gemeinde wurde, und dem CVJM (YMCA). Im Bürgerkrieg arbeitete er mit der U.S. Christian Commission unter den Soldaten. Nachdem der Große Brand von Chicago 1871 seine Kirche und sein Haus zerstört hatte, wandte er sich der Evangelisation zu.",
+"Seine Evangelisationen in Großbritannien von 1873 bis 1875 mit dem Sänger Ira Sankey zogen gewaltige Menschenmengen an und machten ihn berühmt; spätere Kampagnen füllten Hallen in ganz Amerika. Er gründete das Northfield Seminary für Mädchen (1879), die Mount Hermon School für Jungen (1881) und in Chicago die Ausbildungsstätte, aus der das Moody Bible Institute wurde. Er starb 1899 in Northfield."
+],
+"trad": "Evangelikal (kongregationalistisch)",
+"onsite": "Predigten und Ansprachen aus acht seiner Bücher"
+},
+"mcheyne": {
+"name": "Robert Murray M’Cheyne",
+"years": "1813–1843",
+"blurb": "Pfarrer der Church of Scotland an St Peter’s in Dundee. Predigten und Vorträge aus seinen <cite>Memoir and Remains</cite> (1848) und <cite>Additional Remains</cite> (1849), nach Scans dieser Drucke gelesen.",
+"lede": "Ein schottischer Pfarrer, der mit neunundzwanzig Jahren starb und für die Heiligkeit seines Lebens und seinen Bibelleseplan in Erinnerung ist.",
+"alt": "Gestochenes Porträt von Robert Murray M’Cheyne",
+"cap": "Robert Murray M’Cheyne, gestochenes Frontispiz zu Andrew A. Bonar, <cite>Memoir and Remains of the Rev. Robert Murray M’Cheyne</cite> (Philadelphia, 1844).",
+"body": [
+"Robert Murray M’Cheyne wurde in Edinburgh geboren und studierte an der dortigen Universität und an der theologischen Fakultät bei Thomas Chalmers. Der Tod seines älteren Bruders David 1831 führte ihn zu lebendigem Glauben.",
+"Nach einem Jahr als Hilfsprediger in Larbert und Dunipace wurde er 1836 der erste Pfarrer der St Peter’s Church in Dundee, einer neuen Gemeinde unter den Fabrikarbeitern. 1839 reiste er mit Andrew Bonar und anderen auf einer Erkundungsreise über das jüdische Volk nach Palästina und durch Europa; während seiner Abwesenheit brach unter der Predigt von William Chalmers Burns in St Peter’s eine Erweckung aus.",
+"Er starb im März 1843 mit neunundzwanzig Jahren an Typhus, nachdem er die Kranken seiner Gemeinde besucht hatte. Sein Freund Andrew Bonar gab im Jahr darauf seine <cite>Memoir and Remains</cite> heraus, die seither fast immer im Druck geblieben sind. Sein Plan, die ganze Bibel in einem Jahr zu lesen, den er für seine Gemeinde schrieb, ist noch heute weit verbreitet; er ist der Leseplan dieser Studienhilfen."
+],
+"trad": "Church of Scotland (evangelikal)",
+"onsite": "Predigten und Vorträge aus seinen <cite>Memoir and Remains</cite> (1848) und <cite>Additional Remains</cite> (1849)"
+},
+"ryle": {
+"name": "J. C. Ryle",
+"years": "1816–1900",
+"blurb": "Evangelikaler Bischof von Liverpool. Predigten und Aufsätze aus sechs seiner Bücher, 1867–1900, darunter <cite>Holiness</cite>, <cite>Old Paths</cite> und <cite>Practical Religion</cite>.",
+"lede": "Evangelikaler Schriftsteller und erster Bischof von Liverpool, bekannt für seinen schlichten, direkten Stil.",
+"alt": "Fotografie von J. C. Ryle",
+"cap": "J. C. Ryle, Fotografie von Herbert Rose Barraud, veröffentlicht 1888.",
+"body": [
+"John Charles Ryle wurde in Macclesfield (Cheshire) als Sohn eines Bankiers geboren. In Eton und am Christ Church College in Oxford war er ein hervorragender Schüler und Student und ein herausragender Sportler und schloss das Studium der alten Sprachen mit Auszeichnung ab. Um 1838 kam er zum Glauben an Christus. 1841 brach die Bank seines Vaters zusammen, die Familie verlor alles, und Ryle, der mit einer Laufbahn in Wirtschaft und Politik gerechnet hatte, wurde 1842 in der Kirche von England ordiniert.",
+"Fast vierzig Jahre lang diente er Landgemeinden in Hampshire und Suffolk, in Helmingham und dann in Stradbroke, und wurde zum führenden Schriftsteller der evangelikalen Richtung, mit Traktaten, die millionenfach verkauft wurden, und Büchern wie <cite>Expository Thoughts on the Gospels</cite>, <cite>Knots Untied</cite> und <cite>Holiness</cite>.",
+"1880 wurde er zum ersten Bischof von Liverpool ernannt, wo er sich darum bemühte, den Armen der Stadt Geistliche und Kirchen zu geben. 1900 trat er in den Ruhestand und starb im selben Jahr in Lowestoft."
+],
+"trad": "Kirche von England (evangelikal)",
+"onsite": "Predigten und Aufsätze aus sechs seiner Bücher, 1867–1900"
+},
+"chrysostom": {
+"name": "Johannes Chrysostomus",
+"years": "um 347–407",
+"blurb": "Erzbischof von Konstantinopel. Vers-für-Vers-Homilien über Matthäus, Johannes, Apostelgeschichte, Römer und Hebräer, in der englischen Übersetzung der <cite>Nicene and Post-Nicene Fathers</cite> (1888–1890).",
+"lede": "Der größte Prediger der alten griechischen Kirche, „Chrysostomus“ genannt, der Goldmund.",
+"alt": "Mosaik des Johannes Chrysostomus",
+"cap": "Johannes Chrysostomus, Mosaik im nördlichen Tympanon der Hagia Sophia, Istanbul, spätes 9. Jahrhundert.",
+"body": [
+"Johannes wurde in Antiochia in Syrien geboren und studierte Rhetorik bei dem berühmten Lehrer Libanios. Er wandte sich von einer juristischen Laufbahn ab und lebte einige Jahre als Mönch und Einsiedler in den Bergen vor der Stadt, bis ihn seine schwache Gesundheit zurückkehren ließ.",
+"381 zum Diakon und 386 zum Priester geweiht, predigte er zwölf Jahre lang in Antiochia. Die meisten seiner Homilien über ganze biblische Bücher stammen aus dieser Zeit. Er legte den schlichten, wörtlichen Sinn des Textes aus, nach Art der antiochenischen Schule, und hielt seinen Hörern dessen sittliche Bedeutung vor, oft mit Schärfe. Den Namen Chrysostomus, „Goldmund“, erhielt er nach seinem Tod.",
+"398 wurde er Erzbischof von Konstantinopel. Seine Predigt gegen den Luxus und seine Reformen schufen ihm mächtige Feinde, darunter die Kaiserin Eudoxia und Theophilus, den Bischof von Alexandria. Zweimal wurde er abgesetzt und verbannt, und er starb 407 in Komana im Pontus, erschöpft von einem Gewaltmarsch in eine noch fernere Verbannung."
+],
+"trad": "Alte griechische Kirche (von orthodoxen, katholischen und evangelischen Christen geehrt)",
+"onsite": "Homilien über Matthäus, Johannes, Apostelgeschichte, Römer und Hebräer, in der Übersetzung der <cite>Nicene and Post-Nicene Fathers</cite> (1888–1890)"
+},
+"augustine": {
+"name": "Augustinus von Hippo",
+"years": "354–430",
+"blurb": "Bischof von Hippo. Siebenundneunzig Predigten über Lesungen aus den Evangelien, seine <cite>Sermons on Selected Lessons of the New Testament</cite>, in der englischen Übersetzung der <cite>Nicene and Post-Nicene Fathers</cite> (1888).",
+"lede": "Bischof von Hippo in Nordafrika, der einflussreichste Theologe der lateinischen Kirche.",
+"alt": "Gemaltes Porträt des heiligen Augustinus",
+"cap": "Der heilige Augustinus, Gemälde von Philippe de Champaigne, um 1645–1650 (Los Angeles County Museum of Art).",
+"body": [
+"Augustinus wurde in Thagaste in Nordafrika (heute Souk Ahras in Algerien) als Sohn eines heidnischen Vaters und einer christlichen Mutter, Monika, geboren. Er studierte in Karthago, lehrte dort und in Rom Rhetorik und folgte neun Jahre lang den Manichäern. Als Professor der Rhetorik nach Mailand berufen, hörte er die Predigten des dortigen Bischofs Ambrosius.",
+"386 hörte er in einem Garten in Mailand eine Kinderstimme sagen: „Nimm und lies“, schlug die Briefe des Paulus bei Römer 13,13–14 auf und übergab sich Christus. Ambrosius taufte ihn Ostern 387. Nach Afrika zurückgekehrt, wurde er 391 in Hippo Regius zum Priester geweiht und um 395 dessen Bischof; er diente bis zu seinem Tod 430, während die Vandalen die Stadt belagerten.",
+"Seine <cite>Bekenntnisse</cite>, sein <cite>Gottesstaat</cite> und seine Schriften über die Gnade prägten die Theologie der westlichen Kirche und der Reformatoren. Er predigte mehrmals in der Woche vor einer gewöhnlichen Gemeinde, und Schnellschreiber zeichneten seine Predigten auf, während er sprach."
+],
+"trad": "Alte lateinische Kirche (von katholischen und evangelischen Christen geehrt)",
+"onsite": "<cite>Sermons on Selected Lessons of the New Testament</cite>, in der Übersetzung der <cite>Nicene and Post-Nicene Fathers</cite>"
+}
+},
+"idx": {
+"title": "Predigten von {0}",
+"chapter": "Kapitel {0}",
+"psalm": "Psalm",
+"no": "Nr. {0}",
+"sermon": "Predigt {0}",
+"top": "↑ Bücher",
+"other": "Weitere Predigten",
+"note": "Die Predigten sind auf Englisch, mit ihren ursprünglichen Titeln, und nach dem Bibeltext geordnet, über den jede gepredigt wurde; eine Predigt über mehrere Texte steht bei jedem von ihnen.",
+"freeGrace": "Dazu seine Predigt <cite>Free Grace</cite> im Erstdruck (Bristol 1739).",
+"sep": ","
+}
+}

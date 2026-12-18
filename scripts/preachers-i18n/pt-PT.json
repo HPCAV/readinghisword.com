@@ -1,0 +1,164 @@
+{
+"ui": {
+"study": "Estudo bíblico",
+"sermons": "Sermões",
+"commons": "Imagem no Wikimedia Commons",
+"trad": "Tradição",
+"onsite": "Sermões neste sítio",
+"read": "Leia-os",
+"readLink": "Sermões de {0} (em inglês), por passagem bíblica",
+"lic": "Licença",
+"pd": "Domínio público",
+"back": "← Voltar aos Sermões"
+},
+"p": {
+"spurgeon": {
+"name": "Charles Haddon Spurgeon",
+"years": "1834–1892",
+"blurb": "O “Príncipe dos Pregadores”, pastor do Tabernáculo Metropolitano de Londres. Os seus sermões de <cite>The New Park Street Pulpit</cite> e <cite>The Metropolitan Tabernacle Pulpit</cite>; 1.257 estão aqui com a redação da impressão original, e os demais abrem na Christian Classics Ethereal Library.",
+"lede": "O “Príncipe dos Pregadores”, cujos sermões foram impressos todas as semanas por mais de sessenta anos.",
+"alt": "Retrato pintado de Charles Haddon Spurgeon",
+"cap": "Charles Haddon Spurgeon, retrato de Alexander Melville, 1885.",
+"body": [
+"Charles Spurgeon nasceu em Kelvedon, no condado inglês de Essex, e passou parte da infância na casa do avô, pastor congregacional. Em janeiro de 1850, abrigando-se de uma nevasca numa capela metodista primitiva em Colchester, ouviu um pregador leigo insistir em Isaías 45:22, “Olhai para mim e sereis salvos, vós, todos os termos da terra”, e confiou em Cristo. Naquela primavera foi batizado como crente e tornou-se batista.",
+"Aos dezassete anos era pastor de uma capela de aldeia em Waterbeach, perto de Cambridge. Em 1854, aos dezenove, foi chamado para a capela de New Park Street, em Southwark, Londres, a congregação que John Gill havia pastoreado um século antes. As multidões depressa excederam todos os salões, e em 1861 a igreja mudou-se para o Tabernáculo Metropolitano, com lugar para cerca de seis mil pessoas. Foi o seu pastor pelo resto da vida.",
+"Além de pregar, fundou o Colégio de Pastores, para formar ministros, e o orfanato de Stockwell, e escreveu <cite>The Treasury of David</cite> sobre os Salmos. Na “Controvérsia do Declínio” (Downgrade Controversy) de 1887, deixou a União Batista por causa do que via como seu afastamento da autoridade das Escrituras. Morreu em Menton, no sul de França, em 1892.",
+"A partir de 1855 um sermão seu foi impresso a cada semana, primeiro como <cite>The New Park Street Pulpit</cite> e depois como <cite>The Metropolitan Tabernacle Pulpit</cite>; a série chegou a sessenta e três volumes e continuou muito depois da sua morte."
+],
+"trad": "Batista particular (reformado)",
+"onsite": "<cite>The New Park Street Pulpit</cite> e <cite>The Metropolitan Tabernacle Pulpit</cite>"
+},
+"maclaren": {
+"name": "Alexander Maclaren",
+"years": "1826–1910",
+"blurb": "Pregador batista de Manchester. Sermões e exposições da sua obra <cite>Expositions of Holy Scripture</cite>, que percorre a Bíblia inteira.",
+"lede": "Durante quarenta e cinco anos pregador da Union Chapel, em Manchester, e um dos grandes pregadores expositivos do século XIX.",
+"alt": "Retrato de Alexander Maclaren",
+"cap": "Alexander Maclaren, segundo a pintura de Sir George Reid (Manchester City Art Gallery); frontispício de E. T. McLaren, <cite>Dr. McLaren of Manchester: A Sketch</cite> (Londres: Hodder and Stoughton, 1911).",
+"body": [
+"Alexander Maclaren nasceu em Glasgow, filho de um pregador leigo batista. Preparou-se para o ministério no Stepney College, o colégio batista de Londres, e aos vinte anos assumiu uma pequena congregação, a Portland Chapel, em Southampton, onde ficou doze anos.",
+"Em 1858 tornou-se ministro da Union Chapel, em Manchester, e serviu-a até 1903. Preparava cada sermão com grande cuidado, trabalhando a partir do hebraico e do grego, e pregava sem apontamentos. Foi duas vezes presidente da União Batista e em 1905 presidiu, em Londres, o primeiro Congresso Mundial Batista, no qual se formou a Aliança Batista Mundial.",
+"Os seus sermões foram publicados em muitos volumes ainda em vida. Nos últimos anos reuniu-os nas <cite>Expositions of Holy Scripture</cite>, que percorrem a Bíblia livro por livro. Morreu em Edimburgo em 1910."
+],
+"trad": "Batista",
+"onsite": "<cite>Expositions of Holy Scripture</cite>"
+},
+"whitefield": {
+"name": "George Whitefield",
+"years": "1714–1770",
+"blurb": "Evangelista do Grande Despertamento. Sermões dos volumes 5 e 6 das suas <cite>Works</cite> (1772), na redação original.",
+"lede": "O grande evangelista ao ar livre do século XVIII, dos dois lados do Atlântico.",
+"alt": "Retrato de George Whitefield",
+"cap": "George Whitefield, retrato de John Russell, por volta de 1770.",
+"body": [
+"George Whitefield nasceu na estalagem Bell, em Gloucester, que a sua mãe administrava. Estudante pobre no Pembroke College, em Oxford, juntou-se ao “Clube Santo” de João e Carlos Wesley, e em 1735, depois de longa luta, encontrou descanso no novo nascimento pela fé em Cristo. Foi ordenado na Igreja de Inglaterra em 1736.",
+"Quando as igrejas lhe fecharam os púlpitos, começou em 1739 a pregar ao ar livre, primeiro aos mineiros de carvão de Kingswood, perto de Bristol, e convenceu João Wesley a fazer o mesmo. A sua voz alcançava multidões de muitos milhares.",
+"Atravessou o Atlântico sete vezes e foi o principal pregador do Grande Despertamento nas colónias americanas, onde Benjamin Franklin, que nunca professou a fé, se tornou o seu impressor e amigo. Fundou o orfanato Bethesda, perto de Savannah, na Geórgia. Ao contrário de Wesley, tinha convicções calvinistas, e os dois se separaram por causa delas, embora continuassem amigos. Morreu em Newburyport, Massachusetts, em 1770, na manhã seguinte a uma pregação, e está sepultado sob o púlpito da Igreja Presbiteriana Old South dessa cidade."
+],
+"trad": "Igreja de Inglaterra; metodista calvinista",
+"onsite": "Sermões dos volumes 5 e 6 das suas <cite>Works</cite> (1772)"
+},
+"wesley": {
+"name": "João Wesley",
+"years": "1703–1791",
+"blurb": "Os <cite>Sermons on Several Occasions</cite> dos volumes 1–3 das suas <cite>Works</cite> (1771), a edição que o próprio Wesley preparou.",
+"lede": "Fundador do metodismo, pregador itinerante por mais de cinquenta anos.",
+"alt": "Retrato pintado de João Wesley",
+"cap": "João Wesley na velhice, retrato de George Romney, por volta de 1788–1789.",
+"body": [
+"João Wesley nasceu em Epworth, no Lincolnshire, décimo quinto filho de Samuel Wesley, o reitor da paróquia, e da sua esposa Susanna. Aos cinco anos foi salvo da casa paroquial em chamas e depois chamou a si próprio “um tição tirado do fogo”. Estudou na Christ Church, em Oxford, tornou-se membro (fellow) do Lincoln College e liderou o “Clube Santo” com o irmão Carlos.",
+"Depois de uma infeliz missão na Geórgia (1735–1737), em 24 de maio de 1738, numa reunião na rua Aldersgate, em Londres, enquanto se lia o prefácio de Lutero à Epístola aos Romanos, sentiu o coração “estranhamente aquecido” e recebeu a certeza de que Cristo havia tirado os seus pecados. No ano seguinte, a pedido de George Whitefield, começou a pregar ao ar livre.",
+"Pelo resto da vida percorreu a cavalo as Ilhas Britânicas, pregando muitas vezes várias vezes por dia e organizando os convertidos em sociedades, classes e grupos. Permaneceu clérigo da Igreja de Inglaterra, e o metodismo só se tornou uma igreja separada depois da sua morte. A sua teologia era arminiana, com forte ênfase na certeza da salvação e na santidade de coração e de vida. Morreu em Londres em 1791.",
+"Os seus <cite>Sermons on Several Occasions</cite>, que ele próprio preparou e organizou, tornaram-se um padrão doutrinário das igrejas metodistas."
+],
+"trad": "Igreja de Inglaterra; metodista",
+"onsite": "<cite>Sermons on Several Occasions</cite>, dos volumes 1–3 das suas <cite>Works</cite> (1771)"
+},
+"moody": {
+"name": "D. L. Moody",
+"years": "1837–1899",
+"blurb": "Evangelista americano de Chicago. Sermões e mensagens de oito dos seus livros, entre eles <cite>Wondrous Love</cite>, <cite>The Way to God</cite> e <cite>Weighed and Wanting</cite>.",
+"lede": "O principal evangelista americano do fim do século XIX, que nunca foi ordenado e pregou a milhões.",
+"alt": "Fotografia de D. L. Moody",
+"cap": "D. L. Moody, fotografia de Barron Fredricks, Nova Iorque, publicada por volta de 1900 (Biblioteca do Congresso).",
+"body": [
+"Dwight Lyman Moody nasceu em Northfield, Massachusetts. O pai morreu quando ele tinha quatro anos, e ele deixou a escola cedo. Trabalhando na sapataria do tio em Boston, foi levado a Cristo em 1855 pelo seu professor de escola dominical, Edward Kimball, que foi à loja falar com ele.",
+"Em Chicago vendeu sapatos e depois dedicou-se inteiramente a uma escola dominical missionária para crianças pobres, que se tornou uma igreja, e à Associação Cristã da Mocidade (YMCA). Durante a Guerra Civil trabalhou entre os soldados com a Comissão Cristã dos Estados Unidos. Depois de o incêndio de Chicago de 1871 destruiu a sua igreja e a sua casa, voltou-se para a evangelização.",
+"As suas campanhas na Grã-Bretanha de 1873 a 1875, com o cantor Ira Sankey, atraíram multidões enormes e tornaram-no famoso; campanhas posteriores encheram salões por todos os Estados Unidos. Fundou o Seminário de Northfield para raparigas (1879), a escola Mount Hermon para rapazes (1881) e, em Chicago, a escola de formação que se tornou o Instituto Bíblico Moody. Morreu em Northfield em 1899."
+],
+"trad": "Evangélico (congregacional)",
+"onsite": "Sermões e mensagens de oito dos seus livros"
+},
+"mcheyne": {
+"name": "Robert Murray M’Cheyne",
+"years": "1813–1843",
+"blurb": "Ministro da Igreja da Escócia em St Peter’s, Dundee. Sermões e preleções das suas <cite>Memoir and Remains</cite> (1848) e <cite>Additional Remains</cite> (1849), lidos de digitalizações dessas edições.",
+"lede": "Um ministro escocês que morreu aos vinte e nove anos e é lembrado pela santidade da sua vida e pelo seu plano de leitura da Bíblia.",
+"alt": "Retrato gravado de Robert Murray M’Cheyne",
+"cap": "Robert Murray M’Cheyne, frontispício gravado de Andrew A. Bonar, <cite>Memoir and Remains of the Rev. Robert Murray M’Cheyne</cite> (Filadélfia, 1844).",
+"body": [
+"Robert Murray M’Cheyne nasceu em Edimburgo e estudou na universidade de lá e na faculdade de teologia, com Thomas Chalmers. A morte do irmão mais velho, David, em 1831, levou-o a uma fé viva.",
+"Depois de um ano como auxiliar em Larbert e Dunipace, tornou-se em 1836 o primeiro ministro da igreja de St Peter’s, em Dundee, uma paróquia nova entre os operários das fábricas. Em 1839 foi com Andrew Bonar e outros numa missão de investigação à Palestina e à Europa a respeito do povo judeu; durante a sua ausência, houve um avivamento em St Peter’s sob a pregação de William Chalmers Burns.",
+"Morreu de tifo em março de 1843, aos vinte e nove anos, depois de visitar os doentes da sua paróquia. O seu amigo Andrew Bonar publicou no ano seguinte as suas <cite>Memoir and Remains</cite>, que quase nunca deixaram de ser impressas. O seu calendário para ler a Bíblia inteira em um ano, escrito para sua congregação, ainda é muito usado; é o plano de leitura destas Ferramentas de estudo."
+],
+"trad": "Igreja da Escócia (evangélica)",
+"onsite": "Sermões e preleções das suas <cite>Memoir and Remains</cite> (1848) e <cite>Additional Remains</cite> (1849)"
+},
+"ryle": {
+"name": "J. C. Ryle",
+"years": "1816–1900",
+"blurb": "Bispo evangélico de Liverpool. Sermões e escritos de seis dos seus livros, 1867–1900, entre eles <cite>Holiness</cite>, <cite>Old Paths</cite> e <cite>Practical Religion</cite>.",
+"lede": "Escritor evangélico e primeiro bispo de Liverpool, conhecido pelo seu estilo simples e direto.",
+"alt": "Fotografia de J. C. Ryle",
+"cap": "J. C. Ryle, fotografia de Herbert Rose Barraud, publicada em 1888.",
+"body": [
+"John Charles Ryle nasceu em Macclesfield, Cheshire, filho de um banqueiro. Em Eton e na Christ Church, em Oxford, foi excelente aluno e atleta de destaque, e formou-se com honras de primeira classe em letras clássicas. Por volta de 1838 chegou à fé em Cristo. Em 1841 o banco do pai faliu, a família perdeu tudo, e Ryle, que esperava uma carreira nos negócios e na política, foi ordenado na Igreja de Inglaterra em 1842.",
+"Serviu quase quarenta anos em paróquias rurais de Hampshire e Suffolk, em Helmingham e depois em Stradbroke, e tornou-se o principal escritor do partido evangélico, com folhetos que venderam milhões de exemplares e livros como <cite>Expository Thoughts on the Gospels</cite>, <cite>Knots Untied</cite> e <cite>Holiness</cite>.",
+"Em 1880 foi nomeado o primeiro bispo de Liverpool, onde trabalhou para dar clérigos e igrejas aos pobres da cidade. Reformou-se em 1900 e morreu naquele mesmo ano em Lowestoft."
+],
+"trad": "Igreja de Inglaterra (evangélica)",
+"onsite": "Sermões e escritos de seis dos seus livros, 1867–1900"
+},
+"chrysostom": {
+"name": "João Crisóstomo",
+"years": "c. 347–407",
+"blurb": "Arcebispo de Constantinopla. Homilias versículo por versículo sobre Mateus, João, Atos, Romanos e Hebreus, na tradução inglesa dos <cite>Nicene and Post-Nicene Fathers</cite> (1888–1890).",
+"lede": "O maior pregador da antiga igreja grega, chamado “Crisóstomo”, o Boca de Ouro.",
+"alt": "Mosaico de João Crisóstomo",
+"cap": "João Crisóstomo, mosaico do tímpano norte de Santa Sofia, Istambul, fim do século IX.",
+"body": [
+"João nasceu em Antioquia da Síria e estudou retórica com o famoso mestre Libânio. Deixando a carreira jurídica, viveu alguns anos como monge e eremita nos montes fora da cidade, até que a saúde fraca o fez regressar.",
+"Ordenado diácono em 381 e presbítero em 386, pregou em Antioquia durante doze anos. A maior parte das suas homilias sobre livros inteiros da Bíblia vem desse período. Explicava o sentido simples e literal do texto, à maneira da escola antioquena, e insistia com os ouvintes, muitas vezes com dureza, no seu sentido moral. O nome Crisóstomo, “boca de ouro”, foi-lhe dado depois da sua morte.",
+"Em 398 foi feito arcebispo de Constantinopla. A sua pregação contra o luxo e as suas reformas criaram inimigos poderosos, entre eles a imperatriz Eudóxia e Teófilo, bispo de Alexandria. Foi deposto e exilado duas vezes e morreu em 407 em Comana, no Ponto, exausto por uma marcha forçada rumo a um exílio mais distante."
+],
+"trad": "Antiga igreja grega (honrado por cristãos ortodoxos, católicos e protestantes)",
+"onsite": "Homilias sobre Mateus, João, Atos, Romanos e Hebreus, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1888–1890)"
+},
+"augustine": {
+"name": "Agostinho de Hipona",
+"years": "354–430",
+"blurb": "Bispo de Hipona. Noventa e sete sermões sobre leituras dos Evangelhos, os seus <cite>Sermons on Selected Lessons of the New Testament</cite>, na tradução inglesa dos <cite>Nicene and Post-Nicene Fathers</cite> (1888).",
+"lede": "Bispo de Hipona, no Norte de África, o teólogo mais influente da igreja latina.",
+"alt": "Retrato pintado de santo Agostinho",
+"cap": "Santo Agostinho, pintura de Philippe de Champaigne, por volta de 1645–1650 (Museu de Arte do Condado de Los Angeles).",
+"body": [
+"Agostinho nasceu em Tagaste, no Norte de África (hoje Souk Ahras, na Argélia), de pai pagão e mãe cristã, Mónica. Estudou em Cartago, ensinou retórica ali e em Roma e durante nove anos seguiu os maniqueus. Nomeado professor de retórica em Milão, passou a ouvir a pregação do bispo da cidade, Ambrósio.",
+"Em 386, num jardim em Milão, ouviu a voz de uma criança que dizia “Toma e lê”, abriu as cartas de Paulo em Romanos 13:13–14 e entregou-se a Cristo. Ambrósio batizou-o na Páscoa de 387. De volta a África, foi ordenado presbítero em Hipona em 391 e tornou-se bispo da cidade por volta de 395, servindo até sua morte em 430, enquanto os vândalos sitiavam a cidade.",
+"As suas <cite>Confissões</cite>, <cite>A Cidade de Deus</cite> e os seus escritos sobre a graça moldaram a teologia da igreja ocidental e dos reformadores. Pregava várias vezes por semana a uma congregação simples, e taquígrafos registavam os seus sermões enquanto ele falava."
+],
+"trad": "Antiga igreja latina (honrado por cristãos católicos e protestantes)",
+"onsite": "<cite>Sermons on Selected Lessons of the New Testament</cite>, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite>"
+}
+},
+"idx": {
+"title": "Sermões de {0}",
+"chapter": "Capítulo {0}",
+"psalm": "Salmo",
+"no": "N.º {0}",
+"sermon": "Sermão {0}",
+"top": "↑ Livros",
+"other": "Outros sermões",
+"note": "Os sermões estão em inglês, com os títulos tal como foram impressos, e estão organizados pela passagem bíblica que cada um prega; um sermão sobre mais de um texto aparece em cada um deles.",
+"freeGrace": "Também o seu sermão <cite>Free Grace</cite>, tal como foi impresso pela primeira vez (Bristol, 1739)."
+}
+}
