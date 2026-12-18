@@ -147,8 +147,14 @@ export const NATIVE = [
     zh: { name: '宋尚节', blurb: '二十世纪中国最著名的奋兴布道家。他亲撰的讲稿不多，讲道多由听众记录刊于教会报刊；此处收录可自由使用的听众录文一篇（原文为繁体字）。' } } },
   { id: 'bernardino', years: '1380–1444', count: 45, bio: 'it', in: {
     it: { name: 'San Bernardino da Siena', blurb: 'Frate francescano dell’Osservanza e uno dei più grandi predicatori popolari d’Italia. Le quarantacinque <cite>Prediche volgari</cite> tenute in Piazza del Campo a Siena nel 1427, nell’edizione Banchi (1880–1888).' } } },
+  { id: 'savonarola', years: '1452–1498', count: 39, bio: 'it', in: {
+    it: { name: 'Girolamo Savonarola', blurb: 'Frate domenicano e predicatore a Firenze. Trentanove brani delle sue prediche dalla <cite>Scelta di prediche e scritti</cite> di Villari e Casanova (1898).' } } },
+  { id: 'ochino', years: '1487–1564', count: 29, bio: 'it', in: {
+    it: { name: 'Bernardino Ochino', blurb: 'Vicario generale dei Cappuccini, poi predicatore protestante (riformato) in esilio. Ventinove prediche e il proemio, dall’edizione Laterza del 1913.' } } },
   { id: 'skarga', years: '1536–1612', count: 8, bio: 'pl', in: {
     pl: { name: 'Piotr Skarga', blurb: 'Jezuita, kaznodzieja nadworny króla Zygmunta III Wazy. Osiem <cite>Kazań sejmowych</cite> (1597) według wydania krakowskiego z 1925 roku.' } } },
+  { id: 'wujek', years: '1541–1597', count: 38, bio: 'pl', in: {
+    pl: { name: 'Jakub Wujek', blurb: 'Jezuita, tłumacz Biblii. Trzydzieści osiem kazań na niedziele i święta z <cite>Postylli mniejszej</cite> (1579), według wydania warszawskiego z 1909 roku.' } } },
   { id: 'lipinski', years: '1750–1814', count: 1, bio: 'pl', in: {
     pl: { name: 'Augustyn Lipiński', blurb: 'Duchowny diecezjalny, później biskup. Kazanie żałobne wygłoszone w Warszawie w 1788 roku.' } } },
   { id: 'nowakowski', years: '1829–1903', count: 4, bio: 'pl', in: {
