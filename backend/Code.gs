@@ -702,7 +702,7 @@ function sendNext_(sh, row, renderedCache) {
       '<p style="margin:0 0 6px;font-size:22px;color:#1f3a5f">' + escapeHtml_(tr.passage) + '</p>' +
       '<p style="margin:0 0 20px"><a href="' + tr.url + '" style="color:#1f3a5f">' + escapeHtml_(L.open) + '</a> · <a href="' + lessonUrl_(lesson.id) + '" style="color:#6b6358" lang="en">English</a></p>';
     const body = '<div' + (rtl ? ' dir="rtl"' : '') + '>' + intro +
-      '<div style="font-family:Georgia,serif;font-size:16px;line-height:1.45">' + emailOutline_(tr.html, rtl) + '</div>' +
+      '<div style="font-family:Georgia,serif;font-size:16px;line-height:1.55">' + tr.html + '</div>' +
       '<p style="margin:20px 0 0;color:#6b6358;font-size:13px">' + escapeHtml_(L.trNote) + '</p>' +
       '<p style="margin:24px 0 0;color:#6b6358;font-size:14px">' + outro + '</p></div>';
     const footer = '<span' + (rtl ? ' dir="rtl"' : '') + '>' + escapeHtml_(row.frequency === 'daily' ? L.daily : L.weekly) + '. ' +
@@ -724,7 +724,7 @@ function sendNext_(sh, row, renderedCache) {
     outro = '<p style="margin:24px 0 0;color:#6b6358;font-size:14px">' + outro + '</p>';
 
     sendMail_({ to: row.email, subject: subject,
-      htmlBody: emailShell_(intro + '<div style="font-family:Georgia,serif;font-size:16px;line-height:1.45">' + emailOutline_(r.full, false) + '</div>' + outro, planFooter_(row), row.lang) });
+      htmlBody: emailShell_(intro + '<div style="font-family:Georgia,serif;font-size:16px;line-height:1.55">' + r.full + '</div>' + outro, planFooter_(row), row.lang) });
   }
 
   row.lastLessonId = lesson.id;
@@ -771,7 +771,7 @@ function planFooter_(row) {
 }
 
 // Email header graphic per site language (email/header-<code>.png, rendered from the site header): [css width, css height, alt]
-const EMAIL_HEADERS_ = {"en": [453, 99, "Reading His Word — Bible study tools and Sunday School lessons"], "es": [609, 99, "Leyendo Su Palabra — Herramientas de estudio bíblico y lecciones de escuela dominical"], "fr": [519, 99, "Lire Sa Parole — Outils d’étude biblique et leçons d’école du dimanche"], "de": [481, 99, "Sein Wort lesen — Bibelstudienhilfen und Sonntagsschul-Lektionen"], "zh": [234, 99, "读祂的话语 — 研经工具与主日学课程"], "zh-TW": [235, 99, "讀祂的話語 — 研經工具與主日學課程"], "pt": [562, 99, "Lendo a Sua Palavra — Ferramentas de estudo bíblico e lições da Escola Dominical"], "pt-PT": [562, 99, "Ler a Sua Palavra — Ferramentas de estudo bíblico e lições da Escola Dominical"], "it": [550, 99, "Leggere la Sua Parola — Strumenti di studio biblico e lezioni di scuola domenicale"], "nl": [542, 99, "Zijn Woord lezen — Hulpmiddelen voor bijbelstudie en zondagsschoollessen"], "pl": [520, 99, "Czytając Jego Słowo — Narzędzia do studium Biblii i lekcje szkoły niedzielnej"], "uk": [558, 99, "Читаючи Його Слово — Інструменти для вивчення Біблії та уроки недільної школи"], "ru": [593, 99, "Читая Его Слово — Инструменты для изучения Библии и уроки воскресной школы"], "vi": [513, 99, "Đọc Lời Ngài — Công cụ học Kinh Thánh và bài học Trường Chúa Nhật"], "sw": [535, 99, "Kusoma Neno Lake — Zana za kujifunza Biblia na masomo ya Shule ya Jumapili"], "ht": [459, 99, "Li Pawòl Li — Zouti pou etidye Bib la ak leson Lekòl Dimanch"], "hi": [329, 99, "उसका वचन पढ़ना — बाइबल अध्ययन के साधन और संडे स्कूल के पाठ"], "ta": [623, 99, "அவருடைய வசனத்தை வாசித்தல் — வேதாகம ஆய்வுக் கருவிகளும் ஞாயிறு பள்ளிப் பாடங்களும்"], "te": [374, 99, "ఆయన వాక్యాన్ని చదవడం — బైబిల్ అధ్యయన సాధనాలు, ఆదివారం బడి పాఠాలు"], "ko": [269, 99, "주의 말씀 읽기 — 성경 공부 도구와 주일학교 공과"], "am": [383, 99, "ቃሉን ማንበብ — የመጽሐፍ ቅዱስ ጥናት መሣሪያዎችና የሰንበት ትምህርት ቤት ትምህርቶች"], "yo": [441, 99, "Kíka Ọ̀rọ̀ Rẹ̀ — Irinṣẹ́ ìkẹ́kọ̀ọ́ Bíbélì àti ẹ̀kọ́ Ilé-ẹ̀kọ́ Ọjọ́ Ìsinmi"], "ar": [341, 99, "قراءة كلمته — أدوات لدراسة الكتاب المقدس ودروس مدرسة الأحد"], "tl": [647, 99, "Pagbasa ng Kanyang Salita — Mga kagamitan sa pag-aaral ng Bibliya at mga aralin sa Sunday School"], "ug": [426, 99, "ئۇنىڭ سۆز-كالامىنى ئوقۇش — مۇقەددەس كىتاب ئۆگىنىش قوراللىرى ۋە يەكشەنبە مەكتىپى دەرسلىرى"]};
+const EMAIL_HEADERS_ = {"en": [453, 99, "Reading His Word — Bible study tools and Sunday School lessons"], "es": [609, 99, "Leyendo Su Palabra — Herramientas de estudio bíblico y lecciones de escuela dominical"], "fr": [519, 99, "Lire Sa Parole — Outils d’étude biblique et leçons d’école du dimanche"], "de": [481, 99, "Sein Wort lesen — Bibelstudienhilfen und Sonntagsschul-Lektionen"], "zh": [234, 99, "读祂的话语 — 研经工具与主日学课程"], "zh-TW": [235, 99, "讀祂的話語 — 研經工具與主日學課程"], "pt": [562, 99, "Lendo a Sua Palavra — Ferramentas de estudo bíblico e lições da Escola Dominical"], "pt-PT": [562, 99, "Ler a Sua Palavra — Ferramentas de estudo bíblico e lições da Escola Dominical"], "it": [550, 99, "Leggere la Sua Parola — Strumenti di studio biblico e lezioni di scuola domenicale"], "nl": [542, 99, "Zijn Woord lezen — Hulpmiddelen voor bijbelstudie en zondagsschoollessen"], "pl": [520, 99, "Czytając Jego Słowo — Narzędzia do studium Biblii i lekcje szkoły niedzielnej"], "uk": [558, 99, "Читаючи Його Слово — Інструменти для вивчення Біблії та уроки недільної школи"], "ru": [593, 99, "Читая Его Слово — Инструменты для изучения Библии и уроки воскресной школы"], "vi": [513, 99, "Đọc Lời Ngài — Công cụ học Kinh Thánh và bài học Trường Chúa Nhật"], "sw": [535, 99, "Kusoma Neno Lake — Zana za kujifunza Biblia na masomo ya Shule ya Jumapili"], "ht": [459, 99, "Li Pawòl Li — Zouti pou etidye Bib la ak leson Lekòl Dimanch"], "hi": [329, 99, "उसका वचन पढ़ना — बाइबल अध्ययन के साधन और संडे स्कूल के पाठ"], "ta": [623, 99, "அவருடைய வசனத்தை வாசித்தல் — வேதாகம ஆய்வுக் கருவிகளும் ஞாயிறு பள்ளிப் பாடங்களும்"], "te": [374, 99, "ఆయన వాక్యాన్ని చదవడం — బైబిల్ అధ్యయన సాధనాలు, ఆదివారం బడి పాఠాలు"], "ko": [269, 99, "주의 말씀 읽기 — 성경 공부 도구와 주일학교 공과"], "am": [383, 99, "ቃሉን ማንበብ — የመጽሐፍ ቅዱስ ጥናት መሣሪያዎችና የሰንበት ትምህርት ቤት ትምህርቶች"], "yo": [441, 99, "Kíka Ọ̀rọ̀ Rẹ̀ — Irinṣẹ́ ìkẹ́kọ̀ọ́ Bíbélì àti ẹ̀kọ́ Ilé-ẹ̀kọ́ Ọjọ́ Ìsinmi"], "ar": [341, 99, "قراءة كلمته — أدوات لدراسة الكتاب المقدس ودروس مدرسة الأحد"], "tl": [647, 99, "Pagbasa ng Kanyang Salita — Mga kagamitan sa pag-aaral ng Bibliya at mga aralin sa Sunday School"]};
 const SUBJECT_PREFIX_ = '[Reading His Word] ';   // Dick, Dec 6, 2026: every subject starts with this
 function normLang_(x) {
   const l = String(x || '').trim();
@@ -780,20 +780,9 @@ function normLang_(x) {
   return EMAIL_HEADERS_[c] ? c : 'en';
 }
 
-/** Outline HTML for email: Gmail ignores the site's stylesheet and gives each nested list about 40px of indent,
- *  which squeezes deep outlines into a narrow column on phones. Inline, tighter list spacing fixes that (Dec 18, 2026). */
-function emailOutline_(html, rtl) {
-  const side = rtl ? 'right' : 'left';
-  return String(html)
-    .replace(/<(ol|ul)(\s[^>]*)?>/g, '<$1 style="margin:4px 0 6px;padding:0;padding-' + side + ':1.4em">')
-    .replace(/<li( class="nomark")?>/g, '<li style="list-style:none">')
-    .replace(/<li([^>]*?) style="list-style-type:/g, '<li$1 style="margin:3px 0;list-style-type:')
-    .replace(/<p class="center">/g, '<p style="text-align:center;margin:0 0 8px">');
-}
-
 function emailShell_(inner, footer, lang) {
-  return '<div style="background:#f6f1e7;padding:12px 4px">' +
-    '<div style="max-width:640px;margin:0 auto;background:#fffdf8;border:1px solid #e6dccb;border-radius:10px;padding:20px 16px 16px;color:#2b2620;font-family:Georgia,serif">' +
+  return '<div style="background:#f6f1e7;padding:24px 12px">' +
+    '<div style="max-width:640px;margin:0 auto;background:#fffdf8;border:1px solid #e6dccb;border-radius:10px;padding:28px 28px 20px;color:#2b2620;font-family:Georgia,serif">' +
     emailHeader_(lang) +
     inner +
     (footer ? '<hr style="border:none;border-top:1px solid #e6dccb;margin:28px 0 12px"><p style="margin:0;font-size:12px;color:#6b6358;font-family:Arial,sans-serif">' + footer + '</p>' : '') +
@@ -804,7 +793,7 @@ function emailHeader_(lang) {
   const c = normLang_(lang), h = EMAIL_HEADERS_[c];
   const w = Math.min(h[0], 584), ht = Math.round(h[1] * w / h[0]);
   const home = CONFIG.SITE_URL + (c === 'en' ? '/' : '/' + c.toLowerCase() + '/');
-  return '<div style="margin:-20px -16px 18px;background:#1f3a5f;border-radius:10px 10px 0 0;text-align:' + (c === 'ar' || c === 'ug' ? 'right' : 'left') + '">' +
+  return '<div style="margin:-28px -28px 22px;background:#1f3a5f;border-radius:10px 10px 0 0;text-align:' + (c === 'ar' ? 'right' : 'left') + '">' +
     '<a href="' + home + '" style="display:inline-block;text-decoration:none"><img src="' + CONFIG.SITE_URL + '/email/header-' + c.toLowerCase() + '.png" width="' + w + '" height="' + ht + '" alt="' + escapeHtml_(h[2]) + '" style="display:block;border:0;max-width:100%;height:auto;color:#ffffff;font-family:Georgia,serif;font-size:20px"></a></div>';
 }
 
