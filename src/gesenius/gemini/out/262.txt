@@ -1,0 +1,35 @@
+=== LEAF 262 ===
+@@ cont | ? | ? | זָחַל
+<p>‘the creepers of the dust,” i. e. serpents; Dent. 32:24; Mic. 7:17. Hence—</p>
+<p>(2) <i>to fear, to be afraid</i>, properly to walk with faltering footsteps, see דָּחַל. Job 32:6, עַל־כֵּן זָחַלְתִּי וָאִירָא “therefore I was afraid and feared.”</p>
+@@ new | ? | ? | זֹחֶלֶת
+<p><b>זֹחֶלֶת</b> (“serpent”), [<i>Zoheleth</i>], pr. n. אֶבֶן הַזֹּחֶלֶת (“stone of the serpent”), a stone near Jerusalem, 1 Ki. 1:9.</p>
+@@ new | ? | ? | זֵידוֹן
+<p><b>זֵידוֹן</b> adj. m. (from the root זוּד) <i>boiling, overflowing</i>, spoken of water, Ps. 124:5.</p>
+@@ new | ? | ? | זִיו
+<p><b>זִיו</b> Chald. m. <i>splendour, brightness</i> (contracted from זִיהוּ, from the root זָהָה which see, i. q. Hebr. זִיו), Dan. 2:31; 4:33. The plural is used of the bright colour of the face. Dan. 5:6, 9, זִיוֹהִי שְׁנַיִן עֲלוֹהִי “his colour changed upon him,” i. e. he became pale, verse 10; 7:28. Comp. the Hebr. chap. 10:8. (Syr. ܙܺܝܘܳܐ brightness. Arab. زَىٌّ and زِىٌّ ornament.)</p>
+@@ new | ? | ? | זִיז
+<p><b>זִיז</b> m. (from the root זוּז)—(1) <i>any moving thing</i>, was sich regt, was lebt und webt. So poetically זִיז שָׂדַי used of the beasts of the field, Ps. 50:11; 80:14. The Greek κνώδαλον, a beast, for κινώδαλον, has been rightly compared with this; as may be also κινώπετον, κνώψ from κινέω, πρόβατον from προβαίνω.</p>
+<p>(2) [“<i>streams of milk, milk flowing abundantly and in streams from a full breast, abundance of milk</i>.” Thes.] <i>a full breast</i> (see the root זוּז No. 2). So the original figure being preserved, Isa. 66:11, לְמַעַן תָּמֹצוּ וְהִתְעַנַּגְתֶּם מִזִּיז כְּבוֹדָהּ “that ye may suck and be glad (i. e. suck with pleasure) from her full (or abundant) breast,” i. e. from her breasts filled with milk. The parallel is מִשֹּׁד תַּנְחֻמֶיהָ.</p>
+<p>[In Thes. the order of the meanings is reversed.]</p>
+@@ new | ? | ? | זִיזָא
+<p><b>זִיזָא</b> (“abundance”), [<i>Ziza</i>]—(1) pr. n. m. 1 Ch. 4:37.—(2) 2 Ch. 11:20.</p>
+@@ new | ? | ? | זִיזָה
+<p><b>זִיזָה</b> (id.), [<i>Zizah</i>], pr. n. m. 1 Ch. 23:11, instead of which, verse 10, זִינָא.</p>
+@@ new | ? | ? | זִיעַ
+<p><b>זִיעַ</b> (“motion”), [<i>Zia</i>], pr. n. m. 1 Ch. 5:13.</p>
+@@ new | ? | ? | זִיף
+<p><b>זִיף</b> (“borrowed,” [“flowing”], from the root זוּף), [<i>Ziph</i>], pr. name—(1) of a town situate in the tribe of Judah, Josh. 15:55; 2 Chron. 11:8; in the neighbourhood of which was a desert of the same name, 1 Sam. 23:14, 15. Hence the Gentile noun זִיפִי 1 Sam. 23:19; 26:1. [Now زِيف Rob. ii. 191.]—(2) of a man, 1 Ch. 4:16.</p>
+@@ new | ? | ? | זִיקוֹת
+<p><b>זִיקוֹת</b> f. pl. (for זִנְקוֹת, זִקּוֹת from the root זָנַק, comp. the similar instances collected in Lehrg. page 145, to which add קִיצוֹן for קִצּוֹן, אִישׁ for אִנְשׁ.) <i>burning darts</i> or <i>arrows</i>, Isa. 50:11, i. q. זִקִּים Prov. 26:18 (where many copies read זִיקִים. Syr. ܙܰܘܟܳܐ a weapon, thunderbolt).</p>
+@@ new | ? | ? | זִיר
+<p><b>זִיר</b> Arabic زَارَ Med. Ye, <span class="sc">to loathe</span>. Intrans. <i>to be loathsome</i>. Job 19:17, רוּחִי זָרָה לְאִשְׁתִּי “my breath is loathsome to my wife.” Others, whom formerly I followed, take this according to the Syriac version, “my mind is (i. e. I am) become estranged from my wife.” Hence זָרָא (for זָרָה) loathing.</p>
+<p>[In Thes. under זוּר No. II; see above.]</p>
+@@ new | ? | ? | זַיִת
+<p><b>זַיִת</b> constr. זֵית, pl. זֵיתִים m.</p>
+<p>(1) <i>an olive, olive tree</i>, Jud. 9:9; more fully called זַיִת שֶׁמֶן Deu. 8:8. שֶׁמֶן זַיִת oil of olives, Ex. 27:20; 30:24; Lev. 24:2. הַר הַזֵּיתִים the Mount of Olives near Jerusalem, Zec. 14:4, regarded as holy even in the Old Test., 2 Sam. 15:30; 1 Ki. 11:7. [These passages prove nothing of the kind; if the latter refer at all to the Mount of Olives, any such reverence would have been idolatrous.]</p>
+<p>(2) <i>an olive</i>, the fruit. עֵץ הַזַּיִת the olive tree, Hag. 2:19. דָּרַךְ זַיִת he trode the olives, Mic. 6:15.</p>
+<p>(3) <i>an olive branch, an olive leaf</i>, Zec. 4:11; compare verse 12.</p>
+<p>A similar word is used in all the cognate languages: Syriac ܙܰܝܬܳܐ olive tree, Arab. زَيْتٌ oil, زَيْتُونٌ olive, Æth. ዘይት፡ oil and olive; hence it was introduced into the Coptic, in which ϫⲱⲓⲧ is an olive tree; and into the Spanish, in which there is <i>azeyte</i>, oil.</p>
+<p>Etymologists acknowledge themselves to be ignorant of the origin of this word; which, it appears to me, should be sought in the root זָהָה (which see), and زَيِى to shine, زَيَّى to adorn [“زَيَّى (for زَهَى); to adorn, prop. to cause to shine, V. to be clothed, adorned”]; whence زِىٌّ a fair or splendid form, [“ornament, prop. splendour; see Castell. p. 1040”]; Heb. זִיו, Ch. זִיו: so that זַיִת prop. should be feminine, from the form זִי, زِىٌّ, and denote brightness. This might be either referred to the freshness and beauty of the <i>olive tree</i> (comp. אוֹרוֹת), or, as I prefer, to the brightness of oil (compare יִצְהָר oil, from צָהַר to be bright, and זָהָב Zec. 4:12, of clear and brilliant oil). After the true origin of the word had been forgotten, the letter ת was taken for a radical; and thus זַיִת is of the masculine gender, and from it in Arabic a new</p>
+=== END LEAF 262 ===

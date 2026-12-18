@@ -1,0 +1,31 @@
+=== LEAF 264 ===
+@@ cont | ? | ? | זָכַר
+<p>more,” he is not mentioned, he has gone into oblivion; Jer. 11:19, שְׁמוֹ לֹא יִזָּכֵר עוֹד “his name shall no more be <span class="sp">mentioned</span> or <span class="sp">remembered</span>;” Eze. 3:20; Isa. 23:16; Zec. 13:2; Est. 9:28, הַיָּמִים הָאֵלֶּה נִזְכָּרִים וְנַעֲשִׂים “those days (should be) <span class="sp">remembered</span> and kept.” נִזְכַּר אֶל יְהוָֹה Psal. 109:14, and לִפְנֵי יְיָ Num. 10:9, <i>to be remembered before God, to be recalled to his memory</i>. Followed by לְ the memory of a thing to be preserved for some one’s disadvantage (compare Kal, letter <i>e</i>), jemandem gedacht werden, Eze. 18:22; 33:16.</p>
+<p>(2) denom. from זָכָר, <i>to be born a male</i>, Ex. 34:19 (Arab. ذَكَرَ IV. to bear a male).</p>
+<p><span class="sc">Hiphil</span> הִזְכִּיר [inf. with suff. הַזְכִּירְכֶם]—</p>
+<p>(1) <i>to bring to remembrance before some one</i>. Gen. 40:14, הִזְכַּרְתַּנִי אֶל־פַּרְעֹה “bring me to <span class="sp">remembrance</span> before Pharaoh;” 1 Ki. 17:18; Eze. 21:28; 29:16; Jer. 4:16, הַזְכִּירוּ לַגּוֹיִם “make <span class="sp">mention</span> to the nations.” In the titles of Psalms 38 and 70, לְהַזְכִּיר “to bring to <span class="sp">remembrance</span> (oneself to God),” which accords with their subject matter.</p>
+<p>(2) <i>to make mention of</i>. (Arab. Conj. IV. to make mention of, to praise) 1 Sam. 4:18; Ps. 87:4. Especially <i>to make mention of with praise, to praise, to celebrate</i>, Ps. 45:18; 71:16; 77:12, e.g. שֵׁם יְהוָֹה Isa. 26:13, and בְּשֵׁם Josh. 23:7; Ps. 20:8; Am. 6:10 (compare קָרָא בְּשֵׁם), Isa. 48:1; 63:7. Once used causatively, <i>to cause to be remembered, or celebrated</i>, Ex. 20:24.</p>
+<p>(3) i. q. Kal, <i>to remember, to call to one’s own mind</i>, Gen. 41:9; Isa. 19:17; 49:1.</p>
+<p>(4) <i>to offer a memorial offering</i> (called אַזְכָּרָה), Isa. 66:3.</p>
+<p>(5) <i>to cause to be remembered</i>. Part. מַזְכִּיר subst. 1 Ki. 4:3; 2 Ki. 18:18, 37; 2 Ch. 34:8; Isa. 36:3, 22, “he who caused to be <span class="sp">remembered</span>,” i. e. <i>the recorder, historian, or superintendent of the annals of the kingdom</i>, one of the ministers of the Hebrew kings, whose office it was to record events as they occurred, especially those which might relate to the king. A similar officer is mentioned in the royal court of Persia, both anciently (Herod. vi. 100; vii. 90; viii. 100) and in modern times (Chardin, Voyage, tom. iii. 327), amongst whom he is called <i>Waka Nuwish</i> [وَقع, نوش], and also in that of the Roman emperors Arcadius and Honorius [and afterwards], bearing the name of <i>magistri memoriæ</i>.</p>
+<p>Derivatives, the words immediately following; and also אַזְכָּרָה, זָכוּר, זֵכֶר.</p>
+@@ new | ? | ? | זָכָר
+<p><b>זָכָר</b> m. <i>a male</i>, as being he through whom the <i>memorial</i> of parents is continued [but see Thes. and Ges. cor. where this reason is omitted], 2 Sa. 18:18. It is used of men, Gen. 1:27; 5:2; 17:10, seq.; 34:15, seq.; and of animals also, Gen. 7:3, 9, 16; Ex. 12:5. Plur. זְכָרִים Ezr. 8:4, seq. Compare זָכָר Niphal No. 2, and זָכוּר. (Arab. ذَكَرٌ, Syr. ܕܶܟܪܳܐ id., the former is also used to signify membrum virile.) [For the etymology, see added remark on זָכָר.]</p>
+@@ new | ? | ? | זֵכֶר
+<p><b>זֵכֶר</b> and <b>זֶכֶר</b> (Ex. 17:14; Isa. 26:14; Pro. 10:7 where however other copies have Tzere, see J. H Michaëlis, Nott. Crit.), with suff. זִכְרִי m.</p>
+<p>(1) <i>remembrance</i> (Andenken), Arab. ذِكْرٌ. Exod. 17:14, “I will blot out the <span class="sp">memory</span> of Amalek:” Deu. 25:19; 32:26; Ps. 9:7; 34:17; 109:15, etc.</p>
+<p>(2) <i>a name by which any one is remembered</i>, i. q. שֵׁם. Ex. 3:15, זֶה־שְּׁמִי לְעוֹלָם וְזֶה זִכְרִי לְדֹר דֹּר “this is my name for ever, and thus ye shall name me [lit. this is my <span class="sp">memorial</span>] through all generations;” Ps. 30:5, הוֹדוּ לְזֵכֶר קָדְשׁוֹ “Praise ye his holy name” [“his holy <span class="sp">memorial</span>”], Hos. 12:6.</p>
+<p>(3) <i>praise, celebration</i>; Ps. 6:6; 102:13 (ذِكْرٌ).</p>
+<p>[(4) <i>Zacher</i>, pr. n. of a man, 1 Ch. 8:31.]</p>
+@@ new | ? | ? | זִכְרוֹן
+<p><b>זִכְרוֹן</b> m. constr. זִכְרוֹן pl. ־ִים and וֹת.</p>
+<p>(1) <i>memory, remembrance</i>, Josh. 4:7; Exod. 12:14; Ecc. 1:11; 2:16. אַבְנֵי זִכְרוֹן memorial stones, the name applied to the two gems in the shoulder bands with which the dress of the high priest was adorned, Ex. 28:12; 39:7. מִנְחַת זִכְרוֹן a memorial offering, Nu. 5:15; שׂוּם זִכְרוֹן to establish a memorial, namely by the procreation of children, Isa. 57:8. [?]</p>
+<p>(2) <i>a memorial or memento</i>, ὑπόμνημα (French <i>mémoire</i>). Exod. 17:14, כְּתֹב זֹאת זִכָּרוֹן בַּסֵּפֶר “write this a <span class="sp">memorial</span> (that which shall cause to be remembered) in a book.” סֵפֶר זִכָּרוֹן Mal. 3:16, and pl. סֵפֶר הַזִּכְרֹנוֹת Est. 6:1, a book of memorials, annals, journals; comp. דִּכְרוֹן; <i>a memorial sign</i>, Ex. 13:9.</p>
+<p>(3) <i>the celebration of any particular day</i> (comp. the verb, Est. 9:28; Ex. 20:8); Lev. 23:24.</p>
+<p>(4) i. q. מָשָׁל <i>a memorial sentence</i>, ἀπόφθεγμα, Job 13:12.</p>
+@@ new | ? | ? | זִכְרִי
+<p><b>זִכְרִי</b> (“<span class="sp">celebrated</span>,” “<span class="sp">famous</span>,” compare ذِكْرٌ fame), [<i>Zichri</i>], pr. n. of several men, Exod. 6:21; 1 Ch. 8:19, 23; 9:15; 2 Ch. 23:1; Neh. 11:9, etc.</p>
+@@ new | ? | ? | זְכַרְיָה
+<p><b>זְכַרְיָה</b> &amp; <b>זְכַרְיָהוּ</b> (“whom Jehovah <span class="sp">remembers</span>”), pr. n. [<i>Zechariah</i>, <i>Zachariah</i>], (Greek Ζαχαρίας)—</p>
+<p>(1) of a king of Israel, the son of Jeroboam II., killed by Shallum after a reign of six months, B C 773, 2 Ki. 15:8—11.</p>
+=== END LEAF 264 ===

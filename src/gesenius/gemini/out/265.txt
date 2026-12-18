@@ -1,0 +1,37 @@
+=== LEAF 265 ===
+@@ cont | ? | ? | זְכַרְיָה
+<p>(2) of a prophet who lived after the Babylonish captivity, whose prophecies form a part of the canon of Scripture. He was the son of Barachiah, the grandson of Iddo the prophet (comp. בֵּן No. 1), Zec. 1:1, 7; Ezr. 5:1; 6:14.</p>
+<p>(3) of a son of Barachiah [Jeberechiah], cotemporary with Isaiah, and also as it seems a prophet, Isa. 8:2; comp. 16 [?].</p>
+<p>(4) of a prophet the son of Jehoiada, slain in the court of the temple, in the reign of Joash, 2 Ch. 24:20, seq.</p>
+<p>(5) of a prophet living at Jerusalem in the reign of Uzziah, 2 Ch. 26:5, etc.</p>
+@@ new | ? | ? | זָלָא
+<p>[“<b>זָלָא</b> an unused root, perhaps i. q. דָּלָה, دَلَا to <i>draw out</i>; hence pr. n. יִזְלִיאָה?” Thes.]</p>
+@@ new | ? | ? | זָלַג
+<p><b>זָלַג</b> an unused root, prob. i. q. Arab. دَلَج (kindred with דָּלָה), <i>to draw out</i>. Hence מַזְלֵג, מִזְלָגָה <i>fork</i>.</p>
+@@ new | ? | ? | זֻלּוּת
+<p><b>זֻלּוּת</b> <i>terror, trembling</i>, Psal. 12:9. Root זָלַל. [“ἅπαξ λεγόμ. prop. a shaking, trembling, earthquake, see the root in Niphal. Hence <i>a storm, a tempest</i>. Ps. 12:9, “the wicked walk on every side, כְּרוּם זֻלּוּת לִבְנֵי אָדָם like the rising of a tempest upon the sons of men.” Ges. add.]</p>
+@@ new | ? | ? | זַלְזַל
+<p><b>זַלְזַל</b> only in pl. זַלְזַלִּים m. <i>shoots, twigs, sprigs</i>, from their trembling and quivering motion, Isa. 18:5. Root זָלַל, see especially Niphal. Comp. also תַּלְתַּלִּים, סַנְסַנִּים, סַלְסִלּוֹת.</p>
+@@ new | ? | ? | זָלַל
+<p><b>זָלַל</b> answering to the German schüttern, schütteln, schütten, <i>to shake</i> (kindred with דָּלַל and the words there compared).</p>
+<p>(1) <i>to shake, to make tremble</i>, see Niphal.</p>
+<p>(2) <i>to pour out, to shake out (hence, to lavish)</i>, (ausschütten, ausschütteln). Part. זוֹלֵל <i>a squanderer, a prodigal</i>, Prov. 23:21; 28:7; Deut. 21:20; Prov. 23:20, זֹלְלֵי בָשָׂר “those who squander (or, are prodigals as to) their own body,” voluptuous profligates. Comp. זוּל. And as we only cast out and throw away those things which we count worthless, hence—</p>
+<p>(3) intrans. <i>to be abject, worthless, vile</i>. Jer. 15:19; Lam. 1:11. (Arab. ذَلَّ id., ذُلٌّ vileness, abjectness of mind. Syr. ܙܰܠ to be vile.) See <span class="sc">Hiph.</span></p>
+<p><span class="sc">Niphal</span> נָזֹל (comp. as to this form Lehrg. § 103, note 7), <i>to be shaken, to tremble</i>. Isai. 64:2, מִפָּנֶיךָ הָרִים נָזֹלּוּ “the mountains <span class="sp">tremble</span> before thy face.” The passage, Jud. 5:5, הָרִים נָזְלוּ is to be similarly understood, for נָזְלוּ is there used for נָזֹלּוּ Lehrg. 103, note 15. Well rendered by the LXX. ἐσαλεύθησαν (the root זָלַל agreeing in etymology with σάλος, σαλεύω), and the Ch. and Syr. express the same (Arab. زَلْزَلَ to shake the earth, زَلْزَلَةٌ an earthquake). See זַלְזַלִּים.</p>
+<p><span class="sc">Hiphil</span> (pointed according to the Chaldee form), הַזִּיל causative of Kal No. 3, <i>to despise</i>. Lam. 1:8. [“See the root זוּל.”]</p>
+<p>[Derivatives זֻלּוּת, זַלְזַלִּים.]</p>
+@@ new | ? | ? | זַלְעַף
+<p><b>זַלְעַף</b> an unused quadriliteral, i. q. זָעַף <i>to be hot</i>, the letter ל being inserted, compare Lehrg. p. 864. Other etymological attempts, especially those brought out by Eichhorn in his edition of Simonis’ Lexicon, resting on false significations attributed to Arabic words, I have examined and refuted in Ephemerid. Litt. Hal. 1820, No. 123. Hence—</p>
+@@ new | ? | ? | זִלְעָפָה
+<p><b>זִלְעָפָה</b> &amp; <b>זַלְעָפָה</b> Pl. וֹת— (Ps. 11:6; Lam. 5:10) <i>a violent heat</i>, especially of the wind, Ps. 11:6 (the wind called السَّمُوم es simûm, i. e. poisonous, is to be understood); of famine, Lam. loc. cit. (Ezekiel 5:2, compare verses 12, 16, 17, λιμὸς αἴθοψ, Hes. Op. 361; <i>ignea fames</i>, Quinctilian. Declam. xii.; Arabic نَارُ الجُوعِ a fire of famine, Hariri), also of indignation, Ps. 119:53.</p>
+@@ new | ? | ? | זָלַף
+<p><b>זָלַף</b> an unused root. Ch. Pael to drop, i. q. דָּלַף. Hence—</p>
+@@ new | ? | ? | זִלְפָּה
+<p><b>זִלְפָּה</b> (“a dropping”), [<i>Zilpah</i>], pr. n. of the handmaid of Leah, Gen. 29:24; 30:9.</p>
+@@ new | ? | ? | זִמָּה
+<p><b>זִמָּה</b> f. (from זָמַם)—(1) <i>counsel</i>, in a bad sense, Proverbs 21:27; 24:9; more rarely in a good sense, Job 17:11 (in which passage allusion is made to the derivation of the word: see what is said under the root).</p>
+<p>(2) <i>wickedness, a wicked deed</i>. Psal. 26:10; 119:150. Especially used in speaking of sins of uncleanness, such as fornication, rape, or incest. Lev. 18:17, זִמָּה הִוא “this would be <span class="sp">wickedness</span>.” Job 31:11; Eze. 16:27; 22:9, 11.</p>
+<p>(3) [<i>Zimmah</i>], pr. n. m. 1 Ch. 6:5, 27; 2 Ch. 29:12.</p>
+@@ new | ? | ? | זִמָּה
+<p><b>זִמָּה</b> f. i. q. זִמָּה No. 1. Pl. זִמֹּתִי for זִמּוֹתַי (comp. Gr. § 79, note 2 [§ 88, note 1]), <i>my counsels</i> or <i>purposes</i>, Ps. 17:3. According to the accents it is certainly to be thus taken, for the word זִמֹּתִי is Milrâ. With the accent changed זַמֹּתִי is, <i>I have purposed</i>, and the sentence runs more smoothly if rendered</p>
+=== END LEAF 265 ===

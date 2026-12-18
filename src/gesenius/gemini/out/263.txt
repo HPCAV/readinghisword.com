@@ -1,0 +1,38 @@
+=== LEAF 263 ===
+@@ cont | ? | ? | זַיִת
+<p>verb has been formed, زَاتَ to preserve in oil, II. to lay up oil.</p>
+@@ new | ? | ? | זֵיתָן
+<p><b>זֵיתָן</b> (“olive tree,” Arabic زَيْتُونٌ), [<i>Zethan</i>], pr. n. m. 1 Ch. 7:10.</p>
+@@ new | ? | ? | זַךְ
+<p><b>זַךְ</b> and <b>זָךְ</b> f. זַכָּה adj. <i>pure</i>; used of oil, Ex. 27:20; of frankincense, Ex. 30:34; figuratively of the soul and morals, Job 8:6; 11:4; 33:9; Prov. 16:2; 20:11; 21:8. Root זָכַךְ.</p>
+@@ new | ? | ? | זָכָה
+<p><b>זָכָה</b> i. q. זָכַךְ [fut. יִזְכֶּה], <span class="sc">to be pure</span> (always in a moral sense), Job 15:14; 25:4; Psa. 51:6; Mic. 6:11. (Arab. زَكَا, Syr. ܕܟܳܐ and ܕܟܺܝ id. The Greek ἅγιος, ἁγνός, and probably also the Lat. <i>sacer, sancio</i>, transp. <i>castus</i>, are from the same stock.)</p>
+<p><span class="sc">Piel</span>, <i>to make pure, to cleanse</i>, e. g. the course of life, the soul, Psa. 73:13; Prov. 20:9. Psa. 119:9, בַּמֶּה־יְזַכֶּה־נַּעַר אֶת־אָרְחוֹ “how shall a young man <span class="sp">cleanse</span> his way?” i. e. maintain purity of life?</p>
+<p><span class="sc">Hithpael</span> הִזַּכּוּ for הִתְזַכּוּ <i>to cleanse himself</i>, Isa. 1:16. [The accent shews that this is not Niph. of זָכַךְ. See Thes.]</p>
+<p>[Derivative, זְכוּ.]</p>
+@@ new | ? | ? | זְכוּ
+<p><b>זְכוּ</b> Ch. f. <i>purity, rectitude of life</i>, Dan. 6:23. [Root, the preceding.]</p>
+@@ new | ? | ? | זְכוֹכִית
+<p><b>זְכוֹכִית</b> fem. once, Job 28:17, <i>glass</i> or <i>crystal</i>. (Arab. زُجَاجٌ, Syr. ܙܓܽܘܓܺܝܬܳܐ id.) Root זָכַךְ. Compare זַךְ.</p>
+@@ new | ? | ? | זָכוּר
+<p><b>זָכוּר</b> m. [only with suff. זְכוּרְךָ], i. q. זָכָר <i>a male</i>, used both of men and of animals, Ex. 23:17; 34:23; Deu. 16:16; 20:13.</p>
+@@ new | ? | ? | זַכּוּר
+<p><b>זַכּוּר</b> (“<span class="sp">mindful</span>”), [<i>Zaccur</i>], pr. n. of several men, Nu. 13:4; 1 Chr. 4:26; 25:2; Neh. 3:2; 10:13; 13:13.</p>
+@@ new | ? | ? | זַכַּי
+<p><b>זַכַּי</b> (“<span class="sp">pure</span>,” “<span class="sp">innocent</span>”), [<i>Zaccai</i>], pr. n. m. see זַכָּי.</p>
+@@ new | ? | ? | זָכַךְ
+<p><b>זָכַךְ</b> i. q. זָכָה (which see), <span class="sc">to be pure</span>, used of things physically [?], Lam. 4:7; used morally, Job 15:15; 25:5. Comp. the kindred root זָגַג [“also צָחַח”].</p>
+<p><span class="sc">Hiphil</span>, <i>to cleanse, to wash</i>, Job 9:30.</p>
+<p>[“<span class="sc">Niphal</span>, see זָכָה <span class="sc">Hithpael</span>.”]</p>
+<p>Derivatives, זַךְ and זָךְ, זְכוֹכִית and pr. n. זַכַּי.</p>
+@@ new | ? | ? | זָכַר
+<p><b>זָכַר</b> fut. יִזְכֹּר (Arab. ذَكَرَ, Syr. and Ch. ܕܟܰܪ, דְּכַר), <i>meminisse, recordari, reminisci</i>, <span class="sc">to remember, to recollect, to bring to mind</span> (compare as to the distinction between these [Latin] words, Cic. Leg. xii. 35, and Doederlein Lat. Synonyme und Etymologien, i. 166 [“The origin seems to lie in the idea of <i>pricking, piercing</i>, comp. kindred דָּקַר; whence זָכָר membrum virile; ... the idea of memory then may come from that of <i>penetrating, infixing</i>, compare Ecc. 12:11. A different etymology was proposed by me in Monumm. Phœn. p. 114, viz. that as in Athen. i. 1, סכר is written for זֵכֶר memory, perhaps זָכַר is primarily i. q. סָכַר <i>to shut up</i>, and then <i>to keep, to preserve</i>; compare שָׁמַר No. 2. But the other view is favoured by the noun זָכָר.” Ges. add.]). Followed by an acc. Gen. 8:1; 19:29, etc.; more rarely by לְ Ex. 32:13; Deut. 9:27; Psal. 25:7; 136:23; בְּ Jer. 3:16; followed by כִּי Job 7:7; 10:9; Deu. 5:15. It signifies especially—</p>
+<p>(<i>a</i>) <i>to remember, to be mindful</i>, i. e. <i>to retain in memory</i>, Ps. 9:13; 98:3; 105:5, 42; 2 Ch. 24:22. Ex. 13:3, זָכוֹר אֶת־הַיּוֹם הַזֶּה “<span class="sp">be mindful</span> of this day;” 20:8. זָכַר אֶת־הַבְּרִית <i>to be mindful of the covenant</i>, Gen. 9:15; Levit. 26:42; Am. 1:9.—</p>
+<p>(<i>b</i>) <i>to bear something in mind, to account, to consider</i> (bedenken). Deut. 5:15, “<span class="sp">account</span> that thou wast a servant in Egypt.” Deu. 15:15; 16:12; 24:18. Job 7:7, זְכֹר כִּי רוּחַ חַיָּי “<span class="sp">consider</span> that my life (is) a breath.” Ps. 103:14.—</p>
+<p>(<i>c</i>) <i>to contemplate things called back to memory</i>, i. e. <i>recordari</i>. Ps. 119:55, זָכַרְתִּי בַלַּיְלָה שִׁמְךָ יְיָ “I <span class="sp">remember</span> thy name, O Lord, in the night.” Ps. 119:52; 143:5; 63:7.—</p>
+<p>(<i>d</i>) <i>to recollect, reminisci</i>, ἀναμιμνήσκειν, <i>in memoriam revocare, to call back to memory</i>. Opp. <i>oblivisci</i>. Gen. 40:23, וְלֹא־זָכַר שַׂר־הַמַּשְׁקִים אֶת־יוֹסֵף וַיִּשְׁכָּחֵהוּ. Verse 14; 42:9; Num. 11:5; Ecc. 9:15; Job 21:6; Jer. 44:21 (syn. הֶעֱלָה עַל לֵב). Often with the added idea of care, <i>again to care for some one</i> (i. q. פָּקַד), Gen. 8:1; 19:29; 30:22.—</p>
+<p>(<i>e</i>) Followed by a dative of the person and an acc. of the thing, <i>to remember something either for the advantage or the disadvantage of another</i>, jemandem etwas gedenken; for good, Neh. 5:19, זָכְרָה לִי אֱלֹהַי לְטוֹבָה כֹּל אֲשֶׁר “<span class="sp">remember</span> for me, O my God, all things which I have done (that thou mayest at some time) requite (them).” Neh. 6:14; 13:22; for evil, 13:29.—</p>
+<p>(<i>f</i>) It is also referred to future things, like <i>reputare</i>, and <i>respicere, meminisse</i>, in the common expressions <i>respice finem, memento mori</i>. Lam. 1:9, “and she did not <span class="sp">remember</span> (meditate on) the end.” Isa. 47:7. Hence, <i>to meditate, to think on, to attempt something</i>, auf etwas denken. Job 40:32, זְכֹר מִלְחָמָה denk an den Kampf, i. e. to approach, to prepare the battle.</p>
+<p>[“(2) <i>to make mention of a person or thing</i>, Jer. 20:9.”]</p>
+<p><span class="sc">Niphal</span>—(1) <i>to be remembered, or recalled to mind</i>, which is often equivalent to <i>to be mentioned</i>. Job 24:20, עוֹד לֹא־יִזָּכֵר “no one <span class="sp">remembers</span> him any</p>
+=== END LEAF 263 ===

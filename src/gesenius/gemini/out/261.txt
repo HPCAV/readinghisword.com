@@ -1,0 +1,31 @@
+=== LEAF 261 ===
+@@ cont | ? | ? | זַוְעָה
+<p>(1) <i>agitation, trouble</i>, Jer. 15:4, נְתַתִּים לְזַוֲעָה לְכֹל מַמְלְכוֹת הָאָרֶץ “I will deliver them for <span class="sp">trouble</span> to all kingdoms of the earth;” 24:9; 29:18; 34:17; 2 Chr. 29:8. The קרי every where [in these passages] has the form זְוָעָה, as being of more easy utterance (which see).</p>
+<p>(2) <i>terror</i>, Isa. 28:19.</p>
+@@ new | ? | ? | זוּף
+<p><b>זוּף</b> an unused root. In Chaldee <i>to borrow</i>. Hence the pr. n. זִיף. [“Probably i. q. זוּב <i>to flow</i>, compare Arabic وَزَفَ to flow, to be liquid, وَدَفَ to become liquid, to melt in drops,” etc., Thes. “Hence זֶפֶת and זִיף”].</p>
+@@ new | ? | ? | I. זוּר
+<p>I. <b>זוּר</b>—(1) <span class="sc">to press, to squeeze, to press out</span> (Syr. ܙܳܪ, ܙܰܪ to take in the hand. Arab. زَيَّرَ to press, especially applied to the lip of a horse. The original idea is that of restraining, pressing in, comp. the kindred roots צוּר, צָרַר). Fut. Jud. 6:38, וַיָּזַר אֶת־הַגִּזָּה “and he <span class="sp">squeezed together</span> the fleece.” Job 39:15, וַתִּשְׁכַּח כִּי רֶגֶל תְּזוּרֶהָ “and (the ostrich) forgets that the foot may <span class="sp">press upon</span> them” (her eggs), that is, may crush them; compare Isa. 59:5. Intrans. pret. זֹרוּ (for which intransitive form see Lehrgeb. p. 401), Isa. 1:6, לֹא זֹרוּ “(the wounds) are not <span class="sp">pressed together</span>,” not cleaned from blood. [Query. But does not this simply mean <i>not closed up</i> in healing?] [“Part. pass. fem. Isa. 59:5 וְהַזּוּרֶה, ‘and the pressed or broken (egg) is cleft into a viper,’ i. e. a viper springs from the broken (egg). ־ֶה is a more obtuse form for ־ָה, compare Zec. 5:4”]. Hence מָזוֹר No. I.</p>
+@@ new | ? | ? | II. זוּר
+<p>II. <b>זוּר</b> a kindred root to סוּר and גּוּר.</p>
+<p>(1) <i>to turn aside, to depart</i> (like Arab. زَارَ Med. Waw Conj. VI. VIII), followed by מִן from someone, Job 19:13; Ps. 78:30; especially from God, Ps. 58:4; from the way of truth and uprightness, whence מָזוֹר falsehood, زُورٌ lie, falsehood, زَارَ Conj. I. to tell lies (compare בָּגַד and Arab. جَارَ).</p>
+<p>(2) <i>to turn from the way, to lodge at any one’s house</i> (Arabic زَارَ to visit some one), hence <i>to be a stranger</i> (Arabic زَايِرٌ a visitor, stranger) [“<i>to be strange or foreign</i>”].</p>
+<p>Part. <i>a stranger, strange</i>, especially — (1) <i>of another nation, an alien by birth</i>, Exod. 30:33 [but surely this passage refers to any one not the high priest], with which the idea of an enemy or barbarian is often associated (like the Lat. <i>hostis olim erat peregrinus</i>, Cic. Off. i. 12, and Gr. ξένος, which also signified an enemy, Herod. ix. 11; on the other hand Sam. ࠎࠍࠀ is properly a hater, and in a derived sense a stranger). Isa. 1:7; 25:2; 29:5; Ps. 54:5; Eze. 11:9; 28:10; 30:12; Hosea 7:9; 8:7; Obad. 11. אֵל זָר a strange or foreign god, the domestic god of some other nation, introduced amongst the Hebrews; [May not these passages simply mean <i>strange</i> as opposed to Jehovah, their own God?], Ps. 44:21; 81:10; ellipt. זָר Isa. 43:12. Pl. זָרִים Deu. 32:16; Jer. 3:13; [?] 5:19 [?].</p>
+<p>(2) <i>of another family</i>. Fem. זָרָה <i>a strange woman</i> (i. q. אִשָּׁה רָעָה Pro. 6:29), especially with regard to unlawful intercourse with her, <i>an adulteress, a harlot</i> [this is clearly the general use of the term], Prov. 2:16; 5:3, 20; 7:5; 22:14; 23:33 (Syr. and Sam.: ܓܽܘܪ, ࠂࠅࠓ is to commit adultery, prop. to turn to lodge with). So זָרִים <i>adulterers, profligates</i>, Jer. 2:25; Eze. 16:32, בָּנִים זָרִים <i>strange children</i>, i. e. <i>bastards</i>, Hos. 5:7.</p>
+<p>(3) As opposed to that which is upright, true, and lawful, <i>strange</i> is the same as <i>unlawful</i>, אֵשׁ זָרָה strange fire, i. e. unlawful or profane fire, as opposed to the holy fire. Lev. 10:1; Num. 3:4; 26:61, קְטֹרֶת זָרָה profane incense; Ex. 30:9.</p>
+<p>(4) In opposition to one’s own self, i. q. אַחֵר <i>another</i>, Prov. 11:15; 14:10; 20:16; 27:2, 13; 1 Ki. 3:18.</p>
+<p>(5) Tropically <i>new, unheard of</i>, Isa. 28:21.</p>
+<p>[“Also i. q. Arab. زَارَ Med. Ye <i>to loathe</i>; intrans. <i>to be loathsome</i>, Job 19:17, רוּחִי זָרָה לְאִשְׁתִּי ‘my spirit (as agitated, querulous) is <span class="sp">loathsome</span> to my wife.’ Hence זָרָא loathsomeness, for זָרָה.”]</p>
+<p><span class="sc">Niphal</span> i. q. Kal No. 1, Isa. 1:4.</p>
+<p><span class="sc">Hophal</span> part. מוּזָר <i>become strange</i>, Ps. 69:9.</p>
+<p>Derivative מוּזָר No. II.—זָרָה Job 19:17, see under the root זוּר [but see the added remark from Thes. above].</p>
+@@ new | ? | ? | זוּרֶה
+<p><b>זוּרֶה</b> m. once Isa. 59:5, וְהַזּוּרֶה תִּבָּקַע אֶפְעֶה “if (an egg) be <span class="sp">crushed</span>, a viper breaks forth.” If the vowels stand correctly, זוּרֶה is part. pass. of the verb זוּר No. I, ־ֶה being added for ־ָה fem. gen. (like Zec. 5:4, although in both places it seems to be a transcriptural error). It would be more suitably written הַזּוֹרָה part. act., according to the form of the pret. זֹרוּ Isa. 1:6.</p>
+@@ new | ? | ? | זָזָא
+<p>[<b>זָזָא</b> pr. n. <i>Zaza</i>, 1 Ch. 2:33.]</p>
+@@ new | ? | ? | זָחַח
+<p><b>זָחַח</b> unused in Kal, i. q. Arabic زَحَّ and زَحْزَحَ <i>to remove, to displace</i>. Aram. ܙܰܚ, זַח.</p>
+<p><span class="sc">Niphal</span> <i>to be removed</i>, Ex. 28:28; 39:21.</p>
+@@ new | ? | ? | זָחַל
+<p><b>זָחַל</b>—(1) <span class="sc">to creep, to crawl</span>. Part. זֹחֲלֵי־עָפָר
+=== END LEAF 261 ===

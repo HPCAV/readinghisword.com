@@ -1,0 +1,30 @@
+=== LEAF 266 ===
+@@ cont | ? | ? | זָמָה
+<p>“(that which) I <span class="sp">purposed</span> (my mouth) shall not transgress.” [Qu. Is not this inf. of זְמֹם?]</p>
+@@ new | ? | ? | זְמוֹרָה
+<p><b>זְמוֹרָה</b> f. [root זָמַר], pl. ־ִים (Nah. 2:3).—(1) <i>a vine-branch, or twig</i>, so called from being pruned (see the root זָמַר). Nu. 13:23; Isa. 17:10.</p>
+<p>(2) <i>generally a branch, or shoot</i>. Eze. 15:2; 8:17, “and lo, they put the <span class="sp">branch</span> to their nose;” referring to the Persian custom of worshipping the rising sun, holding in their left hand a bundle of twigs of the plant called <i>Barsom</i>, see Strabo, xv. p. 733, Casaub.: τὰς δ’ ἐπῳδὰς ποιοῦνται πολὺν χρόνον ῥάβδων μυρικίνων λέπτων δέσμην κατέχοντες. Comp. Hyde, <i>De Rel. Vett. Persarum</i>, p. 350. Zendavesta ed. Anquetil du Perron, ii. 532.</p>
+@@ new | ? | ? | זַמְזֻם
+<p><b>זַמְזֻם</b> an unused quadriliteral, i. q. Arab. زَمْزَمَ onomatopoetic summen, to buzz, to murmur, to make a noise, to hum, whence زَمْزَمَةٌ a noisy multitude. Hence—</p>
+@@ new | ? | ? | זַמְזֻמִּים
+<p><b>זַמְזֻמִּים</b> masc. pl. (“tribes making a <span class="sp">noise</span>”), [<i>Zamzummims</i>], prop. name of a nation of giants, anciently dwelling within the borders of the Ammonites, but extinct even before the time of Moses, Deu. 2:20. Comp. זוּזִים.</p>
+@@ new | ? | ? | זָמִיר
+<p><b>זָמִיר</b> m. Cant. 2:12, <i>the time of the pruning of vines</i> (of the form בָּצִיר, חָרִישׁ Lehrg. § 120, No. 5), from זָמַר. Well rendered by the LXX. καιρὸς τῆς τομῆς. Symm. κ. τῆς κλαδεύσεως. Vulg. <i>tempus putationis</i>. Others translate it, <i>the time of the singing of birds</i>, which is contrary to the use of the verb זָמַר and to the analogy of the form קָטִיל.</p>
+@@ new | ? | ? | זָמִיר
+<p><b>זָמִיר</b> (Isa. 25:5), pl. זְמִירוֹת <i>a song</i>. Ps. 119:54; 2 Sa. 23:1; especially <i>a hymn, a song of praise</i>. Isa. 24:16. Job 35:10, “who giveth <span class="sp">songs</span> (i. e. joy, rejoicing) in the night” (i. e. in adversity); <i>a triumphal song</i> [of oppressors], Isa. 25:5. Root זָמַר especially Pi.</p>
+@@ new | ? | ? | זְמִירָה
+<p><b>זְמִירָה</b> (“<span class="sp">song</span>”), [<i>Zemirah</i>], pr. n. m. 1 Ch. 7:8.</p>
+@@ new | ? | ? | זָמַם
+<p><b>זָמַם</b> pret. זָמַמְתִּי and זַמֹּתִי, fut. יָזֹם pl. יָזְמוּ for יָזֹמּוּ (see Gr. § 57, note 11 [§ 66, note 11]; Lehrg. p. 372; for the root זוּם, which some propose, is altogether fictitious). [In Ges. add. “<i>to meditate, to have in mind, to purpose</i>; Arab. سَمَّ id. It seems to come from the idea of <i>murmuring</i> or <i>muttering</i>, i. e. the low voice of persons talking to themselves or meditating; comp. זִמְזֵם to murmur, also הָגָה, נָהָה.” This new definition of this root of course influences the synopsis of meanings, as well as it entirely supersedes the following remark.] Properly <i>to tie, to bind</i>, i. q. the kindred צָמַם, and Arab. زَمَّ to bind, to tie together, whence زِمَامٌ a cord. Hence tropically—</p>
+<p>(1) <i>to lie in wait, to plot</i>, followed by לְ, Ps. 37:12; <i>to purpose, or meditate evil</i>, Prov. 30:32; followed by a gerund, Ps. 31:14. Hence—(2) as a verb of medial signification, <i>to meditate something, to propose to oneself</i>, followed by an accusative, Gen. 11:6; Lam. 2:17. Proverbs 31:16, זָמְמָה שָׂדֶה וַתִּקָּחֵהוּ “she <span class="sp">proposed to herself</span> (to possess) a field, (she considers a field,) and she obtains it:” followed by a gerund, Zec. 1:6.</p>
+<p>With regard to the original signification above proposed [but see the added note], it is sufficient to remark, that verbs signifying binding or weaving are very often applied to counsels, especially in a bad sense, of which examples may be seen under the root אָרַב. Allusion is made to this origin in Job 17:11, זִמֹּתַי נִתְּקוּ “my <span class="sp">purposes</span> are broken off,” that is, like a cord; since the Orientals compare a counsel formed to something woven or wreathed. Vit. Tim. t. i. p. 90: شَدَّ حِزَامَ الحَزْمِ he firmly twined the cord of his purpose. In Arabic the figurative idea is found in the verb سَمَّ to purpose to himself, to intend.</p>
+<p>Derivatives, זִמָּה, זֶמָּה, מְזִמָּה and זָמָם.</p>
+@@ new | ? | ? | זָמָם
+<p><b>זָמָם</b> m. <i>a counsel</i> or <i>purpose in a bad sense</i>, Ps. 140:9.</p>
+@@ new | ? | ? | זָמַן
+<p><b>זָמַן</b> unused in Kal, kindred to the root זָמַם <span class="sc">to appoint</span>. [In Sam. Pent. Gen. 11:6, יזמנו where the Heb. has יָזְמוּ.]</p>
+<p><span class="sc">Piel</span> זִמֵּן <i>id.</i> very frequently used in Chaldee.</p>
+<p><span class="sc">Pual</span>, plur. part. עִתִּים מְזֻמָּנִים Ezr. 10:14; Neh. 10:35, and ע׳ מְזֻמָּנוֹת 13:31, <i>times appointed or stated</i>. Hence—</p>
+@@ new | ? | ? | זְמָן
+<p><b>זְמָן</b> plur. זְמַנִּים m. <i>time, especially a stated time</i> (Arabic زَمَنٌ, زَمَانٌ time. Syr. ܙܒܰܢ <i>id.</i>), Ecc. 3:1, לַכֹּל זְמָן “its own <span class="sp">time</span> for every thing,” i. e. every thing remains only so long, all things are frail and fleeting, Neh. 2:6; Est. 9:27, 31. It is a word of a later age used instead of the more ancient עֵת. [This remark (omitted in Thes.) takes for granted what cannot be admitted, that Solomon did not write the book of Ecclesiastes.]</p>
+=== END LEAF 266 ===
