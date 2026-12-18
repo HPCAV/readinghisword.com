@@ -44,6 +44,66 @@
    "name": "Agustín de Hipona",
    "years": "354–430",
    "blurb": "Obispo de Hipona. Noventa y siete sermones sobre lecturas de los Evangelios, sus <cite>Sermons on Selected Lessons of the New Testament</cite>, en la traducción inglesa de los <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Clemente de Roma",
+   "years": "m. c. 100",
+   "blurb": "Un dirigente de la iglesia de Roma a fines del siglo I. La carta de la iglesia de Roma a la iglesia de Corinto que lleva su nombre (hacia el año 96 d. C.) y el antiguo sermón llamado durante mucho tiempo su «Segunda epístola», en la traducción de los <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignacio de Antioquía",
+   "years": "m. c. 110",
+   "blurb": "Obispo de Antioquía de Siria. Las siete cartas que escribió mientras lo llevaban a Roma para morir por su fe, en la forma griega breve, en la traducción de los <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Policarpo de Esmirna",
+   "years": "c. 69–155",
+   "blurb": "Obispo de Esmirna, instruido por apóstoles. Su carta a los Filipenses y la carta de la iglesia de Esmirna sobre su martirio, en la traducción de los <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "La Epístola de Bernabé",
+   "years": "c. 70–135",
+   "blurb": "Una carta cristiana antigua de autor desconocido, atribuida durante mucho tiempo a Bernabé, el compañero de Pablo, que lee el Antiguo Testamento como un libro acerca de Cristo. En la traducción de los <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "La Epístola a Diogneto",
+   "years": "siglo II",
+   "blurb": "Una antigua defensa anónima de la fe cristiana, escrita a un hombre que buscaba, llamado Diogneto. En la traducción de los <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cipriano de Cartago",
+   "years": "c. 200–258",
+   "blurb": "Obispo de Cartago, en el norte de África, que murió mártir. Sus cartas de la persecución de Decio y de las controversias que siguieron, con cartas que le escribieron, en la traducción de los <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Atanasio de Alejandría",
+   "years": "c. 296–373",
+   "blurb": "Obispo de Alejandría y defensor de la fe de Nicea. Sus cartas festales (de Pascua) a las iglesias de Egipto y sus cartas personales, en la traducción de los <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basilio de Cesarea",
+   "years": "c. 330–379",
+   "blurb": "Obispo de Cesarea de Capadocia, llamado Basilio el Grande. Sus cartas, con cartas que le escribieron, en la traducción de los <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrosio de Milán",
+   "years": "c. 339–397",
+   "blurb": "Obispo de Milán, que bautizó a Agustín. Una selección de sus cartas, sobre el Altar de la Victoria, las basílicas de Milán y el emperador Teodosio, en la traducción de los <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Jerónimo",
+   "years": "c. 347–420",
+   "blurb": "Erudito y traductor de la Biblia al latín, que vivió en Belén. Sus cartas, con cartas que le escribieron, en la traducción de los <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "León Magno",
+   "years": "m. 461",
+   "blurb": "Obispo de Roma, cuya carta sobre la persona de Cristo, su Tomo, fue recibida por el concilio de Calcedonia. Una selección de sus cartas, con cartas que le escribieron, en la traducción de los <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregorio Magno",
+   "years": "c. 540–604",
+   "blurb": "Obispo de Roma, que envió la misión a los ingleses. Una selección de sus cartas del Registro, en la traducción de los <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "pt-PT": {
@@ -91,6 +151,66 @@
    "name": "Agostinho de Hipona",
    "years": "354–430",
    "blurb": "Bispo de Hipona. Noventa e sete sermões sobre leituras dos Evangelhos, os seus <cite>Sermons on Selected Lessons of the New Testament</cite>, na tradução inglesa dos <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Clemente de Roma",
+   "years": "m. c. 100",
+   "blurb": "Um líder da igreja de Roma no fim do século I. A carta da igreja de Roma à igreja de Corinto que leva o seu nome (por volta do ano 96 d.C.) e o antigo sermão por muito tempo chamado a sua «Segunda epístola», na tradução dos <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Inácio de Antioquia",
+   "years": "m. c. 110",
+   "blurb": "Bispo de Antioquia da Síria. As sete cartas que escreveu enquanto era levado a Roma para morrer pela sua fé, na forma grega breve, na tradução dos <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Policarpo de Esmirna",
+   "years": "c. 69–155",
+   "blurb": "Bispo de Esmirna, instruído por apóstolos. A sua carta aos Filipenses e a carta da igreja de Esmirna sobre o seu martírio, na tradução dos <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "A Epístola de Barnabé",
+   "years": "c. 70–135",
+   "blurb": "Uma carta cristã antiga de autor desconhecido, por muito tempo atribuída a Barnabé, o companheiro de Paulo, que lê o Antigo Testamento como um livro sobre Cristo. Na tradução dos <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "A Epístola a Diogneto",
+   "years": "século II",
+   "blurb": "Uma antiga defesa anónima da fé cristã, escrita a um homem que buscava, chamado Diogneto. Na tradução dos <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cipriano de Cartago",
+   "years": "c. 200–258",
+   "blurb": "Bispo de Cartago, no norte da África, que morreu mártir. As suas cartas do tempo da perseguição de Décio e das controvérsias que se seguiram, com cartas escritas a ele, na tradução dos <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Atanásio de Alexandria",
+   "years": "c. 296–373",
+   "blurb": "Bispo de Alexandria e defensor da fé de Niceia. As suas cartas festais (de Páscoa) às igrejas do Egito e as suas cartas pessoais, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basílio de Cesareia",
+   "years": "c. 330–379",
+   "blurb": "Bispo de Cesareia da Capadócia, chamado Basílio Magno. As suas cartas, com cartas escritas a ele, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrósio de Milão",
+   "years": "c. 339–397",
+   "blurb": "Bispo de Milão, que batizou Agostinho. Uma seleção das suas cartas, sobre o Altar da Vitória, as basílicas de Milão e o imperador Teodósio, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Jerónimo",
+   "years": "c. 347–420",
+   "blurb": "Erudito e tradutor da Bíblia para o latim, que viveu em Belém. As suas cartas, com cartas escritas a ele, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leão Magno",
+   "years": "m. 461",
+   "blurb": "Bispo de Roma, cuja carta sobre a pessoa de Cristo, o seu Tomo, foi recebida pelo concílio de Calcedónia. Uma seleção das suas cartas, com cartas escritas a ele, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregório Magno",
+   "years": "c. 540–604",
+   "blurb": "Bispo de Roma, que enviou a missão aos ingleses. Uma seleção das suas cartas do Registo, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "fr": {
@@ -138,6 +258,66 @@
    "name": "Augustin d’Hippone",
    "years": "354–430",
    "blurb": "Évêque d’Hippone. Quatre-vingt-dix-sept sermons sur des lectures des Évangiles, ses <cite>Sermons on Selected Lessons of the New Testament</cite>, dans la traduction anglaise des <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Clément de Rome",
+   "years": "mort v. 100",
+   "blurb": "Un responsable de l’Église de Rome à la fin du I<sup>er</sup> siècle. La lettre de l’Église de Rome à l’Église de Corinthe qui porte son nom (vers 96 apr. J.-C.), et l’ancien sermon longtemps appelé sa « Deuxième épître », dans la traduction des <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignace d’Antioche",
+   "years": "mort v. 110",
+   "blurb": "Évêque d’Antioche de Syrie. Les sept lettres qu’il écrivit alors qu’on le conduisait à Rome pour y mourir à cause de sa foi, dans leur forme grecque courte, dans la traduction des <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Polycarpe de Smyrne",
+   "years": "v. 69–155",
+   "blurb": "Évêque de Smyrne, qui avait été instruit par des apôtres. Sa lettre aux Philippiens, et la lettre de l’Église de Smyrne sur son martyre, dans la traduction des <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "L’Épître de Barnabé",
+   "years": "v. 70–135",
+   "blurb": "Une lettre chrétienne ancienne d’un auteur inconnu, longtemps attribuée à Barnabas, le compagnon de Paul, qui lit l’Ancien Testament comme un livre qui parle du Christ. Dans la traduction des <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "L’Épître à Diognète",
+   "years": "IIe siècle",
+   "blurb": "Une ancienne défense anonyme de la foi chrétienne, écrite à un homme en recherche nommé Diognète. Dans la traduction des <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cyprien de Carthage",
+   "years": "v. 200–258",
+   "blurb": "Évêque de Carthage, en Afrique du Nord, mort martyr. Ses lettres du temps de la persécution de Dèce et des controverses qui suivirent, avec des lettres qui lui furent adressées, dans la traduction des <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Athanase d’Alexandrie",
+   "years": "v. 296–373",
+   "blurb": "Évêque d’Alexandrie et défenseur de la foi de Nicée. Ses lettres festales (de Pâques) aux Églises d’Égypte et ses lettres personnelles, dans la traduction des <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basile de Césarée",
+   "years": "v. 330–379",
+   "blurb": "Évêque de Césarée de Cappadoce, appelé Basile le Grand. Ses lettres, avec des lettres qui lui furent adressées, dans la traduction des <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambroise de Milan",
+   "years": "v. 339–397",
+   "blurb": "Évêque de Milan, qui baptisa Augustin. Une sélection de ses lettres, sur l’autel de la Victoire, les basiliques de Milan et l’empereur Théodose, dans la traduction des <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Jérôme",
+   "years": "v. 347–420",
+   "blurb": "Savant et traducteur de la Bible en latin, qui vécut à Bethléem. Ses lettres, avec des lettres qui lui furent adressées, dans la traduction des <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Léon le Grand",
+   "years": "mort en 461",
+   "blurb": "Évêque de Rome, dont la lettre sur la personne du Christ, son Tome, fut reçue par le concile de Chalcédoine. Une sélection de ses lettres, avec des lettres qui lui furent adressées, dans la traduction des <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Grégoire le Grand",
+   "years": "v. 540–604",
+   "blurb": "Évêque de Rome, qui envoya la mission auprès des Anglais. Une sélection de ses lettres tirées du Registre, dans la traduction des <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "it": {
@@ -185,6 +365,66 @@
    "name": "Agostino d’Ippona",
    "years": "354–430",
    "blurb": "Vescovo di Ippona. Novantasette sermoni su letture dei Vangeli, i suoi <cite>Sermons on Selected Lessons of the New Testament</cite>, nella traduzione inglese dei <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Clemente Romano",
+   "years": "m. ca. 100",
+   "blurb": "Una guida della chiesa di Roma alla fine del I secolo. La lettera della chiesa di Roma alla chiesa di Corinto che porta il suo nome (verso il 96 d.C.) e l’antica omelia a lungo chiamata la sua «Seconda lettera», nella traduzione degli <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignazio di Antiochia",
+   "years": "m. ca. 110",
+   "blurb": "Vescovo di Antiochia di Siria. Le sette lettere che scrisse mentre veniva condotto a Roma per morire a causa della sua fede, nella forma greca breve, nella traduzione degli <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Policarpo di Smirne",
+   "years": "ca. 69–155",
+   "blurb": "Vescovo di Smirne, istruito da apostoli. La sua lettera ai Filippesi e la lettera della chiesa di Smirne sul suo martirio, nella traduzione degli <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "La Lettera di Barnaba",
+   "years": "ca. 70–135",
+   "blurb": "Un’antica lettera cristiana di autore ignoto, a lungo attribuita a Barnaba, il compagno di Paolo, che legge l’Antico Testamento come un libro che parla di Cristo. Nella traduzione degli <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "La Lettera a Diogneto",
+   "years": "II secolo",
+   "blurb": "Un’antica difesa anonima della fede cristiana, scritta a un uomo in ricerca di nome Diogneto. Nella traduzione degli <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cipriano di Cartagine",
+   "years": "ca. 200–258",
+   "blurb": "Vescovo di Cartagine, nell’Africa settentrionale, morto martire. Le sue lettere del tempo della persecuzione di Decio e delle controversie che seguirono, con lettere a lui scritte, nella traduzione degli <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Atanasio di Alessandria",
+   "years": "ca. 296–373",
+   "blurb": "Vescovo di Alessandria e difensore della fede di Nicea. Le sue lettere festali (pasquali) alle chiese d’Egitto e le sue lettere personali, nella traduzione dei <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basilio di Cesarea",
+   "years": "ca. 330–379",
+   "blurb": "Vescovo di Cesarea di Cappadocia, chiamato Basilio Magno. Le sue lettere, con lettere a lui scritte, nella traduzione dei <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrogio di Milano",
+   "years": "ca. 339–397",
+   "blurb": "Vescovo di Milano, che battezzò Agostino. Una scelta delle sue lettere, sull’altare della Vittoria, le basiliche di Milano e l’imperatore Teodosio, nella traduzione dei <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Girolamo",
+   "years": "ca. 347–420",
+   "blurb": "Studioso e traduttore della Bibbia in latino, che visse a Betlemme. Le sue lettere, con lettere a lui scritte, nella traduzione dei <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leone Magno",
+   "years": "m. 461",
+   "blurb": "Vescovo di Roma, la cui lettera sulla persona di Cristo, il suo Tomo, fu accolta dal concilio di Calcedonia. Una scelta delle sue lettere, con lettere a lui scritte, nella traduzione dei <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregorio Magno",
+   "years": "ca. 540–604",
+   "blurb": "Vescovo di Roma, che mandò la missione presso gli Inglesi. Una scelta delle sue lettere dal Registro, nella traduzione dei <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "de": {
@@ -232,6 +472,66 @@
    "name": "Augustinus von Hippo",
    "years": "354–430",
    "blurb": "Bischof von Hippo. Siebenundneunzig Predigten über Lesungen aus den Evangelien, seine <cite>Sermons on Selected Lessons of the New Testament</cite>, in der englischen Übersetzung der <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Clemens von Rom",
+   "years": "† um 100",
+   "blurb": "Ein leitender Mann der Gemeinde in Rom am Ende des 1. Jahrhunderts. Der Brief der römischen Gemeinde an die Gemeinde in Korinth, der seinen Namen trägt (um 96 n. Chr.), und die alte Predigt, die lange sein „Zweiter Brief“ hieß, in der Übersetzung der <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignatius von Antiochien",
+   "years": "† um 110",
+   "blurb": "Bischof von Antiochia in Syrien. Die sieben Briefe, die er schrieb, während man ihn nach Rom brachte, wo er um seines Glaubens willen sterben sollte, in der kürzeren griechischen Fassung, in der Übersetzung der <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Polykarp von Smyrna",
+   "years": "um 69–155",
+   "blurb": "Bischof von Smyrna, von Aposteln unterwiesen. Sein Brief an die Philipper und der Brief der Gemeinde in Smyrna über sein Martyrium, in der Übersetzung der <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "Der Barnabasbrief",
+   "years": "um 70–135",
+   "blurb": "Ein frühchristlicher Brief eines unbekannten Verfassers, lange dem Paulusbegleiter Barnabas zugeschrieben, der das Alte Testament als Buch über Christus liest. In der Übersetzung der <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "Der Brief an Diognet",
+   "years": "2. Jahrhundert",
+   "blurb": "Eine anonyme frühe Verteidigung des christlichen Glaubens, an einen Suchenden namens Diognet geschrieben. In der Übersetzung der <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cyprian von Karthago",
+   "years": "um 200–258",
+   "blurb": "Bischof von Karthago in Nordafrika, der als Märtyrer starb. Seine Briefe aus der Verfolgung unter Decius und den folgenden Streitfragen, mit Briefen an ihn, in der Übersetzung der <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Athanasius von Alexandria",
+   "years": "um 296–373",
+   "blurb": "Bischof von Alexandria und Verteidiger des nicänischen Glaubens. Seine Festbriefe (Osterbriefe) an die Gemeinden Ägyptens und seine persönlichen Briefe, in der Übersetzung der <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basilius von Caesarea",
+   "years": "um 330–379",
+   "blurb": "Bischof von Caesarea in Kappadokien, Basilius der Große genannt. Seine Briefe, mit Briefen an ihn, in der Übersetzung der <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrosius von Mailand",
+   "years": "um 339–397",
+   "blurb": "Bischof von Mailand, der Augustinus taufte. Eine Auswahl seiner Briefe, über den Altar der Victoria, die Basiliken Mailands und Kaiser Theodosius, in der Übersetzung der <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Hieronymus",
+   "years": "um 347–420",
+   "blurb": "Gelehrter und Übersetzer der Bibel ins Lateinische, der in Bethlehem lebte. Seine Briefe, mit Briefen an ihn, in der Übersetzung der <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leo der Große",
+   "years": "† 461",
+   "blurb": "Bischof von Rom, dessen Brief über die Person Christi, sein Tomus, vom Konzil von Chalcedon angenommen wurde. Eine Auswahl seiner Briefe, mit Briefen an ihn, in der Übersetzung der <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregor der Große",
+   "years": "um 540–604",
+   "blurb": "Bischof von Rom, der die Mission zu den Angelsachsen aussandte. Eine Auswahl seiner Briefe aus dem Register, in der Übersetzung der <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "nl": {
@@ -279,6 +579,66 @@
    "name": "Augustinus van Hippo",
    "years": "354–430",
    "blurb": "Bisschop van Hippo. Zevenennegentig preken over lezingen uit de Evangeliën, zijn <cite>Sermons on Selected Lessons of the New Testament</cite>, in de Engelse vertaling van de <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Clemens van Rome",
+   "years": "† ca. 100",
+   "blurb": "Een leider van de gemeente in Rome aan het eind van de eerste eeuw. De brief van de Romeinse gemeente aan de gemeente in Korinthe die zijn naam draagt (rond 96 n.Chr.), en de oude preek die lang zijn ‘Tweede brief’ heette, in de vertaling van de <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignatius van Antiochië",
+   "years": "† ca. 110",
+   "blurb": "Bisschop van Antiochië in Syrië. De zeven brieven die hij schreef terwijl hij naar Rome werd gebracht om om zijn geloof te sterven, in de kortere Griekse vorm, in de vertaling van de <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Polycarpus van Smyrna",
+   "years": "ca. 69–155",
+   "blurb": "Bisschop van Smyrna, door apostelen onderwezen. Zijn brief aan de Filippenzen en de brief van de gemeente in Smyrna over zijn marteldood, in de vertaling van de <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "De Brief van Barnabas",
+   "years": "ca. 70–135",
+   "blurb": "Een vroegchristelijke brief van een onbekende schrijver, lang toegeschreven aan Barnabas, de reisgenoot van Paulus, die het Oude Testament leest als een boek over Christus. In de vertaling van de <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "De Brief aan Diognetus",
+   "years": "2e eeuw",
+   "blurb": "Een anonieme vroege verdediging van het christelijk geloof, geschreven aan een zoeker die Diognetus heette. In de vertaling van de <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cyprianus van Carthago",
+   "years": "ca. 200–258",
+   "blurb": "Bisschop van Carthago in Noord-Afrika, die als martelaar stierf. Zijn brieven uit de vervolging onder Decius en de geschillen die volgden, met brieven aan hem, in de vertaling van de <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Athanasius van Alexandrië",
+   "years": "ca. 296–373",
+   "blurb": "Bisschop van Alexandrië en verdediger van het geloof van Nicea. Zijn feestbrieven (paasbrieven) aan de kerken van Egypte en zijn persoonlijke brieven, in de vertaling van de <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basilius van Caesarea",
+   "years": "ca. 330–379",
+   "blurb": "Bisschop van Caesarea in Cappadocië, Basilius de Grote genoemd. Zijn brieven, met brieven aan hem, in de vertaling van de <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrosius van Milaan",
+   "years": "ca. 339–397",
+   "blurb": "Bisschop van Milaan, die Augustinus doopte. Een keuze uit zijn brieven, over het altaar van Victoria, de basilieken van Milaan en keizer Theodosius, in de vertaling van de <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Hiëronymus",
+   "years": "ca. 347–420",
+   "blurb": "Geleerde en vertaler van de Bijbel in het Latijn, die in Bethlehem woonde. Zijn brieven, met brieven aan hem, in de vertaling van de <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leo de Grote",
+   "years": "† 461",
+   "blurb": "Bisschop van Rome, wiens brief over de persoon van Christus, zijn Tomus, door het concilie van Chalcedon werd aanvaard. Een keuze uit zijn brieven, met brieven aan hem, in de vertaling van de <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregorius de Grote",
+   "years": "ca. 540–604",
+   "blurb": "Bisschop van Rome, die de zending naar de Engelsen uitzond. Een keuze uit zijn brieven uit het Register, in de vertaling van de <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "pl": {
@@ -326,6 +686,66 @@
    "name": "Augustyn z Hippony",
    "years": "354–430",
    "blurb": "Biskup Hippony. Dziewięćdziesiąt siedem kazań na czytania z Ewangelii, jego <cite>Sermons on Selected Lessons of the New Testament</cite>, w angielskim przekładzie <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Klemens Rzymski",
+   "years": "zm. ok. 100",
+   "blurb": "Jeden z przewodników Kościoła w Rzymie pod koniec I wieku. List Kościoła rzymskiego do Kościoła w Koryncie, noszący jego imię (ok. 96 r. po Chr.), i dawne kazanie długo zwane jego „Drugim listem”, w przekładzie <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignacy Antiocheński",
+   "years": "zm. ok. 110",
+   "blurb": "Biskup Antiochii w Syrii. Siedem listów, które napisał, gdy prowadzono go do Rzymu na śmierć za wiarę, w krótszej formie greckiej, w przekładzie <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Polikarp ze Smyrny",
+   "years": "ok. 69–155",
+   "blurb": "Biskup Smyrny, uczeń apostołów. Jego list do Filipian i list Kościoła w Smyrnie o jego męczeństwie, w przekładzie <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "List Barnaby",
+   "years": "ok. 70–135",
+   "blurb": "Wczesnochrześcijański list nieznanego autora, długo przypisywany Barnabie, towarzyszowi Pawła, który czyta Stary Testament jako księgę o Chrystusie. W przekładzie <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "List do Diogneta",
+   "years": "II wiek",
+   "blurb": "Anonimowa wczesna obrona wiary chrześcijańskiej, napisana do poszukującego człowieka imieniem Diognet. W przekładzie <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cyprian z Kartaginy",
+   "years": "ok. 200–258",
+   "blurb": "Biskup Kartaginy w Afryce Północnej, który zginął jako męczennik. Jego listy z czasu prześladowania za Decjusza i sporów, które po nim nastąpiły, z listami pisanymi do niego, w przekładzie <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Atanazy Aleksandryjski",
+   "years": "ok. 296–373",
+   "blurb": "Biskup Aleksandrii i obrońca wiary nicejskiej. Jego listy świąteczne (wielkanocne) do Kościołów Egiptu i listy osobiste, w przekładzie <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Bazyli z Cezarei",
+   "years": "ok. 330–379",
+   "blurb": "Biskup Cezarei w Kapadocji, zwany Bazylim Wielkim. Jego listy, z listami pisanymi do niego, w przekładzie <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambroży z Mediolanu",
+   "years": "ok. 339–397",
+   "blurb": "Biskup Mediolanu, który ochrzcił Augustyna. Wybór jego listów, o ołtarzu Wiktorii, bazylikach Mediolanu i cesarzu Teodozjuszu, w przekładzie <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Hieronim",
+   "years": "ok. 347–420",
+   "blurb": "Uczony i tłumacz Biblii na łacinę, który żył w Betlejem. Jego listy, z listami pisanymi do niego, w przekładzie <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leon Wielki",
+   "years": "zm. 461",
+   "blurb": "Biskup Rzymu, którego list o osobie Chrystusa, jego Tomus, przyjął sobór chalcedoński. Wybór jego listów, z listami pisanymi do niego, w przekładzie <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Grzegorz Wielki",
+   "years": "ok. 540–604",
+   "blurb": "Biskup Rzymu, który wysłał misję do Anglów. Wybór jego listów z Rejestru, w przekładzie <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "uk": {
@@ -373,6 +793,66 @@
    "name": "Августин Гіппонський",
    "years": "354–430",
    "blurb": "Єпископ Гіппона. Дев’яносто сім проповідей на євангельські читання, його <cite>Sermons on Selected Lessons of the New Testament</cite>, в англійському перекладі <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Климент Римський",
+   "years": "пом. бл. 100",
+   "blurb": "Один із провідників Римської церкви наприкінці I століття. Послання Римської церкви до Коринфської церкви, що носить його ім’я (бл. 96 р. по Р. Х.), і давня проповідь, яку довго називали його «Другим посланням», у перекладі <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ігнатій Антіохійський",
+   "years": "пом. бл. 110",
+   "blurb": "Єпископ Антіохії Сирійської. Сім послань, які він написав, коли його везли до Рима на смерть за віру, у короткій грецькій редакції, у перекладі <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Полікарп Смирнський",
+   "years": "бл. 69–155",
+   "blurb": "Єпископ Смирнський, учень апостолів. Його послання до филип’ян і послання Смирнської церкви про його мучеництво, у перекладі <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "Послання Варнави",
+   "years": "бл. 70–135",
+   "blurb": "Ранньохристиянське послання невідомого автора, яке довго приписували Варнаві, супутникові Павла, і яке читає Старий Заповіт як книгу про Христа. У перекладі <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "Послання до Діогнета",
+   "years": "II століття",
+   "blurb": "Анонімний давній захист християнської віри, написаний шукачеві на ім’я Діогнет. У перекладі <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Кипріан Карфагенський",
+   "years": "бл. 200–258",
+   "blurb": "Єпископ Карфагена в Північній Африці, який помер мучеником. Його листи з часу переслідування Декія і суперечок, що настали потім, з листами до нього, у перекладі <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Афанасій Александрійський",
+   "years": "бл. 296–373",
+   "blurb": "Єпископ Александрії й оборонець нікейської віри. Його великодні послання до церков Єгипту та особисті листи, у перекладі <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Василій Великий",
+   "years": "бл. 330–379",
+   "blurb": "Єпископ Кесарії Каппадокійської. Його листи, з листами до нього, у перекладі <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Амвросій Медіоланський",
+   "years": "бл. 339–397",
+   "blurb": "Єпископ Медіолана, який охрестив Августина. Вибрані листи — про вівтар Перемоги, базиліки Медіолана та імператора Феодосія, у перекладі <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Ієронім Стридонський",
+   "years": "бл. 347–420",
+   "blurb": "Учений і перекладач Біблії латиною, який жив у Вифлеємі. Його листи, з листами до нього, у перекладі <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Лев Великий",
+   "years": "пом. 461",
+   "blurb": "Єпископ Римський, чиє послання про Особу Христа, його «Томос», прийняв Халкидонський собор. Вибрані його листи, з листами до нього, у перекладі <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Григорій Великий",
+   "years": "бл. 540–604",
+   "blurb": "Єпископ Римський, який послав місію до англів. Вибрані його листи з Реєстру, у перекладі <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "ru": {
@@ -420,6 +900,66 @@
    "name": "Августин Гиппонский",
    "years": "354–430",
    "blurb": "Епископ Гиппонский. Девяносто семь проповедей на евангельские чтения, его <cite>Sermons on Selected Lessons of the New Testament</cite>, в английском переводе <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Климент Римский",
+   "years": "ум. ок. 100",
+   "blurb": "Один из руководителей Римской церкви в конце I века. Послание Римской церкви к Коринфской церкви, носящее его имя (ок. 96 г. по Р. Х.), и древняя проповедь, долго называвшаяся его «Вторым посланием», в переводе <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Игнатий Антиохийский",
+   "years": "ум. ок. 110",
+   "blurb": "Епископ Антиохии Сирийской. Семь посланий, которые он написал, когда его везли в Рим на смерть за веру, в краткой греческой редакции, в переводе <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Поликарп Смирнский",
+   "years": "ок. 69–155",
+   "blurb": "Епископ Смирнский, ученик апостолов. Его послание к Филиппийцам и послание Смирнской церкви о его мученичестве, в переводе <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "Послание Варнавы",
+   "years": "ок. 70–135",
+   "blurb": "Раннехристианское послание неизвестного автора, долго приписывавшееся Варнаве, спутнику Павла, которое читает Ветхий Завет как книгу о Христе. В переводе <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "Послание к Диогнету",
+   "years": "II век",
+   "blurb": "Анонимная древняя защита христианской веры, написанная ищущему человеку по имени Диогнет. В переводе <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Киприан Карфагенский",
+   "years": "ок. 200–258",
+   "blurb": "Епископ Карфагена в Северной Африке, умерший мучеником. Его письма времени гонения Декия и последовавших споров, с письмами к нему, в переводе <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Афанасий Александрийский",
+   "years": "ок. 296–373",
+   "blurb": "Епископ Александрийский и защитник никейской веры. Его пасхальные послания церквам Египта и личные письма, в переводе <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Василий Великий",
+   "years": "ок. 330–379",
+   "blurb": "Епископ Кесарии Каппадокийской. Его письма, с письмами к нему, в переводе <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Амвросий Медиоланский",
+   "years": "ок. 339–397",
+   "blurb": "Епископ Медиоланский, крестивший Августина. Избранные письма — об алтаре Победы, базиликах Медиолана и императоре Феодосии, в переводе <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Иероним Стридонский",
+   "years": "ок. 347–420",
+   "blurb": "Учёный и переводчик Библии на латынь, живший в Вифлееме. Его письма, с письмами к нему, в переводе <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Лев Великий",
+   "years": "ум. 461",
+   "blurb": "Епископ Римский, чьё послание о Лице Христа, его «Томос», принял Халкидонский собор. Избранные его письма, с письмами к нему, в переводе <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Григорий Великий",
+   "years": "ок. 540–604",
+   "blurb": "Епископ Римский, пославший миссию к англам. Избранные его письма из Регистра, в переводе <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "pt": {
@@ -467,6 +1007,66 @@
    "name": "Agostinho de Hipona",
    "years": "354–430",
    "blurb": "Bispo de Hipona. Noventa e sete sermões sobre leituras dos Evangelhos, seus <cite>Sermons on Selected Lessons of the New Testament</cite>, na tradução inglesa dos <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Clemente de Roma",
+   "years": "m. c. 100",
+   "blurb": "Um líder da igreja de Roma no fim do século I. A carta da igreja de Roma à igreja de Corinto que leva o seu nome (por volta do ano 96 d.C.) e o antigo sermão por muito tempo chamado sua “Segunda epístola”, na tradução dos <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Inácio de Antioquia",
+   "years": "m. c. 110",
+   "blurb": "Bispo de Antioquia da Síria. As sete cartas que escreveu enquanto era levado a Roma para morrer por sua fé, na forma grega breve, na tradução dos <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Policarpo de Esmirna",
+   "years": "c. 69–155",
+   "blurb": "Bispo de Esmirna, instruído por apóstolos. Sua carta aos Filipenses e a carta da igreja de Esmirna sobre o seu martírio, na tradução dos <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "A Epístola de Barnabé",
+   "years": "c. 70–135",
+   "blurb": "Uma carta cristã antiga de autor desconhecido, por muito tempo atribuída a Barnabé, o companheiro de Paulo, que lê o Antigo Testamento como um livro sobre Cristo. Na tradução dos <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "A Epístola a Diogneto",
+   "years": "século II",
+   "blurb": "Uma antiga defesa anônima da fé cristã, escrita a um homem que buscava, chamado Diogneto. Na tradução dos <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cipriano de Cartago",
+   "years": "c. 200–258",
+   "blurb": "Bispo de Cartago, no norte da África, que morreu mártir. Suas cartas do tempo da perseguição de Décio e das controvérsias que se seguiram, com cartas escritas a ele, na tradução dos <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Atanásio de Alexandria",
+   "years": "c. 296–373",
+   "blurb": "Bispo de Alexandria e defensor da fé de Niceia. Suas cartas festais (de Páscoa) às igrejas do Egito e suas cartas pessoais, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basílio de Cesareia",
+   "years": "c. 330–379",
+   "blurb": "Bispo de Cesareia da Capadócia, chamado Basílio Magno. Suas cartas, com cartas escritas a ele, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrósio de Milão",
+   "years": "c. 339–397",
+   "blurb": "Bispo de Milão, que batizou Agostinho. Uma seleção de suas cartas, sobre o Altar da Vitória, as basílicas de Milão e o imperador Teodósio, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Jerônimo",
+   "years": "c. 347–420",
+   "blurb": "Erudito e tradutor da Bíblia para o latim, que viveu em Belém. Suas cartas, com cartas escritas a ele, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leão Magno",
+   "years": "m. 461",
+   "blurb": "Bispo de Roma, cuja carta sobre a pessoa de Cristo, o seu Tomo, foi recebida pelo concílio de Calcedônia. Uma seleção de suas cartas, com cartas escritas a ele, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregório Magno",
+   "years": "c. 540–604",
+   "blurb": "Bispo de Roma, que enviou a missão aos ingleses. Uma seleção de suas cartas do Registro, na tradução dos <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "ht": {
@@ -514,6 +1114,66 @@
    "name": "Ogisten nan Ipòn",
    "years": "354–430",
    "blurb": "Evèk Ipòn. Katrevendis-sèt prèch sou lekti nan Levanjil yo, <cite>Sermons on Selected Lessons of the New Testament</cite> li yo, nan tradiksyon angle <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Klemàn nan Wòm",
+   "years": "mouri anviwon 100",
+   "blurb": "Yon dirijan legliz Wòm nan fen premye syèk la. Lèt legliz Wòm te voye bay legliz Korent ki pote non li (anviwon ane 96 apre J.-K.), ak ansyen prèch yo te rele pandan lontan « Dezyèm lèt » li, nan tradiksyon <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignas nan Antyòch",
+   "years": "mouri anviwon 110",
+   "blurb": "Evèk Antyòch nan peyi Siri. Sèt lèt li te ekri pandan yo t ap mennen l Wòm pou l mouri poutèt lafwa li, nan fòm grèk kout la, nan tradiksyon <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Polikap nan Smín",
+   "years": "anviwon 69–155",
+   "blurb": "Evèk Smín, apot yo te enstwi. Lèt li bay Filipyen yo ak lèt legliz Smín nan sou lanmò li kòm mati, nan tradiksyon <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "Lèt Banabas la",
+   "years": "anviwon 70–135",
+   "blurb": "Yon ansyen lèt kretyen yon otè nou pa konnen te ekri, yo te kwè pandan lontan se Banabas, konpayon Pòl la, ki te ekri l; li li Ansyen Testaman an tankou yon liv ki pale de Kris. Nan tradiksyon <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "Lèt bay Dyonyèt la",
+   "years": "dezyèm syèk",
+   "blurb": "Yon ansyen defans lafwa kretyen yon moun nou pa konnen te ekri bay yon nonm ki t ap chèche, ki te rele Dyonyèt. Nan tradiksyon <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Siprien nan Kataj",
+   "years": "anviwon 200–258",
+   "blurb": "Evèk Kataj nan Nò Afrik, ki te mouri kòm mati. Lèt li yo nan tan pèsekisyon Desiyis la ak diskisyon ki te vin apre yo, ansanm ak lèt moun te ekri l, nan tradiksyon <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Atanaz nan Aleksandri",
+   "years": "anviwon 296–373",
+   "blurb": "Evèk Aleksandri e defansè lafwa Nise a. Lèt fèt li yo (pou Pak) bay legliz peyi Lejip yo ak lèt pèsonèl li yo, nan tradiksyon <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Bazil nan Sezare",
+   "years": "anviwon 330–379",
+   "blurb": "Evèk Sezare nan Kapadòs, yo rele Bazil Legran. Lèt li yo, ansanm ak lèt moun te ekri l, nan tradiksyon <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Anbwaz nan Milan",
+   "years": "anviwon 339–397",
+   "blurb": "Evèk Milan, ki te batize Ogisten. Yon seleksyon lèt li yo, sou lotèl Viktwa a, bazilik Milan yo ak anprè Teyodòs, nan tradiksyon <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Jewòm",
+   "years": "anviwon 347–420",
+   "blurb": "Etidyan ak tradiktè Bib la an laten, ki te viv Betleyem. Lèt li yo, ansanm ak lèt moun te ekri l, nan tradiksyon <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leyon Legran",
+   "years": "mouri an 461",
+   "blurb": "Evèk Wòm, ki te ekri sou pèsòn Kris la yon lèt, Tòm li a, konsil Kalsedwan te resevwa. Yon seleksyon lèt li yo, ansanm ak lèt moun te ekri l, nan tradiksyon <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregwa Legran",
+   "years": "anviwon 540–604",
+   "blurb": "Evèk Wòm, ki te voye misyon an bay Anglè yo. Yon seleksyon lèt li yo ki nan Rejis la, nan tradiksyon <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "sw": {
@@ -561,6 +1221,66 @@
    "name": "Augustino wa Hippo",
    "years": "354–430",
    "blurb": "Askofu wa Hippo. Mahubiri tisini na saba juu ya masomo ya Injili, <cite>Sermons on Selected Lessons of the New Testament</cite> zake, katika tafsiri ya Kiingereza ya <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Klementi wa Roma",
+   "years": "alikufa takriban 100",
+   "blurb": "Kiongozi wa kanisa la Roma mwishoni mwa karne ya kwanza. Barua ya kanisa la Roma kwa kanisa la Korintho inayobeba jina lake (takriban mwaka 96 BK), na hotuba ya kale iliyoitwa kwa muda mrefu “Waraka wake wa Pili”, katika tafsiri ya <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignatio wa Antiokia",
+   "years": "alikufa takriban 110",
+   "blurb": "Askofu wa Antiokia ya Shamu. Barua saba alizoandika alipokuwa akipelekwa Roma kufa kwa ajili ya imani yake, katika muundo mfupi wa Kigiriki, katika tafsiri ya <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Polikarpo wa Smirna",
+   "years": "takriban 69–155",
+   "blurb": "Askofu wa Smirna, aliyefundishwa na mitume. Barua yake kwa Wafilipi na barua ya kanisa la Smirna kuhusu kifo chake cha kishahidi, katika tafsiri ya <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "Waraka wa Barnaba",
+   "years": "takriban 70–135",
+   "blurb": "Barua ya Kikristo ya kale ya mwandishi asiyejulikana, iliyohusishwa kwa muda mrefu na Barnaba, mwenzi wa Paulo, inayosoma Agano la Kale kama kitabu kuhusu Kristo. Katika tafsiri ya <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "Waraka kwa Diogneto",
+   "years": "karne ya 2",
+   "blurb": "Utetezi wa kale wa imani ya Kikristo usio na jina la mwandishi, ulioandikwa kwa mtafutaji aitwaye Diogneto. Katika tafsiri ya <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Siprianus wa Karthago",
+   "years": "takriban 200–258",
+   "blurb": "Askofu wa Karthago katika Afrika Kaskazini, aliyekufa shahidi. Barua zake za wakati wa mateso chini ya Desio na mabishano yaliyofuata, pamoja na barua alizoandikiwa, katika tafsiri ya <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Athanasio wa Aleksandria",
+   "years": "takriban 296–373",
+   "blurb": "Askofu wa Aleksandria na mtetezi wa imani ya Nikaya. Barua zake za sikukuu (za Pasaka) kwa makanisa ya Misri na barua zake binafsi, katika tafsiri ya <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basili wa Kaisaria",
+   "years": "takriban 330–379",
+   "blurb": "Askofu wa Kaisaria ya Kapadokia, aitwaye Basili Mkuu. Barua zake, pamoja na barua alizoandikiwa, katika tafsiri ya <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrosi wa Milano",
+   "years": "takriban 339–397",
+   "blurb": "Askofu wa Milano, aliyembatiza Augustino. Uteuzi wa barua zake, kuhusu Madhabahu ya Ushindi, makanisa makubwa ya Milano na mfalme Theodosio, katika tafsiri ya <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Jeromu",
+   "years": "takriban 347–420",
+   "blurb": "Msomi na mtafsiri wa Biblia kwa Kilatini, aliyeishi Bethlehemu. Barua zake, pamoja na barua alizoandikiwa, katika tafsiri ya <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leo Mkuu",
+   "years": "alikufa 461",
+   "blurb": "Askofu wa Roma, ambaye barua yake kuhusu nafsi ya Kristo, Tomo yake, ilipokelewa na baraza la Kalsedonia. Uteuzi wa barua zake, pamoja na barua alizoandikiwa, katika tafsiri ya <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregori Mkuu",
+   "years": "takriban 540–604",
+   "blurb": "Askofu wa Roma, aliyetuma misheni kwa Waingereza. Uteuzi wa barua zake kutoka Daftari lake, katika tafsiri ya <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "am": {
@@ -608,6 +1328,66 @@
    "name": "የሂፖው አውግስጢኖስ",
    "years": "354–430",
    "blurb": "የሂፖ ጳጳስ። በወንጌላት ንባቦች ላይ የሰበካቸው ዘጠና ሰባት ስብከቶች፣ <cite>Sermons on Selected Lessons of the New Testament</cite>፣ በ<cite>Nicene and Post-Nicene Fathers</cite> የእንግሊዝኛ ትርጉም (1888)።"
+  },
+  "clement": {
+   "name": "የሮሙ ቀሌምንጦስ",
+   "years": "100 ገደማ ዐረፈ",
+   "blurb": "በመጀመሪያው መቶ ክፍለ ዘመን መጨረሻ ከሮም ቤተ ክርስቲያን መሪዎች አንዱ። የሮም ቤተ ክርስቲያን ለቆሮንቶስ ቤተ ክርስቲያን የጻፈችውና ስሙን የያዘው መልእክት (96 ዓ.ም. ገደማ)፣ እንዲሁም ለረጅም ጊዜ «ሁለተኛ መልእክቱ» ተብሎ የተጠራው ጥንታዊ ስብከት፣ በ<cite>Ante-Nicene Fathers</cite> ትርጉም።"
+  },
+  "ignatius-antioch": {
+   "name": "የአንጾኪያው አግናጥዮስ",
+   "years": "110 ገደማ ዐረፈ",
+   "blurb": "የሶርያ አንጾኪያ ጳጳስ። ስለ እምነቱ ሊሞት ወደ ሮም ሲወሰድ የጻፋቸው ሰባት መልእክቶች፣ በአጭሩ የግሪክ ቅጂ፣ በ<cite>Ante-Nicene Fathers</cite> ትርጉም።"
+  },
+  "polycarp": {
+   "name": "የሰምርኔሱ ፖሊካርፐስ",
+   "years": "69 ገደማ–155",
+   "blurb": "በሐዋርያት የተማረ የሰምርኔስ ጳጳስ። ለፊልጵስዩስ ሰዎች የጻፈው መልእክትና የሰምርኔስ ቤተ ክርስቲያን ስለ ሰማዕትነቱ የጻፈችው መልእክት፣ በ<cite>Ante-Nicene Fathers</cite> ትርጉም።"
+  },
+  "barnabas": {
+   "name": "የበርናባስ መልእክት",
+   "years": "70 ገደማ–135",
+   "blurb": "ጸሐፊው ያልታወቀ፣ ለረጅም ጊዜ የጳውሎስ ጓደኛ የበርናባስ ተደርጎ የተቆጠረ፣ ብሉይ ኪዳንን ስለ ክርስቶስ እንደሚናገር መጽሐፍ የሚያነብ ጥንታዊ የክርስቲያን መልእክት። በ<cite>Ante-Nicene Fathers</cite> ትርጉም።"
+  },
+  "diognetus": {
+   "name": "ወደ ዲዮግኔጦስ የተጻፈው መልእክት",
+   "years": "2ኛው መቶ ክፍለ ዘመን",
+   "blurb": "ዲዮግኔጦስ ለተባለ ጠያቂ ሰው የተጻፈ፣ ጸሐፊው ያልታወቀ ጥንታዊ የክርስትና እምነት መከላከያ። በ<cite>Ante-Nicene Fathers</cite> ትርጉም።"
+  },
+  "cyprian": {
+   "name": "የካርቴጁ ቆጵርያኖስ",
+   "years": "200 ገደማ–258",
+   "blurb": "በሰሜን አፍሪካ የካርቴጅ ጳጳስ፣ በሰማዕትነት ያረፈ። በዴክዮስ ስደትና ከዚያ በኋላ በተነሡት ክርክሮች ዘመን የጻፋቸው መልእክቶች፣ ከተጻፉለት መልእክቶች ጋር፣ በ<cite>Ante-Nicene Fathers</cite> ትርጉም (1886)።"
+  },
+  "athanasius": {
+   "name": "የእስክንድርያው አትናቴዎስ",
+   "years": "296 ገደማ–373",
+   "blurb": "የእስክንድርያ ጳጳስና የኒቅያ እምነት ጠበቃ። ለግብፅ አብያተ ክርስቲያናት የጻፋቸው የበዓል (የፋሲካ) መልእክቶችና የግል መልእክቶቹ፣ በ<cite>Nicene and Post-Nicene Fathers</cite> ትርጉም (1892)።"
+  },
+  "basil": {
+   "name": "የቂሳርያው ባስልዮስ",
+   "years": "330 ገደማ–379",
+   "blurb": "ታላቁ ባስልዮስ የተባለ የቀጰዶቅያ ቂሳርያ ጳጳስ። መልእክቶቹ፣ ከተጻፉለት መልእክቶች ጋር፣ በ<cite>Nicene and Post-Nicene Fathers</cite> ትርጉም (1895)።"
+  },
+  "ambrose": {
+   "name": "የሚላኑ አምብሮስዮስ",
+   "years": "339 ገደማ–397",
+   "blurb": "አውግስጢኖስን ያጠመቀ የሚላን ጳጳስ። ስለ ድል መሠዊያ፣ ስለ ሚላን ባዚሊካዎችና ስለ ንጉሠ ነገሥት ቴዎዶስዮስ የጻፋቸው የተመረጡ መልእክቶች፣ በ<cite>Nicene and Post-Nicene Fathers</cite> ትርጉም (1896)።"
+  },
+  "jerome": {
+   "name": "ጀሮም",
+   "years": "347 ገደማ–420",
+   "blurb": "በቤተ ልሔም የኖረ ሊቅና መጽሐፍ ቅዱስን ወደ ላቲን የተረጎመ። መልእክቶቹ፣ ከተጻፉለት መልእክቶች ጋር፣ በ<cite>Nicene and Post-Nicene Fathers</cite> ትርጉም (1893)።"
+  },
+  "leo": {
+   "name": "ታላቁ ልዮን",
+   "years": "461 ዐረፈ",
+   "blurb": "ስለ ክርስቶስ አካል የጻፈው መልእክቱ፣ «ቶሞስ»፣ በኬልቄዶን ጉባኤ ተቀባይነት ያገኘ የሮም ጳጳስ። የተመረጡ መልእክቶቹ፣ ከተጻፉለት መልእክቶች ጋር፣ በ<cite>Nicene and Post-Nicene Fathers</cite> ትርጉም (1895)።"
+  },
+  "gregory": {
+   "name": "ታላቁ ጎርጎርዮስ",
+   "years": "540 ገደማ–604",
+   "blurb": "ወደ እንግሊዞች ተልእኮ የላከ የሮም ጳጳስ። ከመዝገቡ የተመረጡ መልእክቶቹ፣ በ<cite>Nicene and Post-Nicene Fathers</cite> ትርጉም (1895–1898)።"
   }
  },
  "yo": {
@@ -655,6 +1435,66 @@
    "name": "Augustine ti Hippo",
    "years": "354–430",
    "blurb": "Bíṣọ́ọ̀bù Hippo. Ìwàásù mẹ́tàdínlọ́gọ́rùn-ún lórí àwọn àyọkà Ìhìnrere, <cite>Sermons on Selected Lessons of the New Testament</cite> rẹ̀, nínú ìtumọ̀ Gẹ̀ẹ́sì <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Clement ti Rome",
+   "years": "kú ní nǹkan bí 100",
+   "blurb": "Ọ̀kan lára àwọn olórí ìjọ Rome ní òpin ọ̀rúndún kìíní. Lẹ́tà ìjọ Rome sí ìjọ Kọ́ríńtì tí ó ní orúkọ rẹ̀ (ní nǹkan bí ọdún 96 AD), àti ìwàásù ìgbàanì tí a ti pè ní “Lẹ́tà Kejì” rẹ̀ fún ìgbà pípẹ́, nínú ìtumọ̀ <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignatius ti Áńtíókù",
+   "years": "kú ní nǹkan bí 110",
+   "blurb": "Bíṣọ́ọ̀bù Áńtíókù ti Síríà. Lẹ́tà méje tí ó kọ nígbà tí wọ́n ń mú un lọ sí Rome láti kú nítorí ìgbàgbọ́ rẹ̀, ní ẹ̀dà Gíríìkì kúkúrú, nínú ìtumọ̀ <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Polycarp ti Smyrna",
+   "years": "ní nǹkan bí 69–155",
+   "blurb": "Bíṣọ́ọ̀bù Smyrna, tí àwọn àpọ́sítélì kọ́. Lẹ́tà rẹ̀ sí àwọn ará Fílípì àti lẹ́tà ìjọ Smyrna nípa ikú ajẹ́rìíkú rẹ̀, nínú ìtumọ̀ <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "Lẹ́tà Bánábà",
+   "years": "ní nǹkan bí 70–135",
+   "blurb": "Lẹ́tà Kristẹni ìgbàanì láti ọwọ́ òǹkọ̀wé tí a kò mọ̀, tí a ti kà sí ti Bánábà, alábàákẹ́gbẹ́ Pọ́ọ̀lù, fún ìgbà pípẹ́, tí ó ka Májẹ̀mú Láéláé bí ìwé nípa Kristi. Nínú ìtumọ̀ <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "Lẹ́tà sí Diognetus",
+   "years": "ọ̀rúndún kejì",
+   "blurb": "Ìgbèjà ìgbàanì fún ìgbàgbọ́ Kristẹni tí a kò mọ ẹni tí ó kọ ọ́, tí a kọ sí olùwádìí kan tí a ń pè ní Diognetus. Nínú ìtumọ̀ <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cyprian ti Carthage",
+   "years": "ní nǹkan bí 200–258",
+   "blurb": "Bíṣọ́ọ̀bù Carthage ní Àríwá Áfíríkà, tí ó kú ikú ajẹ́rìíkú. Àwọn lẹ́tà rẹ̀ láti àkókò inúnibíni Decius àti àwọn àríyànjiyàn tí ó tẹ̀lé e, pẹ̀lú àwọn lẹ́tà tí a kọ sí i, nínú ìtumọ̀ <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Athanasius ti Alexandria",
+   "years": "ní nǹkan bí 296–373",
+   "blurb": "Bíṣọ́ọ̀bù Alexandria àti olùgbèjà ìgbàgbọ́ Nicaea. Àwọn lẹ́tà àjọ̀dún (ti Àjíǹde) rẹ̀ sí àwọn ìjọ Íjíbítì àti àwọn lẹ́tà ara-ẹni rẹ̀, nínú ìtumọ̀ <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basil ti Caesarea",
+   "years": "ní nǹkan bí 330–379",
+   "blurb": "Bíṣọ́ọ̀bù Caesarea ní Kapadókíà, tí a ń pè ní Basil Ńlá. Àwọn lẹ́tà rẹ̀, pẹ̀lú àwọn lẹ́tà tí a kọ sí i, nínú ìtumọ̀ <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrose ti Milan",
+   "years": "ní nǹkan bí 339–397",
+   "blurb": "Bíṣọ́ọ̀bù Milan, tí ó ṣe ìrìbọmi fún Augustine. Àṣàyàn lẹ́tà rẹ̀, nípa Pẹpẹ Ìṣẹ́gun, àwọn ṣọ́ọ̀ṣì ńlá Milan àti ọba Theodosius, nínú ìtumọ̀ <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Jerome",
+   "years": "ní nǹkan bí 347–420",
+   "blurb": "Ọ̀mọ̀wé àti olùtúmọ̀ Bíbélì sí èdè Látìn, tí ó gbé ní Bẹ́tílẹ́hẹ́mù. Àwọn lẹ́tà rẹ̀, pẹ̀lú àwọn lẹ́tà tí a kọ sí i, nínú ìtumọ̀ <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leo Ńlá",
+   "years": "kú ní 461",
+   "blurb": "Bíṣọ́ọ̀bù Rome, ẹni tí ìgbìmọ̀ Chalcedon gba lẹ́tà rẹ̀ nípa ẹni tí Kristi jẹ́, Tome rẹ̀. Àṣàyàn lẹ́tà rẹ̀, pẹ̀lú àwọn lẹ́tà tí a kọ sí i, nínú ìtumọ̀ <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregory Ńlá",
+   "years": "ní nǹkan bí 540–604",
+   "blurb": "Bíṣọ́ọ̀bù Rome, tí ó rán iṣẹ́ ìránṣẹ́ sí àwọn ará England. Àṣàyàn lẹ́tà rẹ̀ láti inú Ìwé Àkọsílẹ̀ rẹ̀, nínú ìtumọ̀ <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "ar": {
@@ -702,6 +1542,66 @@
    "name": "أغسطينوس أسقف هيبو",
    "years": "354–430",
    "blurb": "أسقف هيبو. سبع وتسعون عظة على قراءات من الأناجيل، هي <cite>Sermons on Selected Lessons of the New Testament</cite>، في الترجمة الإنجليزية <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "إكليمندس الروماني",
+   "years": "تُوفي نحو 100",
+   "blurb": "أحد قادة كنيسة رومية في أواخر القرن الأول. الرسالة التي تحمل اسمه من كنيسة رومية إلى كنيسة كورنثوس (نحو سنة 96 م)، والعظة القديمة التي سُمّيت طويلًا «رسالته الثانية»، في ترجمة <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "إغناطيوس الأنطاكي",
+   "years": "تُوفي نحو 110",
+   "blurb": "أسقف أنطاكية سورية. الرسائل السبع التي كتبها وهو يُساق إلى رومية ليموت من أجل إيمانه، في الصيغة اليونانية القصيرة، في ترجمة <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "بوليكاربوس أسقف سميرنا",
+   "years": "نحو 69–155",
+   "blurb": "أسقف سميرنا، تتلمذ على الرسل. رسالته إلى أهل فيلبي، ورسالة كنيسة سميرنا عن استشهاده، في ترجمة <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "رسالة برنابا",
+   "years": "نحو 70–135",
+   "blurb": "رسالة مسيحية قديمة لكاتب مجهول، نُسبت طويلًا إلى برنابا رفيق بولس، تقرأ العهد القديم كتابًا عن المسيح. في ترجمة <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "الرسالة إلى ديوجنيتس",
+   "years": "القرن الثاني",
+   "blurb": "دفاع قديم مجهول الكاتب عن الإيمان المسيحي، كُتب إلى باحث اسمه ديوجنيتس. في ترجمة <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "كبريانوس القرطاجي",
+   "years": "نحو 200–258",
+   "blurb": "أسقف قرطاجة في شمال أفريقيا، مات شهيدًا. رسائله من زمن اضطهاد ديكيوس والخلافات التي تلته، مع رسائل كُتبت إليه، في ترجمة <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "أثناسيوس الإسكندري",
+   "years": "نحو 296–373",
+   "blurb": "أسقف الإسكندرية والمدافع عن إيمان نيقية. رسائله الفصحية إلى كنائس مصر ورسائله الشخصية، في ترجمة <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "باسيليوس القيصري",
+   "years": "نحو 330–379",
+   "blurb": "أسقف قيصرية الكبادوك، ويُدعى باسيليوس الكبير. رسائله، مع رسائل كُتبت إليه، في ترجمة <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "أمبروسيوس الميلاني",
+   "years": "نحو 339–397",
+   "blurb": "أسقف ميلانو، الذي عمّد أغسطينوس. مختارات من رسائله، عن مذبح النصر وبازيليكات ميلانو والإمبراطور ثيودوسيوس، في ترجمة <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "إيرونيموس",
+   "years": "نحو 347–420",
+   "blurb": "عالم ومترجم الكتاب المقدس إلى اللاتينية، عاش في بيت لحم. رسائله، مع رسائل كُتبت إليه، في ترجمة <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "لاون الكبير",
+   "years": "تُوفي 461",
+   "blurb": "أسقف رومية، الذي قبل مجمع خلقيدونية رسالته عن شخص المسيح، المعروفة بـ«الطومس». مختارات من رسائله، مع رسائل كُتبت إليه، في ترجمة <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "غريغوريوس الكبير",
+   "years": "نحو 540–604",
+   "blurb": "أسقف رومية، الذي أرسل البعثة إلى الإنجليز. مختارات من رسائله من «السجلّ»، في ترجمة <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "hi": {
@@ -749,6 +1649,66 @@
    "name": "हिप्पो के ऑगस्टीन",
    "years": "354–430",
    "blurb": "हिप्पो के बिशप। सुसमाचारों के पाठों पर सत्तानवे उपदेश, उनके <cite>Sermons on Selected Lessons of the New Testament</cite>, <cite>Nicene and Post-Nicene Fathers</cite> के अंग्रेज़ी अनुवाद (1888) में।"
+  },
+  "clement": {
+   "name": "रोम के क्लेमेंट",
+   "years": "मृत्यु लगभग 100",
+   "blurb": "पहली सदी के अन्त में रोम की कलीसिया के एक अगुवे। रोम की कलीसिया का कुरिन्थ की कलीसिया को लिखा पत्र जिस पर उनका नाम है (लगभग 96 ईस्वी), और वह प्राचीन उपदेश जिसे लम्बे समय तक उनका “दूसरा पत्र” कहा गया, <cite>Ante-Nicene Fathers</cite> अनुवाद में।"
+  },
+  "ignatius-antioch": {
+   "name": "अन्ताकिया के इग्नेशियस",
+   "years": "मृत्यु लगभग 110",
+   "blurb": "सीरिया के अन्ताकिया के बिशप। अपने विश्वास के कारण मरने के लिए रोम ले जाए जाते समय लिखे उनके सात पत्र, छोटे यूनानी पाठ में, <cite>Ante-Nicene Fathers</cite> अनुवाद में।"
+  },
+  "polycarp": {
+   "name": "स्मुरना के पॉलीकार्प",
+   "years": "लगभग 69–155",
+   "blurb": "स्मुरना के बिशप, जिन्हें प्रेरितों ने सिखाया था। फिलिप्पियों को लिखा उनका पत्र, और उनकी शहादत पर स्मुरना की कलीसिया का पत्र, <cite>Ante-Nicene Fathers</cite> अनुवाद में।"
+  },
+  "barnabas": {
+   "name": "बरनबास का पत्र",
+   "years": "लगभग 70–135",
+   "blurb": "एक अज्ञात लेखक का आरम्भिक मसीही पत्र, जिसे लम्बे समय तक पौलुस के साथी बरनबास का माना गया, और जो पुराने नियम को मसीह के बारे में पुस्तक के रूप में पढ़ता है। <cite>Ante-Nicene Fathers</cite> अनुवाद में।"
+  },
+  "diognetus": {
+   "name": "दियोग्नेतुस को पत्र",
+   "years": "दूसरी सदी",
+   "blurb": "मसीही विश्वास का एक अज्ञात लेखक द्वारा लिखा आरम्भिक बचाव, दियोग्नेतुस नाम के एक जिज्ञासु को लिखा गया। <cite>Ante-Nicene Fathers</cite> अनुवाद में।"
+  },
+  "cyprian": {
+   "name": "कार्थेज के सिप्रियन",
+   "years": "लगभग 200–258",
+   "blurb": "उत्तरी अफ़्रीका में कार्थेज के बिशप, जो शहीद हुए। डेसियस के सताव और उसके बाद के विवादों के समय के उनके पत्र, उन्हें लिखे पत्रों के साथ, <cite>Ante-Nicene Fathers</cite> अनुवाद में (1886)।"
+  },
+  "athanasius": {
+   "name": "अलेक्ज़ान्द्रिया के अथानासियुस",
+   "years": "लगभग 296–373",
+   "blurb": "अलेक्ज़ान्द्रिया के बिशप और नीकिया के विश्वास के रक्षक। मिस्र की कलीसियाओं को लिखे उनके पर्व (ईस्टर) पत्र और उनके निजी पत्र, <cite>Nicene and Post-Nicene Fathers</cite> अनुवाद में (1892)।"
+  },
+  "basil": {
+   "name": "कैसरिया के बेसिल",
+   "years": "लगभग 330–379",
+   "blurb": "कप्पदूकिया में कैसरिया के बिशप, जिन्हें महान बेसिल कहा जाता है। उनके पत्र, उन्हें लिखे पत्रों के साथ, <cite>Nicene and Post-Nicene Fathers</cite> अनुवाद में (1895)।"
+  },
+  "ambrose": {
+   "name": "मिलान के एम्ब्रोस",
+   "years": "लगभग 339–397",
+   "blurb": "मिलान के बिशप, जिन्होंने ऑगस्टीन को बपतिस्मा दिया। विजय की वेदी, मिलान के बासिलिकाओं और सम्राट थियोडोसियुस के बारे में उनके चुने हुए पत्र, <cite>Nicene and Post-Nicene Fathers</cite> अनुवाद में (1896)।"
+  },
+  "jerome": {
+   "name": "जेरोम",
+   "years": "लगभग 347–420",
+   "blurb": "विद्वान और बाइबल के लातीनी अनुवादक, जो बैतलहम में रहे। उनके पत्र, उन्हें लिखे पत्रों के साथ, <cite>Nicene and Post-Nicene Fathers</cite> अनुवाद में (1893)।"
+  },
+  "leo": {
+   "name": "महान लियो",
+   "years": "मृत्यु 461",
+   "blurb": "रोम के बिशप, जिनका मसीह के व्यक्तित्व पर लिखा पत्र, उनका टोम, खलकेदोन की महासभा ने ग्रहण किया। उनके चुने हुए पत्र, उन्हें लिखे पत्रों के साथ, <cite>Nicene and Post-Nicene Fathers</cite> अनुवाद में (1895)।"
+  },
+  "gregory": {
+   "name": "महान ग्रेगरी",
+   "years": "लगभग 540–604",
+   "blurb": "रोम के बिशप, जिन्होंने अंग्रेज़ों के पास मिशन भेजा। उनके रजिस्टर से चुने हुए पत्र, <cite>Nicene and Post-Nicene Fathers</cite> अनुवाद में (1895–1898)।"
   }
  },
  "ta": {
@@ -796,6 +1756,66 @@
    "name": "ஹிப்போவின் அகஸ்டின்",
    "years": "354–430",
    "blurb": "ஹிப்போவின் பேராயர். சுவிசேஷ வாசிப்புகள் மீது தொண்ணூற்றேழு பிரசங்கங்கள், அவருடைய <cite>Sermons on Selected Lessons of the New Testament</cite>, <cite>Nicene and Post-Nicene Fathers</cite> ஆங்கில மொழிபெயர்ப்பில் (1888)."
+  },
+  "clement": {
+   "name": "ரோமின் கிளெமெண்ட்",
+   "years": "இறப்பு சுமார் 100",
+   "blurb": "முதல் நூற்றாண்டின் இறுதியில் ரோம் சபையின் தலைவர்களில் ஒருவர். அவருடைய பெயரைக் கொண்ட, ரோம் சபை கொரிந்து சபைக்கு எழுதிய கடிதமும் (சுமார் கி.பி. 96), நீண்ட காலம் அவருடைய “இரண்டாம் கடிதம்” என்று அழைக்கப்பட்ட பழைய பிரசங்கமும், <cite>Ante-Nicene Fathers</cite> மொழிபெயர்ப்பில்."
+  },
+  "ignatius-antioch": {
+   "name": "அந்தியோகியாவின் இக்னேஷியஸ்",
+   "years": "இறப்பு சுமார் 110",
+   "blurb": "சீரியாவிலுள்ள அந்தியோகியாவின் பேராயர். தம் விசுவாசத்துக்காக மரிக்க ரோமுக்குக் கொண்டு செல்லப்பட்டபோது அவர் எழுதிய ஏழு கடிதங்கள், சுருக்கமான கிரேக்கப் பாடத்தில், <cite>Ante-Nicene Fathers</cite> மொழிபெயர்ப்பில்."
+  },
+  "polycarp": {
+   "name": "சிமிர்னாவின் பாலிகார்ப்",
+   "years": "சுமார் 69–155",
+   "blurb": "அப்போஸ்தலர்களிடம் கற்ற சிமிர்னாவின் பேராயர். பிலிப்பியருக்கு அவர் எழுதிய கடிதமும், அவருடைய இரத்தசாட்சி மரணம் பற்றிச் சிமிர்னா சபை எழுதிய கடிதமும், <cite>Ante-Nicene Fathers</cite> மொழிபெயர்ப்பில்."
+  },
+  "barnabas": {
+   "name": "பர்னபாவின் கடிதம்",
+   "years": "சுமார் 70–135",
+   "blurb": "பெயர் தெரியாத ஆசிரியர் எழுதிய ஆதிக் கிறிஸ்தவக் கடிதம்; நீண்ட காலம் பவுலின் உடன்பணியாளர் பர்னபாவுடையதாகக் கருதப்பட்டது; பழைய ஏற்பாட்டைக் கிறிஸ்துவைப் பற்றிய நூலாக வாசிக்கிறது. <cite>Ante-Nicene Fathers</cite> மொழிபெயர்ப்பில்."
+  },
+  "diognetus": {
+   "name": "தியோக்னேத்துவுக்கு எழுதிய கடிதம்",
+   "years": "2-ஆம் நூற்றாண்டு",
+   "blurb": "தியோக்னேத்து என்ற தேடுபவருக்கு எழுதப்பட்ட, ஆசிரியர் பெயர் தெரியாத, கிறிஸ்தவ விசுவாசத்தின் ஆதிகாலப் பாதுகாப்புரை. <cite>Ante-Nicene Fathers</cite> மொழிபெயர்ப்பில்."
+  },
+  "cyprian": {
+   "name": "கார்த்தேஜின் சிப்ரியன்",
+   "years": "சுமார் 200–258",
+   "blurb": "வட ஆப்பிரிக்காவிலுள்ள கார்த்தேஜின் பேராயர், இரத்தசாட்சியாக மரித்தவர். தேசியுஸின் துன்புறுத்தல் காலத்திலும் அதைத் தொடர்ந்த விவாதங்களின்போதும் அவர் எழுதிய கடிதங்கள், அவருக்கு எழுதப்பட்ட கடிதங்களுடன், <cite>Ante-Nicene Fathers</cite> மொழிபெயர்ப்பில் (1886)."
+  },
+  "athanasius": {
+   "name": "அலெக்சாந்திரியாவின் அத்தனாசியஸ்",
+   "years": "சுமார் 296–373",
+   "blurb": "அலெக்சாந்திரியாவின் பேராயர், நிசேயா விசுவாசத்தின் காவலர். எகிப்தின் சபைகளுக்கு அவர் எழுதிய பண்டிகை (ஈஸ்டர்) கடிதங்களும் தனிப்பட்ட கடிதங்களும், <cite>Nicene and Post-Nicene Fathers</cite> மொழிபெயர்ப்பில் (1892)."
+  },
+  "basil": {
+   "name": "செசரியாவின் பேசில்",
+   "years": "சுமார் 330–379",
+   "blurb": "கப்பதோக்கியாவிலுள்ள செசரியாவின் பேராயர், பெரிய பேசில் என்று அழைக்கப்படுபவர். அவருடைய கடிதங்கள், அவருக்கு எழுதப்பட்ட கடிதங்களுடன், <cite>Nicene and Post-Nicene Fathers</cite> மொழிபெயர்ப்பில் (1895)."
+  },
+  "ambrose": {
+   "name": "மிலானின் அம்புரோஸ்",
+   "years": "சுமார் 339–397",
+   "blurb": "அகஸ்டினுக்கு ஞானஸ்நானம் கொடுத்த மிலானின் பேராயர். வெற்றிப் பலிபீடம், மிலானின் பசிலிக்காக்கள், பேரரசர் தியோடோசியுஸ் ஆகியவை பற்றிய அவருடைய தேர்ந்தெடுக்கப்பட்ட கடிதங்கள், <cite>Nicene and Post-Nicene Fathers</cite> மொழிபெயர்ப்பில் (1896)."
+  },
+  "jerome": {
+   "name": "ஜெரோம்",
+   "years": "சுமார் 347–420",
+   "blurb": "பெத்லகேமில் வாழ்ந்த அறிஞர், வேதாகமத்தை லத்தீனில் மொழிபெயர்த்தவர். அவருடைய கடிதங்கள், அவருக்கு எழுதப்பட்ட கடிதங்களுடன், <cite>Nicene and Post-Nicene Fathers</cite> மொழிபெயர்ப்பில் (1893)."
+  },
+  "leo": {
+   "name": "பெரிய லியோ",
+   "years": "இறப்பு 461",
+   "blurb": "கிறிஸ்துவின் ஆள்தன்மை பற்றிய அவருடைய கடிதமான “தோமஸ்” கல்செதோன் சங்கத்தால் ஏற்கப்பட்ட ரோமின் பேராயர். அவருடைய தேர்ந்தெடுக்கப்பட்ட கடிதங்கள், அவருக்கு எழுதப்பட்ட கடிதங்களுடன், <cite>Nicene and Post-Nicene Fathers</cite> மொழிபெயர்ப்பில் (1895)."
+  },
+  "gregory": {
+   "name": "பெரிய கிரகோரி",
+   "years": "சுமார் 540–604",
+   "blurb": "ஆங்கிலேயருக்கு மிஷனை அனுப்பிய ரோமின் பேராயர். அவருடைய பதிவேட்டிலிருந்து தேர்ந்தெடுக்கப்பட்ட கடிதங்கள், <cite>Nicene and Post-Nicene Fathers</cite> மொழிபெயர்ப்பில் (1895–1898)."
   }
  },
  "te": {
@@ -843,6 +1863,66 @@
    "name": "హిప్పో అగస్టీన్",
    "years": "354–430",
    "blurb": "హిప్పో బిషప్. సువార్త పఠనాలపై తొంభై ఏడు ప్రసంగాలు, ఆయన <cite>Sermons on Selected Lessons of the New Testament</cite>, <cite>Nicene and Post-Nicene Fathers</cite> ఆంగ్ల అనువాదంలో (1888)."
+  },
+  "clement": {
+   "name": "రోమా క్లెమెంట్",
+   "years": "మరణం సుమారు 100",
+   "blurb": "మొదటి శతాబ్దం చివరిలో రోమా సంఘ నాయకులలో ఒకరు. ఆయన పేరుతో ఉన్న, రోమా సంఘం కొరింథు సంఘానికి రాసిన పత్రిక (సుమారు క్రీ.శ. 96), చాలాకాలం ఆయన “రెండవ పత్రిక” అని పిలువబడిన ప్రాచీన ప్రసంగం, <cite>Ante-Nicene Fathers</cite> అనువాదంలో."
+  },
+  "ignatius-antioch": {
+   "name": "అంతియొకయ ఇగ్నేషియస్",
+   "years": "మరణం సుమారు 110",
+   "blurb": "సిరియాలోని అంతియొకయ బిషప్. తన విశ్వాసం కోసం మరణించడానికి రోమాకు తీసుకుపోబడుతున్నప్పుడు ఆయన రాసిన ఏడు పత్రికలు, చిన్న గ్రీకు పాఠంలో, <cite>Ante-Nicene Fathers</cite> అనువాదంలో."
+  },
+  "polycarp": {
+   "name": "స్ముర్న పాలికార్ప్",
+   "years": "సుమారు 69–155",
+   "blurb": "అపొస్తలుల దగ్గర నేర్చుకున్న స్ముర్న బిషప్. ఫిలిప్పీయులకు ఆయన రాసిన పత్రిక, ఆయన హతసాక్షి మరణం గురించి స్ముర్న సంఘం రాసిన పత్రిక, <cite>Ante-Nicene Fathers</cite> అనువాదంలో."
+  },
+  "barnabas": {
+   "name": "బర్నబా పత్రిక",
+   "years": "సుమారు 70–135",
+   "blurb": "పేరు తెలియని రచయిత రాసిన ఆదిమ క్రైస్తవ పత్రిక; చాలాకాలం పౌలు సహచరుడైన బర్నబాదిగా భావించబడింది; పాత నిబంధనను క్రీస్తును గురించిన గ్రంథంగా చదువుతుంది. <cite>Ante-Nicene Fathers</cite> అనువాదంలో."
+  },
+  "diognetus": {
+   "name": "దియోగ్నేతుకు రాసిన పత్రిక",
+   "years": "2వ శతాబ్దం",
+   "blurb": "దియోగ్నేతు అనే అన్వేషకునికి రాయబడిన, రచయిత పేరు తెలియని, క్రైస్తవ విశ్వాసపు ప్రాచీన సమర్థన. <cite>Ante-Nicene Fathers</cite> అనువాదంలో."
+  },
+  "cyprian": {
+   "name": "కార్తేజ్ సిప్రియన్",
+   "years": "సుమారు 200–258",
+   "blurb": "ఉత్తర ఆఫ్రికాలోని కార్తేజ్ బిషప్, హతసాక్షిగా మరణించాడు. దెకియస్ హింస కాలంలో, ఆ తర్వాతి వివాదాల సమయంలో ఆయన రాసిన పత్రికలు, ఆయనకు రాసిన పత్రికలతో పాటు, <cite>Ante-Nicene Fathers</cite> అనువాదంలో (1886)."
+  },
+  "athanasius": {
+   "name": "అలెగ్జాండ్రియా అతనేషియస్",
+   "years": "సుమారు 296–373",
+   "blurb": "అలెగ్జాండ్రియా బిషప్, నిఖయ విశ్వాస సంరక్షకుడు. ఐగుప్తు సంఘాలకు ఆయన రాసిన పండుగ (ఈస్టర్) పత్రికలు, వ్యక్తిగత పత్రికలు, <cite>Nicene and Post-Nicene Fathers</cite> అనువాదంలో (1892)."
+  },
+  "basil": {
+   "name": "కైసరియ బేసిల్",
+   "years": "సుమారు 330–379",
+   "blurb": "కప్పదొకియలోని కైసరియ బిషప్, మహా బేసిల్ అని పిలువబడేవాడు. ఆయన పత్రికలు, ఆయనకు రాసిన పత్రికలతో పాటు, <cite>Nicene and Post-Nicene Fathers</cite> అనువాదంలో (1895)."
+  },
+  "ambrose": {
+   "name": "మిలాన్ ఆంబ్రోస్",
+   "years": "సుమారు 339–397",
+   "blurb": "అగస్టీన్‌కు బాప్తిస్మం ఇచ్చిన మిలాన్ బిషప్. విజయ బలిపీఠం, మిలాన్ బసిలికాలు, చక్రవర్తి థియోడోసియస్ గురించి ఆయన ఎంపిక చేసిన పత్రికలు, <cite>Nicene and Post-Nicene Fathers</cite> అనువాదంలో (1896)."
+  },
+  "jerome": {
+   "name": "జెరోమ్",
+   "years": "సుమారు 347–420",
+   "blurb": "బేత్లెహేములో నివసించిన పండితుడు, బైబిలును లాటిన్‌లోకి అనువదించినవాడు. ఆయన పత్రికలు, ఆయనకు రాసిన పత్రికలతో పాటు, <cite>Nicene and Post-Nicene Fathers</cite> అనువాదంలో (1893)."
+  },
+  "leo": {
+   "name": "మహా లియో",
+   "years": "మరణం 461",
+   "blurb": "క్రీస్తు వ్యక్తిత్వం గురించిన ఆయన పత్రిక, అంటే ఆయన “టోమ్”, కల్సెదోన్ మహాసభ అంగీకరించిన రోమా బిషప్. ఆయన ఎంపిక చేసిన పత్రికలు, ఆయనకు రాసిన పత్రికలతో పాటు, <cite>Nicene and Post-Nicene Fathers</cite> అనువాదంలో (1895)."
+  },
+  "gregory": {
+   "name": "మహా గ్రెగొరీ",
+   "years": "సుమారు 540–604",
+   "blurb": "ఆంగ్లేయుల దగ్గరకు మిషనరీలను పంపిన రోమా బిషప్. ఆయన రిజిస్టర్ నుండి ఎంపిక చేసిన పత్రికలు, <cite>Nicene and Post-Nicene Fathers</cite> అనువాదంలో (1895–1898)."
   }
  },
  "zh": {
@@ -890,6 +1970,66 @@
    "name": "希波的奥古斯丁",
    "years": "354–430",
    "blurb": "希波主教。他根据福音书经课所讲的九十七篇讲道，即<cite>Sermons on Selected Lessons of the New Testament</cite>，采用<cite>Nicene and Post-Nicene Fathers</cite>英译本（1888年）。"
+  },
+  "clement": {
+   "name": "罗马的革利免",
+   "years": "约卒于100年",
+   "blurb": "一世纪末罗马教会的一位领袖。罗马教会写给哥林多教会、冠以他名字的书信（约主后96年），以及长期被称为他的“第二封书信”的古代讲道，采用<cite>Ante-Nicene Fathers</cite>译本。"
+  },
+  "ignatius-antioch": {
+   "name": "安提阿的伊格那丢",
+   "years": "约卒于110年",
+   "blurb": "叙利亚安提阿的主教。他被押往罗马、要为信仰受死的途中所写的七封书信，采用较短的希腊文版本，<cite>Ante-Nicene Fathers</cite>译本。"
+  },
+  "polycarp": {
+   "name": "士每拿的坡旅甲",
+   "years": "约69–155",
+   "blurb": "士每拿的主教，曾受使徒教导。他写给腓立比人的书信，以及士每拿教会记述他殉道的书信，采用<cite>Ante-Nicene Fathers</cite>译本。"
+  },
+  "barnabas": {
+   "name": "巴拿巴书信",
+   "years": "约70–135",
+   "blurb": "一封作者不详的早期基督教书信，长期被认为出自保罗的同伴巴拿巴，把旧约当作讲论基督的书来读。采用<cite>Ante-Nicene Fathers</cite>译本。"
+  },
+  "diognetus": {
+   "name": "致丢格那妥书信",
+   "years": "二世纪",
+   "blurb": "一篇佚名的早期护教作品，写给一位名叫丢格那妥的慕道者，为基督教信仰辩护。采用<cite>Ante-Nicene Fathers</cite>译本。"
+  },
+  "cyprian": {
+   "name": "迦太基的居普良",
+   "years": "约200–258",
+   "blurb": "北非迦太基的主教，殉道而死。他在德西乌斯逼迫期间及其后争论中所写的书信，附他人写给他的书信，采用<cite>Ante-Nicene Fathers</cite>译本（1886年）。"
+  },
+  "athanasius": {
+   "name": "亚历山大的亚他那修",
+   "years": "约296–373",
+   "blurb": "亚历山大的主教，尼西亚信仰的捍卫者。他写给埃及众教会的节期（复活节）书信和私人书信，采用<cite>Nicene and Post-Nicene Fathers</cite>译本（1892年）。"
+  },
+  "basil": {
+   "name": "该撒利亚的巴西流",
+   "years": "约330–379",
+   "blurb": "加帕多家的该撒利亚主教，称为“大巴西流”。他的书信，附他人写给他的书信，采用<cite>Nicene and Post-Nicene Fathers</cite>译本（1895年）。"
+  },
+  "ambrose": {
+   "name": "米兰的安波罗修",
+   "years": "约339–397",
+   "blurb": "米兰的主教，为奥古斯丁施洗。他论胜利女神祭坛、米兰的大教堂和狄奥多西皇帝的书信选，采用<cite>Nicene and Post-Nicene Fathers</cite>译本（1896年）。"
+  },
+  "jerome": {
+   "name": "耶柔米",
+   "years": "约347–420",
+   "blurb": "学者，把圣经译成拉丁文，住在伯利恒。他的书信，附他人写给他的书信，采用<cite>Nicene and Post-Nicene Fathers</cite>译本（1893年）。"
+  },
+  "leo": {
+   "name": "大利奥",
+   "years": "卒于461年",
+   "blurb": "罗马主教，他论基督位格的书信，即《大卷》，为迦克墩会议所接受。他的书信选，附他人写给他的书信，采用<cite>Nicene and Post-Nicene Fathers</cite>译本（1895年）。"
+  },
+  "gregory": {
+   "name": "大格列高利",
+   "years": "约540–604",
+   "blurb": "罗马主教，差派宣教士到英格兰人中间。选自他书信登记册的书信，采用<cite>Nicene and Post-Nicene Fathers</cite>译本（1895–1898年）。"
   }
  },
  "zh-TW": {
@@ -937,6 +2077,66 @@
    "name": "希坡的奧古斯丁",
    "years": "354–430",
    "blurb": "希坡主教。他根據福音書經課所講的九十七篇講道，即<cite>Sermons on Selected Lessons of the New Testament</cite>，採用<cite>Nicene and Post-Nicene Fathers</cite>英譯本（1888年）。"
+  },
+  "clement": {
+   "name": "羅馬的革利免",
+   "years": "約卒於100年",
+   "blurb": "一世紀末羅馬教會的一位領袖。羅馬教會寫給哥林多教會、冠以他名字的書信（約主後96年），以及長期被稱為他的「第二封書信」的古代講道，採用<cite>Ante-Nicene Fathers</cite>譯本。"
+  },
+  "ignatius-antioch": {
+   "name": "安提阿的伊格那丟",
+   "years": "約卒於110年",
+   "blurb": "敘利亞安提阿的主教。他被押往羅馬、要為信仰受死的途中所寫的七封書信，採用較短的希臘文版本，<cite>Ante-Nicene Fathers</cite>譯本。"
+  },
+  "polycarp": {
+   "name": "士每拿的坡旅甲",
+   "years": "約69–155",
+   "blurb": "士每拿的主教，曾受使徒教導。他寫給腓立比人的書信，以及士每拿教會記述他殉道的書信，採用<cite>Ante-Nicene Fathers</cite>譯本。"
+  },
+  "barnabas": {
+   "name": "巴拿巴書信",
+   "years": "約70–135",
+   "blurb": "一封作者不詳的早期基督教書信，長期被認為出自保羅的同伴巴拿巴，把舊約當作講論基督的書來讀。採用<cite>Ante-Nicene Fathers</cite>譯本。"
+  },
+  "diognetus": {
+   "name": "致丟格那妥書信",
+   "years": "二世紀",
+   "blurb": "一篇佚名的早期護教作品，寫給一位名叫丟格那妥的慕道者，為基督教信仰辯護。採用<cite>Ante-Nicene Fathers</cite>譯本。"
+  },
+  "cyprian": {
+   "name": "迦太基的居普良",
+   "years": "約200–258",
+   "blurb": "北非迦太基的主教，殉道而死。他在德西烏斯逼迫期間及其後爭論中所寫的書信，附他人寫給他的書信，採用<cite>Ante-Nicene Fathers</cite>譯本（1886年）。"
+  },
+  "athanasius": {
+   "name": "亞歷山大的亞他那修",
+   "years": "約296–373",
+   "blurb": "亞歷山大的主教，尼西亞信仰的捍衛者。他寫給埃及眾教會的節期（復活節）書信和私人書信，採用<cite>Nicene and Post-Nicene Fathers</cite>譯本（1892年）。"
+  },
+  "basil": {
+   "name": "該撒利亞的巴西流",
+   "years": "約330–379",
+   "blurb": "加帕多家的該撒利亞主教，稱為「大巴西流」。他的書信，附他人寫給他的書信，採用<cite>Nicene and Post-Nicene Fathers</cite>譯本（1895年）。"
+  },
+  "ambrose": {
+   "name": "米蘭的安波羅修",
+   "years": "約339–397",
+   "blurb": "米蘭的主教，為奧古斯丁施洗。他論勝利女神祭壇、米蘭的大教堂和狄奧多西皇帝的書信選，採用<cite>Nicene and Post-Nicene Fathers</cite>譯本（1896年）。"
+  },
+  "jerome": {
+   "name": "耶柔米",
+   "years": "約347–420",
+   "blurb": "學者，把聖經譯成拉丁文，住在伯利恆。他的書信，附他人寫給他的書信，採用<cite>Nicene and Post-Nicene Fathers</cite>譯本（1893年）。"
+  },
+  "leo": {
+   "name": "大利奧",
+   "years": "卒於461年",
+   "blurb": "羅馬主教，他論基督位格的書信，即《大卷》，為迦克墩會議所接受。他的書信選，附他人寫給他的書信，採用<cite>Nicene and Post-Nicene Fathers</cite>譯本（1895年）。"
+  },
+  "gregory": {
+   "name": "大格列高利",
+   "years": "約540–604",
+   "blurb": "羅馬主教，差派宣教士到英格蘭人中間。選自他書信登記冊的書信，採用<cite>Nicene and Post-Nicene Fathers</cite>譯本（1895–1898年）。"
   }
  },
  "ko": {
@@ -984,6 +2184,66 @@
    "name": "히포의 아우구스티누스",
    "years": "354–430",
    "blurb": "히포의 주교. 복음서 봉독 본문에 관한 설교 97편, 곧 <cite>Sermons on Selected Lessons of the New Testament</cite>로, <cite>Nicene and Post-Nicene Fathers</cite> 영어 번역(1888)을 따릅니다."
+  },
+  "clement": {
+   "name": "로마의 클레멘스",
+   "years": "100년경 사망",
+   "blurb": "1세기 말 로마 교회의 지도자. 로마 교회가 고린도 교회에 보낸, 그의 이름이 붙은 편지(주후 96년경)와 오랫동안 그의 ‘둘째 편지’로 불린 옛 설교로, <cite>Ante-Nicene Fathers</cite> 번역입니다."
+  },
+  "ignatius-antioch": {
+   "name": "안디옥의 이그나티우스",
+   "years": "110년경 사망",
+   "blurb": "시리아 안디옥의 주교. 신앙 때문에 죽으러 로마로 끌려가면서 쓴 일곱 편지로, 짧은 그리스어 본문이며 <cite>Ante-Nicene Fathers</cite> 번역입니다."
+  },
+  "polycarp": {
+   "name": "서머나의 폴리카르푸스",
+   "years": "약 69–155",
+   "blurb": "사도들에게 배운 서머나의 주교. 그가 빌립보 교인들에게 보낸 편지와, 서머나 교회가 그의 순교에 관해 쓴 편지로, <cite>Ante-Nicene Fathers</cite> 번역입니다."
+  },
+  "barnabas": {
+   "name": "바나바의 편지",
+   "years": "약 70–135",
+   "blurb": "저자를 알 수 없는 초기 기독교 편지로, 오랫동안 바울의 동료 바나바의 글로 여겨졌으며, 구약을 그리스도에 관한 책으로 읽습니다. <cite>Ante-Nicene Fathers</cite> 번역입니다."
+  },
+  "diognetus": {
+   "name": "디오그네투스에게 보낸 편지",
+   "years": "2세기",
+   "blurb": "디오그네투스라는 구도자에게 쓴, 저자를 알 수 없는 초기의 기독교 신앙 변증서입니다. <cite>Ante-Nicene Fathers</cite> 번역입니다."
+  },
+  "cyprian": {
+   "name": "카르타고의 키프리아누스",
+   "years": "약 200–258",
+   "blurb": "북아프리카 카르타고의 주교로, 순교했습니다. 데키우스 박해와 그 뒤의 논쟁 때 쓴 서신과 그에게 보낸 서신으로, <cite>Ante-Nicene Fathers</cite> 번역(1886)입니다."
+  },
+  "athanasius": {
+   "name": "알렉산드리아의 아타나시우스",
+   "years": "약 296–373",
+   "blurb": "알렉산드리아의 주교이자 니케아 신앙의 수호자. 이집트 교회들에 보낸 축일(부활절) 서신과 개인 서신으로, <cite>Nicene and Post-Nicene Fathers</cite> 번역(1892)입니다."
+  },
+  "basil": {
+   "name": "가이사랴의 바실리우스",
+   "years": "약 330–379",
+   "blurb": "갑바도기아 가이사랴의 주교로, 대 바실리우스라 불립니다. 그의 서신과 그에게 보낸 서신으로, <cite>Nicene and Post-Nicene Fathers</cite> 번역(1895)입니다."
+  },
+  "ambrose": {
+   "name": "밀라노의 암브로시우스",
+   "years": "약 339–397",
+   "blurb": "아우구스티누스에게 세례를 준 밀라노의 주교. 승리의 제단, 밀라노의 바실리카들, 테오도시우스 황제에 관한 서신 선집으로, <cite>Nicene and Post-Nicene Fathers</cite> 번역(1896)입니다."
+  },
+  "jerome": {
+   "name": "히에로니무스",
+   "years": "약 347–420",
+   "blurb": "베들레헴에 살았던 학자이자 성경을 라틴어로 옮긴 번역자. 그의 서신과 그에게 보낸 서신으로, <cite>Nicene and Post-Nicene Fathers</cite> 번역(1893)입니다."
+  },
+  "leo": {
+   "name": "대 레오",
+   "years": "461년 사망",
+   "blurb": "그리스도의 위격에 관한 그의 편지, 곧 「토무스」가 칼케돈 공의회에서 받아들여진 로마의 주교. 그의 서신 선집과 그에게 보낸 서신으로, <cite>Nicene and Post-Nicene Fathers</cite> 번역(1895)입니다."
+  },
+  "gregory": {
+   "name": "대 그레고리우스",
+   "years": "약 540–604",
+   "blurb": "잉글랜드 사람들에게 선교단을 보낸 로마의 주교. 그의 서신 등록부에서 가려 뽑은 서신으로, <cite>Nicene and Post-Nicene Fathers</cite> 번역(1895–1898)입니다."
   }
  },
  "vi": {
@@ -1031,6 +2291,66 @@
    "name": "Augustine thành Hippo",
    "years": "354–430",
    "blurb": "Giám mục Hippo. Chín mươi bảy bài giảng về các bài đọc trong sách Phúc Âm, tức <cite>Sermons on Selected Lessons of the New Testament</cite>, theo bản dịch tiếng Anh <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Clement thành Rô-ma",
+   "years": "mất khoảng năm 100",
+   "blurb": "Một người lãnh đạo Hội Thánh Rô-ma vào cuối thế kỷ thứ nhất. Bức thư của Hội Thánh Rô-ma gửi Hội Thánh Cô-rinh-tô mang tên ông (khoảng năm 96 SCN), và bài giảng cổ lâu nay được gọi là “Thư thứ hai” của ông, theo bản dịch <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignatius thành An-ti-ốt",
+   "years": "mất khoảng năm 110",
+   "blurb": "Giám mục An-ti-ốt xứ Sy-ri. Bảy bức thư ông viết khi bị giải đến Rô-ma để chịu chết vì đức tin, theo bản tiếng Hy Lạp ngắn, bản dịch <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Polycarp thành Si-miệc-nơ",
+   "years": "khoảng 69–155",
+   "blurb": "Giám mục Si-miệc-nơ, người đã được các sứ đồ dạy dỗ. Thư ông gửi tín hữu Phi-líp, và thư của Hội Thánh Si-miệc-nơ về sự tử đạo của ông, theo bản dịch <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "Thư của Ba-na-ba",
+   "years": "khoảng 70–135",
+   "blurb": "Một bức thư Cơ Đốc thời đầu của một tác giả vô danh, lâu nay được cho là của Ba-na-ba, bạn đồng hành của Phao-lô, đọc Cựu Ước như một sách nói về Đấng Christ. Theo bản dịch <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "Thư gửi Diognetus",
+   "years": "thế kỷ thứ hai",
+   "blurb": "Một bài biện hộ cổ, không rõ tác giả, cho đức tin Cơ Đốc, viết cho một người đang tìm hiểu tên là Diognetus. Theo bản dịch <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cyprian thành Carthage",
+   "years": "khoảng 200–258",
+   "blurb": "Giám mục Carthage ở Bắc Phi, chết vì đạo. Các thư ông viết trong cơn bắt bớ dưới thời Decius và những cuộc tranh luận sau đó, cùng những thư gửi cho ông, theo bản dịch <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Athanasius thành Alexandria",
+   "years": "khoảng 296–373",
+   "blurb": "Giám mục Alexandria và người bảo vệ đức tin Ni-xê. Các thư lễ (Phục Sinh) ông gửi các Hội Thánh Ai Cập và các thư riêng của ông, theo bản dịch <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basil thành Sê-sa-rê",
+   "years": "khoảng 330–379",
+   "blurb": "Giám mục Sê-sa-rê xứ Cáp-ba-đốc, được gọi là Basil Cả. Các thư của ông, cùng những thư gửi cho ông, theo bản dịch <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrose thành Milan",
+   "years": "khoảng 339–397",
+   "blurb": "Giám mục Milan, người đã làm báp-têm cho Augustine. Tuyển tập thư của ông về Bàn thờ Chiến thắng, các vương cung thánh đường ở Milan và hoàng đế Theodosius, theo bản dịch <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Jerome",
+   "years": "khoảng 347–420",
+   "blurb": "Học giả và dịch giả Kinh Thánh sang tiếng La-tinh, sống ở Bết-lê-hem. Các thư của ông, cùng những thư gửi cho ông, theo bản dịch <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leo Cả",
+   "years": "mất năm 461",
+   "blurb": "Giám mục Rô-ma, người có bức thư về thân vị của Đấng Christ, tức bản Tome của ông, được Giáo hội nghị Canh-xê-đoan tiếp nhận. Tuyển tập thư của ông, cùng những thư gửi cho ông, theo bản dịch <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregory Cả",
+   "years": "khoảng 540–604",
+   "blurb": "Giám mục Rô-ma, người đã sai đoàn truyền giáo đến với người Anh. Tuyển tập thư trong Sổ đăng ký của ông, theo bản dịch <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
   }
  },
  "tl": {
@@ -1078,6 +2398,173 @@
    "name": "Agustin ng Hipona",
    "years": "354–430",
    "blurb": "Obispo ng Hipona. Siyamnapu't pitong sermon sa mga pagbasa mula sa mga Ebanghelyo, ang kaniyang <cite>Sermons on Selected Lessons of the New Testament</cite>, sa salin sa Ingles ng <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Clemente ng Roma",
+   "years": "namatay mga 100",
+   "blurb": "Isang pinuno ng iglesya sa Roma sa pagtatapos ng unang siglo. Ang sulat ng iglesya sa Roma sa iglesya sa Corinto na nagtataglay ng kaniyang pangalan (mga taóng 96 AD), at ang sinaunang sermon na matagal na tinawag na kaniyang “Ikalawang Sulat”, sa salin ng <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignacio ng Antioquia",
+   "years": "namatay mga 110",
+   "blurb": "Obispo ng Antioquia sa Siria. Ang pitong sulat na isinulat niya habang dinadala siya sa Roma upang mamatay dahil sa kaniyang pananampalataya, sa mas maikling anyong Griyego, sa salin ng <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Policarpo ng Smirna",
+   "years": "mga 69–155",
+   "blurb": "Obispo ng Smirna, na tinuruan ng mga apostol. Ang kaniyang sulat sa mga taga-Filipos, at ang sulat ng iglesya sa Smirna tungkol sa kaniyang pagkamartir, sa salin ng <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "Ang Sulat ni Bernabe",
+   "years": "mga 70–135",
+   "blurb": "Isang sinaunang Kristiyanong sulat ng di-kilalang may-akda, na matagal na iniugnay kay Bernabe, kasama ni Pablo, at bumabasa sa Lumang Tipan bilang aklat tungkol kay Cristo. Sa salin ng <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "Ang Sulat kay Diogneto",
+   "years": "ikalawang siglo",
+   "blurb": "Isang sinaunang pagtatanggol sa pananampalatayang Kristiyano ng di-kilalang may-akda, na isinulat sa isang naghahanap na nagngangalang Diogneto. Sa salin ng <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cipriano ng Cartago",
+   "years": "mga 200–258",
+   "blurb": "Obispo ng Cartago sa Hilagang Aprika, na namatay bilang martir. Ang kaniyang mga sulat mula sa pag-uusig sa ilalim ni Decio at sa mga pagtatalong sumunod, kasama ang mga sulat sa kaniya, sa salin ng <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Atanasio ng Alejandria",
+   "years": "mga 296–373",
+   "blurb": "Obispo ng Alejandria at tagapagtanggol ng pananampalatayang Niceno. Ang kaniyang mga sulat-pista (para sa Pasko ng Pagkabuhay) sa mga iglesya sa Ehipto at ang kaniyang mga personal na sulat, sa salin ng <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basilio ng Cesarea",
+   "years": "mga 330–379",
+   "blurb": "Obispo ng Cesarea sa Capadocia, na tinatawag na Basilio na Dakila. Ang kaniyang mga sulat, kasama ang mga sulat sa kaniya, sa salin ng <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrosio ng Milan",
+   "years": "mga 339–397",
+   "blurb": "Obispo ng Milan, na nagbinyag kay Agustin. Mga piling sulat niya, tungkol sa Altar ng Tagumpay, sa mga basilika ng Milan at sa emperador na si Teodosio, sa salin ng <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Jeronimo",
+   "years": "mga 347–420",
+   "blurb": "Iskolar at tagasalin ng Biblia sa Latin, na nanirahan sa Betlehem. Ang kaniyang mga sulat, kasama ang mga sulat sa kaniya, sa salin ng <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leon na Dakila",
+   "years": "namatay 461",
+   "blurb": "Obispo ng Roma, na ang sulat tungkol sa persona ni Cristo, ang kaniyang Tomo, ay tinanggap ng Konsilyo ng Calcedonia. Mga piling sulat niya, kasama ang mga sulat sa kaniya, sa salin ng <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregorio na Dakila",
+   "years": "mga 540–604",
+   "blurb": "Obispo ng Roma, na nagpadala ng misyon sa mga Ingles. Mga piling sulat mula sa kaniyang Rehistro, sa salin ng <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
+  }
+ },
+ "ug": {
+  "spurgeon": {
+   "name": "چارلىز ھاددون سپېرجېن",
+   "years": "1834–1892",
+   "blurb": "«ۋەزچىلەرنىڭ شاھزادىسى»، لوندوندىكى مېتروپولىتان تابېرناكلنىڭ پادىچىسى. ئۇنىڭ <cite>The New Park Street Pulpit</cite> ۋە <cite>The Metropolitan Tabernacle Pulpit</cite> دىكى ۋەزلىرى؛ 1,257 ۋەز بۇ يەردە ئەسلى نەشرىنىڭ ئىبارىلىرى بىلەن بار، قالغانلىرى Christian Classics Ethereal Library دا ئېچىلىدۇ."
+  },
+  "maclaren": {
+   "name": "ئالېكساندىر ماكلارېن",
+   "years": "1826–1910",
+   "blurb": "مانچېستېرلىك باپتىست ۋەزچى. پۈتۈن مۇقەددەس كىتابنى ئۆز ئىچىگە ئالغان <cite>Expositions of Holy Scripture</cite> دىكى ۋەزلەر ۋە شەرھلەر."
+  },
+  "whitefield": {
+   "name": "جورج ۋايتفىلد",
+   "years": "1714–1770",
+   "blurb": "ئۇلۇغ ئويغىنىشنىڭ خۇش خەۋەرچىسى. ئۇنىڭ <cite>Works</cite> (1772) نىڭ 5- ۋە 6-توملىرىدىكى ۋەزلەر، ئەسلى ئىبارىلىرى بىلەن."
+  },
+  "wesley": {
+   "name": "جون ۋېسلى",
+   "years": "1703–1791",
+   "blurb": "ئۇنىڭ <cite>Works</cite> (1771) نىڭ 1–3-توملىرىدىكى <cite>Sermons on Several Occasions</cite>، ۋېسلى ئۆزى تەييارلىغان نەشر."
+  },
+  "moody": {
+   "name": "د. ل. مۇدى",
+   "years": "1837–1899",
+   "blurb": "چىكاگولۇق ئامېرىكىلىق خۇش خەۋەرچى. ئۇنىڭ سەككىز كىتابىدىكى ۋەزلەر ۋە نۇتۇقلار، جۈملىدىن <cite>Wondrous Love</cite>، <cite>The Way to God</cite> ۋە <cite>Weighed and Wanting</cite>."
+  },
+  "mcheyne": {
+   "name": "روبېرت مۇررېي ماكشېين",
+   "years": "1813–1843",
+   "blurb": "داندىدىكى مۇقەددەس پېترۇس چېركاۋىنىڭ شوتلاندىيە چېركاۋى خىزمەتچىسى. ئۇنىڭ <cite>Memoir and Remains</cite> (1848) ۋە <cite>Additional Remains</cite> (1849) دىكى ۋەزلەر ۋە لېكسىيەلەر، بۇ نەشرلەرنىڭ سكانېرلانغان نۇسخىلىرىدىن ئوقۇلغان."
+  },
+  "ryle": {
+   "name": "ج. ك. رايل",
+   "years": "1816–1900",
+   "blurb": "لىۋېرپۇلنىڭ خۇش خەۋەرچى يېپىسكوپى. ئۇنىڭ 1867–1900-يىللىرىدىكى ئالتە كىتابىدىن ۋەزلەر ۋە ماقالىلەر، جۈملىدىن <cite>Holiness</cite>، <cite>Old Paths</cite> ۋە <cite>Practical Religion</cite>."
+  },
+  "chrysostom": {
+   "name": "يۇھاننا خرىزوستوم",
+   "years": "تەخمىنەن 347–407",
+   "blurb": "كونستانتىنوپولنىڭ باش يېپىسكوپى. ماتتا، يۇھاننا، روسۇللارنىڭ پائالىيەتلىرى، رىملىقلارغا ۋە ئىبرانىيلارغا ھەققىدىكى ئايەتمۇ ئايەت ۋەزلىرى، <cite>Nicene and Post-Nicene Fathers</cite> تەرجىمىسىدە (1888–1890)."
+  },
+  "augustine": {
+   "name": "ھىپپولۇق ئاۋغۇستىن",
+   "years": "354–430",
+   "blurb": "ھىپپونىڭ يېپىسكوپى. ئۇنىڭ تۆت ئىنجىلدىكى ئوقۇلىدىغان بۆلەكلەر ھەققىدىكى توقسان يەتتە ۋەزى، يەنى <cite>Sermons on Selected Lessons of the New Testament</cite>، <cite>Nicene and Post-Nicene Fathers</cite> نىڭ ئىنگلىزچە تەرجىمىسىدە (1888)."
+  },
+  "clement": {
+   "name": "رىملىق كلېمېنت",
+   "years": "تەخمىنەن 100-يىلى ۋاپات بولغان",
+   "blurb": "بىرىنچى ئەسىرنىڭ ئاخىرىدا رىم جامائىتىنىڭ يېتەكچىلىرىدىن بىرى. رىم جامائىتى كورىنت جامائىتىگە يازغان ۋە ئۇنىڭ نامىنى ئالغان مەكتۇپ (تەخمىنەن مىلادىيە 96-يىلى)، شۇنداقلا ئۇزۇن ۋاقىت ئۇنىڭ «ئىككىنچى مەكتۇپى» دەپ ئاتالغان قەدىمكى ۋەز، <cite>Ante-Nicene Fathers</cite> تەرجىمىسىدە."
+  },
+  "ignatius-antioch": {
+   "name": "ئانتاكيالىق ئىگناتىيۇس",
+   "years": "تەخمىنەن 110-يىلى ۋاپات بولغان",
+   "blurb": "سۈرىيەدىكى ئانتاكيانىڭ يېپىسكوپى. ئېتىقادى ئۈچۈن ئۆلۈشكە رىمغا ئېلىپ مېڭىلىۋاتقاندا يازغان يەتتە مەكتۇپى، قىسقا گرېكچە نۇسخىسىدا، <cite>Ante-Nicene Fathers</cite> تەرجىمىسىدە."
+  },
+  "polycarp": {
+   "name": "سمىرنالىق پولىكارپ",
+   "years": "تەخمىنەن 69–155",
+   "blurb": "روسۇللاردىن تەلىم ئالغان سمىرنانىڭ يېپىسكوپى. ئۇنىڭ فىلىپپىلىقلارغا يازغان مەكتۇپى ۋە سمىرنا جامائىتىنىڭ ئۇنىڭ شېھىت بولۇشى ھەققىدىكى مەكتۇپى، <cite>Ante-Nicene Fathers</cite> تەرجىمىسىدە."
+  },
+  "barnabas": {
+   "name": "بارناباسنىڭ مەكتۇپى",
+   "years": "تەخمىنەن 70–135",
+   "blurb": "يازغۇچىسى نامەلۇم، ئۇزۇن ۋاقىت پاۋلۇسنىڭ ھەمراھى بارناباسقا نىسبەت بېرىلگەن، تەۋراتنى مەسىھ ھەققىدىكى كىتاب سۈپىتىدە ئوقۇيدىغان قەدىمكى خىرىستىيان مەكتۇپى. <cite>Ante-Nicene Fathers</cite> تەرجىمىسىدە."
+  },
+  "diognetus": {
+   "name": "دىئوگنېتقا يېزىلغان مەكتۇپ",
+   "years": "2-ئەسىر",
+   "blurb": "دىئوگنېت ئىسىملىك ھەقىقەت ئىزدىگۈچىگە يېزىلغان، يازغۇچىسى نامەلۇم قەدىمكى خىرىستىيان ئېتىقادىنى ياقلاش ئەسىرى. <cite>Ante-Nicene Fathers</cite> تەرجىمىسىدە."
+  },
+  "cyprian": {
+   "name": "كارفاگېنلىق كىپرىيان",
+   "years": "تەخمىنەن 200–258",
+   "blurb": "شىمالىي ئافرىقىدىكى كارفاگېننىڭ يېپىسكوپى، شېھىت بولۇپ ئۆلگەن. ئۇنىڭ دېكىيۇس دەۋرىدىكى زىيانكەشلىك ۋە ئۇنىڭدىن كېيىنكى تالاش-تارتىشلار ۋاقتىدىكى مەكتۇپلىرى، ئۇنىڭغا يېزىلغان مەكتۇپلار بىلەن، <cite>Ante-Nicene Fathers</cite> تەرجىمىسىدە (1886)."
+  },
+  "athanasius": {
+   "name": "ئالېكساندرىيەلىك ئافاناسىي",
+   "years": "تەخمىنەن 296–373",
+   "blurb": "ئالېكساندرىيەنىڭ يېپىسكوپى ۋە نىكېيە ئېتىقادىنىڭ قوغدىغۇچىسى. ئۇنىڭ مىسىر جامائەتلىرىگە يازغان ھېيت (تىرىلىش ھېيتى) مەكتۇپلىرى ۋە شەخسىي مەكتۇپلىرى، <cite>Nicene and Post-Nicene Fathers</cite> تەرجىمىسىدە (1892)."
+  },
+  "basil": {
+   "name": "قەيسەرىيەلىك ۋاسىلىي",
+   "years": "تەخمىنەن 330–379",
+   "blurb": "كاپادوكىيەدىكى قەيسەرىيەنىڭ يېپىسكوپى، «ئۇلۇغ ۋاسىلىي» دەپ ئاتالغان. ئۇنىڭ مەكتۇپلىرى، ئۇنىڭغا يېزىلغان مەكتۇپلار بىلەن، <cite>Nicene and Post-Nicene Fathers</cite> تەرجىمىسىدە (1895)."
+  },
+  "ambrose": {
+   "name": "مىلانلىق ئامۋروسىي",
+   "years": "تەخمىنەن 339–397",
+   "blurb": "ئاۋغۇستىننى چۆمۈلدۈرگەن مىلان يېپىسكوپى. ئۇنىڭ غەلىبە قۇربانگاھى، مىلاننىڭ بازىلىكالىرى ۋە ئىمپېراتور فېئودوسىي ھەققىدىكى تاللانغان مەكتۇپلىرى، <cite>Nicene and Post-Nicene Fathers</cite> تەرجىمىسىدە (1896)."
+  },
+  "jerome": {
+   "name": "يېرونىم",
+   "years": "تەخمىنەن 347–420",
+   "blurb": "بەيت-لەھەمدە ياشىغان ئالىم ۋە مۇقەددەس كىتابنى لاتىنچىغا تەرجىمە قىلغۇچى. ئۇنىڭ مەكتۇپلىرى، ئۇنىڭغا يېزىلغان مەكتۇپلار بىلەن، <cite>Nicene and Post-Nicene Fathers</cite> تەرجىمىسىدە (1893)."
+  },
+  "leo": {
+   "name": "ئۇلۇغ لېۋ",
+   "years": "461-يىلى ۋاپات بولغان",
+   "blurb": "رىمنىڭ يېپىسكوپى؛ ئۇنىڭ مەسىھنىڭ شەخسى ھەققىدىكى مەكتۇپى، يەنى «تومۇس» ى خالكېدون يىغىنىدا قوبۇل قىلىنغان. ئۇنىڭ تاللانغان مەكتۇپلىرى، ئۇنىڭغا يېزىلغان مەكتۇپلار بىلەن، <cite>Nicene and Post-Nicene Fathers</cite> تەرجىمىسىدە (1895)."
+  },
+  "gregory": {
+   "name": "ئۇلۇغ گرېگورىي",
+   "years": "تەخمىنەن 540–604",
+   "blurb": "ئىنگلىزلارغا مىسسىيە ئەۋەتكەن رىم يېپىسكوپى. ئۇنىڭ «رېگىستىر» دىن تاللانغان مەكتۇپلىرى، <cite>Nicene and Post-Nicene Fathers</cite> تەرجىمىسىدە (1895–1898)."
   }
  }
 }

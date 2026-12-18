@@ -14,7 +14,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { esc, dash, slugify, prettyDate, plainText } from './util.mjs';
 import { RESOURCES, resourcesFor } from './resources.mjs';
-import { PREACHERS, PREACHERS_I18N, TRANSLATED, NATIVE } from './sermons.mjs';
+import { PREACHERS, PREACHERS_I18N, TRANSLATED, NATIVE, WRITINGS_UI } from './sermons.mjs';
 import { goodNewsBody } from './gospel.mjs';
 import { LANGS, strings, prefix, htmlLang, countLessons, fmt, dateIn, exampleRefs } from './i18n.mjs';
 import { outlineText } from './outline-text.mjs';
@@ -77,7 +77,7 @@ async function mapLimit(items, limit, fn) {
 /** The classic sermon pages in the Study Tools (built and uploaded separately, not in this repo), read from
     each preacher's live index so the sitemap lists them. A preacher whose index can't be read is skipped. */
 async function sermonUrls() {
-  const all = PREACHERS.concat(NATIVE.map((n) => ({ id: n.id, href: `/study/sermons/${n.id}.html` })));
+  const all = PREACHERS.concat(PREACHERS.filter((p) => p.more).map((p) => ({ id: p.more.idx, href: p.more.href })), NATIVE.map((n) => ({ id: n.id, href: `/study/sermons/${n.id}.html` })));
   const ids = new Set(all.map((p) => p.id));
   const out = new Set();
   for (const p of all) {
@@ -821,7 +821,7 @@ async function checkBios() {
     for (const n of NATIVE) if (n.in[code]) paths.add(nativeBioPath(n, code));
   }
   const idx = new Set();
-  for (const { code } of LANGS) if (code !== 'en') for (const p of PREACHERS) idx.add(locIdxPath(code, p.id));
+  for (const { code } of LANGS) if (code !== 'en') for (const p of PREACHERS) { idx.add(locIdxPath(code, p.idx || p.id)); if (p.more) idx.add(locIdxPath(code, p.more.idx)); }
   await mapLimit([...paths, ...idx], 8, async (u) => {
     for (let attempt = 0; attempt < 3; attempt++) {
       try {
@@ -848,8 +848,11 @@ function sermonsPage(lang = 'en') {
   const one = lang === 'en' || S.sermonsCountOne !== strings('en').sermonsCountOne ? S.sermonsCountOne : '';
   const plural = new Intl.PluralRules(lang === 'zh' ? 'zh-CN' : lang);
   const count = (n) => fmt(plural.select(n) === 'one' && one ? one : S.sermonsCount, num(n));
-  const bioLink = (path, enPath) => (lang === 'en' ? `<a class="bio" href="${enPath}">` : BIO_404.has(path) ? `<a class="bio" href="${enPath}" hreflang="en">` : `<a class="bio" href="${path}">`) +
-    esc(S.aboutPreacher || 'About the preacher') + '</a>';
+  // the early-church letters and writings: their own counts, heading and "About the author" (WRITINGS_UI, English as fallback)
+  const W = { ...WRITINGS_UI.en, ...(WRITINGS_UI[lang] || {}) };
+  const kindCount = (kind, n) => fmt(plural.select(n) === 'one' ? W[kind + 'CountOne'] : W[kind + 'Count'], num(n));
+  const bioLink = (path, enPath, label = S.aboutPreacher || 'About the preacher') => (lang === 'en' ? `<a class="bio" href="${enPath}">` : BIO_404.has(path) ? `<a class="bio" href="${enPath}" hreflang="en">` : `<a class="bio" href="${path}">`) +
+    esc(label) + '</a>';
   const card = (c) => `<div class="card preacher"><img class="preacher-img" src="${c.img}" alt="" width="84" height="104" loading="lazy" onerror="this.style.visibility='hidden'">` +
     `<div class="preacher-main"><span class="eyebrow">${esc(c.eyebrow)}</span>` +
     `<h2${c.nl}><a href="${c.href}"${c.hl}>${esc(c.name)}</a> <span class="muted">${esc(c.years)}</span></h2>` +
@@ -860,19 +863,26 @@ function sermonsPage(lang = 'en') {
       links: `<a class="go" href="${href}">${esc(S.sermonsGo)}</a>` + bioLink(nativeBioPath(n, lang), `/study/preachers/${n.id}.html`) });
   });
   const T = TRANSLATED[lang], I = PREACHERS_I18N[lang] || {};
-  const english = PREACHERS.map((x) => {
+  // an English index in this language (falls back to the English index until it's on the site)
+  const locOf = (idx, href) => (lang === 'en' || LOCIDX_404.has(locIdxPath(lang, idx)) ? href : locIdxPath(lang, idx));
+  const englishCard = (x) => {
     const t = lang !== 'en' && I[x.id], nl = lang !== 'en' && !t ? ' lang="en"' : '';   // untranslated: marked English
     const tr = T && T[x.id], trHref = `/study/sermons/${lang.toLowerCase()}/${x.id}.html`;
-    // the English sermons' index in this language (falls back to the English index until it's on the site)
-    const loc = lang === 'en' || LOCIDX_404.has(locIdxPath(lang, x.id)) ? x.href : locIdxPath(lang, x.id), locHl = loc === x.href ? enHl : '';
+    const loc = locOf(x.idx || x.id, x.href), locHl = loc === x.href ? enHl : '';
+    // Augustine: his letters too (Dick, Dec 18, 2026)
+    const more = x.more ? (() => { const m = locOf(x.more.idx, x.more.href); return `<a class="go" href="${m}"${m === x.more.href ? enHl : ''}>${esc(W.lettersGo)}</a>`; })() : '';
     const links = (tr ? `<a class="go" href="${trHref}">${esc(S.sermonsTrGo)}</a><a class="go" href="${loc}"${locHl}>${esc(S.sermonsEnGo)}</a>`
-      : `<a class="go" href="${loc}"${locHl}>${esc(S.sermonsGo)}</a>`) + bioLink(bioPath(lang, x.id), `/study/preachers/${x.id}.html`);
-    return card({ img: `/study/preachers/${x.id}-portrait.jpg`, href: tr ? trHref : loc, hl: tr ? '' : locHl, nl, links,
-      eyebrow: tr ? fmt(S.sermonsTrCount, num(tr)) + ' · ' + fmt(S.sermonsEnCount, num(x.count)) : count(x.count),
+      : `<a class="go" href="${loc}"${locHl}>${esc(S.sermonsGo)}</a>`) + more + bioLink(bioPath(lang, x.id), `/study/preachers/${x.id}.html`, x.kind ? W.aboutAuthor : undefined);
+    const eyebrow = (x.kind ? kindCount(x.kind, x.count) : tr ? fmt(S.sermonsTrCount, num(tr)) + ' · ' + fmt(S.sermonsEnCount, num(x.count)) : count(x.count)) +
+      (x.more ? ' · ' + kindCount(x.more.kind, x.more.count) : '');
+    return card({ img: `/study/preachers/${x.id}-portrait.jpg`, href: tr ? trHref : loc, hl: tr ? '' : locHl, nl, links, eyebrow,
       name: t ? t.name : x.name, years: t ? t.years : x.years, blurb: t ? t.blurb : x.blurb });
-  });
-  // Arabic and Uyghur: keep number ranges (354–430, 1888–1890) in reading order inside right-to-left text.
-  if (RTL.has(lang)) { const fix = (s) => s.replace(/(\d)–(\d)/g, '$1\u200e–\u200e$2'); for (const k of [natives, english]) k.forEach((c, i) => { k[i] = fix(c); }); }
+  };
+  const english = PREACHERS.filter((x) => !x.kind).map(englishCard);
+  const fathers = PREACHERS.filter((x) => x.kind).map(englishCard);
+  // Arabic and Uyghur: keep number ranges (354–430, 1888–1890) in reading order inside right-to-left text (a mark before
+  // the first number too: after Arabic letters a bare number would otherwise read right to left and the range would flip).
+  if (RTL.has(lang)) { const fix = (s) => s.replace(/(\d+)–(\d)/g, '\u200e$1\u200e–\u200e$2');  for (const k of [natives, english, fathers]) k.forEach((c, i) => { k[i] = fix(c); }); }
   const list = (cards, cls = '') => `<div class="preacher-list${cls}">` + cards.join('') + '</div>';   // compact: many preachers (nl)
   // English hub: the preachers who preached in the site's other languages, by language, after the English ones
   const OTHER = { es: ['Spanish', 'Español', 'es'], pt: ['Portuguese', 'Português', 'pt'], fr: ['French', 'Français', 'fr'], de: ['German', 'Deutsch', 'de'],
@@ -890,7 +900,8 @@ function sermonsPage(lang = 'en') {
   const body = `<div class="page-head"><h1>${esc(S.sermonsTitle)}</h1><p class="lede">${esc(S.sermonsLede)}</p></div>` +
     (natives.length ? `<h2 class="sermons-sec">${esc(S.sermonsHereH)}</h2>` + (natives.length > 8 ? list(natives, ' compact') : list(natives)) : '') +
     (T ? `<h2 class="sermons-sec">${esc(S.sermonsTrH)}</h2><p class="sermons-sec-p">${esc(S.sermonsTrP)}</p>`
-      : lang !== 'en' ? `<h2 class="sermons-sec">${esc(S.sermonsEnH)}</h2>` : '') + list(english) + others +
+      : lang !== 'en' ? `<h2 class="sermons-sec">${esc(S.sermonsEnH)}</h2>` : '') + list(english) +
+    (fathers.length ? `<h2 class="sermons-sec">${esc(W.fathersH)}</h2><p class="sermons-sec-p">${W.fathersP}</p>` + list(fathers) : '') + others +
     `<section class="card prose sermons-study"><h2>${esc(S.sermonsPassH)}</h2>` +
     `<p>${esc(S.sermonsPassP).replace('{study}', `<a href="/study/">${esc(S.studyTools)} →</a>`)}</p></section>`;
   return layout({ path: P + '/sermons/', title: S.sermonsTitle, nav: 'sermons', body, lang, og: 'site', description: S.sermonsDesc });

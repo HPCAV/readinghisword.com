@@ -1,0 +1,252 @@
+{
+ "en": {
+  "lettersCount": "{0} letters",
+  "lettersCountOne": "{0} letter",
+  "writingsCount": "{0} writings",
+  "writingsCountOne": "{0} writing",
+  "fathersH": "Letters and writings of the early church",
+  "fathersP": "Letters and other writings from the first Christian centuries, in the English translations of the <cite>Ante-Nicene Fathers</cite> and the <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "His letters →",
+  "aboutAuthor": "About the author"
+ },
+ "am": {
+  "lettersCount": "{0} መልእክቶች",
+  "lettersCountOne": "{0} መልእክት",
+  "writingsCount": "{0} ጽሑፎች",
+  "writingsCountOne": "{0} ጽሑፍ",
+  "fathersH": "የጥንቷ ቤተ ክርስቲያን መልእክቶችና ጽሑፎች",
+  "fathersP": "ከመጀመሪያዎቹ የክርስትና ዘመናት የተገኙ መልእክቶችና ሌሎች ጽሑፎች፣ በ<cite>Ante-Nicene Fathers</cite> እና በ<cite>Nicene and Post-Nicene Fathers</cite> የእንግሊዝኛ ትርጉሞች።",
+  "lettersGo": "መልእክቶቹ →",
+  "aboutAuthor": "ስለ ጸሐፊው"
+ },
+ "ar": {
+  "lettersCount": "الرسائل: {0}",
+  "lettersCountOne": "رسالة واحدة",
+  "writingsCount": "الكتابات: {0}",
+  "writingsCountOne": "كتابة واحدة",
+  "fathersH": "رسائل الكنيسة الأولى وكتاباتها",
+  "fathersP": "رسائل وكتابات أخرى من القرون المسيحية الأولى، في الترجمتين الإنجليزيتين <cite>Ante-Nicene Fathers</cite> و<cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "رسائله ←",
+  "aboutAuthor": "عن الكاتب"
+ },
+ "de": {
+  "lettersCount": "{0} Briefe",
+  "lettersCountOne": "{0} Brief",
+  "writingsCount": "{0} Schriften",
+  "writingsCountOne": "{0} Schrift",
+  "fathersH": "Briefe und Schriften der alten Kirche",
+  "fathersP": "Briefe und andere Schriften aus den ersten christlichen Jahrhunderten, in den englischen Übersetzungen der <cite>Ante-Nicene Fathers</cite> und der <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Seine Briefe →",
+  "aboutAuthor": "Über den Verfasser"
+ },
+ "es": {
+  "lettersCount": "{0} cartas",
+  "lettersCountOne": "{0} carta",
+  "writingsCount": "{0} escritos",
+  "writingsCountOne": "{0} escrito",
+  "fathersH": "Cartas y escritos de la Iglesia antigua",
+  "fathersP": "Cartas y otros escritos de los primeros siglos cristianos, en las traducciones inglesas de los <cite>Ante-Nicene Fathers</cite> y los <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Sus cartas →",
+  "aboutAuthor": "Sobre el autor"
+ },
+ "fr": {
+  "lettersCount": "{0} lettres",
+  "lettersCountOne": "{0} lettre",
+  "writingsCount": "{0} écrits",
+  "writingsCountOne": "{0} écrit",
+  "fathersH": "Lettres et écrits de l’Église ancienne",
+  "fathersP": "Lettres et autres écrits des premiers siècles chrétiens, dans les traductions anglaises des <cite>Ante-Nicene Fathers</cite> et des <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Ses lettres →",
+  "aboutAuthor": "À propos de l’auteur"
+ },
+ "hi": {
+  "lettersCount": "{0} पत्र",
+  "lettersCountOne": "{0} पत्र",
+  "writingsCount": "{0} रचनाएँ",
+  "writingsCountOne": "{0} रचना",
+  "fathersH": "आरम्भिक कलीसिया के पत्र और रचनाएँ",
+  "fathersP": "मसीही इतिहास की आरम्भिक सदियों के पत्र और अन्य रचनाएँ, <cite>Ante-Nicene Fathers</cite> और <cite>Nicene and Post-Nicene Fathers</cite> के अंग्रेज़ी अनुवादों में।",
+  "lettersGo": "उनके पत्र →",
+  "aboutAuthor": "लेखक के बारे में"
+ },
+ "ht": {
+  "lettersCount": "{0} lèt",
+  "lettersCountOne": "{0} lèt",
+  "writingsCount": "{0} ekriti",
+  "writingsCountOne": "{0} ekriti",
+  "fathersH": "Lèt ak ekriti Legliz ansyen an",
+  "fathersP": "Lèt ak lòt ekriti premye syèk kretyen yo, nan tradiksyon angle <cite>Ante-Nicene Fathers</cite> ak <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Lèt li yo →",
+  "aboutAuthor": "Konsènan otè a"
+ },
+ "it": {
+  "lettersCount": "{0} lettere",
+  "lettersCountOne": "{0} lettera",
+  "writingsCount": "{0} scritti",
+  "writingsCountOne": "{0} scritto",
+  "fathersH": "Lettere e scritti della Chiesa antica",
+  "fathersP": "Lettere e altri scritti dei primi secoli cristiani, nelle traduzioni inglesi degli <cite>Ante-Nicene Fathers</cite> e dei <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Le sue lettere →",
+  "aboutAuthor": "Sull’autore"
+ },
+ "ko": {
+  "lettersCount": "서신 {0}편",
+  "lettersCountOne": "서신 {0}편",
+  "writingsCount": "저작 {0}편",
+  "writingsCountOne": "저작 {0}편",
+  "fathersH": "초대 교회의 서신과 저작",
+  "fathersP": "기독교 초기 몇 세기의 서신과 그 밖의 저작으로, <cite>Ante-Nicene Fathers</cite>와 <cite>Nicene and Post-Nicene Fathers</cite>의 영어 번역입니다.",
+  "lettersGo": "그의 서신 →",
+  "aboutAuthor": "저자 소개"
+ },
+ "nl": {
+  "lettersCount": "{0} brieven",
+  "lettersCountOne": "{0} brief",
+  "writingsCount": "{0} geschriften",
+  "writingsCountOne": "{0} geschrift",
+  "fathersH": "Brieven en geschriften van de vroege kerk",
+  "fathersP": "Brieven en andere geschriften uit de eerste christelijke eeuwen, in de Engelse vertalingen van de <cite>Ante-Nicene Fathers</cite> en de <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Zijn brieven →",
+  "aboutAuthor": "Over de schrijver"
+ },
+ "pl": {
+  "lettersCount": "Listy: {0}",
+  "lettersCountOne": "{0} list",
+  "writingsCount": "Pisma: {0}",
+  "writingsCountOne": "{0} pismo",
+  "fathersH": "Listy i pisma Kościoła starożytnego",
+  "fathersP": "Listy i inne pisma z pierwszych wieków chrześcijaństwa, w angielskich przekładach <cite>Ante-Nicene Fathers</cite> i <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Jego listy →",
+  "aboutAuthor": "O autorze"
+ },
+ "pt-PT": {
+  "lettersCount": "{0} cartas",
+  "lettersCountOne": "{0} carta",
+  "writingsCount": "{0} escritos",
+  "writingsCountOne": "{0} escrito",
+  "fathersH": "Cartas e escritos da Igreja antiga",
+  "fathersP": "Cartas e outros escritos dos primeiros séculos cristãos, nas traduções inglesas dos <cite>Ante-Nicene Fathers</cite> e dos <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "As suas cartas →",
+  "aboutAuthor": "Sobre o autor"
+ },
+ "pt": {
+  "lettersCount": "{0} cartas",
+  "lettersCountOne": "{0} carta",
+  "writingsCount": "{0} escritos",
+  "writingsCountOne": "{0} escrito",
+  "fathersH": "Cartas e escritos da Igreja antiga",
+  "fathersP": "Cartas e outros escritos dos primeiros séculos cristãos, nas traduções inglesas dos <cite>Ante-Nicene Fathers</cite> e dos <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Suas cartas →",
+  "aboutAuthor": "Sobre o autor"
+ },
+ "ru": {
+  "lettersCount": "Писем: {0}",
+  "lettersCountOne": "{0} письмо",
+  "writingsCount": "Сочинений: {0}",
+  "writingsCountOne": "{0} сочинение",
+  "fathersH": "Письма и сочинения древней Церкви",
+  "fathersP": "Письма и другие сочинения первых христианских веков, в английских переводах <cite>Ante-Nicene Fathers</cite> и <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Его письма →",
+  "aboutAuthor": "Об авторе"
+ },
+ "sw": {
+  "lettersCount": "Barua {0}",
+  "lettersCountOne": "Barua {0}",
+  "writingsCount": "Maandiko {0}",
+  "writingsCountOne": "Andiko {0}",
+  "fathersH": "Barua na maandiko ya Kanisa la kale",
+  "fathersP": "Barua na maandiko mengine ya karne za kwanza za Ukristo, katika tafsiri za Kiingereza za <cite>Ante-Nicene Fathers</cite> na <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Barua zake →",
+  "aboutAuthor": "Kuhusu mwandishi"
+ },
+ "ta": {
+  "lettersCount": "{0} கடிதங்கள்",
+  "lettersCountOne": "{0} கடிதம்",
+  "writingsCount": "{0} எழுத்துகள்",
+  "writingsCountOne": "{0} எழுத்து",
+  "fathersH": "ஆதிச் சபையின் கடிதங்களும் எழுத்துகளும்",
+  "fathersP": "கிறிஸ்தவத்தின் முதல் நூற்றாண்டுகளின் கடிதங்களும் பிற எழுத்துகளும், <cite>Ante-Nicene Fathers</cite>, <cite>Nicene and Post-Nicene Fathers</cite> ஆங்கில மொழிபெயர்ப்புகளில்.",
+  "lettersGo": "அவருடைய கடிதங்கள் →",
+  "aboutAuthor": "ஆசிரியரைப் பற்றி"
+ },
+ "te": {
+  "lettersCount": "{0} పత్రికలు",
+  "lettersCountOne": "{0} పత్రిక",
+  "writingsCount": "{0} రచనలు",
+  "writingsCountOne": "{0} రచన",
+  "fathersH": "ఆదిమ సంఘపు పత్రికలు, రచనలు",
+  "fathersP": "క్రైస్తవ చరిత్ర తొలి శతాబ్దాల పత్రికలు, ఇతర రచనలు, <cite>Ante-Nicene Fathers</cite>, <cite>Nicene and Post-Nicene Fathers</cite> ఆంగ్ల అనువాదాలలో.",
+  "lettersGo": "ఆయన పత్రికలు →",
+  "aboutAuthor": "రచయిత గురించి"
+ },
+ "tl": {
+  "lettersCount": "{0} sulat",
+  "lettersCountOne": "{0} sulat",
+  "writingsCount": "{0} sulatin",
+  "writingsCountOne": "{0} sulatin",
+  "fathersH": "Mga sulat at sulatin ng sinaunang iglesya",
+  "fathersP": "Mga sulat at iba pang sulatin mula sa mga unang siglo ng Kristiyanismo, sa mga saling Ingles ng <cite>Ante-Nicene Fathers</cite> at <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Ang kaniyang mga sulat →",
+  "aboutAuthor": "Tungkol sa may-akda"
+ },
+ "ug": {
+  "lettersCount": "{0} مەكتۇپ",
+  "lettersCountOne": "{0} مەكتۇپ",
+  "writingsCount": "{0} ئەسەر",
+  "writingsCountOne": "{0} ئەسەر",
+  "fathersH": "دەسلەپكى جامائەتنىڭ مەكتۇپلىرى ۋە ئەسەرلىرى",
+  "fathersP": "خىرىستىيانلىقنىڭ دەسلەپكى ئەسىرلىرىدىكى مەكتۇپلار ۋە باشقا ئەسەرلەر، <cite>Ante-Nicene Fathers</cite> ۋە <cite>Nicene and Post-Nicene Fathers</cite> دىكى ئىنگلىزچە تەرجىمىلىرى بىلەن.",
+  "lettersGo": "ئۇنىڭ مەكتۇپلىرى ←",
+  "aboutAuthor": "ئاپتور ھەققىدە"
+ },
+ "uk": {
+  "lettersCount": "Листів: {0}",
+  "lettersCountOne": "{0} лист",
+  "writingsCount": "Творів: {0}",
+  "writingsCountOne": "{0} твір",
+  "fathersH": "Листи й твори давньої Церкви",
+  "fathersP": "Листи та інші твори перших християнських століть, в англійських перекладах <cite>Ante-Nicene Fathers</cite> і <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Його листи →",
+  "aboutAuthor": "Про автора"
+ },
+ "vi": {
+  "lettersCount": "{0} thư",
+  "lettersCountOne": "{0} thư",
+  "writingsCount": "{0} tác phẩm",
+  "writingsCountOne": "{0} tác phẩm",
+  "fathersH": "Thư từ và tác phẩm của Hội Thánh đầu tiên",
+  "fathersP": "Thư từ và các tác phẩm khác từ những thế kỷ đầu của Cơ Đốc giáo, theo bản dịch tiếng Anh <cite>Ante-Nicene Fathers</cite> và <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Các thư của ông →",
+  "aboutAuthor": "Về tác giả"
+ },
+ "yo": {
+  "lettersCount": "Lẹ́tà {0}",
+  "lettersCountOne": "Lẹ́tà {0}",
+  "writingsCount": "Ìwé {0}",
+  "writingsCountOne": "Ìwé {0}",
+  "fathersH": "Àwọn lẹ́tà àti ìwé ìjọ ìgbàanì",
+  "fathersP": "Àwọn lẹ́tà àti ìwé mìíràn láti àwọn ọ̀rúndún àkọ́kọ́ ti ẹ̀sìn Kristẹni, nínú ìtumọ̀ Gẹ̀ẹ́sì <cite>Ante-Nicene Fathers</cite> àti <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Àwọn lẹ́tà rẹ̀ →",
+  "aboutAuthor": "Nípa òǹkọ̀wé"
+ },
+ "zh-TW": {
+  "lettersCount": "{0}封書信",
+  "lettersCountOne": "{0}封書信",
+  "writingsCount": "{0}篇著作",
+  "writingsCountOne": "{0}篇著作",
+  "fathersH": "早期教會的書信和著作",
+  "fathersP": "基督教最初幾個世紀的書信和其他著作，採用<cite>Ante-Nicene Fathers</cite>和<cite>Nicene and Post-Nicene Fathers</cite>英譯本。",
+  "lettersGo": "他的書信 →",
+  "aboutAuthor": "關於作者"
+ },
+ "zh": {
+  "lettersCount": "{0}封书信",
+  "lettersCountOne": "{0}封书信",
+  "writingsCount": "{0}篇著作",
+  "writingsCountOne": "{0}篇著作",
+  "fathersH": "早期教会的书信和著作",
+  "fathersP": "基督教最初几个世纪的书信和其他著作，采用<cite>Ante-Nicene Fathers</cite>和<cite>Nicene and Post-Nicene Fathers</cite>英译本。",
+  "lettersGo": "他的书信 →",
+  "aboutAuthor": "关于作者"
+ }
+}

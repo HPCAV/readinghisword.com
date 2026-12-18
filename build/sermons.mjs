@@ -22,11 +22,43 @@ export const PREACHERS = [
   { id: 'chrysostom', name: 'John Chrysostom', years: 'c. 347–407', href: '/study/sermons/chrysostom.html', count: 299,
     blurb: 'Archbishop of Constantinople. Verse-by-verse homilies on Matthew, John, Acts, Romans and Hebrews, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1888–1890).' },
   { id: 'augustine', name: 'Augustine of Hippo', years: '354–430', href: '/study/sermons/augustine.html', count: 97,
+    more: { idx: 'augustine-letters', href: '/study/sermons/augustine-letters.html', count: 159, kind: 'letters' },
     blurb: 'Bishop of Hippo. Ninety-seven sermons on lessons from the Gospels, his <cite>Sermons on Selected Lessons of the New Testament</cite>, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1888).' },
+  // Early-church letters and writings (Dick, Dec 18, 2026), listed after the preachers under their own heading on every hub.
+  // kind: 'letters' or 'writings' (their counts aren't called sermons); idx: the index's file name when it isn't the id
+  // (its localized copy is /study/sermons/<dir>/<idx>-en.html).
+  { id: 'clement', name: "Clement of Rome", years: "died c. 100", href: '/study/sermons/clement.html', count: 2, kind: 'writings',
+    blurb: "A leader of the church at Rome at the end of the first century. The letter of the Roman church to the church at Corinth that bears his name (about A.D. 96), and the early sermon long called his “Second Epistle”, in the <cite>Ante-Nicene Fathers</cite> translation." },
+  { id: 'ignatius-antioch', name: "Ignatius of Antioch", years: "died c. 110", href: '/study/sermons/ignatius-antioch.html', count: 7, kind: 'letters',
+    blurb: "Bishop of Antioch in Syria. The seven letters he wrote while being taken to Rome to die for his faith, in the shorter Greek form, in the <cite>Ante-Nicene Fathers</cite> translation." },
+  { id: 'polycarp', name: "Polycarp of Smyrna", years: "c. 69–155", href: '/study/sermons/polycarp.html', count: 2, kind: 'writings',
+    blurb: "Bishop of Smyrna, who had been taught by apostles. His letter to the Philippians, and the letter of the church at Smyrna on his martyrdom, in the <cite>Ante-Nicene Fathers</cite> translation." },
+  { id: 'barnabas', name: "The Epistle of Barnabas", years: "c. 70–135", href: '/study/sermons/barnabas.html', count: 1, kind: 'letters',
+    blurb: "An early Christian letter by an unknown writer, long ascribed to Paul’s companion Barnabas, that reads the Old Testament as a book about Christ. In the <cite>Ante-Nicene Fathers</cite> translation." },
+  { id: 'diognetus', name: "The Epistle to Diognetus", years: "2nd century", href: '/study/sermons/diognetus.html', count: 1, kind: 'letters',
+    blurb: "An anonymous early defense of the Christian faith, written to an inquirer named Diognetus. In the <cite>Ante-Nicene Fathers</cite> translation." },
+  { id: 'cyprian', name: "Cyprian of Carthage", years: "c. 200–258", href: '/study/sermons/cyprian-letters.html', count: 82, kind: 'letters', idx: 'cyprian-letters',
+    blurb: "Bishop of Carthage in North Africa, who died a martyr. His letters from the persecution under Decius and the controversies that followed, with letters written to him, in the <cite>Ante-Nicene Fathers</cite> translation (1886)." },
+  { id: 'athanasius', name: "Athanasius of Alexandria", years: "c. 296–373", href: '/study/sermons/athanasius-letters.html', count: 48, kind: 'letters', idx: 'athanasius-letters',
+    blurb: "Bishop of Alexandria and defender of the Nicene faith. His Festal (Easter) Letters to the churches of Egypt and his personal letters, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1892)." },
+  { id: 'basil', name: "Basil of Caesarea", years: "c. 330–379", href: '/study/sermons/basil-letters.html', count: 324, kind: 'letters', idx: 'basil-letters',
+    blurb: "Bishop of Caesarea in Cappadocia, called Basil the Great. His letters, with letters written to him, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1895)." },
+  { id: 'ambrose', name: "Ambrose of Milan", years: "c. 339–397", href: '/study/sermons/ambrose-letters.html', count: 14, kind: 'letters', idx: 'ambrose-letters',
+    blurb: "Bishop of Milan, who baptized Augustine. A selection of his letters, on the Altar of Victory, the basilicas of Milan and the emperor Theodosius, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1896)." },
+  { id: 'jerome', name: "Jerome", years: "c. 347–420", href: '/study/sermons/jerome-letters.html', count: 98, kind: 'letters', idx: 'jerome-letters',
+    blurb: "Scholar and translator of the Bible into Latin, who lived at Bethlehem. His letters, with letters written to him, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1893)." },
+  { id: 'leo', name: "Leo the Great", years: "died 461", href: '/study/sermons/leo-letters.html', count: 73, kind: 'letters', idx: 'leo-letters',
+    blurb: "Bishop of Rome, whose letter on the person of Christ, his Tome, was received by the Council of Chalcedon. A selection of his letters, with letters written to him, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1895)." },
+  { id: 'gregory', name: "Gregory the Great", years: "c. 540–604", href: '/study/sermons/gregory-letters.html', count: 419, kind: 'letters', idx: 'gregory-letters',
+    blurb: "Bishop of Rome, who sent the mission to the English. A selection of his letters from the Register, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1895–1898)." },
 ];
 
 /** Names, dates and blurbs of the preachers above in every other interface language: { <code>: { <id>: { name, years, blurb } } }. */
 export const PREACHERS_I18N = JSON.parse(readFileSync(new URL('./preachers-i18n.json', import.meta.url), 'utf8'));
+
+/** The hub's words for the early-church letters and writings, per language (English in 'en'): counts, heading, the link to
+    Augustine's letters, "About the author". */
+export const WRITINGS_UI = JSON.parse(readFileSync(new URL('./writings-i18n.json', import.meta.url), 'utf8'));
 
 /** Sermons translated from English, per language (live at /study/sermons/<dir>/<id>.html): { <code>: { <id>: count } }. */
 export const TRANSLATED = Object.fromEntries(['hi', 'ta', 'te', 'ko'].map((c) => [c,
