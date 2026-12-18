@@ -435,7 +435,9 @@ html:not(.js) .js-only { display: none !important; }
 .compact .preacher p { font-size: 14.5px; margin-bottom: 10px; }
 .compact .preacher-links { gap: 4px 14px; } .compact .preacher-links a { font-size: 14px; }
 @media (max-width: 960px) { .preacher-list.compact { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 720px) { .preacher-list, .preacher-list.compact { grid-template-columns: 1fr; } }
+@media (max-width: 720px) { .preacher-list, .preacher-list.compact { grid-template-columns: minmax(0, 1fr); }
+  /* long names and dates (Tamil, Uyghur) wrap instead of widening the page */
+  .preacher h2 { overflow-wrap: break-word; } .preacher h2 .muted { white-space: normal; } }
 @media print { .preacher { break-inside: avoid; } }
 
 /* The good news (/good-news/) and its landing-page card */
