@@ -428,6 +428,9 @@ html:not(.js) .js-only { display: none !important; }
 .other-lang { padding: 18px 20px; } .other-lang h3 { font-family: var(--display); font-weight: 600; font-size: 22px; color: var(--navy); margin: 0 0 8px; }
 .other-lang ul { list-style: none; padding: 0; margin: 0; columns: 1; } .other-lang li { margin: 0 0 6px; } .other-lang .muted { font-size: 14px; }
 @media (max-width: 720px) { .other-langs { grid-template-columns: 1fr; } }
+/* home page: what is in the reader's language and what is still English only (Dick, Dec 18, 2026) */
+.home-langs { margin-bottom: 36px; } .home-langs .other-lang li { margin: 0 0 3px; font-size: 15px; }
+@media (max-width: 720px) { .home-langs { gap: 12px; } }
 .preacher-list.compact { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .compact .preacher { gap: 12px; padding: 14px; }
 .compact .preacher-img { width: 56px; height: 70px; border-radius: 6px; }
