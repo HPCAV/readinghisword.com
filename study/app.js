@@ -1091,6 +1091,8 @@
     { id: "ADB", name: "Ang Dating Biblia (1905)", live: true, lang: "tl" },
     { id: "SYN", name: "Синодальный перевод (1876)", live: true, lang: "ru" },
     { id: "FB", name: "Библия свободы (Russian Freedom Bible)", live: true, lang: "ru" },
+    { id: "UMK", name: "مۇقەددەس كالام (Uyghur Bible, Arabic script)", live: true, lang: "ug", notice: "مۇقەددەس كالام (Muqeddes Kalam, Arabic script) © 2010 Mukeddes Kalam – Uyghur Bible Translation Committee. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: KJV verse numbering; notes and headings omitted; Psalm 77:10 and 77:20, missing from the eBible edition, supplied from the same translation’s Cyrillic edition." },
+    { id: "UMKL", name: "Muqeddes Kalam (Uyghur Bible, Latin script)", live: true, lang: "ug", notice: "Muqeddes Kalam (Latin script) © 2010 Mukeddes Kalam – Uyghur Bible Translation Committee. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: KJV verse numbering; notes and headings omitted; Psalm 77:10 and 77:20, missing from the eBible edition, supplied from the same translation’s Cyrillic edition." },
     { id: "KRV", name: "개역한글판 (Korean Revised Version, 1961)", live: true, lang: "ko", notice: "개역한글판 (Korean Revised Version, 1961), 대한성서공회 (Korean Bible Society). The Korean Bible Society states that its copyright term (저작재산권 보호기간) expired on December 31, 2011." },
     { id: "AVD", name: "ترجمة فاندايك (Smith–Van Dyck, Arabic)", live: true, lang: "ar", notice: "ترجمة سميث وفاندايك (1865): ملك عام (public domain)." },
     { id: "ONAV", name: "كتاب الحياة (Arabic Contemporary Version)", live: true, lang: "ar", notice: "Biblica® Open New Arabic Version (Ketab El Hayat) © 1988, 1997, 2012 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." }
@@ -1098,7 +1100,7 @@
   // Live translations need the server-side api.php (on the real site), not the private preview.
   var LIVE_OK = !/claude|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname);
   function trShort(id) { return id === "NASB20" ? "NASB 2020" : id === "RVR1995" ? "RVR 1995" : id === "RVR1909" ? "RVR 1909" : id === "JND" ? "Darby (FR)" : id === "LUT1912" ? "Luther 1912" : id === "ELB1905" ? "Elberfelder" : id === "OCCB" ? "当代译本" : id === "OCCBT" ? "當代譯本" : id === "BLT" ? "Bíblia Livre" : id === "DB1885" ? "Diodati" : id === "PCV1939" ? "Canisius 1939" : id === "SV" ? "Statenvertaling" : id === "UBG" ? "Biblia Gdańska" : id === "ALM1911" ? "Almeida 1911" : id === "KP1905" ? "Куліш–Пулюй" : id === "ONPU" ? "НПУ 2022" : id === "VI1934" ? "KT 1934" : id === "OVCB" ? "Hiện Đại" : (TR_SHORT[id] || id); }
-  var TR_SHORT = {"LBLA": "LBLA", "NBLA": "NBLA", "NTV": "NTV", "DHH": "DHH", "ARA": "ARA", "ARC": "ARC", "RC69": "RC 1969", "NAA": "NAA", "NTLH": "NTLH", "TB": "TB", "NVT": "NVT", "TAIRV": "IRV தமிழ்", "TEIRV": "IRV తెలుగు", "KRV": "개역한글", "OAB": "ULB (የተሻሻለ)", "OYCB": "OYCB", "ASD": "ASD", "ADB": "ADB", "SYN": "СП", "FB": "Библия свободы", "ONBV": "Nueva Biblia Viva", "PDDPT": "Palabra de Dios para ti", "ONBVP": "Nova Bíblia Viva", "OTCV": "TCV தமிழ்", "OTSA": "TCV తెలుగు", "OPLNT": "Słowo Życia", "FEB": "易读圣经", "LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
+  var TR_SHORT = {"LBLA": "LBLA", "NBLA": "NBLA", "NTV": "NTV", "DHH": "DHH", "ARA": "ARA", "ARC": "ARC", "RC69": "RC 1969", "NAA": "NAA", "NTLH": "NTLH", "TB": "TB", "NVT": "NVT", "TAIRV": "IRV தமிழ்", "TEIRV": "IRV తెలుగు", "KRV": "개역한글", "OAB": "ULB (የተሻሻለ)", "OYCB": "OYCB", "ASD": "ASD", "ADB": "ADB", "UMK": "كالام", "UMKL": "Kalam (latin)", "SYN": "СП", "FB": "Библия свободы", "ONBV": "Nueva Biblia Viva", "PDDPT": "Palabra de Dios para ti", "ONBVP": "Nova Bíblia Viva", "OTCV": "TCV தமிழ்", "OTSA": "TCV తెలుగు", "OPLNT": "Słowo Życia", "FEB": "易读圣经", "LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
   function isLive(id) { return LIVE.some(function (t) { return t.id === id; }); }
   // Public-domain Bibles kept on this server as study/<dir>/<Book>.json: read directly (not through api.php), so the
   // service worker can store them and they work offline once a book is saved (Dec 5, 2026, for readers in China).
@@ -1107,7 +1109,7 @@
     // files from eBible.org. A book a file lacks (BLT's Old Testament, Canisius' Daniel) still comes through api.php.
     "RVR1909": "rv1909", "JND": "jnd", "LUT1912": "lut1912", "ELB1905": "elb1905", "OCCB": "occb", "OCCBT": "occbt", "BLT": "blt", "DB1885": "db1885",
     "PCV1939": "pcv1939", "UBG": "ubg", "ONPU": "onpu", "VI1934": "vi1934", "OVCB": "ovcb", "ONEN": "onen", "BSA": "bsa", "IRV": "irv", "HCV": "hcv", "ONAV": "onav", "TAIRV": "tairv", "TEIRV": "teirv", "KRV": "krv", "OAB": "oab", "OYCB": "oycb", "ASD": "asd", "ADB": "adb",
-    "SYN": "syn", "FB": "rusfb", "ONBV": "spaonbv", "PDDPT": "pddpt", "ONBVP": "poronbv", "OTCV": "otcv", "OTSA": "otsa", "OPLNT": "oplnt", "FEB": "feb"};
+    "SYN": "syn", "FB": "rusfb", "ONBV": "spaonbv", "PDDPT": "pddpt", "ONBVP": "poronbv", "OTCV": "otcv", "OTSA": "otsa", "OPLNT": "oplnt", "FEB": "feb", "UMK": "umk", "UMKL": "umkl"};
   // The Bibles built into the chapter data, also as plain per-book files, so any free version can be downloaded on its own
   var BUILTINDIR = {"KJV": "kjv", "BSB": "bsb", "WEB": "web", "ASV": "asv", "YLT": "ylt", "Darby": "darby", "Geneva": "geneva", "DRC": "drc"};
   function plainDir(id) { return LOCALDIR[id] || BUILTINDIR[id] || null; }
@@ -1307,7 +1309,7 @@
       });
       list.appendChild(box);
     });
-    if (/^(ar|he|fa|ur)$/.test(I18N.lang)) list.setAttribute("dir", "rtl");   // right-to-left languages start top right
+    if (/^(ar|ug|he|fa|ur)$/.test(I18N.lang)) list.setAttribute("dir", "rtl");   // right-to-left languages start top right
     list.addEventListener("change", function () {
       var ids = Array.prototype.map.call(list.querySelectorAll("input:checked"), function (i) { return i.value; });
       state.tr = ids; store.set("tr", ids); syncTrPicker(); renderChapter(); renderVerse(false);

@@ -198,7 +198,9 @@
       .replace(/[\u0966-\u096F]/g, function (d) { return String(d.charCodeAt(0) - 0x0966); })   // Devanagari digits
       .replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); })   // Arabic-Indic digits
       .replace(/[\u06F0-\u06F9]/g, function (d) { return String(d.charCodeAt(0) - 0x06F0); })
-      .replace(/\u060C/g, ",").replace(/\u061B/g, ";");   // Arabic comma, semicolon
+      .replace(/\u060C/g, ",").replace(/\u061B/g, ";")   // Arabic comma, semicolon
+      .replace(/^(\D*?\p{L})\s*«\s*([1-5])\s*»/u, "$2 $1")   // Uyghur puts a book's number after its name: «سامۇئىل «1» 3:1» = 1 Samuel 3:1
+      .replace(/^([1-5])\s*-\s*(?=\p{L})/u, "$1 ");   // "1-سامۇئىل", "1-Samuel"
     if (CJK_RE.test(raw)) { var cj = parseCJK(raw, books); if (cj) return cj; }
     if (/[\uac00-\ud7a3]/.test(raw)) raw = raw   // Korean: 요한복음 3장 16절, 시편 23편, 롬 8:28~39, 요한1서
       .replace(/(\d+)\s*장\s*(\d+)\s*절?/g, "$1:$2").replace(/(\d+)\s*[장편]/g, "$1").replace(/(\d+)\s*절/g, "$1")
