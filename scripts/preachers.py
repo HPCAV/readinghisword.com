@@ -82,6 +82,10 @@ tpl = open(os.path.join(ROOT, 'study', 'commentators', 'henry.html'), encoding='
 HEAD, TAIL = tpl[:tpl.index('<main')], tpl[tpl.index('</main>') + 7:]
 VER = re.search(r'style\.css\?v=(\w+)', open(os.path.join(ROOT, 'study', 'index.html'), encoding='utf-8').read()).group(1)
 HEAD = re.sub(r'style\.css\?v=\w+', 'style.css?v=' + VER, HEAD)
+# the main site's top bar, with its language menu pointing at the main site (not at Henry's translated pages)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from study_header import header_inner
+HEAD = re.sub(r'<div class="wrap masthead-inner">.*?(?=\s*</header>)', lambda m: header_inner('en', 'studyTools', 'Study'), HEAD, flags=re.S)
 
 def page(title, desc, path, main):
     h = re.sub(r'<title>.*?</title>', f'<title>{html.escape(title)} — Reading His Word</title>', HEAD)

@@ -876,6 +876,11 @@
     var i = ORDER.indexOf(a.code), j = ORDER.indexOf(b.code);
     return (i < 0 ? 999 : i) - (j < 0 ? 999 : j);
   });
+  // The top bar is the main site's (Dick, Dec 17, 2026): its tagline in each language, and its links
+  // go to that language's pages on the main site (Swahili has none yet, so it uses the English ones).
+  var TAGLINE = {"en": "Bible study tools and Sunday School lessons", "am": "የመጽሐፍ ቅዱስ ጥናት መሣሪያዎችና የሰንበት ትምህርት ቤት ትምህርቶች", "ar": "أدوات لدراسة الكتاب المقدس ودروس مدرسة الأحد", "de": "Bibelstudienhilfen und Sonntagsschul-Lektionen", "es": "Herramientas de estudio bíblico y lecciones de escuela dominical", "fr": "Outils d’étude biblique et leçons d’école du dimanche", "hi": "बाइबल अध्ययन के साधन और संडे स्कूल के पाठ", "ht": "Zouti pou etidye Bib la ak leson Lekòl Dimanch", "it": "Strumenti di studio biblico e lezioni di scuola domenicale", "ko": "성경 공부 도구와 주일학교 공과", "nl": "Hulpmiddelen voor bijbelstudie en zondagsschoollessen", "pl": "Narzędzia do studium Biblii i lekcje szkoły niedzielnej", "pt-PT": "Ferramentas de estudo bíblico e lições da Escola Dominical", "pt": "Ferramentas de estudo bíblico e lições da Escola Dominical", "ru": "Инструменты для изучения Библии и уроки воскресной школы", "ta": "வேதாகம ஆய்வுக் கருவிகளும் ஞாயிறு பள்ளிப் பாடங்களும்", "te": "బైబిల్ అధ్యయన సాధనాలు, ఆదివారం బడి పాఠాలు", "tl": "Mga kagamitan sa pag-aaral ng Bibliya at mga aralin sa Sunday School", "uk": "Інструменти для вивчення Біблії та уроки недільної школи", "vi": "Công cụ học Kinh Thánh và bài học Trường Chúa Nhật", "yo": "Irinṣẹ́ ìkẹ́kọ̀ọ́ Bíbélì àti ẹ̀kọ́ Ilé-ẹ̀kọ́ Ọjọ́ Ìsinmi", "zh-TW": "研經工具與主日學課程", "zh": "研经工具与主日学课程", "sw": "Vifaa vya kujifunza Biblia na masomo ya Shule ya Jumapili"};
+  Object.keys(TAGLINE).forEach(function (c) { if (STR[c]) STR[c].tagline = TAGLINE[c]; });
+  function sitePrefix(c) { return c === "en" || c === "sw" ? "" : "/" + c.toLowerCase(); }
 
   function store(k, v) {
     try { if (arguments.length > 1) localStorage.setItem("rhw." + k, JSON.stringify(v)); else { var s = localStorage.getItem("rhw." + k); return s == null ? null : JSON.parse(s); } } catch (e) { return null; }
@@ -912,25 +917,29 @@
     Array.prototype.forEach.call(d.querySelectorAll("[data-i-aria]"), function (e) { e.setAttribute("aria-label", t(e.getAttribute("data-i-aria"))); });
     Array.prototype.forEach.call(d.querySelectorAll("[data-i-title]"), function (e) { e.title = t(e.getAttribute("data-i-title")); });
     Array.prototype.forEach.call(d.querySelectorAll("[data-i-ph]"), function (e) { e.placeholder = t(e.getAttribute("data-i-ph")); });
+    Array.prototype.forEach.call(d.querySelectorAll("[data-i-href]"), function (e) { e.setAttribute("href", sitePrefix(lang) + e.getAttribute("data-i-href")); });
     renderMenu();
   }
 
-  // The flag menu (top right of the masthead)
+  // The flag menu: the main site's <details class="lang-menu"> (works without JavaScript: its links go to the
+  // main site in each language). Here a choice switches the Study Tools in place instead.
   var listeners = [];
   function renderMenu() {
-    var btn = document.getElementById("langBtn"), pop = document.getElementById("langPop");
-    if (!btn || !pop) return;
+    var m = document.getElementById("langMenu");
+    if (!m) return;
+    var sum = m.querySelector("summary"), pop = m.querySelector(".lang-pop");
     var cur = LANGS.filter(function (l) { return l.code === lang; })[0] || LANGS[0];
-    btn.innerHTML = cur.flag + '<span class="car" aria-hidden="true">▾</span>';
-    btn.setAttribute("aria-label", "Language / Idioma: " + cur.name);
-    btn.title = "Language / Idioma";
+    sum.innerHTML = cur.flag + '<span class="car" aria-hidden="true">▾</span>';
+    sum.setAttribute("aria-label", "Language / Idioma: " + cur.name);
+    sum.title = "Language / Idioma";
     pop.innerHTML = LANGS.map(function (l) {
-      return '<button type="button" role="menuitemradio" lang="' + l.code + '" data-lang="' + l.code + '" aria-checked="' + (l.code === lang) + '">' + l.flag + "<span>" + l.name + "</span></button>";
+      var hl = l.code === "zh" ? "zh-Hans" : l.code === "zh-TW" ? "zh-Hant-TW" : l.code;
+      return '<a href="' + sitePrefix(l.code) + '/" lang="' + hl + '" hreflang="' + hl + '" data-lang="' + l.code + '"' + (l.code === lang ? ' aria-current="true"' : "") + ">" + l.flag + "<span>" + l.name + "</span></a>";
     }).join("");
   }
   function open(on) {
     var m = document.getElementById("langMenu"); if (!m) return;
-    m.classList.toggle("open", on); document.getElementById("langBtn").setAttribute("aria-expanded", on ? "true" : "false");
+    m.open = !!on;
   }
   function set(code) {
     open(false);
@@ -940,13 +949,12 @@
   }
   function initMenu() {
     var m = document.getElementById("langMenu"); if (!m) return;
-    m.hidden = false;
-    document.getElementById("langBtn").addEventListener("click", function (e) { e.stopPropagation(); open(!m.classList.contains("open")); });
-    document.getElementById("langPop").addEventListener("click", function (e) {
-      var b = e.target.closest("[data-lang]"); if (b) set(b.getAttribute("data-lang"));
+    m.querySelector(".lang-pop").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-lang]"); if (!b) return;
+      e.preventDefault(); set(b.getAttribute("data-lang"));
     });
-    document.addEventListener("click", function (e) { if (!m.contains(e.target)) open(false); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && m.classList.contains("open")) { open(false); document.getElementById("langBtn").focus(); } });
+    document.addEventListener("click", function (e) { if (m.open && !m.contains(e.target)) open(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && m.open) { open(false); m.querySelector("summary").focus(); } });
   }
 
   root.RHWI18N = {

@@ -1,6 +1,8 @@
 # Builds the commentator biography pages: demo/commentators/<id>.html and demo/commentators/index.html.
 # Hand-written text, public domain (CC0). Run after build.py (it reads data/ to list which books each covers).
-import json, re, os, html
+import json, re, os, html, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from study_header import restyle   # the main site's top bar (Dec 18, 2026)
 
 DEMO = '/home/claude/rhw/demo'
 OUT = f'{DEMO}/commentators'
@@ -181,7 +183,7 @@ MARK = '''<svg class="mark" viewBox="0 0 64 64" width="48" height="48" aria-hidd
       </svg>'''
 
 def page(title, body, desc):
-    return f'''<!DOCTYPE html>
+    return restyle(f'''<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -194,7 +196,7 @@ def page(title, body, desc):
 <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/study/fonts/fonts.css">
-<link rel="stylesheet" href="../style.css?v=20261205g">
+<link rel="stylesheet" href="../style.css?v=20261218ui1">
 </head>
 <body>
 <header class="masthead">
@@ -229,7 +231,7 @@ def page(title, body, desc):
 <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js", {{ scope: "/" }}).catch(function () {{}});</script>
 </body>
 </html>
-'''
+''')
 
 # Title pages of each commentary's early editions, from Internet Archive scans (all public domain). Dick's bio has his photo.
 TITLE_PAGES = {
@@ -315,7 +317,7 @@ def page_in(lang, title, body, desc, path, alts):
     rtl = ' dir="rtl"' if lang == 'ar' else ''
     alt = ''.join(f'<link rel="alternate" hreflang="{ {"pt": "pt-BR", "zh": "zh-Hans", "zh-TW": "zh-Hant-TW"}.get(c, c) }" href="https://readinghisword.com{u}">' for c, u in alts.items())
     langs = ' · '.join(f'<a href="{alts[l["code"]]}" lang="{l["code"]}"{" aria-current=\"true\"" if l["code"] == lang else ""}>{html.escape(l["name"])}</a>' for l in UI['langs'] if l['code'] in alts)
-    return f'''<!DOCTYPE html>
+    return restyle(f'''<!DOCTYPE html>
 <html lang="{hl}"{rtl}>
 <head>
 <meta charset="utf-8">
@@ -330,7 +332,7 @@ def page_in(lang, title, body, desc, path, alts):
 <link rel="apple-touch-icon" href="/study/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/study/fonts/fonts.css">
-<link rel="stylesheet" href="/study/style.css?v=20261206q1">
+<link rel="stylesheet" href="/study/style.css?v=20261218ui1">
 </head>
 <body>
 <header class="masthead">
@@ -366,7 +368,7 @@ def page_in(lang, title, body, desc, path, alts):
 <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js", {{ scope: "/" }}).catch(function () {{}});</script>
 </body>
 </html>
-'''
+''')
 
 def slug(cid): return 'dick-clark' if cid == 'dick' else cid
 def url(lang, cid=None):

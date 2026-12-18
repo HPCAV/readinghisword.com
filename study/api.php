@@ -1,5 +1,5 @@
 <?php
-/* ReadingHisWord.com: fetch one chapter (OT or NT) of a licensed translation (NIV, NASB, CSB, NKJV, NLT, NASB 2020, CEV and GNT via API.Bible; ESV via Crossway).
+/* ReadingHisWord.com: fetch one chapter (OT or NT) of a licensed translation (NIV, NASB, CSB, NKJV, NLT, NASB 2020, CEV, GNT and the licensed Spanish and Portuguese texts via API.Bible; ESV via Crossway).
    API keys live outside the web root in /home/readqrbm/rhw-keys.php and never reach the browser.
    Returns {"verses": {"16": "For God so loved..."}, "fums": "..."}.
    Nothing is stored on the server (publisher terms limit caching). Public domain (CC0). */
@@ -29,6 +29,19 @@ $ESVNAME = ['Gen'=>'Genesis','Exo'=>'Exodus','Lev'=>'Leviticus','Num'=>'Numbers'
 $BIBLE = ['NIV'=>'78a9f6124f344018-01', 'NASB'=>'b8ee27bcd1cae43a-01', 'CSB'=>'a556c5305ee15c3f-01',
   'NKJV'=>'63097d2a0a2f7db3-01', 'NLT'=>'d6e14a625393b4da-01', 'NASB20'=>'a761ca71e0b3ddcf-01', 'CEV'=>'555fef9a6cb31151-01', 'GNT'=>'61fd76eafa1577c2-02',
   'RVR1995'=>'c73329e85f47a957-01',
+  // Licensed on the site's API.Bible plan (Dick, Dec 17, 2026): Spanish
+  'LBLA'=>'e3f420b9665abaeb-01',
+  'NBLA'=>'ce11b813f9a27e20-01',
+  'NTV'=>'826f63861180e056-01',
+  'DHH'=>'e607eb87e0ad749c-01',
+  // and Portuguese (Dios habla hoy is the 4th edition's Estándar text, not the deuterocanonical one)
+  'ARA'=>'afc24de218ef6e38-01',
+  'ARC'=>'3129f41d6c0103b0-01',
+  'RC69'=>'a45adb20f641ce8d-01',
+  'NAA'=>'1368c5774fbd64c0-01',
+  'NTLH'=>'acef2bc597c450a1-01',
+  'TB'=>'75a75f8742d7f40f-01',
+  'NVT'=>'41a6caa722a21d88-01',
   'RVR1909'=>'592420522e16049f-01',
   'JND'=>'a93a92589195411f-01',
   'LUT1912'=>'926aa5efbc5e04e2-01',
