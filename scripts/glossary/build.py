@@ -8,7 +8,9 @@ HEAD=re.sub(r'<link rel="alternate"[^\n]*\n','',HEAD)
 HEAD=re.sub(r'<title>.*?</title>','<title>मसीही शब्दावली: अंग्रेज़ी–हिन्दी (English–Hindi Theological Glossary) — उसका वचन पढ़ना</title>',HEAD)
 HEAD=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Key theological terms in English and Hindi, with the IRV Hindi Bible\'s wording and notes on Hindi words with Hindu-philosophical senses. मुख्य मसीही शब्द अंग्रेज़ी और हिन्दी में।">',HEAD)
 HEAD=re.sub(r'<link rel="canonical" href="[^"]*">','<link rel="canonical" href="https://readinghisword.com/study/glossary/">',HEAD)
-HEAD=HEAD.replace('style.css?v=20261206q1','style.css?v=20261209e1')
+HEAD=re.sub(r'style\.css\?v=\w+','style.css?v=20261218ui1',HEAD)
+sys.path.insert(0,'..'); from study_header import header_inner   # the main site's top bar (Dec 18, 2026)
+HEAD=re.sub(r'<header class="masthead">.*?</header>',lambda m:'<header class="masthead">\n  '+header_inner('hi','studyTools','अध्ययन')+'\n</header>',HEAD,flags=re.S)
 CSS='''<style>
 .gl-page{max-width:820px}
 .gl-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 18px;font:.92rem var(--ui)}
