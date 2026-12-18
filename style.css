@@ -500,3 +500,6 @@ html:not(.js) .js-only { display: none !important; }
 @keyframes hvIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: none; } }
 @media (max-width: 600px) { .home-verse { border-radius: 16px; padding: 10px 10px 10px 14px; } .home-verse .hv-text { font-size: 1.12rem; } }
 @media print { .home-verse { display: none; } }
+
+/* Printed pages carry the site's address (Dick, Dec 18, 2026); the page footer itself is hidden in print */
+@media print { body::after { content: "readinghisword.com"; display: block; margin-top: 18pt; padding-top: 6pt; border-top: 1px solid #ccc; text-align: center; font: 9pt Inter, system-ui, sans-serif; color: #555; } }

@@ -127,6 +127,11 @@
   });
 
   /* ---------- print buttons ---------- */
+  // the phone's share sheet (KakaoTalk, WhatsApp, LINE…), where the browser has one
+  if (navigator.share) Array.prototype.forEach.call(document.querySelectorAll('[data-share]'), function (b) {
+    b.hidden = false;
+    b.addEventListener('click', function () { navigator.share({ title: document.title, url: location.href }).catch(function () {}); });
+  });
   Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (b) {
     b.addEventListener('click', function () { window.print(); });
   });
