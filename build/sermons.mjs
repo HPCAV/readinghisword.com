@@ -145,4 +145,12 @@ export const NATIVE = [
   { id: 'sung', years: '1901–1944', count: 1, bio: 'zh-tw', bioIn: { zh: 'zh' }, in: {
     'zh-TW': { name: '宋尚節', blurb: '二十世紀中國最著名的奮興佈道家。他親撰的講稿不多，講道多由聽眾記錄刊於教會報刊；此處收錄可自由使用的聽眾錄文一篇。' },
     zh: { name: '宋尚节', blurb: '二十世纪中国最著名的奋兴布道家。他亲撰的讲稿不多，讲道多由听众记录刊于教会报刊；此处收录可自由使用的听众录文一篇（原文为繁体字）。' } } },
+  { id: 'bernardino', years: '1380–1444', count: 45, bio: 'it', in: {
+    it: { name: 'San Bernardino da Siena', blurb: 'Frate francescano dell’Osservanza e uno dei più grandi predicatori popolari d’Italia. Le quarantacinque <cite>Prediche volgari</cite> tenute in Piazza del Campo a Siena nel 1427, nell’edizione Banchi (1880–1888).' } } },
+  { id: 'skarga', years: '1536–1612', count: 8, bio: 'pl', in: {
+    pl: { name: 'Piotr Skarga', blurb: 'Jezuita, kaznodzieja nadworny króla Zygmunta III Wazy. Osiem <cite>Kazań sejmowych</cite> (1597) według wydania krakowskiego z 1925 roku.' } } },
+  { id: 'lipinski', years: '1750–1814', count: 1, bio: 'pl', in: {
+    pl: { name: 'Augustyn Lipiński', blurb: 'Duchowny diecezjalny, później biskup. Kazanie żałobne wygłoszone w Warszawie w 1788 roku.' } } },
+  { id: 'nowakowski', years: '1829–1903', count: 4, bio: 'pl', in: {
+    pl: { name: 'o. Wacław z Sulgostowa (Edward Nowakowski)', blurb: 'Kapucyn, kaznodzieja i pisarz religijny. Cztery kazania drukowane w latach 1899–1902.' } } },
 ];
