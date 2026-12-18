@@ -24,6 +24,8 @@ const CONFIG = {
   MAX_CONFIRMATIONS_PER_DAY: 40,    // protects the 100-recipient/day Gmail quota from sign-up abuse
   REPLY_TO: 'lessons@readinghisword.com', // forwards to Dick's Gmail (Namecheap Redirect Email, added Dec 18, 2026)
   ALERT_TO: 'crotalus@gmail.com',   // where quota warnings go
+  FROM: 'lessons@readinghisword.com',  // Gmail "Send mail as" alias, sent through Namecheap's SMTP (added Dec 18, 2026)
+  HOURLY_CAP: 45,                   // Namecheap allows 50 outgoing emails an hour; the rest wait for the next hour
   QUOTA_RESERVE: 10,                // recipients kept back each day for confirmations and alerts
   ALERT_AT: 70,                     // warn Dick when a day's sends reach this many
   INDEX_TIME_BUDGET_MS: 4.5 * 60 * 1000,
@@ -575,7 +577,7 @@ function sendScheduled_() {
   let held = 0;
   due.forEach(function (row) {
     // Keep a reserve for sign-up confirmations; anything held goes out next hour or tomorrow.
-    if (MailApp.getRemainingDailyQuota() <= CONFIG.QUOTA_RESERVE) { held++; return; }
+    if (MailApp.getRemainingDailyQuota() <= CONFIG.QUOTA_RESERVE || sentThisHour_() >= CONFIG.HOURLY_CAP) { held++; return; }
     try { sendNext_(sh, row, rendered); } catch (e) { console.error('Send to row failed: ' + (e && e.stack || e)); }
   });
   quotaCheck_(held, due.length);
@@ -592,24 +594,55 @@ function quotaCheck_(held, dueCount) {
     MailApp.sendEmail({ to: CONFIG.ALERT_TO, name: CONFIG.SITE_NAME, subject: SUBJECT_PREFIX_ + 'Email quota warning',
       body: 'Reading-plan emails sent today: ' + sent + '. Due this hour: ' + dueCount + '. Held back for lack of quota: ' + held +
         '. Gmail allows about 100 recipients a day from this account (' + MailApp.getRemainingDailyQuota() + ' left now).\n\n' +
-        'Held emails go out automatically the next hour or the next day. If this keeps happening, it is time for stage 2 ' +
+        'Held emails go out automatically the next hour or the next day. (Sends are also capped at ' + CONFIG.HOURLY_CAP + ' an hour for Namecheap.) If this keeps happening, it is time for stage 2 ' +
         '(sending from readinghisword.com through another service).' });
   }
   // Tidy old counters (keeps Script Properties small).
   Object.keys(props.getProperties()).forEach(function (k) {
-    const m = /^(sent|held|alerted)_(\d{8})$/.exec(k);
+    const m = /^(sent|held|alerted|hour)_(\d{8})\d*$/.exec(k);
     if (m && m[2] < Utilities.formatDate(new Date(Date.now() - 7 * 864e5), CONFIG.TIMEZONE, 'yyyyMMdd')) props.deleteProperty(k);
   });
 }
 
-/** Every email goes out through here: the site's name, the reply-to address (when set) and a daily count. */
+/** Every email goes out through here: from lessons@readinghisword.com when Gmail has that alias (otherwise from the
+ *  Gmail account itself), with the site's name, the reply-to address (when set), and daily and hourly counts. */
 function sendMail_(o) {
   o.name = CONFIG.SITE_NAME;
   if (CONFIG.REPLY_TO) o.replyTo = CONFIG.REPLY_TO;
-  MailApp.sendEmail(o);
+  if (hasFromAlias_()) {
+    const opts = { from: CONFIG.FROM, name: o.name };
+    if (o.replyTo) opts.replyTo = o.replyTo;
+    if (o.htmlBody) opts.htmlBody = o.htmlBody;
+    GmailApp.sendEmail(o.to, o.subject, o.body || '', opts);
+  } else {
+    MailApp.sendEmail(o);
+  }
   const props = PropertiesService.getScriptProperties();
-  const k = 'sent_' + Utilities.formatDate(new Date(), CONFIG.TIMEZONE, 'yyyyMMdd');
-  props.setProperty(k, String(Number(props.getProperty(k) || 0) + 1));
+  const now = new Date();
+  ['sent_' + Utilities.formatDate(now, CONFIG.TIMEZONE, 'yyyyMMdd'), 'hour_' + Utilities.formatDate(now, CONFIG.TIMEZONE, 'yyyyMMddHH')]
+    .forEach(function (k) { props.setProperty(k, String(Number(props.getProperty(k) || 0) + 1)); });
+}
+
+let fromAlias_ = null;
+/** Whether Gmail's "Send mail as" list includes CONFIG.FROM (checked once per run). */
+function hasFromAlias_() {
+  if (fromAlias_ === null) {
+    try { fromAlias_ = !!CONFIG.FROM && GmailApp.getAliases().indexOf(CONFIG.FROM) >= 0; }
+    catch (e) { console.error('Alias check failed: ' + e); fromAlias_ = false; }
+  }
+  return fromAlias_;
+}
+
+/** Emails sent so far this clock hour (Namecheap's SMTP limit is per hour). */
+function sentThisHour_() {
+  const k = 'hour_' + Utilities.formatDate(new Date(), CONFIG.TIMEZONE, 'yyyyMMddHH');
+  return Number(PropertiesService.getScriptProperties().getProperty(k) || 0);
+}
+
+/** Run once from the editor after changing mail settings: re-authorizes Gmail and sends Dick one test from the alias. */
+function testFromAddress() {
+  sendMail_({ to: CONFIG.ALERT_TO, subject: SUBJECT_PREFIX_ + 'Test from ' + CONFIG.FROM,
+    body: 'This test came through sendMail_. Alias found: ' + hasFromAlias_() + '.' });
 }
 
 /** The series a lesson belongs to, and whether lessons are still being added to it (it holds the newest dated lesson). */
