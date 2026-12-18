@@ -22,7 +22,7 @@ const CONFIG = {
   SEND_HOUR: 6,                     // emails go out at or after 6 a.m. local time
   WEEKLY_DAY: 0,                    // weekly plans go out on Sundays (0 = Sunday … 6 = Saturday)
   MAX_CONFIRMATIONS_PER_DAY: 40,    // protects the 100-recipient/day Gmail quota from sign-up abuse
-  REPLY_TO: '',                     // set to 'lessons@readinghisword.com' once Namecheap forwards that address to Dick's Gmail
+  REPLY_TO: 'lessons@readinghisword.com', // forwards to Dick's Gmail (Namecheap Redirect Email, added Dec 18, 2026)
   ALERT_TO: 'crotalus@gmail.com',   // where quota warnings go
   QUOTA_RESERVE: 10,                // recipients kept back each day for confirmations and alerts
   ALERT_AT: 70,                     // warn Dick when a day's sends reach this many
