@@ -22,6 +22,10 @@ const CONFIG = {
   SEND_HOUR: 6,                     // emails go out at or after 6 a.m. local time
   WEEKLY_DAY: 0,                    // weekly plans go out on Sundays (0 = Sunday … 6 = Saturday)
   MAX_CONFIRMATIONS_PER_DAY: 40,    // protects the 100-recipient/day Gmail quota from sign-up abuse
+  REPLY_TO: '',                     // set to 'lessons@readinghisword.com' once Namecheap forwards that address to Dick's Gmail
+  ALERT_TO: 'crotalus@gmail.com',   // where quota warnings go
+  QUOTA_RESERVE: 10,                // recipients kept back each day for confirmations and alerts
+  ALERT_AT: 70,                     // warn Dick when a day's sends reach this many
   INDEX_TIME_BUDGET_MS: 4.5 * 60 * 1000,
 };
 
@@ -467,7 +471,7 @@ function subscribe_(p) {
       '<p style="margin:0 0 16px">Please confirm your ' + CONFIG.SITE_NAME + ' reading plan: ' + what + '.</p>' +
       '<p style="margin:0 0 24px"><a href="' + link + '" style="background:#1f3a5f;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;display:inline-block">Confirm and send my first lesson</a></p>' +
       '<p style="margin:0;color:#6b6358;font-size:13px">If you didn’t ask for this, just ignore this email and nothing will be sent.</p>', null, row.lang);
-    MailApp.sendEmail({ to: email, subject: SUBJECT_PREFIX_ + 'Confirm your reading plan', htmlBody: html, name: CONFIG.SITE_NAME, body: 'Confirm your reading plan: ' + link });
+    sendMail_({ to: email, subject: SUBJECT_PREFIX_ + 'Confirm your reading plan', htmlBody: html, body: 'Confirm your reading plan: ' + link });
     return { ok: true, message: 'Almost done — check your inbox for a confirmation link.' };
   } finally {
     lock.releaseLock();
@@ -559,13 +563,53 @@ function sendScheduled_() {
   const weeklyDayToday = isWeeklyDay_(today);
   const sh = subscribersSheet_();
   const rendered = {};
-  readRows_(sh).forEach(function (row) {
-    if (row.status !== 'active' || !row.nextDue) return;
-    if (row.frequency === 'daily') { if (row.nextDue > today) return; }
-    else if (!weeklyDayToday || weeklyDayOnOrBefore_(row.nextDue) > today) return; // weekly: Sundays only, new lessons included
-    if (MailApp.getRemainingDailyQuota() < 1) return; // the rest go out next hour / tomorrow
-    sendNext_(sh, row, rendered);
+  // Who is due: daily readers first (they notice a missed day), then weekly; the longest-waiting first.
+  const due = readRows_(sh).filter(function (row) {
+    if (row.status !== 'active' || !row.nextDue) return false;
+    if (row.frequency === 'daily') return row.nextDue <= today;
+    return weeklyDayToday && weeklyDayOnOrBefore_(row.nextDue) <= today; // weekly: Sundays only, new lessons included
+  }).sort(function (a, b) {
+    const fa = a.frequency === 'daily' ? 0 : 1, fb = b.frequency === 'daily' ? 0 : 1;
+    return fa - fb || String(a.nextDue).localeCompare(String(b.nextDue));
   });
+  let held = 0;
+  due.forEach(function (row) {
+    // Keep a reserve for sign-up confirmations; anything held goes out next hour or tomorrow.
+    if (MailApp.getRemainingDailyQuota() <= CONFIG.QUOTA_RESERVE) { held++; return; }
+    try { sendNext_(sh, row, rendered); } catch (e) { console.error('Send to row failed: ' + (e && e.stack || e)); }
+  });
+  quotaCheck_(held, due.length);
+}
+
+/** Counts what went out today and warns Dick once a day when sends near Gmail's 100-recipient limit or any are held back. */
+function quotaCheck_(held, dueCount) {
+  const props = PropertiesService.getScriptProperties();
+  const day = Utilities.formatDate(new Date(), CONFIG.TIMEZONE, 'yyyyMMdd');
+  const sent = Number(props.getProperty('sent_' + day) || 0);
+  if (held) props.setProperty('held_' + day, String(held));
+  if ((held || sent >= CONFIG.ALERT_AT) && !props.getProperty('alerted_' + day) && MailApp.getRemainingDailyQuota() > 0) {
+    props.setProperty('alerted_' + day, '1');
+    MailApp.sendEmail({ to: CONFIG.ALERT_TO, name: CONFIG.SITE_NAME, subject: SUBJECT_PREFIX_ + 'Email quota warning',
+      body: 'Reading-plan emails sent today: ' + sent + '. Due this hour: ' + dueCount + '. Held back for lack of quota: ' + held +
+        '. Gmail allows about 100 recipients a day from this account (' + MailApp.getRemainingDailyQuota() + ' left now).\n\n' +
+        'Held emails go out automatically the next hour or the next day. If this keeps happening, it is time for stage 2 ' +
+        '(sending from readinghisword.com through another service).' });
+  }
+  // Tidy old counters (keeps Script Properties small).
+  Object.keys(props.getProperties()).forEach(function (k) {
+    const m = /^(sent|held|alerted)_(\d{8})$/.exec(k);
+    if (m && m[2] < Utilities.formatDate(new Date(Date.now() - 7 * 864e5), CONFIG.TIMEZONE, 'yyyyMMdd')) props.deleteProperty(k);
+  });
+}
+
+/** Every email goes out through here: the site's name, the reply-to address (when set) and a daily count. */
+function sendMail_(o) {
+  o.name = CONFIG.SITE_NAME;
+  if (CONFIG.REPLY_TO) o.replyTo = CONFIG.REPLY_TO;
+  MailApp.sendEmail(o);
+  const props = PropertiesService.getScriptProperties();
+  const k = 'sent_' + Utilities.formatDate(new Date(), CONFIG.TIMEZONE, 'yyyyMMdd');
+  props.setProperty(k, String(Number(props.getProperty(k) || 0) + 1));
 }
 
 /** The series a lesson belongs to, and whether lessons are still being added to it (it holds the newest dated lesson). */
@@ -607,24 +651,48 @@ function sendNext_(sh, row, renderedCache) {
     return true;
   }
 
-  const r = renderedCache[lesson.id] || (renderedCache[lesson.id] = renderDoc_(lesson.id));
   const n = Number(row.sentCount || 0) + 1;
   const inSeries = rows.filter(function (x) { return x.series === series.name; });
   const pos = inSeries.findIndex(function (x) { return x.id === lesson.id; }) + 1;
-  const subject = SUBJECT_PREFIX_ + lesson.passage + (lesson.heading ? ' — ' + lesson.heading : '');
   const nextUp = rows[idx + 1] && rows[idx + 1].series === series.name ? rows[idx + 1] : null;
-  const when = row.frequency === 'daily' ? 'tomorrow' : 'next week';
+  const tr = translatedLesson_(row.lang, lesson.id, renderedCache);
 
-  const intro = '<p style="margin:0 0 6px;color:#8a6d3b;font-size:13px;letter-spacing:.08em;text-transform:uppercase">' + escapeHtml_(series.name) + ' · Lesson ' + pos + ' of ' + inSeries.length + '</p>' +
-    '<p style="margin:0 0 20px"><a href="' + lessonUrl_(lesson.id) + '" style="color:#1f3a5f">Read this lesson on ' + CONFIG.SITE_NAME + '</a></p>';
-  let outro;
-  if (nextUp) outro = 'Next ' + when + ': ' + escapeHtml_(nextUp.passage);
-  else if (series.ongoing) outro = 'You’re caught up with the newest lesson in ' + escapeHtml_(series.name) + '. New outlines will come to you as they’re written.';
-  else outro = 'That’s the last lesson in ' + escapeHtml_(series.name) + '. ' + (row.frequency === 'daily' ? 'Tomorrow' : 'Next week') + ' you’ll get a note inviting you to choose your next reading plan.';
-  outro = '<p style="margin:24px 0 0;color:#6b6358;font-size:14px">' + outro + '</p>';
+  if (tr) {
+    // The reader's language: the AI translation of the outline, with the email's own words in that language.
+    const L = EMAIL_STR_[tr.lang], rtl = tr.lang === 'ar';
+    const trNext = nextUp ? translatedLesson_(row.lang, nextUp.id, renderedCache) : null;
+    let outro;
+    if (nextUp) outro = fmt_(L.next, escapeHtml_(trNext ? trNext.passage : nextUp.passage));
+    else if (series.ongoing) outro = escapeHtml_(L.caughtUp);
+    else outro = escapeHtml_(L.last);
+    const intro = '<p style="margin:0 0 6px;color:#8a6d3b;font-size:13px;letter-spacing:.08em;text-transform:uppercase"><span lang="en" dir="ltr">' + escapeHtml_(series.name) + '</span> · ' + escapeHtml_(fmt_(L.nOfM, pos, inSeries.length)) + '</p>' +
+      '<p style="margin:0 0 6px;font-size:22px;color:#1f3a5f">' + escapeHtml_(tr.passage) + '</p>' +
+      '<p style="margin:0 0 20px"><a href="' + tr.url + '" style="color:#1f3a5f">' + escapeHtml_(L.open) + '</a> · <a href="' + lessonUrl_(lesson.id) + '" style="color:#6b6358" lang="en">English</a></p>';
+    const body = '<div' + (rtl ? ' dir="rtl"' : '') + '>' + intro +
+      '<div style="font-family:Georgia,serif;font-size:16px;line-height:1.55">' + tr.html + '</div>' +
+      '<p style="margin:20px 0 0;color:#6b6358;font-size:13px">' + escapeHtml_(L.trNote) + '</p>' +
+      '<p style="margin:24px 0 0;color:#6b6358;font-size:14px">' + outro + '</p></div>';
+    const footer = '<span' + (rtl ? ' dir="rtl"' : '') + '>' + escapeHtml_(row.frequency === 'daily' ? L.daily : L.weekly) + '. ' +
+      '<a href="' + CONFIG.SITE_URL + tr.prefix + '/subscribe/" style="color:#6b6358">' + escapeHtml_(L.change) + '</a> · ' +
+      '<a href="' + CONFIG.SITE_URL + '/unsubscribe/?t=' + row.token + '" style="color:#6b6358">' + escapeHtml_(L.unsub) + '</a></span>';
+    sendMail_({ to: row.email, subject: SUBJECT_PREFIX_ + tr.passage + (tr.heading && tr.heading !== tr.passage ? ' — ' + tr.heading : ''),
+      htmlBody: emailShell_(body, footer, row.lang) });
+  } else {
+    const r = renderedCache[lesson.id] || (renderedCache[lesson.id] = renderDoc_(lesson.id));
+    const subject = SUBJECT_PREFIX_ + lesson.passage + (lesson.heading ? ' — ' + lesson.heading : '');
+    const when = row.frequency === 'daily' ? 'tomorrow' : 'next week';
 
-  MailApp.sendEmail({ to: row.email, subject: subject, name: CONFIG.SITE_NAME,
-    htmlBody: emailShell_(intro + '<div style="font-family:Georgia,serif;font-size:16px;line-height:1.55">' + r.full + '</div>' + outro, planFooter_(row), row.lang) });
+    const intro = '<p style="margin:0 0 6px;color:#8a6d3b;font-size:13px;letter-spacing:.08em;text-transform:uppercase">' + escapeHtml_(series.name) + ' · Lesson ' + pos + ' of ' + inSeries.length + '</p>' +
+      '<p style="margin:0 0 20px"><a href="' + lessonUrl_(lesson.id) + '" style="color:#1f3a5f">Read this lesson on ' + CONFIG.SITE_NAME + '</a></p>';
+    let outro;
+    if (nextUp) outro = 'Next ' + when + ': ' + escapeHtml_(nextUp.passage);
+    else if (series.ongoing) outro = 'You’re caught up with the newest lesson in ' + escapeHtml_(series.name) + '. New outlines will come to you as they’re written.';
+    else outro = 'That’s the last lesson in ' + escapeHtml_(series.name) + '. ' + (row.frequency === 'daily' ? 'Tomorrow' : 'Next week') + ' you’ll get a note inviting you to choose your next reading plan.';
+    outro = '<p style="margin:24px 0 0;color:#6b6358;font-size:14px">' + outro + '</p>';
+
+    sendMail_({ to: row.email, subject: subject,
+      htmlBody: emailShell_(intro + '<div style="font-family:Georgia,serif;font-size:16px;line-height:1.55">' + r.full + '</div>' + outro, planFooter_(row), row.lang) });
+  }
 
   row.lastLessonId = lesson.id;
   row.sentCount = String(n);
@@ -659,7 +727,7 @@ function sendCompletion_(row, finishedSeries, rows) {
     }).join('') + '</ul>' +
     '<p style="margin:0;color:#6b6358;font-size:14px">If you’d rather stop here, there’s nothing to do. No more emails will come unless you start a new plan.</p>';
 
-  MailApp.sendEmail({ to: row.email, subject: SUBJECT_PREFIX_ + 'You finished ' + finishedSeries + '. Choose your next reading plan', name: CONFIG.SITE_NAME,
+  sendMail_({ to: row.email, subject: SUBJECT_PREFIX_ + 'You finished ' + finishedSeries + '. Choose your next reading plan',
     htmlBody: emailShell_(html, 'You received this because you finished a ' + CONFIG.SITE_NAME + ' reading plan.', row.lang) });
 }
 
@@ -694,6 +762,287 @@ function emailHeader_(lang) {
   const home = CONFIG.SITE_URL + (c === 'en' ? '/' : '/' + c.toLowerCase() + '/');
   return '<div style="margin:-28px -28px 22px;background:#1f3a5f;border-radius:10px 10px 0 0;text-align:' + (c === 'ar' ? 'right' : 'left') + '">' +
     '<a href="' + home + '" style="display:inline-block;text-decoration:none"><img src="' + CONFIG.SITE_URL + '/email/header-' + c.toLowerCase() + '.png" width="' + w + '" height="' + ht + '" alt="' + escapeHtml_(h[2]) + '" style="display:block;border:0;max-width:100%;height:auto;color:#ffffff;font-family:Georgia,serif;font-size:20px"></a></div>';
+}
+
+/* ------------------------------------------------------------------ */
+/* Lesson emails in the reader's language (Dec 18, 2026)               */
+/* A subscriber who signed up from a translated page gets the AI       */
+/* translation of each outline (from the Study Tools' data) when it    */
+/* exists; otherwise the English email. Most wording comes from the    */
+/* Study Tools' language packs (study/i18n.js).                        */
+/* ------------------------------------------------------------------ */
+
+const EMAIL_STR_ = {
+ "es": {
+  "nOfM": "Lección {0} de {1}",
+  "caughtUp": "Esta es la lección más reciente. Los nuevos bosquejos le llegarán a medida que se escriban.",
+  "last": "Esta es la última lección de la serie. Pronto recibirá un mensaje para elegir su próximo plan de lectura.",
+  "unsub": "Cancelar la suscripción",
+  "open": "Abrir la página de la lección",
+  "next": "Siguiente: {0}",
+  "change": "Cambiar su plan de lectura",
+  "daily": "Una lección al día",
+  "weekly": "Una lección a la semana",
+  "trNote": "Traducido del inglés con IA; el bosquejo en inglés es el original."
+ },
+ "fr": {
+  "nOfM": "Leçon {0} sur {1}",
+  "caughtUp": "C’est la leçon la plus récente. Les nouveaux plans vous parviendront au fur et à mesure de leur rédaction.",
+  "last": "C’est la dernière leçon de la série. Vous recevrez bientôt un message pour choisir votre prochain plan de lecture.",
+  "unsub": "Se désabonner",
+  "open": "Ouvrir la page de la leçon",
+  "next": "Suivante : {0}",
+  "change": "Modifier votre plan de lecture",
+  "daily": "Une leçon par jour",
+  "weekly": "Une leçon par semaine",
+  "trNote": "Traduit de l’anglais par IA ; le plan anglais est l’original."
+ },
+ "de": {
+  "nOfM": "Lektion {0} von {1}",
+  "caughtUp": "Das ist die neueste Lektion. Neue Gliederungen erhalten Sie, sobald sie geschrieben sind.",
+  "last": "Das ist die letzte Lektion dieser Reihe. Bald erhalten Sie eine Nachricht, um Ihren nächsten Leseplan zu wählen.",
+  "unsub": "Abmelden",
+  "open": "Seite der Lektion öffnen",
+  "next": "Nächste: {0}",
+  "change": "Ihren Leseplan ändern",
+  "daily": "Eine Lektion pro Tag",
+  "weekly": "Eine Lektion pro Woche",
+  "trNote": "Mit KI aus dem Englischen übersetzt; die englische Gliederung ist das Original."
+ },
+ "it": {
+  "nOfM": "Lezione {0} di {1}",
+  "caughtUp": "Questa è la lezione più recente. I nuovi schemi le arriveranno man mano che vengono scritti.",
+  "last": "Questa è l’ultima lezione della serie. Presto riceverà un messaggio per scegliere il prossimo piano di lettura.",
+  "unsub": "Annulla l’iscrizione",
+  "open": "Apri la pagina della lezione",
+  "next": "Successiva: {0}",
+  "change": "Cambia il tuo piano di lettura",
+  "daily": "Una lezione al giorno",
+  "weekly": "Una lezione alla settimana",
+  "trNote": "Tradotto dall’inglese con l’IA; lo schema inglese è l’originale."
+ },
+ "nl": {
+  "nOfM": "Les {0} van {1}",
+  "caughtUp": "Dit is de nieuwste les. Nieuwe schetsen ontvangt u zodra ze geschreven zijn.",
+  "last": "Dit is de laatste les van deze serie. Binnenkort krijgt u een bericht om uw volgende leesplan te kiezen.",
+  "unsub": "Afmelden",
+  "open": "De pagina van de les openen",
+  "next": "Volgende: {0}",
+  "change": "Uw leesrooster wijzigen",
+  "daily": "Eén les per dag",
+  "weekly": "Eén les per week",
+  "trNote": "Met AI uit het Engels vertaald; de Engelse schets is het origineel."
+ },
+ "pl": {
+  "nOfM": "Lekcja {0} z {1}",
+  "caughtUp": "To najnowsza lekcja. Nowe konspekty będą przychodzić, gdy tylko powstaną.",
+  "last": "To ostatnia lekcja w tej serii. Wkrótce przyjdzie wiadomość z zaproszeniem do wyboru kolejnego planu czytania.",
+  "unsub": "Wypisz się",
+  "open": "Otwórz stronę lekcji",
+  "next": "Następna: {0}",
+  "change": "Zmień swój plan czytania",
+  "daily": "Jedna lekcja dziennie",
+  "weekly": "Jedna lekcja w tygodniu",
+  "trNote": "Przetłumaczono z angielskiego przy pomocy AI; oryginałem jest konspekt angielski."
+ },
+ "uk": {
+  "nOfM": "Урок {0} з {1}",
+  "caughtUp": "Це найновіший урок. Нові конспекти надходитимуть, щойно їх буде написано.",
+  "last": "Це останній урок серії. Незабаром ви отримаєте лист із запрошенням обрати наступний план читання.",
+  "unsub": "Відписатися",
+  "open": "Відкрити сторінку уроку",
+  "next": "Наступний: {0}",
+  "change": "Змінити ваш план читання",
+  "daily": "Один урок на день",
+  "weekly": "Один урок на тиждень",
+  "trNote": "Перекладено з англійської за допомогою ШІ; оригінал — англійський конспект."
+ },
+ "pt": {
+  "nOfM": "Lição {0} de {1}",
+  "caughtUp": "Esta é a lição mais recente. Os novos esboços chegarão até você à medida que forem escritos.",
+  "last": "Esta é a última lição da série. Em breve você receberá uma mensagem para escolher o próximo plano de leitura.",
+  "unsub": "Cancelar inscrição",
+  "open": "Abrir a página da lição",
+  "next": "Próxima: {0}",
+  "change": "Mudar seu plano de leitura",
+  "daily": "Uma lição por dia",
+  "weekly": "Uma lição por semana",
+  "trNote": "Traduzido do inglês com IA; o esboço em inglês é o original."
+ },
+ "sw": {
+  "nOfM": "Somo la {0} kati ya {1}",
+  "caughtUp": "Hili ndilo somo jipya zaidi. Muhtasari mpya utakufikia kadiri unavyoandikwa.",
+  "last": "Hili ndilo somo la mwisho katika mfululizo huu. Hivi karibuni utapokea ujumbe wa kukualika uchague mpango wako ujao wa kusoma.",
+  "unsub": "Jiondoe",
+  "open": "Fungua ukurasa wa somo",
+  "next": "Linalofuata: {0}",
+  "change": "Badilisha mpango wako wa kusoma",
+  "daily": "Somo moja kwa siku",
+  "weekly": "Somo moja kwa wiki",
+  "trNote": "Imetafsiriwa kutoka Kiingereza kwa AI; muhtasari wa Kiingereza ndio asili. Nukuu za Biblia: Neno: Biblia Takatifu © Biblica, Inc., CC BY-SA 4.0."
+ },
+ "ht": {
+  "nOfM": "Leson {0} sou {1}",
+  "caughtUp": "Sa a se dènye leson an. Nouvo plan yo ap rive jwenn ou kou yo ekri yo.",
+  "last": "Sa a se dènye leson nan seri sa a. Talè konsa w ap resevwa yon mesaj pou chwazi pwochen plan lekti ou.",
+  "unsub": "Dezabòne",
+  "open": "Louvri paj leson an",
+  "next": "Apre: {0}",
+  "change": "Chanje plan lekti ou",
+  "daily": "Yon leson chak jou",
+  "weekly": "Yon leson chak semèn",
+  "trNote": "Tradui soti nan angle avèk IA; plan an angle a se orijinal la."
+ },
+ "am": {
+  "nOfM": "ትምህርት {0} ከ{1}",
+  "caughtUp": "ይህ የቅርብ ጊዜው ትምህርት ነው። አዳዲስ አስተዋጽኦዎች ሲጻፉ ይደርሱዎታል።",
+  "last": "ይህ የዚህ ተከታታይ የመጨረሻው ትምህርት ነው። የሚቀጥለውን የንባብ ዕቅድዎን እንዲመርጡ የሚጋብዝ መልእክት በቅርቡ ይደርስዎታል።",
+  "unsub": "ምዝገባውን ይሰርዙ",
+  "open": "የትምህርቱን ገጽ ይክፈቱ",
+  "next": "ቀጣይ፦ {0}",
+  "change": "የንባብ ዕቅድዎን ይቀይሩ",
+  "daily": "በቀን አንድ ትምህርት",
+  "weekly": "በሳምንት አንድ ትምህርት",
+  "trNote": "ከእንግሊዝኛው በሰው ሠራሽ አስተውሎት (AI) የተተረጎመ ነው፤ ዋናው የእንግሊዝኛው አስተዋጽኦ ነው። የመጽሐፍ ቅዱስ ጥቅሶች፦ የአማርኛ ULB (የተሻሻለ)፣ CC BY-SA 4.0 (በDoor43 ULB ላይ የተመሠረተ)።"
+ },
+ "ar": {
+  "nOfM": "الدرس {0} من {1}",
+  "caughtUp": "هذا هو أحدث درس. ستصلك المخططات الجديدة فور كتابتها.",
+  "last": "هذا هو الدرس الأخير في هذه السلسلة. ستصلك قريبًا رسالة تدعوك إلى اختيار خطة القراءة التالية.",
+  "unsub": "إلغاء الاشتراك",
+  "open": "فتح صفحة الدرس",
+  "next": "التالي: {0}",
+  "change": "تغيير خطة القراءة",
+  "daily": "درس واحد كل يوم",
+  "weekly": "درس واحد كل أسبوع",
+  "trNote": "تُرجم من الإنجليزية بالذكاء الاصطناعي؛ المخطط الإنجليزي هو الأصل."
+ },
+ "hi": {
+  "nOfM": "पाठ {0} / {1}",
+  "caughtUp": "यह सबसे नया पाठ है। नई रूपरेखाएँ लिखी जाते ही आपको मिलती रहेंगी।",
+  "last": "यह इस शृंखला का अंतिम पाठ है। जल्द ही आपको अगली पठन योजना चुनने का निमंत्रण मिलेगा।",
+  "unsub": "सदस्यता रद्द करें",
+  "open": "पाठ का पेज खोलें",
+  "next": "अगला: {0}",
+  "change": "अपनी पठन योजना बदलें",
+  "daily": "रोज़ एक पाठ",
+  "weekly": "हर हफ़्ते एक पाठ",
+  "trNote": "AI द्वारा अंग्रेज़ी से अनुवादित; मूल रूपरेखा अंग्रेज़ी में है। बाइबल उद्धरण: इंडियन रिवाइज्ड वर्जन (IRV) © Bridge Connectivity Solutions, CC BY-SA 4.0।"
+ },
+ "ta": {
+  "nOfM": "பாடம் {0} / {1}",
+  "caughtUp": "இதுவே மிகப் புதிய பாடம். புதிய குறிப்புரைகள் எழுதப்பட்டவுடன் உங்களுக்கு வந்து சேரும்.",
+  "last": "இது இந்தத் தொடரின் கடைசிப் பாடம். உங்கள் அடுத்த வாசிப்புத் திட்டத்தைத் தேர்ந்தெடுக்க அழைக்கும் செய்தி விரைவில் உங்களுக்கு வரும்.",
+  "unsub": "சந்தாவை நிறுத்து",
+  "open": "பாடப் பக்கத்தைத் திறவுங்கள்",
+  "next": "அடுத்தது: {0}",
+  "change": "உங்கள் வாசிப்புத் திட்டத்தை மாற்றுங்கள்",
+  "daily": "நாளுக்கு ஒரு பாடம்",
+  "weekly": "வாரத்திற்கு ஒரு பாடம்",
+  "trNote": "AI மூலம் ஆங்கிலத்திலிருந்து மொழிபெயர்க்கப்பட்டது; மூலக் குறிப்புரை ஆங்கிலத்தில் உள்ளது. வேத மேற்கோள்கள்: இண்டியன் ரிவைஸ்டு வெர்ஸன் (IRV) தமிழ் © 2017, 2019 Bridge Connectivity Solutions, CC BY-SA 4.0."
+ },
+ "te": {
+  "nOfM": "పాఠం {0} / {1}",
+  "caughtUp": "ఇదే తాజా పాఠం. కొత్త రూపురేఖలు రాసిన వెంటనే మీకు అందుతాయి.",
+  "last": "ఇది ఈ శ్రేణిలోని చివరి పాఠం. మీ తదుపరి పఠన ప్రణాళికను ఎంచుకోమని ఆహ్వానించే సందేశం త్వరలో మీకు అందుతుంది.",
+  "unsub": "చందా రద్దు చేయండి",
+  "open": "పాఠం పేజీ తెరవండి",
+  "next": "తరువాత: {0}",
+  "change": "మీ పఠన ప్రణాళికను మార్చండి",
+  "daily": "రోజుకు ఒక పాఠం",
+  "weekly": "వారానికి ఒక పాఠం",
+  "trNote": "AI సహాయంతో ఇంగ్లీషు నుండి అనువదించబడింది; ఇంగ్లీషు రూపురేఖే మూలం. లేఖన ఉల్లేఖనాలు: ఇండియన్ రివైజ్డ్ వెర్షన్ (IRV) - తెలుగు © 2017, 2019 Bridge Connectivity Solutions, CC BY-SA 4.0."
+ },
+ "zh": {
+  "nOfM": "第 {0} 课，共 {1} 课",
+  "caughtUp": "这是最新的一课。新的大纲写好后会陆续寄给您。",
+  "last": "这是本系列的最后一课。不久您会收到一封邮件，邀请您选择下一个读经计划。",
+  "unsub": "退订",
+  "open": "打开课程页面",
+  "next": "下一课：{0}",
+  "change": "更改您的读经计划",
+  "daily": "每天一课",
+  "weekly": "每周一课",
+  "trNote": "由人工智能从英文翻译；英文大纲为原文。"
+ },
+ "zh-TW": {
+  "nOfM": "第 {0} 課，共 {1} 課",
+  "caughtUp": "這是最新的一課。新的大綱寫好後會陸續寄給您。",
+  "last": "這是本系列的最後一課。不久您會收到一封郵件，邀請您選擇下一個讀經計畫。",
+  "unsub": "取消訂閱",
+  "open": "開啟課程頁面",
+  "next": "下一課：{0}",
+  "change": "更改您的讀經計畫",
+  "daily": "每天一課",
+  "weekly": "每週一課",
+  "trNote": "由人工智慧從英文翻譯（繁體中文依台灣用語整理）；英文大綱為原文。"
+ },
+ "ko": {
+  "nOfM": "공과 {0}/{1}",
+  "caughtUp": "이것이 가장 최근 공과입니다. 새 개요가 작성되는 대로 보내 드리겠습니다.",
+  "last": "이 시리즈의 마지막 공과입니다. 곧 다음 읽기 계획을 고르도록 안내하는 메일을 받으실 것입니다.",
+  "unsub": "구독 취소",
+  "open": "공과 페이지 열기",
+  "next": "다음: {0}",
+  "change": "읽기 계획 변경",
+  "daily": "하루에 공과 하나",
+  "weekly": "일주일에 공과 하나",
+  "trNote": "영어 원문을 AI로 번역했습니다. 원본은 영어 개요입니다. 성경 인용은 개역한글판(1961)입니다."
+ },
+ "vi": {
+  "nOfM": "Bài {0} trên {1}",
+  "caughtUp": "Đây là bài học mới nhất. Các dàn ý mới sẽ được gửi đến bạn ngay khi được viết xong.",
+  "last": "Đây là bài học cuối cùng của loạt bài này. Bạn sẽ sớm nhận được thư mời chọn kế hoạch đọc tiếp theo.",
+  "unsub": "Hủy đăng ký",
+  "open": "Mở trang bài học",
+  "next": "Tiếp theo: {0}",
+  "change": "Đổi chương trình đọc của bạn",
+  "daily": "Mỗi ngày một bài",
+  "weekly": "Mỗi tuần một bài",
+  "trNote": "Được dịch từ tiếng Anh bằng AI; dàn ý tiếng Anh là bản gốc."
+ }
+};
+
+function fmt_(s) { const a = arguments; return String(s).replace(/\{(\d)\}/g, function (m, i) { return a[Number(i) + 1]; }); }
+
+function decodeEntities_(s) {
+  return String(s).replace(/&#(\d+);/g, function (m, d) { return String.fromCharCode(Number(d)); })
+    .replace(/&#x([0-9a-f]+);/gi, function (m, h) { return String.fromCharCode(parseInt(h, 16)); })
+    .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
+}
+
+/** The translated lesson for a reader's language, or null (English is then sent). Cached for the run. */
+function translatedLesson_(lang, id, cache) {
+  const c = normLang_(lang);
+  if (!EMAIL_STR_[c]) return null;
+  const key = 'tr:' + c + ':' + id;
+  if (key in cache) return cache[key];
+  cache[key] = null;
+  try {
+    if (!cache._lessonUrls) {
+      cache._lessonUrls = {};
+      JSON.parse(UrlFetchApp.fetch(CONFIG.SITE_URL + '/search.json').getContentText()).forEach(function (x) { cache._lessonUrls[x.id] = x.u; });
+    }
+    const u = cache._lessonUrls[id];
+    if (!u) return null;
+    const res = UrlFetchApp.fetch(CONFIG.SITE_URL + '/study/data/outlines/' + c + '/' + u.replace(/^\/|\/$/g, '').replace(/\//g, '~') + '.html', { muteHttpExceptions: true });
+    if (res.getResponseCode() !== 200) return null;
+    let html = res.getContentText();
+    const hm = /<p class="center">([\s\S]*?)<\/p>/.exec(html);
+    const heading = hm ? decodeEntities_(hm[1].replace(/<[^>]+>/g, '')).trim() : '';
+    html = html.replace(/<article[^>]*>/g, '<div>').replace(/<\/article>/g, '</div>')
+      .replace(/<p class="center">/g, '<p style="text-align:center">').replace(/ class="[^"]*"/g, '');
+    const prefix = '/' + c.toLowerCase();
+    const pageUrl = CONFIG.SITE_URL + prefix + u;
+    const page = UrlFetchApp.fetch(pageUrl, { muteHttpExceptions: true });
+    const t = page.getResponseCode() === 200 ? /<title>([^<]*)<\/title>/.exec(page.getContentText()) : null;
+    const passage = t ? decodeEntities_(t[1]).replace(/\s+—\s+[^—]*$/, '').trim() : '';
+    if (!passage) return null;
+    cache[key] = { lang: c, html: html, heading: heading, passage: passage, url: pageUrl, prefix: prefix };
+  } catch (e) {
+    console.error('Translated lesson ' + c + ' ' + id + ': ' + (e && e.message || e));
+  }
+  return cache[key];
 }
 
 function today_() { return Utilities.formatDate(new Date(), CONFIG.TIMEZONE, 'yyyy-MM-dd'); }
