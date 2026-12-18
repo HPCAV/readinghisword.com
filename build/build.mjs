@@ -91,6 +91,32 @@ async function sermonUrls() {
   return [...out].sort();
 }
 
+/** The Study Tools' commentator and preacher bios and the translated sermons (all built and uploaded separately),
+    found by reading their live index pages so the sitemap lists them. An index that can't be read is skipped. */
+async function studyUrls() {
+  const out = new Set(), seen = new Set();
+  const queue = ['/study/commentators/', '/study/preachers/'].concat(LANGS.filter((l) => l.code !== 'en').map((l) => `/study/sermons/${l.code.toLowerCase()}/`));
+  const ok = /^\/study\/(commentators\/([a-z]{2,3}(-[a-z]+)?\/)?|preachers\/([a-z]{2,3}(-[a-z]+)?\/)?|sermons\/[a-z]{2,3}(-[a-z]+)?\/)([a-z0-9-]+\.html)?$/;
+  while (queue.length) {
+    const dir = queue.shift();
+    if (seen.has(dir)) continue;
+    seen.add(dir);
+    try {
+      const r = await fetch(SITE + dir);
+      if (!r.ok) continue;
+      out.add(dir);
+      for (const m of (await r.text()).matchAll(/href="([^"#?]+)"/g)) {
+        let u;
+        try { u = new URL(m[1], SITE + dir); } catch { continue; }
+        if (u.origin !== SITE || !ok.test(u.pathname)) continue;
+        if (u.pathname.endsWith('/')) { if (!seen.has(u.pathname)) queue.push(u.pathname); } else out.add(u.pathname);
+      }
+    } catch (e) { console.warn('Study index unreadable:', dir, e.message); }
+  }
+  console.log(`Sitemap: ${out.size} Study Tools bio and translated-sermon pages`);
+  return [...out].sort();
+}
+
 /** Spell out the few book abbreviations used in outline file names ("Gen 10" → "Genesis 10"), so titles,
     headings and descriptions match what people search for. Slugs keep the original wording, so URLs don't change. */
 function fullBooks(p) {
@@ -959,7 +985,9 @@ async function main() {
     .concat([...TR_PAGES.values()].flatMap((m) => Object.values(m)).map((u) => [u]))
     .concat(Object.keys(RESOURCES).map((id) => [`/resources/${id}/`]))
     .concat(bibleUrls.map((u) => [u]))
-    .concat((await sermonUrls()).map((u) => [u]));
+    .concat((await sermonUrls()).map((u) => [u]))
+    .concat((await studyUrls()).map((u) => [u]))
+    .filter(function ([u]) { return !this.has(u) && this.add(u); }, new Set());
   await write('/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls.map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n');
   // api.php fetches the licensed translations (NIV, ESV, NASB, CSB …) for readers. Crawlers that run the
