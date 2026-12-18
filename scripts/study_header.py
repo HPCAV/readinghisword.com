@@ -41,6 +41,13 @@ DATA = json.loads(r'''{
 "home": "/pt-pt/"
 },
 {
+"code": "pt",
+"html": "pt-BR",
+"name": "Português (Brasil)",
+"flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" fill=\"#009c3b\"/><path d=\"M10.5 1.6 19 7l-8.5 5.4L2 7z\" fill=\"#ffdf00\"/><circle cx=\"10.5\" cy=\"7\" r=\"3.1\" fill=\"#002776\"/><path d=\"M7.5 6.3c2-.5 4.2-.2 5.9.9\" stroke=\"#fff\" stroke-width=\".55\" fill=\"none\"/></svg>",
+"home": "/pt/"
+},
+{
 "code": "fr",
 "html": "fr",
 "name": "Français",
@@ -90,13 +97,6 @@ DATA = json.loads(r'''{
 "home": "/ru/"
 },
 {
-"code": "pt",
-"html": "pt-BR",
-"name": "Português (Brasil)",
-"flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" fill=\"#009c3b\"/><path d=\"M10.5 1.6 19 7l-8.5 5.4L2 7z\" fill=\"#ffdf00\"/><circle cx=\"10.5\" cy=\"7\" r=\"3.1\" fill=\"#002776\"/><path d=\"M7.5 6.3c2-.5 4.2-.2 5.9.9\" stroke=\"#fff\" stroke-width=\".55\" fill=\"none\"/></svg>",
-"home": "/pt/"
-},
-{
 "code": "ht",
 "html": "ht",
 "name": "Kreyòl ayisyen",
@@ -130,6 +130,13 @@ DATA = json.loads(r'''{
 "name": "العربية",
 "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#007a3d\"/><text x=\"10.5\" y=\"9.6\" font-size=\"8.57\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ar\">عربي</text></svg>",
 "home": "/ar/"
+},
+{
+"code": "ug",
+"html": "ug",
+"name": "ئۇيغۇرچە",
+"flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#0099D8\"/><text x=\"10.5\" y=\"9.3\" font-size=\"7.2\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ug\">ئۇيغۇر</text></svg>",
+"home": "/ug/"
 },
 {
 "code": "hi",
@@ -500,6 +507,19 @@ DATA = json.loads(r'''{
 ],
 "prefix": "",
 "aria": "Kusoma Neno Lake — Nyumbani"
+},
+"ug": {
+"brand": "ئۇنىڭ سۆز-كالامىنى ئوقۇش",
+"tagline": "مۇقەددەس كىتاب ئۆگىنىش قوراللىرى ۋە يەكشەنبە مەكتىپى دەرسلىرى",
+"labels": [
+"باش بەت",
+"ئۆگىنىش قوراللىرى",
+"دەرسلەر",
+"ۋەزلەر",
+"بىز ھەققىدە"
+],
+"prefix": "/ug",
+"aria": "ئۇنىڭ سۆز-كالامىنى ئوقۇش — باش بەت"
 }
 }
 }''')
@@ -545,7 +565,8 @@ def header_inner(cur="en", active="studyTools", badge="Study", hrefs=None, js=Fa
     pre = h["prefix"]
     links = []
     for key, path, label in zip(NAV_KEYS, NAV_PATHS, h["labels"]):
-        href = path if path == "/study/" else pre + path
+        # every language has its own /sermons/ page, even one without its own home page yet (Swahili)
+        href = path if path == "/study/" else ("/" + cur.lower() if key == "sermons" and not pre and cur != "en" else pre) + path
         attrs = ' class="active" aria-current="page"' if key == active else ""
         if js: attrs += ' data-i="%s"%s' % (key, ' data-i-href="%s"' % path if path != "/study/" else "")
         links.append('<a href="%s"%s>%s</a>' % (href, attrs, e(label)))

@@ -196,7 +196,7 @@ def page(title, body, desc):
 <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/study/fonts/fonts.css">
-<link rel="stylesheet" href="../style.css?v=20261218ui1">
+<link rel="stylesheet" href="../style.css?v=20261218ug1">
 </head>
 <body>
 <header class="masthead">
@@ -280,7 +280,7 @@ PORTRAITS = {
 # langpacks/bios/<code>.json (translations, same structure). Chrome (brand, menu, Psalm, CC0 line) from i18n.js.
 LP = '/home/claude/langpacks'
 UI = json.load(open(f'{LP}/ui-all.json'))
-SERMONS_LABEL = {'en': 'Sermons', 'es': 'Sermones', 'fr': 'Sermons', 'de': 'Predigten', 'zh': '讲道', 'pt': 'Sermões', 'pt-PT': 'Sermões', 'it': 'Sermoni', 'nl': 'Preken', 'pl': 'Kazania', 'uk': 'Проповіді', 'vi': 'Bài giảng', 'sw': 'Mahubiri', 'ht': 'Prèch', 'hi': 'उपदेश', 'ar': 'عظات', 'am': 'ስብከቶች', 'ta': 'பிரசங்கங்கள்', 'te': 'ప్రసంగాలు', 'ko': '설교', 'zh-TW': '講道', 'yo': 'Ìwàásù', 'tl': 'Mga Sermon', 'ru': 'Проповеди'}
+SERMONS_LABEL = {'en': 'Sermons', 'es': 'Sermones', 'fr': 'Sermons', 'de': 'Predigten', 'zh': '讲道', 'pt': 'Sermões', 'pt-PT': 'Sermões', 'it': 'Sermoni', 'nl': 'Preken', 'pl': 'Kazania', 'uk': 'Проповіді', 'vi': 'Bài giảng', 'sw': 'Mahubiri', 'ht': 'Prèch', 'hi': 'उपदेश', 'ar': 'عظات', 'am': 'ስብከቶች', 'ta': 'பிரசங்கங்கள்', 'te': 'ప్రసంగాలు', 'ko': '설교', 'zh-TW': '講道', 'yo': 'Ìwàásù', 'tl': 'Mga Sermon', 'ru': 'Проповеди', 'ug': 'ۋەزلەر'}
 NAMES_EN = {b['id']: b['name'] for b in BOOKS}
 
 def export_en():
@@ -314,7 +314,7 @@ def page_in(lang, title, body, desc, path, alts):
     st = dict(UI['str']['en']); st.update(UI['str'].get(lang, {}))
     pre = '' if lang == 'en' else '/' + lang.lower()
     hl = {'pt': 'pt-BR', 'zh': 'zh-Hans', 'zh-TW': 'zh-Hant-TW'}.get(lang, lang)
-    rtl = ' dir="rtl"' if lang == 'ar' else ''
+    rtl = ' dir="rtl"' if lang in ('ar', 'ug') else ''   # right-to-left languages
     alt = ''.join(f'<link rel="alternate" hreflang="{ {"pt": "pt-BR", "zh": "zh-Hans", "zh-TW": "zh-Hant-TW"}.get(c, c) }" href="https://readinghisword.com{u}">' for c, u in alts.items())
     langs = ' · '.join(f'<a href="{alts[l["code"]]}" lang="{l["code"]}"{" aria-current=\"true\"" if l["code"] == lang else ""}>{html.escape(l["name"])}</a>' for l in UI['langs'] if l['code'] in alts)
     return restyle(f'''<!DOCTYPE html>
@@ -332,7 +332,7 @@ def page_in(lang, title, body, desc, path, alts):
 <link rel="apple-touch-icon" href="/study/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/study/fonts/fonts.css">
-<link rel="stylesheet" href="/study/style.css?v=20261218ui1">
+<link rel="stylesheet" href="/study/style.css?v=20261218ug1">
 </head>
 <body>
 <header class="masthead">
@@ -370,6 +370,10 @@ def page_in(lang, title, body, desc, path, alts):
 </html>
 ''')
 
+def rtl_nums(lang, page):
+    # right-to-left pages: keep number ranges (1798–1870) in reading order
+    return re.sub(r'(\d)–(\d)', '\\1\u200e–\u200e\\2', page) if lang in ('ar', 'ug') else page
+
 def slug(cid): return 'dick-clark' if cid == 'dick' else cid
 def url(lang, cid=None):
     base = '/study/commentators/' + ('' if lang == 'en' else lang.lower() + '/')
@@ -406,12 +410,12 @@ def render(lang, D, langs_done):
                 f'<dl class="facts">{facts}<dt>{html.escape(U["coverage"])}</dt><dd>{html.escape(cov)}</dd></dl>'
                 f'<p><a href="/study/">{html.escape(U["back"])}</a></p>')
         alts = {l: url(l, cid) for l in langs_done}
-        open(f'{out_dir}/{slug(cid)}.html', 'w').write(page_in(lang, b['name'], body, re.sub('<[^>]+>', '', b['lede']), url(lang, cid), alts))
+        open(f'{out_dir}/{slug(cid)}.html', 'w').write(rtl_nums(lang, page_in(lang, b['name'], body, re.sub('<[^>]+>', '', b['lede']), url(lang, cid), alts)))
         items.append((SORT.get(cid, b['name']), f'<li><a href="{slug(cid)}.html">{html.escape(b["name"])}</a><span{L}>{html.escape(b["dates"])} · {re.sub("<[^>]+>", "", b["lede"])}</span></li>'))
     items = [it for _, it in sorted(items, key=lambda x: x[0])]
     idx = (f'<p class="crumbs"><a href="/study/">{html.escape(U["crumbHome"])}</a></p><h1>{html.escape(U["commentators"])}</h1>'
            f'<p>{U["indexIntro"]}</p><ul class="bio-list">{"".join(items)}</ul><p><a href="/study/">{html.escape(U["back"])}</a></p>')
-    open(f'{out_dir}/index.html', 'w').write(page_in(lang, U['commentators'], idx, U['indexDesc'], url(lang), {l: url(l) for l in langs_done}))
+    open(f'{out_dir}/index.html', 'w').write(rtl_nums(lang, page_in(lang, U['commentators'], idx, U['indexDesc'], url(lang), {l: url(l) for l in langs_done})))
 
 SORT = {'lightfoot': 'Lightfoot', 'geneva': 'Geneva', 'family': 'Family Bible', 'luther': 'Luther', 'pnt': 'Johnson', 'tfg': 'McGarvey', 'tod': 'Spurgeon', 'burkitt': 'Burkitt', 'catena': 'Catena Aurea', 'calvin': 'Calvin', 'rieger': 'Rieger', 'kant': 'Statenvertaling', 'barnes': 'Barnes', 'dick': 'Clark', 'clarke': 'Clarke', 'gill': 'Gill', 'henry': 'Henry', 'jfb': 'Jamieson',
         'kd': 'Keil', 'rashi': 'Rashi', 'scofield': 'Scofield'}

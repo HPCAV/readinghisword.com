@@ -33,7 +33,7 @@ const STATIC_FILES = ['style.css', 'site.js', 'config.js', 'favicon.svg', 'favic
   'icon-512.png', 'favicon.ico', 'manifest.json', 'dick-clark.jpg', 'LICENSE',
   'icons/icon-96.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png', 'icons/maskable-512.png',
   // email header graphics, one per language (backend/Code.gs EMAIL_HEADERS_)
-  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-zh-tw.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-ru.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-am.png', 'email/header-yo.png', 'email/header-ar.png', 'email/header-tl.png'];
+  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-zh-tw.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-ru.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-am.png', 'email/header-yo.png', 'email/header-ar.png', 'email/header-tl.png', 'email/header-ug.png'];
 // The whole site is one installable app: /manifest.json and /sw.js (scope /) cover /, /lessons/, /series/ and
 // /study/ (the Study Tools, deployed separately to the same docroot; nothing here writes or deletes /study/).
 
@@ -270,6 +270,8 @@ const altsFor = (path) => (LOCALIZED.includes(path)
    The AI translations made for the Study Tools' commentary panel (/study/data/outlines/<lang>/, see
    claude/readinghisword-setup.md) also become /<lang>/lessons/<slug>/ and /<lang>/series/<slug>/ pages.
    TR_LANGS lists the languages that get them; TR_PAGES maps an English path to its translated copies. */
+/** Right-to-left languages: <html dir="rtl">, mirrored arrows, number ranges kept in reading order. */
+const RTL = new Set(['ar', 'ug']);
 const TR_LANGS = ['es', 'fr', 'de', 'zh', 'zh-TW', 'pt', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ta', 'te', 'ko', 'ar', 'am'];
 const TR_PAGES = new Map();
 const TR = {
@@ -376,7 +378,7 @@ function layout({ path, title, description, nav = '', body, type = 'website', no
     invalid: S.msgInvalid, sending: S.msgSending, net: S.msgNet, btn: S.subBtn, from: S.fromLesson, noMatch: S.noMatch, searchDown: S.searchDown,
   }).replace(/</g, '\\u003c')}</script>\n  `;
   return `<!DOCTYPE html>
-<html lang="${htmlLang(lang)}"${lang === 'ar' ? ' dir="rtl"' : ''}>
+<html lang="${htmlLang(lang)}"${RTL.has(lang) ? ' dir="rtl"' : ''}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -511,6 +513,7 @@ const AUTHOR_LINK = {
   tl: 'Tungkol sa may-akda, si Dick Clark →',
   ru: 'Об авторе: Дик Кларк →',
   ar: 'عن الكاتب، ديك كلارك ←',
+  ug: 'ئاپتور ھەققىدە: Dick Clark ←',
 };
 function lessonsPage(lib, all, lang = 'en') {
   const S = strings(lang);
@@ -733,7 +736,7 @@ function trLessonPage(l, lang, prev, next) {
   const title = trMain(l, lang);
   const body = `<div class="page-head"><div class="crumbs"><a href="${P}/lessons/">${esc(S.lessons)}</a> › <a href="${P}/series/${esc(l.seriesSlug)}/" lang="en">${esc(l.series)}</a></div>` +
     `<h1>${esc(title)}</h1><p><time datetime="${esc(l.date)}">${esc(dateIn(lang, l.date))}</time></p>` +
-    `<p class="muted small tr-note">${esc(T.note)} <a href="${l.url}" hreflang="en">${esc(T.english)} ${lang === 'ar' ? '←' : '→'}</a></p></div>` +
+    `<p class="muted small tr-note">${esc(T.note)} <a href="${l.url}" hreflang="en">${esc(T.english)} ${RTL.has(lang) ? '←' : '→'}</a></p></div>` +
     `<div class="reader">${l.tr[lang]}` +
     '<aside class="side">' +
     (pn ? `<div class="card pn"><h4>${esc(T.inSeries)}</h4>${pn}</div>` : '') +
@@ -860,8 +863,8 @@ function sermonsPage(lang = 'en') {
       eyebrow: tr ? fmt(S.sermonsTrCount, num(tr)) + ' · ' + fmt(S.sermonsEnCount, num(x.count)) : count(x.count),
       name: t ? t.name : x.name, years: t ? t.years : x.years, blurb: t ? t.blurb : x.blurb });
   });
-  // Arabic: keep number ranges (354–430, 1888–1890) in reading order inside right-to-left text.
-  if (lang === 'ar') { const fix = (s) => s.replace(/(\d)–(\d)/g, '$1\u200e–\u200e$2'); for (const k of [natives, english]) k.forEach((c, i) => { k[i] = fix(c); }); }
+  // Arabic and Uyghur: keep number ranges (354–430, 1888–1890) in reading order inside right-to-left text.
+  if (RTL.has(lang)) { const fix = (s) => s.replace(/(\d)–(\d)/g, '$1\u200e–\u200e$2'); for (const k of [natives, english]) k.forEach((c, i) => { k[i] = fix(c); }); }
   const list = (cards, cls = '') => `<div class="preacher-list${cls}">` + cards.join('') + '</div>';   // compact: many preachers (nl)
   // English hub: the preachers who preached in the site's other languages, by language, after the English ones
   const OTHER = { es: ['Spanish', 'Español', 'es'], pt: ['Portuguese', 'Português', 'pt'], fr: ['French', 'Français', 'fr'], de: ['German', 'Deutsch', 'de'],
