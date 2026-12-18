@@ -1,0 +1,3 @@
+Open Nova Bíblia Viva. Copyright © 2007, 2010 by Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. "Biblica" is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), an exception to this site's CC0 dedication. Changes: headings, psalm titles and footnotes omitted; converted to KJV verse numbering (Judg 5:32 appended to 5:31; 1 Sam 20:43 appended to 20:42; 3 John 1:15 appended to 1:14). Source: eBible.org USFM (poronbv).
+
+One JSON per book: {chapter: {verse: text}}, KJV verse numbers. Served through api.php as translation ONBVP.
