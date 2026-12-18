@@ -81,6 +81,11 @@
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#007a3d\"/><text x=\"10.5\" y=\"9.6\" font-size=\"8.57\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ar\">عربي</text></svg>"
   },
   {
+   "code": "ug",
+   "name": "ئۇيغۇرچە",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#0099D8\"/><text x=\"10.5\" y=\"9.3\" font-size=\"7.2\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ug\">ئۇيغۇر</text></svg>"
+  },
+  {
    "code": "hi",
    "name": "हिन्दी",
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.3999999999999999H0V2a2 2 0 0 1 2-2z\" fill=\"#ff9933\"/><path d=\"M0 11.6h21V12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#138808\"/><text x=\"10.5\" y=\"9.3\" font-size=\"7.45\" text-anchor=\"middle\" fill=\"#000080\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"hi\">हिन्दी</text></svg>"
@@ -601,6 +606,26 @@
     "Rom": "Mga Taga-Roma"
    },
    "psalmWord": "Salmo"
+  },
+  "ug": {
+   "brand": "ئۇنىڭ سۆز-كالامىنى ئوقۇش",
+   "badge": "ئۆگىنىش",
+   "home": "باش بەت",
+   "studyTools": "ئۆگىنىش قوراللىرى",
+   "lessons": "دەرسلەر",
+   "about": "بىز ھەققىدە",
+   "langLabel": "تىل",
+   "refPh": "يۇھاننا 3:16، يار 1، رىم 8:28–39",
+   "psalm": "«سۆز-كالامىڭ ئايىغىم ئالدىدىكى چىراغ، يولۇمغا نۇردۇر.»",
+   "psalmCite": "زەبۇر 119:105 (كالام)",
+   "getApp": "ئەپنى ئېلىش",
+   "readingPlan": "ئوقۇش پىلانى",
+   "books": {
+    "Psa": "زەبۇر",
+    "Jhn": "يۇھاننا",
+    "Rom": "رىملىقلارغا"
+   },
+   "psalmWord": "زەبۇر"
   }
  }
 }
