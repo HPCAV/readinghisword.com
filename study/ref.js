@@ -146,7 +146,10 @@
   function findBook(num, words, books) {
     var ix = build(books);
     if (num) {
-      var id = ix.numbered[num + words];
+      // The interface language's own numbered names win over the numbered stems of other languages (Russian «1 Цар» is
+      // 1 Samuel, Ukrainian «1 Цар» 1 Kings); a full name with its number that no stem builds comes next («3 Царств»).
+      var own = OWN[LANG] || {};
+      var id = (own[num + words] && ix.byId[own[num + words]] ? own[num + words] : null) || ix.numbered[num + words] || ix.plain[num + words];
       if (id) return { book: ix.byId[id] };
       // prefix of a numbered full name: "1 thessal"
       var cands = books.filter(function (b) { return key(b.name).indexOf(num + words) === 0; });
@@ -283,7 +286,13 @@
     corinthians: [["前"], ["后", "後"]], thessalonians: [["前"], ["后", "後"]], timothy: [["前"], ["后", "後"]], peter: [["前"], ["后", "後"]],
     john: [["一", "壹"], ["二", "贰", "貳"], ["三", "叁", "參"]]
   };
-  function addAliases(aliases, numbered) {
+  var OWN = {}, LANG = "en";   // per language: its own names that start with a number ("3царств" → 1Ki)
+  function setLang(code) { LANG = code || "en"; }
+  function addAliases(aliases, numbered, code) {
+    if (code) {
+      var o = OWN[code] = OWN[code] || {};
+      Object.keys(aliases || {}).forEach(function (id) { aliases[id].forEach(function (a) { var k = key(a); if (/^\d/.test(k) && !o[k]) o[k] = id; }); });
+    }
     Object.keys(aliases || {}).forEach(function (id) {
       if (!ALIASES[id]) ALIASES[id] = [];   // 1/2/3 books have no English list; Korean 삼상, 고전, 요일… need one
       aliases[id].forEach(function (a) { if (CJK_RE.test(a)) CJK[a] = id; });
@@ -301,7 +310,7 @@
     });
     index = null; indexFor = null;
   }
-  var api = { parse: parse, suggest: suggest, hash: hash, displayName: displayName, setPsalm: setPsalm, addAliases: addAliases };
+  var api = { parse: parse, suggest: suggest, hash: hash, displayName: displayName, setPsalm: setPsalm, addAliases: addAliases, setLang: setLang };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.RHWRef = api;
 })(this);

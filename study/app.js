@@ -774,9 +774,23 @@
   function dispName() { var b = curBook(); return b.id === "Psa" ? I18N.psalm() : b.name; }
   function routeLabel() {
     var rg = state.range, n = dispName();
+    if (psaSyn()) {   // [RU] Synodal psalm numbers
+      if (state.mode === "chapter" || !rg) return n + " " + synChap(state.c);
+      var a = kjvToSyn(rg.c1, rg.v1);
+      if (state.mode === "verse") return n + " " + a[0] + ":" + a[1];
+      var z = rg.v2 >= 999 ? [kjvToSyn(rg.c2, 0)[0], rg.v2] : kjvToSyn(rg.c2, rg.v2);
+      return n + " " + a[0] + ":" + a[1] + "–" + (z[0] !== a[0] ? z[0] + ":" : "") + z[1];
+    }
     if (state.mode === "chapter" || !rg) return n + " " + state.c;
     if (state.mode === "verse") return n + " " + rg.c1 + ":" + rg.v1;
     return n + " " + rg.c1 + ":" + rg.v1 + "–" + (rg.c2 !== rg.c1 ? rg.c2 + ":" : "") + rg.v2;
+  }
+  function synTitle() {   // [RU] «Псалом 22 (23)»: the Synodal number, then the KJV number when it differs
+    var rg = state.range, syn = routeLabel(), n = dispName(), kjv;
+    if (state.mode === "chapter" || !rg) kjv = String(state.c);
+    else if (state.mode === "verse") kjv = rg.c1 + ":" + rg.v1;
+    else kjv = rg.c1 + ":" + rg.v1 + "–" + (rg.c2 !== rg.c1 ? rg.c2 + ":" : "") + rg.v2;
+    return syn === n + " " + kjv ? syn : syn + " (" + kjv + ")";
   }
   function applyStudyMode() {
     ["chapter", "verse", "range"].forEach(function (m) { document.body.classList.toggle("mode-" + m, state.mode === m); });
@@ -795,7 +809,7 @@
       // verse mode: the button on the verse card; range mode: the one in the toolbar
       a.hidden = state.mode === "chapter" || (a.id === "readAll") !== (state.mode === "verse");
       a.href = hashFor(c, 0, "", "", "chapter");
-      a.textContent = T("readAllOf", dispName() + " " + c);
+      a.textContent = T("readAllOf", dispName() + " " + (psaSyn() ? synChap(c) : c));
     });
   }
   function refNote(msg) {
@@ -1015,6 +1029,7 @@
     { id: "SV", name: "Statenvertaling (Dutch, 1637)", live: true, lang: "nl", notice: "Statenvertaling (1637, spelling 1917): publiek domein (public domain)." },
     { id: "UBG", name: "Uwspółcześniona Biblia Gdańska (Polish)", live: true, lang: "pl",
       notice: "Uwspółcześniona Biblia Gdańska © 2018 Fundacja Wrota Nadziei, CC BY-ND 4.0 (shown unchanged; an exception to this site's CC0 dedication)." },
+    { id: "OPLNT", name: "Słowo Życia (Open Polish Living New Testament; New Testament only)", live: true, lang: "pl", notice: "Open Polish Living New Testament (Słowo Życia, otwarty dostęp) © 1991, 2005, 2016 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: headings omitted; KJV verse numbering." },
     { id: "ALM1911", name: "Almeida 1911 (Portuguese)", live: true, lang: "pt", notice: "Bíblia Sagrada, tradução de João Ferreira de Almeida (reimpressão de 1911): domínio público (public domain)." },
     { id: "KP1905", name: "Біблія Куліша–Пулюя 1905 (Ukrainian)", live: true, lang: "uk", notice: "Біблія в перекладі П. Куліша та І. Пулюя (1905): суспільне надбання (public domain)." },
     { id: "ONPU", name: "Відкритий новий переклад українською 2022 (Ukrainian; New Testament only)", live: true, lang: "uk", notice: "Biblica® Open New Ukrainian Translation 2022, © Biblica, Inc., CC BY-SA 4.0 (an exception to this site's CC0 dedication)." },
@@ -1027,26 +1042,34 @@
     { id: "CUVS", name: "和合本 Chinese Union Version (Simplified)", live: true, lang: "zh", notice: "和合本 Chinese Union Version (1919): public domain." },
     { id: "CUVT", name: "和合本 Chinese Union Version (Traditional)", live: true, lang: "zh", notice: "和合本 Chinese Union Version (1919): public domain. 本站僅在指獨一真神的「神」字前保留敬空（擡頭）；原始資料在別神、神像、神蹟、神人等處也加了空格，另有破折號後的多餘空格，本站已在 253 節經文中刪除。 This site keeps the honorific space only before 神 meaning God; the source text also had it before other gods, idols, 神蹟 (miracles) and 神人, and after some dashes, and this site removed those in 253 verses." },
     { id: "WCB", name: "世界中文圣经 World Chinese Bible", live: true, lang: "zh", notice: "世界中文圣经 World Chinese Bible (eBible.org): public domain." },
+    { id: "FEB", name: "免费的易读圣经 Free Easy-to-read Bible (Chinese; New Testament only)", live: true, lang: "zh", notice: "免费的易读圣经 Free Easy-to-read Bible © 2022 Free Bible Ministry, Inc. (www.freebibleministry.org), developed from the Free Bible Version. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: footnotes omitted; KJV verse numbering." },
     { id: "RIV", name: "Riveduta 1927 (Italian)", live: true, lang: "it", notice: "Bibbia Riveduta (Luzzi, 1927): pubblico dominio (public domain)." },
     { id: "OGI", name: "Біблія Огієнка (Ukrainian)", live: true, lang: "uk", notice: "Біблія в перекладі Івана Огієнка: суспільне надбання (public domain)." },
     { id: "UFB", name: "Біблія свободи (Ukrainian Freedom Bible)", live: true, lang: "uk", notice: "Біблія свободи (eBible.org): суспільне надбання (public domain)." },
     { id: "TKW", name: "Textbibel 1899 (German)", live: true, lang: "de", notice: "Textbibel von Kautzsch und Weizsäcker (1899): gemeinfrei (public domain)." },
     { id: "OV", name: "OpenVertaling (Dutch)", live: true, lang: "nl", notice: "OpenVertaling (eBible.org): publiek domein (public domain)." },
     { id: "BPM", name: "Bíblia Portuguesa Mundial (Portuguese)", live: true, lang: "pt", notice: "Bíblia Portuguesa Mundial (eBible.org): domínio público (public domain)." },
+    { id: "ONBVP", name: "Open Nova Bíblia Viva (Portuguese)", live: true, lang: "pt", notice: "Open Nova Bíblia Viva © 2007, 2010 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: headings, psalm titles and footnotes omitted; KJV verse numbering." },
     { id: "BES", name: "La Biblia en Español Sencillo (Spanish)", live: true, lang: "es", notice: "La Biblia en Español Sencillo (eBible.org): dominio público (public domain)." },
     { id: "BLM", name: "Santa Biblia libre para el mundo (Spanish)", live: true, lang: "es", notice: "Santa Biblia libre para el mundo (eBible.org): dominio público (public domain)." },
     { id: "BLL", name: "Santa Biblia libre Latinoamericana (Spanish)", live: true, lang: "es", notice: "Santa Biblia libre Latinoamericana (eBible.org): dominio público (public domain)." },
+    { id: "ONBV", name: "Open Nueva Biblia Viva (Spanish)", live: true, lang: "es", notice: "Open Nueva Biblia Viva © 2006, 2008 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: section headings and footnotes omitted; KJV verse numbering." },
+    { id: "PDDPT", name: "Palabra de Dios para ti (Spanish)", live: true, lang: "es", notice: "Palabra de Dios para ti © 2020 Asociación Bíblica Latinoamericana. Licensed under CC BY 4.0 (an exception to this site’s CC0 dedication). Changes: headings, footnotes and Strong’s tags omitted; KJV verse numbering; omission brackets removed. The licensor does not necessarily endorse these changes." },
     { id: "ONEN", name: "Neno: Biblia Takatifu (Swahili)", live: true, lang: "sw", notice: "Biblica® Open Kiswahili Contemporary Version (Neno) © 1984, 1989, 2009, 2015 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "BIBLA", name: "Bib La 1985 (Haitian Creole)", live: true, lang: "ht", notice: "Bib La (1985): domèn piblik (public domain)." },
     { id: "BSA", name: "Bib Sen An (Haitian Creole)", live: true, lang: "ht", notice: "Bib Sen An, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "IRV", name: "इंडियन रिवाइज्ड वर्जन (Hindi IRV)", live: true, lang: "hi", notice: "Indian Revised Version (Hindi) © Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "HCV", name: "सरल हिन्दी बाइबल (Hindi Contemporary Version)", live: true, lang: "hi", notice: "Biblica® Open Hindi Contemporary Version™ © 1978, 2009, 2016, 2019 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "TAIRV", name: "இண்டியன் ரிவைஸ்டு வெர்ஸன் (Tamil IRV)", live: true, lang: "ta", notice: "Indian Revised Version (Tamil) © 2017, 2019 Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication). The text here follows the IRV except in these verses, where this site corrected evident typos in the IRV text (doubled letters, repeated words, misspelled words, stray punctuation and stray verse numbers, many of them in the names கர்த்தர் and யெகோவா): Gen 1:2; 2:1; 3:7; 9:26; 24:48; 36:24; Exod 6:26; 16:7, 23; 20:7; 30:37; Lev 16:8–9, 13; 23:11, 17; Num 6:12; 8:7; 20:13; 23:13; 31:3, 28; Deut 10:16; 13:18; Josh 3:9; 15:11; 1 Sam 1:28; 25:26; 2 Sam 1:19; 5:20; 23:16; 1 Kgs 1:21; 8:13; 10:21; 19:10; 2 Kgs 4:7; 10:16; 19:1; 20:1–5, 8–9, 18–19; 21:5, 7, 9, 12; 22:4, 13, 15, 17–18, 20; 2 Chr 3:14; Ps 7:17; 31:6; 96:5; 132:17; Song 7:9; Isa 65:5; Jer 4:4; 13:23; 28:9; Ezek 12:19; 32:26; 34:30; Mic 5:7; Zech 14:13; Matt 4:10; 20:28; 25:35; 28:6; Mark 3:17; Luke 1:46; 2:38; 16:24; 17:5; 19:8; John 10:31; 11:26; 14:27; 20:2; Acts 1:1; 2:25; 8:24; 9:4, 27; 14:3; 15:16; 20:9; 21:20; Rom 8:36; 9:18; 10:20; 15:11; 1 Cor 1:30; 2:8; 6:14; 7:35; 10:9; 2 Cor 10:17; Eph 5:19; Col 3:16; 1 Thess 1:6; 1 Tim 1:20; 2 Tim 1:8; 2:22; 4:2; Heb 8:11; 12:14; 1 John 3:9; Rev 1:10; 14:13; 21:5. This site also removes the speaker labels (மணவாளன், மணவாளி) in the Song of Songs and the stanza letters in Psalm 119 that the IRV runs into the ends of verses, and, throughout, the stray doubled consonant the IRV left where கர்த்தர் was changed to யெகோவா or before a word that does not take it (e.g. அதைக் யெகோவாவுடைய → அதை யெகோவாவுடைய; அதைக் திருடர்களுடைய → அதைத் திருடர்களுடைய)." },
+    { id: "OTCV", name: "திறந்தநிலை தமிழ் சமகால பதிப்பு (Open Indian Tamil Contemporary Version)", live: true, lang: "ta", notice: "Open Indian Tamil Contemporary Version (திறந்தநிலை தமிழ் சமகால பதிப்பு) © 2005, 2020, 2022 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: headings and footnotes omitted; psalm titles placed in verse 1; KJV verse numbering." },
     { id: "TEIRV", name: "ఇండియన్ రివైజ్డ్ వెర్షన్ (Telugu IRV)", live: true, lang: "te", notice: "Indian Revised Version (Telugu) © 2017, 2019 Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication). The text here follows the IRV except in these verses, where this site corrected evident errors in the IRV text (a garbled word, stray verse numbers, a reversed name, and words placed under the wrong verse number): 2 Sam 3:7; 6:1–2; Matt 17:20–21; 18:5, 10–12; 23:13–14; Mark 7:15–16; 11:25–26; Luke 17:35–37; Acts 8:37–38; 15:33–34; 28:28–29; 1 Cor 3:6." },
+    { id: "OTSA", name: "ఉచిత తెలుగు సమకాలీన అనువాదం (Open Telugu Contemporary Version)", live: true, lang: "te", notice: "Open Telugu Contemporary Version (ఉచిత తెలుగు సమకాలీన అనువాదం) © 1976, 1990, 2022, 2024 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: headings and footnotes omitted; psalm titles placed in verse 1; KJV verse numbering." },
     { id: "OAB", name: "የአማርኛ ULB (የተሻሻለ) — Amharic Unlocked Literal Bible, Revised", live: true, lang: "am", notice: "የአማርኛ ULB (የተሻሻለ) — Amharic Unlocked Literal Bible, Revised. Based on the Amharic Unlocked Literal Bible v7.2; original work available at https://door43.org/. License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), an exception to this site’s CC0 dedication. Revised by ReadingHisWord.com: Joshua, Isaiah, Jeremiah and Ezekiel (whole books) and Deuteronomy 2–4, 9–12 and 14 newly translated from the Hebrew; the divine name ያህዌ rendered እግዚአብሔር throughout (1,567 verses); Job 4, 8, 25, 31, Psalm 136, Matthew 1 and John 3 newly translated; a few evident errors corrected. Not endorsed by Door43." },
     { id: "OYCB", name: "Bíbélì Mímọ́ ní Èdè Yorùbá Òde-Òní (Yoruba Contemporary Bible)", live: true, lang: "yo", notice: "Biblica® Open Yoruba Contemporary Bible™ © 2009, 2017 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "ASD", name: "Ang Salita ng Diyos (Tagalog Contemporary Bible)", live: true, lang: "tl", notice: "Biblica® Open Ang Salita ng Diyos™ © 2009, 2011, 2014, 2025 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "ADB", name: "Ang Dating Biblia (1905)", live: true, lang: "tl" },
+    { id: "SYN", name: "Синодальный перевод (1876)", live: true, lang: "ru" },
+    { id: "FB", name: "Библия свободы (Russian Freedom Bible)", live: true, lang: "ru" },
     { id: "KRV", name: "개역한글판 (Korean Revised Version, 1961)", live: true, lang: "ko", notice: "개역한글판 (Korean Revised Version, 1961), 대한성서공회 (Korean Bible Society). The Korean Bible Society states that its copyright term (저작재산권 보호기간) expired on December 31, 2011." },
     { id: "AVD", name: "ترجمة فاندايك (Smith–Van Dyck, Arabic)", live: true, lang: "ar", notice: "ترجمة سميث وفاندايك (1865): ملك عام (public domain)." },
     { id: "ONAV", name: "كتاب الحياة (Arabic Contemporary Version)", live: true, lang: "ar", notice: "Biblica® Open New Arabic Version (Ketab El Hayat) © 1988, 1997, 2012 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." }
@@ -1054,7 +1077,7 @@
   // Live translations need the server-side api.php (on the real site), not the private preview.
   var LIVE_OK = !/claude|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname);
   function trShort(id) { return id === "NASB20" ? "NASB 2020" : id === "RVR1995" ? "RVR 1995" : id === "RVR1909" ? "RVR 1909" : id === "JND" ? "Darby (FR)" : id === "LUT1912" ? "Luther 1912" : id === "ELB1905" ? "Elberfelder" : id === "OCCB" ? "当代译本" : id === "OCCBT" ? "當代譯本" : id === "BLT" ? "Bíblia Livre" : id === "DB1885" ? "Diodati" : id === "PCV1939" ? "Canisius 1939" : id === "SV" ? "Statenvertaling" : id === "UBG" ? "Biblia Gdańska" : id === "ALM1911" ? "Almeida 1911" : id === "KP1905" ? "Куліш–Пулюй" : id === "ONPU" ? "НПУ 2022" : id === "VI1934" ? "KT 1934" : id === "OVCB" ? "Hiện Đại" : (TR_SHORT[id] || id); }
-  var TR_SHORT = {"TAIRV": "IRV தமிழ்", "TEIRV": "IRV తెలుగు", "KRV": "개역한글", "OAB": "ULB (የተሻሻለ)", "OYCB": "OYCB", "ASD": "ASD", "ADB": "ADB", "LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
+  var TR_SHORT = {"TAIRV": "IRV தமிழ்", "TEIRV": "IRV తెలుగు", "KRV": "개역한글", "OAB": "ULB (የተሻሻለ)", "OYCB": "OYCB", "ASD": "ASD", "ADB": "ADB", "SYN": "СП", "FB": "Библия свободы", "ONBV": "Nueva Biblia Viva", "PDDPT": "Palabra de Dios para ti", "ONBVP": "Nova Bíblia Viva", "OTCV": "TCV தமிழ்", "OTSA": "TCV తెలుగు", "OPLNT": "Słowo Życia", "FEB": "易读圣经", "LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
   function isLive(id) { return LIVE.some(function (t) { return t.id === id; }); }
   // Public-domain Bibles kept on this server as study/<dir>/<Book>.json: read directly (not through api.php), so the
   // service worker can store them and they work offline once a book is saved (Dec 5, 2026, for readers in China).
@@ -1062,7 +1085,8 @@
     // Dec 5, 2026: the free (public-domain and open-licence) versions that used to come only through API.Bible, now as
     // files from eBible.org. A book a file lacks (BLT's Old Testament, Canisius' Daniel) still comes through api.php.
     "RVR1909": "rv1909", "JND": "jnd", "LUT1912": "lut1912", "ELB1905": "elb1905", "OCCB": "occb", "OCCBT": "occbt", "BLT": "blt", "DB1885": "db1885",
-    "PCV1939": "pcv1939", "UBG": "ubg", "ONPU": "onpu", "VI1934": "vi1934", "OVCB": "ovcb", "ONEN": "onen", "BSA": "bsa", "IRV": "irv", "HCV": "hcv", "ONAV": "onav", "TAIRV": "tairv", "TEIRV": "teirv", "KRV": "krv", "OAB": "oab", "OYCB": "oycb", "ASD": "asd", "ADB": "adb"};
+    "PCV1939": "pcv1939", "UBG": "ubg", "ONPU": "onpu", "VI1934": "vi1934", "OVCB": "ovcb", "ONEN": "onen", "BSA": "bsa", "IRV": "irv", "HCV": "hcv", "ONAV": "onav", "TAIRV": "tairv", "TEIRV": "teirv", "KRV": "krv", "OAB": "oab", "OYCB": "oycb", "ASD": "asd", "ADB": "adb",
+    "SYN": "syn", "FB": "rusfb", "ONBV": "spaonbv", "PDDPT": "pddpt", "ONBVP": "poronbv", "OTCV": "otcv", "OTSA": "otsa", "OPLNT": "oplnt", "FEB": "feb"};
   // The Bibles built into the chapter data, also as plain per-book files, so any free version can be downloaded on its own
   var BUILTINDIR = {"KJV": "kjv", "BSB": "bsb", "WEB": "web", "ASV": "asv", "YLT": "ylt", "Darby": "darby", "Geneva": "geneva", "DRC": "drc"};
   function plainDir(id) { return LOCALDIR[id] || BUILTINDIR[id] || null; }
@@ -1117,6 +1141,56 @@
     return ((vo && vo.words) || []).filter(function (w) { return !w.ed || !w.ed.length || w.ed.indexOf(state.ed) >= 0; });
   }
 
+  // [RU] Russian readers know the Psalms by their Synodal (Septuagint) numbers: «Псалом 22» is KJV Psalm 23, «Пс 118:105» is
+  // KJV 119:105 (Dick, Dec 17, 2026: Option A). On the Russian site the passage box reads and shows Synodal psalm numbers and the
+  // heading adds the KJV number, «Псалом 22 (23)»; the site itself (links, data) stays in KJV numbering. Other books are unchanged.
+  // Rows: [Synodal psalm, first verse, last verse, KJV psalm, KJV first verse]; psalms not listed are numbered alike
+  // (rusrc/bible/MAPPING.md; verse 1 of many Synodal psalms is the title, which the KJV prints before verse 1).
+  var SYN_PSA = [[3,2,9,3,1],[4,2,9,4,1],[5,2,13,5,1],[6,2,11,6,1],[7,2,18,7,1],[8,2,10,8,1],[9,2,21,9,1],[9,22,39,10,1],[10,1,7,11,1],[11,2,9,12,1],[12,2,6,13,1],[13,1,7,14,1],[14,1,5,15,1],[15,1,11,16,1],[16,1,15,17,1],[17,2,51,18,1],[18,2,15,19,1],[19,2,10,20,1],[20,2,14,21,1],[21,2,32,22,1],[22,1,6,23,1],[23,1,10,24,1],[24,1,22,25,1],[25,1,12,26,1],[26,1,14,27,1],[27,1,9,28,1],[28,1,11,29,1],[29,2,13,30,1],[30,2,25,31,1],[31,1,11,32,1],[32,1,22,33,1],[33,2,23,34,1],[34,1,28,35,1],[35,2,13,36,1],[36,1,40,37,1],[37,2,23,38,1],[38,2,14,39,1],[39,2,18,40,1],[40,2,14,41,1],[41,2,12,42,1],[42,1,5,43,1],[43,2,27,44,1],[44,2,18,45,1],[45,2,12,46,1],[46,2,10,47,1],[47,2,15,48,1],[48,2,21,49,1],[49,1,23,50,1],[50,3,21,51,1],[51,3,11,52,1],[52,2,7,53,1],[53,3,9,54,1],[54,2,24,55,1],[55,2,14,56,1],[56,2,12,57,1],[57,2,12,58,1],[58,2,18,59,1],[59,3,14,60,1],[60,2,9,61,1],[61,2,13,62,1],[62,2,12,63,1],[63,2,11,64,1],[64,2,14,65,1],[65,1,20,66,1],[66,2,8,67,1],[67,2,36,68,1],[68,2,37,69,1],[69,2,6,70,1],[70,1,24,71,1],[71,1,20,72,1],[72,1,28,73,1],[73,1,23,74,1],[74,2,11,75,1],[75,2,13,76,1],[76,2,21,77,1],[77,1,72,78,1],[78,1,13,79,1],[79,2,20,80,1],[80,2,17,81,1],[81,1,8,82,1],[82,2,19,83,1],[83,2,13,84,1],[84,2,14,85,1],[85,1,17,86,1],[86,2,2,87,1],[86,3,7,87,3],[87,2,19,88,1],[88,2,53,89,1],[89,2,6,90,1],[89,7,17,90,7],[90,1,16,91,1],[91,2,16,92,1],[92,1,5,93,1],[93,1,23,94,1],[94,1,11,95,1],[95,1,13,96,1],[96,1,12,97,1],[97,1,9,98,1],[98,1,9,99,1],[99,1,5,100,1],[100,1,8,101,1],[101,2,29,102,1],[102,1,22,103,1],[103,1,35,104,1],[104,1,45,105,1],[105,1,48,106,1],[106,1,43,107,1],[107,2,14,108,1],[108,1,31,109,1],[109,1,7,110,1],[110,1,10,111,1],[111,1,10,112,1],[112,1,9,113,1],[113,1,8,114,1],[113,9,26,115,1],[114,1,9,116,1],[115,1,10,116,10],[116,1,2,117,1],[117,1,29,118,1],[118,1,176,119,1],[119,1,7,120,1],[120,1,8,121,1],[121,1,9,122,1],[122,1,4,123,1],[123,1,8,124,1],[124,1,5,125,1],[125,1,6,126,1],[126,1,5,127,1],[127,1,6,128,1],[128,1,8,129,1],[129,1,8,130,1],[130,1,3,131,1],[131,1,18,132,1],[132,1,3,133,1],[133,1,3,134,1],[134,1,21,135,1],[135,1,26,136,1],[136,1,9,137,1],[137,1,8,138,1],[138,1,24,139,1],[139,2,14,140,1],[140,1,10,141,1],[141,1,7,142,1],[142,1,12,143,1],[143,1,15,144,1],[144,1,21,145,1],[145,1,10,146,1],[146,1,11,147,1],[147,1,9,147,12]];
+  function synOn() { return I18N.lang === "ru"; }
+  function synToKjv(c, v) {
+    var rs = SYN_PSA.filter(function (r) { return r[0] === c; });
+    if (!rs.length) return [c, v];
+    if (!v) return [rs[0][3], 0];
+    for (var i = 0; i < rs.length; i++) if (v >= rs[i][1] && v <= rs[i][2]) return [rs[i][3], rs[i][4] + v - rs[i][1]];
+    if (v < rs[0][1]) return [rs[0][3], rs[0][4]];   // a Synodal title verse: the KJV prints the title in verse 1
+    var l = rs[rs.length - 1]; return [l[3], l[4] + v - l[1]];
+  }
+  function kjvToSyn(c, v) {
+    var rs = SYN_PSA.filter(function (r) { return r[3] === c; });
+    if (!rs.length) return [c, v];
+    if (!v) return [rs[0][0], 0];
+    var best = rs[0];
+    for (var i = 0; i < rs.length; i++) {
+      if (v >= rs[i][4] && v <= rs[i][4] + rs[i][2] - rs[i][1]) return [rs[i][0], rs[i][1] + v - rs[i][4]];
+      if (rs[i][4] <= v) best = rs[i];
+    }
+    return [best[0], v < best[4] ? best[1] : best[2]];   // a KJV verse joined to the one before in the Synodal
+  }
+  function synChap(c) {   // KJV psalm → its Synodal number(s): 23 → "22", 116 → "114–115"
+    var cs = SYN_PSA.filter(function (r) { return r[3] === c; }).map(function (r) { return r[0]; }).filter(function (x, i, a) { return a.indexOf(x) === i; });
+    return cs.length ? cs[0] + (cs.length > 1 ? "–" + cs[cs.length - 1] : "") : String(c);
+  }
+  function psaSyn() { return synOn() && curBook().id === "Psa"; }
+  // RHWRef.parse, with Synodal psalm numbers read as such on the Russian site
+  function parseRef(text) {
+    var r = window.RHWRef.parse(text, meta.books);
+    if (!r.ok || r.id !== "Psa" || !synOn()) return r;
+    var a, b;
+    if (r.mode === "chapter") { r.c1 = r.c2 = synToKjv(r.c1, 0)[0]; }
+    else if (r.mode === "verse") { a = synToKjv(r.c1, r.v1); r.c1 = r.c2 = a[0]; r.v1 = r.v2 = a[1]; }
+    else {
+      a = synToKjv(r.c1, r.v1); b = r.v2 >= 999 ? [synToKjv(r.c2, 0)[0], 999] : synToKjv(r.c2, r.v2);
+      if (r.v1 <= 1 && r.v2 >= 999 && b[0] === a[0]) { r.mode = "chapter"; r.c1 = r.c2 = a[0]; r.v1 = r.v2 = 0; }
+      else {
+        r.c1 = a[0]; r.v1 = r.v1 <= 1 && r.v2 >= 999 ? 1 : a[1]; r.c2 = b[0]; r.v2 = b[1];
+        if (r.c1 === r.c2 && r.v1 === r.v2) r.mode = "verse";
+      }
+    }
+    r.hash = window.RHWRef.hash(r);
+    return r;
+  }
+
   /* ---------- [MODES] passage box: type a reference, with book-name suggestions (ref.js) ----------
      An ARIA combobox: arrow keys move through the suggestions, Enter or Tab picks one, Escape closes. */
   function setupRefBox() {
@@ -1166,7 +1240,7 @@
     list.addEventListener("click", function (e) { var li = e.target.closest("li[role=option]"); if (li) pick(+li.id.replace("refOpt", "")); });
     form.addEventListener("submit", function (e) {
       e.preventDefault(); close();
-      var r = window.RHWRef.parse(inp.value, meta.books);
+      var r = parseRef(inp.value);
       if (!r.ok) { showRefError(r); return; }
       refNote("");
       inp.blur();
@@ -1329,7 +1403,7 @@
     var ch = state.chapter, ids = trList();
     if (ch && ch.plain) ids = ch.plainIds.slice(0, 4);
     var rg = state.mode === "range" && state.range, cross = rg && rg.c2 !== rg.c1;
-    $("chTitle").textContent = state.mode === "chapter" ? curName() + " " + state.c : routeLabel();
+    $("chTitle").textContent = psaSyn() ? synTitle() : state.mode === "chapter" ? curName() + " " + state.c : routeLabel();
     if (state.mode === "chapter") {
       $("prevCh").disabled = state.c <= 1 && !neighborBook(-1);
       $("nextCh").disabled = state.c >= curBook().chapters && !neighborBook(1);
@@ -2281,7 +2355,7 @@
     bookBySlug: function (s) { return bookBySlug(s); },
     findBook: function (t) { return findBook(t); },
     clean: clean, esc: esc,
-    refHash: function (text) { return window.RHWRef && meta ? window.RHWRef.parse(text, meta.books) : { ok: false }; },
+    refHash: function (text) { return window.RHWRef && meta ? parseRef(text) : { ok: false }; },
     verseText: function (v) {   // first available translation of a verse in the open chapter
       var vo = verseObj(v), ids = trList();
       for (var i = 0; vo && vo.texts && i < ids.length; i++) if (vo.texts[ids[i]] && !isLive(ids[i])) return { id: ids[i], text: vo.texts[ids[i]] };
@@ -2349,7 +2423,7 @@
     // The home page's passage box sends /study/?ref=John+3:16 (it works without JavaScript there).
     var refQ = /[?&]ref=([^&#]*)/.exec(location.search);
     if (refQ && window.RHWRef) {
-      var pr = window.RHWRef.parse(decodeURIComponent(refQ[1].replace(/\+/g, " ")), meta.books);
+      var pr = parseRef(decodeURIComponent(refQ[1].replace(/\+/g, " ")));
       history.replaceState(null, "", location.pathname + (pr.ok ? pr.hash : (location.hash || "#/john/1")));
       if (!pr.ok) setTimeout(function () { showRefError(pr); }, 0);
     }

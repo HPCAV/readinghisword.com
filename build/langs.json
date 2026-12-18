@@ -46,6 +46,11 @@
    "flag": "<svg viewBox=\"0 0 19 13\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"19\" height=\"13\" fill=\"#ffd700\"/><rect width=\"19\" height=\"6.5\" fill=\"#0057b7\"/></svg>"
   },
   {
+   "code": "ru",
+   "name": "Русский",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M0 4.67h21v4.67H0z\" fill=\"#0083D6\"/></svg>"
+  },
+  {
    "code": "pt",
    "name": "Português (Brasil)",
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" fill=\"#009c3b\"/><path d=\"M10.5 1.6 19 7l-8.5 5.4L2 7z\" fill=\"#ffdf00\"/><circle cx=\"10.5\" cy=\"7\" r=\"3.1\" fill=\"#002776\"/><path d=\"M7.5 6.3c2-.5 4.2-.2 5.9.9\" stroke=\"#fff\" stroke-width=\".55\" fill=\"none\"/></svg>"
@@ -314,6 +319,26 @@
     "Psa": "Псалми",
     "Jhn": "Від Івана",
     "Rom": "До римлян"
+   },
+   "psalmWord": "Псалом"
+  },
+  "ru": {
+   "brand": "Читая Его Слово",
+   "badge": "Изучение",
+   "home": "Главная",
+   "studyTools": "Изучение Библии",
+   "lessons": "Уроки",
+   "about": "О сайте",
+   "langLabel": "Язык",
+   "refPh": "Ин 3:16, Быт 1, Рим 8:28–39",
+   "psalm": "«Слово Твое - светильник ноге моей и свет стезе моей.»",
+   "psalmCite": "Псалом 118:105 (Синодальный перевод)",
+   "getApp": "Установить приложение",
+   "readingPlan": "План чтения",
+   "books": {
+    "Psa": "Псалтирь",
+    "Jhn": "От Иоанна",
+    "Rom": "Римлянам"
    },
    "psalmWord": "Псалом"
   },
