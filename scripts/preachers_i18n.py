@@ -51,7 +51,7 @@ def render(code, pid, b, U):
       f'<dt>{U["read"]}</dt><dd><a href="/study/sermons/{d(code)}/{pid}-en.html">{U["readLink"].replace("{0}", html.escape(b["name"]))}</a></dd>'
       f'<dt>{U["lic"]}</dt><dd>{U["pd"]}</dd></dl>'
       f'<p><a href="{pre}/sermons/">{U["back"]}</a></p>\n')
-    if code == 'ar':   # keep number ranges (354–430) in reading order inside right-to-left text
+    if code in ('ar', 'ug'):   # keep number ranges (354–430) in reading order inside right-to-left text
         main = re.sub(r'(\d)–(\d)', '\\1\u200e–\u200e\\2', main)
     return head + main + tail
 

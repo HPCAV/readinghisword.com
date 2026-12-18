@@ -80,7 +80,7 @@ def chrome(c, pid, title, desc):
     pre = '/' + d(c)
     head = re.sub(r'<a href="(?:/[a-z]{2,3}(?:-[a-z]+)?)?/sermons/">', f'<a href="{pre}/sermons/" class="active" aria-current="page">', head, count=1)
     css = re.search(r'<link rel="stylesheet" href="/study/sermons/sermons\.css[^"]*">', EN_PAGES[pid]).group(0)
-    if c == 'ar':   # the hanging indent of the sermon lists, mirrored for right-to-left
+    if c in ('ar', 'ug'):   # the hanging indent of the sermon lists, mirrored for right-to-left
         css += '\n<style>.sermon-index ul.sermons li { padding-left: 0; padding-right: 1.2em; }</style>'
     return head.replace('</head>', css + '\n</head>'), tail
 
@@ -125,7 +125,7 @@ for c in LANGS:
         # sermon titles stay English; their links point at the English pages
         main = re.sub(r'<a href="([a-z]+-[0-9a-z-]+\.html)">', r'<a href="/study/sermons/\1" lang="en">', main)
         main = re.sub(r'<a href="(https://ccel\.org[^"]*)" rel="external">', r'<a href="\1" rel="external" lang="en">', main)
-        if c == 'ar': main = re.sub(r'(\d)–(\d)', '\\1\u200e–\u200e\\2', main)
+        if c in ('ar', 'ug'): main = re.sub(r'(\d)–(\d)', '\\1\u200e–\u200e\\2', main)
         head, tail = chrome(c, pid, h1, re.sub(r'<[^>]+>', '', p['blurb']))
         os.makedirs(os.path.join(OUT, 'sermons', d(c)), exist_ok=True)
         open(os.path.join(OUT, 'sermons', d(c), pid + '-en.html'), 'w', encoding='utf-8').write(head + main + tail)
