@@ -278,7 +278,7 @@ PORTRAITS = {
 # langpacks/bios/<code>.json (translations, same structure). Chrome (brand, menu, Psalm, CC0 line) from i18n.js.
 LP = '/home/claude/langpacks'
 UI = json.load(open(f'{LP}/ui-all.json'))
-SERMONS_LABEL = {'en': 'Sermons', 'es': 'Sermones', 'fr': 'Sermons', 'de': 'Predigten', 'zh': '讲道', 'pt': 'Sermões', 'pt-PT': 'Sermões', 'it': 'Sermoni', 'nl': 'Preken', 'pl': 'Kazania', 'uk': 'Проповіді', 'vi': 'Bài giảng', 'sw': 'Mahubiri', 'ht': 'Prèch', 'hi': 'उपदेश', 'ar': 'عظات', 'am': 'ስብከቶች', 'ta': 'பிரசங்கங்கள்', 'te': 'ప్రసంగాలు', 'ko': '설교'}
+SERMONS_LABEL = {'en': 'Sermons', 'es': 'Sermones', 'fr': 'Sermons', 'de': 'Predigten', 'zh': '讲道', 'pt': 'Sermões', 'pt-PT': 'Sermões', 'it': 'Sermoni', 'nl': 'Preken', 'pl': 'Kazania', 'uk': 'Проповіді', 'vi': 'Bài giảng', 'sw': 'Mahubiri', 'ht': 'Prèch', 'hi': 'उपदेश', 'ar': 'عظات', 'am': 'ስብከቶች', 'ta': 'பிரசங்கங்கள்', 'te': 'ప్రసంగాలు', 'ko': '설교', 'zh-TW': '講道', 'yo': 'Ìwàásù'}
 NAMES_EN = {b['id']: b['name'] for b in BOOKS}
 
 def export_en():
@@ -311,9 +311,9 @@ def describe_in(lang, U, names):
 def page_in(lang, title, body, desc, path, alts):
     st = dict(UI['str']['en']); st.update(UI['str'].get(lang, {}))
     pre = '' if lang == 'en' else '/' + lang.lower()
-    hl = {'pt': 'pt-BR', 'zh': 'zh-Hans'}.get(lang, lang)
+    hl = {'pt': 'pt-BR', 'zh': 'zh-Hans', 'zh-TW': 'zh-Hant-TW'}.get(lang, lang)
     rtl = ' dir="rtl"' if lang == 'ar' else ''
-    alt = ''.join(f'<link rel="alternate" hreflang="{ {"pt": "pt-BR", "zh": "zh-Hans"}.get(c, c) }" href="https://readinghisword.com{u}">' for c, u in alts.items())
+    alt = ''.join(f'<link rel="alternate" hreflang="{ {"pt": "pt-BR", "zh": "zh-Hans", "zh-TW": "zh-Hant-TW"}.get(c, c) }" href="https://readinghisword.com{u}">' for c, u in alts.items())
     langs = ' · '.join(f'<a href="{alts[l["code"]]}" lang="{l["code"]}"{" aria-current=\"true\"" if l["code"] == lang else ""}>{html.escape(l["name"])}</a>' for l in UI['langs'] if l['code'] in alts)
     return f'''<!DOCTYPE html>
 <html lang="{hl}"{rtl}>
@@ -380,29 +380,32 @@ def render(lang, D, langs_done):
     items = []
     for b, be in zip(D['bios'], BIOS):
         cid = b['id']; assert cid == be['id']
+        eb = next(x for x in EN['bios'] if x['id'] == cid)
+        L = ' lang="en"' if lang != 'en' and b['lede'] == eb['lede'] else ''   # this bio is still in English
+        Lc = lambda t, e: L if t == e else ''   # its facts and captions too, where they are still the English
         cov = b.get('cover') or U['covSentence'].replace('{0}', describe_in(lang, U, COV[cid]))
-        facts = ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in b['facts'])
+        facts = ''.join(f'<dt{Lc(k, ek)}>{k}</dt><dd{Lc(v, ev)}>{v}</dd>' for (k, v), (ek, ev) in zip(b['facts'], eb['facts']))
         img = (f'<figure class="bio-photo"><img src="{IMG}{be["photo"]}" alt="{html.escape(U["photoAlt"])}" width="1400" height="932"></figure>' if be.get('photo') else '')
         after = ''
         if cid in PORTRAITS:
             ps = PORTRAITS[cid]; ps = ps if isinstance(ps, list) else [ps]
-            for (f, _a, _c, src, _l, w, h), t in zip(ps, D['portraits'][cid]):
+            for (f, _a, _c, src, _l, w, h), t, et in zip(ps, D['portraits'][cid], EN['portraits'][cid]):
                 img += (f'<figure class="bio-title"><img src="{IMG}{f}" alt="{html.escape(t["alt"])}" width="{w}" height="{h}">'
-                        f'<figcaption>{t["caption"]} <a href="{src}">{t["label"]}</a>.</figcaption></figure>')
+                        f'<figcaption{Lc(t["caption"], et["caption"])}>{t["caption"]} <a href="{src}">{t["label"]}</a>.</figcaption></figure>')
         if cid in TITLE_PAGES:
             f, _cap, ia, h = TITLE_PAGES[cid]; cap = D['titlePages'][cid]['caption']
             fig = (f'<figure class="{"bio-title-page" if cid in PORTRAITS else "bio-title"}"><img src="{IMG}{f}" alt="{html.escape(html.unescape(re.sub("<[^>]+>", "", cap)))}" width="600" height="{h}" loading="lazy">'
-                   f'<figcaption>{cap} <a href="https://archive.org/details/{ia}">{U["scanIA"]}</a>.</figcaption></figure>')
+                   f'<figcaption{Lc(cap, EN["titlePages"][cid]["caption"])}>{cap} <a href="https://archive.org/details/{ia}">{U["scanIA"]}</a>.</figcaption></figure>')
             if cid in PORTRAITS: after = fig
             else: img += fig
         body = (f'<p class="crumbs"><a href="/study/">{html.escape(U["crumbHome"])}</a> › <a href="{url(lang)}">{html.escape(U["commentators"])}</a></p>'
-                f'<h1>{html.escape(b["name"])}</h1><p class="dates">{html.escape(b["dates"])}</p>{img}'
-                f'<p><strong>{b["lede"]}</strong></p>{"".join(f"<p>{p}</p>" for p in b["body"])}{after}'
+                f'<h1{L}>{html.escape(b["name"])}</h1><p class="dates">{html.escape(b["dates"])}</p>{img}'
+                f'<p{L}><strong>{b["lede"]}</strong></p>{"".join(f"<p{L}>{p}</p>" for p in b["body"])}{after}'
                 f'<dl class="facts">{facts}<dt>{html.escape(U["coverage"])}</dt><dd>{html.escape(cov)}</dd></dl>'
                 f'<p><a href="/study/">{html.escape(U["back"])}</a></p>')
         alts = {l: url(l, cid) for l in langs_done}
         open(f'{out_dir}/{slug(cid)}.html', 'w').write(page_in(lang, b['name'], body, re.sub('<[^>]+>', '', b['lede']), url(lang, cid), alts))
-        items.append((SORT.get(cid, b['name']), f'<li><a href="{slug(cid)}.html">{html.escape(b["name"])}</a><span>{html.escape(b["dates"])} · {re.sub("<[^>]+>", "", b["lede"])}</span></li>'))
+        items.append((SORT.get(cid, b['name']), f'<li><a href="{slug(cid)}.html">{html.escape(b["name"])}</a><span{L}>{html.escape(b["dates"])} · {re.sub("<[^>]+>", "", b["lede"])}</span></li>'))
     items = [it for _, it in sorted(items, key=lambda x: x[0])]
     idx = (f'<p class="crumbs"><a href="/study/">{html.escape(U["crumbHome"])}</a></p><h1>{html.escape(U["commentators"])}</h1>'
            f'<p>{U["indexIntro"]}</p><ul class="bio-list">{"".join(items)}</ul><p><a href="/study/">{html.escape(U["back"])}</a></p>')
