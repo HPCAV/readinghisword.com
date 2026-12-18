@@ -1,0 +1,3 @@
+免费的易读圣经 Free Easy-to-read Bible. New Testament only. © 2022 Free Bible Ministry, Inc. (www.freebibleministry.org), developed from the Free Bible Version. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), an exception to this site's CC0 dedication. Changes: footnotes omitted; converted to KJV verse numbering (3 John 1:15 appended to 1:14; the empty Rev 12:18 dropped). As published, the text has no Mat 17:21, 18:11, 23:14; Mrk 7:16, 9:44, 9:46, 11:26, 15:28; Luk 17:36, 23:17; Jhn 5:4; Act 8:37, 15:34, 24:7, 28:29; Rom 16:24. Source: eBible.org USFM (cmnfeb).
+
+One JSON per book: {chapter: {verse: text}}, KJV verse numbers. Served through api.php as translation FEB.
