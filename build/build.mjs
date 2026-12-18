@@ -16,7 +16,7 @@ import { esc, dash, slugify, prettyDate, plainText } from './util.mjs';
 import { RESOURCES, resourcesFor } from './resources.mjs';
 import { PREACHERS, PREACHERS_I18N, TRANSLATED, NATIVE, WRITINGS_UI } from './sermons.mjs';
 import { goodNewsBody } from './gospel.mjs';
-import { LANGS, strings, prefix, htmlLang, countLessons, fmt, dateIn, exampleRefs } from './i18n.mjs';
+import { LANGS, strings, prefix, htmlLang, countLessons, fmt, dateIn, exampleRefs, locale } from './i18n.mjs';
 import { outlineText } from './outline-text.mjs';
 import { buildOgImages } from './og.mjs';
 import { loadBible, bibleIndexPage, bibleBookPage, bibleChapterPage } from './bible.mjs';
@@ -275,32 +275,32 @@ const RTL = new Set(['ar', 'ug']);
 const TR_LANGS = ['es', 'fr', 'de', 'zh', 'zh-TW', 'pt', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ta', 'te', 'ko', 'ar', 'am'];
 const TR_PAGES = new Map();
 const TR = {
-  es: { share: 'Compartir', note: 'Traducido del inglés con IA; el bosquejo en inglés es el original.', english: 'Leer en inglés', inSeries: 'En esta serie', prev: '← Anterior', next: 'Siguiente →', use: 'Usar esta lección', study: 'Estudiar {ref}', print: 'Imprimir bosquejo', series: 'Serie {n}', enOnly: 'solo en inglés', seriesNote: 'Las lecciones traducidas se abren en español; las demás, en inglés.', plan: 'Plan de lectura', planP: 'Reciba el resto de esta serie por correo (en inglés), a partir de aquí.', planBtn: 'Empezar desde esta lección' },
-  fr: { share: 'Partager', note: 'Traduit de l’anglais par IA ; le plan anglais est l’original.', english: 'Lire en anglais', inSeries: 'Dans cette série', prev: '← Précédent', next: 'Suivant →', use: 'Utiliser cette leçon', study: 'Étudier {ref}', print: 'Imprimer le plan', series: 'Série {n}', enOnly: 'en anglais seulement', seriesNote: 'Les leçons traduites s’ouvrent en français ; les autres en anglais.', plan: 'Plan de lecture', planP: 'Recevez la suite de cette série par e-mail (en anglais), à partir d’ici.', planBtn: 'Commencer à cette leçon' },
-  de: { share: 'Teilen', note: 'Mit KI aus dem Englischen übersetzt; die englische Gliederung ist das Original.', english: 'Auf Englisch lesen', inSeries: 'In dieser Reihe', prev: '← Zurück', next: 'Weiter →', use: 'Diese Lektion verwenden', study: '{ref} studieren', print: 'Gliederung drucken', series: 'Reihe {n}', enOnly: 'nur auf Englisch', seriesNote: 'Übersetzte Lektionen öffnen sich auf Deutsch, die übrigen auf Englisch.', plan: 'Leseplan', planP: 'Den Rest dieser Reihe per E-Mail erhalten (auf Englisch), ab hier.', planBtn: 'Ab dieser Lektion beginnen' },
-  zh: { share: '分享', note: '由人工智能从英文翻译；英文大纲为原文。', english: '阅读英文版', inSeries: '本系列', prev: '← 上一课', next: '下一课 →', use: '使用本课', study: '研读{ref}', print: '打印大纲', series: '第{n}系列', enOnly: '仅有英文', seriesNote: '已翻译的课程以中文打开，其余以英文打开。', plan: '读经计划', planP: '从这里开始，通过电子邮件（英文）接收本系列其余课程。', planBtn: '从本课开始' },
-  'zh-TW': { share: '分享', note: '由人工智慧從英文翻譯；英文大綱為原文。', english: '閱讀英文版', inSeries: '本系列', prev: '← 上一課', next: '下一課 →', use: '使用本課', study: '研讀{ref}', print: '列印大綱', series: '第{n}系列', enOnly: '僅有英文', seriesNote: '已翻譯的課程以中文開啟，其餘以英文開啟。', plan: '讀經計畫', planP: '從這裡開始，透過電子郵件（英文）接收本系列其餘課程。', planBtn: '從本課開始',
+  es: { share: 'Compartir', note: 'Traducido del inglés con IA; el bosquejo en inglés es el original.', english: 'Leer en inglés', inSeries: 'En esta serie', prev: '← Anterior', next: 'Siguiente →', use: 'Usar esta lección', study: 'Estudiar {ref}', print: 'Imprimir bosquejo', series: 'Serie {n}', enOnly: 'solo en inglés', seriesNote: 'Las lecciones traducidas se abren en español; las demás, en inglés.', plan: 'Plan de lectura', planP: 'Reciba el resto de esta serie por correo, a partir de aquí.', planBtn: 'Empezar desde esta lección' },
+  fr: { share: 'Partager', note: 'Traduit de l’anglais par IA ; le plan anglais est l’original.', english: 'Lire en anglais', inSeries: 'Dans cette série', prev: '← Précédent', next: 'Suivant →', use: 'Utiliser cette leçon', study: 'Étudier {ref}', print: 'Imprimer le plan', series: 'Série {n}', enOnly: 'en anglais seulement', seriesNote: 'Les leçons traduites s’ouvrent en français ; les autres en anglais.', plan: 'Plan de lecture', planP: 'Recevez la suite de cette série par e-mail, à partir d’ici.', planBtn: 'Commencer à cette leçon' },
+  de: { share: 'Teilen', note: 'Mit KI aus dem Englischen übersetzt; die englische Gliederung ist das Original.', english: 'Auf Englisch lesen', inSeries: 'In dieser Reihe', prev: '← Zurück', next: 'Weiter →', use: 'Diese Lektion verwenden', study: '{ref} studieren', print: 'Gliederung drucken', series: 'Reihe {n}', enOnly: 'nur auf Englisch', seriesNote: 'Übersetzte Lektionen öffnen sich auf Deutsch, die übrigen auf Englisch.', plan: 'Leseplan', planP: 'Den Rest dieser Reihe per E-Mail erhalten, ab hier.', planBtn: 'Ab dieser Lektion beginnen' },
+  zh: { share: '分享', note: '由人工智能从英文翻译；英文大纲为原文。', english: '阅读英文版', inSeries: '本系列', prev: '← 上一课', next: '下一课 →', use: '使用本课', study: '研读{ref}', print: '打印大纲', series: '第{n}系列', enOnly: '仅有英文', seriesNote: '已翻译的课程以中文打开，其余以英文打开。', plan: '读经计划', planP: '从这里开始，通过电子邮件接收本系列其余课程。', planBtn: '从本课开始' },
+  'zh-TW': { share: '分享', note: '由人工智慧從英文翻譯；英文大綱為原文。', english: '閱讀英文版', inSeries: '本系列', prev: '← 上一課', next: '下一課 →', use: '使用本課', study: '研讀{ref}', print: '列印大綱', series: '第{n}系列', enOnly: '僅有英文', seriesNote: '已翻譯的課程以中文開啟，其餘以英文開啟。', plan: '讀經計畫', planP: '從這裡開始，透過電子郵件接收本系列其餘課程。', planBtn: '從本課開始',
     bible: '聖經引文：<cite>和合本</cite>（1919）。' },
-  pt: { share: 'Compartilhar', note: 'Traduzido do inglês com IA; o esboço em inglês é o original.', english: 'Ler em inglês', inSeries: 'Nesta série', prev: '← Anterior', next: 'Próxima →', use: 'Usar esta lição', study: 'Estudar {ref}', print: 'Imprimir esboço', series: 'Série {n}', enOnly: 'só em inglês', seriesNote: 'As lições traduzidas abrem em português; as demais, em inglês.', plan: 'Plano de leitura', planP: 'Receba o restante desta série por e-mail (em inglês), a partir daqui.', planBtn: 'Começar por esta lição' },
-  it: { share: 'Condividi', note: 'Tradotto dall’inglese con l’IA; lo schema inglese è l’originale.', english: 'Leggi in inglese', inSeries: 'In questa serie', prev: '← Precedente', next: 'Successiva →', use: 'Usa questa lezione', study: 'Studia {ref}', print: 'Stampa lo schema', series: 'Serie {n}', enOnly: 'solo in inglese', seriesNote: 'Le lezioni tradotte si aprono in italiano, le altre in inglese.', plan: 'Piano di lettura', planP: 'Ricevi il resto di questa serie per e-mail (in inglese), a partire da qui.', planBtn: 'Inizia da questa lezione' },
-  nl: { share: 'Delen', note: 'Met AI uit het Engels vertaald; de Engelse schets is het origineel.', english: 'Lees in het Engels', inSeries: 'In deze reeks', prev: '← Vorige', next: 'Volgende →', use: 'Deze les gebruiken', study: '{ref} bestuderen', print: 'Schets afdrukken', series: 'Reeks {n}', enOnly: 'alleen in het Engels', seriesNote: 'Vertaalde lessen openen in het Nederlands, de overige in het Engels.', plan: 'Leesplan', planP: 'Ontvang de rest van deze reeks per e-mail (in het Engels), vanaf hier.', planBtn: 'Beginnen bij deze les' },
-  pl: { share: 'Udostępnij', note: 'Przetłumaczono z angielskiego przy pomocy AI; oryginałem jest konspekt angielski.', english: 'Czytaj po angielsku', inSeries: 'W tej serii', prev: '← Poprzednia', next: 'Następna →', use: 'Użyj tej lekcji', study: 'Studiuj {ref}', print: 'Drukuj konspekt', series: 'Seria {n}', enOnly: 'tylko po angielsku', seriesNote: 'Przetłumaczone lekcje otwierają się po polsku, pozostałe po angielsku.', plan: 'Plan czytania', planP: 'Otrzymuj resztę tej serii e-mailem (po angielsku), zaczynając od tego miejsca.', planBtn: 'Zacznij od tej lekcji' },
-  uk: { share: 'Поділитися', note: 'Перекладено з англійської за допомогою ШІ; оригінал — англійський конспект.', english: 'Читати англійською', inSeries: 'У цій серії', prev: '← Попередній', next: 'Наступний →', use: 'Використати цей урок', study: 'Вивчати {ref}', print: 'Надрукувати конспект', series: 'Серія {n}', enOnly: 'лише англійською', seriesNote: 'Перекладені уроки відкриваються українською, інші — англійською.', plan: 'План читання', planP: 'Отримуйте решту цієї серії електронною поштою (англійською), починаючи звідси.', planBtn: 'Почати з цього уроку' },
-  vi: { share: 'Chia sẻ', note: 'Được dịch từ tiếng Anh bằng AI; dàn ý tiếng Anh là bản gốc.', english: 'Đọc bằng tiếng Anh', inSeries: 'Trong loạt bài này', prev: '← Bài trước', next: 'Bài sau →', use: 'Dùng bài học này', study: 'Nghiên cứu {ref}', print: 'In dàn ý', series: 'Loạt bài {n}', enOnly: 'chỉ có tiếng Anh', seriesNote: 'Các bài đã dịch mở bằng tiếng Việt; các bài khác bằng tiếng Anh.', plan: 'Kế hoạch đọc', planP: 'Nhận phần còn lại của loạt bài này qua email (bằng tiếng Anh), bắt đầu từ đây.', planBtn: 'Bắt đầu từ bài này' },
-  sw: { share: 'Shiriki', note: 'Imetafsiriwa kutoka Kiingereza kwa AI; muhtasari wa Kiingereza ndio asili.', english: 'Soma kwa Kiingereza', inSeries: 'Katika mfululizo huu', prev: '← Iliyotangulia', next: 'Inayofuata →', use: 'Tumia somo hili', study: 'Jifunze {ref}', print: 'Chapisha muhtasari', series: 'Mfululizo {n}', enOnly: 'kwa Kiingereza tu', seriesNote: 'Masomo yaliyotafsiriwa yanafunguka kwa Kiswahili; mengine kwa Kiingereza.', plan: 'Mpango wa kusoma', planP: 'Pokea masomo yaliyobaki ya mfululizo huu kwa barua pepe (kwa Kiingereza), kuanzia hapa.', planBtn: 'Anza kwa somo hili',
+  pt: { share: 'Compartilhar', note: 'Traduzido do inglês com IA; o esboço em inglês é o original.', english: 'Ler em inglês', inSeries: 'Nesta série', prev: '← Anterior', next: 'Próxima →', use: 'Usar esta lição', study: 'Estudar {ref}', print: 'Imprimir esboço', series: 'Série {n}', enOnly: 'só em inglês', seriesNote: 'As lições traduzidas abrem em português; as demais, em inglês.', plan: 'Plano de leitura', planP: 'Receba o restante desta série por e-mail, a partir daqui.', planBtn: 'Começar por esta lição' },
+  it: { share: 'Condividi', note: 'Tradotto dall’inglese con l’IA; lo schema inglese è l’originale.', english: 'Leggi in inglese', inSeries: 'In questa serie', prev: '← Precedente', next: 'Successiva →', use: 'Usa questa lezione', study: 'Studia {ref}', print: 'Stampa lo schema', series: 'Serie {n}', enOnly: 'solo in inglese', seriesNote: 'Le lezioni tradotte si aprono in italiano, le altre in inglese.', plan: 'Piano di lettura', planP: 'Ricevi il resto di questa serie per e-mail, a partire da qui.', planBtn: 'Inizia da questa lezione' },
+  nl: { share: 'Delen', note: 'Met AI uit het Engels vertaald; de Engelse schets is het origineel.', english: 'Lees in het Engels', inSeries: 'In deze reeks', prev: '← Vorige', next: 'Volgende →', use: 'Deze les gebruiken', study: '{ref} bestuderen', print: 'Schets afdrukken', series: 'Reeks {n}', enOnly: 'alleen in het Engels', seriesNote: 'Vertaalde lessen openen in het Nederlands, de overige in het Engels.', plan: 'Leesplan', planP: 'Ontvang de rest van deze reeks per e-mail, vanaf hier.', planBtn: 'Beginnen bij deze les' },
+  pl: { share: 'Udostępnij', note: 'Przetłumaczono z angielskiego przy pomocy AI; oryginałem jest konspekt angielski.', english: 'Czytaj po angielsku', inSeries: 'W tej serii', prev: '← Poprzednia', next: 'Następna →', use: 'Użyj tej lekcji', study: 'Studiuj {ref}', print: 'Drukuj konspekt', series: 'Seria {n}', enOnly: 'tylko po angielsku', seriesNote: 'Przetłumaczone lekcje otwierają się po polsku, pozostałe po angielsku.', plan: 'Plan czytania', planP: 'Otrzymuj resztę tej serii e-mailem, zaczynając od tego miejsca.', planBtn: 'Zacznij od tej lekcji' },
+  uk: { share: 'Поділитися', note: 'Перекладено з англійської за допомогою ШІ; оригінал — англійський конспект.', english: 'Читати англійською', inSeries: 'У цій серії', prev: '← Попередній', next: 'Наступний →', use: 'Використати цей урок', study: 'Вивчати {ref}', print: 'Надрукувати конспект', series: 'Серія {n}', enOnly: 'лише англійською', seriesNote: 'Перекладені уроки відкриваються українською, інші — англійською.', plan: 'План читання', planP: 'Отримуйте решту цієї серії електронною поштою, починаючи звідси.', planBtn: 'Почати з цього уроку' },
+  vi: { share: 'Chia sẻ', note: 'Được dịch từ tiếng Anh bằng AI; dàn ý tiếng Anh là bản gốc.', english: 'Đọc bằng tiếng Anh', inSeries: 'Trong loạt bài này', prev: '← Bài trước', next: 'Bài sau →', use: 'Dùng bài học này', study: 'Nghiên cứu {ref}', print: 'In dàn ý', series: 'Loạt bài {n}', enOnly: 'chỉ có tiếng Anh', seriesNote: 'Các bài đã dịch mở bằng tiếng Việt; các bài khác bằng tiếng Anh.', plan: 'Kế hoạch đọc', planP: 'Nhận phần còn lại của loạt bài này qua email, bắt đầu từ đây.', planBtn: 'Bắt đầu từ bài này' },
+  sw: { share: 'Shiriki', note: 'Imetafsiriwa kutoka Kiingereza kwa AI; muhtasari wa Kiingereza ndio asili.', english: 'Soma kwa Kiingereza', inSeries: 'Katika mfululizo huu', prev: '← Iliyotangulia', next: 'Inayofuata →', use: 'Tumia somo hili', study: 'Jifunze {ref}', print: 'Chapisha muhtasari', series: 'Mfululizo {n}', enOnly: 'kwa Kiingereza tu', seriesNote: 'Masomo yaliyotafsiriwa yanafunguka kwa Kiswahili; mengine kwa Kiingereza.', plan: 'Mpango wa kusoma', planP: 'Pokea masomo yaliyobaki ya mfululizo huu kwa barua pepe, kuanzia hapa.', planBtn: 'Anza kwa somo hili',
     bible: 'Nukuu za Biblia: <cite>Neno: Biblia Takatifu</cite> © Biblica, Inc., <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.' },
-  ht: { share: 'Pataje', note: 'Tradui soti nan angle avèk IA; plan an angle a se orijinal la.', english: 'Li l an angle', inSeries: 'Nan seri sa a', prev: '← Anvan', next: 'Apre →', use: 'Sèvi ak leson sa a', study: 'Etidye {ref}', print: 'Enprime plan an', series: 'Seri {n}', enOnly: 'an angle sèlman', seriesNote: 'Leson ki tradui yo louvri an kreyòl; lòt yo an angle.', plan: 'Plan lekti', planP: 'Resevwa rès seri sa a pa imèl (an angle), kòmanse isit la.', planBtn: 'Kòmanse ak leson sa a' },
-  hi: { share: 'साझा करें', note: 'यह रूपरेखा अंग्रेज़ी से AI द्वारा अनूदित है; अंग्रेज़ी रूपरेखा मूल है।', english: 'अंग्रेज़ी में पढ़ें', inSeries: 'इस शृंखला में', prev: '← पिछला', next: 'अगला →', use: 'इस पाठ का उपयोग करें', study: '{ref} का अध्ययन करें', print: 'रूपरेखा छापें', series: 'शृंखला {n}', enOnly: 'केवल अंग्रेज़ी में', seriesNote: 'जिन पाठों का हिन्दी अनुवाद है वे हिन्दी में खुलते हैं; बाकी अंग्रेज़ी में।', plan: 'पठन योजना', planP: 'इस शृंखला के बाकी पाठ ईमेल से (अंग्रेज़ी में), यहाँ से आरम्भ करके।', planBtn: 'इस पाठ से आरम्भ करें',
+  ht: { share: 'Pataje', note: 'Tradui soti nan angle avèk IA; plan an angle a se orijinal la.', english: 'Li l an angle', inSeries: 'Nan seri sa a', prev: '← Anvan', next: 'Apre →', use: 'Sèvi ak leson sa a', study: 'Etidye {ref}', print: 'Enprime plan an', series: 'Seri {n}', enOnly: 'an angle sèlman', seriesNote: 'Leson ki tradui yo louvri an kreyòl; lòt yo an angle.', plan: 'Plan lekti', planP: 'Resevwa rès seri sa a pa imèl, kòmanse isit la.', planBtn: 'Kòmanse ak leson sa a' },
+  hi: { share: 'साझा करें', note: 'यह रूपरेखा अंग्रेज़ी से AI द्वारा अनूदित है; अंग्रेज़ी रूपरेखा मूल है।', english: 'अंग्रेज़ी में पढ़ें', inSeries: 'इस शृंखला में', prev: '← पिछला', next: 'अगला →', use: 'इस पाठ का उपयोग करें', study: '{ref} का अध्ययन करें', print: 'रूपरेखा छापें', series: 'शृंखला {n}', enOnly: 'केवल अंग्रेज़ी में', seriesNote: 'जिन पाठों का हिन्दी अनुवाद है वे हिन्दी में खुलते हैं; बाकी अंग्रेज़ी में।', plan: 'पठन योजना', planP: 'इस शृंखला के बाकी पाठ ईमेल से, यहाँ से आरम्भ करके।', planBtn: 'इस पाठ से आरम्भ करें',
     bible: 'बाइबल के उद्धरण: <cite>पवित्र बाइबल, इंडियन रिवाइज्ड वर्ज़न (IRV) हिन्दी</cite>, 2019, Bridge Connectivity Solutions, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>।' },
-  ta: { share: 'பகிர்', note: 'இந்தக் குறிப்புரை AI மூலம் ஆங்கிலத்திலிருந்து மொழிபெயர்க்கப்பட்டது; ஆங்கிலக் குறிப்புரையே மூலம்.', english: 'ஆங்கிலத்தில் வாசியுங்கள்', inSeries: 'இந்தத் தொடரில்', prev: '← முந்தையது', next: 'அடுத்தது →', use: 'இந்தப் பாடத்தைப் பயன்படுத்துங்கள்', study: 'ஆய்வு செய்யுங்கள்: {ref}', print: 'குறிப்புரையை அச்சிடுங்கள்', series: 'தொடர் {n}', enOnly: 'ஆங்கிலத்தில் மட்டும்', seriesNote: 'மொழிபெயர்க்கப்பட்ட பாடங்கள் தமிழில் திறக்கும்; மற்றவை ஆங்கிலத்தில்.', plan: 'வாசிப்புத் திட்டம்', planP: 'இந்தத் தொடரின் மீதமுள்ள பாடங்களை இங்கிருந்து தொடங்கி மின்னஞ்சலில் (ஆங்கிலத்தில்) பெறுங்கள்.', planBtn: 'இந்தப் பாடத்திலிருந்து தொடங்குங்கள்',
+  ta: { share: 'பகிர்', note: 'இந்தக் குறிப்புரை AI மூலம் ஆங்கிலத்திலிருந்து மொழிபெயர்க்கப்பட்டது; ஆங்கிலக் குறிப்புரையே மூலம்.', english: 'ஆங்கிலத்தில் வாசியுங்கள்', inSeries: 'இந்தத் தொடரில்', prev: '← முந்தையது', next: 'அடுத்தது →', use: 'இந்தப் பாடத்தைப் பயன்படுத்துங்கள்', study: 'ஆய்வு செய்யுங்கள்: {ref}', print: 'குறிப்புரையை அச்சிடுங்கள்', series: 'தொடர் {n}', enOnly: 'ஆங்கிலத்தில் மட்டும்', seriesNote: 'மொழிபெயர்க்கப்பட்ட பாடங்கள் தமிழில் திறக்கும்; மற்றவை ஆங்கிலத்தில்.', plan: 'வாசிப்புத் திட்டம்', planP: 'இந்தத் தொடரின் மீதமுள்ள பாடங்களை இங்கிருந்து தொடங்கி மின்னஞ்சலில் பெறுங்கள்.', planBtn: 'இந்தப் பாடத்திலிருந்து தொடங்குங்கள்',
     bible: 'வேதாகம மேற்கோள்கள்: <cite>இண்டியன் ரிவைஸ்டு வெர்ஸன் (IRV) தமிழ்</cite>, 2019, Bridge Connectivity Solutions, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.' },
-  te: { share: 'షేర్ చేయండి', note: 'ఈ రూపురేఖ AI సహాయంతో ఇంగ్లీషు నుండి అనువదించబడింది; ఇంగ్లీషు రూపురేఖే మూలం.', english: 'ఇంగ్లీషులో చదవండి', inSeries: 'ఈ శ్రేణిలో', prev: '← మునుపటిది', next: 'తరువాతిది →', use: 'ఈ పాఠాన్ని ఉపయోగించండి', study: '{ref} అధ్యయనం చేయండి', print: 'రూపురేఖను ముద్రించండి', series: 'శ్రేణి {n}', enOnly: 'ఇంగ్లీషులో మాత్రమే', seriesNote: 'అనువదించిన పాఠాలు తెలుగులో తెరుచుకుంటాయి; మిగతావి ఇంగ్లీషులో.', plan: 'పఠన ప్రణాళిక', planP: 'ఈ శ్రేణిలోని మిగతా పాఠాలను ఇక్కడి నుండి మొదలుపెట్టి ఈమెయిల్‌లో (ఇంగ్లీషులో) పొందండి.', planBtn: 'ఈ పాఠం నుండి ప్రారంభించండి',
+  te: { share: 'షేర్ చేయండి', note: 'ఈ రూపురేఖ AI సహాయంతో ఇంగ్లీషు నుండి అనువదించబడింది; ఇంగ్లీషు రూపురేఖే మూలం.', english: 'ఇంగ్లీషులో చదవండి', inSeries: 'ఈ శ్రేణిలో', prev: '← మునుపటిది', next: 'తరువాతిది →', use: 'ఈ పాఠాన్ని ఉపయోగించండి', study: '{ref} అధ్యయనం చేయండి', print: 'రూపురేఖను ముద్రించండి', series: 'శ్రేణి {n}', enOnly: 'ఇంగ్లీషులో మాత్రమే', seriesNote: 'అనువదించిన పాఠాలు తెలుగులో తెరుచుకుంటాయి; మిగతావి ఇంగ్లీషులో.', plan: 'పఠన ప్రణాళిక', planP: 'ఈ శ్రేణిలోని మిగతా పాఠాలను ఇక్కడి నుండి మొదలుపెట్టి ఈమెయిల్‌లో పొందండి.', planBtn: 'ఈ పాఠం నుండి ప్రారంభించండి',
     bible: 'లేఖన ఉల్లేఖనాలు: <cite>ఇండియన్ రివైజ్డ్ వెర్షన్ (IRV) తెలుగు</cite>, 2019, Bridge Connectivity Solutions, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.' },
-  ko: { share: '공유하기', note: '영어 원문을 AI로 번역했습니다. 원본은 영어 개요입니다.', english: '영어로 읽기', inSeries: '이 시리즈의 공과', prev: '← 이전 공과', next: '다음 공과 →', use: '이 공과 활용하기', study: '{ref} 공부하기', print: '개요 인쇄', series: '시리즈 {n}', enOnly: '영어로만 제공', seriesNote: '번역된 공과는 한국어로, 나머지는 영어로 열립니다.', plan: '읽기 계획', planP: '이 시리즈의 나머지 공과를 여기서부터 이메일로(영어) 받으십시오.', planBtn: '이 공과부터 시작하기',
+  ko: { share: '공유하기', note: '영어 원문을 AI로 번역했습니다. 원본은 영어 개요입니다.', english: '영어로 읽기', inSeries: '이 시리즈의 공과', prev: '← 이전 공과', next: '다음 공과 →', use: '이 공과 활용하기', study: '{ref} 공부하기', print: '개요 인쇄', series: '시리즈 {n}', enOnly: '영어로만 제공', seriesNote: '번역된 공과는 한국어로, 나머지는 영어로 열립니다.', plan: '읽기 계획', planP: '이 시리즈의 나머지 공과를 여기서부터 이메일로 받으십시오.', planBtn: '이 공과부터 시작하기',
     bible: '성경 인용: <cite>개역한글판</cite>(1961).' },
-  am: { share: 'አጋራ', note: 'ከእንግሊዝኛው በሰው ሠራሽ አስተውሎት (AI) የተተረጎመ ነው፤ ዋናው የእንግሊዝኛው አስተዋጽኦ ነው።', english: 'በእንግሊዝኛ ያንብቡ', inSeries: 'በዚህ ተከታታይ ውስጥ', prev: '← ያለፈው ትምህርት', next: 'የሚቀጥለው ትምህርት →', use: 'ይህን ትምህርት ይጠቀሙ', study: 'ያጥኑ፦ {ref}', print: 'አስተዋጽኦውን ያትሙ', series: 'ተከታታይ {n}', enOnly: 'በእንግሊዝኛ ብቻ', seriesNote: 'የተተረጎሙት ትምህርቶች በአማርኛ፣ የቀሩት በእንግሊዝኛ ይከፈታሉ።', plan: 'የንባብ ዕቅድ', planP: 'የዚህን ተከታታይ ቀሪ ትምህርቶች ከዚህ ጀምሮ በኢሜይል (በእንግሊዝኛ) ይቀበሉ።', planBtn: 'ከዚህ ትምህርት ይጀምሩ',
+  am: { share: 'አጋራ', note: 'ከእንግሊዝኛው በሰው ሠራሽ አስተውሎት (AI) የተተረጎመ ነው፤ ዋናው የእንግሊዝኛው አስተዋጽኦ ነው።', english: 'በእንግሊዝኛ ያንብቡ', inSeries: 'በዚህ ተከታታይ ውስጥ', prev: '← ያለፈው ትምህርት', next: 'የሚቀጥለው ትምህርት →', use: 'ይህን ትምህርት ይጠቀሙ', study: 'ያጥኑ፦ {ref}', print: 'አስተዋጽኦውን ያትሙ', series: 'ተከታታይ {n}', enOnly: 'በእንግሊዝኛ ብቻ', seriesNote: 'የተተረጎሙት ትምህርቶች በአማርኛ፣ የቀሩት በእንግሊዝኛ ይከፈታሉ።', plan: 'የንባብ ዕቅድ', planP: 'የዚህን ተከታታይ ቀሪ ትምህርቶች ከዚህ ጀምሮ በኢሜይል ይቀበሉ።', planBtn: 'ከዚህ ትምህርት ይጀምሩ',
     bible: 'የመጽሐፍ ቅዱስ ጥቅሶች፦ <cite>የአማርኛ ULB (የተሻሻለ)</cite>፣ <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>።' },
-  ar: { share: 'مشاركة', note: 'تُرجم من الإنجليزية بالذكاء الاصطناعي؛ المخطط الإنجليزي هو الأصل.', english: 'اقرأ بالإنجليزية', inSeries: 'في هذه السلسلة', prev: '→ السابق', next: 'التالي ←', use: 'استخدم هذا الدرس', study: 'ادرس {ref}', print: 'اطبع المخطط', series: 'السلسلة {n}', enOnly: 'بالإنجليزية فقط', seriesNote: 'الدروس المترجمة تُفتح بالعربية، والباقي بالإنجليزية.', plan: 'خطة القراءة', planP: 'استلم بقية هذه السلسلة بالبريد الإلكتروني (بالإنجليزية) بدءًا من هنا.', planBtn: 'ابدأ من هذا الدرس' },
+  ar: { share: 'مشاركة', note: 'تُرجم من الإنجليزية بالذكاء الاصطناعي؛ المخطط الإنجليزي هو الأصل.', english: 'اقرأ بالإنجليزية', inSeries: 'في هذه السلسلة', prev: '→ السابق', next: 'التالي ←', use: 'استخدم هذا الدرس', study: 'ادرس {ref}', print: 'اطبع المخطط', series: 'السلسلة {n}', enOnly: 'بالإنجليزية فقط', seriesNote: 'الدروس المترجمة تُفتح بالعربية، والباقي بالإنجليزية.', plan: 'خطة القراءة', planP: 'استلم بقية هذه السلسلة بالبريد الإلكتروني بدءًا من هنا.', planBtn: 'ابدأ من هذا الدرس' },
 };
 // Book names in each language, from the Study Tools' language packs (study/i18n.js), for headings like "रोमियों 1".
 const TR_BOOKS = {};
@@ -594,6 +594,62 @@ function verseWidget(lang, S) {
     `<script type="application/json" id="hvData">${JSON.stringify(items).replace(/</g, '\\u003c')}</script></aside>`;
 }
 
+/* Dick, Dec 18, 2026: a short notice on each language's home page saying what is in that language and what is still
+   English only. The facts come from the data, so the notice stays true as content grows: Bibles from the Study Tools'
+   version list (study/app.js), commentaries in a language from the Study Tools' meta.json (cached in .cache), lesson
+   outlines from the translations loaded for this build, lesson emails from backend/Code.gs, sermons from build/sermons.mjs.
+   The wording is in build/home-notice-i18n.json. */
+let HOME_FACTS = null;
+async function loadHomeFacts() {
+  const words = JSON.parse(await readFile(join(ROOT, 'build', 'home-notice-i18n.json'), 'utf8'));
+  // Bibles: the Study Tools' LIVE list ({ id: "LSG", name: "…", …, lang: "fr" }, one per line)
+  const app = await readFile(join(ROOT, 'study', 'app.js'), 'utf8');
+  const live = app.slice(app.indexOf('var LIVE = ['), app.indexOf('\n  ];', app.indexOf('var LIVE = [')));
+  const bibles = {};
+  for (const m of live.matchAll(/\{ id: "[^"]+",[^\n]*?lang: "([^"]+)"/g)) bibles[m[1]] = (bibles[m[1]] || 0) + 1;
+  // Lesson emails in the reader's language: the languages backend/Code.gs has email wording for
+  const gs = await readFile(join(ROOT, 'backend', 'Code.gs'), 'utf8');
+  const at = gs.indexOf('const EMAIL_STR_ = ');
+  const emails = new Set(at < 0 ? [] : Object.keys(JSON.parse(gs.slice(at + 'const EMAIL_STR_ = '.length, gs.indexOf('\n};', at) + 2))));
+  // Commentaries with a language of their own (Rieger, the Kanttekeningen …); the last good copy if the site can't be reached
+  const metaFile = join(ROOT, '.cache', 'study-meta.json');
+  let comms = [];
+  try {
+    const meta = await getJson(SITE + '/study/data/meta.json', 2);
+    comms = (meta.commentaries || []).filter((c) => c.lang && c.lang !== 'en').map((c) => ({ lang: c.lang, name: c.name.replace(/\s*\([^)]*\)\s*$/, '') }));
+    await mkdir(dirname(metaFile), { recursive: true });
+    await writeFile(metaFile, JSON.stringify(comms));
+  } catch (e) {
+    if (existsSync(metaFile)) comms = JSON.parse(await readFile(metaFile, 'utf8'));
+    else console.log('Home notice: commentary list unavailable (' + e.message + ')');
+  }
+  HOME_FACTS = { words, bibles, emails, comms };
+}
+
+function homeNotice(lang, all) {
+  if (lang === 'en' || !HOME_FACTS) return '';
+  const N = HOME_FACTS.words[lang];
+  if (!N) throw new Error(`build/home-notice-i18n.json has no wording for ${lang}`);
+  const num = (n) => new Intl.NumberFormat(locale(lang)).format(n);
+  const base = lang.split('-')[0];   // pt-PT reads the Portuguese Bibles, zh-TW the Chinese ones
+  const here = [N.site], en = [];
+  if (HOME_FACTS.bibles[base]) here.push(fmt(N.bibles, num(HOME_FACTS.bibles[base])));
+  const nTr = all.filter((l) => l.tr && l.tr[lang]).length;
+  if (nTr && nTr >= all.length) here.push(fmt(N.lessonsAll, num(all.length)));
+  else if (nTr) { here.push(fmt(N.lessonsSome, num(nTr), num(all.length))); en.push(N.lessonsNotYetEn); }
+  else en.push(N.lessonsEn);
+  (nTr && HOME_FACTS.emails.has(lang) ? here : en).push(N.emails);
+  const native = NATIVE.filter((n) => n.in[lang]).reduce((a, n) => a + n.count, 0);
+  const translated = Object.values(TRANSLATED[lang] || {}).reduce((a, n) => a + n, 0);
+  if (native) here.push(fmt(N.sermonsHere, num(native)));
+  if (translated) here.push(fmt(N.sermonsTr, num(translated)));
+  const own = HOME_FACTS.comms.filter((c) => c.lang === base);
+  if (own.length) here.push(fmt(N.comm, own.map((c) => c.name).join(', ')));
+  en.push(own.length ? N.commOtherEn : N.commEn, N.wordsEn, native || translated ? N.sermonsMostEn : N.sermonsEn);
+  const card = (h, items) => `<div class="card other-lang"><h3>${esc(h)}</h3><ul>${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>`;
+  return `<section class="other-langs home-langs">${card(N.inH, here)}${card(N.enH, en)}</section>`;
+}
+
 function homePage(lib, all, lang = 'en') {
   const S = strings(lang);
   const P = prefix(lang);
@@ -625,6 +681,7 @@ function homePage(lib, all, lang = 'en') {
     `<a class="card home-card" href="${P}/subscribe/"><span class="eyebrow">${esc(S.readingPlan)}</span><h2>${esc(S.cPlansH)}</h2>` +
     `<p>${esc(S.cPlansP)}</p><span class="go">${esc(S.cPlansGo)}</span></a>` +
     '</div>';
+  body += homeNotice(lang, all);
   if (dated.length) {
     body += `<section class="home-recent"><div class="home-h"><h2>${esc(S.recent)}</h2><a href="${P}/lessons/">${esc(S.allLessons)}</a></div>` +
       '<ul class="card lesson-list">' + dated.slice(0, 5).map((l) => lessonRow(l, true, lang)).join('') + '</ul></section>';
@@ -1000,6 +1057,7 @@ async function main() {
   if (process.env.SKIP_OG !== '1') OG = await buildOgImages(cards, OG_CACHE, join(OUT, 'og'));
 
   await checkBios();
+  await loadHomeFacts();
   // Home, Lessons, Reading plan and About in every interface language (/, /es/, /fr/ … /pt-pt/).
   for (const { code } of LANGS) {
     const P = prefix(code);
