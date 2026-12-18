@@ -145,6 +145,14 @@ export const NATIVE = [
   { id: 'sung', years: '1901–1944', count: 1, bio: 'zh-tw', bioIn: { zh: 'zh' }, in: {
     'zh-TW': { name: '宋尚節', blurb: '二十世紀中國最著名的奮興佈道家。他親撰的講稿不多，講道多由聽眾記錄刊於教會報刊；此處收錄可自由使用的聽眾錄文一篇。' },
     zh: { name: '宋尚节', blurb: '二十世纪中国最著名的奋兴布道家。他亲撰的讲稿不多，讲道多由听众记录刊于教会报刊；此处收录可自由使用的听众录文一篇（原文为繁体字）。' } } },
+  { id: 'galiatovsky', years: 'бл. 1620–1688', yearsEn: 'c. 1620–1688', count: 1, bio: 'uk', in: {
+    uk: { name: 'Іоаникій Галятовський', blurb: 'Архімандрит, ректор Києво-Могилянської колегії, автор першого українського підручника гомілетики. Проповідь на свято Покрови з «Ключа разумѣнія» (1659), з сучасним перекладом.' } } },
+  { id: 'baranovych', years: '1620–1693', count: 2, bio: 'uk', in: {
+    uk: { name: 'Лазар Баранович', blurb: 'Архієпископ Чернігівський, проповідник і поет. Дві проповіді з «Труб словес проповѣдных» (1674), з сучасним перекладом.' } } },
+  { id: 'radyvylovsky', years: '† 1688', yearsEn: 'd. 1688', count: 1, bio: 'uk', in: {
+    uk: { name: 'Антоній Радивиловський', blurb: 'Ігумен Києво-Миколаївського монастиря, проповідник Києво-Печерської лаври. «Слово часу війни», з сучасним перекладом.' } } },
+  { id: 'tuptalo', years: '1651–1709', count: 1, bio: 'uk', in: {
+    uk: { name: 'Димитрій Туптало', blurb: 'Святитель Димитрій Ростовський, київський проповідник і укладач «Четьї-Мінеї». Надгробне слово «Пирамис» (1685), з сучасним перекладом.' } } },
   { id: 'bernardino', years: '1380–1444', count: 45, bio: 'it', in: {
     it: { name: 'San Bernardino da Siena', blurb: 'Frate francescano dell’Osservanza e uno dei più grandi predicatori popolari d’Italia. Le quarantacinque <cite>Prediche volgari</cite> tenute in Piazza del Campo a Siena nel 1427, nell’edizione Banchi (1880–1888).' } } },
   { id: 'savonarola', years: '1452–1498', count: 39, bio: 'it', in: {

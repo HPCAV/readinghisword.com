@@ -865,7 +865,7 @@ function sermonsPage(lang = 'en') {
   const list = (cards, cls = '') => `<div class="preacher-list${cls}">` + cards.join('') + '</div>';   // compact: many preachers (nl)
   // English hub: the preachers who preached in the site's other languages, by language, after the English ones
   const OTHER = { es: ['Spanish', 'Español', 'es'], pt: ['Portuguese', 'Português', 'pt'], fr: ['French', 'Français', 'fr'], de: ['German', 'Deutsch', 'de'],
-    nl: ['Dutch', 'Nederlands', 'nl'], it: ['Italian', 'Italiano', 'it'], pl: ['Polish', 'Polski', 'pl'], ru: ['Russian', 'Русский', 'ru'], 'zh-tw': ['Chinese', '中文', 'zh-TW'] };
+    nl: ['Dutch', 'Nederlands', 'nl'], it: ['Italian', 'Italiano', 'it'], pl: ['Polish', 'Polski', 'pl'], uk: ['Ukrainian', 'Українська', 'uk'], ru: ['Russian', 'Русский', 'ru'], 'zh-tw': ['Chinese', '中文', 'zh-TW'] };
   const others = lang !== 'en' ? '' : `<h2 class="sermons-sec">${esc(S.sermonsOtherH)}</h2><p class="sermons-sec-p">${esc(S.sermonsOtherP)}</p><div class="other-langs">` +
     Object.entries(OTHER).map(([dir, [enName, own, code]]) => {
       const ps = NATIVE.filter((n) => n.bio === dir);
