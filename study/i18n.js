@@ -871,7 +871,7 @@
   });
   // Menu order (Dick, Dec 12, 2026): English first, then languages grouped by region:
   // Europe, the Americas, Africa and the Middle East, Asia. Unlisted codes go at the end.
-  var ORDER = ["en", "es", "pt-PT", "fr", "it", "de", "nl", "pl", "uk", "ru", "pt", "ht", "sw", "am", "yo", "ar", "hi", "ta", "te", "zh", "zh-TW", "ko", "vi", "tl"];
+  var ORDER = ["en", "es", "pt-PT", "pt", "fr", "it", "de", "nl", "pl", "uk", "ru", "ht", "sw", "am", "yo", "ar", "hi", "ta", "te", "zh", "zh-TW", "ko", "vi", "tl"];
   LANGS.sort(function (a, b) {
     var i = ORDER.indexOf(a.code), j = ORDER.indexOf(b.code);
     return (i < 0 ? 999 : i) - (j < 0 ? 999 : j);
