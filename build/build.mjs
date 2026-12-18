@@ -793,7 +793,7 @@ function aboutPage(lang = 'en') {
     `<h2 class="about-h">${esc(S.aboutAuthor)}</h2>` +
     '<div class="author"><img src="/dick-clark.jpg" alt="Dick Clark" width="220" height="220">' +
     '<div><p><strong>Dick Clark</strong></p>' +
-    `<p><a href="/study/commentators/dick-clark.html"${lang !== 'en' ? ' hreflang="en"' : ''}>${esc(S.readBio)}</a>${S.bioEn ? ' ' + esc(S.bioEn) : ''}</p></div></div>` +
+    `<p><a href="/study/commentators/${lang === 'en' ? '' : lang.toLowerCase() + '/'}dick-clark.html">${esc(S.readBio)}</a></p></div></div>` +
     `<h2 class="about-h">${esc(S.pdH)}</h2>` +
     `<p>${S.pdP.replace('{cc0}', CC0_FULL)}</p>` +
     '</article>';
