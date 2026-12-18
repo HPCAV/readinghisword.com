@@ -23,7 +23,14 @@ for l in lines:
         return fixes.get(str(n), w)
     out.append(HEB.sub(rep, l))
 # previous leaf's last entry, for a 'cont' block
-prev = json.load(open(f'{TX}/leaf-{leaf-1:03d}.json'))['entries'][-1]
+# (if that leaf is not proofread yet, look the continued head up instead; fix the 'cont' line when it is)
+pp = f'{TX}/leaf-{leaf-1:03d}.json'
+if os.path.exists(pp): prev = json.load(open(pp))['entries'][-1]
+else:
+    ch = next((re.sub(r'^[IVX]+\.\s*', '', l[2:].split('|')[3].strip()) for l in out if l.startswith('@@ cont')), '?')
+    ce = [e for k, e in (find(ch) if ch != '?' else []) if k == 'EXACT']
+    prev = {'head': ch, 'strongs': [ce[0]['n']] if len(ce) == 1 else [], 'match': 'exact' if len(ce) == 1 else 'none'}
+    print(f'note: leaf-{leaf-1:03d}.json missing; cont head {ch} -> {prev["strongs"] or "no single exact match"}')
 last = int(prev['strongs'][-1][1:5]) if prev['strongs'] else 0
 res = []; notes = []
 for l in out:
