@@ -1,0 +1,164 @@
+{
+"ui": {
+"study": "Bijbelstudie",
+"sermons": "Preken",
+"commons": "Afbeelding op Wikimedia Commons",
+"trad": "Traditie",
+"onsite": "Preken op deze site",
+"read": "Lezen",
+"readLink": "Preken van {0} (in het Engels), per Bijbelgedeelte",
+"lic": "Licentie",
+"pd": "Publiek domein",
+"back": "← Terug naar Preken"
+},
+"p": {
+"spurgeon": {
+"name": "Charles Haddon Spurgeon",
+"years": "1834–1892",
+"blurb": "De ‘prins der predikers’, predikant van het Metropolitan Tabernacle in Londen. Zijn preken uit <cite>The New Park Street Pulpit</cite> en <cite>The Metropolitan Tabernacle Pulpit</cite>; 1257 staan hier in de bewoording van de oorspronkelijke uitgave, de overige openen bij de Christian Classics Ethereal Library.",
+"lede": "De ‘prins der predikers’, van wie meer dan zestig jaar lang elke week een preek werd gedrukt.",
+"alt": "Geschilderd portret van Charles Haddon Spurgeon",
+"cap": "Charles Haddon Spurgeon, portret door Alexander Melville, 1885.",
+"body": [
+"Charles Spurgeon werd geboren in Kelvedon in het Engelse graafschap Essex en groeide deels op in het huis van zijn grootvader, een congregationalistische predikant. In januari 1850 schuilde hij voor een sneeuwstorm in een kapel van de Primitive Methodists in Colchester en hoorde daar een lekenprediker aandringen op Jesaja 45:22, ‘Wendt u naar Mij toe, wordt behouden, alle gij einden der aarde’; toen stelde hij zijn vertrouwen op Christus. Die lente werd hij als gelovige gedoopt en werd hij baptist.",
+"Op zijn zeventiende was hij voorganger van een dorpskapel in Waterbeach, bij Cambridge. In 1854, op zijn negentiende, werd hij beroepen naar de New Park Street Chapel in Southwark (Londen), de gemeente die John Gill een eeuw eerder had gediend. Al snel was geen zaal groot genoeg voor de menigten, en in 1861 betrok de gemeente het Metropolitan Tabernacle, met ongeveer zesduizend zitplaatsen. Hij bleef er zijn hele verdere leven voorganger.",
+"Naast het preken stichtte hij het Pastors’ College om predikanten op te leiden en het weeshuis van Stockwell, en schreef hij <cite>The Treasury of David</cite> over de Psalmen. In de ‘Downgrade-controverse’ van 1887 verliet hij de Baptist Union om wat hij zag als haar afdrijven van het gezag van de Schrift. Hij overleed in 1892 in Menton, in Zuid-Frankrijk.",
+"Vanaf 1855 werd elke week een preek van hem gedrukt, eerst als <cite>The New Park Street Pulpit</cite> en daarna als <cite>The Metropolitan Tabernacle Pulpit</cite>; de reeks groeide uit tot drieënzestig delen en liep nog lang na zijn dood door."
+],
+"trad": "Particular Baptist (gereformeerd baptistisch)",
+"onsite": "<cite>The New Park Street Pulpit</cite> en <cite>The Metropolitan Tabernacle Pulpit</cite>"
+},
+"maclaren": {
+"name": "Alexander Maclaren",
+"years": "1826–1910",
+"blurb": "Baptistenpredikant in Manchester. Preken en uitleg uit zijn <cite>Expositions of Holy Scripture</cite>, die de hele Bijbel doorlopen.",
+"lede": "Vijfenveertig jaar predikant van de Union Chapel in Manchester en een van de grote verklarende predikers van de negentiende eeuw.",
+"alt": "Portret van Alexander Maclaren",
+"cap": "Alexander Maclaren, naar het schilderij van Sir George Reid (Manchester City Art Gallery); frontispice bij E. T. McLaren, <cite>Dr. McLaren of Manchester: A Sketch</cite> (Londen: Hodder and Stoughton, 1911).",
+"body": [
+"Alexander Maclaren werd in Glasgow geboren als zoon van een baptistische lekenprediker. Hij werd voor het predikambt opgeleid aan het Stepney College, het baptistencollege in Londen, en nam op zijn twintigste een kleine gemeente aan, de Portland Chapel in Southampton, waar hij twaalf jaar bleef.",
+"In 1858 werd hij predikant van de Union Chapel in Manchester, die hij tot 1903 diende. Hij bereidde elke preek met grote zorg voor vanuit het Hebreeuws en het Grieks en preekte zonder aantekeningen. Hij was tweemaal voorzitter van de Baptist Union en zat in 1905 in Londen het eerste Baptisten Wereldcongres voor, waar de Baptist World Alliance werd opgericht.",
+"Zijn preken verschenen tijdens zijn leven in vele delen. In zijn laatste jaren bracht hij ze samen in de <cite>Expositions of Holy Scripture</cite>, die de Bijbel boek voor boek doorlopen. Hij overleed in 1910 in Edinburgh."
+],
+"trad": "Baptist",
+"onsite": "<cite>Expositions of Holy Scripture</cite>"
+},
+"whitefield": {
+"name": "George Whitefield",
+"years": "1714–1770",
+"blurb": "Evangelist van het Grote Ontwaken. Preken uit deel 5 en 6 van zijn <cite>Works</cite> (1772), in de oorspronkelijke bewoording.",
+"lede": "De grote openluchtevangelist van de achttiende eeuw, aan beide kanten van de Atlantische Oceaan.",
+"alt": "Portret van George Whitefield",
+"cap": "George Whitefield, portret door John Russell, omstreeks 1770.",
+"body": [
+"George Whitefield werd geboren in herberg The Bell in Gloucester, die zijn moeder dreef. Als arme student aan het Pembroke College in Oxford sloot hij zich aan bij de ‘Holy Club’ van John en Charles Wesley, en in 1735 vond hij na een lange strijd rust in de wedergeboorte door het geloof in Christus. In 1736 werd hij in de Kerk van Engeland gewijd.",
+"Toen de kerken hun kansels voor hem sloten, begon hij in 1739 in de open lucht te preken, eerst voor de mijnwerkers van Kingswood bij Bristol, en hij haalde John Wesley over hetzelfde te doen. Zijn stem bereikte menigten van vele duizenden.",
+"Hij stak zeven keer de Atlantische Oceaan over en was de belangrijkste prediker van het Grote Ontwaken in de Amerikaanse koloniën, waar Benjamin Franklin, die nooit het geloof beleed, zijn drukker en vriend werd. Hij stichtte het weeshuis Bethesda bij Savannah in Georgia. Anders dan Wesley had hij calvinistische overtuigingen; daarover gingen de twee uiteen, al bleven ze vrienden. Hij overleed in 1770 in Newburyport (Massachusetts), de ochtend na een preek, en ligt begraven onder de kansel van de Old South Presbyterian Church aldaar."
+],
+"trad": "Kerk van Engeland; calvinistisch methodisme",
+"onsite": "Preken uit deel 5 en 6 van zijn <cite>Works</cite> (1772)"
+},
+"wesley": {
+"name": "John Wesley",
+"years": "1703–1791",
+"blurb": "De <cite>Sermons on Several Occasions</cite> uit deel 1–3 van zijn <cite>Works</cite> (1771), de uitgave die Wesley zelf verzorgde.",
+"lede": "Grondlegger van het methodisme, meer dan vijftig jaar rondreizend prediker.",
+"alt": "Geschilderd portret van John Wesley",
+"cap": "John Wesley op hoge leeftijd, portret door George Romney, omstreeks 1788–1789.",
+"body": [
+"John Wesley werd geboren in Epworth in Lincolnshire, als vijftiende kind van de predikant Samuel Wesley en zijn vrouw Susanna. Op zijn vijfde werd hij gered uit de brandende pastorie, en later noemde hij zichzelf ‘een brandhout uit het vuur gerukt’. Hij studeerde aan Christ Church in Oxford, werd fellow van het Lincoln College en leidde met zijn broer Charles de ‘Holy Club’.",
+"Na een ongelukkige zending in Georgia (1735–1737) voelde hij op 24 mei 1738, op een samenkomst in Aldersgate Street in Londen, terwijl Luthers voorrede op de Romeinenbrief werd voorgelezen, zijn hart ‘vreemd verwarmd’ en kreeg hij de zekerheid dat Christus zijn zonden had weggenomen. Het jaar daarop begon hij op aandringen van George Whitefield in de open lucht te preken.",
+"De rest van zijn leven trok hij te paard door de Britse eilanden, preekte vaak meerdere keren per dag en bracht de bekeerlingen samen in genootschappen, klassen en groepen. Hij bleef geestelijke van de Kerk van Engeland; het methodisme werd pas na zijn dood een afzonderlijke kerk. Zijn theologie was arminiaans, met sterke nadruk op heilszekerheid en heiliging van hart en leven. Hij overleed in 1791 in Londen.",
+"Zijn <cite>Sermons on Several Occasions</cite>, die hij zelf samenstelde en ordende, werden een leernorm van de methodistische kerken."
+],
+"trad": "Kerk van Engeland; methodisme",
+"onsite": "<cite>Sermons on Several Occasions</cite>, uit deel 1–3 van zijn <cite>Works</cite> (1771)"
+},
+"moody": {
+"name": "D. L. Moody",
+"years": "1837–1899",
+"blurb": "Amerikaanse evangelist uit Chicago. Preken en toespraken uit acht van zijn boeken, waaronder <cite>Wondrous Love</cite>, <cite>The Way to God</cite> en <cite>Weighed and Wanting</cite>.",
+"lede": "De belangrijkste Amerikaanse evangelist van de late negentiende eeuw, nooit bevestigd tot predikant, die voor miljoenen preekte.",
+"alt": "Foto van D. L. Moody",
+"cap": "D. L. Moody, foto van Barron Fredricks, New York, gepubliceerd omstreeks 1900 (Library of Congress).",
+"body": [
+"Dwight Lyman Moody werd geboren in Northfield (Massachusetts). Zijn vader stierf toen hij vier was, en hij ging vroeg van school. Toen hij in de schoenenwinkel van zijn oom in Boston werkte, werd hij in 1855 tot Christus geleid door zijn zondagsschoolleraar Edward Kimball, die naar de winkel kwam om met hem te spreken.",
+"In Chicago verkocht hij schoenen en wijdde hij zich daarna geheel aan een zendingszondagsschool voor arme kinderen, die uitgroeide tot een gemeente, en aan de YMCA. Tijdens de Burgeroorlog werkte hij met de U.S. Christian Commission onder de soldaten. Nadat de grote brand van Chicago in 1871 zijn kerk en huis had verwoest, legde hij zich toe op evangelisatie.",
+"Zijn campagnes in Groot-Brittannië van 1873 tot 1875, met de zanger Ira Sankey, trokken enorme menigten en maakten hem beroemd; latere campagnes vulden zalen in heel Amerika. Hij stichtte het Northfield Seminary voor meisjes (1879), de Mount Hermon School voor jongens (1881) en in Chicago de opleiding die het Moody Bible Institute werd. Hij overleed in 1899 in Northfield."
+],
+"trad": "Evangelisch (congregationalistisch)",
+"onsite": "Preken en toespraken uit acht van zijn boeken"
+},
+"mcheyne": {
+"name": "Robert Murray M’Cheyne",
+"years": "1813–1843",
+"blurb": "Predikant van de Church of Scotland aan St Peter’s in Dundee. Preken en lezingen uit zijn <cite>Memoir and Remains</cite> (1848) en <cite>Additional Remains</cite> (1849), gelezen van scans van die drukken.",
+"lede": "Een Schotse predikant die op zijn negenentwintigste stierf en herinnerd wordt om de heiligheid van zijn leven en zijn Bijbelleesrooster.",
+"alt": "Gegraveerd portret van Robert Murray M’Cheyne",
+"cap": "Robert Murray M’Cheyne, gegraveerde frontispice bij Andrew A. Bonar, <cite>Memoir and Remains of the Rev. Robert Murray M’Cheyne</cite> (Philadelphia, 1844).",
+"body": [
+"Robert Murray M’Cheyne werd geboren in Edinburgh en studeerde aan de universiteit aldaar en aan de theologische faculteit bij Thomas Chalmers. De dood van zijn oudere broer David in 1831 bracht hem tot een levend geloof.",
+"Na een jaar als hulpprediker in Larbert en Dunipace werd hij in 1836 de eerste predikant van de St Peter’s Church in Dundee, een nieuwe gemeente onder de fabrieksarbeiders. In 1839 reisde hij met Andrew Bonar en anderen op een onderzoeksreis naar Palestina en Europa met het oog op het Joodse volk; tijdens zijn afwezigheid brak er in St Peter’s een opwekking uit onder de prediking van William Chalmers Burns.",
+"Hij stierf in maart 1843 op negenentwintigjarige leeftijd aan tyfus, nadat hij de zieken van zijn gemeente had bezocht. Zijn vriend Andrew Bonar gaf het jaar daarop zijn <cite>Memoir and Remains</cite> uit, die sindsdien bijna altijd in druk zijn gebleven. Zijn rooster om de hele Bijbel in een jaar te lezen, dat hij voor zijn gemeente opstelde, wordt nog veel gebruikt; het is het leesrooster van deze Studiehulpmiddelen."
+],
+"trad": "Church of Scotland (evangelisch)",
+"onsite": "Preken en lezingen uit zijn <cite>Memoir and Remains</cite> (1848) en <cite>Additional Remains</cite> (1849)"
+},
+"ryle": {
+"name": "J. C. Ryle",
+"years": "1816–1900",
+"blurb": "Evangelische bisschop van Liverpool. Preken en geschriften uit zes van zijn boeken, 1867–1900, waaronder <cite>Holiness</cite>, <cite>Old Paths</cite> en <cite>Practical Religion</cite>.",
+"lede": "Evangelisch schrijver en de eerste bisschop van Liverpool, bekend om zijn eenvoudige, directe stijl.",
+"alt": "Foto van J. C. Ryle",
+"cap": "J. C. Ryle, foto van Herbert Rose Barraud, gepubliceerd in 1888.",
+"body": [
+"John Charles Ryle werd geboren in Macclesfield (Cheshire) als zoon van een bankier. In Eton en aan Christ Church in Oxford was hij een uitstekend student en een vooraanstaand sportman, en hij behaalde met de hoogste onderscheiding zijn graad in de klassieke talen. Omstreeks 1838 kwam hij tot geloof in Christus. In 1841 ging de bank van zijn vader failliet, de familie verloor alles, en Ryle, die een loopbaan in zaken en politiek had verwacht, werd in 1842 in de Kerk van Engeland gewijd.",
+"Bijna veertig jaar diende hij plattelandsgemeenten in Hampshire en Suffolk, in Helmingham en daarna in Stradbroke, en hij werd de belangrijkste schrijver van de evangelische richting, met traktaten die bij miljoenen werden verkocht en boeken als <cite>Expository Thoughts on the Gospels</cite>, <cite>Knots Untied</cite> en <cite>Holiness</cite>.",
+"In 1880 werd hij benoemd tot eerste bisschop van Liverpool, waar hij zich inzette om de armen van de stad van geestelijken en kerken te voorzien. Hij ging in 1900 met emeritaat en overleed datzelfde jaar in Lowestoft."
+],
+"trad": "Kerk van Engeland (evangelisch)",
+"onsite": "Preken en geschriften uit zes van zijn boeken, 1867–1900"
+},
+"chrysostom": {
+"name": "Johannes Chrysostomus",
+"years": "ca. 347–407",
+"blurb": "Aartsbisschop van Constantinopel. Homilieën vers voor vers over Mattheüs, Johannes, Handelingen, Romeinen en Hebreeën, in de Engelse vertaling van de <cite>Nicene and Post-Nicene Fathers</cite> (1888–1890).",
+"lede": "De grootste prediker van de oude Griekse kerk, ‘Chrysostomus’ genoemd, de Gouden Mond.",
+"alt": "Mozaïek van Johannes Chrysostomus",
+"cap": "Johannes Chrysostomus, mozaïek in het noordelijke timpaan van de Hagia Sophia, Istanbul, eind 9e eeuw.",
+"body": [
+"Johannes werd geboren in Antiochië in Syrië en studeerde retorica bij de beroemde leraar Libanius. Hij keerde zich af van een juridische loopbaan en leefde enkele jaren als monnik en kluizenaar in de bergen buiten de stad, tot een zwakke gezondheid hem terugbracht.",
+"In 381 tot diaken en in 386 tot priester gewijd, preekte hij twaalf jaar in Antiochië. De meeste van zijn homilieën over hele Bijbelboeken stammen uit die tijd. Hij legde de eenvoudige, letterlijke zin van de tekst uit, op de wijze van de Antiocheense school, en drukte zijn hoorders de zedelijke betekenis ervan op het hart, vaak scherp. De naam Chrysostomus, ‘gouden mond’, kreeg hij na zijn dood.",
+"In 398 werd hij aartsbisschop van Constantinopel. Zijn prediking tegen weelde en zijn hervormingen bezorgden hem machtige vijanden, onder wie keizerin Eudoxia en Theophilus, bisschop van Alexandrië. Hij werd tweemaal afgezet en verbannen en stierf in 407 in Comana in Pontus, uitgeput door een gedwongen mars naar een nog verder gelegen ballingsoord."
+],
+"trad": "Oude Griekse kerk (geëerd door orthodoxe, katholieke en protestantse christenen)",
+"onsite": "Homilieën over Mattheüs, Johannes, Handelingen, Romeinen en Hebreeën, in de vertaling van de <cite>Nicene and Post-Nicene Fathers</cite> (1888–1890)"
+},
+"augustine": {
+"name": "Augustinus van Hippo",
+"years": "354–430",
+"blurb": "Bisschop van Hippo. Zevenennegentig preken over lezingen uit de Evangeliën, zijn <cite>Sermons on Selected Lessons of the New Testament</cite>, in de Engelse vertaling van de <cite>Nicene and Post-Nicene Fathers</cite> (1888).",
+"lede": "Bisschop van Hippo in Noord-Afrika, de invloedrijkste theoloog van de Latijnse kerk.",
+"alt": "Geschilderd portret van Augustinus",
+"cap": "Augustinus, schilderij van Philippe de Champaigne, omstreeks 1645–1650 (Los Angeles County Museum of Art).",
+"body": [
+"Augustinus werd geboren in Thagaste in Noord-Afrika (nu Souk Ahras, Algerije), uit een heidense vader en een christelijke moeder, Monica. Hij studeerde in Carthago, gaf daar en in Rome les in de retorica en volgde negen jaar lang de manicheeërs. Benoemd tot hoogleraar retorica in Milaan, kwam hij onder de prediking van de bisschop daar, Ambrosius.",
+"In 386 hoorde hij in een tuin in Milaan een kinderstem zeggen: ‘Neem en lees’, sloeg de brieven van Paulus open bij Romeinen 13:13–14 en gaf zich aan Christus. Ambrosius doopte hem met Pasen 387. Teruggekeerd in Afrika werd hij in 391 in Hippo Regius tot priester gewijd en omstreeks 395 tot bisschop van die stad; hij diende tot zijn dood in 430, terwijl de Vandalen de stad belegerden.",
+"Zijn <cite>Belijdenissen</cite>, zijn <cite>De stad van God</cite> en zijn geschriften over de genade hebben de theologie van de westerse kerk en van de reformatoren gevormd. Hij preekte meerdere keren per week voor een gewone gemeente, en snelschrijvers tekenden zijn preken op terwijl hij sprak."
+],
+"trad": "Oude Latijnse kerk (geëerd door katholieke en protestantse christenen)",
+"onsite": "<cite>Sermons on Selected Lessons of the New Testament</cite>, in de vertaling van de <cite>Nicene and Post-Nicene Fathers</cite>"
+}
+},
+"idx": {
+"title": "Preken van {0}",
+"chapter": "Hoofdstuk {0}",
+"psalm": "Psalm",
+"no": "nr. {0}",
+"sermon": "Preek {0}",
+"top": "↑ Bijbelboeken",
+"other": "Overige preken",
+"note": "De preken zijn in het Engels, met hun oorspronkelijke titels, en geordend naar het Bijbelgedeelte waarover elke preek gaat; een preek over meer dan één tekst staat bij elk ervan.",
+"freeGrace": "Daarnaast zijn preek <cite>Free Grace</cite>, zoals die voor het eerst werd gedrukt (Bristol, 1739)."
+}
+}

@@ -1,0 +1,64 @@
+{
+"p": {
+"spurgeon": {
+"name": "찰스 해돈 스펄전",
+"years": "1834–1892",
+"blurb": "‘설교의 황태자’, 런던 메트로폴리탄 태버너클의 목사. <cite>The New Park Street Pulpit</cite>와 <cite>The Metropolitan Tabernacle Pulpit</cite>에 실린 설교들로, 그중 1,257편은 초판의 문장 그대로 이곳에 있고 나머지는 Christian Classics Ethereal Library에서 열립니다."
+},
+"maclaren": {
+"name": "알렉산더 매클라렌",
+"years": "1826–1910",
+"blurb": "맨체스터의 침례교 설교자. 성경 전체를 다루는 <cite>Expositions of Holy Scripture</cite>(성경 강해)에서 가려 뽑은 설교와 강해."
+},
+"whitefield": {
+"name": "조지 휫필드",
+"years": "1714–1770",
+"blurb": "대각성 운동의 전도자. 그의 <cite>Works</cite>(1772) 제5권과 제6권에 실린 설교를 원문 그대로 실었습니다."
+},
+"wesley": {
+"name": "존 웨슬리",
+"years": "1703–1791",
+"blurb": "그의 <cite>Works</cite>(1771) 제1–3권에 실린 <cite>Sermons on Several Occasions</cite>(표준 설교집). 웨슬리가 직접 준비한 판입니다."
+},
+"moody": {
+"name": "D. L. 무디",
+"years": "1837–1899",
+"blurb": "시카고의 미국인 전도자. <cite>Wondrous Love</cite>, <cite>The Way to God</cite>, <cite>Weighed and Wanting</cite> 등 그의 책 여덟 권에서 고른 설교와 강연."
+},
+"mcheyne": {
+"name": "로버트 머리 맥체인",
+"years": "1813–1843",
+"blurb": "던디 성 베드로 교회의 스코틀랜드 국교회 목사. <cite>Memoir and Remains</cite>(1848)와 <cite>Additional Remains</cite>(1849)에 실린 설교와 강의로, 그 판본들의 스캔본에서 읽어 냈습니다."
+},
+"ryle": {
+"name": "J. C. 라일",
+"years": "1816–1900",
+"blurb": "리버풀의 복음주의 주교. <cite>Holiness</cite>, <cite>Old Paths</cite>, <cite>Practical Religion</cite> 등 1867–1900년에 나온 그의 책 여섯 권에서 고른 설교와 글."
+},
+"chrysostom": {
+"name": "요한 크리소스토무스",
+"years": "약 347–407",
+"blurb": "콘스탄티노플의 대주교. 마태복음, 요한복음, 사도행전, 로마서, 히브리서를 한 절씩 풀어 간 설교로, <cite>Nicene and Post-Nicene Fathers</cite> 영어 번역(1888–1890)을 따릅니다."
+},
+"augustine": {
+"name": "히포의 아우구스티누스",
+"years": "354–430",
+"blurb": "히포의 주교. 복음서 봉독 본문에 관한 설교 97편, 곧 <cite>Sermons on Selected Lessons of the New Testament</cite>로, <cite>Nicene and Post-Nicene Fathers</cite> 영어 번역(1888)을 따릅니다."
+}
+},
+"idx": {
+"title": "{0} 설교 (영어)",
+"chapter": "{0}장",
+"psalm": "시편",
+"no": "제{0}번",
+"sermon": "설교 {0}",
+"top": "↑ 성경 책",
+"other": "그 밖의 설교",
+"note": "설교는 영어 원문이며 제목도 인쇄된 그대로입니다. 각 설교가 다루는 성경 본문별로 정리했으며, 여러 본문을 다루는 설교는 각 본문 아래에 모두 실었습니다.",
+"freeGrace": "또한 처음 인쇄된 그대로(브리스틀, 1739)의 설교 <cite>Free Grace</cite>."
+},
+"ui": {
+"study": "성경 공부",
+"sermons": "설교"
+}
+}

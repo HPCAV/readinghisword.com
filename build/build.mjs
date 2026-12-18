@@ -14,7 +14,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { esc, dash, slugify, prettyDate, plainText } from './util.mjs';
 import { RESOURCES, resourcesFor } from './resources.mjs';
-import { PREACHERS } from './sermons.mjs';
+import { PREACHERS, PREACHERS_I18N, TRANSLATED, NATIVE } from './sermons.mjs';
 import { goodNewsBody } from './gospel.mjs';
 import { LANGS, strings, prefix, htmlLang, countLessons, fmt, dateIn, exampleRefs } from './i18n.mjs';
 import { outlineText } from './outline-text.mjs';
@@ -77,9 +77,10 @@ async function mapLimit(items, limit, fn) {
 /** The classic sermon pages in the Study Tools (built and uploaded separately, not in this repo), read from
     each preacher's live index so the sitemap lists them. A preacher whose index can't be read is skipped. */
 async function sermonUrls() {
-  const ids = new Set(PREACHERS.map((p) => p.id));
+  const all = PREACHERS.concat(NATIVE.map((n) => ({ id: n.id, href: `/study/sermons/${n.id}.html` })));
+  const ids = new Set(all.map((p) => p.id));
   const out = new Set();
-  for (const p of PREACHERS) {
+  for (const p of all) {
     try {
       const r = await fetch(SITE + p.href);
       if (!r.ok) continue;
@@ -793,18 +794,92 @@ function tokenPage(action) {
   return layout({ path: `/${action}/`, title, body, noindex: true });
 }
 
+/** Which translated preacher bios exist. They are built and uploaded with the Study Tools (not in this repo), so the
+    hubs ask the live site before linking them: only a bio that answers 404 is linked in English instead; if the site
+    can't be reached, the language's link is kept. */
+const BIO_404 = new Set();
+/** The localized Bible-passage indexes of the English-language preachers (scripts/localize_sermon_index.py), checked the same way. */
+const LOCIDX_404 = new Set(), LOCIDX_OK = new Set();
+const locIdxPath = (code, id) => `/study/sermons/${code.toLowerCase()}/${id}-en.html`;
+const bioPath = (code, id) => `/study/preachers/${code.toLowerCase()}/${id}.html`;
+const nativeBioPath = (n, code) => `/study/preachers/${(n.bioIn && n.bioIn[code]) || n.bio}/${n.id}.html`;
+async function checkBios() {
+  const paths = new Set();
+  for (const { code } of LANGS) if (code !== 'en') {
+    for (const p of PREACHERS) paths.add(bioPath(code, p.id));
+    for (const n of NATIVE) if (n.in[code]) paths.add(nativeBioPath(n, code));
+  }
+  const idx = new Set();
+  for (const { code } of LANGS) if (code !== 'en') for (const p of PREACHERS) idx.add(locIdxPath(code, p.id));
+  await mapLimit([...paths, ...idx], 8, async (u) => {
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        const r = await fetch(SITE + u, { method: 'HEAD', signal: AbortSignal.timeout(20000) });
+        if (r.status === 404) (idx.has(u) ? LOCIDX_404 : BIO_404).add(u); else if (r.ok && idx.has(u)) LOCIDX_OK.add(u);
+        if (r.status === 404 || r.ok) return;
+      } catch { /* try again; if the site still can't be reached, keep the link */ }
+      await new Promise((res) => setTimeout(res, 1000 * (attempt + 1)));
+    }
+  });
+  if (LOCIDX_404.size) console.log(`Sermons: ${LOCIDX_404.size} localized sermon indexes not on the site yet, linked in English instead`);
+  if (BIO_404.size) console.log(`Sermons: ${BIO_404.size} translated preacher bios not on the site yet, linked in English instead`);
+}
+
+/** /sermons/ in each language, wholly in that language (Dick, Dec 17, 2026): first the preachers who preached in it,
+    then the English-language preachers, whose names, dates and blurbs are translated; in Hindi, Tamil, Telugu and Korean
+    their cards lead to the translated sermons. Bio links go to the bio in the page's language. */
 function sermonsPage(lang = 'en') {
   const S = strings(lang);
   const P = prefix(lang);
   const num = (n) => new Intl.NumberFormat(lang === 'zh' ? 'zh-CN' : lang).format(n);
-  const en = lang !== 'en' ? ' lang="en"' : '';
-  const body = `<div class="page-head"><h1>${esc(S.sermonsTitle)}</h1><p class="lede">${esc(S.sermonsLede)}${S.sermonsEn ? ' ' + esc(S.sermonsEn) : ''}</p></div>` +
-    '<div class="preacher-list">' + PREACHERS.map((x) =>
-      `<div class="card preacher"><img class="preacher-img" src="/study/preachers/${x.id}-portrait.jpg" alt="" width="84" height="104" loading="lazy">` +
-      `<div class="preacher-main"><span class="eyebrow">${esc(fmt(S.sermonsCount, num(x.count)))}</span>` +
-      `<h2${en}><a href="${x.href}"${lang !== 'en' ? ' hreflang="en"' : ''}>${esc(x.name)}</a> <span class="muted">${esc(x.years)}</span></h2>` +
-      `<p${en}>${x.blurb}</p><p class="preacher-links"><a class="go" href="${x.href}"${lang !== 'en' ? ' hreflang="en"' : ''}>${esc(S.sermonsGo)}</a>` +
-      `<a class="bio" href="/study/preachers/${x.id}.html"${lang !== 'en' ? ' hreflang="en"' : ''}>${esc(S.aboutPreacher || 'About the preacher')}</a></p></div></div>`).join('') + '</div>' +
+  const enHl = lang !== 'en' ? ' hreflang="en"' : '';
+  // the singular only where the language has its own (strings() falls back to English)
+  const one = lang === 'en' || S.sermonsCountOne !== strings('en').sermonsCountOne ? S.sermonsCountOne : '';
+  const plural = new Intl.PluralRules(lang === 'zh' ? 'zh-CN' : lang);
+  const count = (n) => fmt(plural.select(n) === 'one' && one ? one : S.sermonsCount, num(n));
+  const bioLink = (path, enPath) => (lang === 'en' ? `<a class="bio" href="${enPath}">` : BIO_404.has(path) ? `<a class="bio" href="${enPath}" hreflang="en">` : `<a class="bio" href="${path}">`) +
+    esc(S.aboutPreacher || 'About the preacher') + '</a>';
+  const card = (c) => `<div class="card preacher"><img class="preacher-img" src="${c.img}" alt="" width="84" height="104" loading="lazy" onerror="this.style.visibility='hidden'">` +
+    `<div class="preacher-main"><span class="eyebrow">${esc(c.eyebrow)}</span>` +
+    `<h2${c.nl}><a href="${c.href}"${c.hl}>${esc(c.name)}</a> <span class="muted">${esc(c.years)}</span></h2>` +
+    `<p${c.nl}>${c.blurb}</p><p class="preacher-links">${c.links}</p></div></div>`;
+  const natives = NATIVE.filter((n) => n.in[lang]).map((n) => {
+    const href = `/study/sermons/${n.id}.html`;
+    return card({ img: `/study/preachers/${n.id}-portrait.jpg`, eyebrow: count(n.count), name: n.in[lang].name, years: n.years, href, hl: '', nl: '', blurb: n.in[lang].blurb,
+      links: `<a class="go" href="${href}">${esc(S.sermonsGo)}</a>` + bioLink(nativeBioPath(n, lang), `/study/preachers/${n.id}.html`) });
+  });
+  const T = TRANSLATED[lang], I = PREACHERS_I18N[lang] || {};
+  const english = PREACHERS.map((x) => {
+    const t = lang !== 'en' && I[x.id], nl = lang !== 'en' && !t ? ' lang="en"' : '';   // untranslated: marked English
+    const tr = T && T[x.id], trHref = `/study/sermons/${lang.toLowerCase()}/${x.id}.html`;
+    // the English sermons' index in this language (falls back to the English index until it's on the site)
+    const loc = lang === 'en' || LOCIDX_404.has(locIdxPath(lang, x.id)) ? x.href : locIdxPath(lang, x.id), locHl = loc === x.href ? enHl : '';
+    const links = (tr ? `<a class="go" href="${trHref}">${esc(S.sermonsTrGo)}</a><a class="go" href="${loc}"${locHl}>${esc(S.sermonsEnGo)}</a>`
+      : `<a class="go" href="${loc}"${locHl}>${esc(S.sermonsGo)}</a>`) + bioLink(bioPath(lang, x.id), `/study/preachers/${x.id}.html`);
+    return card({ img: `/study/preachers/${x.id}-portrait.jpg`, href: tr ? trHref : loc, hl: tr ? '' : locHl, nl, links,
+      eyebrow: tr ? fmt(S.sermonsTrCount, num(tr)) + ' · ' + fmt(S.sermonsEnCount, num(x.count)) : count(x.count),
+      name: t ? t.name : x.name, years: t ? t.years : x.years, blurb: t ? t.blurb : x.blurb });
+  });
+  // Arabic: keep number ranges (354–430, 1888–1890) in reading order inside right-to-left text.
+  if (lang === 'ar') { const fix = (s) => s.replace(/(\d)–(\d)/g, '$1\u200e–\u200e$2'); for (const k of [natives, english]) k.forEach((c, i) => { k[i] = fix(c); }); }
+  const list = (cards, cls = '') => `<div class="preacher-list${cls}">` + cards.join('') + '</div>';   // compact: many preachers (nl)
+  // English hub: the preachers who preached in the site's other languages, by language, after the English ones
+  const OTHER = { es: ['Spanish', 'Español', 'es'], pt: ['Portuguese', 'Português', 'pt'], fr: ['French', 'Français', 'fr'], de: ['German', 'Deutsch', 'de'],
+    nl: ['Dutch', 'Nederlands', 'nl'], ru: ['Russian', 'Русский', 'ru'], 'zh-tw': ['Chinese', '中文', 'zh-TW'] };
+  const others = lang !== 'en' ? '' : `<h2 class="sermons-sec">${esc(S.sermonsOtherH)}</h2><p class="sermons-sec-p">${esc(S.sermonsOtherP)}</p><div class="other-langs">` +
+    Object.entries(OTHER).map(([dir, [enName, own, code]]) => {
+      const ps = NATIVE.filter((n) => n.bio === dir);
+      if (!ps.length) return '';
+      const hl = htmlLang(code);
+      return `<section class="card other-lang"><h3>${esc(enName)} · <span lang="${hl}">${esc(own)}</span></h3><ul>` + ps.map((n) => {
+        const x = n.in[code] || Object.values(n.in)[0];
+        return `<li><a href="/study/sermons/${n.id}.html" hreflang="${hl}" lang="${hl}">${esc(x.name)}</a> <span class="muted">${esc(n.yearsEn || n.years)} · ${esc(count(n.count))}</span></li>`;
+      }).join('') + '</ul></section>';
+    }).join('') + '</div>';
+  const body = `<div class="page-head"><h1>${esc(S.sermonsTitle)}</h1><p class="lede">${esc(S.sermonsLede)}</p></div>` +
+    (natives.length ? `<h2 class="sermons-sec">${esc(S.sermonsHereH)}</h2>` + (natives.length > 8 ? list(natives, ' compact') : list(natives)) : '') +
+    (T ? `<h2 class="sermons-sec">${esc(S.sermonsTrH)}</h2><p class="sermons-sec-p">${esc(S.sermonsTrP)}</p>`
+      : lang !== 'en' ? `<h2 class="sermons-sec">${esc(S.sermonsEnH)}</h2>` : '') + list(english) + others +
     `<section class="card prose sermons-study"><h2>${esc(S.sermonsPassH)}</h2>` +
     `<p>${esc(S.sermonsPassP).replace('{study}', `<a href="/study/">${esc(S.studyTools)} →</a>`)}</p></section>`;
   return layout({ path: P + '/sermons/', title: S.sermonsTitle, nav: 'sermons', body, lang, og: 'site', description: S.sermonsDesc });
@@ -902,6 +977,7 @@ async function main() {
     .concat(Object.entries(RESOURCES).map(([id, r]) => ({ name: 'resource-' + id, kicker: 'Study resource', title: r.title, sub: r.blurb, foot: 'Free and in the public domain · <b>readinghisword.com</b>' })));
   if (process.env.SKIP_OG !== '1') OG = await buildOgImages(cards, OG_CACHE, join(OUT, 'og'));
 
+  await checkBios();
   // Home, Lessons, Reading plan and About in every interface language (/, /es/, /fr/ … /pt-pt/).
   for (const { code } of LANGS) {
     const P = prefix(code);
@@ -988,6 +1064,7 @@ async function main() {
     .concat(bibleUrls.map((u) => [u]))
     .concat((await sermonUrls()).map((u) => [u]))
     .concat((await studyUrls()).map((u) => [u]))
+    .concat([...LOCIDX_OK].sort().map((u) => [u]))
     .filter(function ([u]) { return !this.has(u) && this.add(u); }, new Set());
   await write('/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls.map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n');
