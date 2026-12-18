@@ -761,6 +761,46 @@
 "t": "አስቀድሞ እግዚአብሔር ወዶናልና፣ እኛም እንወደዋለን።"
 },
 {
+"l": "yo",
+"b": "OYCB, CC BY-SA 4.0",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Jesu sọkún."
+},
+{
+"l": "yo",
+"b": "OYCB, CC BY-SA 4.0",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Ẹ máa yọ̀ nígbà gbogbo."
+},
+{
+"l": "yo",
+"b": "OYCB, CC BY-SA 4.0",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Ní ìbẹ̀rẹ̀ ohun gbogbo Ọlọ́run dá àwọn ọ̀run àti ayé."
+},
+{
+"l": "yo",
+"b": "OYCB, CC BY-SA 4.0",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Àwa fẹ́ràn rẹ̀ nítorí òun ni ó kọ́ fẹ́ràn wa."
+},
+{
 "l": "ar",
 "b": "فاندايك",
 "r": [
@@ -957,6 +997,12 @@
 "1Th": "1ኛ ተሰሎንቄ",
 "Gen": "ዘፍጥረት",
 "Jhn": "ዮሐንስ"
+},
+"yo": {
+"1Jn": "1 Johanu",
+"1Th": "1 Tẹsalonika",
+"Gen": "Gẹnẹsisi",
+"Jhn": "Johanu"
 }
 }
 }

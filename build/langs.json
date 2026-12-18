@@ -66,6 +66,11 @@
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fcdd09\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.4H0V2a2 2 0 0 1 2-2z\" fill=\"#078930\"/><path d=\"M0 11.6h21V12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#da121a\"/><text x=\"10.5\" y=\"9.1\" font-size=\"6.13\" text-anchor=\"middle\" fill=\"#0f47af\" font-family=\"Inter, 'Noto Sans Ethiopic', 'Nyala', 'Ebrima', 'Kefa', sans-serif\" font-weight=\"700\" lang=\"am\">አማርኛ</text></svg>"
   },
   {
+   "code": "yo",
+   "name": "Yorùbá",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h3.25v14H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2z\" fill=\"#008751\"/><path d=\"M15.75 0H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-3.25z\" fill=\"#008751\"/><text x=\"10.5\" y=\"9.55\" font-size=\"7\" text-anchor=\"middle\" fill=\"#008751\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"yo\">YO</text></svg>"
+  },
+  {
    "code": "ar",
    "name": "العربية",
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#007a3d\"/><text x=\"10.5\" y=\"9.6\" font-size=\"8.57\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ar\">عربي</text></svg>"
@@ -506,6 +511,26 @@
     "Rom": "ሮሜ"
    },
    "psalmWord": "መዝሙር"
+  },
+  "yo": {
+   "brand": "Kíka Ọ̀rọ̀ Rẹ̀",
+   "badge": "Ìkẹ́kọ̀ọ́",
+   "home": "Ojú-ìwé àkọ́kọ́",
+   "studyTools": "Irinṣẹ́ Ìkẹ́kọ̀ọ́ Bíbélì",
+   "lessons": "Àwọn Ẹ̀kọ́",
+   "about": "Nípa Wa",
+   "langLabel": "Èdè",
+   "refPh": "Johanu 3:16, Gẹ 1, Ro 8:28–39",
+   "psalm": "“Ọ̀rọ̀ rẹ ni fìtílà sí ẹsẹ̀ mi àti ìmọ́lẹ̀ sí ipa ọ̀nà mi.”",
+   "psalmCite": "Saamu 119:105 (OYCB)",
+   "getApp": "Gba áàpù náà",
+   "readingPlan": "Ètò kíkà",
+   "books": {
+    "Psa": "Saamu",
+    "Jhn": "Johanu",
+    "Rom": "Romu"
+   },
+   "psalmWord": "Saamu"
   },
   "ar": {
    "brand": "قراءة كلمته",
