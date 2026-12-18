@@ -1,0 +1,3 @@
+Open Nueva Biblia Viva. Copyright © 2006, 2008 by Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. "Biblica" is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), an exception to this site's CC0 dedication. Changes: section headings and footnotes omitted; converted to KJV verse numbering (3 John 1:15 appended to 1:14; where verses are joined, the text stands at the first verse and the others show '-'). Source: eBible.org USFM (spaonbv).
+
+One JSON per book: {chapter: {verse: text}}, KJV verse numbers. Served through api.php as translation ONBV.
