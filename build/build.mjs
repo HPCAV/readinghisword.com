@@ -33,7 +33,7 @@ const STATIC_FILES = ['style.css', 'site.js', 'config.js', 'favicon.svg', 'favic
   'icon-512.png', 'favicon.ico', 'manifest.json', 'dick-clark.jpg', 'LICENSE',
   'icons/icon-96.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png', 'icons/maskable-512.png',
   // email header graphics, one per language (backend/Code.gs EMAIL_HEADERS_)
-  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-zh-tw.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-am.png', 'email/header-yo.png', 'email/header-ar.png'];
+  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-zh-tw.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-am.png', 'email/header-yo.png', 'email/header-ar.png', 'email/header-tl.png'];
 // The whole site is one installable app: /manifest.json and /sw.js (scope /) cover /, /lessons/, /series/ and
 // /study/ (the Study Tools, deployed separately to the same docroot; nothing here writes or deletes /study/).
 
@@ -318,7 +318,7 @@ function langScript(lang, alts) {
   return `<script>(function(){try{var A=${JSON.stringify(alts)},cur=${JSON.stringify(lang)},c=null;` +
     `try{c=JSON.parse(localStorage.getItem('rhw.lang'))}catch(e){}` +
     `if(!c&&cur==='en'){var P=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en'],K=Object.keys(A);` +
-    `for(var i=0;i<P.length&&!c;i++){var f=String(P[i]).toLowerCase(),b=f.split('-')[0];` +
+    `for(var i=0;i<P.length&&!c;i++){var f=String(P[i]).toLowerCase().replace(/^fil(?=-|$)/,'tl'),b=f.split('-')[0];` +
     `var x=K.filter(function(k){return k.toLowerCase()===f})[0];if(x){c=x;break}` +
     `if(b==='pt'&&/^pt-(pt|ao|mz|cv|gw|st|tl)/.test(f)&&A['pt-PT']){c='pt-PT';break}if(A[b])c=b}}` +
     `if(c&&c!==cur&&A[c])location.replace(A[c]+location.search+location.hash)}catch(e){}})();</script>`;
@@ -481,6 +481,7 @@ const AUTHOR_LINK = {
   ko: '저자 딕 클라크 소개 →',
   am: 'ስለ ጸሐፊው፣ ዲክ ክላርክ →',
   yo: 'Nípa òǹkọ̀wé, Dick Clark →',
+  tl: 'Tungkol sa may-akda, si Dick Clark →',
   ar: 'عن الكاتب، ديك كلارك ←',
 };
 function lessonsPage(lib, all, lang = 'en') {

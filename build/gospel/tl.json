@@ -1,0 +1,181 @@
+{
+ "title": "Paano magkaroon ng kapayapaan sa Diyos",
+ "desc": "Mahal kayo ng Diyos at iniaalok niya ang kapatawaran at buhay na walang hanggan sa pamamagitan ni Hesu-Kristo. Ang sinasabi ng Bibliya, sa apat na hakbang, at kung paano tanggapin si Kristo ngayon.",
+ "eyebrow": "Ang Magandang Balita",
+ "h1": "Paano magkaroon ng kapayapaan sa Diyos",
+ "lede": "Maisasalaysay ang mensahe ng Bibliya sa apat na hakbang. Maglaan ng ilang minuto sa bawat isa, at basahin ninyo mismo ang mga talata.",
+ "bridge": {
+  "title": "Pinagdurugtong ng krus ang agwat sa pagitan natin at ng Diyos",
+  "desc": "Dalawang bangin ang magkaharap sa magkabilang panig ng isang malalim na agwat. May nakasulat na “Tayo” sa kaliwang bangin at “Diyos” sa kanan. May nakasulat na “Kasalanan” sa agwat. Isang krus ang nakahiga sa ibabaw ng agwat mula sa isang bangin hanggang sa kabila.",
+  "us": "Tayo",
+  "god": "Diyos",
+  "sin": "KASALANAN",
+  "caption": "Nag-iiwan ang ating kasalanan ng agwat na hindi matatawid ng anumang pagsisikap natin. Ang krus ni Kristo ang tumatawid dito."
+ },
+ "steps": [
+  {
+   "h": "Mahal kayo ng Diyos at nilikha niya kayo para mamuhay kasama niya",
+   "blocks": [
+    {
+     "p": "Hindi malayo o walang pakialam ang Diyos. Nilikha niya kayo, kilala niya kayo, at mahal niya kayo, hindi lamang ang sangkatauhan sa pangkalahatan. Nais niyang makilala ninyo siya, magkaroon kayo ng kapayapaan sa kanya ngayon, at mamuhay kasama niya magpakailanman."
+    },
+    {
+     "v": "Jhn 3:16"
+    },
+    {
+     "v": "Jhn 10:10"
+    },
+    {
+     "v": "Rom 5:1"
+    },
+    {
+     "turn": "Kung gayon, bakit napakaraming tao ang hindi kailanman nakakaranas ng kapayapaang iyon?"
+    }
+   ]
+  },
+  {
+   "h": "Inihihiwalay tayo ng ating kasalanan sa Diyos",
+   "blocks": [
+    {
+     "p": "Ginawa tayo ng Diyos na may kakayahang pumili, at pinili nating lahat ang sarili nating daan sa halip na ang kanyang daan. Tinatawag iyan ng Bibliya na kasalanan: paggawa ng ipinagbabawal ng Diyos at hindi paggawa ng hinihiling niya, sa isip, salita at gawa. Hindi lamang ito ang ginagawa ng ibang tao. Totoo ito sa bawat isa sa atin, at inihihiwalay tayo nito sa isang banal na Diyos."
+    },
+    {
+     "v": "Rom 3:23"
+    },
+    {
+     "v": "Isa 59:2"
+    },
+    {
+     "v": "Rom 6:23"
+    },
+    {
+     "p": "Sinisikap ng mga tao na tawirin ang agwat na iyon sa maraming paraan: ang maging mabuti, ang maging relihiyoso, ang gumawa ng mas maraming mabuti kaysa masama. Wala sa mga ito ang nakararating sa Diyos, dahil wala sa mga ito ang nag-aalis ng kasalanan mismo."
+    },
+    {
+     "turn": "Iisa lamang ang tulay."
+    }
+   ]
+  },
+  {
+   "h": "Namatay at muling nabuhay si Hesu-Kristo para dalhin tayo sa Diyos",
+   "blocks": [
+    {
+     "p": "Ginawa ng Diyos para sa atin ang hindi natin kailanman magagawa. Ang kanyang Anak na si Hesu-Kristo ay namuhay nang perpektong buhay na hindi natin naipamuhay, at namatay sa krus kapalit natin, tinanggap ang parusang nararapat sa ating kasalanan. Pagkaraan ng tatlong araw, muli siyang nabuhay mula sa mga patay, na nagpapatunay na bayad na ang utang at natalo na ang kamatayan."
+    },
+    {
+     "bridge": 1
+    },
+    {
+     "v": "Rom 5:8"
+    },
+    {
+     "v": "1Co 15:3-4"
+    },
+    {
+     "v": "1Pe 3:18"
+    },
+    {
+     "v": "1Ti 2:5"
+    },
+    {
+     "turn": "Pero hindi sapat na alam lang natin ito. Kailangang tumugon ang bawat isa sa atin."
+    }
+   ]
+  },
+  {
+   "h": "Tanggapin si Kristo sa pamamagitan ng pagbaling sa kanya nang may pananampalataya",
+   "blocks": [
+    {
+     "p": "Regalo ang kaligtasan. Hindi ninyo ito mapagtatrabahuhan, at hindi ninyo kailangang linisin muna ang inyong sarili. Tinatanggap ninyo ito sa pamamagitan ng pagsampalataya kay Hesu-Kristo bilang inyong Tagapagligtas at pagsunod sa kanya bilang inyong Panginoon."
+    },
+    {
+     "v": "Eph 2:8-9"
+    },
+    {
+     "v": "Jhn 1:12"
+    },
+    {
+     "v": "Rom 10:9"
+    },
+    {
+     "p": "Ang pagtanggap kay Kristo ay nangangahulugang:"
+    },
+    {
+     "list": [
+      "<strong>Aminin</strong> na kayo ay makasalanan at hindi ninyo maililigtas ang inyong sarili.",
+      "<strong>Magsisi</strong>: maging handang talikuran ang inyong kasalanan at bumaling sa Diyos ({{Act 3:19}}).",
+      "<strong>Sumampalataya</strong> na namatay si Hesus para sa inyong mga kasalanan at muling nabuhay mula sa mga patay.",
+      "<strong>Magtiwala at sumunod</strong>: ilagak ang inyong buong pagtitiwala sa kanya, at hilingin sa kanya na siya ang maging Panginoon ng inyong buhay."
+     ]
+    }
+   ]
+  }
+ ],
+ "pray": {
+  "h": "Magtitiwala ba kayo kay Hesu-Kristo ngayon?",
+  "blocks": [
+   {
+    "p": "Walang partikular na mga salita ang nakapagliligtas sa sinuman. Inililigtas ng Diyos ang mga bumabaling kay Kristo nang may pananampalataya. Pero kung ito ang nais ng inyong puso, masasabi ninyo ito sa kanya sa sarili ninyong mga salita, o sa isang panalanging tulad nito:"
+   },
+   {
+    "prayer": "Diyos ko, alam kong nagkasala ako laban sa inyo, at hindi ko kayang ituwid ang sarili ko sa harap ninyo. Salamat po sa pagmamahal ninyo sa akin. Sumasampalataya ako na namatay si Hesus sa krus para sa aking mga kasalanan at na muli ninyo siyang binuhay mula sa mga patay. Tinatalikuran ko ang aking kasalanan, at kay Hesus lamang ako nagtitiwala upang patawarin ako at iligtas ako. Hesus, tinatanggap ko po kayo bilang aking Tagapagligtas at aking Panginoon. Tulungan ninyo akong sumunod sa inyo mula sa araw na ito. Amen."
+   },
+   {
+    "v": "Rom 10:13"
+   }
+  ]
+ },
+ "next": {
+  "h": "Kung nagtiwala na kayo kay Kristo",
+  "blocks": [
+   {
+    "p": "Tinutupad ng Diyos ang kanyang mga pangako. Kung bumaling kayo kay Kristo nang may pananampalataya, pinatawad na ang inyong mga kasalanan at kayo ay pag-aari na niya, hindi dahil sa nararamdaman ninyo ngayon, kundi dahil sa sinabi niya."
+   },
+   {
+    "v": "1Jn 5:13"
+   },
+   {
+    "p": "Ganito ang paglago sa inyong bagong buhay:"
+   },
+   {
+    "list": [
+     "<strong>Basahin ang Bibliya araw-araw.</strong> Magsimula sa Ebanghelyo ni Juan. Maaari ninyo itong <a href=\"{study:Jhn 1}\">basahin sa Mga Kagamitan sa Pag-aaral</a>, o padalhan kayo ng isang serye ng mga aralin sa inyong inbox sa pamamagitan ng isang <a href=\"{P}/subscribe/\">plano sa pagbasa</a> (sa Ingles).",
+     "<strong>Manalangin.</strong> Kausapin ang Diyos tungkol sa lahat ng bagay: pasasalamat, mga pangangailangan, mga alalahanin at mga kasalanang dapat ipahayag.",
+     "<strong>Humanap ng iglesya.</strong> Makiisa sa isang iglesyang naniniwala at nagtuturo ng Bibliya, kung saan kayo makasasamba, matututo at makapaglilingkod kasama ng ibang mananampalataya.",
+     "<strong>Magpabautismo.</strong> Sumunod kay Kristo sa bautismo ng mananampalataya bilang hayag na patotoo ng inyong pananampalataya ({{Mat 28:19-20}}; {{Rom 6:4}}).",
+     "<strong>Magsabi sa iba.</strong> Ipaalam sa isang Kristiyanong kaibigan o sa isang pastor ang inyong pasya, at ibahagi ang Magandang Balita sa iba."
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "h": "Kung may mga tanong pa kayo",
+  "blocks": [
+   {
+    "p": "Ayos lang iyan. Patuloy na magbasa. Isinulat ang Ebanghelyo ni Juan upang sumampalataya ang mga bumabasa nito ({{Jhn 20:31}}). Dalhin ninyo nang tapat sa Diyos ang inyong mga tanong, at makipag-usap sa isang pastor sa isang iglesyang naniniwala sa Bibliya na malapit sa inyo. Tinatalakay ng mga <a href=\"{P}/lessons/\">aralin</a> sa site na ito (sa Ingles) ang Bibliya nang isa-isang sipi."
+   }
+  ]
+ },
+ "src": "Ang mga sipi mula sa Kasulatan ay mula sa Ang Salita ng Diyos (ASD), ng Biblica, sa ilalim ng lisensiyang CC BY-SA 4.0.",
+ "verses": {
+  "Jhn 3:16": "Ganito kamahal ng Diyos ang sanlibutan: Ibinigay niya ang kanyang kaisa-isang Anak, upang ang sinumang sumasampalataya sa kanya ay hindi mapahamak, kundi magkaroon ng buhay na walang hanggan.",
+  "Jhn 10:10": "Ngunit akoʼy naparito upang magkaroon ang mga tao ng buhay na ganap.",
+  "Rom 5:1": "Samakatuwid, ngayong itinuturing na tayong matuwid dahil sa pananampalataya natin kay Kristo, mayroon na tayong kapayapaang dulot ng magandang relasyon natin sa Diyos sa pamamagitan ng ating Panginoong Hesu-Kristo.",
+  "Rom 3:23": "Sapagkat ang lahat ay nagkasala at hindi naging karapat-dapat sa kaluwalhatian ng Diyos.",
+  "Isa 59:2": "Ngunit ang inyong mga kasalanan ang siyang naglayo sa inyo sa Diyos at iyon ang dahilan kung bakit niya kayo tinalikuran at hindi na siya makikinig sa inyong mga dalangin.",
+  "Rom 6:23": "Sapagkat ang kabayaran ng kasalanan ay kamatayan, ngunit ang kaloob ng Diyos ay buhay na walang hanggan sa pamamagitan ni Kristo Hesus na ating Panginoon.",
+  "Rom 5:8": "Ngunit ipinakita ng Diyos sa atin ang kanyang pag-ibig sa ganitong paraan: Kahit noong tayoʼy makasalanan pa, namatay si Kristo para sa atin.",
+  "1Co 15:3-4": "si Kristoʼy namatay para iligtas tayo sa ating mga kasalanan, ayon sa Kasulatan. Inilibing siya ngunit muling nabuhay sa ikatlong araw, ayon din sa Kasulatan.",
+  "1Pe 3:18": "Sapagkat si Kristo ngaʼy pinatay kahit wala siyang ginawang masama. At minsan lamang siyang namatay upang mapatawad ang mga kasalanan natin. Siya na walang kasalanan ay pinatay alang-alang sa ating mga makasalanan, upang madala niya tayo sa Diyos.",
+  "1Ti 2:5": "Sapagkat iisa lang ang Diyos at iisa lang ang tagapamagitan sa Diyos at sa mga tao; walang iba kundi ang taong si Kristo Hesus.",
+  "Eph 2:8-9": "Sapagkat dahil sa biyaya ng Diyos ay naligtas kayo nang sumampalataya kayo kay Kristo. Kaloob ito ng Diyos, at hindi galing sa inyo. Hindi ito nakasalalay sa mabubuti ninyong gawa, upang walang maipagmalaki ang sinuman.",
+  "Jhn 1:12": "Gayunpaman, ang lahat ng tumanggap at sumampalataya sa kanya ay binigyan niya ng karapatang maging anak ng Diyos.",
+  "Rom 10:9": "kung ipapahayag mo na si Hesus ay Panginoon at sasampalataya ka nang buong puso na muli siyang binuhay ng Diyos, maliligtas ka.",
+  "Rom 10:13": "Sapagkat, “Ang lahat ng tumatawag sa pangalan ng Panginoon ay maliligtas.”",
+  "1Jn 5:13": "Isinusulat ko ito sa inyo na mga sumasampalataya sa Anak ng Diyos upang malaman ninyong mayroon kayong buhay na walang hanggan."
+ },
+ "verseRefs": {
+  "Jhn 10:10": "Jhn 10:10b",
+  "1Pe 3:18": "1Pe 3:18a"
+ }
+}

@@ -250,5 +250,17 @@
   "1Jn": "1 Juan",
   "Act": "Hechos",
   "Mat": "Mateo"
+ },
+ "tl": {
+  "Jhn": "Juan",
+  "Rom": "Mga Taga-Roma",
+  "Isa": "Isaias",
+  "1Co": "1 Corinto",
+  "1Pe": "1 Pedro",
+  "1Ti": "1 Timoteo",
+  "Eph": "Mga Taga-Efeso",
+  "1Jn": "1 Juan",
+  "Act": "Mga Gawa",
+  "Mat": "Mateo"
  }
 }
