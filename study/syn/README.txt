@@ -1,0 +1,5 @@
+Синодальный перевод (Russian Synodal Translation, 1876). Public domain. Source: eBible.org russyn (USFM; copr.htm: public domain), 66 canonical books (this edition has no deuterocanonical books). Markup removed; spelling and punctuation unchanged (the spaced hyphen " - " used as a dash is kept as printed).
+
+Aligned to KJV chapter and verse numbers with the Paratext versification files rso.vrs and eng.vrs (sillsdev/libpalaso), corrected by hand where the eBible text differs; the Psalms are renumbered from the Septuagint numbering (Synodal Ps 22 = KJV Ps 23). Psalm titles stand at the start of verse 1, as printed. Where one Synodal verse covers two KJV verses (Lev 14:55-56, Ps 13:5-6, Ps 87:1-2, Ps 90:5-6, Isa 3:19-20, Acts 19:40-41, 2 Cor 11:32-33, 2 Cor 13:12-13), the text stands at the first verse and the second shows '-'. Song of Songs 1:1 (the title verse in KJV numbering) has no Synodal text. A few Septuagint additions with no KJV verse (Josh 24:34-36, Prov 4:28-29, 13:14) are left out.
+
+One JSON per book: {chapter: {verse: text}}, KJV verse numbers. Served through api.php as translation SYN.
