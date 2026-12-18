@@ -672,3 +672,6 @@ a.dict:hover, a.dict:focus { color: #1f3a5f; text-decoration-style: solid; }
 /* Amharic (Dec 17, 2026): Ethiopic fonts follow the Latin ones in the stacks above; Ethiopic has no italic, and its letters need a little more line height */
 :lang(am) { font-style: normal !important; }
 :lang(am) .verse-text, :lang(am) .comm-body, :lang(am) .tr-text { line-height: 1.75; }
+
+/* Printed pages carry the site's address (Dick, Dec 18, 2026) */
+@media print { body::after { content: "readinghisword.com"; display: block; margin-top: 18pt; padding-top: 6pt; border-top: 1px solid #ccc; text-align: center; font: 9pt Inter, system-ui, sans-serif; color: #555; } }

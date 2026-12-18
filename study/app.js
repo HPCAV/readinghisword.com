@@ -129,9 +129,16 @@
     // Dick, Dec 17, 2026: where no commentary here is in the reader's language, his (translated) outlines come first,
     // so every language has at least one free commentary of its own
     var dickFirst = ul !== "en" && !list.some(function (c) { return c.lang === ul; });
-    var rank = function (c) { if (c === DICK && dickFirst) return -1; var l = c.lang || "en"; return l === ul ? 0 : l === "en" ? 1 : 2; };
-    return list.map(function (c, i) { return [rank(c), i, c]; }).sort(function (x, y) { return x[0] - y[0] || x[1] - y[1]; }).map(function (x) { return x[2]; });
+    // Dick, Dec 18, 2026: the reader's own language first. His outlines count as home-language when the lessons on this
+    // passage are translated into it; a divider (buildCommSelect) separates the home group from the others.
+    var tl = outlineLang(), tm = tl && trReady[tl], dickHome = ul === "en" || !!(tm && (state.mode === "range" && state.range ? lessonsInRange() : lessonsForChapter()).some(function (l) { return tm[l.u]; }));
+    var rank = function (c) { if (c === DICK) return dickFirst ? -1 : dickHome ? 0 : 1; var l = c.lang || "en"; return l === ul ? 0 : l === "en" ? 1 : 2; };
+    commHomeN = 0;
+    var ranked = list.map(function (c, i) { return [rank(c), i, c]; }).sort(function (x, y) { return x[0] - y[0] || x[1] - y[1]; });
+    ranked.forEach(function (x) { if (x[0] <= 0) commHomeN++; });
+    return ranked.map(function (x) { return x[2]; });
   }
+  var commHomeN = 0;
   function commInfo(cid) {
     if (cid === DICK.id) return DICK;
     return (meta.commentaries || []).filter(function (c) { return c.id === cid; })[0] || null;
@@ -150,7 +157,11 @@
   function buildCommSelect() {
     var cs = $("commSel"), list = commsHere();
     cs.innerHTML = "";
-    list.forEach(function (c) { cs.appendChild(new Option(c.name, c.id)); });
+    var homeN = commHomeN;
+    list.forEach(function (c, i) {
+      if (i === homeN && i > 0) { var sep = new Option("──────────", ""); sep.disabled = true; sep.className = "comm-sep"; cs.appendChild(sep); }
+      cs.appendChild(new Option(c.name, c.id));
+    });
     cs.hidden = !list.length;
     var c = effComm(); if (c) cs.value = c;
     updateBioLink();
@@ -410,9 +421,10 @@
   // Translated outlines (Dick, Dec 6): data/outlines/<lang>/<lesson key>.html holds the outline with the same block
   // structure as the English one, so sections are found from the English text and shown from the translation.
   var trIndex = {};
+  var trReady = {};
   function outlineLang() { var l = String(I18N.lang || "en"); return l === "en" ? null : l; }
   function outlineTrList(lang) {
-    if (!trIndex[lang]) trIndex[lang] = getJSON("data/outlines/" + lang + "/index.json").then(function (a) { var m = {}; (a || []).forEach(function (u) { m[u] = 1; }); return m; }, function () { return {}; });
+    if (!trIndex[lang]) trIndex[lang] = getJSON("data/outlines/" + lang + "/index.json").then(function (a) { var m = {}; (a || []).forEach(function (u) { m[u] = 1; }); trReady[lang] = m; return m; }, function () { trReady[lang] = {}; return {}; });
     return trIndex[lang];
   }
   function fetchTr(l) {
@@ -1195,6 +1207,39 @@
     return cs.length ? cs[0] + (cs.length > 1 ? "–" + cs[cs.length - 1] : "") : String(c);
   }
   function psaSyn() { return synOn() && curBook().id === "Psa"; }
+  // [NUM] A reference in the current book, written the way the reader's Bibles number it (Dick, Dec 17, 2026: "follow local
+  // language conventions wherever possible re: numbering"). Russian Psalms: the Synodal number first, then the KJV number in
+  // brackets when it differs, «Псалом 22:1 (23:1)», as the passage box does. c2/v2: the end of a range (0 = none);
+  // name: the book's name to use (default: the current book's name).
+  function locRef(c, v1, c2, v2, name) {
+    var num = function (a, b, d, e) {
+      var s = String(a) + (b ? ":" + b : "");
+      if (d && d !== a) s += "–" + d + (e ? ":" + e : "");
+      else if (e && e !== b) s += "–" + e;
+      return s;
+    };
+    var kjv = num(c, v1, c2, v2);
+    if (!psaSyn()) return (name || curName()) + " " + kjv;
+    var syn;
+    if (!v1) syn = (!c2 || c2 === c) ? synChap(c) : num(kjvToSyn(c, 0)[0], 0, kjvToSyn(c2, 0)[0], 0);
+    else {
+      var a = kjvToSyn(c, v1), z = v2 ? kjvToSyn(c2 || c, v2) : null;
+      syn = num(a[0], a[1], z ? z[0] : 0, z ? z[1] : 0);
+    }
+    return dispName() + " " + syn + (syn !== kjv ? " (" + kjv + ")" : "");
+  }
+  // A Sermons-box entry's reference ("Psalms 21:1", "John 15:26-16:4": English numbering, often an English book name) for the
+  // reader's language; English readers see it as stored, and anything that doesn't parse is left as it is.
+  function sermonRef(x, c) {
+    var ref = String(x.ref || "");
+    if (String(I18N.lang || "en").split("-")[0] === "en") return ref;
+    var m = /^(.*?)\s*(\d+)(?::(\d+))?(?:\s*[-–]\s*(\d+)(?::(\d+))?)?\s*$/.exec(ref);
+    if (!m || !m[1] || +m[2] !== +c) return ref;
+    var c1 = +m[2], v1 = m[3] ? +m[3] : 0, c2 = 0, v2 = 0;
+    if (m[5]) { c2 = +m[4]; v2 = +m[5]; }
+    else if (m[4]) { if (v1) v2 = +m[4]; else c2 = +m[4]; }
+    return locRef(c1, v1, c2, v2, dispName());   // "Psalm 51:17", not "Psalms 51:17"
+  }
   // RHWRef.parse, with Synodal psalm numbers read as such on the Russian site
   function parseRef(text) {
     var r = window.RHWRef.parse(text, meta.books);
@@ -1750,7 +1795,7 @@
         // Spurgeon sermons in our original-wording edition have no url; the rest still open at CCEL (x.url).
         var href = (trSet && !x.lang) ? ("sermons/" + rl + "/" + encodeURIComponent(x.id) + ".html") : (x.url || ("sermons/" + encodeURIComponent(x.id) + ".html"));
         var ext = x.url && !(trSet && !x.lang);
-        return '<li><a href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + (x.lang ? ' lang="' + esc(x.lang) + '"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(x.ref || "") +
+        return '<li><a href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + (x.lang ? ' lang="' + esc(x.lang) + '"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(sermonRef(x, c)) +
           " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? "No. " : "") + esc(x.no) : "") + (ext ? " · CCEL" : "") +
           (!trSet && hiSerm[x.id] ? ' · <a href="sermons/hi/' + esc(x.id) + '.html" lang="hi">हिन्दी</a>' : "") +
           (!trSet && teSerm[x.id] ? ' · <a href="sermons/te/' + esc(x.id) + '.html" lang="te">తెలుగు</a>' : "") +
@@ -1758,12 +1803,24 @@
           (!trSet && taSerm[x.id] ? ' · <a href="sermons/ta/' + esc(x.id) + '.html" lang="ta">தமிழ்</a>' : "") + "</small></li>";
       };
       // Dick, Dec 9, 2026: a short list, so the commentary above stays beside the text; the rest open on request
-      var all = on.concat(other).slice(0, 60), top = all.slice(0, 3), rest = all.slice(3);
-      var head = on.length ? T("sermonsOn", curName() + " " + c + ":" + v) : T("sermonsOn", curName() + " " + c);
-      var html = '<details class="sermon-drop"><summary>' + esc(head) + ' <span class="sermon-n">(' + all.length + ")</span></summary>" +
+      // Dick, Dec 17, 2026: church fathers' letters (x.kind === "letter") get their own list below the sermons.
+      var sorted = on.concat(other), lets = sorted.filter(function (x) { return x.kind === "letter"; });
+      sorted = sorted.filter(function (x) { return x.kind !== "letter"; });
+      var letBlock = function (head) {
+        if (!lets.length) return "";
+        var la = lets.slice(0, 60), lt = la.slice(0, 3), lr = la.slice(3);
+        return '<details class="sermon-drop"' + (sorted.length ? "" : " open") + '><summary>' + esc(head) + ' <span class="sermon-n">(' + lets.length + ")</span></summary>" +
+          '<ul class="sermon-list">' + lt.map(li).join("") + "</ul>" +
+          (lr.length ? '<details class="sermon-more"><summary>' + esc(T("showMore", lr.length)) + '</summary><ul class="sermon-list">' + lr.map(li).join("") + "</ul></details>" : "") + "</details>";
+      };
+      var all = sorted.slice(0, 60), top = all.slice(0, 3), rest = all.slice(3);
+      var head = T("sermonsOn", on.length ? locRef(c, v) : locRef(c));
+      var lhead = T("lettersOn", on.length ? locRef(c, v) : locRef(c));
+      if (!all.length) { body.innerHTML = letBlock(lhead); card.hidden = false; return; }
+      var html = '<details class="sermon-drop"><summary>' + esc(head) + ' <span class="sermon-n">(' + sorted.length + ")</span></summary>" +
         '<ul class="sermon-list">' + top.map(li).join("") + "</ul>" +
         (rest.length ? '<details class="sermon-more"><summary>' + esc(T("showMore", rest.length)) + '</summary><ul class="sermon-list">' + rest.map(li).join("") + "</ul></details>" : "") +
-        '<p class="note sermon-note">' + esc(T("sermonsNote")) + "</p></details>";
+        '<p class="note sermon-note">' + esc(T("sermonsNote")) + "</p></details>" + letBlock(lhead);
       body.innerHTML = html; card.hidden = false;
     };
     body.dataset.pending = key;
@@ -2452,6 +2509,7 @@
     window.addEventListener("hashchange", onRoute);
     onRoute();
     loadLessons().then(function () { if (state.chapter) { buildCommSelect(); renderCommentary(); renderPrintComm(); } });
+    if (outlineLang()) outlineTrList(outlineLang()).then(function () { if (state.chapter) { buildCommSelect(); renderCommentary(); } });
   }).catch(function (err) {
     $("parallel").innerHTML = '<p class="loading">' + esc(T("dataErr")) + " (" + esc(err.message) + ")</p>";
   });

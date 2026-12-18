@@ -54,6 +54,7 @@
       sermonsAll: "All sermons",
       sermonsNote: "Classic sermons preached on this passage (in English).",
       sermonsOn: "Sermons on {0}",
+      lettersOn: "Letters on {0}",
       sermonsElse: "Other sermons on {0}",
       dictClose: "Close",
       topicsLabel: "Topics:",
