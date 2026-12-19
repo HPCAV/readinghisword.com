@@ -169,7 +169,8 @@ async function loadOutlines(API, lessons) {
     the build stops rather than deploy a site that has lost its translated pages. */
 async function loadTranslations(lessons) {
   for (const lang of TR_LANGS) {
-    const base = `${SITE}/study/data/outlines/${lang}/`;
+    // Portugal readers get the Brazilian Portuguese outlines (Dick, Dec 18, 2026)
+    const base = `${SITE}/study/data/outlines/${TR_SRC[lang] || lang}/`;
     let idx;
     try { idx = await getJson(base + 'index.json'); }
     catch (e) {
@@ -272,7 +273,8 @@ const altsFor = (path) => (LOCALIZED.includes(path)
    TR_LANGS lists the languages that get them; TR_PAGES maps an English path to its translated copies. */
 /** Right-to-left languages: <html dir="rtl">, mirrored arrows, number ranges kept in reading order. */
 const RTL = new Set(['ar', 'ug']);
-const TR_LANGS = ['es', 'fr', 'de', 'zh', 'zh-TW', 'pt', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ta', 'te', 'ko', 'ar', 'am'];
+const TR_LANGS = ['es', 'fr', 'de', 'zh', 'zh-TW', 'pt', 'pt-PT', 'it', 'nl', 'pl', 'uk', 'vi', 'sw', 'ht', 'hi', 'ta', 'te', 'ko', 'ar', 'am'];
+const TR_SRC = { 'pt-PT': 'pt' };
 const TR_PAGES = new Map();
 const TR = {
   es: { share: 'Compartir', note: 'Traducido del inglés con IA; el bosquejo en inglés es el original.', english: 'Leer en inglés', inSeries: 'En esta serie', prev: '← Anterior', next: 'Siguiente →', use: 'Usar esta lección', study: 'Estudiar {ref}', print: 'Imprimir bosquejo', series: 'Serie {n}', enOnly: 'solo en inglés', seriesNote: 'Las lecciones traducidas se abren en español; las demás, en inglés.', plan: 'Plan de lectura', planP: 'Reciba el resto de esta serie por correo, a partir de aquí.', planBtn: 'Empezar desde esta lección' },
@@ -282,6 +284,7 @@ const TR = {
   'zh-TW': { share: '分享', note: '由人工智慧從英文翻譯；英文大綱為原文。', english: '閱讀英文版', inSeries: '本系列', prev: '← 上一課', next: '下一課 →', use: '使用本課', study: '研讀{ref}', print: '列印大綱', series: '第{n}系列', enOnly: '僅有英文', seriesNote: '已翻譯的課程以中文開啟，其餘以英文開啟。', plan: '讀經計畫', planP: '從這裡開始，透過電子郵件接收本系列其餘課程。', planBtn: '從本課開始',
     bible: '聖經引文：<cite>和合本</cite>（1919）。' },
   pt: { share: 'Compartilhar', note: 'Traduzido do inglês com IA; o esboço em inglês é o original.', english: 'Ler em inglês', inSeries: 'Nesta série', prev: '← Anterior', next: 'Próxima →', use: 'Usar esta lição', study: 'Estudar {ref}', print: 'Imprimir esboço', series: 'Série {n}', enOnly: 'só em inglês', seriesNote: 'As lições traduzidas abrem em português; as demais, em inglês.', plan: 'Plano de leitura', planP: 'Receba o restante desta série por e-mail, a partir daqui.', planBtn: 'Começar por esta lição' },
+  'pt-PT': { share: 'Partilhar', note: 'Traduzido do inglês com IA; o esboço em inglês é o original.', english: 'Ler em inglês', inSeries: 'Nesta série', prev: '← Anterior', next: 'Seguinte →', use: 'Usar esta lição', study: 'Estudar {ref}', print: 'Imprimir esboço', series: 'Série {n}', enOnly: 'só em inglês', seriesNote: 'As lições traduzidas abrem em português; as restantes, em inglês.', plan: 'Plano de leitura', planP: 'Receba o resto desta série por e-mail, a partir daqui.', planBtn: 'Começar nesta lição' },
   it: { share: 'Condividi', note: 'Tradotto dall’inglese con l’IA; lo schema inglese è l’originale.', english: 'Leggi in inglese', inSeries: 'In questa serie', prev: '← Precedente', next: 'Successiva →', use: 'Usa questa lezione', study: 'Studia {ref}', print: 'Stampa lo schema', series: 'Serie {n}', enOnly: 'solo in inglese', seriesNote: 'Le lezioni tradotte si aprono in italiano, le altre in inglese.', plan: 'Piano di lettura', planP: 'Ricevi il resto di questa serie per e-mail, a partire da qui.', planBtn: 'Inizia da questa lezione' },
   nl: { share: 'Delen', note: 'Met AI uit het Engels vertaald; de Engelse schets is het origineel.', english: 'Lees in het Engels', inSeries: 'In deze reeks', prev: '← Vorige', next: 'Volgende →', use: 'Deze les gebruiken', study: '{ref} bestuderen', print: 'Schets afdrukken', series: 'Reeks {n}', enOnly: 'alleen in het Engels', seriesNote: 'Vertaalde lessen openen in het Nederlands, de overige in het Engels.', plan: 'Leesplan', planP: 'Ontvang de rest van deze reeks per e-mail, vanaf hier.', planBtn: 'Beginnen bij deze les' },
   pl: { share: 'Udostępnij', note: 'Przetłumaczono z angielskiego przy pomocy AI; oryginałem jest konspekt angielski.', english: 'Czytaj po angielsku', inSeries: 'W tej serii', prev: '← Poprzednia', next: 'Następna →', use: 'Użyj tej lekcji', study: 'Studiuj {ref}', print: 'Drukuj konspekt', series: 'Seria {n}', enOnly: 'tylko po angielsku', seriesNote: 'Przetłumaczone lekcje otwierają się po polsku, pozostałe po angielsku.', plan: 'Plan czytania', planP: 'Otrzymuj resztę tej serii e-mailem, zaczynając od tego miejsca.', planBtn: 'Zacznij od tej lekcji' },
