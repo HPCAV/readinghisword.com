@@ -1,0 +1,39 @@
+=== LEAF 275 ===
+@@ cont | ? | ? | ח
+<p>As to the pronunciation of this letter, which is the harshest of the gutturals, it seems anciently to have had sometimes a softer sound, like that of double <i>h</i>; sometimes a harsher and stronger sound, like that of the letters <i>kh</i>; these two sounds were afterwards, in Arabic and Æthiopic, expressed by two different letters ح, ሐ (Haut) = <i>hh</i> and خ, ኀ (Harm) = <i>kh</i> (although in Æthiopic the distinction became obsolete, so that both are pronounced with a soft sound like <i>h</i>); it is thus that the same Hebrew root is often in Arabic written in two different ways; as רָצַח to kill, Arab. رضح and رضخ to break to pieces. More often, however, the varying significations of the same Hebrew root are distinguished in Arabic by this double manner of pronunciation; as חָלַק—(1) to be smooth (Arab. حلق trans. to make smooth or bald, to shave;)—(2) to smooth, to form (Arab. خلق to form, to create); חָלַל—(1) to pierce (Arab. خَلَّ Conj. I. V.);—(2) to open, to loose (Arab. حَلَّ), comp. the roots חָבַר, חָטַב, חָרַם, חָרַשׁ.</p>
+<p>It is <i>interchanged</i> most frequently with ה (which see); besides the gutturals it also, on account of the similarity of its sound, is interchanged with the palatals, especially כ; comp. the roots כִּיל and חִיל, חוּל; כָּבַל and חָבַל; כָּרַר and חָרַר.</p>
+<p>Like א and ה it is sometimes prefixed to triliteral roots, and thus quadriliterals are formed; see חַנָּמַל, חַשְׁמַנִּים, and Lehrg. p. 863.</p>
+@@ new | ? | ? | חֹב
+<p><b>חֹב</b> with suff. חֻבִּי m. <i>bosom, lap</i>, from the idea of cherishing; see the root חָבַב, Job 31:33. (Ch. חֶבְיָא, חוֹבָא id., Sam. ࠇࠁ.)</p>
+@@ new | ? | ? | חָבָא
+<p><b>חָבָא</b> unused in Kal, i. q. חָבָה <span class="sc">to hide</span>, compare the kindred roots חָפָא, חָפַף. Arab. خَبَأَ, Æth. ኀብአ፡ to hide; also خبا for خبو to put out fire, properly to hide; Conj. X. to hide oneself.</p>
+<p><span class="sc">Niphal</span>, <i>to hide oneself, to lie hid</i>. Gen. 3:10; Jud. 9:5; Job 29:8, “when the youths saw me they <span class="sp">hid themselves</span>,” i. e. they gave place to me out of respect and modesty; verse 10, “the voice of the princes <span class="sp">hid itself</span>,” that is, they were silent, held their peace. Followed by בְּ Josh. 10:16; 2 Sam. 17:9, and אֶל 1 Sa. 10:22. With an inf. following, it must be rendered by an adverb (like λανθάνειν with part.) Gen. 31:27, לָמָּה נַחְבֵּאתָ לִבְרֹחַ “why hast thou <span class="sp">fled away secretly</span>?”</p>
+<p><span class="sc">Pual</span>, <i>id. pr. to be forced to hide oneself</i>, Job 24:4.</p>
+<p><span class="sc">Hiphil</span>, <i>to hide</i>, Josh. 6:17, 25; 1 Ki. 18:13; 2 Ki. 6:29.</p>
+<p><span class="sc">Hophal</span>, pass. Isa. 42:22.</p>
+<p><span class="sc">Hithpael</span>, i. q. Niphal, 1 Sa. 13:6; 14:11, etc.</p>
+<p>Derivatives, מַחֲבָא, מַחֲבֹא.</p>
+@@ new | ? | ? | חָבַב
+<p><b>חָבַב</b> <span class="sc">to love</span>, found once Deut. 33:3. Arab. حَبَّ I. III. X., Syr. ܚܰܒ Pe. and Pa. id. The original idea is found in breathing upon, warming, cherishing (whence חֹב the lap, the bosom, in which any thing is warmed or cherished); compare the remarks made on the root אָהַב. There is a manifest trace of this origin in the Syr. ܚܰܒ to burn, used of fire; ܚܰܒܳܐ a burning, heat, especially as raised by blowing. Hence, besides חֹב is derived—</p>
+@@ new | ? | ? | חֹבָב
+<p><b>חֹבָב</b> (“<span class="sp">beloved</span>”), [<i>Hobab</i>], pr. n. of the father-in-law of Moses, Nu. 10:29; Jud. 4:11. Comp. יֶתֶר, יִתְרוֹ.</p>
+@@ new | ? | ? | חָבָה
+<p><b>חָבָה</b> i. q. חָבָא <span class="sc">to hide oneself</span>. In Kal once imp. חֲבִי Isa. 26:20.</p>
+<p><span class="sc">Niphal</span>, inf. הֵחָבֵה id., 1 Ki. 22:25; 2 Ki. 7:12.</p>
+<p>Derivatives, חֶבְיוֹן and the proper names חֲבָיָה, חוֹבָה, [יַחְבָּה,] נַחְבִּי.</p>
+@@ new | ? | ? | חֲבוּלָה
+<p><b>חֲבוּלָה</b> f. Chald. <i>a wicked action, wickedness</i>, Dan. 6:23; compare the root חֲבַל Neh. 1:7.</p>
+@@ new | ? | ? | חָבוֹר
+<p><b>חָבוֹר</b> (“<span class="sp">joining together</span>”), [<i>Habor</i>], pr. n. <i>Chaboras</i>, a river of Mesopotamia, rising near <i>Râs el ’Ain</i>, falling into the Euphrates at Circesium, 2 Ki. 17:6; 18:11; 1 Ch. 5:26; Arab. خَابُور, comp. חָבַר.</p>
+@@ new | ? | ? | חַבּוּרָה
+<p><b>חַבּוּרָה</b> &amp; <b>חֲבוּרָה</b> (Isaiah 53:5), f. <i>a stripe or bruise</i>, the mark of strokes on the skin, Gen. 4:23; Isa. 1:6; 53:5; Ps. 38:6; from the root חָבַר No. 3, which see.</p>
+@@ new | ? | ? | חָבַט
+<p><b>חָבַט</b> fut. יַחְבֹּט <span class="sc">to beat out, or off</span>, with a stick (Arab. خبط to beat off leaves with a stick).</p>
+<p>(1) <i>to beat off apples or olives from the tree</i>, Deu. 24:20; Isa. 27:12.</p>
+<p>(2) <i>to beat out or thresh corn with a stick or flail</i>, Jud. 6:11; Ruth 2:17. (Arab. خبط.)</p>
+<p><span class="sc">Niphal</span>, pass. of No. 2, Isa. 28:27.</p>
+@@ new | ? | ? | חֲבַיָּה
+<p><b>חֲבַיָּה</b> (“whom Jehovah hides,” i. e. defends), [<i>Hobaiah</i>], pr. n. m. Ezr. 2:61; Neh. 7:63.</p>
+@@ new | ? | ? | חֶבְיוֹן
+<p><b>חֶבְיוֹן</b> m. <i>a covering</i>, Hab. 3:4, from the root חָבָה.</p>
+=== END LEAF 275 ===

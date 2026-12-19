@@ -1,0 +1,34 @@
+=== LEAF 274 ===
+@@ cont | ? | ? | זֶרַע
+<p>son (when an only one, the passage therefore, Gen. 3:15, is not to be thus explained, as is done by polemical theologians), Gen. 4:25. 1 Sa. 1:11, זֶרַע אֲנָשִׁים “male offspring.” [The remark upon Gen. 3:15 is intended apparently to contradict its application to the Lord Jesus Christ and his redemption, as if he could not be the seed of the woman; in reply it will here suffice to remark, that in the very passage cited, immediately after Gen. 4:25, it is clear that זֶרַע is used of <i>one son</i>, namely, Seth, when he was not an only one, because Cain was yet alive; and further, this seed of the woman was to bruise the head of the tempter, “thy head,” which can in no sense apply to any but Christ individually, who became incarnate, “that by means of death he might destroy him that had the power of death, that is the devil.”] זֶרַע זַרְעֲךָ the offspring of thy offspring, i. e. thy descendants, Isa. 59:21.—(<i>b</i>) <i>stock, race, family</i>; זֶרַע יִשְׂרָאֵל Psa. 22:24. זֶרַע הַמֶּלֶךְ, זֶרַע הַמַּמְלָכָה the royal race, 2 Ki. 11:1; 1 Ki. 11:14.—(<i>c</i>) <i>a race of men</i>, as זֶרַע קֹדֶשׁ Isa. 6:13; זֶרַע בְּרוּכֵי יְיָ Isa. 65:23; and in an evil sense, זֶרַע מְרֵעִים Isa. 1:4; זֶרַע שֶׁקֶר Isa. 57:4; comp. Hebr. פִּרְחָה, Gr. γέννημα, Matt. 3:7; Germ. Brut, French <i>race</i>.</p>
+<p>[“(4) <i>a planting, what is planted</i>, Isa. 17:11. Also, <i>a sprout, a shoot</i>, Eze. 17:5. See the root in <span class="sc">Kal</span> No. 3.”]</p>
+@@ new | ? | ? | זְרַע
+<p><b>זְרַע</b> Ch. <i>id.</i> Dan. 2:43.</p>
+@@ new | ? | ? | זֵרְעֹנִים
+<p><b>זֵרְעֹנִים</b> &amp; <b>זֵרְעִים</b> m. pl. <i>vegetables, herbs, vegetable food</i>, such as is eaten in a half fast; opposed to flesh and more delicate food, Dan. 1:12, 16 (Ch. and Talmud. Syr. ܙܰܪܥܽܘܢܳܐ <i>id.</i>)</p>
+@@ new | ? | ? | זָרַף
+<p><b>זָרַף</b> an unused root. Arab. ذَرَفَ to flow, used of water or tears. Comp. זָרַם. Hence the quadriliteral זַרְזִיף.</p>
+@@ new | ? | ? | זָרַק
+<p><b>זָרַק</b> <span class="sc">to scatter</span> (a kindred root to זָרָה, זָרַע)—(<i>a</i>) dry things, such as dust, Job 2:12; 2 Ch. 34:4; cinders, Exod. 9:8, 10; live coals, Eze. 10:2.—(<i>b</i>) more often liquid things (<i>to sprinkle</i>, sprengen), such as water, Nu. 19:13; blood, Ex. 24:6; 29:16, 20; Lev. 1:5, 11; 3:2, and often besides. Followed by עַל to sprinkle upon, Exod. loc. cit. Intrans. Hos. 7:9, גַּם שֵׂיבָה זָרְקָה בּוֹ “grey hairs also are <span class="sp">scattered</span> upon him.” Compare the Lat. <i>spargere</i>, in the same sense, Prop. iii. 4, 24, and Arab. ذَرَأ to scatter, Med. E. to be grey on the front of the head (prop. to be sprinkled over with grey hairs, to begin to be grey).</p>
+<p><span class="sc">Pual</span>, pass. Nu. 19:13, 20.</p>
+<p>[Hence מִזְרָק.]</p>
+@@ new | ? | ? | I. זָרַר
+<p>I. <b>זָרַר</b> an unused root, i. q. Arab. زَرَّ to bind together, as with buckles, to buckle; a kindred root to זוּר No. I, also צָרַר, צוּר. Hence the nouns זֵר, זַרְזִיר. In Chaldee there occurs זְרַר to bind, originating in the quadril. זַרְזֵר.</p>
+@@ new | ? | ? | II. זָרַר
+<p>II. <b>זָרַר</b> prop. <span class="sc">to scatter</span>; like the Arab. ذَرَّ: kindred roots זָרָה, זָרַע, זָרַק. Hence—</p>
+<p><span class="sc">Poel</span> זֹרֵר <i>to sneeze</i>, in doing which the particles of mucus are scattered from the nostrils, 2 Ki. 4:35. Comp. Ch. זְרִיר <i>sneezing</i>; see Schult. ad Job. 41:10.</p>
+@@ new | ? | ? | זֶרֶשׁ
+<p><b>זֶרֶשׁ</b> (“gold,” from the Persian زر gold, with the termination ش), [<i>Zeresh</i>], pr. n. of the wife of Haman, Est. 6:13.</p>
+@@ new | ? | ? | זֶרֶת
+<p><b>זֶרֶת</b> f. <i>a span</i>, Exod. 28:16; 39:9; 1 Sam. 17:4. (Aram. ܙܰܪܬܳܐ, זֶרְתָּא <i>id.</i>), from the root זָרָה to spread out; whence זֶר (for זֶרֶה); f. זֶרֶת, like קֶרֶת from קָרָה, כֶּסֶת from כָּסָה. [“Also according to the Rabbins זֶרֶת is <i>the little finger</i>, for זְעֶרֶת, and hence they derive the meaning of a span, as being terminated by the little finger.” Ges. add.]</p>
+@@ new | ? | ? | זָתָא
+<p><b>זָתָא</b> an unused root, perh. i. q. Aram. זְתָא=דְּשָׁא to germinate, whence—</p>
+@@ new | ? | ? | זַתּוּא
+<p><b>זַתּוּא</b> [<i>Zattu</i>], pr. n. m. Ezr. 2:8; 10:27; Neh. 7:13; 10:15.</p>
+@@ new | ? | ? | זֵתָם
+<p><b>זֵתָם</b> (perhaps i. q. זַיִת, זֵיתָן “olive”), [<i>Zetham</i>], pr. n. m. 1 Ch. 23:8; 26:22.</p>
+@@ new | ? | ? | זֵתַר
+<p><b>זֵתַר</b> (perhaps i. q. שֵׁתַר “star”), [<i>Zethar</i>], pr. n. of a eunuch of Xerxes, Est. 1:10.</p>
+@@ new | ? | ? | ח
+<p><b>ח</b> Cheth חֵית, the eighth letter of the alphabet, as a numeral denoting <i>eight</i>. The shape of this letter in the Phœnician monuments, and the Hebrew coins, is <span class="fig">[figure]</span> (whence the Greek <i>H</i>), and its name probably signifies a <i>hedge, or fence</i>, from the root حَاطَ, حَوَّطَ to surround, to gird, ח and ט being interchanged. The name corresponds to that of the Æthiopic letter ሐ <i>Haut</i>.</p>
+=== END LEAF 274 ===

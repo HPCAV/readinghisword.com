@@ -1,0 +1,36 @@
+=== LEAF 269 ===
+@@ cont | ? | ? | זָנַח
+<p>hast thrust me away from peace,” thou hast deprived me of peace, or welfare.</p>
+<p><span class="sc">Hiphil</span>—(1) like Kal No. 1, pr. <i>to emit a stench</i>. Isa. 19:6, הֶאֶזְנִיחוּ נְהָרוֹת “the rivers shall <span class="sp">stink</span>,” i. e. they fail and become shallow. LXX. ἐκλείψουσιν οἱ ποταμοί. Vulg. <i>deficient flumina</i>. (The form הֶאֶזְנִיחוּ is scarcely Hebrew, and it seems to have sprung from the coalition of two readings, הִזְנִיחוּ and אַזְנִיחוּ, the latter being a Chaldaism.)</p>
+<p>(2) i. q. Kal No. 2, <i>to reject, to cast away</i>, 1 Ch. 28:9; followed by מִן 2 Ch. 11:14; causat. [<i>to render stinking</i>, i. e. <i>to pollute</i>, or] <i>to profane</i>, 2 Ch. 29:19.</p>
+<p>Derivative, זָנוֹחַ pr. n.</p>
+@@ new | ? | ? | זָנַן
+<p><b>זָנַן</b> an unused root, prob. i. q. Arab. سَنَّ (kindred to the Hebrew שָׁנַן), <i>to form, to put into shape</i>; whence سُنَّةٌ form, appearance, سَنَنٌ rule, mode. Hence Heb. זַן kind, species (the origin of which has hitherto been unknown to etymologists); although this word afterwards, its origin being neglected, was inflected according to the analogy of verbs ל״ה.</p>
+@@ new | ? | ? | זָנַק
+<p><b>זָנַק</b> unused in Kal. Syr. ܙܢܰܩ to shoot an arrow, especially to a great distance. Talmud. to leap, to leap forth; and so with the letters transposed, Arab. نَزَقَ. The original idea is that of <i>binding together</i>, comp. Arab. زَنَقَ to bind beneath, Syr. ܙܢܳܩܳܐ a cord, with which a load is bound together. Used especially of animals which, when they prepare to take a leap, draw their feet together in order to spring with greater force (comp. קָפַץ, فَقَزَ); sich zusammenziehn zum Sprunge, sich fortschnellen; also used of shooting an arrow. [“Compare זִקִּים.”]</p>
+<p><span class="sc">Piel</span>, <i>to leap forth very violently</i>, spoken of a lion, Deut. 33:22. [“LXX. ἐκπηδήσεται, in other MSS. ἐκπηδήσει. Kimchi דִּלֵּג.”]</p>
+<p>Hence זִקִּים for זְנִיקִים arrows, also זִיקוֹת for זְנִיקוֹת [and אֲזִקִּים].</p>
+@@ new | ? | ? | זֵעָה
+<p><b>זֵעָה</b> f. <i>sweat</i>, the effect of violent motion (from the root זוּעַ, whence the Tzere is impure). [In Thes. derived from יָזַע], Gen. 3:19; elsewhere there is also יֶזַע. (Talmud. זֵיעָה sweat, הִזִּיעַ to sweat, Syr. ܕܽܘܥܬܳܐ sweat, whence a new verb ܐܶܕܰܥ to sweat.)</p>
+@@ new | ? | ? | זַעֲוָה
+<p><b>זַעֲוָה</b> f. formed by transposition of letters from זְוָעָה (like עַוְלָה for עוֹלָה) <i>trouble</i> [“prop. <i>shaking, agitation</i>, i. e. <i>oppression, maltreatment</i>”], Deu. 28:25; Eze. 23:46 כתיב, and Jer. 15:4; 24:9; 29:18; 34:17 קרי.</p>
+@@ new | ? | ? | זַעֲוָן
+<p><b>זַעֲוָן</b> (“<span class="sp">disturbed</span>”), [<i>Zaavan</i>], pr. n. m. Gen 36:27; 1 Ch. 1:42.</p>
+@@ new | ? | ? | זְעֵיר
+<p><b>זְעֵיר</b> m. [“properly adj.”], (from the root זָעַר), <i>a little</i>, Job 36:2, like μικρόν: a word which imitates the Chaldee.</p>
+@@ new | ? | ? | זְעֵיר
+<p><b>זְעֵיר</b> Ch. <i>little</i>, Dan. 7:8, i. q. Heb. צָעִיר, see the root זָעַר.</p>
+@@ new | ? | ? | זָעַךְ
+<p><b>זָעַךְ</b> i. q. דָּעַךְ <span class="sc">to be extinguished</span>, occurs once in—</p>
+<p><span class="sc">Niphal</span>, Job 17:1, where three MSS. [“of Kennicott, and nine of De Rossi”] have the usual form נִדְעֲכוּ.</p>
+@@ new | ? | ? | זָעַם
+<p><b>זָעַם</b> fut. יִזְעֹם Nu. 23:8, and יִזְעַם Proverbs 24:24 (Arab. زَغَمَ Conj. V. to foam at the mouth, speaking of a camel, to speak angrily. Of the same origin is the German Schaum, schäumen, the English <i>to scum, to skim</i>, the French <i>écume</i>, comp. also זָעַף), hence—</p>
+<p>(1) <span class="sc">to be very angry with any one</span>, often with the added idea of punishment; <i>to pour out anger upon any one</i>, followed by an accusative, Mal. 1:4; Zec. 1:12, עָרֵי יְהוּדָה אֲשֶׁר זָעַמְתָּה “the cities of Judah which have borne thy anger” (lit. “which thou hast been angry with”). Isaiah 66:14; followed by עַל Dan. 11:30. Part. זְעוּם יְהוָֹה Prov. 22:14.</p>
+<p>(2) <i>to curse</i>, with an accusative, Num. 23:7, 8; Prov. 24:24; Mic. 6:10.</p>
+<p><span class="sc">Niphal</span>, as though it had been the passive of Hiph <i>to be made angry, to be enraged, to be provoked to anger</i>. Proverbs 25:23, פָּנִים נִזְעָמִים “an <span class="sp">enraged</span> countenance,” i. e. one that is morose. Vulg. <i>facies tristis</i> (comp. זָעַף). Hence—</p>
+@@ new | ? | ? | זַעַם
+<p><b>זַעַם</b> m.—(1) [“properly <i>foam</i>, so used perhaps Isaiah 30:27; hence <i>fierceness</i>,”] <i>anger</i> or <i>indignation</i>, especially the wrath of God as shown in the infliction of punishment; punishment sent from God (ὀργή), [“always in this sense, except Hos. 7:16”], Isa. 10:5, 25; 26:20; 30:27; Dan. 8:19. בְּיוֹם זַעַם in the day of (divine) indignation. Ezekiel 22:24. Daniel 11:36, עַד כָּלָה זַעַם “until the punishment sent from God be completed;” comp. Dan. 8:19.</p>
+<p>(2) <i>rage, insolence</i>. Hosea 7:16, מִזַּעַם לְשׁוֹנָם “because of the <span class="sp">insolence</span> of their tongue.”</p>
+@@ new | ? | ? | זָעַף
+<p><b>זָעַף</b> fut. A.—(1) <span class="sc">to be angry</span>, followed by עַל Prov. 19:3, עִם 2 Chron. 26:19. (The original idea is either that of foaming, the same as זָעַם, compare the words of which the syllable <i>sap</i> is the common stock, see קָפָה: or else that of burning, compare Syr. ܐܶܙܰܦ Ethpe. to be burned, and the quadriliteral זַלְעָפָה.)</p>
+=== END LEAF 269 ===

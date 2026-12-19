@@ -1,0 +1,40 @@
+=== LEAF 270 ===
+@@ cont | ? | ? | זָעַף
+<p>[“ The primary signification is either <i>to breathe, to snuff up</i>, (Sam. ࠆࠏࠐ id. comp. Ch. זַעְפָא a strong wind,) or else, <i>to burn</i>.”]</p>
+<p>(2) <i>to be sad, to fret, to be morose</i> (as to the connection of ideas see under the root עָצַב). Part. זֹעֲפִים <i>sad</i>, Gen. 40:6, i. q. רָעִים verse 7; Dan. 1:10 (of the countenance, as having become thin and sad-looking through long fasting.. Well rendered by Theod. σκυθρωπός, comp. Matt. 6:16). Hence—</p>
+@@ new | ? | ? | זָעֵף
+<p><b>זָעֵף</b> m. adj. <i>angry, enraged</i>. 1 Ki. 20:43; 21:4, and—</p>
+@@ new | ? | ? | זַ֫עַף
+<p><b>זַ֫עַף</b> with suff. זַעְפּוֹ m. <i>anger, rage</i>, 2 Ch. 16:10; 28:9; figuratively used of the raging of the sea, Jonah 1:15.</p>
+@@ new | ? | ? | זָעַק
+<p><b>זָעַק</b> fut. יִזְעַק imp. זְעַק inf. זְעֹק i. q. צָעַק (which latter word is peculiar to the more ancient books of the Old Test. while on the other hand זעק, ܐܰܙܥܶܩ is more common in Chaldee [and Syriac]. In Arabic both occur, the same as in Hebrew, صَعَقَ and زَعَقَ, also زَعَجَ), <span class="sc">to cry out, to exclaim</span>, especially for sorrow, as complaining and imploring aid. אֶל is prefixed to the person implored, Ps. 22:6; 142:2; Hos. 7:14; לְ 1 Ch. 5:20; in the acc. Jud. 12:2; Neh. 9:28. עַל is prefixed to the cause of complaint, Jer. 30:15; לְ Isa. 15:5; Jer. 48:31; מִלִּפְנֵי 1 Sa. 8:18; it also stands in the accusative, as in Hab. 1:2, where both constructions are combined, אֶזְעַק אֵלֶיךָ חָמָס “(how long) shall I cry unto thee concerning violence?” comp. Job 19:7.</p>
+<p><span class="sc">Niphal</span>, the passive of <span class="sc">Hiph.</span> No. 3, <i>to be called together</i>, Jud. 18:22, 23; hence <i>to assemble selves</i>, 1 Sa. 14:20; Jud. 6:34, 35.</p>
+<p><span class="sc">Hiphil</span>.—(1) i. q. Kal, <i>to cry out</i>, but properly <i>to occasion a cry</i>, Job 35:9; <i>to proclaim</i>; used absol. Jon. 3:7.</p>
+<p>(2) <i>to call, to call upon</i>, followed by an accusative, Zec. 6:8.</p>
+<p>(3) With reference to many it signifies, <i>to call together, to assemble</i>, 2 Sa. 20:4, 5; Jud. 4:10, 13.</p>
+<p>[The derivatives follow.]</p>
+@@ new | ? | ? | זְעִק
+<p><b>זְעִק</b> Ch. <i>to cry out</i>, Dan. 6:21.</p>
+@@ new | ? | ? | זַ֫עַק
+<p><b>זַ֫עַק</b> m. <i>an outcry</i>, Isa. 30:19. [By many taken as the inf. of the verb: so also Gesen. in Thes.] The word more commonly used is—</p>
+@@ new | ? | ? | זְעָקָה
+<p><b>זְעָקָה</b> f. <i>an outcry</i>, especially that which is the expression of sorrow, or the cry for aid. Isa. 15:5; 65:19; Neh. 5:6; 9:9; Jer. 18:22; 20:16; 50:46. It is sometimes followed by a genitive objectively, as Genesis 18:20, זַעֲקַת סְדֹם “ the cry concerring Sodom.”</p>
+@@ new | ? | ? | זָעַר
+<p><b>זָעַר</b> an unused root. Aram. זְעַר, ܙܥܰܪ <i>to be little</i>, i. q. Heb. צָעַר. Comp. under צָעַק. Hence זְעֵיר Heb. and Ch., מִזְעָר.</p>
+@@ new | ? | ? | זָפָה
+<p><b>זָפָה</b> an unused root (whence זֶפֶת pitch), which I suppose to have had the signification of flowing or pouring, and hence to have been applied to fluid or fusible materials, as is the case with many words springing from the stock <i>sap, sp</i> as סָבָא, שָׁפָה, שָׁפַם, سَفَحَ, Arabic زَفَّ to flow, to become liquid, and وَدَفَ to become liquid, to melt into drops; in western languages, σπέω, <i>spuo, spuma, sapa, sapo</i>; speyen, Speichel, Saft, etc. [In the Thes. זֶפֶת is referred to זוּף as its root, hence this supposed root is altogether omitted.]</p>
+@@ new | ? | ? | זָפַר
+<p><b>זָפַר</b> an unused root. Arab. زَفِرَ to diffuse a sweet smell, as a garden. Hence—</p>
+@@ new | ? | ? | זִפְרוֹן
+<p><b>זִפְרוֹן</b> (“sweet smell”), [<i>Ziphron</i>], pr. n. of a town in the north of Palestine; once Nu. 34:9.</p>
+@@ new | ? | ? | זֶפֶת
+<p><b>זֶפֶת</b> f. <i>pitch</i>, Ex. 2:3; Isa. 34:9. Arab. زِفْتٌ, Aram. ܙܶܦܬܳܐ, זִפְתָּא; but also זִפָּא, from the root זָפָה, which see. [In the Thesaurus this word is referred to זוּף (like קֶשֶׁת from קוֹשׁ), as having the idea of liquefaction or dropping.] In Arabic ת servile passes into a radical letter; see הָתַל.</p>
+@@ new | ? | ? | I. זִק
+<p>I. <b>זִק</b> or <b>זִיק</b>, only in the plur. זִקִּים (for זִנְקִים, from זָנַק to shoot an arrow), <i>arrows</i>, especially as ignited, Pro. 26:18. Also found in the form זִיקוֹת, which see.</p>
+@@ new | ? | ? | II. זִק
+<p>II. <b>זִק</b> or <b>זִיק</b>, only in the pl. זִקִּים, <i>fetters, chains</i>, from the root זָקַק No. 1. Psal. 149:8; Isa. 45:14; Nah. 3:10; Job 36:8. (Ch. זִקִּין id., also in the Talmud זִיקִים). See אֲזִקִּים. [In Thes. this word is derived from the root זָקַק in the sense of <i>binding</i>.]</p>
+@@ new | ? | ? | זָקָן
+<p><b>זָקָן</b> comm. (Isa. 15:2; 2 Sa. 10:5), <span class="sc">the bearded chin</span> of a man, Lev. 13:29, 30; 19:27. (Arab. ذَقَنٌ chin; ܕܰܩܢܳܐ beard or chin.) Hence—</p>
+@@ new | ? | ? | זָקֵן
+<p><b>זָקֵן</b> fut. יִזְקַן <i>to be old, to become old, to grow old</i> (properly to have the chin hanging down, from זָקָן, like ذَقِنٌ an old man with a chin hanging down, decrepid; in which perhaps may be found the origin of the Latin <i>senex, senectus</i>, which others have absurdly taken as used for <i>seminex</i>). This word, how-</p>
+=== END LEAF 270 ===

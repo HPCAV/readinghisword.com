@@ -1,0 +1,39 @@
+=== LEAF 271 ===
+@@ cont | ? | ? | זָקֵן
+<p>ever, is used not merely of decrepit, but also of vigorous old age, Gen. 18:12, 13; 19:31; 24:1; 27:1; 1 Sa 2:22, etc. [But is not decrepitude implied in all these passages?] For the difference between זָקֵן and its synonyms יְשִׁישׁ, שָׂב, יָשָׁן see those words.</p>
+<p><span class="sc">Hiphil</span>, intrans. <i>to be old, to become old</i> (as if to contract old age, comp. הֶחֱזִיק [“in Heb. Gr. § 52. 2, note”]), Pro. 22:6; also of plants, Job 14:8; just as Pliny applies <i>senesco</i> to trees.</p>
+@@ new | ? | ? | זָקֵן
+<p><b>זָקֵן</b> constr. זְקַן Gen. 24:2, pl. זְקֵנִים, זִקְנֵי m. <i>an old man</i> [“either put as an adj. with a subst., as אֲבִיכֶם הַזָּקֵן ‘the old man your father,’ Gen. 43:27, or alone as a subst., as Gen. 19:4, etc.” Thes.], Gen. 18:11; 19:4; 25:8; followed by מִן <i>older than</i> some one. Job 32:4, כִּי זְקֵנִים־הֵמָּה מִמֶּנּוּ לְיָמִים “for they were <span class="sp">older</span> than he;” זִקְנֵי יִשְׂרָאֵל, הָעִיר, מִצְרַיִם the elders of Israel, of the city, of Egypt, i. e. the chief men, rulers, magistrates, without reference to the idea of age; Ex. 3:16; 4:29; Deu. 19:12; 21:3, 4, 6; 22:15, 17, 18. (The use is similar of the Arab. شَيْخٌ <i>sheikh</i>, an old man, hence the captain of a tribe; and in the languages sprung from the Latin, Ital. <i>Signor</i>, French <i>Seigneur</i>, Spanish <i>Señor</i>, Engl. <i>Sir</i>, all of which are from the Latin <i>Senior</i>; as Germ. Graf, is properly i. q. <i>graw, krawo</i>, grey-headed. In no language, however, does this reverence for old age appear more habitual and familiar, than in the Chinese; in which the ministers of a king, even though young, are called <i>great king father</i>, i. e. a man of very high eminence; and men of the same rank address each other “O my elder brother!”) Metaph. used of an old nation, become weak, Isa. 47:6. Plur. f. זְקֵנוֹת Zec. 8:4.</p>
+@@ new | ? | ? | זֹקֶן
+<p><b>זֹקֶן</b> m. <i>old age</i>, Gen. 48:10.</p>
+@@ new | ? | ? | זִקְנָה
+<p><b>זִקְנָה</b> f. <i>old age</i>, Gen. 24:36; Psal. 71:9, 18. Metaph. of a nation, Isa. 46:4; comp. Isa. 47:6.</p>
+@@ new | ? | ? | זְקֻנִים
+<p><b>זְקֻנִים</b> m. pl. <i>id.</i>, Gen. 21:2, 7; 44:20. בֶּן־זְקֻנִים a son born in old age, Gen. 37:3. (As to denominatives of this form, see Lehrg. § 122, No. 13.)</p>
+@@ new | ? | ? | זָקַף
+<p><b>זָקַף</b> <span class="sc">to raise</span>, figuratively <span class="sc">to comfort</span> the afflicted, Ps. 145:14; 146:8. (Syr. ܙܩܰܦ id.)</p>
+@@ new | ? | ? | זְקַף
+<p><b>זְקַף</b> Ch. <i>to raise up, to hang</i>, e. g. a criminal on a stake set up. (Syr. ܙܩܰܦ to crucify.) Ezr. 6:11. [Note. “זְקִיף applies in this passage to the man, not to the wood.”]</p>
+@@ new | ? | ? | זָקַק
+<p><b>זָקַק</b>—(1) <i>to tie fast, to bind</i> (Chald. זְקַק id.), whence זִקִּים and אֲזִקִּים bonds. [This meaning in Thes. is wholly excluded.]</p>
+<p>(2) <span class="sc">to squeeze through</span> a strainer, <i>to strain</i>, hence <i>to refine</i>—(<i>a</i>) wine (see <span class="sc">Pual</span>, comp. Arab. زِقٌّ wine newly pressed out).—(<i>b</i>) metals, Job 28:1. With this signification agree σάκκος, σάκος, sackcloth, a strainer; σακκέω, σακκεύω, σακκίζω; Lat. <i>saccus, saccare</i>; Hebr. שַׂק; and the same stock is found in seihen, seigen, seigern, sickern, properly used of metals.</p>
+<p>(3) <i>to pour, to pour out</i>, in a general sense, like the French <i>couler</i>, and the Latin <i>colare</i>, Job 36:27.</p>
+<p><span class="sc">Piel</span> זִקֵּק <i>to refine, to purify</i> gold, Mal. 3:3.</p>
+<p><span class="sc">Pual</span>, <i>to be refined</i>, used of wine, Isa. 25:6; of metal, 1 Ch. 28:18; 29:4; Ps. 12:7.</p>
+<p>Hence זִקִּים No. II. [In Thes. derived from זָנַק.]</p>
+@@ new | ? | ? | זָר
+<p><b>זָר</b> <i>a stranger, an enemy</i>; see the root זוּר No. II.</p>
+@@ new | ? | ? | זֵר
+<p><b>זֵר</b> m. <i>border, edge, wreathed work, crown</i> around a table, or the ark of the covenant, Ex. 25:11, 24, 25; 37:2, 11, 26. Syr. ܙܽܘܙܳܐ neckchain, collar. Root זָרַר No. I.</p>
+@@ new | ? | ? | זָרָא
+<p><b>זָרָא</b> f. for זָרָה once Nu. 11:20, <i>loathing</i>. Vulg. <i>nausea</i>, from the root זוּר, دَارَ which see.</p>
+@@ new | ? | ? | זָרַב
+<p><b>זָרַב</b> unused in Kal, i. q. Syr. ܙܪܰܒ <span class="sc">to make narrow</span>. [In Thes. many meanings which have been proposed for this root, are discussed; that regarded by Gesenius as most probable, is <i>to perish, to be dissipated</i>. In Corr. Gesenius compares Ch. Ithpeal <i>to pour out, to flow off, or away</i>; whence זַרְבּוּב gutter; and by transpos. מַרְזֵב; Arab. مِرْزَب channel.] It once occurs in—</p>
+<p><span class="sc">Pual</span>, used of rivers, בְּעֵת יְזֹרְבוּ <i>at the time when they become narrow</i> [“what time they flow off, they fail, i. e. when the waters flow off, the streams dry up”], Job 6:17. Rightly compared with Arabic مِرْזَابٌ a narrow channel.</p>
+@@ new | ? | ? | זְרֻבָּבֶל
+<p><b>זְרֻבָּבֶל</b> (probably for [“זְרוּי בָּבֶל ‘scattered to Babylon,’ or for”] זְרוּעַ בָּבֶל “born at Babylon”), pr. n. <i>Zerubbabel</i> (LXX. Ζοροβάβελ), a descendant of David, who brought back the first colony of the Jews to their own land, after the Babylonish captivity, Ezr. 2:2; 3:2; Hag. 1:1.</p>
+@@ new | ? | ? | זָרַד
+<p><b>זָרַד</b> an unused root. Chald. to prune trees; to clear them of leaves and branches. זֶרֶד the luxuriant growth of trees. Whence—</p>
+@@ new | ? | ? | זֶרֶד
+<p><b>זֶרֶד</b> [<i>Zered, Zared</i>], pr. n. of a valley (Num. 21:12), and of the river flowing in it; eastward of Jordan, on the confines of Moab (Deut. 2:13, 14),</p>
+=== END LEAF 271 ===

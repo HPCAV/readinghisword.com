@@ -1,0 +1,37 @@
+=== LEAF 273 ===
+@@ cont | ? | ? | זָרַח
+<p>Gen. 38:30), and—(c) to a plant springing up, i. q. פָּרַח, see אֶזְרָח.</p>
+<p>Derivatives, אֶזְרָח, מִזְרָח, pr. n. יִזְרַחְיָה, and the words immediately following.</p>
+@@ new | ? | ? | זֶרַח
+<p><b>זֶרַח</b> suff. זַרְחִי m.—(1) <i>a rising</i> of light, Isa. 60:3.</p>
+<p>(2) [<i>Zerah, Zarah</i>], pr. n.—(<i>a</i>) of a son of Judah, by Tamar his daughter-in-law, Gen. 38:30; Nu. 26 : 20.—(<i>b</i>) of a son of Reuel, Gen. 36:13, 17.—(<i>c</i>) m. Num. 26:13, in other places called צוֹחַר.—(<i>d</i>) 1 Ch. 6:6, 26.—(<i>e</i>) [“A king or leader of the Ethiopians, who invaded Judah in the reign of Asa”], 2 Ch. 14:8. Gr. Ζαρά.</p>
+@@ new | ? | ? | זַרְחִי
+<p><b>זַרְחִי</b> [<i>Zarhites</i>], patron. from זֶרַח No. 2, <i>a.</i>, Nu. 26:13, 20. See אֶזְרָחִי.</p>
+@@ new | ? | ? | זְרַחְיָה
+<p><b>זְרַחְיָה</b> (“whom Jehovah caused to rise,” see זֶרַח No. 2, <i>b</i>), [<i>Zerahiah</i>], pr. n. m.—(1) 1 Chr. 5:32; 6:36; Ezr. 7:4, for which יִזְרַחְיָה occurs, 1 Ch. 7:3.—(2) Ezr. 8:4.</p>
+@@ new | ? | ? | זָרִים
+<p>[“<b>זָרִים</b> i. q. זֶרֶם (see Thes.) <i>a violent shower, inundation, bursting of a cloud</i>. Isa. 1:7, כְּמַהְפֵּכַת זָרִים “as the desolation of an <span class="sp">inundation</span>,” or overwhelming rain. See in <i>partic.</i> כְּ.—Root זָרַם.”]</p>
+@@ new | ? | ? | זָרַם
+<p><b>זָרַם</b> <span class="sc">to flow, to pour itself out</span>, i. q. זָרַף, which see; followed by an acc. <i>to inundate, to overwhelm, to bear away</i>, Ps. 90:5.</p>
+<p><span class="sc">Poel</span>, <i>to pour out</i>, with acc. Ps. 77:18. Hence—</p>
+@@ new | ? | ? | זֶרֶם
+<p><b>זֶרֶם</b> <i>a shower, storm of rain, storm</i>, Isa. 4:6; 25:4; 28:2, זֶרֶם בָּרָד “a <span class="sp">shower</span> with hail-storm.” זֶרֶם קִיר a violent storm, which throws down walls, Isa. 25:4.</p>
+@@ new | ? | ? | זִרְמָה
+<p><b>זִרְמָה</b> fem. <i>seminis fluxus</i>, used in speaking of stallions, Eze. 23:20.</p>
+@@ new | ? | ? | זָרַע
+<p><b>זָרַע</b> fut. יִזְרַע—(1) <span class="sc">to scatter, to disperse</span>, Zec. 10:9. See the kindred roots commencing with the syllable זר under the root זָרָה. From the kindred signification of <i>expanding</i>, is derived זְרוֹעַ an arm, like זֶרֶת a span, from זָרָה. A secondary root, and derived from זְרוֹעַ, ذِرَاع is found in Arab. ذَرَعَ to attack violently, to seize, IV. to take in the arms.</p>
+<p>(2) Especially, <i>to scatter seed, to sow</i> (Arabic زَرَعَ, Syr. ܙܪܰܥ, Æth. ዘርዐ፡ id.). Constr.—(<i>a</i>) absol. Job 31:8; Isa. 37:30.—(<i>b</i>) with an acc. of the seed sown (e. g. זָרַע חִטִּים to sow wheat), Jer. 12:13; Hag. 1:6; Lev. 26:16; Ecc. 11:6.—(<i>c</i>) with acc. of the field sown, Gen 47:23; Ex. 23:10; Lev. 25:3. Jer. 2:2, אֶרֶץ לֹא זְרוּעָה “a land not <span class="sp">sown</span>.”—(<i>d</i>) with acc. both of the seed and the field. Lev. 19:19, שָׂדְךָ לֹא תִזְרַע כִּלְאָיִם “thou shalt not <span class="sp">sow</span> thy field with divers kinds.” Deut. 22:9; Isa. 30:23; Jud. 9:45. <i>To scatter seed</i> is also said of a plant which bears seed, Gen. 1:29; comp. 12. Metaphorically, to sow justice, Pro. 11:18; and on the contrary, wickedness, Pro. 22:8; mischief, Job 4:8; the wind, Hos. 8:7, that is, by good or evil actions to provide rewards or punishments answering to the figure of the harvest; comp. Gal. 6:7, 8. [The New Testament use of language, apart from its context, must not be pressed too far to illustrate Old Test. expressions; how “God could be just, and yet the justifier,” had not then been manifested.] A little differently, Hos. 10:12, זִרְעוּ לָכֶם לִצְדָקָה קִצְרוּ לְפִי חֶסֶד “<span class="sp">sow</span> for yourselves according to righteousness, reap according to the mercy (of God).” Ps. 97:11, אוֹר זָרֻעַ לַצַּדִּיק “light (i. e. happiness) <span class="sp">shed abroad</span> (is prepared) for the righteous.” To sow a nation, i. q. to multiply, to increase, Hos. 2:25; Jer. 31:27.</p>
+<p>(3) <i>to sow</i>, i. q. <i>to plant</i>, with two acc. Isa. 17:10.</p>
+<p><span class="sc">Niphal</span>—(1) <i>to be scattered</i>, Eze. 36:9.</p>
+<p>(2) <i>to be sown</i>, Lev. 11:37. Figuratively, Nah. 1:14, “there shall be <span class="sp">sown</span> no more of thy name,” i. e. thy name shall be no more perpetuated.</p>
+<p>(3) <i>to be sown</i>, spoken of a woman, i. e. to be made fruitful, to conceive, Nu. 5:28.</p>
+<p><span class="sc">Pual</span> pass. of <span class="sc">Kal</span> No. 2, Isa. 40:24.</p>
+<p><span class="sc">Hiphil</span>—(1) <i>to bear seed</i>, as a plant. Gen. 1:11, עֵשֶׂב מַזְרִיעַ זֶרַע comp. verse 29, where there is in the same context, זֹרֵעַ זֶרַע.</p>
+<p>(2) <i>to conceive seed</i>, speaking of a woman; <i>to be made fruitful</i>, Lev. 12:2; comp. <span class="sc">Niphal</span>, No. 3.</p>
+<p>Derivatives, besides those which immediately follow, זְרוֹעַ (אֶזְרוֹעַ), זֵרוּעַ, יִזְרְעֵאל, מִזְרָע.</p>
+@@ new | ? | ? | זֶרַע
+<p><b>זֶרַע</b> const. id.; once זְרַע Nu. 11:7, with suff. זַרְעִי, pl. with suff. זַרְעֵיכֶם (1 Sa. 8:15).</p>
+<p>(1) prop. <i>sowing</i>; hence <i>seedtime, the time of sowing</i>, i. e. winter, Gen. 8:22; Lev. 26:5; also, <i>a planting</i>, Isa. 17:11 (compare the root No. 3).</p>
+<p>(2) <i>seed</i>, that which is scattered, whether of plants, trees, or grain, Gen. 1:11, 12, 29; 47:23; Lev. 26:16; Deu. 22:9; Ecc. 11:6; hence that which springs from seed sown, <i>harvest, field of grain</i>, 1 Sa. 8:15; <i>the produce of fields</i>, Job 39:12; Isa. 23:3.</p>
+<p>(3) <i>semen virile</i>, Lev. 15:16, seq.; 18:21; 19:20 (comp. the verb, <span class="sc">Niphal</span>, No. 3; <span class="sc">Hiphil</span>, No. 2); hence —(<i>a</i>) <i>offspring, progeny, descendants</i>, Gen. 3 15; 13:16; 15:5, 13; 17:7, 10; 21:13, etc.; also of one
+=== END LEAF 273 ===

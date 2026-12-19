@@ -1,0 +1,37 @@
+=== LEAF 267 ===
+@@ new | ? | ? | זְמַן
+<p><b>זְמַן</b> Chald. <span class="sc">Pael</span>, <i>to appoint, to establish, to prepare</i>.</p>
+<p><span class="sc">Hithpael</span> הִזְדַּמַּן <i>to agree together</i>, properly to appoint for each other time and place, Dan. 2:9 קרי. Comp. Am. 3:3 Targ. The כתיב is to be read הִזְדְּמִנְתּוּן, and is Aphel, in which, however, this verb is used [elsewhere] neither in Syriac nor in Chaldee [?] but only in Samaritan [“and this reading is to be preferred, as being the more unusual”].</p>
+@@ new | ? | ? | זְמָן
+<p><b>זְמָן</b> &amp; <b>זְמַן</b> <i>emphat. st.</i> זִמְנָא <i>plur.</i> זִמְנִין <i>m.</i> Chald.</p>
+<p>(1) <i>time, a set time</i>. Dan. 2:16, בֵּהּ זִמְנָא “at the same time;” 3:7, 8; 4:33. עַד זְמָן וְעִדָּן “until a time and season;” 7:12. Used of holy times (feast days), Dan. 7:25. Compare מוֹעֵד No. 3.</p>
+<p>(2) pl. <i>times, vices</i> (Male). Dan. 6:11, זִמְנִין תְּלָתָה <i>three times</i> (to be compared with the corresponding English expression <i>three times</i>. Also ܙܒܰܢ and Arab. وَقْتٌ time, pl. times, vices).</p>
+@@ new | ? | ? | זָמַר
+<p><b>זָמַר</b> [“properly it would seem “<span class="sc">to pluck</span>”], <span class="sc">to prune</span>, especially the vine, Lev. 25:3, 4. Hence מְזַמֶּרֶת snuffers. (Arab. زبر to prune a vine, the letters מ and ב being interchanged).</p>
+<p><span class="sc">Niphal</span> pass. Isa. 5:6.</p>
+<p><span class="sc">Piel</span> זִמֵּר—(1) <i>to sing</i>, properly (as has been well observed by Albert Schultens and Bishop Lowth), <i>to cut off the discourse</i> or <i>sentence</i>, or <i>song</i>; to express a song divided according to rhythmical numbers, (compare قَرِيضٌ a song, properly a discourse divided, from قَرَضَ to cut, to cut off. Arab. زَمَرَ I. and II.; Syr. ܙܡܰܪ and ܙܰܡܰܪ; Æth. Conj. II. <i>id.</i>). Followed by a dative of the person whom the song celebrates, Jud. 5:3; Ps. 9:12; 30:5; 47:7; and an acc. Ps. 47:7; 66:2; 68:5, 33.</p>
+<p>(2) <i>to play on a musical instrument</i> [<i>or to sing so accompanied</i>], ψάλλειν. Ps. 33:2; 71:22.</p>
+<p>(3) <i>to dance</i> (Arabic زمر), which is also done according to rhythmical numbers, and is connected with singing and music (comp. צָחַק and שָׂחַק). Hence זֶמֶר. [It may be questioned whether זָמַר ever really meant <i>to dance</i>; this signification seems to be merely imagined in order to connect זֶמֶר with its root.]</p>
+<p>Derivatives, מַזְמֵרָה, מִזְמוֹר, [זְמִירָה], זָמִיר, זְמִיר and also those which immediately follow.</p>
+@@ new | ? | ? | זְמָר
+<p><b>זְמָר</b> [emph. <b>זְמָרָא</b>] m. Chald. <i>music of instruments</i>, Dan. 3:5, 7, 10, 15.</p>
+@@ new | ? | ? | זַמָּר
+<p><b>זַמָּר</b> m. Chald. <i>a singer</i>, Ezr. 7:24.</p>
+@@ new | ? | ? | זֶמֶר
+<p><b>זֶמֶר</b> m. occurs once, Deut. 14:5, an animal, a species of deer or antelope, so named from its <i>leaping</i> (see זָמַר <span class="sc">Piel</span> No. 3), like דִּישׁוֹן from דּוּשׁ, דִּישׁ. (Arab. زمر to leap as a goat.)</p>
+@@ new | ? | ? | זִמְרָה
+<p><b>זִמְרָה</b> f. <i>singing</i>, or <i>music</i>.—(<i>a</i>) vocal, Ps. 81:3; 98:5.—(<i>b</i>) instrumental, Amos. 5:23. Meton. זִמְרַת הָאָרֶץ song of the land, i. e. its most praised fruits or productions, Gen. 43:11. Compare Greek ἀοίδιμος, celebrated in songs, i. q. celebrated.</p>
+@@ new | ? | ? | זִמְרִי
+<p><b>זִמְרִי</b> masc. (“celebrated in song,” ἀοίδιμος, “celebrated”), [<i>Zimri</i>], pr. n.—(1) of a king of Israel, who slew Elah and succeeded him, B. C. 930. 1 Ki. 16:9, 10; 2 Ki. 9:31. Gr. Ζαμβρί.—(2) of the capt. of the Simeonites, Nu. 25:14.—(3) 1 Chr. 2:6.—(4) 1 Chr. 8:36; 9:42.—(5) it seems also to be a patronymic from זִמְרָן for זִמְרָנִי. Jer. 25:25.</p>
+@@ new | ? | ? | זִמְרָן
+<p><b>זִמְרָן</b> (<i>id.</i>), [<i>Zimran</i>], pr. n. of a son of Abraham, and Keturah, and of an Arabian nation sprung from him, Gen. 25:2; 1 Ch. 1:32. Perhaps <i>Zabram</i>, a regal city according to Ptolemy between Mecca and Medinah is to be compared with this. Compare זִמְרִי No. 5.</p>
+@@ new | ? | ? | זִמְרָת
+<p><b>זִמְרָת</b> f. i. q. זִמְרָה <i>song, meton. the object of song, or praise</i>. עָזִּי וְזִמְרָת יָהּ “Jehovah is my strength and my song,” Ps. 118:14, Isa. 12:2.</p>
+@@ new | ? | ? | זַן
+<p><b>זַן</b> <i>m. pl.</i> זַנִּים <i>species</i>. As to its origin see under the root זָנַן. Ps. 144:13, מִזַּן אֶל־זַן <i>of every kind</i>. 2 Ch. 16:14. (Chald. and Syr. <i>id.</i>)</p>
+@@ new | ? | ? | זַן
+<p><b>זַן</b> Chald. <i>id.</i> Dan. 3:5, 7, 10, 15.</p>
+@@ new | ? | ? | זָנָב
+<p><b>זָנָב</b> Pl. זְנָבוֹת, <i>constr.</i> זַנְבוֹת <span class="sc">the tail</span> of animals (Arab. ذَنَبٌ and ذَنَبَةٌ, Syr. ܕܽܘܢܒܳܐ <i>id.</i> The verb ذَنَبَ to follow after, is secondary). Ex. 4:4; Jud. 15:4; Job 40:17. Metaphorically, <i>extremity, the end of any thing</i>. שְׁנֵי זַנְבוֹת הָאוּדִים “two <span class="sp">ends</span> of fire-brands,” Isa. 7:4. Also <i>something vile, or contemptible</i>, especially as opposed to רֹאשׁ Deu. 28:13, “Jehovah will make thee the head and not the tail;” verse 44. Isa. 9:13; 19:15. (In the same sense the Arabs oppose انف and ذنب nose and tail, see my commentary on Isaiah 9:13.) Hence the denominative verb—</p>
+<p><span class="sc">Piel</span> זִנֵּב properly <i>to hurt, or cut off the tail</i>, hence figuratively <i>to smite, or rout the rear of a host</i> (Arab. ذَنَبَ, Greek οὐρά, οὐραγία). Deut. 25:18; Josh. 10:19. Denominative verbs derived from the names of members of the body often have the</p>
+=== END LEAF 267 ===
