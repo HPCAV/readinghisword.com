@@ -1046,6 +1046,8 @@ const EMAIL_STR_ = {
   "trNote": "Được dịch từ tiếng Anh bằng AI; dàn ý tiếng Anh là bản gốc."
  }
 };
+// Portugal readers get the Brazilian Portuguese outlines and email wording (Dick, Dec 18, 2026)
+EMAIL_STR_['pt-PT'] = EMAIL_STR_['pt-PT'] || EMAIL_STR_['pt'];
 
 function fmt_(s) { const a = arguments; return String(s).replace(/\{(\d)\}/g, function (m, i) { return a[Number(i) + 1]; }); }
 
@@ -1069,7 +1071,7 @@ function translatedLesson_(lang, id, cache) {
     }
     const u = cache._lessonUrls[id];
     if (!u) return null;
-    const res = UrlFetchApp.fetch(CONFIG.SITE_URL + '/study/data/outlines/' + c + '/' + u.replace(/^\/|\/$/g, '').replace(/\//g, '~') + '.html', { muteHttpExceptions: true });
+    const res = UrlFetchApp.fetch(CONFIG.SITE_URL + '/study/data/outlines/' + (c === 'pt-PT' ? 'pt' : c) + '/' + u.replace(/^\/|\/$/g, '').replace(/\//g, '~') + '.html', { muteHttpExceptions: true });
     if (res.getResponseCode() !== 200) return null;
     let html = res.getContentText();
     const hm = /<p class="center">([\s\S]*?)<\/p>/.exec(html);
