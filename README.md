@@ -16,6 +16,7 @@ A public-domain library of Sunday School lesson outlines, pre-built as static pa
 - **Share images** (`/og/*.png`) are drawn by `build/og.mjs` with headless Chrome and cached in `.cache/og`.
 - **Plain-text outlines:** every lesson also has `outline.txt` (the "Download as text" button).
 - **Study Tools source** is in `study/` (see `study/README.md`); `node scripts/check-study.mjs` checks it.
+- **App feed** (`/app/v1/`, for the Android app): the build writes the lesson files and catalogs (`build/app-feed.mjs`), and a cron job on the server (`server/app/make-manifest.php`, deployed to `/app/v1/`) writes the pack lists, bundles and `manifest.json`. See `docs/app-feed.md`.
 
 Build locally: `node build/build.mjs`, then serve `_site/` (for example, `python3 -m http.server -d _site`).
 

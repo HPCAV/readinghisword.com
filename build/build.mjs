@@ -20,6 +20,7 @@ import { LANGS, strings, prefix, htmlLang, countLessons, fmt, dateIn, exampleRef
 import { outlineText } from './outline-text.mjs';
 import { buildOgImages } from './og.mjs';
 import { loadBible, bibleIndexPage, bibleBookPage, bibleChapterPage } from './bible.mjs';
+import { writeAppFeed } from './app-feed.mjs';
 const RHWPop = createRequire(import.meta.url)('../study/refpop.js');
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -1167,6 +1168,9 @@ async function main() {
     id: l.id, u: l.url, p: l.passage, h: l.heading !== l.passageRaw ? l.heading : '', s: l.series, ss: l.seriesSlug, d: l.date,
   }))));
 
+  // The Android app's content feed (/app/v1/, see build/app-feed.mjs and docs/app-feed.md).
+  await writeAppFeed({ out: OUT, root: ROOT, lib, all, linkRefs, trMain, trHeading, enBooks: RHWPop.en });
+
   // Sitemap and robots.
   const lastmod = (l) => (l.modified ? new Date(Number(l.modified)).toISOString().slice(0, 10) : l.date);
   const newest = all.map(lastmod).filter(Boolean).sort().pop();
@@ -1186,7 +1190,7 @@ async function main() {
   // api.php fetches the licensed translations (NIV, ESV, NASB, CSB …) for readers. Crawlers that run the
   // Study Tools' JavaScript must not call it: every call counts against the API.Bible and ESV quotas.
   await write('/robots.txt', 'User-agent: *\nAllow: /\nDisallow: /l/\nDisallow: /confirm/\nDisallow: /unsubscribe/\n' +
-    'Disallow: /study/api.php\nDisallow: /study/gscan/make.php\n\n' + `Sitemap: ${SITE}/sitemap.xml\n`);
+    'Disallow: /app/\nDisallow: /study/api.php\nDisallow: /study/gscan/make.php\n\n' + `Sitemap: ${SITE}/sitemap.xml\n`);
 
   // The one service worker for the whole site, stamped with this build's assets (see sw.js).
   const shell = ['/', '/lessons/', '/about/', '/404.html', `/style.css?v=${ASSET_V}`, `/config.js?v=${ASSET_V}`, `/site.js?v=${ASSET_V}`,
