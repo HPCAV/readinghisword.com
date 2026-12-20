@@ -127,6 +127,25 @@
   });
 
   /* ---------- print buttons ---------- */
+  // KakaoTalk share (Korean pages). The Kakao SDK is fetched only when the button is tapped; the key works only on readinghisword.com.
+  Array.prototype.forEach.call(document.querySelectorAll('[data-kakao]'), function (b) {
+    b.hidden = false;
+    b.addEventListener('click', function () {
+      var go = function () {
+        try {
+          if (!window.Kakao.isInitialized()) window.Kakao.init('a9d4b970ce342c3e4335939635e78950');
+          window.Kakao.Share.sendScrap({ requestUrl: location.href });
+        } catch (e) {}
+      };
+      if (window.Kakao) return go();
+      var sc = document.createElement('script');
+      sc.src = 'https://t1.kakaocdn.net/kakao_js_sdk/2.8.2/kakao.min.js';
+      sc.integrity = 'sha384-zt/G7/KfaRQ9dT/QIkS0ujMtzouJqzuSJcXVQu50x0rl/+mD1dc70AeOejVbMD9E';
+      sc.crossOrigin = 'anonymous';
+      sc.onload = go;
+      document.head.appendChild(sc);
+    });
+  });
   // the phone's share sheet (KakaoTalk, WhatsApp, LINE…), where the browser has one
   if (navigator.share) Array.prototype.forEach.call(document.querySelectorAll('[data-share]'), function (b) {
     b.hidden = false;
