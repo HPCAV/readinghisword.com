@@ -1,0 +1,57 @@
+# The Android app's content feed (/app/v1/, see docs/app-feed.md).
+# - On every push or pull request that changes the feed's code: the end-to-end test (scripts/test-app-feed.mjs),
+#   which builds a small docroot, runs the server's make-manifest.php on it and checks every file and bundle.
+# - Every day: checks the live feed (a sample of each pack). Every Sunday: downloads and hashes every file.
+#   Until the cron job on the server has written /app/v1/manifest.json, the live check passes with a note.
+# Public domain (CC0).
+name: Check app feed
+
+on:
+  push:
+    branches: [main]
+    paths: ['build/app-feed.mjs', 'build/build.mjs', 'server/app/**', 'scripts/*app-feed*', 'study/i18n.js', 'study/app.js', '.github/workflows/app-feed.yml']
+  pull_request:
+    paths: ['build/app-feed.mjs', 'build/build.mjs', 'server/app/**', 'scripts/*app-feed*', 'study/i18n.js', 'study/app.js', '.github/workflows/app-feed.yml']
+  schedule:
+    - cron: '10 6 * * *'
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 'Download and hash every file (about 1.5 GB)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: PHP syntax
+        run: php -l server/app/make-manifest.php
+      - name: End-to-end test
+        run: node scripts/test-app-feed.mjs
+
+  live:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the live feed
+        run: |
+          if [ "${{ inputs.all }}" = "true" ] || [ "$(date -u +%u)" = "7" ]; then
+            node scripts/check-app-feed.mjs --if-published --all --bundles
+          else
+            node scripts/check-app-feed.mjs --if-published
+          fi

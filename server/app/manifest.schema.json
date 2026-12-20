@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://readinghisword.com/app/v1/manifest.schema.json",
+  "title": "Reading His Word app feed manifest (format 1)",
+  "description": "GET /app/v1/manifest.json. Written by /app/v1/make-manifest.php; see docs/app-feed.md in HPCAV/readinghisword.com. Public domain (CC0).",
+  "type": "object",
+  "required": ["format", "generated", "minAppVersion", "site", "packs"],
+  "additionalProperties": false,
+  "properties": {
+    "format": { "const": 1 },
+    "generated": { "type": "string", "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\dZ$" },
+    "minAppVersion": { "type": "integer", "minimum": 1 },
+    "site": { "type": "string", "pattern": "^https://" },
+    "packs": { "type": "array", "items": { "$ref": "#/$defs/pack" } }
+  },
+  "$defs": {
+    "pack": {
+      "type": "object",
+      "required": ["id", "kind", "title", "version", "bytes", "files", "list", "base", "default", "requires", "license"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "kind": { "enum": ["lessons", "outlines", "ui", "figures", "plans", "study-core", "bible", "study-book", "words", "audio", "dict", "topics", "images", "sermons-index", "sermons", "sermons-lang", "bios"] },
+        "lang": { "type": "string", "pattern": "^[a-z]{2,3}(-[A-Za-z]{2,4})?$" },
+        "title": { "type": "string", "minLength": 1 },
+        "version": { "type": "string", "pattern": "^[0-9a-f]{16}$" },
+        "bytes": { "type": "integer", "minimum": 0 },
+        "files": { "type": "integer", "minimum": 1 },
+        "list": { "type": "string", "pattern": "^packs/[a-z0-9-]+\\.json$" },
+        "base": { "type": "string", "pattern": "^/([A-Za-z0-9_.-]+/)*$" },
+        "bundle": { "type": "string", "pattern": "^bundles/[a-z0-9-]+-[0-9a-f]{16}\\.zip$" },
+        "bundleBytes": { "type": "integer", "minimum": 1 },
+        "bundleHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "default": { "enum": ["bundled", "auto", "optional"] },
+        "requires": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9-]+$" } },
+        "license": { "enum": ["CC0-1.0", "public-domain", "CC-BY-4.0", "CC-BY-SA-4.0", "CC-BY-ND-4.0"] },
+        "bibleId": { "type": "string" },
+        "short": { "type": "string" },
+        "scope": { "enum": ["nt", "ot"] },
+        "defaultFor": { "type": "array", "items": { "type": "string" } },
+        "book": { "type": "string", "pattern": "^[1-3A-Z][A-Za-z0-9]{2}$" },
+        "machineTranslated": { "type": "boolean" },
+        "retired": { "const": true },
+        "retiredAt": { "type": "string" }
+      }
+    }
+  }
+}

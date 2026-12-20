@@ -1,0 +1,29 @@
+# /app/v1/: the Android app's content feed (see docs/app-feed.md). Written by build/build.mjs. Public domain (CC0).
+# make-manifest.php runs from cron on the command line only; nobody can run it from the web.
+<FilesMatch "\.php$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+AddType application/zip .zip .rhwpack
+AddType application/schema+json .schema.json
+
+<IfModule mod_headers.c>
+  # The manifest and the pack lists change in place: always revalidate (cheap 304s via the ETag when unchanged).
+  <FilesMatch "\.json$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # A bundle's name carries its pack version, so its bytes never change.
+  <FilesMatch "\.(zip|rhwpack)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE application/json text/html
+</IfModule>
