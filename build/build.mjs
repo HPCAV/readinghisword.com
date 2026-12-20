@@ -21,6 +21,7 @@ import { outlineText } from './outline-text.mjs';
 import { buildOgImages } from './og.mjs';
 import { loadBible, bibleIndexPage, bibleBookPage, bibleChapterPage } from './bible.mjs';
 import { writeAppFeed } from './app-feed.mjs';
+import { writeAppBeta } from './app-beta.mjs';
 const RHWPop = createRequire(import.meta.url)('../study/refpop.js');
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -437,7 +438,7 @@ ${body}
     <div class="wrap">
       <p>${esc(S.psalm)} — ${esc(S.psalmCite)}</p>
       <p class="muted">${fmt(S.cc0Footer.replace('{cc0}', CC0))}</p>
-      <p class="muted">${fmt(S.appFooter, esc(S.brand))} · <a href="${P}/subscribe/">${esc(S.byEmail)}</a> · <a href="/privacy/"${lang === 'en' ? '' : ' hreflang="en"'}>${esc(PRIVACY_LABEL[lang] || 'Privacy')}</a></p>
+      <p class="muted">${fmt(S.appFooter, esc(S.brand))} · <a href="${P}/subscribe/">${esc(S.byEmail)}</a> · <a href="/privacy/"${lang === 'en' ? '' : ' hreflang="en"'}>${esc(PRIVACY_LABEL[lang] || 'Privacy')}</a> · <a href="/app/"${lang === 'en' ? '' : ' hreflang="en"'}>Android app (beta)</a></p>
     </div>
   </footer>
 
@@ -1109,6 +1110,8 @@ async function main() {
   await write('/unsubscribe/', tokenPage('unsubscribe'));
   await write('/404.html', notFoundPage());
   await write('/privacy/', privacyPage());
+  // The Android beta download: /app/ and /app/beta/ (build/app-beta.mjs).
+  await writeAppBeta({ out: OUT, cacheDir: join(ROOT, '.cache'), layout, esc });
 
   // Bible chapter data (see build/bible.mjs), loaded before the lesson pages so they can link to their chapters.
   const bible = process.env.SKIP_BIBLE === '1' ? null : await loadBible(join(ROOT, '.cache'));
@@ -1177,7 +1180,7 @@ async function main() {
   const lastmod = (l) => (l.modified ? new Date(Number(l.modified)).toISOString().slice(0, 10) : l.date);
   const newest = all.map(lastmod).filter(Boolean).sort().pop();
   const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/sermons/'], [prefix(code) + '/subscribe/'], [prefix(code) + '/good-news/']])
-    .concat([['/study/'], ['/privacy/']])
+    .concat([['/study/'], ['/privacy/'], ['/app/']])
     .concat(lib.series.map((s) => [`/series/${s.slug}/`, s.lessons.map(lastmod).filter(Boolean).sort().pop()]))
     .concat(all.map((l) => [l.url, lastmod(l)]))
     .concat([...TR_PAGES.values()].flatMap((m) => Object.values(m)).map((u) => [u]))
@@ -1192,7 +1195,7 @@ async function main() {
   // api.php fetches the licensed translations (NIV, ESV, NASB, CSB …) for readers. Crawlers that run the
   // Study Tools' JavaScript must not call it: every call counts against the API.Bible and ESV quotas.
   await write('/robots.txt', 'User-agent: *\nAllow: /\nDisallow: /l/\nDisallow: /confirm/\nDisallow: /unsubscribe/\n' +
-    'Disallow: /app/\nDisallow: /study/api.php\nDisallow: /study/gscan/make.php\n\n' + `Sitemap: ${SITE}/sitemap.xml\n`);
+    'Disallow: /app/v1/\nDisallow: /app/beta/\nDisallow: /study/api.php\nDisallow: /study/gscan/make.php\n\n' + `Sitemap: ${SITE}/sitemap.xml\n`);
 
   // The one service worker for the whole site, stamped with this build's assets (see sw.js).
   const shell = ['/', '/lessons/', '/about/', '/404.html', `/style.css?v=${ASSET_V}`, `/config.js?v=${ASSET_V}`, `/site.js?v=${ASSET_V}`,

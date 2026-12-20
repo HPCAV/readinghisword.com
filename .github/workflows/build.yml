@@ -48,6 +48,9 @@ jobs:
 
       - name: Build pages
         run: node build/build.mjs
+        env:
+          # Read-only token for the Android app's releases (build/app-beta.mjs); optional once that repo is public.
+          APP_RELEASES_TOKEN: ${{ secrets.APP_RELEASES_TOKEN }}
 
       - name: Check for changes
         id: diff
