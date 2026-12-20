@@ -1015,14 +1015,14 @@ function privacyPage() {
       'If you sign up for a reading plan, we keep your email address, the plan and pace you chose, the language of the page you signed up on, and the dates and lessons sent, so we can send your lessons. This is stored in a Google Sheet in Dick Clark\u2019s Google account, and the emails are sent through Gmail from lessons@readinghisword.com.',
       'Every email has an unsubscribe link, which stops the emails at once. To have your address deleted entirely, write to <a href="mailto:info@readinghisword.com">info@readinghisword.com</a>. Your address is never used for anything else.')
     + sec('The Android app',
-      'The app collects no personal information. It has no accounts, ads, analytics or crash-reporting services. It downloads Bibles, outlines and other content from readinghisword.com, so those requests appear in the server logs described above, like any visit to the site.',
+      'The app collects no personal information. It has no accounts, ads, analytics or crash-reporting services, and it asks for no access to your location, contacts, camera, microphone or files (except a file or folder you pick yourself for export or sync). It downloads Bibles, outlines and other content from readinghisword.com, so those requests appear in the server logs described above, like any visit to the site.',
       'Your notes, highlights, bookmarks and reading history stay on your device. They leave it only when you choose to export them or to sync them through storage you choose (such as your own Google Drive, Dropbox or Nextcloud), and then that service\u2019s own privacy policy applies. If you use licensed translations in the app, the FUMS report described above applies to them.')
     + sec('Social media',
       'Reading His Word posts on X and Facebook. If you follow or interact with those pages, those companies\u2019 own policies apply; we don\u2019t receive more than they show publicly.')
     + sec('Children',
       'The site and app are suitable for all ages. We don\u2019t knowingly collect personal information from children under 13; a parent who believes a child has signed up for emails can write to us and we will delete the address.')
     + sec('Changes and contact',
-      'If this policy changes, the new version will be posted here with a new date. Questions: <a href="mailto:info@readinghisword.com">info@readinghisword.com</a>.')
+      'If this policy changes, the new version will be posted here with a new date. Questions: <a href="mailto:info@readinghisword.com">info@readinghisword.com</a>. Questions about the Android app (published on Google Play by Reading His Word): <a href="mailto:play@readinghisword.com">play@readinghisword.com</a>.')
     + '</article>';
   return layout({ path: '/privacy/', title: 'Privacy', body, description: 'What Reading His Word collects (very little) and how it is used: the website, the reading-plan emails and the Android app.' });
 }
