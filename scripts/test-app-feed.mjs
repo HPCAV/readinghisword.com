@@ -75,7 +75,7 @@ console.log('  ' + run());
 const man = () => JSON.parse(readFileSync(join(app, 'manifest.json'), 'utf8'));
 const m1 = man(), t1 = statSync(join(app, 'manifest.json')).mtimeMs;
 const ids = m1.packs.map((p) => p.id);
-for (const id of ['lessons-index', 'outlines-en', 'ui', 'outlines-es', 'bible-kjv', 'study-core', 'study-ruth', 'audio', 'sermons-index', 'sermons-by-robert-murray-m-cheyne', 'sermons-by-more', 'bios'])
+for (const id of ['lessons-index', 'outlines-en', 'ui', 'outlines-es', 'bible-kjv', 'study-core', 'study-ruth', 'audio', 'sermons-index', 'sermons-by-mcheyne', 'sermons-by-other', 'bios'])
   ok(ids.includes(id), `pack ${id}`);
 ok(JSON.parse(readFileSync(join(app, 'packs', 'bible-kjv.json'), 'utf8')).files.map((f) => f.p).join() === 'Exo.json,Gen.json,Rut.json', 'pack lists leave out READMEs and dotfiles');
 ok(m1.packs.find((p) => p.id === 'bible-kjv').default === 'bundled' && m1.packs.find((p) => p.id === 'outlines-es').default === 'auto', 'defaults: bundled and auto');
