@@ -1,0 +1,31 @@
+=== LEAF 281 ===
+@@ cont | ? | ? | חָדַל
+<p>Constr.—(<i>a</i>) with a gerund following, Gen. 11:8, וַיַּחְדְּלוּ לִבְנֹת הָעִיר “and they left off to build the city.” Gen. 41:49; 1 Sa. 12:23; Prov. 19:27; also poetically with an inf. Isa. 1:16, חִדְלוּ הָרֵעַ “cease to do evil;” and with a verbal noun, Job 3:17, חָדְלוּ רֹגֶז “they cease to trouble.”—(<i>b</i>) absol. <i>to cease</i> (from labour). 1 Sa. 2:5, רְעֵבִים חָדֵלּוּ “the hungry have left off (working);” also, <i>to rest</i>, Job 14:6. Jud. 5:6, “the highways rested,” were void of travellers.—(<i>c</i>) absol. i. q. <i>to cease to be, to come to an end</i>. Ex. 9:34, “the hail and the thunder ceased;” verse 29, 33; Isa. 24:8; also, <i>to fail, to be wanting</i>. Deu. 15:11, “the poor shall not fail.” Job 14:7.</p>
+<p>(2) <i>to cease or desist from any thing</i>, followed by מִן before an inf. 1 Ki. 15:21; hence, <i>to beware of doing anything</i>, Ex. 23:5 [“as to this passage see under עָזַב”]; <i>to give anything up</i>, 1 Sa. 9:5; Pro. 23:4; with an acc. Jud. 9:9, seq.; also with acc. of pers. <i>to leave, to let alone</i>, Ex. 14:12; Job 7:16; 10:20; and followed by מִן Isa. 2:22, חִדְלוּ לָכֶם מִן הָאָדָם “cease ye from man,” let man go, let go your vain confidence in men. 2 Ch. 35:21, חֲדַל לְךָ מֵאֱלֹהִים “forbear from God,” i. e. do not oppose him any more.</p>
+<p>(3) <i>to leave something undone, not to do something, to forbear doing something</i>; etwas lassen, unterlassen. 1 Ki. 22:6, 15, הֲנֵלֵךְ... אִם נֶחְדָּל “shall we go …or shall we not go?” gehen wir…oder lassen wir es? Eze. 2:5; Jer. 40:4; Job 16:6; Zec. 11:12. Followed by a gerund, Nu. 9:13; Deu. 23:23; Ps. 36:4.</p>
+<p>[Derivatives, the words immediately following.]</p>
+@@ new | ? | ? | חָדֵל
+<p><b>חָדֵל</b> m. verbal adj.—(1) <i>ceasing to be something, frail</i>, Ps. 39:5.</p>
+<p>(2) <i>forbearing to do something</i>, Eze. 3:27.</p>
+<p>(3) intrans. <i>made destitute, forsaken</i> (compare Arab. مخذول id.) Isa. 53:3, חֲדַל אִישִׁים “forsaken by men;” compare Job 19:14.</p>
+@@ new | ? | ? | חֶדֶל
+<p><b>חֶדֶל</b> m. <i>Hades</i>, prop. the place of rest, Isa. 38:11. See the root חָדַל No. 1, <i>b</i>; comp. דּוּמִיָּה. [If this be the import of this word, the whole verse must be construed thus: “I said, I shall not see Jah even Jah in the land of the living; I shall behold man no more; with (i. e. when I am with) the inhabitants of Hades.”]</p>
+@@ new | ? | ? | חַדְלַי
+<p><b>חַדְלַי</b> (“<span class="sp">rest</span>” [“for חַדְלָיָה ‘<span class="sp">rest of God</span>’”]), [<i>Hadlai</i>], pr. n. m. 2 Ch. 28:12.</p>
+@@ new | ? | ? | חָדַק
+<p><b>חָדַק</b> an unused root, i. q. خذق to prick, to sting; to which حذق to be sour, e. g. as vinegar, and حدق to be sharp-sighted, are kindred words Hence—</p>
+@@ new | ? | ? | חֵדֶק
+<p><b>חֵדֶק</b> Mic. 7:4, and <b>חֶדֶק</b> Prov. 15:19, a kind of <i>thorn</i>. Arab. حَدَقٌ <i>melongena spinosa</i>, see Abulfadli ap. Celsium in Hierob. ii. page 40, seq.</p>
+@@ new | ? | ? | חִדֶּקֶל
+<p><b>חִדֶּקֶל</b> [<i>Hiddekel</i>], pr. n. of the river Tigris, Gen. 2:14; Dan. 10:4. Called by the Aramæans דִּגְלַת, ܕܺܝܓܠܰܬ, Arabic دِجْلَةٌ, دَجْلَةٌ, Zend. <i>Teg'er</i>, Pehlev. <i>Teg'era</i>; whence both the Greek name Tigris, and the Aramæan and Arabic forms have arisen. In the Hebrew, ח is prefixed, as is the case in the word חַשְׁמַנִּים and others. [In Thes. the prefix is taken to be חַד <i>active, vehement, rapid</i>; so that this name would be pleonastic: <i>Teg'er</i> having a similar meaning.]</p>
+@@ new | ? | ? | חָדַר
+<p><b>חָדַר</b> i. q. Syr. ܚܕܰܪ <span class="sc">to surround, to enclose</span>; and in an evil sense, <span class="sc">to besiege</span>. (This root belongs to the same family as חָצַר and דּוּר, which see. The Arabic خدرٌ a curtain, and خدر to be hid behind a curtain; also, Æth. ኀደረ፡ to dwell, are secondary roots.) By means of this signification, I now explain Eze. 21:19, חֶרֶב הַחֹדֶרֶת לָהֶם “the sword which <span class="sp">besieges</span> them (on every side),” besets them all around. Abulwalid considers the same sense of besieging to be derived from sitting down and lying hid (see Arab. and Æth.). The ancient versions have “a sword frightening them,” as though it were the same as חֹרֶדֶת. Hence—</p>
+@@ new | ? | ? | חֶדֶר
+<p><b>חֶדֶר</b> const. חֲדַר with suff. חַדְרוֹ, plur. חֲדָרִים const. חַדְרֵי m.</p>
+<p>(1) <i>a chamber</i>, especially an <i>inner</i> apartment, whether of a tent or of a house, Gen. 43:30; Jud. 16:9, 12; hence a <i>bed chamber</i>, 2 Sa. 4:7; 13:10; <i>women's apartment</i>, Cant. 1:4; 3:4; a <i>bridal chamber</i>, Jud. 15:1; Joel 2:16; a <i>store room</i>, Pro. 24:4. (Arab. خدرٌ a curtain by which an inner apartment is hidden, whence an inner apartment, a private apartment, compare יְרִיעָה the curtain of a tent, and Syr. ܝܰܪܺܝܥܬܳܐ a tent.)</p>
+<p>(2) metaph. חַדְרֵי־תֵמָן Job 9:9, the chambers of the south, the most remote southern regions, comp. יַרְכְּתֵי צָפוֹן.—חַדְרֵי־בָטֶן the innermost parts of the breast, Pro. 18:8; 26:22. חַדְרֵי־מָוֶת “the <span class="sp">chambers</span> of death,” i. e. of Hades.</p>
+@@ new | ? | ? | חֲדַר
+<p>[<b>חֲדַר</b> <i>Hadar</i>, pr. n., Gen. 25:15.]</p>
+@@ new | ? | ? | חַדְרָךְ
+<p><b>חַדְרָךְ</b> (“<span class="sp">dwelling</span>,” from חָדַר and ךְ formative,
+=== END LEAF 281 ===

@@ -1,0 +1,34 @@
+=== LEAF 280 ===
+@@ new | ? | ? | חָגַר
+<p><b>חָגַר</b> fut. יַחְגֹּר <span class="sc">to gird</span>. [“Cognate roots, Arab. حجر to restrain. Syr. ܚܓܰܪ to lame.”] Construed variously—(<i>a</i>) with an acc. of the member girded, 2 Ki. 4:29; 9:1; also with בְּ before that <i>with which</i> one is girded. So figuratively, Prov. 31:17, “she <span class="sp">girdeth</span> her loins with strength.”—(<i>b</i>) with an acc. of the garment or girdle, e. g. חָגַר אֶת־הַחֶרֶב “he <span class="sp">girded</span> (himself with) a sword.” 1 Sa. 17:39; 25:13; Ps. 45:4, חָגַר שַׂק <i>to gird himself with sackcloth</i>, Isa. 15:3; Jer. 49:3. Part. act. 2 Kings 3:21, מִכֹּל חֹגֵר חֲגֹרָה “of all that were <span class="sp">girded</span> with a girdle,” i. e. who bare arms. Part. pass. חָגוּר אֵפוֹד 1 Sam. 2:18, girded with an ephod; followed by a gen. Joel 1:8, חֲגוּרַת שַׂק “<span class="sp">girded</span> with sackcloth;” sometimes used elliptically Joel 1:13, חִגְרוּ “<span class="sp">gird</span> yourselves (with sackcloth).” 2 Sa. 21:16, וְהוּא חָגוּר חֲדָשָׁה “he being <span class="sp">girded</span> with a new (sword).” Metaph. Ps. 65:13, גִּיל גְּבָעוֹת תַּחְגֹּרְנָה “the hills are <span class="sp">girded</span> with joy” (compare verse 14). Ps. 76:11—(<i>c</i>) with a double acc. of the person and of the girdle, Ex. 29:9; Lev. 8:13; and with בְּ of the girdle <i>with which</i>, Lev. 8:7; 16:4.—(<i>d</i>) absol. <i>to gird oneself</i>, Eze. 44:18; 1 Ki. 20:11. Here belongs 2 Sa. 22:46, וְיַחְגְּרוּ מִמִּסְגְּרוֹתָם “and they shall <span class="sp">gird</span> themselves (and go out) from their fortresses;” unless the Syriac usage be preferred for explaining this passage, “they <span class="sp">creep forth</span> from their fortresses,” compare Mic. 7:17; Hos. 11:11.</p>
+<p>Derivatives, חָגוֹר, חֲגוֹרָה, מַחֲגֹרֶת.</p>
+@@ new | ? | ? | חַד
+<p><b>חַד</b> m. חֲדָא, חֲדָה f. Ch. <i>one</i>, for the Heb. אֶחָד, the א being cast away by aphæresis. It is used—(<i>a</i>) often for the indefinite article, Dan. 2:31, צְלֵם חַד “an image,” ein Bild; comp. Dan. 6:18; Ezra 4:8.—(<i>b</i>) fem. חֲדָה is used for the ordinal number, especially in the enumeration of years; שְׁנַת חֲדָה לְכֹרֶשׁ Germ. das Jahr Eins des Cyrus, Ezr. 5:13; 6:3; Dan. 7:1. —(<i>c</i>) חַד prefixed to numerals, serves as a circumlocution for expressing a multifold or proportional sense. Dan. 3:19, חַד־שִׁבְעָה עַל דִּי “seven-fold more than” (in the same manner as the Syr. ܚܰܕ݂).—(<i>d</i>) כַּחֲדָה <i>like as one, at once</i>, i. e. <i>together</i> (Heb. כְּאֶחָד), Dan. 2:35.</p>
+@@ new | ? | ? | I. חַד
+<p>I. <b>חַד</b> fem. חַדָּה (from the root חָדַד), <i>sharp</i> (used of a sword), Eze. 5:1; Ps. 57:5; Pro. 5:4.</p>
+@@ new | ? | ? | II. חַד
+<p>II. <b>חַד</b> i. q. Ch. חַד, Heb. אֶחָד <i>one</i>, Eze. 33:30.</p>
+@@ new | ? | ? | חָדַד
+<p><b>חָדַד</b> [future יַחַד]—(1) <span class="sc">to be sharp, to be sharpened</span>. (Arab. حَدَّ fut. I. Kindred roots, גָּדַד, and the words there cited.) Prov. 27:17 (see <span class="sc">Hiphil</span>.)</p>
+<p>(2) <i>to be swift</i>, like many other words signifying sharpness, which are used also in the sense of swiftness, see Gr. ὀξύς, θόος, Lat. <i>acer</i>, Syr. ܚܰܪܺܝܦ. Hab. 1:8. Comp. חָרַץ.</p>
+<p><span class="sc">Hiphil</span>, <i>to sharpen</i>. Pro. 27:17, בַּרְזֶל בְּבַרְזֶל יַחַד וְאִישׁ יַחַד פְּנֵי־רֵעֵהוּ “as iron is sharpened on iron, so a man <span class="sp">sharpens</span> the face of another.” יַחַד is fut. A. Kal for יֵחַד, יַחַד fut. Hiphil, formed in the Chaldee manner for יָחֵד, יַחֵד, like יַחַל Num. 30:3, אַחֵל Eze. 39:7. See Lehrg. § 38, 1; 103, note 14.</p>
+<p><span class="sc">Hophal</span> הוּחַד <i>to be sharpened</i>, spoken of a sword, Eze. 21:14, 15, 16.</p>
+<p>Derivatives, חַד No. I, חֲדוּדִים, pr. n. חֲדָד.</p>
+@@ new | ? | ? | חֲדַד
+<p><b>חֲדַד</b> (“<span class="sp">sharpness</span>”), [<i>Hadad</i>], pr. n. of one of the twelve sons of Ishmael, Gen. 25:15; 1 Ch. 1:30. [“חֲדַר is probably the true reading in both places.” There is a tribe in Yemen probably sprung from this person. See Forster, i. 204, 286.]</p>
+@@ new | ? | ? | חָדָה
+<p><b>חָדָה</b> fut. apoc. יִחַדְּ <span class="sc">to be glad</span>. (Syriac ܚܕܳܐ, חֲדָא id. In the western languages there accord with this, γηθέω, γαθέω, <i>to rejoice</i>.) Ex. 18:9. Job 3:6, אַל־יִחַדְּ בִּימֵי שָׁנָה “let it not <span class="sp">rejoice</span> amongst the days of the year.”</p>
+<p><span class="sc">Piel</span>, <i>to make glad</i>, Ps. 21:7.</p>
+<p>Derivatives, חֶדְוָה [pr. n. יַחְדִּיאֵל, יֶחְדְּיָהוּ].</p>
+@@ new | ? | ? | חָדוּד
+<p><b>חָדוּד</b> (from the root חָדַד), <i>sharp</i>, and perhaps as a subst. <i>sharpness, a point</i>, Job 41:22, חֲדוּדֵי חֶרֶשׂ <i>sharpnesses of a potsherd, sharp potsherds</i>, used of the scales of a crocodile; comp. Ælian. Hist. Anim. x. 24.</p>
+@@ new | ? | ? | חֶדְוָה
+<p><b>חֶדְוָה</b> f. <i>joy, gladness</i>, 1 Ch. 16:27; Neh. 8:10; from the root חָדָה. In the Chaldee portion of the Scripture, Ezr. 6:16.</p>
+@@ new | ? | ? | חָדִיד
+<p><b>חָדִיד</b> (“<span class="sp">sharp</span>”), [<i>Hadid</i>], pr. n. of a town of the Benjamites, situated on a mountain, Ezr. 2:33; Neh. 7:37; 11:34; Ἀδιδά, 1 Macc. 12:38; compare Joseph. Antt. xiii. 6, § 5.</p>
+@@ new | ? | ? | חֲדַי
+<p><b>חֲדַי</b> Ch. pl. <i>breast</i>; Heb. חָזֶה Dan. 2:32. (In the Targums the sing. חֲדֵי occurs.)</p>
+@@ new | ? | ? | חָדַל
+<p><b>חָדַל</b> &amp; <b>חָדֵל</b> fut. יֶחְדַּל.</p>
+<p>(1) <span class="sc">to leave off, to cease, to desist</span>. (Arab. خذل id.; also, <i>to forsake, to leave</i>, see Scheid on the Song of Hezekiah, page 53; Schultens on Job, page 72. The primary idea lies in becoming loose, flaccid, which is referred to slackening from labour. It belongs to the family of roots cited at the word דָּלַל, which have the meaning of being pendulous and flaccid.)</p>
+=== END LEAF 280 ===

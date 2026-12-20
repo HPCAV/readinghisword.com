@@ -1,0 +1,43 @@
+=== LEAF 278 ===
+@@ cont | ? | ? | חָבַר
+<p>skin), i. e. to be marked with the traces of stripes and blows, see Kamûs, p. 491. Hence חַבּוּרָה a stripe, bruise, and חֲבַרְבֻּרוֹת the spots on the skin of a leopard. Comp. Schult. in Har. Cons. V. p. 156, 157.</p>
+<p><span class="sc">Piel</span> חִבַּר—(1) <i>to connect, to join together</i>, Ex. 26:6, etc.</p>
+<p>(2) <i>to bring into fellowship, to make an alliance</i>. 2 Ch. 20:36, וַיְחַבְּרֵהוּ עִמּוֹ “and he brought him into alliance with himself,” made a league with him.</p>
+<p><span class="sc">Pual</span> חֻבַּר, once חֻבָּר (Ps. 94:20).</p>
+<p>(1) <i>to be joined together</i>, Ex. 28:7; 39:4. (Ecc. 9:4, קרי.) Ps. 122:3, of Jerusalem when restored, כְּעִיר שֶׁחֻבְּרָה־לָּהּ יַחְדָּו “as a city which is joined together,” i. e. the ruins of which, and the stones long thrown down and scattered, are again built together.</p>
+<p>(2) <i>to be associated with, to have fellowship with</i>. Psal. 94:20, הַיְחָבְרְךָ כִּסֵּא הַוּוֹת “shall the throne of iniquity have fellowship with thee?”</p>
+<p><span class="sc">Hiphil</span>, <i>to make, or enter into a confederacy</i>. Job 16:4, אַחְבִּירָה עֲלֵיכֶם בְּמִלִּים “I could <span class="sp">make a confederacy</span> with words against you;” ich wollte mich mit Worten gegen euch verbünden. It is a metaphor taken from a warlike alliance. [“<i>To twine, or weave</i>, Job 16:4, ‘I would weave words against you.’”]</p>
+<p><span class="sc">Hithpael</span> הִתְחַבֵּר and (by a Syriacism) אֶתְחַבַּר <i>to join in fellowship, to make a league</i>, 2 Ch. 20:35, 37; Dan. 11:6. The infin. formed in the Syriac manner, is הִתְחַבְּרוּת Dan. 11:23.</p>
+<p>Derivatives, see Kal No. 3; also see מַחְבֶּרֶת, מְחַבְּרוֹת, pr. n. חֶבְרוֹן, and the words immediately following.</p>
+@@ new | ? | ? | חַבָּר
+<p><b>חַבָּר</b> m. <i>an associate, companion</i>, i. q. חָבֵר. Job 40:30, where fishermen are to be understood, who form a partnership for pursuing their calling; see כָּרָה.</p>
+@@ new | ? | ? | חָבֵר
+<p><b>חָבֵר</b> m. <i>an associate, a companion, fellow</i>. Cant. 1:7; 8:13; Jud. 20:11, כְּאִישׁ אֶחָד חֲבֵרִים “all <span class="sp">associated</span> as one man;” Psal. 119:63; Psal. 45:8, מֵחֲבֵרֶיךָ “above thy <span class="sp">fellows</span>,” i. e. other kings (comp. Barhebr. p. 328). [This application of Ps. 45, contradicts what we know to be its meaning; namely, that <i>the king</i> is the Lord Jesus (Heb. 1:8), the fellows his “brethren” (Heb. 2:11, 12).]</p>
+@@ new | ? | ? | חֲבַר
+<p><b>חֲבַר</b> [pl. with suff. חַבְרוֹהִי], m. Ch. <i>id.</i>, Dan. 2:13, 17, 18.</p>
+@@ new | ? | ? | חֶבֶר
+<p><b>חֶבֶר</b> m.—(1) <i>fellowship, association</i>, Hos. 6:9. Pro. 21:9, בֵּית חֶבֶר “a <span class="sp">house in common</span>;” Pro. 25:24.</p>
+<p>(2) <i>an incantation, a charm</i>, Deu. 18:11. Pl. חֲבָרִים Isa. 47:9, 12.</p>
+<p>(3) [<i>Heber</i>], pr. n. of several men—(<i>a</i>) Gen. 46:17, for which there is חֶבֶר Nu. 26:45.—(<i>b</i>) Jud. 4:11, 17.—(<i>c</i>) 1 Ch. 8:17.—(<i>d</i>) 1 Ch. 4:18.</p>
+@@ new | ? | ? | חֲבַרְבֻּרוֹת
+<p><b>חֲבַרְבֻּרוֹת</b> f. pl. the variegated spots (of a panther), or rather <i>stripes</i> or <i>streaks</i> (of a leopard), Jer. 13:23. See the root חָבַר No. 3.</p>
+@@ new | ? | ? | חַבְרָה
+<p><b>חַבְרָה</b> Ch. f. <i>a companion, fellow</i>, hence <i>another</i>, i. q. רְעוּת Dan. 7:20.</p>
+@@ new | ? | ? | חֶבְרָה
+<p><b>חֶבְרָה</b> f. <i>fellowship</i>, Job 34:8.</p>
+@@ new | ? | ? | חֶבְרוֹן
+<p><b>חֶבְרוֹן</b> (“<span class="sp">conjunction</span>,” “<span class="sp">joining</span>”), [<i>Hebron</i>], pr. n.—(1) of an ancient town in the tribe of Judah, formerly called קִרְיַת־אַרְבַּע Gen. 13:18; 23:2, comp. Jud. 1:10. It was the royal city of David for some time, until after the taking of Jerusalem, 2 Sa. 2:1; 5:5. It is now called الخَليل, in full خَليل الرَّחْمان (the city of) the friend of the merciful God, i. e. of Abraham.</p>
+<p>(2) of several men.—(<i>a</i>) Exod. 6:18; 1 Ch. 5:28; Patron. ־ִי Nu. 3:27.—(<i>b</i>) 1 Ch. 2:42, 43.</p>
+@@ new | ? | ? | חֶבְרִי
+<p><b>חֶבְרִי</b> [<i>Heberites</i>], patron. from pr. n. חֶבֶר, Num. 26:45.</p>
+@@ new | ? | ? | חֲבֶרֶת
+<p><b>חֲבֶרֶת</b> f. <i>companion, consort, wife</i>, Mal. 2:14</p>
+@@ new | ? | ? | חֲבֶרֶת
+<p><b>חֲבֶרֶת</b> f. <i>junction, place of union</i>, Ex. 26:4, 10</p>
+@@ new | ? | ? | חָבַשׁ
+<p><b>חָבַשׁ</b> fut. יַחְבֹּשׁ once יֶחֱבַשׁ Job 5:18.</p>
+<p>(1) <span class="sc">to bind, to bind on, to bind about</span>—(<i>a</i>) a head band, turban, tiara, Exod. 29:9; Lev. 8:13; Jon. 2:6, סוּף חָבוּשׁ לְרֹאשִׁי “the sea weed is <span class="sp">bound</span> about my head,” as if my turban. Eze. 16:10, וָאֶחְבְּשֵׁךְ בַּשֵּׁשׁ “and I <span class="sp">bound</span> thee around with byssus,” i. e. adorned thy head with a turban of byssus.—(<i>b</i>) <i>to bind up a wound</i>, Job 5:18; Isa. 30:26; followed by לְ Eze. 34:4, 16; Isa. 61:1. Part. חֹבֵשׁ <i>a healer, physician</i>, who heals the wounds of the state, Isa. 3:7; compare 1:6.</p>
+<p>(2) <i>to saddle</i> a beast of burden, which is done by binding on the saddle or pack; followed by an acc., Gen. 22:3; Nu. 22:21; Jud. 19:10; 2 Sa. 17:23.</p>
+<p>(3) <i>to bind fast, to shut up</i>, Job 40:13, חֲבוֹשׁ פְּנֵיהֶם בַּטָּמוּן “<span class="sp">shut up</span> their faces in darkness.” See <span class="sc">Piel</span> No. 2.</p>
+<p>(4) <i>to bind by allegiance, to rule</i>, Job 34:17, הַאַף שׂוֹנֵא מִשְׁפָּט יַחֲבוֹשׁ “shall then he who hateth right be able to govern?” Some here take אַף in the sense of</p>
+=== END LEAF 278 ===

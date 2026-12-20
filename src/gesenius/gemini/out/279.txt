@@ -1,0 +1,50 @@
+=== LEAF 279 ===
+@@ cont | ? | ? | חָבַשׁ
+<p>anger, which cannot be admitted on account of the parallel passage, 40:8, 9.</p>
+<p><span class="sc">Piel</span>—(1) <i>to bind up</i> (wounds), followed by לְ of pers. Ps. 147:3.</p>
+<p>(2) <i>to bind fast, to restrain</i>, Job 28:11, מִבְּכִי נְהָרוֹת חִבֵּשׁ “he <span class="sp">stops up</span> the streams that they do not trickle;” spoken of a miner stopping off the water from flowing into his pits.</p>
+<p><span class="sc">Pual</span>, <i>to be bound up</i> (as a wound), Isa. 1:6; Eze. 30:21.</p>
+@@ new | ? | ? | חָבַת
+<p><b>חָבַת</b> an unused root, prob. <span class="sc">to cook, to bake</span> bread. Æth. ኅብስት፡ Arabic خُبْزٌ bread, خَبَזَ to bake bread. Hence מַחֲבַת a cooking pan, and—</p>
+@@ new | ? | ? | חֲבִתִּים
+<p><b>חֲבִתִּים</b> m. plur. <i>things cooked</i>, or <i>baked pastry</i>, 1 Ch. 9:31; compare מַחֲבַת.</p>
+@@ new | ? | ? | חַג
+<p><b>חַג</b> constr. and followed by לְ (Ex. 12:14; Num. 29:12) חַג, with suff. חַגִּי m.</p>
+<p>(1) <i>a festival</i> (from the root חָגַג), Ex. 10:9; 12:14. חָגַג חַג, עָשָׂה חַג to keep a festival Levit. 23:39; Deut. 16:10. In the Talmud κατʼ ἐξοχὴν, it is used of the feast of tabernacles, and so 2 Ch. 5:3; comp. 1 Ki. 8:2. [“So of the passover, Isa. 30:29. Comp. Arabic حَجّ pilgrimage to Mecca.”]</p>
+<p>(2) meton. <i>a festival sacrifice, a victim</i>, Ps. 118:27, אִסְרוּ־חַג בַּעֲבֹתִים “bind the <span class="sp">sacrifice</span> with cords.” Ex. 23:18, חֵלֶב חַגִּי “the fat of my <span class="sp">sacrifice</span>;” Mal. 2:3. Compare מוֹעֵד 2 Ch. 30:22.</p>
+@@ new | ? | ? | חָגָא
+<p><b>חָגָא</b> i. q. חָגָה (which is the reading of many copies) f., <i>fear, terror</i>, Isa. 19:17. Root חָגַג No. 3.</p>
+@@ new | ? | ? | חָגַב
+<p><b>חָגַב</b> an unused root. Arab. حجب to hide, to veil. Hence—</p>
+@@ new | ? | ? | חָגָב
+<p><b>חָגָב</b> m.—(1) <i>a locust</i>, winged and edible (Lev. 11:22), said to be so called because it covers the ground, Nu. 13:33; Isa. 40:22; Ecc. 12:5. [“Another etymology is proposed by Credner, on Joel page 309. The Samar. in Lev. loc. cit. has חרנבה which may signify <i>a leaper</i>, compare Arab. حرجل; and from חרנב then might come the triliteral חָגָב; comp. حرجل, חַרְגֹּל.”]</p>
+<p>(2) [<i>Hagab</i>], pr. n. m., Ezr. 2:46.</p>
+@@ new | ? | ? | חֲגָבָה
+<p><b>חֲגָבָה</b> (“<span class="sp">locust</span>”), [<i>Hagaba</i>], pr. n. m., Ezr. 2:45 [א׳]; Neh. 7:48.</p>
+@@ new | ? | ? | חָגַג
+<p><b>חָגַג</b> (kindred to the root חוּג) to go round in a circle, hence—</p>
+<p>(1) <i>to dance</i>, 1 Sa. 30:16.</p>
+<p>(2) <i>to keep a festival</i>, from the idea of leaping and dancing in sacred dances, Ex. 5:1; Lev. 23 41; especially of a public assembly, Psal. 42:5. (Syriac ܚܰܓ, ܥܰܐܶܕ id. Arabic حَجَّ to go to Mecca, as a <i>Hadj</i> or pilgrim, to keep the public festival.)</p>
+<p>(3) <i>to reel, to be giddy</i>, used of drunkards, Ps. 107:27; applied to a person terrified, whence חָגָא fear. Hence are derived חַג, חָגָא, and the proper names חַגַּי, חַגִּי, חַגִּיָּה, חַגִּית.</p>
+@@ new | ? | ? | חָגָה
+<p><b>חָגָה</b> an unused root, i. q. Arabic حَجَا to take refuge with some one, whence—</p>
+@@ new | ? | ? | חֲגָוִים
+<p><b>חֲגָוִים</b> m. pl. חַגְוֵי־הַסֶּלַע <i>places of refuge in the rocks</i> [perhaps <i>dwellings carved in the rocks</i>], Cant. 2:14; Obad. 3; Jer. 49:16. (Arabic مَحْجَاءُ a refuge, an asylum. Syr. ܚܰܓܳܐ, ܚܰܓܽܘ a lofty rock, a cliff. [It is doubtful whether these Syriac words are really used in these senses.])</p>
+@@ new | ? | ? | חָגוֹר
+<p><b>חָגוֹר</b> [of the form קָטוֹל], m., pr. verbal adj. from the root חָגַר—(1) <i>binding</i>, hence <i>a girdle, a belt</i>, 1 Sa. 18:4.</p>
+<p>(2) intrans. <i>girded, clad</i>. Ezek. 23:15, חֲגוֹרֵי אֵזוֹר “<span class="sp">girded</span> with a girdle”, compare 2 Ki. 3:21.</p>
+@@ new | ? | ? | חֲגוֹרָה
+<p><b>חֲגוֹרָה</b> f. <i>a girdle</i>, 2 Sam. 18:11 (from the root חָגַר), <i>an apron</i>, Gen. 3:7.</p>
+@@ new | ? | ? | חַגַּי
+<p><b>חַגַּי</b> (“<span class="sp">festive</span>,” from חַג with the termination ־ַי i. q. ־ִי) pr. n. of <i>Haggai</i> the prophet. LXX. Ἀγγαῖος Hag. 1:1.</p>
+@@ new | ? | ? | חַגִּי
+<p><b>חַגִּי</b> (id.), [<i>Haggi</i>], pr. n. of a son of Gad, Num. 26:15. Patron. is the same [for "חַגִּי] ibid.</p>
+@@ new | ? | ? | חַגִּיָּה
+<p><b>חַגִּיָּה</b> (“<span class="sp">festival of Jehovah</span>”), [<i>Haggiah</i>], pr. n. m., 1 Ch. 6:15.</p>
+@@ new | ? | ? | חַגִּית
+<p><b>חַגִּית</b> (“<span class="sp">festive</span>”), [<i>Haggith</i>], pr. n. of a wife of David, the mother of Adonijah, 2 Sam. 3:4; 1 Ki. 1:5.</p>
+@@ new | ? | ? | חָגַל
+<p><b>חָגַל</b> an unused root. Arabic حجل to advance by short leaps in the manner of a crow, or of a man with his feet tied. This triliteral appears to have sprung from the quadriliteral חַרְגַּל (which see), by omitting ר. Hence—</p>
+@@ new | ? | ? | חָגְלָה
+<p><b>חָגְלָה</b> (“<span class="sp">a partridge</span>”), like Arab. حَجَلٌ, Syr. ܚܰܓܠܳܐ, [<i>Hoglah</i>], pr. n. fem., Num. 26:33; 27:1; 36:11.</p>
+=== END LEAF 279 ===

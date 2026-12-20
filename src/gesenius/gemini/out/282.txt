@@ -1,0 +1,42 @@
+=== LEAF 282 ===
+@@ cont | ? | ? | חַדְרַךְ
+<p>as in הֲדַדְּ), [<i>Hadrach</i>], pr. n. of a city and a region of the same name, situated to the east of Damascus; it occurs once Zec. 9:1. There are not any certain traces of this place, for the trustworthiness of R. Jose of Damascus, and of Joseph Abassi, may well be called in question; see Jo. D. Michaëlis Suppl. p. 676. Also see Van Alphen, De Terra Hadrach et Damasco, Traj. 1723, 8; and in Ugolini Thes. t. vii. No. 20.</p>
+@@ new | ? | ? | חָדַשׁ
+<p><b>חָדַשׁ</b> unused in Kal, <span class="sc">to be new</span>. Arab. حَدَثَ to be new, recent. IV. to produce something new; but Conj. III. IV. also <i>to polish</i> a sword. Etymologists have well observed that its primary sense is that of cutting or polishing, see Dissertt. Lugd., p. 936. It is of the same family as חָדַד, חָדַק, and the signification of <i>newness</i> appears to proceed from that of a sharp polished splendid sword; comp. 2 Sa. 21:16; Aram. חֲדַת.</p>
+<p><span class="sc">Piel</span> <i>to renew</i>, 1 Sam. 11:14; Job 10:17; Psal. 51:12, especially <i>to repair</i> or <i>restore</i> buildings or towns, Isa. 61:4; 2 Ch. 15:8; 24:4.</p>
+<p><span class="sc">Hithpael</span>, <i>to renew oneself</i>, Ps. 103:5. Hence—</p>
+@@ new | ? | ? | חָדָשׁ
+<p><b>חָדָשׁ</b> f. חֲדָשָׁה adj. <i>new</i>, e. g. used of a cart, a threshing wain. 1 Sam. 6:7; Isa. 41:15; of a house, Deut. 20:5; 22:8; of a wife, Deu. 24:5; a king, Ex. 1:8; a song, Psal. 33:3; 40:4; a name, Isa. 62:2. It often means <i>fresh of this year</i>; of grain (opposed to יָשָׁן), Levit. 26:10; <i>unheard of</i>, Eccles. 1:9, 10; “<span class="sp">new</span> gods,” i. e. such as had not been previously worshipped, Deut. 32:17. חֲדָשָׁה “something <span class="sp">new</span>,” Isa. 43:19, plur. Isa. 42:9. As to חָגוּר חֲדָשָׁה 2 Sa. 21:16, see חָגַר.</p>
+@@ new | ? | ? | חֹדֶשׁ
+<p><b>חֹדֶשׁ</b> m. [suff. חָדְשׁוֹ, plur. חֳדָשִׁים] <i>the new moon, the day of the new moon</i>, the calends of a lunar month which was a festival of the ancient Hebrews, Num. 29:6; 1 Sam. 20:5, 18, 24; Ex. 19:1, בַּחֹדֶשׁ הַשְּׁלִישִׁי “on the third <span class="sp">calends</span>” (the third new moon), i. e. the first of the third lunar month. Hos. 5:7, עַתָּה יֹאכְלֵם חֹדֶשׁ “now shall a new moon devour them,” i. e. they shall be destroyed at the time of the new moon.</p>
+<p>(2) <i>a lunar month</i>, beginning at the new moon. Gen. 8:5; Ex. 13:5, etc. חֹדֶשׁ יָמִים the period of a month (see יָמִים). Gen. 29:14; Nu. 11:20, 21.</p>
+<p>(3) [<i>Hodesh</i>], pr. n. f., 1 Ch. 8:9.</p>
+@@ new | ? | ? | חָדְשִׁי
+<p><b>חָדְשִׁי</b> metron. n. of the preceding No. 3 [Gesenius speaks doubtfully of this word in Thes.], 2 Sa. 24:6.</p>
+@@ new | ? | ? | חֲדָשָׁה
+<p>[<b>חֲדָשָׁה</b> <i>Hadasha</i>, pr. n. of a place, Josh. 15:37.]</p>
+@@ new | ? | ? | חֲדַת
+<p><b>חֲדַת</b> Chald. <i>to be new</i>, i. q. חֲדַשׁ. Hence—</p>
+@@ new | ? | ? | חֲדַת
+<p><b>חֲדַת</b> Chald. adj. <i>new</i>, Ezr. 6:4 Syr. ܚܕܰܬ.</p>
+@@ new | ? | ? | חֲוָא
+<p><b>חֲוָא</b> see חֲוָה.</p>
+@@ new | ? | ? | חוּב
+<p><b>חוּב</b> <span class="sc">to be</span>, or <span class="sc">to be made, liable to penalty</span> like Syr. ܚܳܒ, Arab. خَابَ, used of a debt (Eze. 18 7), and of an offence.</p>
+<p><span class="sc">Piel</span> חִיֵּב <i>to make some one liable to penalty</i>, Dan. 1:10. Hence—</p>
+@@ new | ? | ? | חוֹב
+<p><b>חוֹב</b> m. <i>a debt</i>, Eze. 18:7.</p>
+@@ new | ? | ? | חוֹבָה
+<p><b>חוֹבָה</b> (“<span class="sp">a hiding place</span>”), [<i>Hobah</i>], pr. n. of a town to the north of Damascus; once Gen. 14:15; compare Χωβά, <i>Judith</i> 4:4; 15:4. Eusebius in his Onomasticon confounds this town with Cocaba, the seat of the Ebionites; see my note to Burckhardt’s <i>Travels</i>, ii. p. 1054.</p>
+@@ new | ? | ? | חוּג
+<p><b>חוּג</b> <span class="sc">to describe a circle, to draw a circle</span>, as with compasses. Job 26:10. (Syr. ܚܳܓ to go in a circle, ܚܽܘܓܳܐ a circle. Kindred roots are חָגַג and עוג). Hence מְחוּגָה and—</p>
+@@ new | ? | ? | חוּג
+<p><b>חוּג</b> m. <i>a circle, sphere</i>, used of the arch or vault of the sky, Pro. 8:27; Job 22:14; of the world, Isa. 40:22.</p>
+@@ new | ? | ? | חוּד
+<p><b>חוּד</b>—(1) properly i. q. Arab. حَادَ Med. Ye, <i>to turn aside</i>, II. <i>to tie knots</i>, whence may be derived the Hebr. חִידָה an enigma, a parable, which is joined to this verb, and then it signifies—</p>
+<p>(2) <i>to propose an enigma</i>, Jud. 14:12, seq.; <i>to set forth a parable</i> Eze. 17:2. Compare לוּץ and מְלִיצָה and Gr. ἐμπλέκειν αἰνίγματα, Æsch. Prometh. Vinct. 610. (So it is commonly taken, and it is not amiss. It is worthy of examination, however, whether חִידָה may not be used for חִדָּה and signify a smart saying; for חוּד may be a denominative derived from it.) Hence אֲחִידָה, חִידָה.</p>
+@@ new | ? | ? | חָוָה
+<p><b>חָוָה</b> a root unused in Kal.—(1) properly <span class="sc">to breathe</span> (see with regard to this power in the syllable הב, אב, או under the roots אָהַב, אָוָה, הָבַל), comp. <span class="sc">Piel</span>. Hence—</p>
+<p>(2) <i>to live</i>, i. q. חָיָה, compare the noun חַוָּה.</p>
+<p><span class="sc">Piel</span> חִוָּה prop. to breathe out, hence <i>to declare, to shew</i>, a word used in poetry instead of the prosaic הִגִּיד (Chald. and Syr. חַוִּי, ܚܰܘܺܝ, Arabic transp. وَحَى, like צָוָה Arab. وَصَى). Job 32:10, 17. Constr. followed by a dative of pers., Ps. 19:3; more often an acc., Job 32:6, with suff. 15:17; 36:2. Derivatives אַחְוָה, [יְחַוְאֵל, חַוִּי, חַוָּה].</p>
+=== END LEAF 282 ===

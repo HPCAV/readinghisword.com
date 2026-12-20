@@ -1,0 +1,36 @@
+=== LEAF 277 ===
+@@ cont | ? | ? | חֶבֶל
+<p>חֶבֶל הַיָּם <i>a maritime district, sea-coast</i>, Zeph. 2:5, 6.</p>
+<p>(3) <i>a gin, a noose, a snare</i>, Ps. 140:6; Job 18:10. חֶבְלֵי מָוֶת, שְׁאוֹל “snares of death, of Hades” [if this word and the preceding are to be taken together, (and from the connection with the N. Test. it appears that these occurrences <i>must</i> at least belong to the former,) these expressions signify the <i>pangs</i> (or <i>sorrows</i>) <i>of death, of Hades</i>], Ps. 18:5, 6; 116:3.</p>
+<p>(4) <i>a band of men, a company</i>, 1 Sa. 10:5, 10 (comp. Germ. Bande, Rotte [Engl. <i>band</i>]).</p>
+<p>[“(5) <i>destruction</i> (compare Piel No. 2), Micah 2:10, well rendered by the Syr. and Vulg.”]</p>
+@@ new | ? | ? | חֲבֹל
+<p><b>חֲבֹל</b> m. <i>a pledge</i>, Eze. 18:12, 16; 33:15; comp. the verb No. 1, 2.</p>
+@@ new | ? | ? | חֲבֹלָה
+<p><b>חֲבֹלָה</b> f. id. Eze. 18:7.</p>
+@@ new | ? | ? | חֲבָל
+<p><b>חֲבָל</b> Ch <i>hurt, injury</i>, Dan. 3:25.</p>
+@@ new | ? | ? | חֲבָל
+<p><b>חֲבָל</b> Ch. m. <i>damage</i>, Ezr. 4:22.</p>
+@@ new | ? | ? | חִבֵּל
+<p><b>חִבֵּל</b> occurs once, Pro. 23:34. The form implies it to be intensitive for חֹבֵל or חֶבֶל a cord. [See note on this word.] <i>A large rope of a ship</i>, Schiffstau, is to be understood; perhaps it is especially <i>a cable</i>, and thus the expression may be very fitly understood: “thou shalt be as one lying בְּרֹאשׁ חִבֵּל on the top, i. e. at the end of a rope” (a cable): in the other hemistich there is, “one who lies down in the heart of the sea.” I formerly understood it to mean <i>a mast</i>, so called from its ropes (חֶבֶל), but examples are wanting of denominative nouns of this form. [In Thes. Gesenius has reconsidered this word, and given <i>mast</i> as its probable meaning. Prof. Lee suggests <i>wave, billow</i>, apparently without etymological grounds.] Ewald’s conjecture (Heb. Gram. p. 240), that <i>Hades, Orcus</i>, is intended, as <i>destroying</i>, (see Piel No. II), will not be adopted by many.</p>
+@@ new | ? | ? | חֹבֵל
+<p><b>חֹבֵל</b> m. (denom. from חֶבֶל the rope of a ship), <i>a sailor</i>, Jon. 1:6; Eze. 27:8, 27—29.</p>
+@@ new | ? | ? | חֲבַצֶּלֶת
+<p><b>חֲבַצֶּלֶת</b> f. Cant. 2:1; Isa. 35:1, a flower growing in meadows, which the ancient interpreters sometimes translate lily, sometimes narcissus [“sometimes rose”]; most accurately rendered by the Syriac translator who uses the same word [in its Syriac form] ܚܰܒܰܨܰܠܬܳܐ, i. e. according to the Syrian Lexicographers (whom I have cited in Comment. on Isa. 35:1), the <i>autumn crocus, colchicum autumnale</i>, or <i>meadow saffron</i>, an autumnal flower growing in meadows, resembling a crocus, of white and violet colour, growing from poisonous bulbs. As to the etymology, it is clear that in this quadriliteral the triliteral בֶּצֶל a bulb may be traced; while the ח is either a guttural sound, such as is also prefixed to other roots (see חַשְׁמַנִּים, Lehrg. p. 863), or, according to Ewald’s judgment (on Cant. loc. cit.), this quadriliteral is composed of חָמֵץ and בֶּצֶל, and signifies acrid bulbs. [So Ges. in corr.]</p>
+@@ new | ? | ? | חֲבַצַּנְיָה
+<p><b>חֲבַצַּנְיָה</b> [<i>Habaziniah</i>], pr. n. m. Jer. 35:3. (As an appellative, perhaps “lamp of Jehovah,” from Ch. בּוֹצִינָא lamp and יָהּ Jehovah, ח being prefixed, see חֲבַצֶּלֶת.)</p>
+@@ new | ? | ? | חָבַק
+<p><b>חָבַק</b> in Kal only occurring three times, inf. חֲבֹק Ecc. 3:5, part. חֹבֵק Ecc. 4:5; 2 Ki. 4:16, elsewhere only in Piel.</p>
+<p><span class="sc">Piel</span> חִבֵּק fut. יְחַבֵּק part. מְחַבֵּק—(1) <span class="sc">to embrace</span>, followed by an acc. Gen. 33:4; Pro. 4:8; 5:20; followed by a dat. Gen. 29:13; 48:10. <i>To embrace the rock, the dunghill</i>, for to lie, or make one’s bed, on them, Job 24:8; Lam. 4:5.</p>
+<p>(2) with the addition of יָדַיִם <i>to fold the hands</i> (spoken of an idle man), Ecc. 4:5. Hence—</p>
+@@ new | ? | ? | חִבֻּק
+<p><b>חִבֻּק</b> m. <i>a folding of the hands</i>, as marking the lazy, Pro. 6:10; 24:33.</p>
+@@ new | ? | ? | חֲבַקּוּק
+<p><b>חֲבַקּוּק</b> (“<span class="sp">embrace</span>,” of the form שַׁעֲרוּר), pr. n. of <i>Habakkuk</i> the prophet, Hab. 1:1; 3:1. LXX. Ἀμβακούμ, according to the form חֲבַקּוּק and ק corrupted into μ.</p>
+@@ new | ? | ? | חָבַר
+<p><b>חָבַר</b> properly <span class="sc">to bind, to bind together</span>, (kindred to חָבַל No. I.), see Piel. Hence—</p>
+<p>(1) <i>to join together</i>, but almost always used intransitively, <i>to be joined together, to adhere</i> (Aram. ܚܒܰܪ, Æth. ኅበረ፡ id.). Exod. 26:3; 28:7; 39:4; Eze. 1:9, 11; used of peoples, <i>to be confederate</i>. Gen. 14:3, כָּל־אֵלֶּה חָבְרוּ אֶל־עֵמֶק הַשִּׂדִּים “all these came together as confederates unto the valley of Siddim.” Participle pass. Hos. 4:17, חֲבוּר עֲצַבִּים “allied to idols.”</p>
+<p>(2) <i>to bind, to fascinate</i>, spoken of some kind of magic which was applied to the binding of magical knots; Gr. καταδέω, κατάδεσμος; compare Germ. bannen=binden, and other words which signify binding, which are applied to incantations; as Æth. አሠረ፡ Deu. 18:11; Ps. 58:6 (of the incantation of serpents).</p>
+<p>(3) <i>to be marked with stripes, or lines, to be variegated</i>; gestreift seyn; Arab. حَبَرَ, whence حَبِرَةٌ a striped garment; pass. حَبِرَ to be striped (as the</p>
+=== END LEAF 277 ===
