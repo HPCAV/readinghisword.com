@@ -214,16 +214,18 @@ foreach ($books as $bk) {
         if (is_array($sm) && !empty($sm['id']) && !empty($sm['by'])) $byPreacher[$sm['id']] = $sm['by'];
     }
 }
+// Grouped by the sermon id's prefix ("spurgeon-0660" → sermons-by-spurgeon): ASCII, and stable when a display name
+// changes. The title uses the preacher's name from the passage indexes.
 $groups = [];
 foreach (listFiles('study/sermons', '/\.html$/', false) as $f) {
     $id = substr($f, 0, -5);
-    $by = $byPreacher[$id] ?? null;
-    $groups[$by ? slug($by) : 'more'][] = [$f, $by];
+    $g = slug(preg_replace('/-\d+[a-z]?$/', '', $id)) ?: 'more';
+    $groups[$g]['files'][] = $f;
+    if (empty($groups[$g]['by']) && !empty($byPreacher[$id])) $groups[$g]['by'] = $byPreacher[$id];
 }
 ksort($groups);
-foreach ($groups as $g => $list) {
-    addPack("sermons-by-$g", 'sermons', $g === 'more' ? 'More sermons (English)' : 'Sermons by ' . $list[0][1], '/study/sermons/',
-        array_column($list, 0), ['lang' => 'en', 'requires' => ['sermons-index']]);
+foreach ($groups as $g => $x) {
+    addPack("sermons-by-$g", 'sermons', 'Sermons by ' . ($x['by'] ?? $g), '/study/sermons/', $x['files'], ['requires' => ['sermons-index']]);
 }
 foreach (is_dir("$ROOT/study/sermons") ? scandir("$ROOT/study/sermons") : [] as $code) {
     if (!wanted($code) || !is_dir("$ROOT/study/sermons/$code")) continue;
@@ -329,6 +331,8 @@ $now = time();
 // A pack that disappeared stays listed, marked retired, for a year (pack ids never change or get reused).
 foreach (($old['packs'] ?? []) as $op) {
     if (isset($entries[$op['id']])) continue;
+    // The first manifest (Dec 20, 2026, an hour before any app read it) grouped sermons by name; forget those ids.
+    if (strpos($op['id'], 'sermons-by-') === 0 && ($old['generated'] ?? '') < '2026-12-20T04:00:00Z') continue;
     if (empty($op['retired'])) { $op['retired'] = true; $op['retiredAt'] = gmdate('Y-m-d\TH:i:s\Z', $now); }
     if ($now - strtotime($op['retiredAt']) < RETIRED_KEEP) $packs[] = $op;
 }

@@ -71,7 +71,7 @@ A file's URL is `base + p`; `h` is the SHA-256 of its bytes as served (before an
 | `topics` | `/study/data/topics/**/*.json`, `/study/data/extra/harmony.json` | optional |
 | `images-<book-slug>` | `/study/data/images/bypassage/<slug>.json` + the thumbs it lists | optional |
 | `sermons-index` | `/study/data/sermons/*.json` | auto |
-| `sermons-by-<preacher>` | `/study/sermons/*.html`, grouped by the `by` field of the passage indexes; the rest in `sermons-by-more` | optional |
+| `sermons-by-<prefix>` | `/study/sermons/*.html`, grouped by the sermon id's prefix (`spurgeon-0660` → `sermons-by-spurgeon`), titled with the preacher's name from the passage indexes; no `lang` (many are in their original language) | optional |
 | `sermons-<lang>` | `/study/sermons/<lang>/*.html` | optional |
 | `bios` | `/study/commentators/**`, `/study/preachers/**` | auto |
 
