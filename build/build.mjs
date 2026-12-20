@@ -752,8 +752,10 @@ function linkRefs(html, l) {
 
 /** Share buttons on lesson pages (Dick, Dec 18, 2026): WhatsApp works everywhere without JavaScript; the phone's
     own share sheet (site.js, data-share) reaches KakaoTalk, LINE, Telegram and the rest where the browser offers it. */
-const shareLinks = (title, url, label) =>
+const shareLinks = (title, url, label, lang) =>
   `<a class="btn ghost block" href="https://wa.me/?text=${encodeURIComponent(title + ' ' + SITE + url)}" target="_blank" rel="noopener">WhatsApp</a>` +
+  // KakaoTalk on Korean pages (Dick, Dec 19, 2026): Kakao's script loads only when the button is tapped (site.js)
+  (lang === 'ko' ? '<button class="btn ghost block js-only" type="button" data-kakao hidden>카카오톡</button>' : '') +
   `<button class="btn ghost block js-only" type="button" data-share hidden>${esc(label)}</button>`;
 
 function lessonPage(l, prev, next, chapters = []) {
@@ -811,7 +813,7 @@ function trLessonPage(l, lang, prev, next) {
     `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(ref)}&amp;comm=dick">${esc(T.study.replace('{ref}', trPassage(lang, ref)))}</a>` +
     `<a class="btn ghost block" href="${l.url}" hreflang="en">${esc(T.english)}</a>` +
     `<button class="btn ghost block js-only" type="button" data-print>${esc(T.print)}</button>` +
-    shareLinks(title, P + l.url, T.share || 'Share') +
+    shareLinks(title, P + l.url, T.share || 'Share', lang) +
     (T.bible ? `<p class="muted small use-note">${T.bible}</p>` : '') + '</div>' +
     `<div class="card"><h4>${esc(T.plan)}</h4><p style="margin:0 0 12px;font-size:14px" class="muted">${esc(T.planP)}</p>` +
     `<a class="btn block" href="${P}/subscribe/?start=${esc(l.id)}">${esc(T.planBtn)}</a></div>` +
