@@ -913,6 +913,18 @@ const EMAIL_STR_ = {
   "weekly": "Один урок в неделю",
   "trNote": "Переведено с английского с помощью ИИ; оригинал — английский конспект."
  },
+ "yo": {
+  "nOfM": "Ẹ̀kọ́ {0} nínú {1}",
+  "caughtUp": "Èyí ni ẹ̀kọ́ tuntun jùlọ. A ó máa fi àwọn ìlapa ẹ̀kọ́ tuntun ránṣẹ́ sí yín bí a ti ń kọ wọ́n.",
+  "last": "Èyí ni ẹ̀kọ́ ìkẹyìn nínú ọ̀wọ́ yìí. Láìpẹ́, ẹ ó gba ímeèlì kan tí yóò pè yín láti yan ètò kíkà tí ó kàn.",
+  "unsub": "Dáwọ́ ìforúkọsílẹ̀ dúró",
+  "open": "Ṣí ojú-ìwé ẹ̀kọ́ náà",
+  "next": "Èyí tí ó kàn: {0}",
+  "change": "Yí ètò kíkà yín padà",
+  "daily": "Ẹ̀kọ́ kan lójoojúmọ́",
+  "weekly": "Ẹ̀kọ́ kan lọ́sọ̀ọ̀sẹ̀",
+  "trNote": "A fi AI túmọ̀ èyí láti èdè Gẹ̀ẹ́sì; ìlapa ẹ̀kọ́ ní èdè Gẹ̀ẹ́sì ni ojúlówó."
+ },
  "pt": {
   "nOfM": "Lição {0} de {1}",
   "caughtUp": "Esta é a lição mais recente. Os novos esboços chegarão até você à medida que forem escritos.",
