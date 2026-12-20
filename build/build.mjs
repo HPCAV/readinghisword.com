@@ -434,7 +434,7 @@ ${body}
     <div class="wrap">
       <p>${esc(S.psalm)} — ${esc(S.psalmCite)}</p>
       <p class="muted">${fmt(S.cc0Footer.replace('{cc0}', CC0))}</p>
-      <p class="muted">${fmt(S.appFooter, esc(S.brand))} · <a href="${P}/subscribe/">${esc(S.byEmail)}</a></p>
+      <p class="muted">${fmt(S.appFooter, esc(S.brand))} · <a href="${P}/subscribe/">${esc(S.byEmail)}</a> · <a href="/privacy/"${lang === 'en' ? '' : ' hreflang="en"'}>${esc(PRIVACY_LABEL[lang] || 'Privacy')}</a></p>
     </div>
   </footer>
 
@@ -997,6 +997,35 @@ function resourcePage(id, r, lib) {
   return layout({ path: `/resources/${id}/`, title: r.title, body, description: r.blurb, og: 'resource-' + id });
 }
 
+/** Privacy (Dec 19, 2026): required for the Google Play listing; covers the website, the email plans and the Android app. English only. */
+const PRIVACY_LABEL = { en: 'Privacy', es: 'Privacidad', 'pt-PT': 'Privacidade', pt: 'Privacidade', fr: 'Confidentialité', it: 'Privacy', de: 'Datenschutz', nl: 'Privacy', pl: 'Prywatność', uk: 'Конфіденційність', ru: 'Конфиденциальность', ht: 'Konfidansyalite', sw: 'Faragha', am: 'ግላዊነት', yo: 'Àṣírí', ar: 'الخصوصية', ug: 'شەخسىيەت', hi: 'गोपनीयता', ta: 'தனியுரிமை', te: 'గోప్యత', zh: '隐私', 'zh-TW': '隱私', ko: '개인정보', vi: 'Quyền riêng tư', tl: 'Privacy' };
+function privacyPage() {
+  const sec = (h, ...ps) => `<h2 class="about-h">${h}</h2>` + ps.map((x) => (x.startsWith('<ul') ? x : `<p>${x}</p>`)).join('');
+  const body = '<article class="card prose"><h1>Privacy</h1>' +
+    '<p class="muted">Effective December 19, 2026. This policy covers readinghisword.com (including the Study Tools), the reading-plan emails, and the Reading His Word app for Android.</p>' +
+    '<p>Reading His Word is a free ministry of Dick Clark. It has no ads, sells nothing, and never sells, rents or shares personal information. It collects as little as it can: most of the site and the app work without telling us anything about you.</p>' +
+    sec('Reading the website',
+      'The pages contain no advertising, analytics or tracking scripts, and the fonts are served from this site. Like every website, our host (Namecheap, in the United States) keeps standard server logs of requests: the IP address, the page asked for, the time, and the browser\u2019s description of itself. They are used only to keep the site running and to see which pages are read, and they are deleted by the host on its normal schedule.',
+      'Your settings, saved books, notes, highlights and reading history in the Study Tools are stored in your own browser on your own device. They are not sent to us. Clearing your browser\u2019s data removes them; the Study Tools let you export them first.')
+    + sec('Licensed Bible translations',
+      'Some translations (such as the NIV, NASB, CSB, NKJV and ESV) are licensed. When you choose one, our server requests the text from API.Bible or Crossway; your device does not contact them for the text, and we don\u2019t store the text.',
+      'API.Bible requires its Fair Use Management System (FUMS). When a licensed API.Bible translation is shown, your browser sends API.Bible a usage report: which passage was shown, with a random device identifier and a random session identifier. It contains no name, email address or other identifying details. See <a href="https://docs.api.bible/resources/fair-use">API.Bible\u2019s explanation</a>. Free and public-domain Bibles send no such report.')
+    + sec('Reading-plan emails',
+      'If you sign up for a reading plan, we keep your email address, the plan and pace you chose, the language of the page you signed up on, and the dates and lessons sent, so we can send your lessons. This is stored in a Google Sheet in Dick Clark\u2019s Google account, and the emails are sent through Gmail from lessons@readinghisword.com.',
+      'Every email has an unsubscribe link, which stops the emails at once. To have your address deleted entirely, write to <a href="mailto:info@readinghisword.com">info@readinghisword.com</a>. Your address is never used for anything else.')
+    + sec('The Android app',
+      'The app collects no personal information. It has no accounts, ads, analytics or crash-reporting services. It downloads Bibles, outlines and other content from readinghisword.com, so those requests appear in the server logs described above, like any visit to the site.',
+      'Your notes, highlights, bookmarks and reading history stay on your device. They leave it only when you choose to export them or to sync them through storage you choose (such as your own Google Drive, Dropbox or Nextcloud), and then that service\u2019s own privacy policy applies. If you use licensed translations in the app, the FUMS report described above applies to them.')
+    + sec('Social media',
+      'Reading His Word posts on X and Facebook. If you follow or interact with those pages, those companies\u2019 own policies apply; we don\u2019t receive more than they show publicly.')
+    + sec('Children',
+      'The site and app are suitable for all ages. We don\u2019t knowingly collect personal information from children under 13; a parent who believes a child has signed up for emails can write to us and we will delete the address.')
+    + sec('Changes and contact',
+      'If this policy changes, the new version will be posted here with a new date. Questions: <a href="mailto:info@readinghisword.com">info@readinghisword.com</a>.')
+    + '</article>';
+  return layout({ path: '/privacy/', title: 'Privacy', body, description: 'What Reading His Word collects (very little) and how it is used: the website, the reading-plan emails and the Android app.' });
+}
+
 function notFoundPage() {
   const body = '<div class="card notice"><h1>Page not found</h1><p>That page isn’t here. It may have moved when the site was reorganized.</p>' +
     '<p style="margin-top:22px"><a class="btn" href="/lessons/">Browse the lessons</a></p></div>';
@@ -1076,6 +1105,7 @@ async function main() {
   await write('/confirm/', tokenPage('confirm'));
   await write('/unsubscribe/', tokenPage('unsubscribe'));
   await write('/404.html', notFoundPage());
+  await write('/privacy/', privacyPage());
 
   // Bible chapter data (see build/bible.mjs), loaded before the lesson pages so they can link to their chapters.
   const bible = process.env.SKIP_BIBLE === '1' ? null : await loadBible(join(ROOT, '.cache'));
@@ -1141,7 +1171,7 @@ async function main() {
   const lastmod = (l) => (l.modified ? new Date(Number(l.modified)).toISOString().slice(0, 10) : l.date);
   const newest = all.map(lastmod).filter(Boolean).sort().pop();
   const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/sermons/'], [prefix(code) + '/subscribe/'], [prefix(code) + '/good-news/']])
-    .concat([['/study/']])
+    .concat([['/study/'], ['/privacy/']])
     .concat(lib.series.map((s) => [`/series/${s.slug}/`, s.lessons.map(lastmod).filter(Boolean).sort().pop()]))
     .concat(all.map((l) => [l.url, lastmod(l)]))
     .concat([...TR_PAGES.values()].flatMap((m) => Object.values(m)).map((u) => [u]))
