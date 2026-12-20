@@ -61,8 +61,8 @@ export const PREACHERS_I18N = JSON.parse(readFileSync(new URL('./preachers-i18n.
 export const WRITINGS_UI = JSON.parse(readFileSync(new URL('./writings-i18n.json', import.meta.url), 'utf8'));
 
 /** Sermons translated from English, per language (live at /study/sermons/<dir>/<id>.html): { <code>: { <id>: count } }. */
-// Spurgeon counts: 93 each, plus helper-AI pack2 sermons (Nos. 432–921) published Dec 20, 2026: 46 in Tamil and Telugu.
-const SPURGEON_TR = { hi: 93, ta: 139, te: 139, ko: 93 };
+// Spurgeon counts: 93 each, plus helper-AI pack2 sermons (Nos. 432–984) published Dec 20, 2026: 100 in Korean, 60 in Hindi, 46 in Tamil and Telugu.
+const SPURGEON_TR = { hi: 153, ta: 139, te: 139, ko: 193 };
 export const TRANSLATED = Object.fromEntries(['hi', 'ta', 'te', 'ko'].map((c) => [c,
   { spurgeon: SPURGEON_TR[c], maclaren: 5, whitefield: 5, wesley: 5, moody: 5, mcheyne: 5, ryle: 5, chrysostom: 5, augustine: 5 }]));
 
