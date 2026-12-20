@@ -692,7 +692,7 @@ function sendNext_(sh, row, renderedCache) {
 
   if (tr) {
     // The reader's language: the AI translation of the outline, with the email's own words in that language.
-    const L = EMAIL_STR_[tr.lang], rtl = tr.lang === 'ar';
+    const L = EMAIL_STR_[tr.lang], rtl = tr.lang === 'ar' || tr.lang === 'ug';
     const trNext = nextUp ? translatedLesson_(row.lang, nextUp.id, renderedCache) : null;
     let outro;
     if (nextUp) outro = fmt_(L.next, escapeHtml_(trNext ? trNext.passage : nextUp.passage));
@@ -924,6 +924,18 @@ const EMAIL_STR_ = {
   "daily": "Ẹ̀kọ́ kan lójoojúmọ́",
   "weekly": "Ẹ̀kọ́ kan lọ́sọ̀ọ̀sẹ̀",
   "trNote": "A fi AI túmọ̀ èyí láti èdè Gẹ̀ẹ́sì; ìlapa ẹ̀kọ́ ní èdè Gẹ̀ẹ́sì ni ojúlówó."
+ },
+ "ug": {
+  "nOfM": "{1} دەرسنىڭ {0}-دەرسى",
+  "caughtUp": "بۇ ئەڭ يېڭى دەرس. يېڭى تېزىسلار يېزىلىشىغا ئەگىشىپ سىزگە ئەۋەتىلىدۇ.",
+  "last": "بۇ يۈرۈشلۈكنىڭ ئاخىرقى دەرسى. ئۇزاق ئۆتمەي كېيىنكى ئوقۇش پىلانىنى تاللاشقا تەكلىپ قىلىدىغان بىر ئېلخەت تاپشۇرۇۋالىسىز.",
+  "unsub": "مۇشتەرىلىكتىن چېكىنىش",
+  "open": "دەرس بېتىنى ئېچىش",
+  "next": "كېيىنكىسى: {0}",
+  "change": "ئوقۇش پىلانىڭىزنى ئۆزگەرتىش",
+  "daily": "كۈنىگە بىر دەرس",
+  "weekly": "ھەپتىدە بىر دەرس",
+  "trNote": "ئىنگلىزچىدىن سۈنئىي ئەقىل (AI) ئارقىلىق تەرجىمە قىلىندى؛ ئەسلى نۇسخىسى ئىنگلىزچە تېزىستۇر."
  },
  "pt": {
   "nOfM": "Lição {0} de {1}",
