@@ -11,7 +11,7 @@ BIBLES = [('en', 'kjv', 'KJV'), ('es', 'rv1909', 'RVR 1909'), ('fr', 'lsg', 'Lou
           ('zh', 'cuvs', '和合本'), ('zh-TW', 'cuvt', '和合本'), ('pt', 'alm', 'Almeida 1911'), ('it', 'riv', 'Riveduta 1927'), ('nl', 'sv', 'Statenvertaling'),
           ('pl', 'ubg', 'UBG'), ('uk', 'ogi', 'Огієнко'), ('vi', 'vi1934', 'Kinh Thánh 1934'), ('sw', 'onen', 'Neno, CC BY-SA 4.0'),
           ('ht', 'bsa', 'Bib Sen An'), ('hi', 'irv', 'IRV, CC BY-SA 4.0'),
-          ('ta', 'tairv', 'IRV, CC BY-SA 4.0'), ('te', 'teirv', 'IRV, CC BY-SA 4.0'), ('ko', 'krv', '개역한글'), ('am', 'oab', 'ULB (የተሻሻለ), CC BY-SA 4.0'), ('yo', 'oycb', 'OYCB, CC BY-SA 4.0'), ('ar', 'avd', 'فاندايك'), ('tl', 'asd', 'ASD, CC BY-SA 4.0'), ('ru', 'syn', 'Синодальный перевод'), ('ug', 'umk', 'كالام، CC BY-SA 4.0')]
+          ('ta', 'tairv', 'IRV, CC BY-SA 4.0'), ('te', 'teirv', 'IRV, CC BY-SA 4.0'), ('ko', 'krv', '개역한글'), ('am', 'oab', 'ULB (የተሻሻለ), CC BY-SA 4.0'), ('yo', 'oycb', 'OYCB, CC BY-SA 4.0'), ('ar', 'avd', 'فاندايك'), ('tl', 'asd', 'ASD, CC BY-SA 4.0'), ('ru', 'syn', 'Синодальный перевод'), ('ug', 'umk', 'كالام، CC BY-SA 4.0'), ('bn', 'benirv', 'IRV, CC BY-SA 4.0'), ('ha', 'hausa', 'HCB, CC BY-SA 4.0'), ('ln', 'lingala', 'OLCB, CC BY-SA 4.0'), ('my', 'judson', 'Judson Bible, public domain')]
 out = []
 for code, d, label in BIBLES:
     for b, c, v, _ in REFS:
@@ -22,7 +22,7 @@ for code, d, label in BIBLES:
         if t.count('«') > t.count('»'): t = t.replace('«', '', 1).strip()
         t = re.sub(r'\s*\([^()]*\d[^()]*\)\s*$', '', t)            # the IRV's cross-references at the end of a verse
         t = re.sub(r'^(\w)(\w+)', lambda m: m.group(1) + m.group(2).lower() if m.group(0).isupper() and len(m.group(0)) > 1 else m.group(0), t)   # RV 1909's "EN el principio"
-        t = re.sub(r'[;:,·，；：]$', '', t)                                 # a verse that runs on into the next
+        t = re.sub(r'\s*[;:,·，；：]$', '', t)                              # a verse that runs on into the next (Lingala puts a space before ;)
         if code == 'uk': t = re.sub(r'(?<![A-Za-z])I(?![A-Za-z])', 'І', t)   # the file has a Latin I for the Cyrillic І
         out.append({'l': code, 'b': label, 'r': [b, c, v], 't': t})
 def orig(slug, c, v, ed=None):

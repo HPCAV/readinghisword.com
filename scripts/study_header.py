@@ -125,6 +125,20 @@ DATA = json.loads(r'''{
 "home": "/yo/"
 },
 {
+"code": "ha",
+"html": "ha",
+"name": "Hausa",
+"flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#e05206\"/><text x=\"10.5\" y=\"10.1\" font-size=\"7.91\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ha\">HA</text></svg>",
+"home": "/ha/"
+},
+{
+"code": "ln",
+"html": "ln",
+"name": "Lingála",
+"flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#007fff\"/><text x=\"10.5\" y=\"10.1\" font-size=\"7.91\" text-anchor=\"middle\" fill=\"#f7d618\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ln\">LN</text></svg>",
+"home": "/ln/"
+},
+{
 "code": "ar",
 "html": "ar",
 "name": "العربية",
@@ -158,6 +172,20 @@ DATA = json.loads(r'''{
 "name": "తెలుగు",
 "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.3999999999999999H0V2a2 2 0 0 1 2-2z\" fill=\"#ff9933\"/><path d=\"M0 11.6h21V12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#138808\"/><text x=\"10.5\" y=\"9.0\" font-size=\"6.43\" text-anchor=\"middle\" fill=\"#000080\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"te\">తెలుగు</text></svg>",
 "home": "/te/"
+},
+{
+"code": "bn",
+"html": "bn",
+"name": "বাংলা",
+"flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#006a4e\"/><text x=\"10.5\" y=\"9.4\" font-size=\"7.0\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans Bengali', 'Nirmala UI', 'Kohinoor Bangla', 'Bangla Sangam MN', sans-serif\" font-weight=\"700\" lang=\"bn\">বাংলা</text></svg>",
+"home": "/bn/"
+},
+{
+"code": "my",
+"html": "my",
+"name": "မြန်မာ",
+"flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#8a1538\"/><text x=\"10.5\" y=\"8.9\" font-size=\"5.8\" text-anchor=\"middle\" fill=\"#fecb00\" font-family=\"Inter, 'Noto Sans Myanmar', 'Myanmar Text', 'Myanmar Sangam MN', Padauk, sans-serif\" font-weight=\"700\" lang=\"my\">မြန်မာ</text></svg>",
+"home": "/my/"
 },
 {
 "code": "zh",
@@ -520,6 +548,58 @@ DATA = json.loads(r'''{
 ],
 "prefix": "/ug",
 "aria": "ئۇنىڭ سۆز-كالامىنى ئوقۇش — باش بەت"
+},
+"ha": {
+"brand": "Karatun Maganarsa",
+"tagline": "Kayan nazarin Littafi Mai Tsarki da darussan Makarantar Lahadi",
+"labels": [
+"Gida",
+"Kayan Nazari",
+"Darussa",
+"Wa’azozi",
+"Game da mu"
+],
+"prefix": "/ha",
+"aria": "Karatun Maganarsa — Gida"
+},
+"ln": {
+"brand": "Kotanga Liloba na Ye",
+"tagline": "Bisaleli ya boyekoli Biblia mpe mateya ya Eteyelo ya Lomingo",
+"labels": [
+"Lokasa ya liboso",
+"Bisaleli ya Boyekoli",
+"Mateya",
+"Masakoli",
+"Mpo na biso"
+],
+"prefix": "/ln",
+"aria": "Kotanga Liloba na Ye — Lokasa ya liboso"
+},
+"bn": {
+"brand": "তাঁর বাক্য পাঠ",
+"tagline": "বাইবেল অধ্যয়নের সরঞ্জাম ও সানডে স্কুলের পাঠ",
+"labels": [
+"হোম",
+"বাইবেল অধ্যয়ন সরঞ্জাম",
+"পাঠ",
+"উপদেশ",
+"আমাদের সম্পর্কে"
+],
+"prefix": "/bn",
+"aria": "তাঁর বাক্য পাঠ — হোম"
+},
+"my": {
+"brand": "နှုတ်ကပတ်တော်ကို ဖတ်ရှုခြင်း",
+"tagline": "ကျမ်းစာလေ့လာရေး ကိရိယာများနှင့် တနင်္ဂနွေကျောင်း သင်ခန်းစာများ",
+"labels": [
+"ပင်မစာမျက်နှာ",
+"ကျမ်းစာလေ့လာရေး ကိရိယာများ",
+"သင်ခန်းစာများ",
+"တရားဒေသနာများ",
+"ကျွန်ုပ်တို့အကြောင်း"
+],
+"prefix": "/my",
+"aria": "နှုတ်ကပတ်တော်ကို ဖတ်ရှုခြင်း — ပင်မစာမျက်နှာ"
 }
 }
 }''')
