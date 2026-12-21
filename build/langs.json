@@ -76,6 +76,16 @@
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h3.25v14H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2z\" fill=\"#008751\"/><path d=\"M15.75 0H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-3.25z\" fill=\"#008751\"/><text x=\"10.5\" y=\"9.55\" font-size=\"7\" text-anchor=\"middle\" fill=\"#008751\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"yo\">YO</text></svg>"
   },
   {
+   "code": "ha",
+   "name": "Hausa",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#e05206\"/><text x=\"10.5\" y=\"10.1\" font-size=\"7.91\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ha\">HA</text></svg>"
+  },
+  {
+   "code": "ln",
+   "name": "Lingála",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#007fff\"/><text x=\"10.5\" y=\"10.1\" font-size=\"7.91\" text-anchor=\"middle\" fill=\"#f7d618\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ln\">LN</text></svg>"
+  },
+  {
    "code": "ar",
    "name": "العربية",
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#007a3d\"/><text x=\"10.5\" y=\"9.6\" font-size=\"8.57\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ar\">عربي</text></svg>"
@@ -99,6 +109,16 @@
    "code": "te",
    "name": "తెలుగు",
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.3999999999999999H0V2a2 2 0 0 1 2-2z\" fill=\"#ff9933\"/><path d=\"M0 11.6h21V12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#138808\"/><text x=\"10.5\" y=\"9.0\" font-size=\"6.43\" text-anchor=\"middle\" fill=\"#000080\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"te\">తెలుగు</text></svg>"
+  },
+  {
+   "code": "bn",
+   "name": "বাংলা",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#006a4e\"/><text x=\"10.5\" y=\"9.4\" font-size=\"7.0\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans Bengali', 'Nirmala UI', 'Kohinoor Bangla', 'Bangla Sangam MN', sans-serif\" font-weight=\"700\" lang=\"bn\">বাংলা</text></svg>"
+  },
+  {
+   "code": "my",
+   "name": "မြန်မာ",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#8a1538\"/><text x=\"10.5\" y=\"8.9\" font-size=\"5.8\" text-anchor=\"middle\" fill=\"#fecb00\" font-family=\"Inter, 'Noto Sans Myanmar', 'Myanmar Text', 'Myanmar Sangam MN', Padauk, sans-serif\" font-weight=\"700\" lang=\"my\">မြန်မာ</text></svg>"
   },
   {
    "code": "zh",
@@ -626,6 +646,86 @@
     "Rom": "رىملىقلارغا"
    },
    "psalmWord": "زەبۇر"
+  },
+  "ha": {
+   "brand": "Karatun Maganarsa",
+   "badge": "Nazari",
+   "home": "Gida",
+   "studyTools": "Kayan Nazari",
+   "lessons": "Darussa",
+   "about": "Game da mu",
+   "langLabel": "Harshe",
+   "refPh": "Yohanna 3:16, Far 1, Rom 8:28–39",
+   "psalm": "“Maganarka fitila ce ga ƙafafuna haske kuma a kan hanyata.”",
+   "psalmCite": "Zabura 119:105 (HCB)",
+   "getApp": "Sami manhajar",
+   "readingPlan": "Tsarin karatu",
+   "books": {
+    "Psa": "Zabura",
+    "Jhn": "Yohanna",
+    "Rom": "Romawa"
+   },
+   "psalmWord": "Zabura"
+  },
+  "ln": {
+   "brand": "Kotanga Liloba na Ye",
+   "badge": "Boyekoli",
+   "home": "Lokasa ya liboso",
+   "studyTools": "Bisaleli ya Boyekoli",
+   "lessons": "Mateya",
+   "about": "Mpo na biso",
+   "langLabel": "Lokota",
+   "refPh": "Yoane 3:16, Ebl 1, Rm 8:28–39",
+   "psalm": "« Liloba na Yo ezali mwinda mpo na makolo na ngai, mpe pole mpo na nzela na ngai. »",
+   "psalmCite": "Banzembo 119:105 (OLCB)",
+   "getApp": "Zwa aplikasio",
+   "readingPlan": "Mwango ya kotanga",
+   "books": {
+    "Psa": "Banzembo",
+    "Jhn": "Yoane",
+    "Rom": "Barome"
+   },
+   "psalmWord": "Nzembo"
+  },
+  "bn": {
+   "brand": "তাঁর বাক্য পাঠ",
+   "badge": "অধ্যয়ন",
+   "home": "হোম",
+   "studyTools": "বাইবেল অধ্যয়ন সরঞ্জাম",
+   "lessons": "পাঠ",
+   "about": "আমাদের সম্পর্কে",
+   "langLabel": "ভাষা",
+   "refPh": "যোহন 3:16, আদি 1, রোম 8:28–39",
+   "psalm": "“তোমার বাক্য আমার চরনের প্রদীপ, আমার পথের আলো।”",
+   "psalmCite": "গীতসংহিতা 119:105 (BENIRV)",
+   "getApp": "অ্যাপটি নিন",
+   "readingPlan": "পাঠ পরিকল্পনা",
+   "books": {
+    "Psa": "গীতসংহিতা",
+    "Jhn": "যোহন",
+    "Rom": "রোমীয়"
+   },
+   "psalmWord": "গীতসংহিতা"
+  },
+  "my": {
+   "brand": "နှုတ်ကပတ်တော်ကို ဖတ်ရှုခြင်း",
+   "badge": "လေ့လာရေး",
+   "home": "ပင်မစာမျက်နှာ",
+   "studyTools": "ကျမ်းစာလေ့လာရေး ကိရိယာများ",
+   "lessons": "သင်ခန်းစာများ",
+   "about": "ကျွန်ုပ်တို့အကြောင်း",
+   "langLabel": "ဘာသာစကား",
+   "refPh": "ယောဟန် 3:16, ကမ္ဘာ 1, ရောမ 8:28–39",
+   "psalm": "“နှုတ်ကပတ် တော်သည် အကျွန်ုပ် ခြေ ရှေ့ မှာ မီးခွက် ဖြစ်၍ ၊ အကျွန်ုပ် လမ်း ခရီးကို လင်း စေပါ၏။”",
+   "psalmCite": "ဆာလံ 119:105 (JUDSON)",
+   "getApp": "အက်ပ်ကို ရယူပါ",
+   "readingPlan": "ဖတ်ရှုမှု အစီအစဉ်",
+   "books": {
+    "Psa": "ဆာလံကျမ်း",
+    "Jhn": "ရှင်ယောဟန်ခရစ်ဝင်",
+    "Rom": "ရောမဩဝါဒစာ"
+   },
+   "psalmWord": "ဆာလံ"
   }
  }
 }

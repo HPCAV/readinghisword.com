@@ -961,6 +961,166 @@
 "t": "بىز مېھىر-مۇھەببەت كۆرسىتىمىز، چۈنكى خۇدا ئالدى بىلەن بىزگە مېھىر-مۇھەببەت كۆرسەتتى."
 },
 {
+"l": "bn",
+"b": "IRV, CC BY-SA 4.0",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "যীশু কাঁদলেন।"
+},
+{
+"l": "bn",
+"b": "IRV, CC BY-SA 4.0",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "সবদিন আনন্দ কর; সবদিন প্রার্থনা কর"
+},
+{
+"l": "bn",
+"b": "IRV, CC BY-SA 4.0",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "আদিতে ঈশ্বর আকাশমণ্ডল ও পৃথিবীর সৃষ্টি করলেন।"
+},
+{
+"l": "bn",
+"b": "IRV, CC BY-SA 4.0",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "আমরা তাঁকে ভালবাসি, কারণ ঈশ্বর প্রথমে আমাদের ভালবেসেছেন।"
+},
+{
+"l": "ha",
+"b": "HCB, CC BY-SA 4.0",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Yesu ya yi kuka."
+},
+{
+"l": "ha",
+"b": "HCB, CC BY-SA 4.0",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Ku riƙa farin ciki kullum"
+},
+{
+"l": "ha",
+"b": "HCB, CC BY-SA 4.0",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "A farko-farko, Allah ya halicci sama da ƙasa."
+},
+{
+"l": "ha",
+"b": "HCB, CC BY-SA 4.0",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Muna ƙauna, domin ya ƙaunace mu da farko."
+},
+{
+"l": "ln",
+"b": "OLCB, CC BY-SA 4.0",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Yesu alelaki."
+},
+{
+"l": "ln",
+"b": "OLCB, CC BY-SA 4.0",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Bozalaka na esengo tango nyonso"
+},
+{
+"l": "ln",
+"b": "OLCB, CC BY-SA 4.0",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Na ebandeli, Nzambe akelaki Likolo mpe mokili."
+},
+{
+"l": "ln",
+"b": "OLCB, CC BY-SA 4.0",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Biso, tolingaka mpo ete Nzambe alingaki biso, ya liboso."
+},
+{
+"l": "my",
+"b": "Judson Bible, public domain",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "ယေရှု သည်မျက်ရည် ကျတော်မူ၏။"
+},
+{
+"l": "my",
+"b": "Judson Bible, public domain",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "အစဉ်မပြတ် ဝမ်းမြောက် ခြင်းရှိကြလော့။"
+},
+{
+"l": "my",
+"b": "Judson Bible, public domain",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "အစ အဦး၌ ဘုရားသခင် သည် ကောင်းကင် နှင့် မြေကြီး ကို ဖန်ဆင်း တော်မူ၏။"
+},
+{
+"l": "my",
+"b": "Judson Bible, public domain",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "ဘုရားသခင် သည် ငါ တို့ကိုရှေ့ဦးစွာ ချစ် တော်မူသောကြောင့် ၊ ငါ တို့သည် ဘုရားသခင်ကိုချစ် ကြ၏။"
+},
+{
 "l": "grc",
 "b": "SBLGNT",
 "r": [
@@ -1141,6 +1301,30 @@
 "1Th": "تېسالونىكالىقلارغا «1»",
 "Gen": "يارىتىلىش",
 "Jhn": "يۇھاننا"
+},
+"bn": {
+"1Jn": "1 যোহন",
+"1Th": "1 থিষলনীকীয়",
+"Gen": "আদিপুস্তক",
+"Jhn": "যোহন"
+},
+"ha": {
+"1Jn": "1 Yohanna",
+"1Th": "1 Tessalonikawa",
+"Gen": "Farawa",
+"Jhn": "Yohanna"
+},
+"ln": {
+"1Jn": "1 Yoane",
+"1Th": "1 Batesalonika",
+"Gen": "Ebandeli",
+"Jhn": "Yoane"
+},
+"my": {
+"1Jn": "1 ယောဟန်",
+"1Th": "1 သက်သာလောနိ",
+"Gen": "ကမ္ဘာဦးကျမ်း",
+"Jhn": "ရှင်ယောဟန်ခရစ်ဝင်"
 }
 }
 }

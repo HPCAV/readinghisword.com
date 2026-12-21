@@ -35,7 +35,7 @@ const STATIC_FILES = ['style.css', 'site.js', 'config.js', 'favicon.svg', 'favic
   'icon-512.png', 'favicon.ico', 'manifest.json', 'dick-clark.jpg', 'LICENSE',
   'icons/icon-96.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png', 'icons/maskable-512.png',
   // email header graphics, one per language (backend/Code.gs EMAIL_HEADERS_)
-  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-zh-tw.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-ru.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-am.png', 'email/header-yo.png', 'email/header-ar.png', 'email/header-tl.png', 'email/header-ug.png'];
+  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-zh-tw.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-ru.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-am.png', 'email/header-yo.png', 'email/header-ar.png', 'email/header-tl.png', 'email/header-ug.png', 'email/header-bn.png', 'email/header-ha.png', 'email/header-ln.png', 'email/header-my.png'];
 // The whole site is one installable app: /manifest.json and /sw.js (scope /) cover /, /lessons/, /series/ and
 // /study/ (the Study Tools, deployed separately to the same docroot; nothing here writes or deletes /study/).
 
@@ -525,6 +525,10 @@ const AUTHOR_LINK = {
   ru: 'Об авторе: Дик Кларк →',
   ar: 'عن الكاتب، ديك كلارك ←',
   ug: 'ئاپتور ھەققىدە: Dick Clark ←',
+  bn: 'লেখক সম্পর্কে: Dick Clark →',
+  ha: 'Game da marubucin, Dick Clark →',
+  ln: 'Mpo na mokomi, Dick Clark →',
+  my: 'စာရေးသူအကြောင်း: Dick Clark →',
 };
 function lessonsPage(lib, all, lang = 'en') {
   const S = strings(lang);
@@ -686,7 +690,7 @@ function homePage(lib, all, lang = 'en') {
     `<a class="card home-card" href="/study/"><span class="eyebrow">${esc(S.studyTools)}</span><h2>${esc(S.cStudyH)}</h2>` +
     `<p>${S.cStudyP}</p><span class="go">${esc(S.cStudyGo)}</span></a>` +
     `<a class="card home-card" href="${P}/lessons/"><span class="eyebrow">${esc(S.lessons)}</span><h2>${esc(S.cLessonsH)}</h2>` +
-    `<p>${esc(fmt(S.cLessonsP, new Intl.NumberFormat(lang === 'zh' ? 'zh-CN' : lang).format(all.length), String(lib.series.length)))}` +
+    `<p>${esc(fmt(S.cLessonsP, new Intl.NumberFormat(locale(lang)).format(all.length), String(lib.series.length)))}` +
     (current ? ` ${fmt(esc(S.nowTeaching), `<strong${lang !== 'en' ? ' lang="en"' : ''}>${esc(current.title)}</strong>`)}` : '') +
     (S.enNote ? ` ${esc(S.enNote)}` : '') + `</p><span class="go">${esc(S.cLessonsGo)}</span></a>` +
     `<a class="card home-card" href="${P}/subscribe/"><span class="eyebrow">${esc(S.readingPlan)}</span><h2>${esc(S.cPlansH)}</h2>` +
@@ -912,11 +916,11 @@ async function checkBios() {
 function sermonsPage(lang = 'en') {
   const S = strings(lang);
   const P = prefix(lang);
-  const num = (n) => new Intl.NumberFormat(lang === 'zh' ? 'zh-CN' : lang).format(n);
+  const num = (n) => new Intl.NumberFormat(locale(lang)).format(n);
   const enHl = lang !== 'en' ? ' hreflang="en"' : '';
   // the singular only where the language has its own (strings() falls back to English)
   const one = lang === 'en' || S.sermonsCountOne !== strings('en').sermonsCountOne ? S.sermonsCountOne : '';
-  const plural = new Intl.PluralRules(lang === 'zh' ? 'zh-CN' : lang);
+  const plural = new Intl.PluralRules(locale(lang));
   const count = (n) => fmt(plural.select(n) === 'one' && one ? one : S.sermonsCount, num(n));
   // the early-church letters and writings: their own counts, heading and "About the author" (WRITINGS_UI, English as fallback)
   const W = { ...WRITINGS_UI.en, ...(WRITINGS_UI[lang] || {}) };
@@ -1006,7 +1010,7 @@ function resourcePage(id, r, lib) {
 }
 
 /** Privacy (Dec 19, 2026): required for the Google Play listing; covers the website, the email plans and the Android app. English only. */
-const PRIVACY_LABEL = { en: 'Privacy', es: 'Privacidad', 'pt-PT': 'Privacidade', pt: 'Privacidade', fr: 'Confidentialité', it: 'Privacy', de: 'Datenschutz', nl: 'Privacy', pl: 'Prywatność', uk: 'Конфіденційність', ru: 'Конфиденциальность', ht: 'Konfidansyalite', sw: 'Faragha', am: 'ግላዊነት', yo: 'Àṣírí', ar: 'الخصوصية', ug: 'شەخسىيەت', hi: 'गोपनीयता', ta: 'தனியுரிமை', te: 'గోప్యత', zh: '隐私', 'zh-TW': '隱私', ko: '개인정보', vi: 'Quyền riêng tư', tl: 'Privacy' };
+const PRIVACY_LABEL = { en: 'Privacy', es: 'Privacidad', 'pt-PT': 'Privacidade', pt: 'Privacidade', fr: 'Confidentialité', it: 'Privacy', de: 'Datenschutz', nl: 'Privacy', pl: 'Prywatność', uk: 'Конфіденційність', ru: 'Конфиденциальность', ht: 'Konfidansyalite', sw: 'Faragha', am: 'ግላዊነት', yo: 'Àṣírí', ar: 'الخصوصية', ug: 'شەخسىيەت', hi: 'गोपनीयता', ta: 'தனியுரிமை', te: 'గోప్యత', zh: '隐私', 'zh-TW': '隱私', ko: '개인정보', vi: 'Quyền riêng tư', tl: 'Privacy', bn: 'গোপনীয়তা', ha: 'Sirri', my: 'ကိုယ်ရေးအချက်အလက်' };
 function privacyPage() {
   const sec = (h, ...ps) => `<h2 class="about-h">${h}</h2>` + ps.map((x) => (x.startsWith('<ul') ? x : `<p>${x}</p>`)).join('');
   const body = '<article class="card prose"><h1>Privacy</h1>' +
