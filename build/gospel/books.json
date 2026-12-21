@@ -286,5 +286,53 @@
   "1Jn": "يۇھاننا «1»",
   "Act": "روسۇللارنىڭ پائالىيەتلىرى",
   "Mat": "ماتتا"
+ },
+ "bn": {
+  "Jhn": "যোহন",
+  "Rom": "রোমীয়",
+  "Isa": "যিশাইয়",
+  "1Co": "1 করিন্থীয়",
+  "1Pe": "1 পিতর",
+  "1Ti": "1 তীমথিয়",
+  "Eph": "ইফিষীয়",
+  "1Jn": "1 যোহন",
+  "Act": "প্রেরিতদের কার্য্য",
+  "Mat": "মথি"
+ },
+ "ha": {
+  "Jhn": "Yohanna",
+  "Rom": "Romawa",
+  "Isa": "Ishaya",
+  "1Co": "1 Korintiyawa",
+  "1Pe": "1 Bitrus",
+  "1Ti": "1 Timoti",
+  "Eph": "Afisawa",
+  "1Jn": "1 Yohanna",
+  "Act": "Ayyukan Manzanni",
+  "Mat": "Mattiyu"
+ },
+ "ln": {
+  "Jhn": "Yoane",
+  "Rom": "Barome",
+  "Isa": "Ezayi",
+  "1Co": "1 Bakolinto",
+  "1Pe": "1 Petelo",
+  "1Ti": "1 Timote",
+  "Eph": "Ba-Efeso",
+  "1Jn": "1 Yoane",
+  "Act": "Misala ya Bantoma",
+  "Mat": "Matayo"
+ },
+ "my": {
+  "Jhn": "ရှင်ယောဟန်ခရစ်ဝင်",
+  "Rom": "ရောမဩဝါဒစာ",
+  "Isa": "ဟေရှာယအနာဂတ္တိကျမ်း",
+  "1Co": "1 ကောရိန္တု",
+  "1Pe": "1 ပေတရု",
+  "1Ti": "1 တိမောသေ",
+  "Eph": "ဧဖက်ဩဝါဒစာ",
+  "1Jn": "1 ယောဟန်",
+  "Act": "တမန်တော်ဝတ္တု",
+  "Mat": "ရှင်မဿဲခရစ်ဝင်"
  }
 }

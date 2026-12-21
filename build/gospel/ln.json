@@ -1,0 +1,181 @@
+{
+ "title": "Ndenge ya kozala na kimia elongo na Nzambe",
+ "desc": "Nzambe alingi yo mpe apesaka bolimbisi mpe bomoi ya seko na nzela ya Yesu-Klisto. Oyo Biblia elobi, na matambe minei, mpe ndenge ya koyamba Klisto lelo.",
+ "eyebrow": "Sango Malamu",
+ "h1": "Ndenge ya kozala na kimia elongo na Nzambe",
+ "lede": "Sango ya Biblia ekoki kolobama na matambe minei. Pesa miniti moke na litambe moko na moko, mpe tanga milongo yango yo moko.",
+ "bridge": {
+  "title": "Ekulusu ezali gbagba kati na biso mpe Nzambe",
+  "desc": "Mabanga mibale ya molai etalani, mpe libulu monene ezali kati na yango. Libanga ya loboko ya mwasi ekomami \"Biso\" mpe oyo ya loboko ya mobali \"Nzambe\". Libulu ekomami \"Lisumu\". Ekulusu elali likolo ya libulu wuta na libanga moko kino na mosusu.",
+  "us": "Biso",
+  "god": "Nzambe",
+  "sin": "LISUMU",
+  "caption": "Lisumu na biso etiki libulu oyo makasi na biso moko te ekoki kokatisa. Ekulusu ya Klisto ekatisi yango."
+ },
+ "steps": [
+  {
+   "h": "Nzambe alingi yo mpe akelaki yo mpo ozala na bomoi elongo na Ye",
+   "blocks": [
+    {
+     "p": "Nzambe azali mosika te, mpe azali na likebi mpo na yo. Akelaki yo, ayebi yo, mpe alingi yo, kaka bato nyonso na lisanga te. Alingi oyeba Ye, ozala na kimia elongo na Ye sikoyo, mpe ozala na bomoi elongo na Ye libela na libela."
+    },
+    {
+     "v": "Jhn 3:16"
+    },
+    {
+     "v": "Jhn 10:10"
+    },
+    {
+     "v": "Rom 5:1"
+    },
+    {
+     "turn": "Bongo mpo na nini bato mingi bayebaka kimia yango soko moke te?"
+    }
+   ]
+  },
+  {
+   "h": "Lisumu na biso ekabolaka biso na Nzambe",
+   "blocks": [
+    {
+     "p": "Nzambe akelaki biso na makoki ya kopona, mpe biso nyonso toponi nzela na biso moko na esika ya nzela na Ye. Biblia ebengaka yango lisumu: kosala oyo Nzambe apekisi mpe kozanga kosala oyo Ye asengi, na makanisi, na maloba mpe na misala. Ezali kaka oyo bato mosusu basalaka te. Ezali solo mpo na moko na moko kati na biso, mpe ekabolaka biso na Nzambe mosantu."
+    },
+    {
+     "v": "Rom 3:23"
+    },
+    {
+     "v": "Isa 59:2"
+    },
+    {
+     "v": "Rom 6:23"
+    },
+    {
+     "p": "Bato bamekaka kokatisa libulu yango na banzela mingi: kozala malamu, kozala bato ya losambo, kosala malamu koleka mabe. Moko te kati na yango ekomaka epai ya Nzambe, pamba te moko te elongolaka lisumu yango moko."
+    },
+    {
+     "turn": "Gbagba ezali kaka moko."
+    }
+   ]
+  },
+  {
+   "h": "Yesu-Klisto akufaki mpe asekwaki mpo na komema biso epai ya Nzambe",
+   "blocks": [
+    {
+     "p": "Nzambe asalaki mpo na biso oyo tokokaki kosala soko moke te. Mwana na Ye, Yesu-Klisto, azalaki na bomoi ya kokoka oyo biso tozalaki na yango te, mpe akufaki na ekulusu na esika na biso, amemaki etumbu oyo lisumu na biso ebongaki na yango. Nsima ya mikolo misato, asekwaki kati na bakufi, mpe yango elakisi ete nyongo efutami mpe ete kufa elongami."
+    },
+    {
+     "bridge": 1
+    },
+    {
+     "v": "Rom 5:8"
+    },
+    {
+     "v": "1Co 15:3-4"
+    },
+    {
+     "v": "1Pe 3:18"
+    },
+    {
+     "v": "1Ti 2:5"
+    },
+    {
+     "turn": "Kasi koyeba yango ekoki te. Moko na moko kati na biso asengeli kopesa eyano."
+    }
+   ]
+  },
+  {
+   "h": "Yamba Klisto na kozonga epai na Ye na kondima",
+   "blocks": [
+    {
+     "p": "Lobiko ezali likabo. Okoki kozwa yango na misala na yo te, mpe osengeli te komipetola liboso. Ozwaka yango na kotia motema na Yesu-Klisto lokola Mobikisi na yo mpe na kolanda Ye lokola Nkolo na yo."
+    },
+    {
+     "v": "Eph 2:8-9"
+    },
+    {
+     "v": "Jhn 1:12"
+    },
+    {
+     "v": "Rom 10:9"
+    },
+    {
+     "p": "Koyamba Klisto elingi koloba:"
+    },
+    {
+     "list": [
+      "<strong>Ndima</strong> ete ozali mosumuki mpe okoki komibikisa yo moko te.",
+      "<strong>Bongola motema</strong>: zala na mokano ya kotika lisumu na yo mpe kozonga epai ya Nzambe ({{Act 3:19}}).",
+      "<strong>Ndima</strong> ete Yesu akufaki mpo na masumu na yo mpe asekwaki kati na bakufi.",
+      "<strong>Tia motema mpe landa</strong>: tia elikya na yo mobimba kati na Ye, mpe senga Ye azala Nkolo ya bomoi na yo."
+     ]
+    }
+   ]
+  }
+ ],
+ "pray": {
+  "h": "Okotia motema na Yesu-Klisto lelo?",
+  "blocks": [
+   {
+    "p": "Maloba moko boye te nde ebikisaka moto. Nzambe abikisaka baoyo bazongaka epai ya Klisto na kondima. Kasi soki oyo ezali mposa ya motema na yo, okoki koyebisa Ye yango na maloba na yo moko, to na libondeli lokola oyo:"
+   },
+   {
+    "prayer": "Nzambe, nayebi ete nasaleli Yo masumu, mpe nakoki komikomisa moto ya sembo liboso na Yo te. Matondi mpo olingi ngai. Nandimi ete Yesu akufaki na ekulusu mpo na masumu na ngai mpe ete Yo osekwisaki Ye kati na bakufi. Natiki lisumu na ngai, mpe natii elikya na ngai kaka na Yesu moko mpo alimbisa ngai mpe abikisa ngai. Yesu, nayambi Yo lokola Mobikisi na ngai mpe Nkolo na ngai. Salisa ngai nalanda Yo wuta lelo. Amen."
+   },
+   {
+    "v": "Rom 10:13"
+   }
+  ]
+ },
+ "next": {
+  "h": "Soki otii motema na Klisto",
+  "blocks": [
+   {
+    "p": "Nzambe akokisaka bilaka na Ye. Soki ozongi epai ya Klisto na kondima, masumu na yo elimbisami mpe ozali ya Ye, kaka mpo na ndenge oyoki lelo te, kasi mpo na oyo Ye alobi."
+   },
+   {
+    "v": "1Jn 5:13"
+   },
+   {
+    "p": "Tala ndenge ya kokola na bomoi na yo ya sika:"
+   },
+   {
+    "list": [
+     "<strong>Tanga Biblia mokolo na mokolo.</strong> Banda na Sango Malamu kolanda Yoane. Okoki <a href=\"{study:Jhn 1}\">kotanga yango na Bisaleli ya Boyekoli</a>, to kozwa seri ya mateya na imeli na yo na nzela ya <a href=\"{P}/subscribe/\">mwango ya kotanga</a>.",
+     "<strong>Bondela.</strong> Solola na Nzambe likolo ya makambo nyonso: matondi, bamposa, mitungisi mpe masumu ya koyambola.",
+     "<strong>Luka lingomba.</strong> Sangana na lingomba oyo endimaka mpe eteyaka Biblia, esika okoki kosambela, koyekola mpe kosala elongo na bandimi mosusu.",
+     "<strong>Zwa libatisi.</strong> Landa Klisto na libatisi ya mondimi lokola litatoli ya polele ya kondima na yo ({{Mat 28:19-20}}; {{Rom 6:4}}).",
+     "<strong>Yebisa moto.</strong> Yebisa moninga moko ya moklisto to pasitere mokano na yo, mpe sakola Sango Malamu epai ya basusu."
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "h": "Soki ozali naino na mituna",
+  "blocks": [
+   {
+    "p": "Ezali mabe te. Koba kotanga. Sango Malamu kolanda Yoane ekomamaki mpo ete batangi na yango bandima ({{Jhn 20:31}}). Memela Nzambe mituna na yo na bosolo, mpe solola na pasitere ya lingomba oyo endimaka Biblia pene na yo. <a href=\"{P}/lessons/\">Mateya</a> ya site oyo etambolaka na Biblia eteni na eteni."
+   }
+  ]
+ },
+ "src": "Milongo ya Makomi ewuti na Mokanda na Bomoi (Lingala Contemporary Bible, OLCB), ya Biblica, na nse ya ndingisa CC BY-SA 4.0.",
+ "verses": {
+  "Jhn 3:16": "Pamba te Nzambe alingaki mokili mingi penza, yango wana apesaki Mwana na Ye se moko, mpo ete moto nyonso oyo akondima Ye akufa te kasi azwa bomoi ya seko.",
+  "Jhn 10:10": "Ngai, nayei mpo ete bameme ezwa bomoi mpe ezwa yango na bofuluki penza.",
+  "Rom 5:1": "Yango wana, lokola tokomi bato ya sembo na nzela ya kondima, tozali na kimia elongo na Nzambe na nzela ya Nkolo na biso, Yesu-Klisto",
+  "Rom 3:23": "pamba te bato nyonso basali masumu mpe bazangi nkembo ya Nzambe ;",
+  "Isa 59:2": "Kasi ezali bambeba na bino nde ekaboli bino na Nzambe na bino, ezali masumu na bino nde esali ete abombela bino elongi na Ye mpo ete ayoka bino te.",
+  "Rom 6:23": "Pamba te lifuti ya lisumu ezali kufa, kasi likabo ya ofele ya Nzambe ezali bomoi ya seko kati na Yesu-Klisto, Nkolo na biso.",
+  "Rom 5:8": "Kasi tala ndenge nini Nzambe alakisi biso bolingo na Ye : wana tozalaki nanu bato ya masumu, Klisto akufelaki biso.",
+  "1Co 15:3-4": "Klisto akufaki mpo na masumu na biso, kolanda Makomi ; bakundaki Ye, mpe asekwaki na mokolo ya misato, ndenge Makomi elobaki yango liboso.",
+  "1Pe 3:18": "Pamba te Ye moko Klisto oyo atikalaki kosala ata mabe moko te amonaki pasi, mbala moko mpo na libela, mpo na masumu ya bato mabe ; akufaki mpo na bato mabe, mpo na komema bino epai ya Nzambe.",
+  "1Ti 2:5": "Solo, ezali na Nzambe kaka moko. Ndenge moko mpe ezali na Moyokanisi kaka moko kati na Nzambe mpe bato : ezali moto moko, Yesu-Klisto",
+  "Eph 2:8-9": "Pamba te bobikisami nde na ngolu, na nzela ya kondima—mpe yango ewuti na bino te, kasi ezali nde likabo kowuta na Nzambe— ezali na nzela ya misala na bino te mpo ete moko te akoka komikumisa.",
+  "Jhn 1:12": "nzokande bato nyonso oyo bayambaki Ye, ba-oyo bandimelaki Kombo na Ye, apesaki bango makoki ya kokoma bana na Nzambe.",
+  "Rom 10:9": "Soki otatoli na monoko na yo ete Yesu azali Nkolo, mpe ondimi na motema na yo ete Nzambe asekwisaki Ye kati na bakufi, okobika ;",
+  "Rom 10:13": "Solo, moto nyonso oyo akobelela Kombo ya Nkolo akobikisama.",
+  "1Jn 5:13": "Bino oyo bondimelaka Kombo ya Mwana na Nzambe, nakomeli bino makambo oyo mpo boyeba ete bozali na bomoi ya seko."
+ },
+ "verseRefs": {
+  "Jhn 10:10": "Jhn 10:10b",
+  "1Pe 3:18": "1Pe 3:18a"
+ }
+}

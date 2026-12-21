@@ -1,0 +1,181 @@
+{
+ "title": "Yadda za ka sami salama da Allah",
+ "desc": "Allah yana ƙaunarka, yana kuma ba da gafara da rai madawwami ta wurin Yesu Kiristi. Abin da Littafi Mai Tsarki ya ce, a matakai huɗu, da yadda za ka karɓi Kiristi a yau.",
+ "eyebrow": "Labari mai daɗi",
+ "h1": "Yadda za ka sami salama da Allah",
+ "lede": "Ana iya bayyana saƙon Littafi Mai Tsarki a matakai huɗu. Ka ɗauki ƴan mintoci a kan kowanne, ka kuma karanta ayoyin da kanka.",
+ "bridge": {
+  "title": "Gicciye ya haɗa rata da ke tsakaninmu da Allah",
+  "desc": "Duwatsu biyu masu tsayi suna fuskantar juna, akwai rami mai zurfi a tsakaninsu. An rubuta “Mu” a kan dutsen hagu, “Allah” kuma a kan na dama. An rubuta “Zunubi” a kan ramin. Gicciye yana kwance a ƙetaren ramin daga wannan dutse zuwa wancan.",
+  "us": "Mu",
+  "god": "Allah",
+  "sin": "ZUNUBI",
+  "caption": "Zunubinmu ya bar rata da babu ƙoƙarinmu da zai iya ƙetare ta. Gicciyen Kiristi ne ya haɗa ta."
+ },
+ "steps": [
+  {
+   "h": "Allah yana ƙaunarka, ya kuma halicce ka domin ka rayu tare da shi",
+   "blocks": [
+    {
+     "p": "Allah ba nesa yake ba, ba kuwa ko-in-kula yake ba. Shi ya halicce ka, ya san ka, yana kuma ƙaunarka, ba ƴan Adam kawai gaba ɗaya ba. Yana so ka san shi, ka sami salama da shi yanzu, ka kuma rayu tare da shi har abada."
+    },
+    {
+     "v": "Jhn 3:16"
+    },
+    {
+     "v": "Jhn 10:10"
+    },
+    {
+     "v": "Rom 5:1"
+    },
+    {
+     "turn": "To, me ya sa mutane da yawa ba sa taɓa sanin wannan salama?"
+    }
+   ]
+  },
+  {
+   "h": "Zunubinmu ya raba mu da Allah",
+   "blocks": [
+    {
+     "p": "Allah ya halicce mu da ikon zaɓi, dukanmu kuwa mun zaɓi hanyarmu maimakon tasa. Littafi Mai Tsarki ya kira wannan zunubi: yin abin da Allah ya hana, da kāsa yin abin da ya umarta, a tunani, a magana da kuma a aiki. Ba abin da wasu mutane suke yi kaɗai ba ne. Gaskiya ne game da kowannenmu, kuma yana raba mu da Allah mai tsarki."
+    },
+    {
+     "v": "Rom 3:23"
+    },
+    {
+     "v": "Isa 59:2"
+    },
+    {
+     "v": "Rom 6:23"
+    },
+    {
+     "p": "Mutane suna ƙoƙarin ƙetare wannan rata ta hanyoyi da yawa: ta wurin zama nagari, ta wurin yin addini, ta wurin yin nagarta fiye da mugunta. Babu ɗayansu da yake kai mutum ga Allah, domin babu ɗayansu da yake kawar da zunubin kansa."
+    },
+    {
+     "turn": "Gada ɗaya ce kaɗai."
+    }
+   ]
+  },
+  {
+   "h": "Yesu Kiristi ya mutu ya kuma tashi domin ya kawo mu ga Allah",
+   "blocks": [
+    {
+     "p": "Allah ya yi mana abin da ba za mu taɓa iya yi ba. Ɗansa, Yesu Kiristi, ya yi rayuwa marar aibi da ba mu yi ba, ya kuma mutu a kan gicciye a madadinmu, yana ɗaukar hukuncin da zunubinmu ya cancanta. Bayan kwana uku ya tashi daga matattu, yana tabbatar da cewa an biya bashin, an kuma ci nasara a kan mutuwa."
+    },
+    {
+     "bridge": 1
+    },
+    {
+     "v": "Rom 5:8"
+    },
+    {
+     "v": "1Co 15:3-4"
+    },
+    {
+     "v": "1Pe 3:18"
+    },
+    {
+     "v": "1Ti 2:5"
+    },
+    {
+     "turn": "Amma sanin wannan bai isa ba. Dole kowannenmu ya amsa."
+    }
+   ]
+  },
+  {
+   "h": "Ka karɓi Kiristi ta wurin juyowa gare shi cikin bangaskiya",
+   "blocks": [
+    {
+     "p": "Ceto kyauta ne. Ba za ka iya samunsa ta wurin aikinka ba, ba kuma sai ka gyara kanka tukuna ba. Kana karɓarsa ta wurin dogara ga Yesu Kiristi a matsayin Mai Cetonka, kana kuma bin sa a matsayin Ubangijinka."
+    },
+    {
+     "v": "Eph 2:8-9"
+    },
+    {
+     "v": "Jhn 1:12"
+    },
+    {
+     "v": "Rom 10:9"
+    },
+    {
+     "p": "Karɓar Kiristi yana nufin:"
+    },
+    {
+     "list": [
+      "<strong>Ka yarda</strong> cewa kai mai zunubi ne, ba kuwa za ka iya ceton kanka ba.",
+      "<strong>Ka tuba</strong>: ka yarda ka juya daga zunubinka ka juyo ga Allah ({{Act 3:19}}).",
+      "<strong>Ka gaskata</strong> cewa Yesu ya mutu saboda zunubanka, ya kuma tashi daga matattu.",
+      "<strong>Ka dogara ka kuma bi shi</strong>: ka dogara gare shi ɗungum, ka kuma roƙe shi ya zama Ubangijin rayuwarka."
+     ]
+    }
+   ]
+  }
+ ],
+ "pray": {
+  "h": "Za ka dogara ga Yesu Kiristi a yau?",
+  "blocks": [
+   {
+    "p": "Babu wasu kalmomi na musamman da suke ceton kowa. Allah yana ceton waɗanda suka juyo ga Kiristi cikin bangaskiya. Amma idan wannan shi ne marmarin zuciyarka, za ka iya gaya masa haka da kalmominka, ko kuma da addu’a kamar wannan:"
+   },
+   {
+    "prayer": "Ya Allah, na san na yi maka zunubi, ba kuwa zan iya gyara dangantakata da kai da kaina ba. Na gode maka da ka ƙaunace ni. Na gaskata cewa Yesu ya mutu a kan gicciye saboda zunubaina, kai kuma ka tā da shi daga matattu. Na juya daga zunubina, na kuma dogara ga Yesu kaɗai domin ya gafarta mini ya kuma cece ni. Yesu, na karɓe ka a matsayin Mai Cetona da Ubangijina. Ka taimake ni in bi ka daga yau har gaba. Amin."
+   },
+   {
+    "v": "Rom 10:13"
+   }
+  ]
+ },
+ "next": {
+  "h": "Idan ka dogara ga Kiristi",
+  "blocks": [
+   {
+    "p": "Allah yana cika alkawuransa. Idan ka juyo ga Kiristi cikin bangaskiya, an gafarta zunubanka, kai kuma nasa ne, ba saboda yadda kake ji a yau ba, sai dai saboda abin da ya faɗa."
+   },
+   {
+    "v": "1Jn 5:13"
+   },
+   {
+    "p": "Ga yadda za ka yi girma a sabuwar rayuwarka:"
+   },
+   {
+    "list": [
+     "<strong>Ka karanta Littafi Mai Tsarki kowace rana.</strong> Ka fara da Bisharar Yohanna. Za ka iya <a href=\"{study:Jhn 1}\">karanta ta a Kayan Nazari</a>, ko ka sa jerin darussa su riƙa zuwa akwatin imel ɗinka ta hanyar <a href=\"{P}/subscribe/\">tsarin karatu</a>.",
+     "<strong>Ka yi addu’a.</strong> Ka yi magana da Allah game da kome: godiya, bukatu, damuwa da kuma zunuban da za ka furta.",
+     "<strong>Ka nemi ikkilisiya.</strong> Ka shiga ikkilisiyar da take gaskata Littafi Mai Tsarki tana kuma koyar da shi, inda za ka iya yin sujada, ka koya, ka kuma yi hidima tare da sauran masu bi.",
+     "<strong>A yi maka baftisma.</strong> Ka bi Kiristi a baftismar mai bi a matsayin shaida a fili ta bangaskiyarka ({{Mat 28:19-20}}; {{Rom 6:4}}).",
+     "<strong>Ka gaya wa wani.</strong> Ka sanar da wani abokinka Kirista ko wani fasto game da shawarar da ka yanke, ka kuma faɗa wa wasu bishara."
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "h": "Idan har yanzu kana da tambayoyi",
+  "blocks": [
+   {
+    "p": "Babu laifi. Ka ci gaba da karatu. An rubuta Bisharar Yohanna ne domin masu karanta ta su gaskata ({{Jhn 20:31}}). Ka kawo tambayoyinka ga Allah da gaskiya, ka kuma yi magana da wani fasto a wata ikkilisiya mai gaskata Littafi Mai Tsarki kusa da kai. <a href=\"{P}/lessons/\">Darussan</a> da ke wannan shafi suna bin Littafi Mai Tsarki sashe bayan sashe."
+   }
+  ]
+ },
+ "src": "An ɗauko ayoyin Littafi Mai Tsarki daga Littafi Mai Tsarki, Sabon Rai Don Kowa (HCB), na Biblica, ƙarƙashin lasisin CC BY-SA 4.0.",
+ "verses": {
+  "Jhn 3:16": "Gama Allah ya ƙaunaci duniya sosai har ya ba da wanda yake Ɗaya kuma Makaɗaicin Ɗansa domin duk wanda ya gaskata da shi kada yă hallaka sai dai yă sami rai madawwami.",
+  "Jhn 10:10": "Ni kuwa na zo ne don su sami rai, su kuma same shi a yalwace.",
+  "Rom 5:1": "Saboda haka, da yake an same mu marasa laifi ta wurin bangaskiya, muna da salama tare da Allah ta wurin Ubangijinmu Yesu Kiristi,",
+  "Rom 3:23": "gama duka sun yi zunubi suka kuma kāsa ga ɗaukakar Allah,",
+  "Isa 59:2": "Amma laifofinku sun raba ku da Allahnku; zunubanku sun ɓoye fuskarsa daga gare ku, saboda kada yă ji.",
+  "Rom 6:23": "Gama sakamakon zunubi mutuwa ne, amma kyautar Allah rai madawwami ne a cikin Kiristi Yesu Ubangijinmu.",
+  "Rom 5:8": "Amma Allah ya nuna mana ƙaunarsa a wannan. Tun muna masu zunubi tukuna, Kiristi ya mutu dominmu.",
+  "1Co 15:3-4": "Kiristi ya mutu domin zunubanmu bisa ga Nassi, cewa an binne shi an kuma tashe shi a rana ta uku bisa ga Nassi.",
+  "1Pe 3:18": "Gama Kiristi ya mutu domin zunubi sau ɗaya tak, mai adalci saboda marasa adalci, don yă kawo ku ga Allah.",
+  "1Ti 2:5": "Gama Allah ɗaya ne, matsakanci kuma ɗaya tsakanin Allah da mutane, shi ne kuwa Kiristi Yesu,",
+  "Eph 2:8-9": "Allah ya cece ku ta wurin alheri sa’ad da kuka ba da gaskiya. Wannan kuwa ba yinku ba ne, kyauta ce daga Allah. Ba kuwa saboda aikin lada ba, don kada wani yă ɗaga kai.",
+  "Jhn 1:12": "Duk da haka dukan waɗanda suka karɓe shi, ga waɗanda suka gaskata a sunansa, ya ba su iko su zama ’ya’yan Allah",
+  "Rom 10:9": "Cewa in ka furta da bakinka, “Yesu Ubangiji ne,” ka kuma gaskata a zuciyarka cewa Allah ya tā da shi daga matattu, za ka sami ceto.",
+  "Rom 10:13": "gama, “Duk wanda ya kira bisa sunan Ubangiji zai sami ceto.”",
+  "1Jn 5:13": "Ina rubuta waɗannan abubuwa gare ku, ku da kuka gaskata sunan Ɗan Allah domin ku san kuna da rai madawwami."
+ },
+ "verseRefs": {
+  "Jhn 10:10": "Jhn 10:10b",
+  "1Pe 3:18": "1Pe 3:18a"
+ }
+}
