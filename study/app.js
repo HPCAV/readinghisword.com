@@ -17,7 +17,7 @@
   var I18N = window.RHWI18N || { lang: "en", t: function (k) { return k; }, defaultTr: function () { return ["KJV", "NIV", "NASB", "CSB", "BSB"]; },
     bookName: function (id, en) { return en; }, psalm: function () { return "Psalm"; }, onChange: function () {} };
   function T() { return I18N.t.apply(I18N, arguments); }
-  function dateLocale() { var l = I18N.lang || "en"; return l === "en" ? "en-US" : l === "ar" ? "ar-u-nu-latn" : l; }   // Latin digits, as elsewhere
+  function dateLocale() { var l = I18N.lang || "en"; return l === "en" ? "en-US" : /^(ar|bn|my)$/.test(l) ? l + "-u-nu-latn" : l; }   // Latin digits, as elsewhere (Bengali and Burmese too)
   function initBooks() {   // all names and the canonical order come from meta.json (OT then NT), renamed for the interface language
     if (window.RHWRef && RHWRef.setPsalm) RHWRef.setPsalm(I18N.psalm());
     BOOK_ORDER = (meta.books || []).map(function (b) {
@@ -422,7 +422,7 @@
   // structure as the English one, so sections are found from the English text and shown from the translation.
   var trIndex = {};
   var trReady = {};
-  function outlineLang() { var l = String(I18N.lang || "en"); return l === "en" ? null : l; }
+  function outlineLang() { var l = String(I18N.lang || "en"); return l === "en" ? null : l === "pt-PT" ? "pt" : l; } // Portugal reads the Brazilian outlines (Dick, Dec 18, 2026)
   function outlineTrList(lang) {
     if (!trIndex[lang]) trIndex[lang] = getJSON("data/outlines/" + lang + "/index.json").then(function (a) { var m = {}; (a || []).forEach(function (u) { m[u] = 1; }); trReady[lang] = m; return m; }, function () { trReady[lang] = {}; return {}; });
     return trIndex[lang];
@@ -1022,6 +1022,69 @@
       notice: "Scripture quotations marked CEV are from the Contemporary English Version, Second Edition, Copyright © 2006 American Bible Society. Used by permission. All rights reserved." },
     { id: "GNT", name: "Good News Translation", live: true,
       notice: "Scripture quotations marked GNT are from the Good News Translation® (Today’s English Version, Second Edition), Copyright © 1992 American Bible Society. Used by permission. All rights reserved." },
+    // More public-domain English Bibles from eBible.org (Dick, Dec 20, 2026: every public-domain Bible of sound scholarship)
+    { id: "MSB", name: "Majority Standard Bible (2025)", live: true, notice: "Majority Standard Bible (Berean Bible Translation Committee): dedicated to the public domain." },
+    { id: "RV1885", name: "Revised Version (1885)", live: true, notice: "Revised Version (1881–1885): public domain." },
+    { id: "WBS", name: "Webster Bible (1833)", live: true, notice: "Noah Webster’s revision of the King James Version (1833): public domain." },
+    { id: "BBE", name: "Bible in Basic English (1965)", live: true, notice: "The Bible in Basic English (1949/1965): public domain." },
+    { id: "ASVBT", name: "American Standard Version, Byzantine Text (1901)", live: true, notice: "American Standard Version conformed to the Byzantine Text New Testament (eBible.org): public domain." },
+    { id: "JPS1917", name: "JPS Tanakh (1917; Old Testament)", live: true, notice: "The Holy Scriptures according to the Masoretic Text (Jewish Publication Society, 1917): public domain. Text from Sefaria." },
+    { id: "ROTH", name: "Rotherham’s Emphasized Bible (1902)", live: true, notice: "The Emphasised Bible by J. B. Rotherham (1902): public domain." },
+    { id: "WEY", name: "Weymouth New Testament (1903)", live: true, notice: "Richard Francis Weymouth, The New Testament in Modern Speech (1903): public domain." },
+    { id: "NOY", name: "Noyes Translation (1869; New Testament, Job, Psalms, Prophets)", live: true, notice: "George R. Noyes’ translations (1846–1869): public domain." },
+    { id: "TYN", name: "Tyndale Bible (1525–1530; New Testament, Pentateuch, Jonah)", live: true, notice: "William Tyndale’s translations (1525–1530): public domain." },
+    { id: "VULG", name: "Biblia Sacra Vulgata (Clementine, 1592)", live: true, lang: "la", notice: "Clementine Vulgate (1592): public domain." },
+    { id: "HEBM", name: "תנ״ך עברית מודרנית (Modern Hebrew Bible)", live: true, lang: "he", notice: "Modern Hebrew Bible (eBible.org): public domain." },
+    { id: "LUT1545", name: "Luther 1545 (heutige Rechtschreibung)", live: true, lang: "de", notice: "Luther 1545, Bolsinger’s modern-spelling edition: public domain." },
+    { id: "RV1865", name: "Reina-Valera 1865 (Spanish)", live: true, lang: "es", notice: "Reina-Valera 1865: public domain." },
+    { id: "MARTIN", name: "Bible David Martin (1744)", live: true, lang: "fr", notice: "Bible David Martin (1744): public domain." },
+    { id: "ITAFB", name: "Bibbia della libertà (Italian Freedom Bible)", live: true, lang: "it", notice: "Bibbia della libertà italiana (eBible.org): public domain." },
+    { id: "KOR1910", name: "성경전서 1911 (Korean Bible 1910)", live: true, lang: "ko", notice: "Korean Bible, 1910 translation (eBible.org): public domain. A few verses are missing from this text." },
+    // Dec 20, 2026 (Dick: add every public-domain or freely licensed Bible found): CrossWire SWORD and eBible.org texts
+    { id: "ACV", name: "A Conservative Version (2005)", live: true, notice: "A Conservative Version (Walter L. Porter): public domain." },
+    { id: "NHEB", name: "New Heart English Bible (2010)", live: true, notice: "New Heart English Bible: public domain." },
+    { id: "CPDV", name: "Catholic Public Domain Version (2009)", live: true, notice: "Catholic Public Domain Version (Ronald L. Conte Jr.): public domain." },
+    { id: "ANDERSON", name: "Anderson New Testament (1864)", live: true, notice: "Henry T. Anderson, The New Testament (1864): public domain." },
+    { id: "GODBEY", name: "Godbey New Testament (1902)", live: true, notice: "W. B. Godbey, Translation of the New Testament (1902): public domain." },
+    { id: "HAWEIS", name: "Haweis New Testament (1795)", live: true, notice: "Thomas Haweis, The New Testament (1795): public domain." },
+    { id: "MONTGOMERY", name: "Montgomery New Testament (1924)", live: true, notice: "Helen Barrett Montgomery, The Centenary Translation of the New Testament (1924): public domain." },
+    { id: "TWENTIETH", name: "Twentieth Century New Testament (1904)", live: true, notice: "The Twentieth Century New Testament (1904): public domain." },
+    { id: "WORSLEY", name: "Worsley New Testament (1770)", live: true, notice: "John Worsley, The New Testament (1770): public domain." },
+    { id: "MURDOCK", name: "Murdock New Testament, from the Syriac Peshitta (1851)", live: true, notice: "James Murdock, The New Testament … from the Syriac Peshito (1851): public domain." },
+    { id: "ETHERIDGE", name: "Etheridge New Testament, from the Syriac Peshitta (1849)", live: true, notice: "J. W. Etheridge, The Peschito Syriac New Testament (1849): public domain." },
+    { id: "DIAGLOTT", name: "Emphatic Diaglott (1864; New Testament)", live: true, notice: "Benjamin Wilson, The Emphatic Diaglott (1864): public domain." },
+    { id: "GHT", name: "Garth's Hyper-literal Translation (New Testament)", live: true, notice: "Garth's Hyper-literal Translation: public domain." },
+    { id: "MENGE", name: "Menge-Bibel (1939)", live: true, lang: "de", notice: "Menge-Bibel (1939): public domain." },
+    { id: "ZUR1931", name: "Zürcher Bibel (1931)", live: true, lang: "de", notice: "Zürcher Bibel (1931): public domain." },
+    { id: "ELB1871", name: "Elberfelder Bibel (1871)", live: true, lang: "de", notice: "Elberfelder Bibel (1871): public domain." },
+    { id: "TAFEL", name: "Tafelbibel (1911)", live: true, lang: "de", notice: "Tafelbibel (1911): public domain." },
+    { id: "ALBRECHT", name: "Albrecht: Neues Testament und Psalmen (1926)", live: true, lang: "de", notice: "Ludwig Albrecht, Das Neue Testament (1926): public domain." },
+    { id: "ALLIOLI", name: "Allioli-Bibel (1839)", live: true, lang: "de", notice: "Allioli-Bibel (1839): public domain." },
+    { id: "GRUENEWALD", name: "Grünewald-Bibel (1924)", live: true, lang: "de", notice: "Grünewaldbibel (1924): public domain." },
+    { id: "TORRESAMAT", name: "Torres Amat (1884)", live: true, lang: "es", notice: "La Sagrada Biblia, Torres Amat (1884): public domain." },
+    { id: "PLATENSE", name: "Biblia Platense (Straubinger, 1951)", live: true, lang: "es", notice: "Biblia Platense, Mons. Juan Straubinger: public domain." },
+    { id: "SCIO", name: "Scío de San Miguel, Nuevo Testamento (1797)", live: true, lang: "es", notice: "Felipe Scío, Nuevo Testamento (1797): public domain." },
+    { id: "RV1858", name: "Reina-Valera, Nuevo Testamento (1858)", live: true, lang: "es", notice: "Reina-Valera Nuevo Testamento (1858): public domain." },
+    { id: "CRAMPON", name: "Bible Crampon (1923)", live: true, lang: "fr", notice: "La Sainte Bible, Augustin Crampon (1923): public domain." },
+    { id: "BBA", name: "Bible annotée (Bonnet et Bovet, 1900)", live: true, lang: "fr", notice: "La Bible annotée (1900): public domain." },
+    { id: "KAHN", name: "Bible du Rabbinat (Zadoc Kahn, 1899; Ancien Testament)", live: true, lang: "fr", notice: "Bible du Rabbinat français, Zadoc Kahn: public domain." },
+    { id: "GEN1669", name: "Nouveau Testament de Genève (1669)", live: true, lang: "fr", notice: "Le Nouveau Testament, Bible de Genève (1669): public domain." },
+    { id: "OLTRAMARE", name: "Nouveau Testament Oltramare (1874)", live: true, lang: "fr", notice: "Le Nouveau Testament, Hugues Oltramare (1874): public domain." },
+    { id: "STAPFER", name: "Nouveau Testament Stapfer (1889)", live: true, lang: "fr", notice: "Le Nouveau Testament, Edmond Stapfer (1889): public domain." },
+    { id: "SYNODALE", name: "Version synodale (1921; NT et Psaumes)", live: true, lang: "fr", notice: "Version synodale (1921): public domain." },
+    { id: "GLAIRE", name: "Vulgate de l’abbé Glaire (1873)", live: true, lang: "fr", notice: "La Sainte Bible, traduction Glaire (1873): public domain." },
+    { id: "GIGUET", name: "Septante de Giguet (1872; Ancien Testament)", live: true, lang: "fr", notice: "La Sainte Bible, traduction de la Septante par P. Giguet (1872): public domain." },
+    { id: "LEUVEN", name: "Leuvense Bijbel (1548)", live: true, lang: "nl", notice: "Leuvense Bijbel (1548): public domain." },
+    { id: "GDANSKA", name: "Biblia Gdańska (1881)", live: true, lang: "pl", notice: "Biblia Gdańska (1881): public domain." },
+    { id: "WUJEK", name: "Biblia Wujka (1911)", live: true, lang: "pl", notice: "Biblia ks. Jakuba Wujka (1911): public domain." },
+    { id: "MAKARIJ", name: "Пятикнижие Моисея, пер. архим. Макария (1825)", live: true, lang: "ru", notice: "Пятикнижие, перевод архимандрита Макария: public domain." },
+    { id: "VULGS", name: "Biblia Sacra Vulgata (Sixtina, 1590)", live: true, lang: "la", notice: "Sixtine Vulgate (1590): public domain." },
+    { id: "TISCH", name: "Tischendorf, Novum Testamentum Graece (8th ed., 1872)", live: true, lang: "grc", notice: "Tischendorf’s Greek New Testament, 8th edition: public domain." },
+    { id: "BENIRV", name: "ইন্ডিয়ান রিভাইজড ভার্সন (Bengali IRV)", live: true, lang: "bn", notice: "Indian Revised Version (IRV) Bengali © 2018–2019 Bridge Connectivity Solutions. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
+    { id: "BCV", name: "বাংলা সমকালীন সংস্করণ (Open Bengali Contemporary Version)", live: true, lang: "bn", notice: "Biblica® Open Bengali Contemporary Version © 2019, 2022 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
+    { id: "HCB", name: "Littafi Mai Tsarki, Sabon Rai Don Kowa (Hausa Contemporary Bible)", live: true, lang: "ha", notice: "Biblica® Open Hausa Contemporary Bible © 2009, 2020 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
+    { id: "OLCB", name: "Mokanda na Bomoi (Lingala Contemporary Bible)", live: true, lang: "ln", notice: "Biblica® Open Lingala Contemporary Bible © 2020 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
+    { id: "JUDSON", name: "မြန်မာ သမ္မာကျမ်းစာ (Judson Bible, 1835)", live: true, lang: "my", notice: "Judson Burmese Bible (1835): public domain." },
     { id: "RVR1995", name: "Reina-Valera 1995 (Spanish)", live: true, lang: "es",
       notice: "Texto bíblico: Reina-Valera 95® © Sociedades Bíblicas Unidas, 1995. Used by permission." },
     { id: "RVR1909", name: "Reina-Valera 1909 (Spanish)", live: true, lang: "es", notice: "Reina-Valera 1909: public domain." },
@@ -1112,11 +1175,11 @@
   // Live translations need the server-side api.php (on the real site), not the private preview.
   var LIVE_OK = !/claude|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname);
   function trShort(id) { return id === "NASB20" ? "NASB 2020" : id === "RVR1995" ? "RVR 1995" : id === "RVR1909" ? "RVR 1909" : id === "JND" ? "Darby (FR)" : id === "LUT1912" ? "Luther 1912" : id === "ELB1905" ? "Elberfelder" : id === "OCCB" ? "当代译本" : id === "OCCBT" ? "當代譯本" : id === "BLT" ? "Bíblia Livre" : id === "DB1885" ? "Diodati" : id === "PCV1939" ? "Canisius 1939" : id === "SV" ? "Statenvertaling" : id === "UBG" ? "Biblia Gdańska" : id === "ALM1911" ? "Almeida 1911" : id === "KP1905" ? "Куліш–Пулюй" : id === "ONPU" ? "НПУ 2022" : id === "VI1934" ? "KT 1934" : id === "OVCB" ? "Hiện Đại" : (TR_SHORT[id] || id); }
-  var TR_SHORT = {"LBLA": "LBLA", "NBLA": "NBLA", "NTV": "NTV", "DHH": "DHH", "ARA": "ARA", "ARC": "ARC", "RC69": "RC 1969", "NAA": "NAA", "NTLH": "NTLH", "TB": "TB", "NVT": "NVT", "TAIRV": "IRV தமிழ்", "TEIRV": "IRV తెలుగు", "KRV": "개역한글", "OAB": "ULB (የተሻሻለ)", "OYCB": "OYCB", "ASD": "ASD", "ADB": "ADB", "UMK": "كالام", "UMKL": "Kalam (latin)", "SYN": "СП", "FB": "Библия свободы", "ONBV": "Nueva Biblia Viva", "PDDPT": "Palabra de Dios para ti", "ONBVP": "Nova Bíblia Viva", "OTCV": "TCV தமிழ்", "OTSA": "TCV తెలుగు", "OPLNT": "Słowo Życia", "FEB": "易读圣经", "LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
+  var TR_SHORT = {"ACV": "ACV", "NHEB": "NHEB", "CPDV": "CPDV", "ANDERSON": "Anderson", "GODBEY": "Godbey", "HAWEIS": "Haweis", "MONTGOMERY": "Montgomery", "TWENTIETH": "20th C.", "WORSLEY": "Worsley", "MURDOCK": "Murdock", "ETHERIDGE": "Etheridge", "DIAGLOTT": "Diaglott", "GHT": "GHT", "MENGE": "Menge", "ZUR1931": "Zürcher 1931", "ELB1871": "Elberf. 1871", "TAFEL": "Tafelbibel", "ALBRECHT": "Albrecht", "ALLIOLI": "Allioli", "GRUENEWALD": "Grünewald", "TORRESAMAT": "Torres Amat", "PLATENSE": "Straubinger", "SCIO": "Scío", "RV1858": "RV 1858", "CRAMPON": "Crampon", "BBA": "Bible annotée", "KAHN": "Zadoc Kahn", "GEN1669": "Genève 1669", "OLTRAMARE": "Oltramare", "STAPFER": "Stapfer", "SYNODALE": "Synodale", "GLAIRE": "Glaire", "GIGUET": "Giguet LXX", "LEUVEN": "Leuven 1548", "GDANSKA": "Gdańska 1881", "WUJEK": "Wujek", "MAKARIJ": "Макарий", "VULGS": "Sixtina", "TISCH": "Tischendorf", "BENIRV": "IRV বাংলা", "BCV": "BCV", "HCB": "HCB", "OLCB": "OLCB", "JUDSON": "Judson", "ASVBT": "ASV-BT", "JPS1917": "JPS 1917", "ROTH": "Rotherham", "WEY": "Weymouth", "NOY": "Noyes", "TYN": "Tyndale", "VULG": "Vulgata", "HEBM": "עברית", "LUT1545": "Luther 1545", "RV1865": "RV 1865", "MARTIN": "Martin", "ITAFB": "Libertà", "KOR1910": "1910", "MSB": "MSB", "RV1885": "RV", "WBS": "Webster", "BBE": "BBE", "LBLA": "LBLA", "NBLA": "NBLA", "NTV": "NTV", "DHH": "DHH", "ARA": "ARA", "ARC": "ARC", "RC69": "RC 1969", "NAA": "NAA", "NTLH": "NTLH", "TB": "TB", "NVT": "NVT", "TAIRV": "IRV தமிழ்", "TEIRV": "IRV తెలుగు", "KRV": "개역한글", "OAB": "ULB (የተሻሻለ)", "OYCB": "OYCB", "ASD": "ASD", "ADB": "ADB", "UMK": "كالام", "UMKL": "Kalam (latin)", "SYN": "СП", "FB": "Библия свободы", "ONBV": "Nueva Biblia Viva", "PDDPT": "Palabra de Dios para ti", "ONBVP": "Nova Bíblia Viva", "OTCV": "TCV தமிழ்", "OTSA": "TCV తెలుగు", "OPLNT": "Słowo Życia", "FEB": "易读圣经", "LSG": "Louis Segond 1910", "OST": "Ostervald", "PGR": "Perret-Gentil", "SBL": "Bible libre", "CUVS": "和合本", "CUVT": "和合本（繁）", "WCB": "世界中文圣经", "RIV": "Riveduta", "OGI": "Огієнко", "UFB": "Біблія свободи", "TKW": "Textbibel", "OV": "OpenVertaling", "BPM": "Bíblia Mundial", "BES": "Español Sencillo", "BLM": "Biblia Libre", "BLL": "Biblia Libre LA", "ONEN": "Neno", "BIBLA": "Bib La", "BSA": "Bib Sen An", "IRV": "IRV", "HCV": "सरल हिन्दी", "AVD": "فاندايك", "ONAV": "كتاب الحياة"};
   function isLive(id) { return LIVE.some(function (t) { return t.id === id; }); }
   // Public-domain Bibles kept on this server as study/<dir>/<Book>.json: read directly (not through api.php), so the
   // service worker can store them and they work offline once a book is saved (Dec 5, 2026, for readers in China).
-  var LOCALDIR = {"SV": "sv", "ALM1911": "alm", "KP1905": "kp", "LSG": "lsg", "OST": "ost", "PGR": "pgr", "SBL": "sbl", "CUVS": "cuvs", "CUVT": "cuvt", "WCB": "wcb", "RIV": "riv", "OGI": "ogi", "UFB": "ufb", "TKW": "tkw", "OV": "ov", "BPM": "bpm", "BES": "bes", "BLM": "blm", "BLL": "bll", "BIBLA": "bibla", "AVD": "avd",
+  var LOCALDIR = {"ACV": "acv", "NHEB": "nheb", "CPDV": "cpdv", "ANDERSON": "anderson", "GODBEY": "godbey", "HAWEIS": "haweis", "MONTGOMERY": "montgomery", "TWENTIETH": "twenty", "WORSLEY": "worsley", "MURDOCK": "murdock", "ETHERIDGE": "etheridge", "DIAGLOTT": "diaglott", "GHT": "ght", "MENGE": "germenge", "ZUR1931": "gerzurcher", "ELB1871": "gerelb1871", "TAFEL": "gertafel", "ALBRECHT": "geralbrecht", "ALLIOLI": "gerallioli1839", "GRUENEWALD": "gergruenewald", "TORRESAMAT": "spatorresamat1884", "PLATENSE": "spaplatense", "SCIO": "spasciont", "RV1858": "spavnt", "CRAMPON": "frecrampon", "BBA": "freba", "KAHN": "frekhan", "GEN1669": "fregeneve1669", "OLTRAMARE": "freoltramare1874", "STAPFER": "frestapfer1889", "SYNODALE": "fresynodale1921", "GLAIRE": "frevulgglaire", "GIGUET": "frelxxgiguet", "LEUVEN": "nldleuv1548", "GDANSKA": "polgdanska", "WUJEK": "polwujek1911", "MAKARIJ": "rusmakarij", "VULGS": "vulgsistine", "TISCH": "tisch", "BENIRV": "benirv", "BCV": "benobcv", "HCB": "hausa", "OLCB": "lingala", "JUDSON": "judson", "ASVBT": "asvbt", "JPS1917": "jps1917", "ROTH": "rotherham", "WEY": "weymouth", "NOY": "noyes", "TYN": "tyndale", "VULG": "vulgate", "HEBM": "hebmod", "LUT1545": "luther1545", "RV1865": "rv1865", "MARTIN": "martin1744", "ITAFB": "itafb", "KOR1910": "kor1910", "MSB": "msb", "RV1885": "rv1885", "WBS": "webster", "BBE": "bbe", "SV": "sv", "ALM1911": "alm", "KP1905": "kp", "LSG": "lsg", "OST": "ost", "PGR": "pgr", "SBL": "sbl", "CUVS": "cuvs", "CUVT": "cuvt", "WCB": "wcb", "RIV": "riv", "OGI": "ogi", "UFB": "ufb", "TKW": "tkw", "OV": "ov", "BPM": "bpm", "BES": "bes", "BLM": "blm", "BLL": "bll", "BIBLA": "bibla", "AVD": "avd",
     // Dec 5, 2026: the free (public-domain and open-licence) versions that used to come only through API.Bible, now as
     // files from eBible.org. A book a file lacks (BLT's Old Testament, Canisius' Daniel) still comes through api.php.
     "RVR1909": "rv1909", "JND": "jnd", "LUT1912": "lut1912", "ELB1905": "elb1905", "OCCB": "occb", "OCCBT": "occbt", "BLT": "blt", "DB1885": "db1885",
@@ -1344,14 +1407,26 @@
     ((window.RHWI18N && RHWI18N.LANGS) || []).forEach(function (l) { LN[l.code] = l.name; });
     (meta.translations || []).forEach(function (t) { var g = t.lang || "en"; (groups[g] = groups[g] || []).push(t); });
     if (LN.pt) LN.pt = "Português";   // both Portuguese versions share one group
+
+    LN.la = LN.la || "Latina"; LN.he = LN.he || "עברית"; LN.grc = LN.grc || "Ἑλληνική"; LN.bn = LN.bn || "বাংলা"; LN.ha = LN.ha || "Hausa"; LN.ln = LN.ln || "Lingála"; LN.my = LN.my || "မြန်မာ";
     var order = [String(I18N.lang).split("-")[0], "en"].concat(Object.keys(groups).sort(function (a, b) { return (LN[a] || a).localeCompare(LN[b] || b); }))
       .filter(function (g, i, arr) { return groups[g] && arr.indexOf(g) === i; });
     order.forEach(function (g) {
       var box = el('<div class="tr-group" lang="' + esc(g) + '"><h4 class="tr-lang">' + esc(LN[g] || g) + "</h4></div>");
-      groups[g].forEach(function (t) {
-        box.appendChild(el('<label><input type="checkbox" value="' + esc(t.id) + '"> <span><b>' + esc(trShort(t.id)) + "</b> " + esc(t.name) +
-          (t.license ? " <small>(" + esc(t.license) + ")</small>" : "") + "</span></label>"));
-      });
+      // Big groups (English) are split into modern and older translations, the older ones by date (Dick, Dec 20, 2026)
+      var YEAR = { DRC: 1752 };
+      var yr = function (t) { if (YEAR[t.id]) return YEAR[t.id]; var m = /\b(1[0-9]{3})\b/.exec(t.name || ""); return m ? +m[1] : 9999; };
+      var item = function (t) {
+        return el('<label><input type="checkbox" value="' + esc(t.id) + '"> <span><b>' + esc(trShort(t.id)) + "</b> " + esc(t.name) +
+          (t.license ? " <small>(" + esc(t.license) + ")</small>" : "") + "</span></label>");
+      };
+      var all = groups[g], older = all.filter(function (t) { return yr(t) < 1950; });
+      if (all.length > 8 && older.length > 1 && older.length < all.length) {
+        var modern = all.filter(function (t) { return yr(t) >= 1950; });
+        older = older.slice().sort(function (a, b) { return yr(a) - yr(b); });
+        box.appendChild(el('<h5 class="tr-sub">' + esc(T("trModern")) + "</h5>")); modern.forEach(function (t) { box.appendChild(item(t)); });
+        box.appendChild(el('<h5 class="tr-sub">' + esc(T("trOlder")) + "</h5>")); older.forEach(function (t) { box.appendChild(item(t)); });
+      } else all.forEach(function (t) { box.appendChild(item(t)); });
       list.appendChild(box);
     });
     if (/^(ar|ug|he|fa|ur)$/.test(I18N.lang)) list.setAttribute("dir", "rtl");   // right-to-left languages start top right
@@ -1515,7 +1590,7 @@
     var lg = wordLang(s);
     return '<div class="iw' + (w.ti ? " ti" : "") + '" data-s="' + esc(s) + '"' + (w.ti ? ' title="' + esc(T("psalmTitle")) + '"' : "") + ">" +
       '<button type="button" class="iw-g" lang="' + lg + '" data-s="' + esc(s) + '" data-i="' + i + '" aria-label="' + esc(T("wordStudyX", w.g + (w.gl ? ", " + w.gl : ""))) + '">' + esc(w.g) + "</button>" +
-      (w.tr ? '<span class="iw-tr" dir="ltr">' + esc(w.tr) + "</span>" : "") +
+      (w.tr ? '<span class="iw-tr" dir="' + (phonRtl() ? "rtl" : "ltr") + '">' + esc(phon(w.tr, w.s)) + "</span>" : "") +
       '<span class="iw-gl" dir="ltr">' + esc(w.gl || "") + "</span>" +
       (w.m ? '<button type="button" class="iw-m" data-m="' + esc(w.m) + '" data-md="' + esc(w.md || "") + '" aria-label="' + esc(T("parsingX", w.m + (w.md ? ": " + w.md : ""))) + '">' + esc(w.m) +
         (w.md ? '<span class="tip" role="tooltip">' + esc(w.md) + "</span>" : "") + "</button>" : "") +
@@ -1766,11 +1841,12 @@
   // Telugu translations added Dec 12, 2026: study/sermons/te/, listed in data/sermons/te.json
   // Korean translations added Dec 12, 2026: study/sermons/ko/, listed in data/sermons/ko.json
   // Tamil translations added Dec 16, 2026: study/sermons/ta/, listed in data/sermons/ta.json
-  var hiSerm = {}, teSerm = {}, koSerm = {}, taSerm = {}, hiSermP = null;
+  // Spanish and Arabic translations added Dec 20, 2026: study/sermons/es/ and ar/, listed in data/sermons/es.json and ar.json
+  var hiSerm = {}, teSerm = {}, koSerm = {}, taSerm = {}, esSerm = {}, arSerm = {}, hiSermP = null;
   function hiSermLoad() {
     if (!hiSermP) {
       var ld = function (lang, into) { return fetch("data/sermons/" + lang + ".json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (a) { (a || []).forEach(function (id) { into[id] = 1; }); }); };
-      hiSermP = Promise.all([ld("hi", hiSerm), ld("te", teSerm), ld("ko", koSerm), ld("ta", taSerm)]);
+      hiSermP = Promise.all([ld("hi", hiSerm), ld("te", teSerm), ld("ko", koSerm), ld("ta", taSerm), ld("es", esSerm), ld("ar", arSerm)]);
     }
     return hiSermP;
   }
@@ -1786,7 +1862,7 @@
       // Dick, Dec 17, 2026: only sermons available in the reader's language (chosen, or from the browser).
       // English readers: the English sermons; hi/te/ko/ta readers: the sermons translated into their language;
       // other languages: sermons written in that language (x.lang, e.g. "zh" for both Chinese scripts).
-      var rl = String(I18N.lang || "en").split("-")[0], trSet = { hi: hiSerm, te: teSerm, ko: koSerm, ta: taSerm }[rl];
+      var rl = String(I18N.lang || "en").split("-")[0], trSet = { hi: hiSerm, te: teSerm, ko: koSerm, ta: taSerm, es: esSerm, ar: arSerm }[rl];
       list = (list || []).filter(function (x) { return x.lang ? x.lang === rl : (rl === "en" || !!(trSet && trSet[x.id])); });
       if (!list.length) { card.hidden = true; body.innerHTML = ""; return; }
       var on = [], other = [];
@@ -1800,7 +1876,9 @@
           (!trSet && hiSerm[x.id] ? ' · <a href="sermons/hi/' + esc(x.id) + '.html" lang="hi">हिन्दी</a>' : "") +
           (!trSet && teSerm[x.id] ? ' · <a href="sermons/te/' + esc(x.id) + '.html" lang="te">తెలుగు</a>' : "") +
           (!trSet && koSerm[x.id] ? ' · <a href="sermons/ko/' + esc(x.id) + '.html" lang="ko">한국어</a>' : "") +
-          (!trSet && taSerm[x.id] ? ' · <a href="sermons/ta/' + esc(x.id) + '.html" lang="ta">தமிழ்</a>' : "") + "</small></li>";
+          (!trSet && taSerm[x.id] ? ' · <a href="sermons/ta/' + esc(x.id) + '.html" lang="ta">தமிழ்</a>' : "") +
+          (!trSet && esSerm[x.id] ? ' · <a href="sermons/es/' + esc(x.id) + '.html" lang="es">Español</a>' : "") +
+          (!trSet && arSerm[x.id] ? ' · <a href="sermons/ar/' + esc(x.id) + '.html" lang="ar" dir="rtl">العربية</a>' : "") + "</small></li>";
       };
       // Dick, Dec 9, 2026: a short list, so the commentary above stays beside the text; the rest open on request
       // Dick, Dec 17, 2026: church fathers' letters (x.kind === "letter") get their own list below the sermons.
@@ -1820,7 +1898,8 @@
       var html = '<details class="sermon-drop"><summary>' + esc(head) + ' <span class="sermon-n">(' + sorted.length + ")</span></summary>" +
         '<ul class="sermon-list">' + top.map(li).join("") + "</ul>" +
         (rest.length ? '<details class="sermon-more"><summary>' + esc(T("showMore", rest.length)) + '</summary><ul class="sermon-list">' + rest.map(li).join("") + "</ul></details>" : "") +
-        '<p class="note sermon-note">' + esc(T("sermonsNote")) + "</p></details>" + letBlock(lhead);
+        // the "(in English)" note fits only English readers now that the box shows sermons in the reader's language
+        (rl === "en" ? '<p class="note sermon-note">' + esc(T("sermonsNote")) + "</p>" : "") + "</details>" + letBlock(lhead);
       body.innerHTML = html; card.hidden = false;
     };
     body.dataset.pending = key;
@@ -2040,10 +2119,13 @@
     else speakWord(b.getAttribute("data-say"), b.getAttribute("data-tr"), b.getAttribute("data-lg"), b);
   });
 
+  // The transliteration in the reader's own script or spelling (phon.js; Dick, Dec 20, 2026). English keeps the original.
+  function phon(tr, strong) { try { return tr && window.RHWPhon ? window.RHWPhon.conv(tr, /^H/.test(strong || ""), String(I18N.lang || "en")) : tr; } catch (e) { return tr; } }
+  function phonRtl() { return !!(window.RHWPhon && window.RHWPhon.rtl(String(I18N.lang || "en"))); }
   function renderWord(s) {
     var d = wordData || {}, t = wordToken || {};
     var lemma = d.lemma || t.lemma || t.g || s;
-    var tr = d.tr || "";
+    var tr = phon(d.tr || "", s);
     var gloss = d.gloss || t.gl || "";
     var st = d.stats || {};
     var panel = $("wordPanel");
