@@ -1,0 +1,29 @@
+=== LEAF 285 ===
+@@ cont | ? | ? | חֹמָה
+<p>From the pl. is formed the dual חֹמֹתַיִם <i>double walls</i>, the double series of walls with which Jerusalem was surrounded on the south ; whence בֵּין הַחֹמֹתַיִם between the two walls (of Jerusalem), 2 Ki. 25:4; Isa. 22:11; Jer. 39:4. Comp. as to forms of this kind, Lehrg. § 125, 6, and as to the topography of the city, my Comment on Isa. 22:9. [See also Robinson on the walls of Jerusalem, Palest. 1, 460.]</p>
+@@ new | ? | ? | חוּס
+<p><b>חוּס</b> fut. יָחוּס, יָחָס, 1 pers. אָחוּס—(1) <span class="sc">to pity, to have compassion</span> on any one; followed by עַל Psal. 72:13, <i>to be grieved</i> on account of any thing. Jon. 4:10, אַתָּה חַסְתָּ עַל־הַקִּיקָיוֹן “thou wast <span class="sp">grieved</span> on account of the ricinus” which perished (compare Gen. 45:20). Hence—</p>
+<p>(2) <i>to spare</i>, followed by עַל Neh. 13:22; Jer. 13:14; Eze. 24:14; Joel 2:17. (Aram. ܚܳܐܣ, seq. ܥܰܠ id.)</p>
+<p>It is to be observed with regard to this root, that pitying and sparing, are more often attributed to the <i>eye</i> than to the persons themselves, (as in other roots <i>slackness</i> and <i>strength</i> are attributed to the hands; comp. רָפָה, חָזַק: pining away, also to the eyes, see כָּלָה). Hence it may be rightly concluded that the primary signification is in the idea of a <i>merciful</i> or <i>indulgent countenance</i>, as the Germ. nachsehn, Nachsicht, durch die Finger sehn. Thus Deut. 7:16, לֹא־תָחוֹס עֵינְךָ עֲלֵיהֶם “<span class="sp">spare</span> them not,” properly, let not thine eye pity them; or, do not regard them with a feeling of mercy; Deut. 13:9; 19:13, 21; 25:12; Isa. 13:18; Eze. 5:11; 7:4, 9. Gen. 45:20, עֵינְכֶם אַל־תָּחָס עַל כְּלֵיכֶם “do not <span class="sp">grieve</span> for your stuff” which must be left behind. It is once used ellipt. 1 Sa. 24:11, וַתָּחָס עָלֶיךָ “and (my eye) <span class="sp">spared</span> thee.” In Arabic, mercy is similarly ascribed to the eye (Vit. Tim. tom. i. p. 542, l. 14).</p>
+@@ new | ? | ? | חוֹף, חֹף
+<p><b>חוֹף</b>, <b>חֹף</b> m. <i>the shore</i>, as being washed by the sea; from the root חָפַף No. II. to rub off, to wipe off, to wash; whence Arab. حَافَّةٌ, حَفَفٌ the coasts and shore of the sea. Of the same origin are سَاحِلٌ and ܚܳܦܳܐ the sea shore, Gen. 49:13; Deut. 1:7; Josh. 9:1.</p>
+@@ new | ? | ? | חוּפָם
+<p><b>חוּפָם</b> (perhaps “<span class="sp">inhabitant of the shore</span>,” from חוֹף), [<i>Hupham</i>], pr. n. m. of a son of Benjamin, Nu. 26:39; for which חֻפִּים is found, Gen. 46:21; whence patron. חוּפָמִי Nu. loc. cit.</p>
+@@ new | ? | ? | חוּץ
+<p><b>חוּץ</b> an unused root. Syr. ܚܳܨ Pael ܚܰܝܶܨ to <i>inclose, to surround</i>; comp. حاط, ܚܳܛ to surround. Hence חַיִץ a wall, and—</p>
+@@ new | ? | ? | חוּץ
+<p><b>חוּץ</b> m. properly a wall; hence especially <i>the outside</i> (of a house), and thus מִבַּיִת וּמִחוּץ within and without (properly, on the house side, and the wall side) are often opposed to each other, Gen. 6:14; Exod. 25:11. Hence it is—</p>
+<p>(1) subst. <i>whatever is without</i>—(<i>a</i>) out of the house, <i>the street</i>, Jer. 37:21; Job 18:17; pl. חוּצוֹת Job 5:10; Isa. 5:25; 10:6.—(<i>b</i>) out of the city, the <i>fields, country, deserts</i>. Job 5:10 (Aram. בַּר), whence there are opposed to each other אֶרֶץ וְחוּצוֹת Prov. 8:26, the (tilled) earth and the desert regions, comp. Mark 1:45.</p>
+<p>(2) adv. <i>out of doors, without, abroad</i>, Deut. 23:14, e. g. מוֹלֶדֶת־חוּץ born abroad, i. e. away from home, Lev. 18:9; also, <i>forth, forth abroad</i>, Deu. 23:13. So also with ה parag. חוּצָה <i>without, on the outside</i>, 1 Ki. 6:6; <i>abroad, forth, to the outside</i>, Exod. 12:46, with art. הַחוּץ <i>forth</i>, Jud. 19:25; Neh. 13:8 (prop. into the street), and הַחוּצָה Gen. 15:5. With prepositions—(<i>a</i>) בַּחוּץ <i>without</i> (in the open place), Gen. 9:22.—(<i>b</i>) לַחוּץ poet. id. Psa. 41:7, and לַחוּצָה 2 Chr. 32:5.—(<i>c</i>) מִחוּץ <i>without, on the outside</i>, as opposed to מִבַּיִת within, Gen. 6:14. מֵהַחוּץ id. Eze. 41:25.—(<i>d</i>) מִחוּץ לְ <i>without</i> (in a state of rest, as opposed to motion), e. g. מִחוּץ לָעִיר without (or outside the city), Gen. 19:16; 24:11. מִחוּצָה לְ Ezekiel 40:40, 44.—(<i>e</i>) אֶל־מִחוּץ לְ <i>without</i> (after verbs of motion), Nu. 5:3, 4, אֶל־מִחוּץ לַמַּחֲנֶה “<span class="sp">without</span> the camp;” Deut. 23:11; Lev. 4:12. Metaph.—(<i>f</i>) מִן חוּץ <i>besides</i>, Eccl. 2:25. (So Ch. מִן בַּר, Syr., Sam. and Zab. ܠܒܰܪ.) Hence חִיצוֹן.</p>
+@@ new | ? | ? | חוּק
+<p>[“<b>חוּק</b> an unused root, i. q. Arab. حاق to surround, to embrace. It seems to have sprung from חָבַק, the ב being softened. Hence חוּק (כ׳) and חֵיק.”]</p>
+@@ new | ? | ? | חוּק
+<p><b>חוּק</b> (ו or י) i. q. חֵיק <i>bosom</i>, Ps. 74:11 כתיב.</p>
+@@ new | ? | ? | חוּקֹק
+<p>[<b>חוּקֹק</b> pr. n. 1 Ch. 6:60, see חֻקֹק.]</p>
+@@ new | ? | ? | חוּר
+<p><b>חוּר</b> fut. יָחוּר <span class="sc">to be white</span>; hence <i>to become pale</i> (as the face), Isa. 29:22. Aram. ܚܰܘܰܪ, חֲוַר id.; Arab. with Waw quiescent, حَارَ to be bleached (of a garment). Hence חוֹר, חוּר No. I, and חֹר, חֹרִי.</p>
+<p>[“(2) figuratively, <i>to be splendid, noble</i>, i. q. חָרַר No. 2. See traces of this signification in חֹרִים, חוֹרָה.” Thes.]</p>
+@@ new | ? | ? | חוּר
+<p><b>חוּר</b> an unused root, the meaning of which was that of <i>hollowing, boring</i>, as shewn by the deriva-
+=== END LEAF 285 ===

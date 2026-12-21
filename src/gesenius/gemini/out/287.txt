@@ -1,0 +1,42 @@
+=== LEAF 287 ===
+@@ cont | ? | ? | חוּשׁ
+<p><span class="sc">Hiphil</span>—(1) <i>to hasten, accelerate</i>, Isa. 5:19; 60:22; Ps. 55:9.</p>
+<p>(2) i. q. Kal, <i>to make haste</i>, Jud. 20:37.</p>
+<p>(3) <i>to flee quickly</i> [“just as on the contrary words of fleeing are applied to haste, see נוּס”], Isa. 28:16.</p>
+<p>Derivatives חִישׁ and the following proper names.</p>
+@@ new | ? | ? | חוּשָׁה
+<p><b>חוּשָׁה</b> (“<span class="sp">haste</span>”), [<i>Hushah</i>], 1 Chr. 4:4; pr. n. see שׁוּחָה, patron. חוּשָׁתִי 2 Sa. 21:18; 1 Chr. 11:29; 20:4.</p>
+@@ new | ? | ? | חוּשַׁי
+<p><b>חוּשַׁי</b> (“<span class="sp">hasting</span>”), pr. n. <i>Hushai</i>, David’s friend and confederate in the war against Absalom, 2 Sam. 15; 16.</p>
+@@ new | ? | ? | חוּשִׁים
+<p><b>חוּשִׁים</b> (“<span class="sp">those who make haste</span>”), [<i>Hushim</i>], pr. n. m.—(1) of a son of Dan. see שׁוּחָם.—(2) 1 Ch. 7:12 [חֻשִׁים].—(3) 1 Ch. 8:8, 11.</p>
+@@ new | ? | ? | חוּשָׁם
+<p>[“<b>חוּשָׁם</b> (“<span class="sp">haste</span>”), <i>Husham</i>, pr. n. of an Edomite king, 1 Ch. 1:45; defectively written חֻשָׁם, Gen. 36:34, 35.”]</p>
+@@ new | ? | ? | חוּת
+<p><b>חוּת</b> a spurious root introduced by some on account of the form יְחִיתַן Hab. 2:17, which is, however, for יְחִתַּן from חָתַת.</p>
+@@ new | ? | ? | חוֹתָם
+<p><b>חוֹתָם</b> m.—(1) <i>a seal, a seal-ring</i> (from the root חָתַם), Ex. 28:11, 21; Job 38:14; 41:7; Jer. 22:24, etc. The Hebrews were accustomed, like the Persians in the present day, sometimes to carry a signet ring hung by a string upon the breast (Gen. 38:18), to which custom allusion is made, Cant. 8:6. Arab. خَاتَمٌ and خَاتِمٌ.</p>
+<p>(2) [<i>Hotham</i>], pr. n. masc.—(<i>a</i>) 1 Chr. 7:32.—(<i>b</i>) 11:44.</p>
+@@ new | ? | ? | חֲזָאֵל
+<p><b>חֲזָאֵל</b> pr. n. (“<span class="sp">he who sees God</span>,” [“<span class="sp">whom God watches over, cares for</span>”]). <i>Hazael</i>, king of Syria, 1 Ki. 19:15, 17; 2 Ki. 8:9, 12. בֵּית ח׳ the house of Hazael, i. e. Damascus, Am. 1:4. [“Lat. <i>Azelus</i>, Justin, xxxvi. 2.”]</p>
+@@ new | ? | ? | חָזָה
+<p><b>חָזָה</b> fut. יֶחֱזֶה apoc. יֶחֶז Micah 4:11; in pause אֶחָז Job 23:9, <i>to see, to behold</i>, a word of frequent use in Aramæan (ܚܙܳܐ, חֲזָא, 𐡇𐡆𐡀), for the Hebrew רָאָה. In Hebrew this root is principally poetical, like Germ. schauen, Ps. 46:9; 58:9, etc. Especially—</p>
+<p>(1) <i>to see God</i>, sometimes used of the real sight of the divine presence, Ex. 24:11; Job 19:26 (compare 38:1), elsewhere applied to those who enter the temple, Ps. 63:3. So “to behold the face of God” is used metaphorically for <i>to enjoy His favour, to know Him as propitious</i>, an image taken from the custom of kings, who only admit to their presence those whom they favour, Ps. 11:7; 17:15.</p>
+<p>(2) This word is especially appropriated to speaking of those things which are presented to the minds of prophets, whether in visions properly so called, or in oracular revelations. Hab. 1:1, הַמַּשָּׂא אֲשֶׁר חָזָה ח׳ “the burden (oracle) which Habakkuk saw,” i. e. that which was revealed to him by God; Isaiah 1:1; 2:1; 13:1; Numbers 24:4; Amos 1:1; Eze. 13:6, חָזוּ שָׁוְא “they have seen vain things;” Zec. 10:2. Followed by לְ when speaking of the visions or revelations as declared to any one. Lam. 2:14, נְבִיאַיִךְ חָזוּ לָךְ שָׁוְא “thy prophets have seen for thee (i. e. declare to thee) vanities;” Isa. 30:10.</p>
+<p>(3) Followed by בְּ <i>to look upon, to contemplate</i>, anschauen, Isa. 47:13; especially with pleasure, <i>to delight in the sight of something</i> (comp. בְּ letter B, 4), Ps. 27:4; Cant. 7:1; Job 36:25; Mic. 4:11.</p>
+<p>(4) <i>to choose for oneself</i>, sich ausersehen, Ex. 18:21 Isa. 57:8; compare רָאָה לוֹ Gen. 22:8.</p>
+<p>(5) <i>to see</i> in the sense of <i>to have experienced</i>, Job 15:17; 24:1; 27:12. Used by a bold metaphor of the roots of plants which <i>perceive</i> or <i>feel</i> stones in the earth, i. e. they find or meet with stones. Job 8:17, “(the root) perceives the stony place.”</p>
+<p>The derivatives follow, except חִזָּיוֹן, מַחֲזֶה, מֶחֱזָה, and the proper names חֲזָאֵל, חֲזָיָה, חֶזְיוֹן, [חֲזִיאֵל, יַחְזִיאֵל, יַחְזְיָה, מַחֲזִיאוֹת].</p>
+@@ new | ? | ? | חֲזָה & חֲזָא
+<p><b>חֲזָה</b> & <b>חֲזָא</b> Chald. <i>to see</i>, Dan. 5:5, 23; 3:19, חַד־שִׁבְעָה עַל דִּי חֲזֵה “one sevenfold (more) than (ever was) seen.” Inf. מֶחֱזֵא Ezr. 4:14. [“Also absol. <i>to behold</i>, Dan. 2:34, 41, 43; 3:25.”]</p>
+@@ new | ? | ? | חָזֶה
+<p><b>חָזֶה</b> m. <i>the breast</i> of animals, properly the front part as being open to sight, Exod. 29:26, 27; Levit. 7:30, 31; plur. חָזוֹת 9:20, 21. (Chald. in plur. חֲדִין which see).</p>
+@@ new | ? | ? | חֹזֶה
+<p><b>חֹזֶה</b> m.—(1) <i>a seer, a prophet</i>, a word of the silver age of the Hebrew language [also of ancient use; see 1 Sam. 9:9], of the same meaning as נָבִיא 1 Ch. 21:9; 25:5; 29:29.</p>
+<p>(2) [“Segolate (like רֹאֶה Isa. 28:7), and abstr.”] i. q. חָזוּת No. 3 (which see), <i>a covenant</i>, Isaiah 28:15; on which passage see my Commentary: [“<i>a vision, hence a covenant</i>”].</p>
+@@ new | ? | ? | חֲזוֹ
+<p><b>חֲזוֹ</b> (perhaps for חֲזוֹת “<span class="sp">a vision</span>”), [<i>Hazo</i>], pr. n. of a son of Nahor, Gen. 22:22.</p>
+@@ new | ? | ? | חֱזוֹ
+<p><b>חֱזוֹ</b> emph. חֶזְוָא, suff. חֶזְוִי, plur. חֶזְוָן Chald. m.—</p>
+<p>(1) <i>a vision, something seen</i>, φαντασία, Dan. 2:28 4:2, 7; 7:7, 13.</p>
+=== END LEAF 287 ===

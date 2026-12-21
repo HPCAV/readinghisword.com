@@ -1,0 +1,35 @@
+=== LEAF 286 ===
+@@ cont | ? | ? | חוּר
+<p>ives חוֹר, חֹר No. II, a hole, a cavern, and the proper names חֹרִי, חוֹרָן; compare some of the derivatives of the root خَارَ, as خَوْرَانُ <i>foramen ani</i>, خَوْרٌ the mouth of a river, bay of the sea. Kindred roots are כּוּר and غَارَ; whence מְעוּרָה, مَغَارَةٌ, غَارٌ a cavern.</p>
+@@ new | ? | ? | I. חֹר
+<p>I. <b>חֹר</b> &amp; <b>חוּר</b> m. <i>white and fine linen</i>, from the root חָוַר. LXX. βύσσος. Est. 1:6; 8:15.</p>
+@@ new | ? | ? | II. חוּר
+<p>II. <b>חוּר</b> m.—(1) i. q. חֹר No. II, <i>a hole</i>, as that of a viper, Isa. 11 : 8; used of an abominable subterranean prison (Germ. Loch), Isa. 42 : 22. Root חוּר No. II.</p>
+<p>(2) [<i>Hur</i>], pr. n. of several men—(<i>a</i>) of a Midianite king, Num. 31:8; Josh. 13 : 21.—(<i>b</i>) of the husband of Miriam, the sister of Moses, [on what <i>authority</i> does this description of Hur rest?], Ex. 17: 10; 24:14.—(<i>c</i>) 1 Chr. 2:19, 50; 4:1, 4; compare 1 Chr. 2 : 20; Ex. 31:2.—(<i>d</i>) Neh. 3:9.—(<i>e</i>) 1 Ki. 4:8.</p>
+@@ new | ? | ? | I. חוֹר
+<p>I. <b>חוֹר</b> i. q. חוּר No. I, <i>white linen</i>. Pl. חוֹרַי (poet. for חֹרִים) cloths of linen or byssus, Isa. 19:9. Allied to this are Arab. حَرِيرٌ white silk, Æthiopic ሐሪር፡ cotton, according to Ludolf. Lex. Æthiop. page 36. Root חָוַר.</p>
+@@ new | ? | ? | II. חוֹר
+<p>II. <b>חוֹר</b> m.—(1) <i>a hole</i>, 2 Ki. 12:10; used of a window, [Is not this rather, a hole in a door?], Cant. 5:4; of the cavity of the eye, Zec. 14:12.</p>
+<p>(2) <i>a cavern</i>, Job 30:6; 1 Sa. 14:11; of a den of wild beasts, Nah. 2:13. Root חָרַר.</p>
+@@ new | ? | ? | חוֹרִים
+<p><b>חוֹרִים</b> <i>free-born, nobles</i>, see חֹר.</p>
+@@ new | ? | ? | חוּר
+<p><b>חוּר</b> m. Ch. <i>white</i>, Dan. 7:9, from the root חָוַר.</p>
+@@ new | ? | ? | חוֹרִי
+<p><b>חוֹרִי</b> see חֹרִי.</p>
+@@ new | ? | ? | חוּרִי
+<p><b>חוּרִי</b> (perhaps “<span class="sp">linen-worker</span>,” from חוּר No. I, like Arabic حَرِيرِىّ Hariri), [<i>Huri</i>], pr. n. m. 1 Ch. 5:14.</p>
+@@ new | ? | ? | חוּרַי
+<p><b>חוּרַי</b> (id. Chald.), [<i>Hurai</i>], see חֻרַּי.</p>
+@@ new | ? | ? | חוּרָם
+<p><b>חוּרָם</b> (perhaps “<span class="sp">noble</span>,” “<span class="sp">free-born</span>,” from חֹר with the termination םָ־), <i>Huram</i>, pr. n.</p>
+<p>(1) of a king of Tyre, cotemporary with Solomon, 2 Ch. 2:2; elsewhere חִירָם 2 Sam. 5:11; 1 Ki. 5:15 [“called in Greek Εἵρωμος, Jos. c. Ap. i. 17, 18”].</p>
+<p>(2) of a Tyrian artificer, 2 Chr. 4:11; elsewhere חִירוֹם 1 Ki. 7:40; 2 Ch. loc. cit. כתיב חִירָם; חוּרָם אָבִי 2 Chr. 2:12 and חוּרָם אָבִיו 4:16 (where either the one reading or the other must have been corrupted); [however, Gesenius explains the readings as they stand in Thes. i. page 458].</p>
+<p>(3) a Benjamite, 1 Ch. 8:5.</p>
+@@ new | ? | ? | חוֹרָן
+<p><b>חוֹרָן</b> [<i>Hauran</i>], pr. n. of a region beyond Jordan, situated eastward of Gaulanitis (גּוֹלָן) and Batanæa, and to the west of Trachonitis (now <i>el Lejah</i>), extending from Jabbok to the territory of Damascus, Ezek. 47:16, 18; Gr. Αὐρανῖτις, Ὠρανῖτις; Arabic حَوْرَانُ. It undoubtedly takes its name from the number of its <i>caverns</i> (חוֹר), in which even now the inhabitants of the region dwell. See a more full account of this district in Burckhardt’s Travels in Syria and Palestine, page 111, seqq.; 393, seqq.; 446; Germ. ed.</p>
+@@ new | ? | ? | חוּשׁ
+<p><b>חוּשׁ</b> [“Once חִ֫ישׁ Psa. 71:12 (כ׳).”]—(1) <span class="sc">to make haste</span> (Arab. حَاشَ Med. Ye, to flee with alarm. This root is onomatopoetic, as though imitating the sound of very hasty motion; like the German huschen, transit. haschen; also, hasten, Hast, hetzen. Kindred roots are, Arab. هَزَّ to move, to agitate, to excite to speed, hissen, hetzen; هَزْهَزَ id.; هَزَعَ to agitate; <i>intrans.</i> to be swift; حَشَى to fear; Heb. חָסָה to flee, to flee for refuge; עוּשׁ, עִישׁ, عَاشَ, which see). Constr.—(<i>a</i>) <i>absol.</i> 1 Sa. 20:38; also, in the sense of, to come quickly, to approach, Deut. 32:35.—(<i>b</i>) followed by a gerund, to make haste to do something, Ps. 119:60; Hab. 1:8; also with a noun in the dative, Ps. 22:20, לְעֶזְרָתִי חוּשָׁה “<span class="sp">make haste</span> for my help.” Psa. 38:23; 40:14; 70:2; 71:12; and in the same sense with dative of pers. Ps. 70:6, אֱלֹהִים חוּשָׁה לִי “O God, <span class="sp">make haste</span> unto me.” Ps. 141:1. Part. pass. (with an active signification), <i>hasty, quick, alert</i>, Nu. 32:17.</p>
+<p>(2) Used figuratively of violent internal emotion. Job 20:2, בַּעֲבוּר חוּשִׁי בִי “on account of my <span class="sp">hasting</span> within me,” i. e. of the emotion by which I am moved. Hence—</p>
+<p>(3) used of the passions of the mind, pleasures and lusts. Eccl. 2:25, מִי יֹאכַל וּמִי יָחוּשׁ “who eats, who makes <span class="sp">haste</span>?” i. e. enjoys the pleasures of life. (In the Mishnah it is not unfrequently used in speaking of the sensations of joy and sorrow. Syr. ܚܰܫ and ܚܶܫ to feel, to perceive; ܚܰܫܳܐ a passion of the mind; ܚܰܫܽܘܫܳܐ lust; Arabic حَسَّ to feel whence حِسٌّ and the kindred word حَاشَّةٌ; Æthiop. ሐዋስ፡ sense, feeling.)</p>
+=== END LEAF 286 ===

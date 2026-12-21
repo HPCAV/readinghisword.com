@@ -1,0 +1,38 @@
+=== LEAF 288 ===
+@@ cont | ? | ? | חֱזוּ
+<p>(2) <i>look, appearance, aspect</i>, Dan. 7:20. (Syr. ܚܙܘܐ.)</p>
+@@ new | ? | ? | חָזוֹן
+<p><b>חָזוֹן</b> m. (from the root חָזָה).—(1) <i>a divine vision</i> [“<i>a vision</i>, spoken of a divine vision or dream, Isa. 29:7; specially a vision from God respecting future events, prophetic vision, Lam. 2:9; Micah 3:6; Ps. 89:20”], Dan. 1:17; 8:1; 9:24. Hence—</p>
+<p>(2) <i>generally a divine revelation</i>, 1 Sa. 3:1; 1 Ch. 17:15; Prov. 29:18.</p>
+<p>(3) <i>an oracle</i>, often collectively (compare ὅραμα, Acts 12:5; 16:9), Isa. 1:1; Obad. 1; Nah. 1:1. [This reference is omitted very rightly in Thes.].</p>
+@@ new | ? | ? | חָזוֹת
+<p><b>חָזוֹת</b> f. <i>vision, revelation</i>, 2 Ch. 9:29; from the root חָזָה.</p>
+@@ new | ? | ? | חֲזוֹת
+<p><b>חֲזוֹת</b> Chald. <i>view, prospect, sight</i>, Dan. 4:8, 17.</p>
+@@ new | ? | ? | חָזוּת
+<p><b>חָזוּת</b> f. (with Kametz impure), from the root חָזָה—</p>
+<p>(1) <i>appearance, aspect</i>, especially of something grand or handsome, (compare מַרְאֶה). Dan. 8:5, קֶרֶן חָזוּת <i>a conspicuous or great horn</i>, verse 8, וַתַּעֲלֶנָה חָזוּת אַרְבַּע “and there arose four <span class="sp">conspicuous</span> (horns).” For it appears that it must be thus interpreted on account of verse 5.</p>
+<p>(2) <i>a prophetic vision</i>, Isa. 21:2.</p>
+<p>(3) <i>a revelation, a law</i>, hence <i>a covenant</i> (both ideas being kindred to the minds of the Hebrews, with whom religion was a covenant with God). Isa. 28:18 (compare חֹזֶה verse 15); 29:11.</p>
+@@ new | ? | ? | חָזַז
+<p><b>חָזַז</b> an unused root. Arab. خَزَّ to pierce through, e. g. with an arrow, حَزَّ to cut into, to perforate, to wound. A kindred root is חָצַץ. Hence חֲזִיז.</p>
+@@ new | ? | ? | חֲזִיאֵל
+<p><b>חֲזִיאֵל</b> (“<span class="sp">the vision of God</span>;” [“<span class="sp">seen by God</span>”]), [<i>Haziel</i>], pr. n. m., 1 Ch. 23:9.</p>
+@@ new | ? | ? | חֲזָיָה
+<p><b>חֲזָיָה</b> (“<span class="sp">whom Jehovah watches over</span>”), [<i>Hazaiah</i>], pr. n. m., Neh. 11:5.</p>
+@@ new | ? | ? | חֶזְיוֹן
+<p><b>חֶזְיוֹן</b> (“<span class="sp">vision</span>”), [<i>Hezion</i>], pr. n. m., 1 Kings 15:18.</p>
+@@ new | ? | ? | חִזָּיוֹן
+<p><b>חִזָּיוֹן</b> m. constr. חֶזְיוֹן pl. חֶזְיֹנוֹת—(1) <i>a vision</i>, Job 4:13; 7:14; 20:8.</p>
+<p>(2) <i>a revelation</i>, 2 Sam. 7:17. גֵּי חִזָּיוֹן Isa. 22:5 (comp. ver. 1), the valley of vision, or collectively of visions, i. e. Jerusalem as the seat and especial home of divine revelations (Isa. 2:3; Luke 13:33), perhaps with an allusion to הִצִיּוֹן (whence LXX. Σιών), or to מֹרִיָּה, which latter word is interpreted “<span class="sp">the vision of Jehovah</span>” (Gen. 22:2; 2 Chr. 3:1). The city was situated in [on the side of] a valley.</p>
+@@ new | ? | ? | חֲזִיז
+<p><b>חֲזִיז</b> or <b>חָזִיז</b> m. (from the root חָזַז), properly <i>an arrow</i>, hence <i>lightning</i>; Zec. 10:1; more fully חֲזִיז קֹלוֹת <i>lightning of thunders</i>, Job 28:26; 38:25.</p>
+@@ new | ? | ? | חֲזִיר
+<p><b>חֲזִיר</b> m. <i>hog, swine</i>, Levit. 11:7. Syr. ܚܙܺܝܪܳܐ, Arab. خِنْزِيرٌ with the insertion of Nun, id., whence the verb خَزِرَ to have narrow (piglike) eyes, seems to be derived.</p>
+@@ new | ? | ? | חֵזִיר
+<p><b>חֵזִיר</b> (“<span class="sp">swine</span>”), [<i>Hezer</i>], pr. n. m. 1 Ch. 24:15; Neh. 10:21.</p>
+@@ new | ? | ? | חָזַק
+<p><b>חָזַק</b> fut. יֶחֱזַק—(1) <span class="sc">to tie fast, to bind</span> bonds strongly. (Arab. حَזَقَ and حَזَكَ id., Syr. to gird. Of the same stock are the Hebrew חָשַׁךְ and Gr. ἴσχω, ἰσχύω, ἰσχύς, both in the signification of adhesion, and in that of strength.) Intrans. <i>to be bound fast</i>, Isa. 28:22. Hence—</p>
+<p>(2) <i>to hold fast, to stick fast</i>. 2 Sam. 18:9, וַיֶּחֱזַק רֹאשׁוֹ בָאֵלָה “and his head <span class="sp">held (stuck) fast</span> in the terebinth.” So ח׳ בַּתּוֹרָה to adhere to the law, to be zealous for it, 2 Ch. 31:4; followed by לְ with an inf. <i>to persist in any thing, to be constant, to be earnest</i>, or <i>assiduous</i>, Deut. 12:23; Josh. 23:6; 1 Ch. 28:7.</p>
+<p>(3) <i>to make firm, to strengthen, to confirm</i>. (Verbs of binding, tying, girding, are applied to strength, inasmuch as with muscles well bound and with loins girded, we are stronger; on the other hand, if ungirt, the weaker. See the roots חָבַל, חוּל, כָּשַׁל, and the Arabic roots cited by Bochart in Hieroz. i. p. 514, seq., and Schultens in Opp. Min. p. 187, seq.) [Trans.] Eze. 30:21, and i. q. <i>to help</i>, 2 Ch. 28:20. More often intrans. <i>to be firm</i> or <i>strong, to become strong</i>. It is used of men who increase in prosperity, Josh. 17:13; Jud. 1:28; of an increasingly severe famine, Gen. 41:56, 57; 2 Ki. 25:3; Jer. 52:6; of a firm and fixed determination, 2 Sam. 24:4; 1 Ch. 21:4. Followed by מִן <i>to prevail over, to be stronger than</i>, 1 Sa. 17:50; followed by עַל id. 2 Ch. 8:3; 27:5, and acc. 1 Ki. 16:22. Used figuratively—(<i>a</i>) of the health of the body, <i>to become strong, to recover</i>, Isa. 39:1.—(<i>b</i>) of the mind, <i>to be strong, to be undaunted</i>. So in the expression חֲזַק וֶאֱמַץ (Gr. ἴσχεω) “<span class="sp">be strong in mind</span>,” Deut. 31:23; compare Dan. 10:19; and in the same sense, <i>to be strong</i>, as applied to the hands of any one, Jud. 7:11; 2 Sa. 16:21 (comp. what has been said under the root בּוּשׁ).—(<i>c</i>) <i>to be confirmed</i>, or <i>established</i>, e. g. as a kingdom, 2 Kings 14:5; 2 Chron. 25:3.—(<i>d</i>) in a bad sense, <i>to be hardened, to be obstinate</i>, spoken of the heart, Ex. 7:13, 22; comp. Mal. 3:13.</p>
+=== END LEAF 288 ===
