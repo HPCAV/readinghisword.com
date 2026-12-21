@@ -20,7 +20,8 @@
     var p = ymd.split('-');
     if (LANG !== 'en' && window.Intl) {
       try {
-        return new Intl.DateTimeFormat(LANG, { year: 'numeric', month: short ? 'short' : 'long', day: 'numeric', timeZone: 'UTC' })
+        // Western digits for Bengali and Burmese, as the build writes them
+        return new Intl.DateTimeFormat(/^(bn|my)$/.test(LANG) ? LANG + '-u-nu-latn' : LANG, { year: 'numeric', month: short ? 'short' : 'long', day: 'numeric', timeZone: 'UTC' })
           .format(new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])));
       } catch (e) { /* fall through to English */ }
     }

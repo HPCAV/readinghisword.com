@@ -9,10 +9,16 @@
   --gold: #a07c3b;
   --gold-soft: #efe3c8;
   --radius: 12px;
-  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
-  --display: 'Cormorant Garamond', Georgia, serif;
-  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --serif: 'Source Serif 4', Georgia, 'Times New Roman', 'Noto Sans Bengali', 'Nirmala UI', 'Kohinoor Bangla', 'Bangla Sangam MN', 'Noto Sans Myanmar', 'Myanmar Text', 'Myanmar Sangam MN', Padauk, serif;
+  --display: 'Cormorant Garamond', Georgia, 'Noto Sans Bengali', 'Nirmala UI', 'Kohinoor Bangla', 'Bangla Sangam MN', 'Noto Sans Myanmar', 'Myanmar Text', 'Myanmar Sangam MN', Padauk, serif;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', 'Noto Sans Bengali', 'Nirmala UI', 'Kohinoor Bangla', 'Bangla Sangam MN', 'Noto Sans Myanmar', 'Myanmar Text', 'Myanmar Sangam MN', Padauk, sans-serif;
 }
+/* Bengali and Burmese (Dec 20, 2026): system fonts after the Latin faces (in the stacks above, so a verse or menu name in
+   either script shows on any page); no slanted text in these scripts, and Burmese needs a taller line for its stacked marks */
+:lang(bn), :lang(my) { font-style: normal !important; letter-spacing: 0 !important; }   /* tracking pulls apart the letters of these scripts */
+html:lang(my) body { line-height: 1.9; }
+html:lang(bn) .brand-text { line-height: 1.3; }
+html:lang(my) .brand-text { line-height: 1.7; }   /* the wordmark's marks below the line clear the tagline */
 /* Amharic (Dec 17, 2026): Ethiopic fallbacks after the Latin faces; Ethiopic has no italic, and needs a little more line height */
 html:lang(am) {
   --serif: 'Source Serif 4', Georgia, 'Noto Serif Ethiopic', 'Abyssinica SIL', Nyala, Kefa, serif;
@@ -494,7 +500,7 @@ html:not(.js) .js-only { display: none !important; }
 .home-verse .hv-lang { font: 600 10.5px/1 Inter, system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #fff;
   background: #1f3a5f; border-radius: 999px; padding: 4px 8px; align-self: center; }
 .home-verse .hv-text { font: italic 500 1.25rem/1.3 'Cormorant Garamond', Georgia, serif; color: #1f3a5f; quotes: none; }
-.home-verse .hv-text[lang="ar"], .home-verse .hv-text[lang="ug"], .home-verse .hv-text[lang="he"], .home-verse .hv-text[lang="hi"], .home-verse .hv-text[lang="ta"], .home-verse .hv-text[lang="te"], .home-verse .hv-text[lang="ko"], .home-verse .hv-text[lang="am"], .home-verse .hv-text[lang="zh"], .home-verse .hv-text[lang="zh-TW"] { font-style: normal; font-family: 'Source Serif 4', Georgia, serif; font-size: 1.05rem; }
+.home-verse .hv-text[lang="ar"], .home-verse .hv-text[lang="ug"], .home-verse .hv-text[lang="bn"], .home-verse .hv-text[lang="my"], .home-verse .hv-text[lang="he"], .home-verse .hv-text[lang="hi"], .home-verse .hv-text[lang="ta"], .home-verse .hv-text[lang="te"], .home-verse .hv-text[lang="ko"], .home-verse .hv-text[lang="am"], .home-verse .hv-text[lang="zh"], .home-verse .hv-text[lang="zh-TW"] { font-style: normal; font-family: 'Source Serif 4', Georgia, serif; font-size: 1.05rem; }
 .home-verse .hv-mine { flex-basis: 100%; font: 13px/1.4 'Source Serif 4', Georgia, serif; color: #6b6255; }
 .home-verse .hv-mine a { font: 500 12px Inter, system-ui, sans-serif; color: #8a6d2c; text-decoration: none; margin-left: 4px; white-space: nowrap; }
 .home-verse .hv-mine a:hover { text-decoration: underline; }
