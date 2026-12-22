@@ -209,6 +209,8 @@ export const NATIVE = [
     it: { name: 'Girolamo Savonarola', blurb: 'Frate domenicano e predicatore a Firenze. Trentanove brani delle sue prediche dalla <cite>Scelta di prediche e scritti</cite> di Villari e Casanova (1898).' } } },
   { id: 'ochino', years: '1487–1564', count: 29, bio: 'it', in: {
     it: { name: 'Bernardino Ochino', blurb: 'Vicario generale dei Cappuccini, poi predicatore protestante (riformato) in esilio. Ventinove prediche e il proemio, dall’edizione Laterza del 1913.' } } },
+  { id: 'segneri', years: '1624–1694', count: 38, bio: 'it', in: {
+    it: { name: 'Paolo Segneri', blurb: 'Gesuita, predicatore e missionario popolare. Trentotto prediche dal <cite>Quaresimale</cite> (1679), dalle Ceneri al martedì dopo Pasqua, nell’edizione milanese del 1837.' } } },
   { id: 'skarga', years: '1536–1612', count: 8, bio: 'pl', in: {
     pl: { name: 'Piotr Skarga', blurb: 'Jezuita, kaznodzieja nadworny króla Zygmunta III Wazy. Osiem <cite>Kazań sejmowych</cite> (1597) według wydania krakowskiego z 1925 roku.' } } },
   { id: 'wujek', years: '1541–1597', count: 38, bio: 'pl', in: {
@@ -217,4 +219,14 @@ export const NATIVE = [
     pl: { name: 'Augustyn Lipiński', blurb: 'Duchowny diecezjalny, później biskup. Kazanie żałobne wygłoszone w Warszawie w 1788 roku.' } } },
   { id: 'nowakowski', years: '1829–1903', count: 4, bio: 'pl', in: {
     pl: { name: 'o. Wacław z Sulgostowa (Edward Nowakowski)', blurb: 'Kapucyn, kaznodzieja i pisarz religijny. Cztery kazania drukowane w latach 1899–1902.' } } },
+  { id: 'michejda', years: '1880–1945', count: 14, bio: 'pl', in: {
+    pl: { name: 'Karol Michejda', blurb: 'Luterański duchowny, profesor teologii praktycznej w Warszawie. Czternaście krótkich kazań z tygodnika „Głos Ewangelicki” (1926–1930).' } } },
+  { id: 'kahane', years: '1901–1941', count: 4, bio: 'pl', in: {
+    pl: { name: 'Jerzy Kahane', blurb: 'Luterański duchowny w Bydgoszczy. Cztery kazania z tygodnika „Głos Ewangelicki” (1929–1930).' } } },
+  { id: 'ebursche', years: '1881–1940', count: 2, bio: 'pl', in: {
+    pl: { name: 'Edmund Bursche', blurb: 'Luterański duchowny i historyk Kościoła, dziekan Wydziału Teologii Ewangelickiej w Warszawie. Dwa kazania na rozpoczęcie roku akademickiego (1924 i 1925).' } } },
+  { id: 'gloeh', years: '1885–1960', count: 2, bio: 'pl', in: {
+    pl: { name: 'Feliks Gloeh', blurb: 'Luterański duchowny, redaktor „Głosu Ewangelickiego”, później naczelny kapelan ewangelicki Wojska Polskiego. Dwa kazania (1924–1925).' } } },
+  { id: 'suess', years: '1887–1952', count: 1, bio: 'pl', in: {
+    pl: { name: 'Adolf Suess', blurb: 'Luterański duchowny, profesor Nowego Testamentu w Warszawie. Kazanie o synu marnotrawnym (1924).' } } },
 ];

@@ -1003,10 +1003,17 @@
     }, function () { return ch; });
   }
   // the bar above Henry's notes: "Translated from the English · Show the English original" (or back to the translation)
+  // Scripture quoted in a translation comes from that language's Bible; name it where its licence asks for credit
+  var TRC_BIBLE = { sw: "ONEN", hi: "IRV", bn: "BENIRV", ta: "TAIRV", te: "TEIRV", tl: "ASD", am: "OAB", ha: "HCB", ln: "OLCB" };
+  function trcCredit() {
+    var id = TRC_BIBLE[I18N.lang], v = id && LIVE.filter(function (x) { return x.id === id; })[0];
+    return v ? ' <span class="trc-credit">' + esc(v.name + (/Biblica/.test(v.notice) ? " © Biblica, Inc." : /Bridge/.test(v.notice) ? " © Bridge Connectivity Solutions" : " · door43.org")) +
+      ', <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span>' : "";
+  }
   function trcBar(body, cid) {
     if (cid !== "henry" || !trcHas(state.chapter) || !body || body.querySelector(".trc-bar")) return;
     body.insertAdjacentHTML("afterbegin", '<p class="note trc-bar">' + (trcEn ? "" : esc(T("trcNote", trcLangName())) + " · ") +
-      '<button type="button" class="linkish">' + esc(trcEn ? T("trcShowTr", trcLangName()) : T("trcShowEn")) + "</button></p>");
+      '<button type="button" class="linkish">' + esc(trcEn ? T("trcShowTr", trcLangName()) : T("trcShowEn")) + "</button>" + (trcEn ? "" : " · " + trcCredit()).replace(/^ · $/, "") + "</p>");
     body.querySelector(".trc-bar button").addEventListener("click", function () {
       trcEn = !trcEn; store.set("mhEn", trcEn);
       trcApply(state.chapter);
