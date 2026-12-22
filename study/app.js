@@ -354,7 +354,8 @@
   var dickIndex = {};          // "genesis/39" -> [lesson urls] (built from every lesson's sections)
   var dickFigures = {};        // lesson url -> [{near, html}] maps, charts and images placed in the outline
   var outlineCache = {};
-  var PREAMBLE = /^\s*(last\s+(time|week|weeks|few\s+weeks)|this\s+week|key\s+verses?)\b/i;
+  var PREAMBLE = /^\s*(last\s+(time|times|week|weeks|few\s+weeks|lesson)|this\s+(time|week|lesson)|next\s+(time|week)|key\s+verses?)\b/i;
+  var KEYVERSE = /^\s*key\s+verses?\b/i;   // Dick, Dec 21, 2026: only the material below the key verse goes into the commentary
   function normName(x) { return String(x || "").toLowerCase().replace(/[^a-z0-9]/g, ""); }
   function findBook(tok) {
     var n = normName(tok), bs = (meta && meta.books) || [], hit = null;
@@ -518,7 +519,26 @@
       var wrap = wrapTag ? "<" + wrapTag + attrs + ">" + shown.outerHTML + "</" + wrapTag + ">" : shown.outerHTML;
       secs.push({ ref: ref, html: wrap, lesson: l, n: idx++, tr: shown !== node });
     };
+    var kvEl = null, kvLi = null;   // everything up to and including the Key verse item is left out
     Array.prototype.forEach.call(art.children, function (el) {
+      if (kvEl) return;
+      if (el.tagName === "P" && KEYVERSE.test(el.textContent)) { kvEl = el; return; }
+      if (/^(OL|UL)$/.test(el.tagName)) Array.prototype.forEach.call(el.children, function (li) { if (!kvEl && li.tagName === "LI" && KEYVERSE.test(ownText(li))) { kvEl = el; kvLi = li; } });
+    });
+    var pastKv = !kvEl;
+    Array.prototype.forEach.call(art.children, function (el) {
+      if (!pastKv) {
+        if (el !== kvEl) return;
+        pastKv = true;
+        if (!kvLi) return;
+        var after = false;
+        Array.prototype.forEach.call(el.children, function (li) {
+          if (li === kvLi) { after = true; return; }
+          if (!after || li.tagName !== "LI" || PREAMBLE.test(ownText(li))) return;
+          add(li, ownText(li), el.tagName.toLowerCase(), el.getAttribute("type") ? ' type="' + el.getAttribute("type") + '"' : "");
+        });
+        return;
+      }
       if (el.tagName === "P") {
         if (el.classList.contains("center") || !el.textContent.trim()) return;   // title and passage lines
         if (PREAMBLE.test(el.textContent)) return;
@@ -844,7 +864,7 @@
     if (bookChanged) buildChapterSelect();
     // Each mode loads only what it shows: the chapter, or just the verse or range (verse.php).
     var token = ++routeSeq;
-    var p = (!reload ? Promise.resolve(state.chapter) : r.mode === "chapter" ? loadChapter(r.c1) : loadVerses(r)).then(d43Merge).then(rashiMerge);
+    var p = (!reload ? Promise.resolve(state.chapter) : r.mode === "chapter" ? loadChapter(r.c1) : loadVerses(r)).then(function (d) { return glLoad(curBook().slug).then(function () { return d; }, function () { return d; }); }).then(d43Merge).then(rashiMerge).then(trcMerge);   /* [TRCOMM] */
     p.then(function (ch) {
       if (token !== routeSeq) return; // a newer route won
       var c = r.c1, v;
@@ -894,13 +914,149 @@
     });
   }
 
+  /* [TRCOMM] Dec 21, 2026: translated Matthew Henry and translated Strong's entries, in the reader's interface language.
+     Data (written by import_mh.py / import_lex.py): data/mh/index.json {lang: {book: [chapters]}} and
+     data/mh/<lang>/<book>/<c>.json {"intro"|"<commRange or c:v>": [paragraph html, ...]};
+     data/lex/index.json {lang: ["G00", ...]} and data/lex/<lang>/<G00>.json {"G0001": html}.
+     Henry: the translated paragraphs replace the English ones in the loaded chapter (the English kept in _mhEn), so every
+     view (verse, chapter, range, print) shows them; a small bar above the commentary switches back to the English
+     (remembered as rhw.mhEn). Strong's: a translated entry opens first in the Dictionary tab; the English stays below it.
+     English readers, and languages or chapters with nothing translated, fetch nothing here (or only the index) and see no change. */
+  var TRC_FALLBACK = { "pt-PT": "pt" };
+  var trcEn = store.get("mhEn", false) === true;
+  function trcLang(kind) {   // the interface language if the index lists it for this kind ("mh" or "lex"), else ""
+    var l = String(I18N.lang || "en");
+    if (l === "en") return Promise.resolve("");
+    return getX("data/" + kind + "/index.json").then(function (ix) {
+      if (!ix) return "";
+      return ix[l] ? l : (TRC_FALLBACK[l] && ix[TRC_FALLBACK[l]] ? TRC_FALLBACK[l] : "");
+    });
+  }
+  function trcLangName() {
+    var l = String(I18N.lang || ""), x = (I18N.LANGS || []).filter(function (o) { return o.code === l; })[0];
+    return x ? x.name : l;
+  }
+  // The translation keeps the English paragraphs: each non-empty <p> gets its translated paragraph, in order.
+  function trcHtml(en, ps) {
+    if (!en || !ps || !ps.length) return null;
+    var t = document.createElement("template"); t.innerHTML = en;
+    var p = Array.prototype.filter.call(t.content.querySelectorAll("p"), function (e) { return e.innerHTML.replace(/\s+/g, " ").trim(); });
+    if (!p.length) return ps.length === 1 ? ps[0] : null;
+    if (p.length !== ps.length) return null;   // out of step: keep the English for this section
+    p.forEach(function (e, i) { e.innerHTML = ps[i]; });
+    return t.innerHTML;
+  }
+  // TRC_EN maps each translated section back to its English, so a chapter (or a range sliced from chapters already in
+  // memory, which shares their verse objects) always finds the English, whichever text it holds just now
+  var TRC_EN = {};
+  function trcOrig(h) { return TRC_EN[h] || h; }
+  function trcSet(o, k, en, tr) {   // remember the English and the translation; trcApply shows one or the other
+    if (!o || !en) return;
+    // hidden (non-enumerable) so code that lists a chapter's commentaries by key never sees them
+    if (!o._mhEn) Object.defineProperty(o, "_mhEn", { value: {}, writable: true });
+    o._mhEn[k] = en;
+    if (tr) { if (!o._mhTr) Object.defineProperty(o, "_mhTr", { value: {}, writable: true }); o._mhTr[k] = tr; TRC_EN[tr] = en; }
+  }
+  function trcApply(ch) {
+    if (!ch) return;
+    var pick = function (o) { return function (k) { return trcEn ? o._mhEn[k] : ((o._mhTr && o._mhTr[k]) || o._mhEn[k]); }; };
+    if (ch.intro && ch.intro._mhEn) ch.intro.henry = pick(ch.intro)("henry");
+    if (ch.prologue && ch.prologue._mhEn) ch.prologue.henry = pick(ch.prologue)("henry");
+    (ch.verses || []).forEach(function (x) { if (x.comm && x.comm._mhEn) x.comm.henry = pick(x.comm)("henry"); });
+    ((ch.notes && ch.notes.henry) || []).forEach(function (n) { if (n._mhEn) n.html = pick(n)("html"); });
+  }
+  function trcHas(ch) { return !!(ch && ch.mhTr); }
+  function trcMerge(ch) {
+    if (!ch || ch.missing || ch.plain) return ch;
+    var slug = curBook().slug;
+    return trcLang("mh").then(function (l) {
+      if (!l) return ch;
+      return getX("data/mh/index.json").then(function (ix) {
+        var have = (ix && ix[l] && ix[l][slug]) || [];
+        var file = function (c) { return have.indexOf(+c) >= 0 ? getX("data/mh/" + l + "/" + slug + "/" + c + ".json") : Promise.resolve(null); };
+        if (ch.verseOnly) {
+          var src = (ch.notes && ch.notes.henry) || [], cs = [];
+          src.forEach(function (n) { if (cs.indexOf(n.c) < 0) cs.push(n.c); });
+          return Promise.all(cs.map(file)).then(function (ds) {
+            src.forEach(function (n) {
+              var d = ds[cs.indexOf(n.c)]; if (!d) return;
+              var en = trcOrig(n.html);
+              var tr = trcHtml(en, d[n.intro ? "intro" : (n.range || n.c + ":" + n.v)]);
+              trcSet(n, "html", en, tr); if (tr) ch.mhTr = l;
+            });
+            trcApply(ch); return ch;
+          });
+        }
+        var c = ch.chapter || state.c;
+        return file(c).then(function (d) {
+          if (!d) return ch;
+          var one = function (o, k, en) { var tr = trcHtml(en, d[k]); trcSet(o, "henry", en, tr); if (tr) ch.mhTr = l; };
+          if (ch.intro && ch.intro.henry) one(ch.intro, "intro", trcOrig(ch.intro.henry));
+          if (ch.prologue && ch.prologue.henry) one(ch.prologue, "prologue", trcOrig(ch.prologue.henry));
+          (ch.verses || []).forEach(function (x) {
+            if (!(x.comm && x.comm.henry)) return;
+            one(x.comm, (x.commRange && x.commRange.henry) || (c + ":" + x.v), trcOrig(x.comm.henry));
+          });
+          trcApply(ch); return ch;
+        });
+      });
+    }, function () { return ch; });
+  }
+  // the bar above Henry's notes: "Translated from the English · Show the English original" (or back to the translation)
+  function trcBar(body, cid) {
+    if (cid !== "henry" || !trcHas(state.chapter) || !body || body.querySelector(".trc-bar")) return;
+    body.insertAdjacentHTML("afterbegin", '<p class="note trc-bar">' + (trcEn ? "" : esc(T("trcNote", trcLangName())) + " · ") +
+      '<button type="button" class="linkish">' + esc(trcEn ? T("trcShowTr", trcLangName()) : T("trcShowEn")) + "</button></p>");
+    body.querySelector(".trc-bar button").addEventListener("click", function () {
+      trcEn = !trcEn; store.set("mhEn", trcEn);
+      trcApply(state.chapter);
+      delete body.dataset.key;
+      renderCommentary(); renderPrintComm();
+      var b = body.querySelector(".trc-bar button"); if (b) b.focus();
+    });
+  }
+  // Dictionary tab: the translated Strong's entry first and open; the English Strong's stays, folded, below it
+  function trLexFill(tp, s) {
+    if (!/^[GH]\d{4}/.test(s || "")) return;
+    var b = s.slice(0, 3);
+    trcLang("lex").then(function (l) {
+      if (!l) return null;
+      return getX("data/lex/index.json").then(function (ix) {
+        return ix && ix[l] && ix[l].indexOf(b) >= 0 ? getX("data/lex/" + l + "/" + b + ".json") : null;
+      });
+    }).then(function (d) {
+      var h = d && d[s.slice(0, 5)];
+      if (!h || state.word !== s || state.wordTab !== "lex" || !tp.isConnected || tp.querySelector(".lex-tr")) return;
+      var en = tp.querySelector("details.lex:not(.hw-art)"), l = lexName("strongs");
+      var box = document.createElement("details");
+      box.className = "lex lex-tr"; box.open = true; box.lang = String(I18N.lang);
+      box.innerHTML = "<summary>" + esc(l.name) + " <small>· " + esc(T("trcLexNote", trcLangName())) + "</small></summary>" + '<div class="lex-body">' + clean(h) + "</div>";
+      if (en) { if (en === tp.querySelector("details.lex[open]:not(.hw-art)")) en.open = false; en.parentNode.insertBefore(box, en); }
+      else tp.appendChild(box);
+    });
+  }
+  /* [/TRCOMM] */
+
+  /* [GLOSS] translated interlinear glosses and parsing terms (Dec 21, 2026); data/gloss/<lang>/<book>.json keyed "Strong's\tEnglish gloss" */
+  var GL_LANGS = { ug: 1, ta: 1, te: 1, hi: 1 }, GLM = null, GLMORPH = null, glKey = "";
+  function glLang() { var l = String(I18N.lang || "en").split("-")[0]; return GL_LANGS[l] ? l : ""; }
+  function glLoad(slug) {
+    var l = glLang(); if (!l) { GLM = GLMORPH = null; glKey = ""; return Promise.resolve(); }
+    if (glKey === l + "/" + slug) return Promise.resolve();
+    return Promise.all([getX("data/gloss/" + l + "/" + slug + ".json"), getX("data/gloss/" + l + "/_morph.json")]).then(function (r) {
+      GLM = r[0] || null; GLMORPH = r[1] || null; glKey = l + "/" + slug;
+    }, function () { GLM = GLMORPH = null; });
+  }
+  function glT(s, gl) { return (gl && GLM && GLM[(s || "") + "\t" + gl]) || gl || ""; }
+  function glMd(md) { return md && GLMORPH ? md.split(", ").map(function (t) { return GLMORPH[t] || t; }).join(/^(ar|ug)$/.test(glLang()) ? "، " : ", ") : (md || ""); }
+  function glDir() { return GLM && /^(ar|ug)$/.test(glLang()) ? "rtl" : "ltr"; }
   function loadChapter(c) {
     $("parallel").innerHTML = '<p class="loading">' + esc(T("loadingX", curName() + " " + c)) + "</p>";
-    return getJSON("data/" + curBook().slug + "/" + c + ".json").then(function (ch) {
+    return glLoad(curBook().slug).then(function () {}, function () {}).then(function () { return getJSON("data/" + curBook().slug + "/" + c + ".json").then(function (ch) {
       state.chapter = ch; return ch;
     }, function () {
       return plainChapter(c).then(function (ch) { state.chapter = ch || { chapter: c, verses: [], missing: true }; return state.chapter; });
-    });
+    }); });
   }
   /* Offline with the chapter not saved: build a text-only chapter from Bible versions saved on the Offline page (or any
      version file the browser still has), so a reader who downloaded only a version can read it (Dec 5, 2026). */
@@ -1587,11 +1743,12 @@
   /* ---------- current verse: interlinear ---------- */
   function wordCard(w, i) {
     var s = normS(w.s);
+    if (GLM && w.gl && !w._gl) { w = Object.assign({}, w, { gl: glT(w.s, w.gl), md: glMd(w.md), _gl: 1 }); }
     var lg = wordLang(s);
     return '<div class="iw' + (w.ti ? " ti" : "") + '" data-s="' + esc(s) + '"' + (w.ti ? ' title="' + esc(T("psalmTitle")) + '"' : "") + ">" +
       '<button type="button" class="iw-g" lang="' + lg + '" data-s="' + esc(s) + '" data-i="' + i + '" aria-label="' + esc(T("wordStudyX", w.g + (w.gl ? ", " + w.gl : ""))) + '">' + esc(w.g) + "</button>" +
       (w.tr ? '<span class="iw-tr" dir="' + (phonRtl() ? "rtl" : "ltr") + '">' + esc(phon(w.tr, w.s)) + "</span>" : "") +
-      '<span class="iw-gl" dir="ltr">' + esc(w.gl || "") + "</span>" +
+      '<span class="iw-gl" dir="' + glDir() + '">' + esc(w.gl || "") + "</span>" +
       (w.m ? '<button type="button" class="iw-m" data-m="' + esc(w.m) + '" data-md="' + esc(w.md || "") + '" aria-label="' + esc(T("parsingX", w.m + (w.md ? ": " + w.md : ""))) + '">' + esc(w.m) +
         (w.md ? '<span class="tip" role="tooltip">' + esc(w.md) + "</span>" : "") + "</button>" : "") +
       (s ? '<button type="button" class="iw-s" data-s="' + esc(s) + '" tabindex="-1" aria-hidden="true">' + esc(s) + "</button>" : "") +
@@ -1842,11 +1999,11 @@
   // Korean translations added Dec 12, 2026: study/sermons/ko/, listed in data/sermons/ko.json
   // Tamil translations added Dec 16, 2026: study/sermons/ta/, listed in data/sermons/ta.json
   // Spanish and Arabic translations added Dec 20, 2026: study/sermons/es/ and ar/, listed in data/sermons/es.json and ar.json
-  var hiSerm = {}, teSerm = {}, koSerm = {}, taSerm = {}, esSerm = {}, arSerm = {}, hiSermP = null;
+  var hiSerm = {}, teSerm = {}, koSerm = {}, taSerm = {}, esSerm = {}, arSerm = {}, ugSerm = {}, hiSermP = null;
   function hiSermLoad() {
     if (!hiSermP) {
       var ld = function (lang, into) { return fetch("data/sermons/" + lang + ".json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (a) { (a || []).forEach(function (id) { into[id] = 1; }); }); };
-      hiSermP = Promise.all([ld("hi", hiSerm), ld("te", teSerm), ld("ko", koSerm), ld("ta", taSerm), ld("es", esSerm), ld("ar", arSerm)]);
+      hiSermP = Promise.all([ld("hi", hiSerm), ld("te", teSerm), ld("ko", koSerm), ld("ta", taSerm), ld("es", esSerm), ld("ar", arSerm), ld("ug", ugSerm)]);
     }
     return hiSermP;
   }
@@ -1862,7 +2019,7 @@
       // Dick, Dec 17, 2026: only sermons available in the reader's language (chosen, or from the browser).
       // English readers: the English sermons; hi/te/ko/ta readers: the sermons translated into their language;
       // other languages: sermons written in that language (x.lang, e.g. "zh" for both Chinese scripts).
-      var rl = String(I18N.lang || "en").split("-")[0], trSet = { hi: hiSerm, te: teSerm, ko: koSerm, ta: taSerm, es: esSerm, ar: arSerm }[rl];
+      var rl = String(I18N.lang || "en").split("-")[0], trSet = { hi: hiSerm, te: teSerm, ko: koSerm, ta: taSerm, es: esSerm, ar: arSerm, ug: ugSerm }[rl];
       list = (list || []).filter(function (x) { return x.lang ? x.lang === rl : (rl === "en" || !!(trSet && trSet[x.id])); });
       if (!list.length) { card.hidden = true; body.innerHTML = ""; return; }
       var on = [], other = [];
@@ -1878,7 +2035,7 @@
           (!trSet && koSerm[x.id] ? ' · <a href="sermons/ko/' + esc(x.id) + '.html" lang="ko">한국어</a>' : "") +
           (!trSet && taSerm[x.id] ? ' · <a href="sermons/ta/' + esc(x.id) + '.html" lang="ta">தமிழ்</a>' : "") +
           (!trSet && esSerm[x.id] ? ' · <a href="sermons/es/' + esc(x.id) + '.html" lang="es">Español</a>' : "") +
-          (!trSet && arSerm[x.id] ? ' · <a href="sermons/ar/' + esc(x.id) + '.html" lang="ar" dir="rtl">العربية</a>' : "") + "</small></li>";
+          (!trSet && arSerm[x.id] ? ' · <a href="sermons/ar/' + esc(x.id) + '.html" lang="ar" dir="rtl">العربية</a>' : "") + (!trSet && ugSerm[x.id] ? ' · <a href="sermons/ug/' + esc(x.id) + '.html" lang="ug" dir="rtl">ئۇيغۇرچە</a>' : "") + "</small></li>";
       };
       // Dick, Dec 9, 2026: a short list, so the commentary above stays beside the text; the rest open on request
       // Dick, Dec 17, 2026: church fathers' letters (x.kind === "letter") get their own list below the sermons.
@@ -1927,6 +2084,7 @@
     body.innerHTML = '<p class="comm-top"><a href="' + hashFor(state.c, 0, "", "", "chapter") + '">' + esc(T("commOnAll", info ? info.name : cid, curName() + " " + state.c)) + "</a></p>" +   /* [MODES] */
       '<p class="comm-ref">' + label + "</p>" + linkComm(clean(c.html), cid) +
       (info && info.license ? '<p class="lic">' + esc(info.name) + " · " + esc(info.license) + "</p>" : "");
+    trcBar(body, cid);   /* [TRCOMM] */
   }
   /* [MODES] chapter mode: the commentator's whole chapter in verse order, introduction first.
      Range mode: the notes on the range (with the note already in force at its first verse).
@@ -1938,7 +2096,7 @@
     return (m[3] ? +m[3] : +m[1]) * 1000 + (m[4] ? +m[4] : +m[2]);
   }
   function renderCommList(body, cid, info) {
-    var key = cid + "|" + state.key, nm = curName();
+    var key = cid + "|" + state.key + (trcHas(state.chapter) ? "|tr" : ""), nm = curName();   /* [TRCOMM] redraw once the translation is in */
     if (body.dataset.key !== key || commChapterObj !== state.chapter) {
       var ch = state.chapter, items = [];
       if (ch.verseOnly) {
@@ -1967,6 +2125,7 @@
         }).join("") : '<p class="note">' + esc(T("noNotesHere")) + "</p>") +
         (info && info.license ? '<p class="lic">' + esc(info.name) + " · " + esc(info.license) + "</p>" : "");
       body.dataset.key = key; commChapterObj = state.chapter;
+      trcBar(body, cid);   /* [TRCOMM] */
       $("commJump").addEventListener("click", function () { scrollCommTo(body, true); });
     }
     var nodes = body.querySelectorAll(".c-item"), hit = [], sel = state.c * 1000 + state.v;
@@ -2126,7 +2285,7 @@
     var d = wordData || {}, t = wordToken || {};
     var lemma = d.lemma || t.lemma || t.g || s;
     var tr = phon(d.tr || "", s);
-    var gloss = d.gloss || t.gl || "";
+    var gloss = (t.gl && GLM && GLM[(t.s || "") + "\t" + t.gl]) || d.gloss || t.gl || "";
     var st = d.stats || {};
     var panel = $("wordPanel");
     var sub = [];
@@ -2217,6 +2376,7 @@
     positionScans(tp);
     fillSynonyms(tp, state.word);
     fillD43Words(tp, state.word);
+    trLexFill(tp, state.word);   /* [TRCOMM] */
   }
   // Hindi, Telugu and Tamil readers: the key-term articles of Door43's translationWords (CC BY-SA 4.0) for this Strong's number
   function fillD43Words(tp, s) {

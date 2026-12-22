@@ -430,7 +430,8 @@
       broughtOver1: "Brought over {0} item from study.readinghisword.com.",
       broughtOverN: "Brought over {0} items from study.readinghisword.com.",
       nowOffline: "You’re offline. Saved books and lessons still work.",
-      backOnline: "Back online."
+      backOnline: "Back online.",
+      trcNote: "Translated from the English ({0})", trcShowEn: "Show the English original", trcShowTr: "Show the translation ({0})", trcLexNote: "translated ({0})"   // [TRCOMM] Dec 21, 2026
     },
     es: {
       brand: "Leyendo Su Palabra", badge: "Estudio",
@@ -845,7 +846,8 @@
       broughtOver1: "Se trasladó {0} elemento desde study.readinghisword.com.",
       broughtOverN: "Se trasladaron {0} elementos desde study.readinghisword.com.",
       nowOffline: "No tiene conexión. Los libros y lecciones guardados siguen funcionando.",
-      backOnline: "Conexión restablecida."
+      backOnline: "Conexión restablecida.",
+      trcNote: "Traducido del inglés", trcShowEn: "Ver el original en inglés", trcShowTr: "Ver la traducción al español", trcLexNote: "traducción al español"   // [TRCOMM] Dec 21, 2026
     }
   };
 
