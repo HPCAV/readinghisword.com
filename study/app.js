@@ -1298,7 +1298,7 @@
     { id: "ALM1911", name: "Almeida 1911 (Portuguese)", live: true, lang: "pt", notice: "Bíblia Sagrada, tradução de João Ferreira de Almeida (reimpressão de 1911): domínio público (public domain)." },
     { id: "KP1905", name: "Біблія Куліша–Пулюя 1905 (Ukrainian)", live: true, lang: "uk", notice: "Біблія в перекладі П. Куліша та І. Пулюя (1905): суспільне надбання (public domain)." },
     { id: "ONPU", name: "Відкритий новий переклад українською 2022 (Ukrainian; New Testament only)", live: true, lang: "uk", notice: "Biblica® Open New Ukrainian Translation 2022, © Biblica, Inc., CC BY-SA 4.0 (an exception to this site's CC0 dedication)." },
-    { id: "VI1934", name: "Kinh Thánh 1934 (Vietnamese)", live: true, lang: "vi", notice: "Kinh Thánh, Bản Truyền Thống 1925/1934: public domain." },
+    { id: "VI1934", name: "Kinh Thánh 1934 (Vietnamese)", live: true, lang: "vi", notice: "Kinh Thánh, Bản Truyền Thống 1925/1934: public domain. Garbled letters in nine verses of the source text (such as Matthew 6:10 and Isaiah 55:8) corrected by ReadingHisWord.com, 2026." },
     { id: "OVCB", name: "Kinh Thánh Hiện Đại (Vietnamese Contemporary Bible)", live: true, lang: "vi", notice: "Biblica® Open Vietnamese Contemporary Bible™ © 1982, 1987, 1994, 2005, 2015 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "LSG", name: "Louis Segond 1910 (French)", live: true, lang: "fr", notice: "Bible Louis Segond (1910) : domaine public (public domain)." },
     { id: "OST", name: "Ostervald 1877 (French)", live: true, lang: "fr", notice: "Bible Ostervald (révision de 1877) : domaine public (public domain)." },
