@@ -209,6 +209,8 @@ export const NATIVE = [
     it: { name: 'Girolamo Savonarola', blurb: 'Frate domenicano e predicatore a Firenze. Trentanove brani delle sue prediche dalla <cite>Scelta di prediche e scritti</cite> di Villari e Casanova (1898).' } } },
   { id: 'ochino', years: '1487–1564', count: 29, bio: 'it', in: {
     it: { name: 'Bernardino Ochino', blurb: 'Vicario generale dei Cappuccini, poi predicatore protestante (riformato) in esilio. Ventinove prediche e il proemio, dall’edizione Laterza del 1913.' } } },
+  { id: 'gavazzi', years: '1809–1889', count: 1, bio: 'it', in: {
+    it: { name: 'Alessandro Gavazzi', blurb: 'Ministro evangelico della Chiesa libera italiana, già sacerdote barnabita. Un sermone pronunziato a Venezia nel 1868.' } } },
   { id: 'segneri', years: '1624–1694', count: 38, bio: 'it', in: {
     it: { name: 'Paolo Segneri', blurb: 'Gesuita, predicatore e missionario popolare. Trentotto prediche dal <cite>Quaresimale</cite> (1679), dalle Ceneri al martedì dopo Pasqua, nell’edizione milanese del 1837.' } } },
   { id: 'skarga', years: '1536–1612', count: 8, bio: 'pl', in: {
