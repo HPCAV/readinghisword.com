@@ -997,6 +997,18 @@ const EMAIL_STR_ = {
   "weekly": "Darasi ɗaya a mako",
   "trNote": "An fassara daga Turanci da taimakon AI; tsarin darasin na Turanci shi ne na ainihi. Ambato daga Littafi Mai Tsarki: Littafi Mai Tsarki, Sabon Rai Don Kowa © Biblica, Inc., CC BY-SA 4.0."
  },
+ "ln": {
+  "nOfM": "Liteya {0} kati na {1}",
+  "caughtUp": "Oyo ezali liteya ya sika koleka. Mateya ya sika ekokomela yo tango ekokomama.",
+  "last": "Oyo ezali liteya ya suka ya molongo oyo. Kala mingi te okozwa sango oyo ekobengisa yo opona mwango na yo ya botangi oyo elandi.",
+  "unsub": "Tika kozwa ba-email oyo",
+  "open": "Fungola lokasa ya liteya",
+  "next": "Oyo elandi: {0}",
+  "change": "Bongola mwango na yo ya botangi",
+  "daily": "Liteya moko mokolo na mokolo",
+  "weekly": "Liteya moko poso na poso",
+  "trNote": "Ebongolami wuta na Lingelesi na lisungi ya AI; makomi ya Lingelesi nde ya ebandeli. Maloba ya Biblia: Mokanda na Bomoi © Biblica, Inc., CC BY-SA 4.0."
+ },
  "am": {
   "nOfM": "ትምህርት {0} ከ{1}",
   "caughtUp": "ይህ የቅርብ ጊዜው ትምህርት ነው። አዳዲስ አስተዋጽኦዎች ሲጻፉ ይደርሱዎታል።",
