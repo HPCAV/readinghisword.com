@@ -1009,6 +1009,18 @@ const EMAIL_STR_ = {
   "weekly": "Liteya moko poso na poso",
   "trNote": "Ebongolami wuta na Lingelesi na lisungi ya AI; makomi ya Lingelesi nde ya ebandeli. Maloba ya Biblia: Mokanda na Bomoi © Biblica, Inc., CC BY-SA 4.0."
  },
+ "bn": {
+  "nOfM": "{1}টি পাঠের মধ্যে {0} নম্বর পাঠ",
+  "caughtUp": "এটিই সবচেয়ে নতুন পাঠ। নতুন রূপরেখা লেখা হলেই তা আপনার কাছে পৌঁছে যাবে।",
+  "last": "এটি এই ধারাবাহিকের শেষ পাঠ। শীঘ্রই আপনি পরের পাঠ-পরিকল্পনা বেছে নেওয়ার আমন্ত্রণ জানিয়ে একটি বার্তা পাবেন।",
+  "unsub": "ইমেল পাওয়া বন্ধ করুন",
+  "open": "পাঠের পৃষ্ঠাটি খুলুন",
+  "next": "এর পরে: {0}",
+  "change": "আপনার পাঠ-পরিকল্পনা বদলান",
+  "daily": "দিনে একটি পাঠ",
+  "weekly": "সপ্তাহে একটি পাঠ",
+  "trNote": "AI-এর সাহায্যে ইংরেজি থেকে অনূদিত; ইংরেজি রূপরেখাটিই মূল। বাইবেলের উদ্ধৃতি: ইন্ডিয়ান রিভাইজড ভার্সন (IRV) বাংলা, 2019 © Bridge Connectivity Solutions, CC BY-SA 4.0।"
+ },
  "am": {
   "nOfM": "ትምህርት {0} ከ{1}",
   "caughtUp": "ይህ የቅርብ ጊዜው ትምህርት ነው። አዳዲስ አስተዋጽኦዎች ሲጻፉ ይደርሱዎታል።",
