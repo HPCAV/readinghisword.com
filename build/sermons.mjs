@@ -62,12 +62,13 @@ export const WRITINGS_UI = JSON.parse(readFileSync(new URL('./writings-i18n.json
 
 /** Sermons translated from English, per language (live at /study/sermons/<dir>/<id>.html): { <code>: { <id>: count } }. */
 // Spurgeon counts: 93 each, plus helper-AI pack2 sermons (Nos. 432–984) published Dec 20, 2026: 100 in Korean, 60 in Hindi, 46 in Tamil and Telugu.
-const SPURGEON_TR = { hi: 292, ta: 193, te: 292, ko: 193 };
+const SPURGEON_TR = { hi: 292, ta: 292, te: 292, ko: 193 };
 export const TRANSLATED = Object.fromEntries(['hi', 'ta', 'te', 'ko'].map((c) => [c,
   { spurgeon: SPURGEON_TR[c], maclaren: 5, whitefield: 5, wesley: 5, moody: 5, mcheyne: 5, ryle: 5, chrysostom: 5, augustine: 5 }]));
 // Spanish (all 133 of the set) and Arabic (85 Spurgeon so far) translated by helper AIs, published Dec 20, 2026.
 TRANSLATED.es = { spurgeon: 93, maclaren: 5, whitefield: 5, wesley: 5, moody: 5, mcheyne: 5, ryle: 5, chrysostom: 5, augustine: 5 };
 TRANSLATED.ar = { spurgeon: 93, maclaren: 5, whitefield: 5, wesley: 5, moody: 5, mcheyne: 5, ryle: 5, chrysostom: 5, augustine: 5 };
+TRANSLATED.ug = { spurgeon: 93, maclaren: 5, whitefield: 5, wesley: 5, moody: 5, mcheyne: 5, ryle: 5, chrysostom: 5, augustine: 5 };
 
 /** Preachers who preached in another site language (Dick, Dec 17, 2026), listed first (by date of birth) on the hubs of the languages in `in`,
     in that language. Their indexes and sermons are in the Study Tools (/study/sermons/<id>.html), their bios at
