@@ -15,9 +15,12 @@
   function esc(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
+  // Month names many browsers lack (Chrome has no Kyrgyz, Tajik or Turkmen dates, and gives "M12" for Uzbek and Kazakh)
+  var CA_DATES = {"uz": ["{d}-{m}, {y}", ["yanvar", "fevral", "mart", "aprel", "may", "iyun", "iyul", "avgust", "sentabr", "oktabr", "noyabr", "dekabr"]], "kk": ["{y} ж. {d} {m}", ["қаңтар", "ақпан", "наурыз", "сәуір", "мамыр", "маусым", "шілде", "тамыз", "қыркүйек", "қазан", "қараша", "желтоқсан"]], "ky": ["{y}-ж., {d}-{m}", ["январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"]], "tg": ["{d} {m} {y}", ["январ", "феврал", "март", "апрел", "май", "июн", "июл", "август", "сентябр", "октябр", "ноябр", "декабр"]], "tk": ["{d} {m} {y}", ["ýanwar", "fewral", "mart", "aprel", "maý", "iýun", "iýul", "awgust", "sentýabr", "oktýabr", "noýabr", "dekabr"]]};
   function prettyDate(ymd, short) {
     if (!ymd) return '';
     var p = ymd.split('-');
+    if (CA_DATES[LANG]) return CA_DATES[LANG][0].replace('{d}', Number(p[2])).replace('{m}', CA_DATES[LANG][1][Number(p[1]) - 1]).replace('{y}', p[0]);
     if (LANG !== 'en' && window.Intl) {
       try {
         // Western digits for Bengali and Burmese, as the build writes them

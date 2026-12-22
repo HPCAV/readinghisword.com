@@ -153,6 +153,41 @@ DATA = json.loads(r'''{
 "home": "/ug/"
 },
 {
+"code": "uz",
+"html": "uz",
+"name": "Oʻzbekcha",
+"flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.4H0V2a2 2 0 0 1 2-2z\" fill=\"#0099b5\"/><path d=\"M0 11.6h21v0.4a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#1eb53a\"/><path d=\"M0 2.4h21v0.45H0zM0 11.15h21v0.45H0z\" fill=\"#ce1126\"/><text x=\"10.5\" y=\"9.7\" font-size=\"7.4\" text-anchor=\"middle\" fill=\"#0072a3\" font-family=\"Inter, 'Noto Sans', sans-serif\" font-weight=\"700\" lang=\"uz\">UZ</text></svg>",
+"home": "/uz/"
+},
+{
+"code": "kk",
+"html": "kk",
+"name": "Қазақша",
+"flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#00afca\"/><text x=\"10.5\" y=\"9.7\" font-size=\"7.4\" text-anchor=\"middle\" fill=\"#fec50c\" font-family=\"Inter, 'Noto Sans', sans-serif\" font-weight=\"700\" lang=\"kk\">ҚАЗ</text></svg>",
+"home": "/kk/"
+},
+{
+"code": "ky",
+"html": "ky",
+"name": "Кыргызча",
+"flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#e8112d\"/><text x=\"10.5\" y=\"9.7\" font-size=\"7.4\" text-anchor=\"middle\" fill=\"#ffef00\" font-family=\"Inter, 'Noto Sans', sans-serif\" font-weight=\"700\" lang=\"ky\">КЫР</text></svg>",
+"home": "/ky/"
+},
+{
+"code": "tg",
+"html": "tg",
+"name": "Тоҷикӣ",
+"flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.4H0V2a2 2 0 0 1 2-2z\" fill=\"#cc0000\"/><path d=\"M0 11.6h21v0.4a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#006600\"/><text x=\"10.5\" y=\"9.7\" font-size=\"7.1\" text-anchor=\"middle\" fill=\"#cc0000\" font-family=\"Inter, 'Noto Sans', sans-serif\" font-weight=\"700\" lang=\"tg\">ТОҶ</text></svg>",
+"home": "/tg/"
+},
+{
+"code": "tk",
+"html": "tk",
+"name": "Türkmençe",
+"flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#00843d\"/><path d=\"M3 0h3.4v14H3z\" fill=\"#ca3745\"/><text x=\"13.4\" y=\"9.9\" font-size=\"7.9\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', sans-serif\" font-weight=\"700\" lang=\"tk\">TK</text></svg>",
+"home": "/tk/"
+},
+{
 "code": "hi",
 "html": "hi",
 "name": "हिन्दी",
@@ -600,6 +635,71 @@ DATA = json.loads(r'''{
 ],
 "prefix": "/my",
 "aria": "နှုတ်ကပတ်တော်ကို ဖတ်ရှုခြင်း — ပင်မစာမျက်နှာ"
+},
+"uz": {
+"brand": "Uning Soʻzini oʻqish",
+"tagline": "Muqaddas Kitobni oʻrganish vositalari va yakshanba maktabi darslari",
+"labels": [
+"Bosh sahifa",
+"Oʻrganish vositalari",
+"Darslar",
+"Vaʼzlar",
+"Sayt haqida"
+],
+"prefix": "/uz",
+"aria": "Uning Soʻzini oʻqish — Bosh sahifa"
+},
+"kk": {
+"brand": "Оның Сөзін оқу",
+"tagline": "Киелі Кітапты зерттеу құралдары және жексенбілік мектеп сабақтары",
+"labels": [
+"Басты бет",
+"Зерттеу құралдары",
+"Сабақтар",
+"Уағыздар",
+"Сайт туралы"
+],
+"prefix": "/kk",
+"aria": "Оның Сөзін оқу — Басты бет"
+},
+"ky": {
+"brand": "Анын Сөзүн окуу",
+"tagline": "Ыйык Китепти изилдөө куралдары жана Жекшемби мектебинин сабактары",
+"labels": [
+"Башкы бет",
+"Изилдөө куралдары",
+"Сабактар",
+"Насааттар",
+"Биз жөнүндө"
+],
+"prefix": "/ky",
+"aria": "Анын Сөзүн окуу — Башкы бет"
+},
+"tg": {
+"brand": "Хондани Каломи Ӯ",
+"tagline": "Абзорҳои омӯзиши Китоби Муқаддас ва дарсҳои мактаби якшанбегӣ",
+"labels": [
+"Саҳифаи асосӣ",
+"Абзорҳои омӯзиш",
+"Дарсҳо",
+"Мавъизаҳо",
+"Дар бораи мо"
+],
+"prefix": "/tg",
+"aria": "Хондани Каломи Ӯ — Саҳифаи асосӣ"
+},
+"tk": {
+"brand": "Onuň Sözüni okamak",
+"tagline": "Mukaddes Kitaby öwreniş gurallary we Ýekşenbe mekdebiniň sapaklary",
+"labels": [
+"Baş sahypa",
+"Öwreniş gurallary",
+"Sapaklar",
+"Wagyzlar",
+"Saýt hakda"
+],
+"prefix": "/tk",
+"aria": "Onuň Sözüni okamak — Baş sahypa"
 }
 }
 }''')

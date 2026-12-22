@@ -2673,5 +2673,540 @@
    "years": "আনু. 540–604",
    "blurb": "রোমের বিশপ, যিনি ইংরেজদের কাছে মিশন পাঠিয়েছিলেন। তাঁর চিঠির নিবন্ধ-সংকলন থেকে নির্বাচিত চিঠি, <cite>Nicene and Post-Nicene Fathers</cite> অনুবাদে (1895–1898)।"
   }
+ },
+ "uz": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "years": "1834–1892",
+   "blurb": "«Voizlar shahzodasi», Londondagi Metropolitan Tabernacle jamoatining pastori. Uning <cite>The New Park Street Pulpit</cite> va <cite>The Metropolitan Tabernacle Pulpit</cite> toʻplamlaridagi vaʼzlari; 1257 tasi bu yerda ilk nashridagi matnda berilgan, qolganlari Christian Classics Ethereal Library saytida ochiladi."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "years": "1826–1910",
+   "blurb": "Manchesterlik baptist voiz. Uning butun Muqaddas Kitobni qamrab olgan <cite>Expositions of Holy Scripture</cite> asaridagi vaʼzlar va sharhlar."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "years": "1714–1770",
+   "blurb": "Buyuk uygʻonish davrining xushxabarchisi. Uning <cite>Works</cite> (1772) toʻplamining 5- va 6-jildlaridagi vaʼzlar, asl matnida."
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "years": "1703–1791",
+   "blurb": "Uning <cite>Works</cite> (1771) toʻplamining 1–3-jildlaridagi <cite>Sermons on Several Occasions</cite>; bu nashrni Wesleyning oʻzi tayyorlagan."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "years": "1837–1899",
+   "blurb": "Chikagoda xizmat qilgan amerikalik xushxabarchi. Uning sakkizta kitobidagi vaʼzlar va nutqlar; ular orasida <cite>Wondrous Love</cite>, <cite>The Way to God</cite> va <cite>Weighed and Wanting</cite> bor."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "years": "1813–1843",
+   "blurb": "Shotlandiya cherkovining Dandi shahridagi St Peter’s jamoati xizmatchisi. Uning <cite>Memoir and Remains</cite> (1848) va <cite>Additional Remains</cite> (1849) kitoblaridagi vaʼzlar va maʼruzalar, oʻsha nashrlarning skan nusxalaridan olingan."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "years": "1816–1900",
+   "blurb": "Liverpulning injiliy yepiskopi. Uning 1867–1900-yillarda chiqqan oltita kitobidagi vaʼzlar va maqolalar; ular orasida <cite>Holiness</cite>, <cite>Old Paths</cite> va <cite>Practical Religion</cite> bor."
+  },
+  "chrysostom": {
+   "name": "John Chrysostom",
+   "years": "taxm. 347–407",
+   "blurb": "Konstantinopol arxiyepiskopi. Matto, Yahyo, Havoriylar, Rimliklarga va Ibroniylarga kitoblari boʻyicha oyatma-oyat vaʼzlar, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1888–1890)."
+  },
+  "augustine": {
+   "name": "Augustine of Hippo",
+   "years": "354–430",
+   "blurb": "Gippon yepiskopi. Xushxabar kitoblaridan olingan oʻqishlar boʻyicha toʻqson yettita vaʼz, yaʼni uning <cite>Sermons on Selected Lessons of the New Testament</cite> toʻplami, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1888)."
+  },
+  "clement": {
+   "name": "Clement of Rome",
+   "years": "taxm. 100-yilda vafot etgan",
+   "blurb": "Birinchi asr oxirida Rim jamoatining yetakchilaridan biri. Rim jamoatining Korinf jamoatiga yozgan, uning nomi bilan ataladigan maktubi (milodiy 96-yil atrofida) va uzoq vaqt uning «Ikkinchi maktubi» deb kelingan qadimgi vaʼz, <cite>Ante-Nicene Fathers</cite> tarjimasida."
+  },
+  "ignatius-antioch": {
+   "name": "Ignatius of Antioch",
+   "years": "taxm. 110-yilda vafot etgan",
+   "blurb": "Suriyadagi Antioxiya yepiskopi. Imoni uchun oʻlimga hukm qilinib, Rimga olib ketilayotganda yozgan yetti maktubi, qisqaroq yunoncha matni boʻyicha, <cite>Ante-Nicene Fathers</cite> tarjimasida."
+  },
+  "polycarp": {
+   "name": "Polycarp of Smyrna",
+   "years": "taxm. 69–155",
+   "blurb": "Havoriylardan taʼlim olgan Smirna yepiskopi. Uning Filippiliklarga maktubi va Smirna jamoatining uning shahid boʻlgani haqidagi maktubi, <cite>Ante-Nicene Fathers</cite> tarjimasida."
+  },
+  "barnabas": {
+   "name": "Barnaboning maktubi",
+   "years": "taxm. 70–135",
+   "blurb": "Nomaʼlum muallif yozgan ilk masihiylik davri maktubi; u uzoq vaqt Pavlusning hamrohi Barnaboga nisbat berilgan va Eski Ahdni Masih haqidagi kitob sifatida talqin qiladi. <cite>Ante-Nicene Fathers</cite> tarjimasida."
+  },
+  "diognetus": {
+   "name": "Diognetga maktub",
+   "years": "II asr",
+   "blurb": "Masihiy imonining muallifi nomaʼlum qadimiy himoyasi; imon haqida soʻragan Diognet ismli kishiga yozilgan. <cite>Ante-Nicene Fathers</cite> tarjimasida."
+  },
+  "cyprian": {
+   "name": "Cyprian of Carthage",
+   "years": "taxm. 200–258",
+   "blurb": "Shahid boʻlib oʻlgan Shimoliy Afrikadagi Karfagen yepiskopi. Imperator Detsiy davridagi quvgʻin va undan keyingi bahslar paytida yozgan maktublari, unga yozilgan maktublar bilan birga, <cite>Ante-Nicene Fathers</cite> tarjimasida (1886)."
+  },
+  "athanasius": {
+   "name": "Athanasius of Alexandria",
+   "years": "taxm. 296–373",
+   "blurb": "Iskandariya yepiskopi va Nikeya imonining himoyachisi. Uning Misr jamoatlariga yozgan bayram (Pasxa) maktublari va shaxsiy maktublari, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1892)."
+  },
+  "basil": {
+   "name": "Basil of Caesarea",
+   "years": "taxm. 330–379",
+   "blurb": "Kappadokiyadagi Kesariya yepiskopi, Buyuk Vasiliy deb ataladi. Uning maktublari, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrose of Milan",
+   "years": "taxm. 339–397",
+   "blurb": "Avgustinni suvga choʻmdirgan Milan yepiskopi. Uning Gʻalaba qurbongohi, Milan bazilikalari va imperator Feodosiy haqidagi tanlangan maktublari, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1896)."
+  },
+  "jerome": {
+   "name": "Jerome",
+   "years": "taxm. 347–420",
+   "blurb": "Baytlahmda yashagan olim, Muqaddas Kitobni lotin tiliga tarjima qilgan. Uning maktublari, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1893)."
+  },
+  "leo": {
+   "name": "Leo the Great",
+   "years": "461-yilda vafot etgan",
+   "blurb": "Rim yepiskopi; uning Masih shaxsi haqidagi maktubi («Tomos») Xalkidon kengashida qabul qilingan. Uning tanlangan maktublari, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1895)."
+  },
+  "gregory": {
+   "name": "Gregory the Great",
+   "years": "taxm. 540–604",
+   "blurb": "Inglizlarga xushxabarchilar yuborgan Rim yepiskopi. Uning «Registr» toʻplamidan tanlangan maktublari, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1895–1898)."
+  }
+ },
+ "kk": {
+  "spurgeon": {
+   "name": "Чарльз Хаддон Сперджен",
+   "years": "1834–1892",
+   "blurb": "«Уағызшылар ханзадасы» атанған, Лондондағы Метрополитен Табернакл қауымының пасторы. <cite>The New Park Street Pulpit</cite> және <cite>The Metropolitan Tabernacle Pulpit</cite> жинақтарындағы уағыздары; оның 1257-сі осында алғашқы басылымындағы мәтінімен берілген, қалғандары Christian Classics Ethereal Library сайтында ашылады."
+  },
+  "maclaren": {
+   "name": "Александр Макларен",
+   "years": "1826–1910",
+   "blurb": "Манчестерлік баптист уағызшы. Бүкіл Киелі Кітапты қамтитын <cite>Expositions of Holy Scripture</cite> еңбегіндегі уағыздары мен түсіндірмелері."
+  },
+  "whitefield": {
+   "name": "Джордж Уайтфилд",
+   "years": "1714–1770",
+   "blurb": "Ұлы Ояну кезеңінің Ізгі хабаршысы. <cite>Works</cite> (1772) жинағының 5 және 6-томдарындағы уағыздары, түпнұсқа мәтінінде."
+  },
+  "wesley": {
+   "name": "Джон Уэсли",
+   "years": "1703–1791",
+   "blurb": "Уэслидің өзі дайындаған <cite>Works</cite> (1771) басылымының 1–3-томдарындағы <cite>Sermons on Several Occasions</cite> уағыздары."
+  },
+  "moody": {
+   "name": "Д. Л. Муди",
+   "years": "1837–1899",
+   "blurb": "Чикаголық америкалық Ізгі хабаршы. Сегіз кітабындағы уағыздары мен сөздері, олардың ішінде <cite>Wondrous Love</cite>, <cite>The Way to God</cite> және <cite>Weighed and Wanting</cite> бар."
+  },
+  "mcheyne": {
+   "name": "Роберт Мюррей МакЧейн",
+   "years": "1813–1843",
+   "blurb": "Шотландия шіркеуінің Данди қаласындағы Әулие Петір қауымының қызметшісі. <cite>Memoir and Remains</cite> (1848) және <cite>Additional Remains</cite> (1849) кітаптарындағы уағыздары мен дәрістері, сол басылымдардың сканерінен алынған."
+  },
+  "ryle": {
+   "name": "Дж. Ч. Райл",
+   "years": "1816–1900",
+   "blurb": "Ливерпульдің евангелиялық епископы. 1867–1900 жылдары шыққан алты кітабындағы уағыздары мен мақалалары, олардың ішінде <cite>Holiness</cite>, <cite>Old Paths</cite> және <cite>Practical Religion</cite> бар."
+  },
+  "chrysostom": {
+   "name": "Иоанн Златоуст",
+   "years": "шам. 347–407",
+   "blurb": "Константинополь архиепископы. Матай, Жохан, Елшілердің істері, Римдіктерге және Еврейлерге кітаптары бойынша аят-аятымен айтқан уағыздары, <cite>Nicene and Post-Nicene Fathers</cite> аудармасында (1888–1890)."
+  },
+  "augustine": {
+   "name": "Гиппондық Августин",
+   "years": "354–430",
+   "blurb": "Гиппон епископы. Ізгі хабар үзінділері бойынша тоқсан жеті уағызы — <cite>Sermons on Selected Lessons of the New Testament</cite>, <cite>Nicene and Post-Nicene Fathers</cite> аудармасында (1888)."
+  },
+  "clement": {
+   "name": "Римдік Климент",
+   "years": "шам. 100 ж. қайтыс болған",
+   "blurb": "Бірінші ғасырдың соңындағы Рим қауымының жетекшісі. Рим қауымының Коринт қауымына жазған, оның атымен аталатын хаты (шамамен б.з. 96 ж.) және ұзақ уақыт оның «Екінші хаты» деп аталып келген ерте уағыз, <cite>Ante-Nicene Fathers</cite> аудармасында."
+  },
+  "ignatius-antioch": {
+   "name": "Антиохиялық Игнатий",
+   "years": "шам. 110 ж. қайтыс болған",
+   "blurb": "Сириядағы Антиохия епископы. Сенімі үшін өлтірілуге Римге апара жатқанда жазған жеті хаты, грекше қысқа нұсқасы бойынша, <cite>Ante-Nicene Fathers</cite> аудармасында."
+  },
+  "polycarp": {
+   "name": "Смирналық Поликарп",
+   "years": "шам. 69–155",
+   "blurb": "Елшілерден тәлім алған Смирна епископы. Оның филипиліктерге жазған хаты және Смирна қауымының оның азапты өлімі туралы хаты, <cite>Ante-Nicene Fathers</cite> аудармасында."
+  },
+  "barnabas": {
+   "name": "Барнабаның хаты",
+   "years": "шам. 70–135",
+   "blurb": "Ежелгі мәсіхшілердің бірі жазған, авторы белгісіз хат; ұзақ уақыт Паулдың серігі Барнабаныкі деп саналған. Ескі Келісімді Мәсіх туралы кітап ретінде оқиды. <cite>Ante-Nicene Fathers</cite> аудармасында."
+  },
+  "diognetus": {
+   "name": "Диогнетке хат",
+   "years": "II ғасыр",
+   "blurb": "Мәсіхші сенімін қорғаған, авторы белгісіз ерте еңбек; сенім жайлы сұраған Диогнет деген адамға жазылған. <cite>Ante-Nicene Fathers</cite> аудармасында."
+  },
+  "cyprian": {
+   "name": "Карфагендік Киприан",
+   "years": "шам. 200–258",
+   "blurb": "Солтүстік Африкадағы Карфагеннің епископы, сенімі үшін өлтірілген. Деций тұсындағы қудалау мен одан кейінгі даулар кезінде жазған хаттары және оған жазылған хаттар, <cite>Ante-Nicene Fathers</cite> аудармасында (1886)."
+  },
+  "athanasius": {
+   "name": "Александриялық Афанасий",
+   "years": "шам. 296–373",
+   "blurb": "Александрия епископы, Никея сенімінің қорғаушысы. Мысыр қауымдарына жазған мерекелік (Пасха) хаттары мен жеке хаттары, <cite>Nicene and Post-Nicene Fathers</cite> аудармасында (1892)."
+  },
+  "basil": {
+   "name": "Кесариялық Василий",
+   "years": "шам. 330–379",
+   "blurb": "Каппадокиядағы Кесария епископы, Ұлы Василий деп аталған. Оның хаттары және оған жазылған хаттар, <cite>Nicene and Post-Nicene Fathers</cite> аудармасында (1895)."
+  },
+  "ambrose": {
+   "name": "Миландық Амвросий",
+   "years": "шам. 339–397",
+   "blurb": "Августинді шомылдырған Милан епископы. Жеңіс құрбандық үстелі, Милан базиликалары және император Феодосий туралы таңдамалы хаттары, <cite>Nicene and Post-Nicene Fathers</cite> аудармасында (1896)."
+  },
+  "jerome": {
+   "name": "Иероним",
+   "years": "шам. 347–420",
+   "blurb": "Бетлехемде тұрған ғалым, Киелі Кітапты латын тіліне аударған. Оның хаттары және оған жазылған хаттар, <cite>Nicene and Post-Nicene Fathers</cite> аудармасында (1893)."
+  },
+  "leo": {
+   "name": "Ұлы Лев",
+   "years": "461 ж. қайтыс болған",
+   "blurb": "Рим епископы; Мәсіхтің тұлғасы туралы хатын («Томос») Халкидон кеңесі қабылдаған. Таңдамалы хаттары және оған жазылған хаттар, <cite>Nicene and Post-Nicene Fathers</cite> аудармасында (1895)."
+  },
+  "gregory": {
+   "name": "Ұлы Григорий",
+   "years": "шам. 540–604",
+   "blurb": "Ағылшындарға миссия жіберген Рим епископы. «Регистр» жинағынан таңдамалы хаттары, <cite>Nicene and Post-Nicene Fathers</cite> аудармасында (1895–1898)."
+  }
+ },
+ "ky": {
+  "spurgeon": {
+   "name": "Чарльз Хаддон Сперджен",
+   "years": "1834–1892",
+   "blurb": "«Насаатчылардын төрөсү» аталган, Лондондогу Metropolitan Tabernacle жыйынынын пастору. <cite>The New Park Street Pulpit</cite> жана <cite>The Metropolitan Tabernacle Pulpit</cite> жыйнактарындагы насааттары; алардын 1257си бул жерде алгачкы басылмасындагы тексти боюнча берилди, калгандары Christian Classics Ethereal Library сайтында ачылат."
+  },
+  "maclaren": {
+   "name": "Александр Макларен",
+   "years": "1826–1910",
+   "blurb": "Манчестердеги баптист насаатчы. Бүт Ыйык Китепти камтыган <cite>Expositions of Holy Scripture</cite> эмгегиндеги насааттар жана түшүндүрмөлөр."
+  },
+  "whitefield": {
+   "name": "Джордж Уитфилд",
+   "years": "1714–1770",
+   "blurb": "Улуу Ойгонуу доорунун жакшы кабарчысы. <cite>Works</cite> (1772) жыйнагынын 5- жана 6-томдорундагы насааттары, түпнуска тексти боюнча."
+  },
+  "wesley": {
+   "name": "Джон Уэсли",
+   "years": "1703–1791",
+   "blurb": "Уэсли өзү даярдаган <cite>Works</cite> (1771) басылмасынын 1–3-томдорундагы <cite>Sermons on Several Occasions</cite> насааттары."
+  },
+  "moody": {
+   "name": "Д. Л. Муди",
+   "years": "1837–1899",
+   "blurb": "Чикаголук америкалык жакшы кабарчы. Сегиз китебиндеги насааттары жана сүйлөгөн сөздөрү, алардын ичинде <cite>Wondrous Love</cite>, <cite>The Way to God</cite> жана <cite>Weighed and Wanting</cite> бар."
+  },
+  "mcheyne": {
+   "name": "Роберт Мюррей Макчейн",
+   "years": "1813–1843",
+   "blurb": "Данди шаарындагы St Peter’s жыйынында кызмат кылган Шотландия чиркөөсүнүн пастору. <cite>Memoir and Remains</cite> (1848) жана <cite>Additional Remains</cite> (1849) китептериндеги насааттары жана лекциялары, ошол басылмалардын скандарынан алынган."
+  },
+  "ryle": {
+   "name": "Дж. Ч. Райл",
+   "years": "1816–1900",
+   "blurb": "Ливерпулдун евангелисттик багыттагы епископу. 1867–1900-жылдардагы алты китебинен алынган насааттары жана макалалары, алардын ичинде <cite>Holiness</cite>, <cite>Old Paths</cite> жана <cite>Practical Religion</cite> бар."
+  },
+  "chrysostom": {
+   "name": "Иоанн Златоуст",
+   "years": "болж. 347–407",
+   "blurb": "Константинополдун архиепископу. Матай, Жакан, Элчилердин иштери, Римдиктерге жана Еврейлерге китептери боюнча аят артынан аят айтылган насааттары, <cite>Nicene and Post-Nicene Fathers</cite> котормосунда (1888–1890)."
+  },
+  "augustine": {
+   "name": "Гиппондук Августин",
+   "years": "354–430",
+   "blurb": "Гиппондун епископу. Жакшы Кабар китептеринен окулган үзүндүлөр боюнча токсон жети насаат: <cite>Sermons on Selected Lessons of the New Testament</cite>, <cite>Nicene and Post-Nicene Fathers</cite> котормосунда (1888)."
+  },
+  "clement": {
+   "name": "Римдик Клемент",
+   "years": "болж. 100-жылы каза болгон",
+   "blurb": "Биринчи кылымдын аягындагы Рим Жыйынынын жетекчиси. Рим Жыйынынын Коринт Жыйынына жазган, анын аты менен аталган каты (болжол менен б. з. 96-жылы) жана көп убакыт анын «Экинчи каты» деп аталып келген алгачкы доордогу насаат, <cite>Ante-Nicene Fathers</cite> котормосунда."
+  },
+  "ignatius-antioch": {
+   "name": "Антиохиялык Игнатий",
+   "years": "болж. 110-жылы каза болгон",
+   "blurb": "Сириядагы Антиохиянын епископу. Ишеними үчүн өлүмгө Римге алып баратышканда жазган жети каты, кыскараак грекче варианты боюнча, <cite>Ante-Nicene Fathers</cite> котормосунда."
+  },
+  "polycarp": {
+   "name": "Смирналык Поликарп",
+   "years": "болж. 69–155",
+   "blurb": "Элчилерден таалим алган Смирнанын епископу. Анын Филиппиликтерге жазган каты жана Смирна Жыйынынын анын ишеними үчүн өлтүрүлгөнү жөнүндөгү каты, <cite>Ante-Nicene Fathers</cite> котормосунда."
+  },
+  "barnabas": {
+   "name": "Барнабанын каты",
+   "years": "болж. 70–135",
+   "blurb": "Белгисиз автор жазган алгачкы машаякчылык кат. Ал көп убакыт Паулдун шериги Барнабага таандык деп эсептелген; анда Эски Келишим Машаяк жөнүндөгү китеп катары окулат. <cite>Ante-Nicene Fathers</cite> котормосунда."
+  },
+  "diognetus": {
+   "name": "Диогнетке кат",
+   "years": "II кылым",
+   "blurb": "Машаяк ишенимин коргогон алгачкы эмгектердин бири. Белгисиз автор аны бул ишенимге кызыккан Диогнет деген адамга жазган. <cite>Ante-Nicene Fathers</cite> котормосунда."
+  },
+  "cyprian": {
+   "name": "Карфагендик Киприан",
+   "years": "болж. 200–258",
+   "blurb": "Түндүк Африкадагы Карфагендин епископу, ишеними үчүн өлтүрүлгөн. Деций тушундагы куугунтук жана андан кийинки талаш-тартыштар мезгилиндеги каттары, ошондой эле ага жазылган каттар, <cite>Ante-Nicene Fathers</cite> котормосунда (1886)."
+  },
+  "athanasius": {
+   "name": "Александриялык Афанасий",
+   "years": "болж. 296–373",
+   "blurb": "Александриянын епископу, Никея ишенимин коргоочу. Мисирдеги жыйындарга жазган майрамдык (Пасха) каттары жана жеке каттары, <cite>Nicene and Post-Nicene Fathers</cite> котормосунда (1892)."
+  },
+  "basil": {
+   "name": "Кесариялык Василий",
+   "years": "болж. 330–379",
+   "blurb": "Каппадокиядагы Кесариянын епископу, Улуу Василий деп аталган. Анын каттары жана ага жазылган каттар, <cite>Nicene and Post-Nicene Fathers</cite> котормосунда (1895)."
+  },
+  "ambrose": {
+   "name": "Миландык Амвросий",
+   "years": "болж. 339–397",
+   "blurb": "Августинди чөмүлдүргөн Миландын епископу. Жеңиш курмандык жайы, Миландагы базиликалар жана император Феодосий жөнүндөгү тандалма каттары, <cite>Nicene and Post-Nicene Fathers</cite> котормосунда (1896)."
+  },
+  "jerome": {
+   "name": "Иероним",
+   "years": "болж. 347–420",
+   "blurb": "Бейт-Лехемде жашаган окумуштуу, Ыйык Китепти латын тилине которгон. Анын каттары жана ага жазылган каттар, <cite>Nicene and Post-Nicene Fathers</cite> котормосунда (1893)."
+  },
+  "leo": {
+   "name": "Улуу Лев",
+   "years": "461-жылы каза болгон",
+   "blurb": "Римдин епископу. Анын Машаяктын ким экени жөнүндөгү каты («Томос») Халкидон кеңешинде кабыл алынган. Тандалма каттары жана ага жазылган каттар, <cite>Nicene and Post-Nicene Fathers</cite> котормосунда (1895)."
+  },
+  "gregory": {
+   "name": "Улуу Григорий",
+   "years": "болж. 540–604",
+   "blurb": "Англистерге жакшы кабарчыларды жөнөткөн Римдин епископу. Каттарынын реестринен тандалып алынган каттар, <cite>Nicene and Post-Nicene Fathers</cite> котормосунда (1895–1898)."
+  }
+ },
+ "tg": {
+  "spurgeon": {
+   "name": "Чарлз Ҳаддон Сперҷен",
+   "years": "1834–1892",
+   "blurb": "«Подшоҳи воизон», чӯпони Табернакли Метрополитан дар Лондон. Мавъизаҳои ӯ аз <cite>The New Park Street Pulpit</cite> ва <cite>The Metropolitan Tabernacle Pulpit</cite>; 1257 мавъиза ин ҷо бо матни нашри аслӣ оварда шудааст, ва боқимондаашон дар Christian Classics Ethereal Library кушода мешаванд."
+  },
+  "maclaren": {
+   "name": "Александр Макларен",
+   "years": "1826–1910",
+   "blurb": "Воизи баптист аз Манчестер. Мавъизаҳо ва шарҳҳо аз <cite>Expositions of Holy Scripture</cite>-и ӯ, ки тамоми Китоби Муқаддасро дар бар мегиранд."
+  },
+  "whitefield": {
+   "name": "Ҷорҷ Уайтфилд",
+   "years": "1714–1770",
+   "blurb": "Башоратдиҳандаи Бедории Бузург. Мавъизаҳо аз ҷилдҳои 5 ва 6-и <cite>Works</cite>-и ӯ (1772), бо матни аслиашон."
+  },
+  "wesley": {
+   "name": "Ҷон Уэсли",
+   "years": "1703–1791",
+   "blurb": "<cite>Sermons on Several Occasions</cite> аз ҷилдҳои 1–3-и <cite>Works</cite>-и ӯ (1771), нашре, ки худи Уэсли омода кардааст."
+  },
+  "moody": {
+   "name": "Д. Л. Муди",
+   "years": "1837–1899",
+   "blurb": "Башоратдиҳандаи амрикоӣ аз Чикаго. Мавъизаҳо ва суханрониҳо аз ҳашт китоби ӯ, аз ҷумла <cite>Wondrous Love</cite>, <cite>The Way to God</cite> ва <cite>Weighed and Wanting</cite>."
+  },
+  "mcheyne": {
+   "name": "Роберт Муррей М’Чейн",
+   "years": "1813–1843",
+   "blurb": "Хизматгори Калисои Шотландия дар калисои Петруси муқаддас (St Peter’s), шаҳри Данди. Мавъизаҳо ва лексияҳо аз <cite>Memoir and Remains</cite> (1848) ва <cite>Additional Remains</cite> (1849)-и ӯ, ки аз нусхаҳои сканшудаи ҳамон нашрҳо гирифта шудаанд."
+  },
+  "ryle": {
+   "name": "Ҷ. Ч. Райл",
+   "years": "1816–1900",
+   "blurb": "Усқуфи инҷилии Ливерпул. Мавъизаҳо ва мақолаҳо аз шаш китоби ӯ, солҳои 1867–1900, аз ҷумла <cite>Holiness</cite>, <cite>Old Paths</cite> ва <cite>Practical Religion</cite>."
+  },
+  "chrysostom": {
+   "name": "Юҳаннои Заррингуфтор (Хризостом)",
+   "years": "тақр. 347–407",
+   "blurb": "Сарусқуфи Константинопол. Мавъизаҳои оят ба оят аз рӯи Матто, Юҳанно, Аъмол, Румиён ва Ибриён, дар тарҷумаи <cite>Nicene and Post-Nicene Fathers</cite> (1888–1890)."
+  },
+  "augustine": {
+   "name": "Августини Ҳиппонӣ",
+   "years": "354–430",
+   "blurb": "Усқуфи Ҳиппон. Наваду ҳафт мавъиза аз рӯи порчаҳои Инҷилҳо, <cite>Sermons on Selected Lessons of the New Testament</cite>-и ӯ, дар тарҷумаи <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Клементи Румӣ",
+   "years": "вафот тақр. 100",
+   "blurb": "Яке аз роҳбарони ҷамоати Рум дар охири асри якум. Номаи ҷамоати Рум ба ҷамоати Қӯринтус, ки номи ӯро дорад (тақрибан соли 96-и милодӣ), ва мавъизаи қадимае, ки муддати дароз «Номаи дуюм»-и ӯ номида мешуд, дар тарҷумаи <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Игнатийи Антокӣ",
+   "years": "вафот тақр. 110",
+   "blurb": "Усқуфи Антокияи Сурия. Ҳафт номае, ки ӯ ҳангоми ба Рум бурда шуданаш барои мурдан дар роҳи имон навиштааст, дар шакли кӯтоҳи юнонӣ, дар тарҷумаи <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Поликарпи Смирнагӣ",
+   "years": "тақр. 69–155",
+   "blurb": "Усқуфи Смирна, ки аз расулон таълим гирифта буд. Номаи ӯ ба филиппиён ва номаи ҷамоати Смирна дар бораи шаҳодати ӯ, дар тарҷумаи <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "Номаи Барнаббо",
+   "years": "тақр. 70–135",
+   "blurb": "Номаи қадимаи масеҳӣ аз муаллифи номаълум, ки муддати дароз ба Барнаббо, ҳамроҳи Павлус, нисбат дода мешуд ва Аҳди Қадимро чун китоб дар бораи Масеҳ мехонад. Дар тарҷумаи <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "Нома ба Диогнет",
+   "years": "асри 2",
+   "blurb": "Дифои қадимаи имони масеҳӣ аз муаллифи беном, ки ба ҷӯяндаи ҳақиқат бо номи Диогнет навишта шудааст. Дар тарҷумаи <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Киприани Карфагенӣ",
+   "years": "тақр. 200–258",
+   "blurb": "Усқуфи Карфаген дар Африқои Шимолӣ, ки дар роҳи имон шаҳид шуд. Номаҳои ӯ аз замони таъқиботи Детсий ва баҳсҳои баъдӣ, бо номаҳое, ки ба ӯ навишта шудаанд, дар тарҷумаи <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Афанасийи Искандарӣ",
+   "years": "тақр. 296–373",
+   "blurb": "Усқуфи Искандария ва ҳимоятгари эътиқоди Никея. Номаҳои идонаи ӯ (барои иди Эҳёи Масеҳ) ба ҷамоатҳои Миср ва номаҳои шахсиаш, дар тарҷумаи <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Василийи Қайсариягӣ",
+   "years": "тақр. 330–379",
+   "blurb": "Усқуфи Қайсарияи Қаппадукия, ки Василийи Бузург ном гирифтааст. Номаҳои ӯ, бо номаҳое, ки ба ӯ навишта шудаанд, дар тарҷумаи <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Амвросийи Миланӣ",
+   "years": "тақр. 339–397",
+   "blurb": "Усқуфи Милан, ки Августинро таъмид додааст. Номаҳои мунтахаби ӯ дар бораи Қурбонгоҳи Ғалаба, базиликаҳои Милан ва император Феодосий, дар тарҷумаи <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Иероним",
+   "years": "тақр. 347–420",
+   "blurb": "Олим ва тарҷумони Китоби Муқаддас ба забони лотинӣ, ки дар Байт-Лаҳм мезист. Номаҳои ӯ, бо номаҳое, ки ба ӯ навишта шудаанд, дар тарҷумаи <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Леви Бузург",
+   "years": "вафот 461",
+   "blurb": "Усқуфи Рум, ки номаи ӯ дар бораи шахсияти Масеҳ (Томос)-ро Шӯрои Халкидон қабул кардааст. Номаҳои мунтахаби ӯ, бо номаҳое, ки ба ӯ навишта шудаанд, дар тарҷумаи <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Григорийи Бузург",
+   "years": "тақр. 540–604",
+   "blurb": "Усқуфи Рум, ки ба назди англисҳо башоратдиҳандагон фиристод. Номаҳои мунтахаби ӯ аз Register, дар тарҷумаи <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
+  }
+ },
+ "tk": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "years": "1834–1892",
+   "blurb": "«Wagyzçylaryň şazadasy», Londondaky Metropolitan Tabernacle ýygnagynyň pastory. Wagyzlary <cite>The New Park Street Pulpit</cite> we <cite>The Metropolitan Tabernacle Pulpit</cite> toplumlaryndan alyndy; 1257 sanysy ilkinji neşirindäki sözleri bilen şu ýerde, galanlary Christian Classics Ethereal Library saýtynda açylýar."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "years": "1826–1910",
+   "blurb": "Mançesterli baptist wagyzçy. Tutuş Mukaddes Kitaby öz içine alýan <cite>Expositions of Holy Scripture</cite> eserinden wagyzlar we düşündirişler."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "years": "1714–1770",
+   "blurb": "Beýik Oýanyş döwrüniň hoş habarçysy. <cite>Works</cite> toplumynyň (1772) 5-nji we 6-njy jiltlerinden wagyzlar, asyl sözleri bilen."
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "years": "1703–1791",
+   "blurb": "<cite>Works</cite> toplumynyň (1771) 1–3-nji jiltlerindäki <cite>Sermons on Several Occasions</cite>. Bu neşiri Wesley-niň özi taýýarlady."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "years": "1837–1899",
+   "blurb": "Çikagoly amerikan hoş habarçysy. Sekiz kitabyndan wagyzlar we çykyşlar, şol sanda <cite>Wondrous Love</cite>, <cite>The Way to God</cite> we <cite>Weighed and Wanting</cite>."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "years": "1813–1843",
+   "blurb": "Şotlandiýa ýygnagynyň Dandi şäherindäki St Peter’s ybadathanasynda hyzmat eden pastor. <cite>Memoir and Remains</cite> (1848) we <cite>Additional Remains</cite> (1849) kitaplaryndan wagyzlar we leksiýalar, şol neşirleriň skan nusgalaryndan okaldy."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "years": "1816–1900",
+   "blurb": "Liwerpulyň ewangelik ýepiskopy. 1867–1900-nji ýyllarda çykan alty kitabyndan wagyzlar we makalalar, şol sanda <cite>Holiness</cite>, <cite>Old Paths</cite> we <cite>Practical Religion</cite>."
+  },
+  "chrysostom": {
+   "name": "John Chrysostom",
+   "years": "takm. 347–407",
+   "blurb": "Konstantinopolyň arhiýepiskopy (Ioann Zlatoust). Matta, Ýahýa, Resullaryň işleri, Rimliler we Ýewreýler kitaplary boýunça aýatma-aýat wagyzlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1888–1890)."
+  },
+  "augustine": {
+   "name": "Augustine of Hippo",
+   "years": "354–430",
+   "blurb": "Gippon şäheriniň ýepiskopy (Awgustin). Hoş Habarlardan okalýan parçalar boýunça togsan ýedi wagyz, ýagny <cite>Sermons on Selected Lessons of the New Testament</cite>, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1888)."
+  },
+  "clement": {
+   "name": "Clement of Rome",
+   "years": "takm. 100-nji ýylda öldi",
+   "blurb": "Birinji asyryň ahyrynda Rim ýygnagynyň ýolbaşçylarynyň biri (Rimli Klement). Rim ýygnagynyň Korinf ýygnagyna ýazan, onuň adyny göterýän haty (takmynan b.e. 96-njy ýyly) we uzak wagtlap onuň «Ikinji haty» diýlip atlandyrylan irki wagyz, <cite>Ante-Nicene Fathers</cite> terjimesinde."
+  },
+  "ignatius-antioch": {
+   "name": "Ignatius of Antioch",
+   "years": "takm. 110-njy ýylda öldi",
+   "blurb": "Siriýadaky Antiohiýanyň ýepiskopy (Antiohiýaly Ignatiý). Imany üçin ölmäge Rime alnyp barylýarka ýazan ýedi haty, gysga grekçe görnüşinde, <cite>Ante-Nicene Fathers</cite> terjimesinde."
+  },
+  "polycarp": {
+   "name": "Polycarp of Smyrna",
+   "years": "takm. 69–155",
+   "blurb": "Resullardan tälim alan Smirna ýepiskopy (Smirnaly Polikarp). Filippililere ýazan haty we Smirna ýygnagynyň onuň iman ýolunda ölümi hakdaky haty, <cite>Ante-Nicene Fathers</cite> terjimesinde."
+  },
+  "barnabas": {
+   "name": "The Epistle of Barnabas",
+   "years": "takm. 70–135",
+   "blurb": "«Barnabanyň haty»: näbelli awtoryň ýazan irki mesihi haty. Ol uzak wagtlap Pawlusyň ýoldaşy Barnaba degişli hasaplandy we Köne Ähti Mesih hakdaky kitap hökmünde okaýar. <cite>Ante-Nicene Fathers</cite> terjimesinde."
+  },
+  "diognetus": {
+   "name": "The Epistle to Diognetus",
+   "years": "II asyr",
+   "blurb": "«Diognete hat»: mesihi imanyny goraýan, awtory belli bolmadyk irki eser. Ol iman bilen gyzyklanýan Diognet atly adama ýazylypdyr. <cite>Ante-Nicene Fathers</cite> terjimesinde."
+  },
+  "cyprian": {
+   "name": "Cyprian of Carthage",
+   "years": "takm. 200–258",
+   "blurb": "Demirgazyk Afrikadaky Karfageniň imany üçin öldürilen ýepiskopy (Karfagenli Kiprian). Desiniň döwründäki yzarlamalar we ondan soňky jedeller wagtynda ýazan hatlary, özüne ýazylan hatlar bilen bile, <cite>Ante-Nicene Fathers</cite> terjimesinde (1886)."
+  },
+  "athanasius": {
+   "name": "Athanasius of Alexandria",
+   "years": "takm. 296–373",
+   "blurb": "Aleksandriýanyň ýepiskopy, Nikeýa ynanjynyň goragçysy (Afanasiý). Müsür ýygnaklaryna ýazan Baýram (Pasha) hatlary we şahsy hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1892)."
+  },
+  "basil": {
+   "name": "Basil of Caesarea",
+   "years": "takm. 330–379",
+   "blurb": "Kappadokiýadaky Kaýsariýanyň Beýik Wasiliý diýlip atlandyrylýan ýepiskopy. Hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrose of Milan",
+   "years": "takm. 339–397",
+   "blurb": "Awgustini suwa çümdüren Milan ýepiskopy (Amwrosiý). Ýeňiş gurbanlyk sypasy, Milanyň bazilikalary we imperator Feodosiý hakdaky saýlanan hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1896)."
+  },
+  "jerome": {
+   "name": "Jerome",
+   "years": "takm. 347–420",
+   "blurb": "Beýtlehemde ýaşan alym, Mukaddes Kitaby latyn diline terjime eden (Ieronim). Hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1893)."
+  },
+  "leo": {
+   "name": "Leo the Great",
+   "years": "461-nji ýylda öldi",
+   "blurb": "Rimiň ýepiskopy (Beýik Lew). Onuň Mesihiň şahsyýeti hakdaky haty, «Tomos», Halkidon geňeşi tarapyndan kabul edildi. Saýlanan hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895)."
+  },
+  "gregory": {
+   "name": "Gregory the Great",
+   "years": "takm. 540–604",
+   "blurb": "Iňlislere hoş habarçylary iberen Rim ýepiskopy (Beýik Grigoriý). «Registr» toplumyndan saýlanan hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895–1898)."
+  }
  }
 }

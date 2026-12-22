@@ -1,0 +1,181 @@
+{
+ "title": "Xudo bilan tinchlikni qanday topish mumkin",
+ "desc": "Xudo sizni sevadi va Iso Masih orqali gunohlaringiz kechirilishini va abadiy hayotni taklif qiladi. Muqaddas Kitob nima deydi, toʻrt qadamda, va Masihni bugun qanday qabul qilish mumkin.",
+ "eyebrow": "Xushxabar",
+ "h1": "Xudo bilan tinchlikni qanday topish mumkin",
+ "lede": "Muqaddas Kitobning xabarini toʻrt qadamda aytib berish mumkin. Har biriga bir necha daqiqa ajrating va oyatlarni oʻzingiz oʻqib chiqing.",
+ "bridge": {
+  "title": "Xoch biz bilan Xudo orasidagi jarlik ustidan koʻprik boʻladi",
+  "desc": "Chuqur jarlikning ikki tomonida bir-biriga qaragan ikki qoya. Chap qoyada «Biz», oʻng qoyada «Xudo» deb yozilgan. Jarlikda «Gunoh» deb yozilgan. Jarlik ustida bir qoyadan ikkinchisiga xoch yotibdi.",
+  "us": "Biz",
+  "god": "Xudo",
+  "sin": "GUNOH",
+  "caption": "Gunohimiz shunday jarlik ochganki, undan oʻz kuchimiz bilan oʻta olmaymiz. Masihning xochi uning ustidan koʻprik boʻldi."
+ },
+ "steps": [
+  {
+   "h": "Xudo sizni sevadi va sizni u bilan birga yashash uchun yaratgan",
+   "blocks": [
+    {
+     "p": "Xudo uzoqda emas va befarq ham emas. U sizni yaratgan, sizni biladi va nafaqat butun insoniyatni, balki aynan sizni sevadi. U sizning uni bilishingizni, hozirning oʻzida u bilan tinchlikda boʻlishingizni va u bilan abadiy yashashingizni xohlaydi."
+    },
+    {
+     "v": "Jhn 3:16"
+    },
+    {
+     "v": "Jhn 10:10"
+    },
+    {
+     "v": "Rom 5:1"
+    },
+    {
+     "turn": "Unda nega shuncha koʻp odam bu tinchlikni hech qachon bilmaydi?"
+    }
+   ]
+  },
+  {
+   "h": "Gunohimiz bizni Xudodan ajratadi",
+   "blocks": [
+    {
+     "p": "Xudo bizni tanlay oladigan qilib yaratgan, biz esa hammamiz uning yoʻli oʻrniga oʻz yoʻlimizni tanlaganmiz. Muqaddas Kitob buni gunoh deb ataydi: fikrda, soʻzda va ishda Xudo taqiqlagan narsani qilish va u talab qilgan narsani qilmaslik. Bu faqat boshqalarga tegishli emas. Bu har birimiz haqimizda toʻgʻri va bizni muqaddas Xudodan ajratib qoʻyadi."
+    },
+    {
+     "v": "Rom 3:23"
+    },
+    {
+     "v": "Isa 59:2"
+    },
+    {
+     "v": "Rom 6:23"
+    },
+    {
+     "p": "Odamlar bu jarlikdan har xil yoʻllar bilan oʻtishga urinadilar: yaxshi inson boʻlish, dindor boʻlish, yomonlikdan koʻra koʻproq yaxshilik qilish. Bularning hech biri Xudoga yetkazmaydi, chunki hech biri gunohning oʻzini olib tashlamaydi."
+    },
+    {
+     "turn": "Faqat bitta koʻprik bor."
+    }
+   ]
+  },
+  {
+   "h": "Iso Masih bizni Xudoga olib borish uchun oʻldi va tirildi",
+   "blocks": [
+    {
+     "p": "Xudo biz uchun oʻzimiz hech qachon qila olmaydigan ishni qildi. Uning Oʻgʻli Iso Masih biz yashay olmagan benuqson hayotni yashadi va bizning oʻrnimizga xochda oʻlib, gunohimiz loyiq boʻlgan jazoni oʻz zimmasiga oldi. Uch kundan keyin u oʻliklardan tirilib, qarz toʻlanganini va oʻlim yengilganini isbotladi."
+    },
+    {
+     "bridge": 1
+    },
+    {
+     "v": "Rom 5:8"
+    },
+    {
+     "v": "1Co 15:3-4"
+    },
+    {
+     "v": "1Pe 3:18"
+    },
+    {
+     "v": "1Ti 2:5"
+    },
+    {
+     "turn": "Lekin buni bilishning oʻzi yetarli emas. Har birimiz bunga javob berishimiz kerak."
+    }
+   ]
+  },
+  {
+   "h": "Masihga imon bilan yuzlanib, uni qabul qiling",
+   "blocks": [
+    {
+     "p": "Najot Xudoning inʼomidir. Uni ishlab topib boʻlmaydi va avval oʻzingizni poklab olishingiz ham shart emas. Iso Masihga Najotkoringiz sifatida ishonib va Rabbingiz sifatida unga ergashib, najotni qabul qilasiz."
+    },
+    {
+     "v": "Eph 2:8-9"
+    },
+    {
+     "v": "Jhn 1:12"
+    },
+    {
+     "v": "Rom 10:9"
+    },
+    {
+     "p": "Masihni qabul qilish quyidagilarni anglatadi:"
+    },
+    {
+     "list": [
+      "<strong>Tan oling:</strong> siz gunohkorsiz va oʻzingizni oʻzingiz qutqara olmaysiz.",
+      "<strong>Tavba qiling:</strong> gunohingizdan qaytib, Xudoga yuzlanishga tayyor boʻling ({{Act 3:19}}).",
+      "<strong>Ishoning:</strong> Iso gunohlaringiz uchun oʻldi va oʻliklardan tirildi.",
+      "<strong>Unga tayaning va ergashing:</strong> butun umidingizni unga bogʻlang va undan hayotingizning Rabbiysi boʻlishini soʻrang."
+     ]
+    }
+   ]
+  }
+ ],
+ "pray": {
+  "h": "Bugun Iso Masihga ishonasizmi?",
+  "blocks": [
+   {
+    "p": "Hech kim muayyan soʻzlarni aytgani uchun najot topmaydi. Xudo Masihga imon bilan yuzlanganlarni qutqaradi. Lekin yuragingizning istagi shu boʻlsa, buni unga oʻz soʻzlaringiz bilan yoki mana shunday ibodat bilan aytishingiz mumkin:"
+   },
+   {
+    "prayer": "Xudoyim, senga qarshi gunoh qilganimni va oʻzimni sening oldingda oqlay olmasligimni bilaman. Meni sevganing uchun senga rahmat. Iso mening gunohlarim uchun xochda oʻlganiga va sen uni oʻliklardan tiriltirganingga ishonaman. Gunohimdan qaytaman va meni kechirishi va qutqarishi uchun yolgʻiz Isoga umid bogʻlayman. Iso, seni Najotkorim va Rabbim sifatida qabul qilaman. Shu kundan boshlab senga ergashishimga yordam ber. Omin."
+   },
+   {
+    "v": "Rom 10:13"
+   }
+  ]
+ },
+ "next": {
+  "h": "Agar Masihga ishongan boʻlsangiz",
+  "blocks": [
+   {
+    "p": "Xudo oʻz vaʼdalarini bajaradi. Agar Masihga imon bilan yuzlangan boʻlsangiz, gunohlaringiz kechirilgan va siz unga tegishlisiz. Bu bugun oʻzingizni qanday his qilayotganingizga emas, balki uning aytganlariga bogʻliq."
+   },
+   {
+    "v": "1Jn 5:13"
+   },
+   {
+    "p": "Yangi hayotingizda shunday oʻsib borasiz:"
+   },
+   {
+    "list": [
+     "<strong>Muqaddas Kitobni har kuni oʻqing.</strong> Yahyo bayon etgan Xushxabardan boshlang. Uni <a href=\"{study:Jhn 1}\">«Oʻrganish vositalari»da oʻqishingiz</a> yoki <a href=\"{P}/subscribe/\">oʻqish rejasi</a> orqali darslar turkumini pochtangizga olishingiz mumkin.",
+     "<strong>Ibodat qiling.</strong> Xudo bilan hamma narsa haqida gaplashing: minnatdorchiligingiz, ehtiyojlaringiz, tashvishlaringiz va tan oladigan gunohlaringiz haqida.",
+     "<strong>Jamoat toping.</strong> Muqaddas Kitobga ishonadigan va uni oʻrgatadigan jamoatga qoʻshiling; u yerda boshqa imonlilar bilan birga Xudoga sajda qilasiz, oʻrganasiz va xizmat qilasiz.",
+     "<strong>Suvga choʻmdiriling.</strong> Imoningizga ochiq guvohlik sifatida imonlilar choʻmdirilishini qabul qilib, Masihga ergashing ({{Mat 28:19-20}}; {{Rom 6:4}}).",
+     "<strong>Birovga ayting.</strong> Qaroringiz haqida masihiy doʻstingizga yoki pastorga ayting va xushxabarni boshqalar bilan boʻlishing."
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "h": "Agar hali savollaringiz boʻlsa",
+  "blocks": [
+   {
+    "p": "Buning hech yomon joyi yoʻq. Oʻqishda davom eting. Yahyo bayon etgan Xushxabar oʻquvchilari ishonsin deb yozilgan ({{Jhn 20:31}}). Savollaringizni Xudoga ochiq ayting va yaqin atrofdagi Muqaddas Kitobga ishonadigan jamoatning pastori bilan gaplashing. Bu saytdagi <a href=\"{P}/lessons/\">darslar</a> Muqaddas Kitobni parchama-parcha koʻrib chiqadi."
+   }
+  ]
+ },
+ "src": "Muqaddas Kitobdan iqtiboslar: RHW oʻzbekcha Liberty Version tarjimasi (UZLV), jamoat mulki.",
+ "verses": {
+  "Jhn 3:16": "Chunki Xudo dunyoni shunday sevdiki, oʻzining yagona Oʻgʻlini berdi, toki unga ishongan har kim halok boʻlmasin, balki abadiy hayotga ega boʻlsin.",
+  "Jhn 10:10": "Men ular hayotga ega boʻlsinlar va toʻlib-toshgan holda ega boʻlsinlar deb keldim.",
+  "Rom 5:1": "Shunday qilib, imon bilan oqlanib, Rabbimiz Iso Masih orqali Xudo bilan tinchlikka egamiz.",
+  "Rom 3:23": "zero hamma gunoh qildi va Xudoning ulugʻvorligidan mahrum boʻlib turibdi.",
+  "Isa 59:2": "Balki yovuzliklaringiz sizlarni Xudoyingizdan ajratib turibdi va gunohlaringiz uning yuzini sizlardan yashirdi, toki u eshitmasin.",
+  "Rom 6:23": "Chunki gunohning haqi oʻlimdir, Xudoning inʼomi esa Rabbimiz Masih Isodagi abadiy hayotdir.",
+  "Rom 5:8": "Lekin Xudo bizga boʻlgan sevgisini shu bilan koʻrsatadiki, biz hali gunohkor boʻlganimizda, Masih biz uchun oʻldi.",
+  "1Co 15:3-4": "Masih Muqaddas Yozuvlarga koʻra gunohlarimiz uchun oʻldi, u dafn qilindi va Muqaddas Yozuvlarga koʻra uchinchi kuni tirildi.",
+  "1Pe 3:18": "Chunki Masih ham bizni Xudoga olib kelish uchun gunohlar uchun bir marta azob chekdi, Solih nosolihlar uchun.",
+  "1Ti 2:5": "Chunki Xudo birdir, Xudo va insonlar orasidagi vositachi ham birdir, u inson Masih Isodir.",
+  "Eph 2:8-9": "Chunki sizlar inoyat bilan, imon orqali qutqarilgansizlar va bu oʻzingizdan emas, bu Xudoning inʼomidir. Bu ishlardan emas, toki hech kim maqtanmasin.",
+  "Jhn 1:12": "Lekin uni qabul qilganlarning hammasiga, uning ismiga ishonganlarga, Xudoning farzandlari boʻlish huquqini berdi.",
+  "Rom 10:9": "agar ogʻzing bilan Isoni Rabbiy deb tan olsang va yuragingda Xudo uni oʻliklardan tiriltirganiga ishonsang, najot topasan.",
+  "Rom 10:13": "Chunki «Rabbiyning nomini chaqiradigan har kim najot topadi».",
+  "1Jn 5:13": "Xudoning Oʻgʻli nomiga ishonadigan sizlarga bularni abadiy hayotingiz borligini bilishingiz uchun yozdim."
+ },
+ "verseRefs": {
+  "Jhn 10:10": "Jhn 10:10b",
+  "1Pe 3:18": "1Pe 3:18a"
+ }
+}

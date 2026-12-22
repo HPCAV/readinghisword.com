@@ -1,6 +1,206 @@
 {
 "verses": [
 {
+"l": "tk",
+"b": "RHW Liberty Version",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Isa aglady."
+},
+{
+"l": "tk",
+"b": "RHW Liberty Version",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Hemişe şatlanyň"
+},
+{
+"l": "tk",
+"b": "RHW Liberty Version",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Hudaý başda gökleri we ýeri ýaratdy."
+},
+{
+"l": "tk",
+"b": "RHW Liberty Version",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Biz söýýäris, çünki ilki Ol bizi söýdi."
+},
+{
+"l": "tg",
+"b": "RHW Liberty Version",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Исо гирист."
+},
+{
+"l": "tg",
+"b": "RHW Liberty Version",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Ҳамеша шод бошед."
+},
+{
+"l": "tg",
+"b": "RHW Liberty Version",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Дар ибтидо Худо осмонҳо ва заминро офарид."
+},
+{
+"l": "tg",
+"b": "RHW Liberty Version",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Мо дӯст медорем, зеро ӯ аввал моро дӯст дошт."
+},
+{
+"l": "ky",
+"b": "RHW Liberty Version",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Иса ыйлады."
+},
+{
+"l": "ky",
+"b": "RHW Liberty Version",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Ар дайым кубангыла."
+},
+{
+"l": "ky",
+"b": "RHW Liberty Version",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Башталышта Кудай асман менен жерди жаратты."
+},
+{
+"l": "ky",
+"b": "RHW Liberty Version",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Биз сүйөбүз, анткени адегенде ал бизди сүйдү."
+},
+{
+"l": "kk",
+"b": "RHW Liberty Version",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Иса көзіне жас алды."
+},
+{
+"l": "kk",
+"b": "RHW Liberty Version",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Әрдайым қуаныңдар."
+},
+{
+"l": "kk",
+"b": "RHW Liberty Version",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Бастапқыда Құдай көк пен жерді жаратты."
+},
+{
+"l": "kk",
+"b": "RHW Liberty Version",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Біз сүйеміз, өйткені алдымен ол бізді сүйді."
+},
+{
+"l": "uz",
+"b": "RHW Liberty Version",
+"r": [
+"Jhn",
+11,
+35
+],
+"t": "Iso yigʻladi."
+},
+{
+"l": "uz",
+"b": "RHW Liberty Version",
+"r": [
+"1Th",
+5,
+16
+],
+"t": "Doimo quvoninglar"
+},
+{
+"l": "uz",
+"b": "RHW Liberty Version",
+"r": [
+"Gen",
+1,
+1
+],
+"t": "Boshlanishda Xudo osmon va yerni yaratdi."
+},
+{
+"l": "uz",
+"b": "RHW Liberty Version",
+"r": [
+"1Jn",
+4,
+19
+],
+"t": "Biz sevamiz, chunki avval u bizni sevdi."
+},
+{
 "l": "en",
 "b": "KJV",
 "r": [
@@ -978,7 +1178,7 @@
 5,
 16
 ],
-"t": "সবদিন আনন্দ কর; সবদিন প্রার্থনা কর"
+"t": "সবসময় আনন্দ কর; সবসময় প্রার্থনা কর"
 },
 {
 "l": "bn",
@@ -1325,6 +1525,36 @@
 "1Th": "1 သက်သာလောနိ",
 "Gen": "ကမ္ဘာဦးကျမ်း",
 "Jhn": "ရှင်ယောဟန်ခရစ်ဝင်"
+},
+"uz": {
+"1Jn": "1 Yahyo",
+"1Th": "1 Salonikaliklarga",
+"Gen": "Ibtido",
+"Jhn": "Yahyo"
+},
+"kk": {
+"1Jn": "1 Жохан",
+"1Th": "1 Салоникиліктерге",
+"Gen": "Жаратылыс",
+"Jhn": "Жохан"
+},
+"ky": {
+"1Jn": "1 Жакан",
+"1Th": "1 Тессалоникалыктарга",
+"Gen": "Башталыш",
+"Jhn": "Жакан"
+},
+"tg": {
+"1Jn": "1 Юҳанно",
+"1Th": "1 Таслуникиён",
+"Gen": "Ҳастӣ",
+"Jhn": "Юҳанно"
+},
+"tk": {
+"1Jn": "1 Ýahýa",
+"1Th": "1 Tessalonikalylar",
+"Gen": "Gelip çykyş",
+"Jhn": "Ýahýa"
 }
 }
 }

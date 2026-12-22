@@ -258,5 +258,55 @@
   "fathersP": "প্রথম খ্রিস্টীয় শতাব্দীগুলোর চিঠি ও অন্যান্য রচনা, <cite>Ante-Nicene Fathers</cite> ও <cite>Nicene and Post-Nicene Fathers</cite>-এর ইংরেজি অনুবাদে।",
   "lettersGo": "তাঁর চিঠি →",
   "aboutAuthor": "লেখক সম্পর্কে"
+ },
+ "uz": {
+  "lettersCount": "{0} ta maktub",
+  "lettersCountOne": "{0} ta maktub",
+  "writingsCount": "{0} ta asar",
+  "writingsCountOne": "{0} ta asar",
+  "fathersH": "Ilk jamoatning maktublari va asarlari",
+  "fathersP": "Masihiylikning ilk asrlariga oid maktublar va boshqa asarlar, <cite>Ante-Nicene Fathers</cite> hamda <cite>Nicene and Post-Nicene Fathers</cite> toʻplamlaridagi inglizcha tarjimada.",
+  "lettersGo": "Uning maktublari →",
+  "aboutAuthor": "Muallif haqida"
+ },
+ "kk": {
+  "lettersCount": "{0} хат",
+  "lettersCountOne": "{0} хат",
+  "writingsCount": "{0} еңбек",
+  "writingsCountOne": "{0} еңбек",
+  "fathersH": "Ерте қауымның хаттары мен еңбектері",
+  "fathersP": "Мәсіхшіліктің алғашқы ғасырларындағы хаттар мен басқа еңбектер, <cite>Ante-Nicene Fathers</cite> және <cite>Nicene and Post-Nicene Fathers</cite> жинақтарының ағылшынша аудармаларында.",
+  "lettersGo": "Оның хаттары →",
+  "aboutAuthor": "Автор туралы"
+ },
+ "ky": {
+  "lettersCount": "{0} кат",
+  "lettersCountOne": "{0} кат",
+  "writingsCount": "{0} эмгек",
+  "writingsCountOne": "{0} эмгек",
+  "fathersH": "Алгачкы Жыйындын каттары жана эмгектери",
+  "fathersP": "Машаякчылыктын алгачкы кылымдарындагы каттар жана башка эмгектер, <cite>Ante-Nicene Fathers</cite> жана <cite>Nicene and Post-Nicene Fathers</cite> жыйнактарынын англисче котормосунда.",
+  "lettersGo": "Анын каттары →",
+  "aboutAuthor": "Автор жөнүндө"
+ },
+ "tg": {
+  "lettersCount": "{0} нома",
+  "lettersCountOne": "{0} нома",
+  "writingsCount": "{0} навишта",
+  "writingsCountOne": "{0} навишта",
+  "fathersH": "Номаҳо ва навиштаҳои ҷамоати аввалин",
+  "fathersP": "Номаҳо ва навиштаҳои дигар аз асрҳои аввали масеҳият, дар тарҷумаҳои англисии <cite>Ante-Nicene Fathers</cite> ва <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Номаҳои ӯ →",
+  "aboutAuthor": "Дар бораи муаллиф"
+ },
+ "tk": {
+  "lettersCount": "{0} hat",
+  "lettersCountOne": "{0} hat",
+  "writingsCount": "{0} eser",
+  "writingsCountOne": "{0} eser",
+  "fathersH": "Irki ýygnagyň hatlary we eserleri",
+  "fathersP": "Mesihiligiň ilkinji asyrlaryndan galan hatlar we beýleki eserler, <cite>Ante-Nicene Fathers</cite> we <cite>Nicene and Post-Nicene Fathers</cite> toplumlaryndaky iňlisçe terjimelerde.",
+  "lettersGo": "Onuň hatlary →",
+  "aboutAuthor": "Awtor hakda"
  }
 }

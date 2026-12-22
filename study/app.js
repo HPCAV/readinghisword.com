@@ -17,6 +17,9 @@
   var I18N = window.RHWI18N || { lang: "en", t: function (k) { return k; }, defaultTr: function () { return ["KJV", "NIV", "NASB", "CSB", "BSB"]; },
     bookName: function (id, en) { return en; }, psalm: function () { return "Psalm"; }, onChange: function () {} };
   function T() { return I18N.t.apply(I18N, arguments); }
+  function trNoteUrl() { return (/^(uz|kk|ky|tg|tk)$/.test(I18N.lang) ? "/" + I18N.lang : "") + "/translations/"; }   // the note on our AI translations, in the reader's language where it exists
+  // Month names many browsers lack (Chrome has no Kyrgyz, Tajik or Turkmen dates)
+  var CA_DATES = {"uz": ["{d}-{m}, {y}", ["yanvar", "fevral", "mart", "aprel", "may", "iyun", "iyul", "avgust", "sentabr", "oktabr", "noyabr", "dekabr"]], "kk": ["{y} ж. {d} {m}", ["қаңтар", "ақпан", "наурыз", "сәуір", "мамыр", "маусым", "шілде", "тамыз", "қыркүйек", "қазан", "қараша", "желтоқсан"]], "ky": ["{y}-ж., {d}-{m}", ["январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"]], "tg": ["{d} {m} {y}", ["январ", "феврал", "март", "апрел", "май", "июн", "июл", "август", "сентябр", "октябр", "ноябр", "декабр"]], "tk": ["{d} {m} {y}", ["ýanwar", "fewral", "mart", "aprel", "maý", "iýun", "iýul", "awgust", "sentýabr", "oktýabr", "noýabr", "dekabr"]]};
   function dateLocale() { var l = I18N.lang || "en"; return l === "en" ? "en-US" : /^(ar|bn|my)$/.test(l) ? l + "-u-nu-latn" : l; }   // Latin digits, as elsewhere (Bengali and Burmese too)
   function initBooks() {   // all names and the canonical order come from meta.json (OT then NT), renamed for the interface language
     if (window.RHWRef && RHWRef.setPsalm) RHWRef.setPsalm(I18N.psalm());
@@ -651,6 +654,8 @@
       '<p class="lesson-meta">' + esc(T("fromLesson", fmtDate(l.d), l.p)) + ' · <a href="' + esc(url) + '">' + esc(T("fullOutline")) + "</a></p></div>";
   }
   function fmtDate(d, short) {
+    var ca = CA_DATES[I18N.lang], dp = /^(\d{4})-(\d\d)-(\d\d)/.exec(d);
+    if (ca && dp) return ca[0].replace("{d}", +dp[3]).replace("{m}", ca[1][+dp[2] - 1]).replace("{y}", dp[1]);
     return new Date(d + "T12:00:00").toLocaleDateString(dateLocale(), short ? { month: "short", day: "numeric", year: "numeric" } : { year: "numeric", month: "long", day: "numeric" });
   }
   /* Parallel accounts: a lesson on this chapter whose sections are all keyed to its other passage
@@ -1012,7 +1017,7 @@
   }
   function trcBar(body, cid) {
     if (cid !== "henry" || !trcHas(state.chapter) || !body || body.querySelector(".trc-bar")) return;
-    body.insertAdjacentHTML("afterbegin", '<p class="note trc-bar">' + (trcEn ? "" : '<a href="/translations/">' + esc(T("trcNote", trcLangName())) + "</a> · ") +
+    body.insertAdjacentHTML("afterbegin", '<p class="note trc-bar">' + (trcEn ? "" : '<a href="' + trNoteUrl() + '">' + esc(T("trcNote", trcLangName())) + "</a> · ") +
       '<button type="button" class="linkish">' + esc(trcEn ? T("trcShowTr", trcLangName()) : T("trcShowEn")) + "</button>" + (trcEn ? "" : " · " + trcCredit()).replace(/^ · $/, "") + "</p>");
     body.querySelector(".trc-bar button").addEventListener("click", function () {
       trcEn = !trcEn; store.set("mhEn", trcEn);
@@ -1249,11 +1254,11 @@
     { id: "OLCB", name: "Mokanda na Bomoi (Lingala Contemporary Bible)", live: true, lang: "ln", notice: "Biblica® Open Lingala Contemporary Bible © 2020 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "JUDSON", name: "မြန်မာ သမ္မာကျမ်းစာ (Judson Bible, 1835)", live: true, lang: "my", notice: "Judson Burmese Bible (1835): public domain." },
     // Our own AI translations of the whole Bible, public domain (Dick, Dec 22, 2026: "Publish all translated works"). Principles: /translations/
-    { id: "UZLV", name: "Muqaddas Kitob: RHW Oʻzbekcha “Ozodlik” tarjimasi (RHW Uzbek Liberty Version, 2026)", live: true, lang: "uz", notice: "Ibroniy, oromiy va yunon tillaridan sunʼiy intellekt (AI) yordamida qilingan yangi tarjima. Jamoat mulki (CC0): erkin oʻqing, nusxa oling va tarqating. · RHW Uzbek Liberty Version: a new AI translation from the Hebrew, Aramaic and Greek, essentially literal, public domain (CC0). How it was made: readinghisword.com/translations/" },
+    { id: "UZLV", name: "Muqaddas Kitob: oʻzbekcha RHW tarjimasi (RHW Uzbek Liberty Version, 2026)", live: true, lang: "uz", notice: "Ibroniy, oromiy va yunon tillaridan sunʼiy intellekt (AI) yordamida qilingan yangi tarjima. Jamoat mulki (CC0): erkin oʻqing, nusxa oling va tarqating. · RHW Uzbek Liberty Version: a new AI translation from the Hebrew, Aramaic and Greek, essentially literal, public domain (CC0). How it was made: readinghisword.com/translations/" },
     { id: "KKLV", name: "Киелі Кітап: RHW қазақша «Бостандық» аудармасы (RHW Kazakh Liberty Version, 2026)", live: true, lang: "kk", notice: "Еврей, арамей және грек тілдерінен жасанды интеллект (AI) көмегімен жасалған жаңа аударма. Қоғамдық игілік (CC0): еркін оқыңыз, көшіріңіз және таратыңыз. · RHW Kazakh Liberty Version: a new AI translation from the Hebrew, Aramaic and Greek, essentially literal, public domain (CC0). How it was made: readinghisword.com/translations/" },
     { id: "KYLV", name: "Ыйык Китеп: RHW кыргызча «Эркиндик» котормосу (RHW Kyrgyz Liberty Version, 2026)", live: true, lang: "ky", notice: "Еврей, арамей жана грек тилдеринен жасалма интеллект (AI) жардамы менен жасалган жаңы котормо. Коомдук менчик (CC0): эркин окуңуз, көчүрүңүз жана таратыңыз. · RHW Kyrgyz Liberty Version: a new AI translation from the Hebrew, Aramaic and Greek, essentially literal, public domain (CC0). How it was made: readinghisword.com/translations/" },
-    { id: "TGLV", name: "Китоби Муқаддас: Тарҷумаи тоҷикии RHW «Озодӣ» (RHW Tajik Liberty Version, 2026)", live: true, lang: "tg", notice: "Тарҷумаи нав аз забонҳои ибронӣ, оромӣ ва юнонӣ бо ёрии зеҳни сунъӣ (AI). Моликияти умумӣ (CC0): озодона хонед, нусха гиред ва паҳн кунед. · RHW Tajik Liberty Version: a new AI translation from the Hebrew, Aramaic and Greek, essentially literal, public domain (CC0). How it was made: readinghisword.com/translations/" },
-    { id: "TKLV", name: "Mukaddes Kitap: RHW türkmençe «Azatlyk» terjimesi (RHW Turkmen Liberty Version, 2026)", live: true, lang: "tk", notice: "Ýewreý, arameý we grek dillerinden emeli aň (AI) kömegi bilen edilen täze terjime. Jemgyýetçilik eýeçiligi (CC0): erkin okaň, göçüriň we ýaýradyň. · RHW Turkmen Liberty Version: a new AI translation from the Hebrew, Aramaic and Greek, essentially literal, public domain (CC0). How it was made: readinghisword.com/translations/" },
+    { id: "TGLV", name: "Китоби Муқаддас: Тарҷумаи тоҷикии RHW (RHW Tajik Liberty Version, 2026)", live: true, lang: "tg", notice: "Тарҷумаи нав аз забонҳои ибронӣ, оромӣ ва юнонӣ бо ёрии зеҳни сунъӣ (AI). Моликияти умумӣ (CC0): озодона хонед, нусха гиред ва паҳн кунед. · RHW Tajik Liberty Version: a new AI translation from the Hebrew, Aramaic and Greek, essentially literal, public domain (CC0). How it was made: readinghisword.com/translations/" },
+    { id: "TKLV", name: "Mukaddes Kitap: RHW türkmençe «Erkinlik» terjimesi (RHW Turkmen Liberty Version, 2026)", live: true, lang: "tk", notice: "Ýewreý, arameý we grek dillerinden emeli aň (AI) kömegi bilen edilen täze terjime. Jemgyýetçilik eýeçiligi (CC0): erkin okaň, göçüriň we ýaýradyň. · RHW Turkmen Liberty Version: a new AI translation from the Hebrew, Aramaic and Greek, essentially literal, public domain (CC0). How it was made: readinghisword.com/translations/" },
     { id: "RVR1995", name: "Reina-Valera 1995 (Spanish)", live: true, lang: "es",
       notice: "Texto bíblico: Reina-Valera 95® © Sociedades Bíblicas Unidas, 1995. Used by permission." },
     { id: "RVR1909", name: "Reina-Valera 1909 (Spanish)", live: true, lang: "es", notice: "Reina-Valera 1909: public domain." },
@@ -1397,7 +1402,7 @@
     var box = $("liveNotices"); if (!box) return;
     var notes = trList().map(function (id) {
       var t = LIVE.filter(function (x) { return x.id === id; })[0] || (meta.translations || []).filter(function (x) { return x.id === id; })[0];
-      return t && (t.notice || t.note) ? "<p>" + esc(t.notice || t.note).replace(/readinghisword\.com\/translations\//, '<a href="/translations/">$&</a>') + "</p>" : "";
+      return t && (t.notice || t.note) ? "<p>" + esc(t.notice || t.note).replace(/readinghisword\.com\/translations\//, '<a href="' + trNoteUrl() + '">$&</a>') + "</p>" : "";
     }).filter(Boolean);
     box.innerHTML = notes.join("");
     box.hidden = !notes.length;

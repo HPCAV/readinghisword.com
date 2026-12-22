@@ -514,3 +514,6 @@ html:not(.js) .js-only { display: none !important; }
 
 /* Printed pages carry the site's address (Dick, Dec 18, 2026); the page footer itself is hidden in print */
 @media print { body::after { content: "readinghisword.com"; display: block; margin-top: 18pt; padding-top: 6pt; border-top: 1px solid #ccc; text-align: center; font: 9pt Inter, system-ui, sans-serif; color: #555; } }
+
+/* long words in headings (Kazakh, Turkmen …) break rather than run off a phone screen */
+.prose h1, .prose h2 { overflow-wrap: anywhere; }

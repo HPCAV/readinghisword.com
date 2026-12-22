@@ -1,13 +1,302 @@
 {
-"en": {
-"title": "About our translations",
-"desc": "How the AI-assisted Bible translations, commentaries, sermons and outlines on Reading His Word were made, the principles they follow, and why anyone may use them freely.",
-"intro": "Some of the works on this site were translated for it with artificial intelligence (AI), so that people can read the Bible, and sound help in understanding it, in their own language. This page explains the principles those translations follow and how you may use them.",
-"sections": [
-{"h": "Public domain", "p": ["The translations made for this site are dedicated to the public domain (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>). You may read, copy, print, record, change, translate, give away or sell them, in whole or in part, without asking permission and without naming us.", "Where a commentary, sermon or outline quotes an existing Bible or other work that has its own terms, the quotation keeps those terms. The page names the Bible when credit is required."]},
-{"h": "The Liberty Version Bibles", "p": ["We made new translations of the whole Bible in languages where we could find no complete Bible that was free to copy and share: the RHW Uzbek, Kazakh, Kyrgyz, Tajik and Turkmen Liberty Versions. They follow these principles:"], "ul": ["<b>From the original languages.</b> The text is translated from the Hebrew, Aramaic and Greek, worked through word by word with public-domain and openly licensed study data. The public-domain Berean Standard Bible and King James Version served as guides to the meaning.", "<b>Essentially literal.</b> The translation stays as close to the words of the original as the language allows while still reading naturally. It keeps the original’s images and repetitions, and does not explain or paraphrase where a plain rendering is clear.", "<b>Consistent key words.</b> Important words, such as grace, covenant, righteousness, propitiation and flesh, are rendered the same way wherever the sense allows, so that readers can follow them through Scripture.", "<b>The name of God.</b> The divine name in the Old Testament (YHWH) has its own consistent rendering, distinct from the word for “Lord”.", "<b>The text translated.</b> The New Testament follows the modern critical Greek text. A few verses found only in later manuscripts, such as Matthew 17:21 and John 5:4, are left out, with the verse numbers unchanged.", "<b>A fresh translation.</b> No existing Bible in these languages was copied or adapted."]},
-{"h": "Commentaries, sermons and outlines", "ul": ["<b>Complete.</b> The whole work is translated (a few song lyrics quoted in the outlines remain in English). Nothing is shortened, softened or left out, even where an old author speaks harshly or where we would disagree with him.", "<b>Faithful to the author.</b> The translation says what the author said, in clear and dignified language, without adding comments of our own.", "<b>Scripture from real Bibles.</b> Verses are normally quoted from a published Bible in the reader’s language. Where an author’s point depends on particular words that Bible lacks, his own wording is translated.", "<b>The original stands.</b> The original text is on this site as well, and it is the authority wherever the two differ."]},
-{"h": "How they were made", "p": ["The translations were drafted by AI, working passage by passage under written rules and a glossary for each language. The Bibles were then checked verse by verse against the original-language data, and their key words, names and parallel passages were compared, in further passes that were also done by AI."]},
-{"h": "Help us improve them", "p": ["No translation is beyond improvement. If you find a mistake or a better word, please write to <a href=\"mailto:info@readinghisword.com\">info@readinghisword.com</a> with the language, the passage and your suggestion."]}
-]}
+ "en": {
+  "label": "Translations",
+  "title": "About our translations",
+  "desc": "How the AI-assisted Bible translations, commentaries, sermons and outlines on Reading His Word were made, the principles they follow, and why anyone may use them freely.",
+  "intro": "Some of the works on this site were translated for it with artificial intelligence (AI), so that people can read the Bible, and sound help in understanding it, in their own language. This page explains the principles those translations follow and how you may use them.",
+  "sections": [
+   {
+    "h": "Public domain",
+    "p": [
+     "The translations made for this site are dedicated to the public domain (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>). You may read, copy, print, record, change, translate, give away or sell them, in whole or in part, without asking permission and without naming us.",
+     "Where a commentary, sermon or outline quotes an existing Bible or other work that has its own terms, the quotation keeps those terms. The page names the Bible when credit is required."
+    ]
+   },
+   {
+    "h": "The Liberty Version Bibles",
+    "p": [
+     "We made new translations of the whole Bible in languages where we could find no complete Bible that was free to copy and share: the RHW Uzbek, Kazakh, Kyrgyz, Tajik and Turkmen Liberty Versions. They follow these principles:"
+    ],
+    "ul": [
+     "<b>From the original languages.</b> The text is translated from the Hebrew, Aramaic and Greek, worked through word by word with public-domain and openly licensed study data. The public-domain Berean Standard Bible and King James Version served as guides to the meaning.",
+     "<b>Essentially literal.</b> The translation stays as close to the words of the original as the language allows while still reading naturally. It keeps the original’s images and repetitions, and does not explain or paraphrase where a plain rendering is clear.",
+     "<b>Consistent key words.</b> Important words, such as grace, covenant, righteousness, propitiation and flesh, are rendered the same way wherever the sense allows, so that readers can follow them through Scripture.",
+     "<b>The name of God.</b> The divine name in the Old Testament (YHWH) has its own consistent rendering, distinct from the word for “Lord”.",
+     "<b>The text translated.</b> The New Testament follows the modern critical Greek text. A few verses found only in later manuscripts, such as Matthew 17:21 and John 5:4, are left out, with the verse numbers unchanged.",
+     "<b>A fresh translation.</b> No existing Bible in these languages was copied or adapted."
+    ]
+   },
+   {
+    "h": "Commentaries, sermons and outlines",
+    "ul": [
+     "<b>Complete.</b> The whole work is translated (a few song lyrics quoted in the outlines remain in English). Nothing is shortened, softened or left out, even where an old author speaks harshly or where we would disagree with him.",
+     "<b>Faithful to the author.</b> The translation says what the author said, in clear and dignified language, without adding comments of our own.",
+     "<b>Scripture from real Bibles.</b> Verses are normally quoted from a published Bible in the reader’s language. Where an author’s point depends on particular words that Bible lacks, his own wording is translated.",
+     "<b>The original stands.</b> The original text is on this site as well, and it is the authority wherever the two differ."
+    ]
+   },
+   {
+    "h": "How they were made",
+    "p": [
+     "The translations were drafted by AI, working passage by passage under written rules and a glossary for each language. The Bibles were then checked verse by verse against the original-language data, and their key words, names and parallel passages were compared, in further passes that were also done by AI."
+    ]
+   },
+   {
+    "h": "Help us improve them",
+    "p": [
+     "No translation is beyond improvement. If you find a mistake or a better word, please write to <a href=\"mailto:info@readinghisword.com\">info@readinghisword.com</a> with the language, the passage and your suggestion."
+    ]
+   }
+  ]
+ },
+ "uz": {
+  "label": "Tarjimalar",
+  "title": "Tarjimalarimiz haqida",
+  "desc": "«Uning Soʻzini oʻqish» saytidagi sunʼiy intellekt yordamida qilingan Muqaddas Kitob, sharh, vaʼz va konspekt tarjimalari qanday yaratilgani, qanday tamoyillarga amal qilgani va nega ulardan har kim erkin foydalana olishi haqida.",
+  "intro": "Bu saytdagi baʼzi asarlar odamlar Muqaddas Kitobni va uni tushunishga yordam beradigan ishonchli manbalarni oʻz tilida oʻqiy olishi uchun sunʼiy intellekt (SI) yordamida shu sayt uchun tarjima qilingan. Bu sahifada tarjimalar qanday tamoyillarga amal qilgani va ulardan qanday foydalanish mumkinligi tushuntiriladi.",
+  "sections": [
+   {
+    "h": "Jamoat mulki",
+    "p": [
+     "Bu sayt uchun qilingan tarjimalar jamoat mulkiga topshirilgan (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>). Ularni toʻliq yoki qisman oʻqishingiz, nusxalashingiz, chop etishingiz, audioga yozishingiz, oʻzgartirishingiz, tarjima qilishingiz, tekinga tarqatishingiz yoki sotishingiz mumkin; ruxsat soʻrash ham, bizni tilga olish ham shart emas.",
+     "Sharh, vaʼz yoki konspektda oʻz shartlariga ega boʻlgan mavjud Muqaddas Kitob tarjimasidan yoki boshqa asardan iqtibos keltirilsa, iqtibosga oʻsha shartlar amal qiladi. Manbani koʻrsatish talab qilinganda, sahifada Muqaddas Kitob tarjimasining nomi beriladi."
+    ]
+   },
+   {
+    "h": "Liberty Version Muqaddas Kitoblari",
+    "p": [
+     "Erkin nusxalash va ulashish mumkin boʻlgan toʻliq Muqaddas Kitobni topa olmagan tillar uchun butun Muqaddas Kitobni yangidan tarjima qildik: RHW oʻzbekcha, qozoqcha, qirgʻizcha, tojikcha va turkmancha Liberty Version. Ular quyidagi tamoyillarga amal qiladi:"
+    ],
+    "ul": [
+     "<b>Asl tillardan.</b> Matn ibroniy, oromiy va yunon tillaridan, jamoat mulki boʻlgan va ochiq litsenziyali tadqiqot maʼlumotlari yordamida soʻzma-soʻz ishlab chiqib tarjima qilingan. Maʼnoni aniqlashda jamoat mulki boʻlgan Berean Standard Bible va King James Version yoʻl koʻrsatuvchi boʻlib xizmat qilgan.",
+     "<b>Asosan soʻzma-soʻz.</b> Tarjima tabiiy oʻqiladigan boʻlib qolgani holda, til imkon bergan darajada asl matn soʻzlariga yaqin turadi. U asl matnning obrazlari va takrorlarini saqlaydi, oddiy tarjima tushunarli boʻlgan joyda izoh bermaydi va oʻz soʻzi bilan qayta hikoya qilmaydi.",
+     "<b>Muhim soʻzlar bir xil.</b> Inoyat, ahd, solihlik, kafforat va tan kabi muhim soʻzlar maʼno imkon bergan har bir joyda bir xil tarjima qilingan; shunda oʻquvchi ularni butun Muqaddas Yozuv boʻylab kuzata oladi.",
+     "<b>Xudoning ismi.</b> Eski Ahddagi ilohiy ism (YHWH) «Rabbiy» soʻzidan farqli, oʻzining doimiy tarjimasiga ega.",
+     "<b>Tarjima qilingan matn.</b> Yangi Ahd zamonaviy tanqidiy yunoncha matnga asoslangan. Faqat keyingi davr qoʻlyozmalarida uchraydigan bir necha oyat, masalan, Matto 17:21 va Yahyo 5:4, tushirib qoldirilgan, oyatlarning raqamlari esa oʻzgartirilmagan.",
+     "<b>Yangi tarjima.</b> Bu tillardagi mavjud Muqaddas Kitoblarning hech biridan koʻchirilmagan va hech biri moslashtirilmagan."
+    ]
+   },
+   {
+    "h": "Sharhlar, vaʼzlar va konspektlar",
+    "ul": [
+     "<b>Toʻliq.</b> Asar boshdan oxirigacha tarjima qilingan (konspektlarda keltirilgan bir necha qoʻshiq matni ingliz tilida qolgan). Eski muallif qattiq gapirgan yoki biz uning fikriga qoʻshilmaydigan joylarda ham hech narsa qisqartirilmagan, yumshatilmagan va tushirib qoldirilmagan.",
+     "<b>Muallifga sodiq.</b> Tarjima muallif aytganini tushunarli va munosib tilda beradi, oʻzimizdan izoh qoʻshmaymiz.",
+     "<b>Oyatlar mavjud Muqaddas Kitoblardan.</b> Oyatlar odatda oʻquvchining tilida nashr etilgan Muqaddas Kitobdan keltiriladi. Muallifning fikri oʻsha tarjimada yoʻq muayyan soʻzlarga bogʻliq boʻlsa, uning oʻz soʻzlari tarjima qilinadi.",
+     "<b>Asl matn ustun.</b> Asl matn ham shu saytda bor va ikkisi farq qilgan joyda asl matn hal qiluvchi hisoblanadi."
+    ]
+   },
+   {
+    "h": "Ular qanday yaratilgan",
+    "p": [
+     "Tarjimalarni sunʼiy intellekt yozma qoidalar va har bir til uchun tuzilgan atamalar lugʻati asosida parchama-parcha tayyorlagan. Keyin Muqaddas Kitob tarjimalari asl tillardagi maʼlumotlar bilan oyatma-oyat solishtirib tekshirilgan, muhim soʻzlar, ismlar va parallel parchalar taqqoslangan; bu qoʻshimcha tekshiruvlarni ham sunʼiy intellekt bajargan."
+    ]
+   },
+   {
+    "h": "Ularni yaxshilashga yordam bering",
+    "p": [
+     "Har qanday tarjimani yaxshilash mumkin. Xato yoki yaxshiroq soʻz topsangiz, <a href=\"mailto:info@readinghisword.com\">info@readinghisword.com</a> manziliga til, parcha va taklifingizni yozib yuboring."
+    ]
+   }
+  ]
+ },
+ "kk": {
+  "label": "Аудармалар",
+  "title": "Аудармаларымыз туралы",
+  "desc": "«Оның Сөзін оқу» сайтындағы Киелі Кітап аудармалары, түсіндірмелер, уағыздар мен конспектілер жасанды интеллект көмегімен қалай жасалды, қандай қағидаларға сүйенеді және неге оларды кез келген адам еркін пайдалана алады.",
+  "intro": "Адамдар Киелі Кітапты және оны түсінуге көмектесетін сенімді еңбектерді өз тілінде оқи алуы үшін, бұл сайттағы кейбір еңбектер жасанды интеллект (AI) көмегімен арнайы аударылды. Бұл бетте сол аудармалардың қағидалары және оларды қалай пайдалануға болатыны түсіндіріледі.",
+  "sections": [
+   {
+    "h": "Қоғамдық игілік",
+    "p": [
+     "Осы сайт үшін жасалған аудармалар қоғамдық игілікке берілген (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>). Оларды толық не ішінара оқуға, көшіруге, басып шығаруға, дыбысқа жазуға, өзгертуге, аударуға, тегін таратуға не сатуға болады; рұқсат сұраудың да, бізді атаудың да қажеті жоқ.",
+     "Түсіндірмеде, уағызда не конспектіде өз шарттары бар Киелі Кітап аудармасынан не басқа еңбектен дәйексөз келтірілсе, сол дәйексөздің шарттары сақталады. Дереккөзін көрсету талап етілсе, бетте Киелі Кітап аудармасының аты жазылады."
+    ]
+   },
+   {
+    "h": "«Бостандық» аудармалары (Liberty Version)",
+    "p": [
+     "Еркін көшіріп, таратуға болатын толық Киелі Кітап таба алмаған тілдерімізге біз бүкіл Киелі Кітапты жаңадан аудардық: RHW өзбек, қазақ, қырғыз, тәжік және түрікмен «Бостандық» аудармалары (Liberty Version). Олар мына қағидаларға сүйенеді:"
+    ],
+    "ul": [
+     "<b>Түпнұсқа тілдерден.</b> Мәтін еврей, арамей және грек тілдерінен, қоғамдық игіліктегі және ашық лицензиялы зерттеу деректерімен сөзбе-сөз қарап шығып аударылды. Мағынасын анықтауға қоғамдық игіліктегі Berean Standard Bible мен King James Version бағдар болды.",
+     "<b>Негізінен сөзбе-сөз.</b> Аударма табиғи оқыла отырып, тіл мүмкіндік бергенше түпнұсқа сөздеріне жақын болады. Ол түпнұсқаның бейнелері мен қайталауларын сақтайды және тура аудармасы түсінікті жерде мағынаны түсіндіріп не басқаша айтып бермейді.",
+     "<b>Негізгі сөздер бірізді.</b> Рақым, келісім, әділдік, күнәні өтейтін құрбандық және тән сияқты маңызды сөздер мағынасы мүмкіндік берген жердің бәрінде бірдей аударылады, сондықтан оқырман оларды бүкіл Киелі Жазба бойынша қадағалай алады.",
+     "<b>Құдайдың есімі.</b> Ескі Келісімдегі Құдайдың есімі (YHWH) «Ие» сөзінен бөлек, өзінің бірізді аудармасымен беріледі.",
+     "<b>Аударылған мәтін.</b> Жаңа Келісім қазіргі сыни грек мәтініне негізделген. Матай 17:21 және Жохан 5:4 сияқты тек кейінгі қолжазбаларда кездесетін бірнеше аят түсірілген, ал аят нөмірлері өзгертілмеген.",
+     "<b>Жаңа аударма.</b> Бұл тілдердегі бұрыннан бар ешбір Киелі Кітап көшірілген де, бейімделген де жоқ."
+    ]
+   },
+   {
+    "h": "Түсіндірмелер, уағыздар және конспектілер",
+    "ul": [
+     "<b>Толық.</b> Еңбек түгел аударылған (конспектілерде келтірілген бірнеше ән мәтіні ағылшынша қалған). Бұрынғы автор қатты сөйлеген немесе біз онымен келіспейтін жерлерде де ештеңе қысқартылмаған, жұмсартылмаған, түсіріп тасталмаған.",
+     "<b>Авторға адал.</b> Аударма автордың айтқанын анық әрі салиқалы тілмен жеткізеді, біз өз пікірімізді қоспаймыз.",
+     "<b>Аяттар нақты Киелі Кітаптардан.</b> Аяттар әдетте оқырманның тілінде жарияланған Киелі Кітаптан алынады. Автордың ойы сол аудармада жоқ белгілі бір сөздерге сүйенсе, оның өз сөздері аударылады.",
+     "<b>Түпнұсқаның күші сақталады.</b> Түпнұсқа мәтін де осы сайтта бар; екеуінің арасында айырмашылық болса, түпнұсқаға сүйену керек."
+    ]
+   },
+   {
+    "h": "Олар қалай жасалды",
+    "p": [
+     "Аудармалардың алғашқы нұсқасын жасанды интеллект әр тілге арналған жазбаша ережелер мен сөздікке сүйеніп, үзінді-үзіндісімен жасады. Содан кейін Киелі Кітап аудармалары түпнұсқа тілдердің деректерімен аят-аятымен салыстырылып, негізгі сөздері, есімдері мен параллель үзінділері тексерілді; бұл қосымша тексерулерді де жасанды интеллект жүргізді."
+    ]
+   },
+   {
+    "h": "Жақсартуға көмектесіңіз",
+    "p": [
+     "Кез келген аударманы жақсартуға болады. Қате не дәлірек сөз тапсаңыз, тілін, үзіндісін және ұсынысыңызды көрсетіп, <a href=\"mailto:info@readinghisword.com\">info@readinghisword.com</a> мекенжайына жазыңыз."
+    ]
+   }
+  ]
+ },
+ "ky": {
+  "label": "Котормолор",
+  "title": "Котормолорубуз жөнүндө",
+  "desc": "«Анын Сөзүн окуу» сайтындагы Ыйык Китептин, түшүндүрмөлөрдүн, насааттардын жана конспектилердин жасалма интеллект жардамы менен жасалган котормолору кантип жасалганы, кандай эрежелерге таянганы жана эмне үчүн аларды ар бир адам эркин колдоно алары.",
+  "intro": "Адамдар Ыйык Китепти жана аны түшүнүүгө жардам берген ишенимдүү эмгектерди өз тилинде окуй алсын деп, бул сайттагы айрым эмгектер жасалма интеллект (AI) менен которулган. Бул баракта ошол котормолор таянган эрежелер жана аларды кантип колдонсо болору түшүндүрүлөт.",
+  "sections": [
+   {
+    "h": "Коомдук менчик",
+    "p": [
+     "Бул сайт үчүн жасалган котормолор коомдук менчикке берилген (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>). Аларды толугу менен же бөлүп-бөлүп, уруксат сурабай жана биздин атыбызды атабай окусаңыз, көчүрсөңүз, басып чыгарсаңыз, үнгө жаздырсаңыз, өзгөртсөңүз, которсоңуз, бекер таратсаңыз же сатсаңыз болот.",
+     "Түшүндүрмөдө, насаатта же конспектиде өз шарттары бар Ыйык Китеп котормосунан же башка эмгектен цитата келтирилсе, ал цитатага ошол шарттар колдонулат. Булагын көрсөтүү талап кылынса, баракта ал котормонун аты жазылат."
+    ]
+   },
+   {
+    "h": "Ыйык Китептин «Эркиндик» котормолору (Liberty Version)",
+    "p": [
+     "Эркин көчүрүүгө жана бөлүшүүгө боло турган толук Ыйык Китеп таба албаган тилдерде биз бүт Ыйык Китептин жаңы котормолорун жасадык: RHW өзбекче, казакча, кыргызча, тажикче жана түркмөнчө «Эркиндик» котормолору. Алар төмөнкү эрежелерге таянат:"
+    ],
+    "ul": [
+     "<b>Түпнуска тилдерден.</b> Текст еврей, арамей жана грек тилдеринен которулган; ар бир сөз коомдук менчиктеги жана ачык лицензиялуу изилдөө маалыматтары менен талданган. Маанисин тактоодо коомдук менчиктеги Berean Standard Bible жана King James Version котормолору жол көрсөткүч болгон.",
+     "<b>Негизинен сөзмө-сөз.</b> Котормо табигый окулган бойдон, тил мүмкүндүк берген чекте түпнусканын сөздөрүнө жакын болот. Түпнусканын образдарын жана кайталоолорун сактайт, ал эми түз котормо түшүнүктүү болгон жерде түшүндүрбөйт жана башка сөз менен айтып бербейт.",
+     "<b>Негизги сөздөр бирдей которулат.</b> Ырайым, келишим, адилдик, каарды кайтаруучу курмандык жана эт сыяктуу маанилүү сөздөр мааниси жол берген жердин баарында бирдей которулган, ошондуктан окурман аларды бүт Ыйык Жазуу боюнча байкап чыга алат.",
+     "<b>Кудайдын аты.</b> Эски Келишимдеги Кудайдын аты (YHWH) дайыма бирдей берилет жана «Теңир» (Lord) деген сөздөн айырмаланып жазылат.",
+     "<b>Которулган текст.</b> Жаңы Келишим азыркы сын-илимий грек текстине таянат. Матай 17:21 жана Жакан 5:4 сыяктуу кийинки кол жазмаларда гана кездешкен бир нече аят киргизилген эмес, бирок аяттардын номерлери өзгөртүлгөн жок.",
+     "<b>Жаңы котормо.</b> Бул тилдердеги Ыйык Китептин мурунку котормолорунун бири да көчүрүлгөн же кайра иштелген эмес."
+    ]
+   },
+   {
+    "h": "Түшүндүрмөлөр, насааттар жана конспектилер",
+    "ul": [
+     "<b>Толук.</b> Эмгек толугу менен которулат (конспектилерде келтирилген айрым ырлардын сөздөрү гана англисче калат). Эски автор катуу сөз айткан же биз аны менен макул болбогон жерде да эч нерсе кыскартылбайт, жумшартылбайт жана калтырылбайт.",
+     "<b>Авторго ишенимдүү.</b> Котормо автор айтканды түшүнүктүү жана татыктуу тил менен жеткирет, биз өз пикирибизди кошпойбуз.",
+     "<b>Аяттар басылып чыккан Ыйык Китептен.</b> Аяттар, адатта, окурмандын тилинде жарыяланган Ыйык Китептен алынат. Автордун ою ал котормодо жок белгилүү бир сөздөргө таянса, автордун өз сөзү которулат.",
+     "<b>Түпнуска негиз бойдон калат.</b> Түпнуска текст да бул сайтта бар; экөө айырмаланган жерде түпнускага таянуу керек."
+    ]
+   },
+   {
+    "h": "Алар кантип жасалган",
+    "p": [
+     "Котормолордун алгачкы вариантын жасалма интеллект (AI) жазылган эрежелерге жана ар бир тил үчүн түзүлгөн глоссарийге таянып, үзүндү артынан үзүндү которуп даярдаган. Андан кийин Ыйык Китептин котормолору түпнуска тилдердин маалыматтары менен аят артынан аят салыштырылып текшерилген; негизги сөздөрү, ысымдары жана окшош үзүндүлөрү салыштырылган. Бул кошумча текшерүүлөрдү да жасалма интеллект аткарган."
+    ]
+   },
+   {
+    "h": "Аларды жакшыртууга жардам бериңиз",
+    "p": [
+     "Жакшыртууга мүмкүн болбогон котормо жок. Ката тапсаңыз же ылайыктуураак сөз билсеңиз, <a href=\"mailto:info@readinghisword.com\">info@readinghisword.com</a> дарегине тилди, үзүндүнү жана сунушуңузду жазып жибериңиз."
+    ]
+   }
+  ]
+ },
+ "tg": {
+  "label": "Тарҷумаҳо",
+  "title": "Дар бораи тарҷумаҳои мо",
+  "desc": "Тарҷумаҳои Китоби Муқаддас, тафсирҳо, мавъизаҳо ва конспектҳои «Хондани Каломи Ӯ», ки бо ёрии зеҳни сунъӣ анҷом шудаанд, чӣ гуна омода гардидаанд, ба кадом принсипҳо такя мекунанд ва чаро ҳар кас онҳоро озодона истифода бурда метавонад.",
+  "intro": "Баъзе аз асарҳои ин сомона барои он бо зеҳни сунъӣ (AI) тарҷума шудаанд, то мардум Китоби Муқаддас ва маводи боэътимод барои фаҳмидани онро ба забони худ хонда тавонанд. Дар ин саҳифа гуфта мешавад, ки он тарҷумаҳо ба кадом принсипҳо такя мекунанд ва шумо онҳоро чӣ гуна истифода бурда метавонед.",
+  "sections": [
+   {
+    "h": "Моликияти ҷамъиятӣ",
+    "p": [
+     "Тарҷумаҳое, ки барои ин сомона омода шудаанд, ба моликияти ҷамъиятӣ дода шудаанд (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>). Шумо метавонед онҳоро пурра ё қисман хонед, нусха бардоред, чоп кунед, бо овоз сабт кунед, тағйир диҳед, тарҷума кунед, ройгон диҳед ё фурӯшед, бе пурсидани иҷозат ва бе зикри номи мо.",
+     "Агар дар тафсир, мавъиза ё конспект аз тарҷумаи мавҷудаи Китоби Муқаддас ё асари дигаре, ки шартҳои худро дорад, иқтибос оварда шуда бошад, он иқтибос ҳамон шартҳоро нигоҳ медорад. Вақте ки зикри манбаъ талаб карда мешавад, дар саҳифа номи тарҷумаи Китоби Муқаддас оварда мешавад."
+    ]
+   },
+   {
+    "h": "Тарҷумаҳои Liberty Version",
+    "p": [
+     "Мо тамоми Китоби Муқаддасро аз нав ба забонҳое тарҷума кардем, ки барои онҳо ягон тарҷумаи пурраи барои нусхабардорӣ ва паҳнкунӣ озодро наёфтем: RHW Liberty Version ба забонҳои ӯзбекӣ, қазоқӣ, қирғизӣ, тоҷикӣ ва туркманӣ. Онҳо ба чунин принсипҳо такя мекунанд:"
+    ],
+    "ul": [
+     "<b>Аз забонҳои аслӣ.</b> Матн аз забонҳои ибрӣ, оромӣ ва юнонӣ тарҷума шудааст; ҳар калима бо ёрии маводи омӯзишие, ки моликияти ҷамъиятӣ аст ё литсензияи озод дорад, баррасӣ гардидааст. Тарҷумаҳои Berean Standard Bible ва King James Version, ки моликияти ҷамъиятӣ мебошанд, дар фаҳмидани маъно роҳнамо буданд.",
+     "<b>Асосан таҳтуллафзӣ.</b> Тарҷума то ҳадде ки забон иҷозат медиҳад ва хониш табиӣ мемонад, ба калимаҳои матни аслӣ наздик аст. Он образҳо ва такрорҳои матни аслиро нигоҳ медорад ва дар ҷое ки тарҷумаи сода фаҳмо аст, шарҳ намедиҳад ва бо суханони дигар баён намекунад.",
+     "<b>Калимаҳои калидии якхела.</b> Калимаҳои муҳим, аз қабили файз, аҳд, адолат, кафорат ва ҷисм, дар ҳар ҷое ки маъно имкон медиҳад, якхела тарҷума шудаанд, то хонандагон онҳоро дар саросари Навиштаҳо пайгирӣ карда тавонанд.",
+     "<b>Номи Худо.</b> Номи илоҳӣ дар Аҳди Қадим (YHWH) тарҷумаи доимии худро дорад, ки аз калимаи «Худованд» фарқ мекунад.",
+     "<b>Матни тарҷумашуда.</b> Аҳди Ҷадид ба матни муосири интиқодии юнонӣ такя мекунад. Чанд ояте, ки танҳо дар дастнависҳои баъдтар вомехӯранд, масалан Матто 17:21 ва Юҳанно 5:4, партофта шудаанд, вале рақамгузории оятҳо тағйир наёфтааст.",
+     "<b>Тарҷумаи нав.</b> Ягон тарҷумаи мавҷудаи Китоби Муқаддас ба ин забонҳо нусхабардорӣ ё мутобиқ карда нашудааст."
+    ]
+   },
+   {
+    "h": "Тафсирҳо, мавъизаҳо ва конспектҳо",
+    "ul": [
+     "<b>Пурра.</b> Тамоми асар тарҷума шудааст (матни чанд суруд, ки дар конспектҳо иқтибос шудаанд, ба забони англисӣ мондааст). Ҳеҷ чиз кӯтоҳ, нарм ё партофта нашудааст, ҳатто дар ҷое ки муаллифи қадима тунд сухан мегӯяд ё мо бо ӯ розӣ намебудем.",
+     "<b>Содиқ ба муаллиф.</b> Тарҷума он чиро мегӯяд, ки муаллиф гуфтааст, бо забони равшан ва боэҳтиром, бе иловаи шарҳи худи мо.",
+     "<b>Оятҳо аз тарҷумаҳои воқеии Китоби Муқаддас.</b> Оятҳо одатан аз тарҷумаи нашршудаи Китоби Муқаддас ба забони хонанда оварда мешаванд. Дар ҷое ки фикри муаллиф ба калимаҳои махсусе вобаста аст, ки дар он тарҷума нестанд, матни худи муаллиф тарҷума мешавад.",
+     "<b>Матни аслӣ эътибор дорад.</b> Матни аслӣ низ дар ин сомона ҳаст, ва дар ҳар ҷое ки онҳо фарқ кунанд, матни аслӣ ҳалкунанда аст."
+    ]
+   },
+   {
+    "h": "Онҳо чӣ гуна омода шудаанд",
+    "p": [
+     "Сиёҳнависи тарҷумаҳоро зеҳни сунъӣ омода кардааст, ки порча ба порча аз рӯи қоидаҳои хаттӣ ва луғатномаи ҳар забон кор мекард. Баъд тарҷумаҳои Китоби Муқаддас оят ба оят бо маводи забонҳои аслӣ санҷида шуданд ва калимаҳои калидӣ, номҳо ва порчаҳои мувозии онҳо дар давраҳои иловагӣ муқоиса гардиданд, ки онҳоро низ зеҳни сунъӣ анҷом додааст."
+    ]
+   },
+   {
+    "h": "Ба беҳтар кардани онҳо ёрӣ расонед",
+    "p": [
+     "Ҳеҷ тарҷумае нест, ки онро беҳтар кардан мумкин набошад. Агар хато ё калимаи беҳтаре ёбед, лутфан ба <a href=\"mailto:info@readinghisword.com\">info@readinghisword.com</a> нависед ва забон, порча ва пешниҳоди худро нишон диҳед."
+    ]
+   }
+  ]
+ },
+ "tk": {
+  "label": "Terjimeler",
+  "title": "Terjimelerimiz hakda",
+  "desc": "«Onuň Sözüni okamak» saýtyndaky Mukaddes Kitap terjimeleri, düşündirişler, wagyzlar we konspektler emeli aňyň (AI) kömegi bilen nähili taýýarlandy, haýsy ýörelgelere eýerýär we näme üçin olary her kim erkin ulanyp bilýär.",
+  "intro": "Bu saýtdaky eserleriň käbiri adamlar Mukaddes Kitaby we oňa düşünmäge kömek edýän ygtybarly eserleri öz dilinde okap bilsin diýlip, saýt üçin emeli aň (AI) arkaly terjime edildi. Bu sahypada şol terjimeleriň eýerýän ýörelgeleri we olary nähili ulanyp boljakdygy düşündirilýär.",
+  "sections": [
+   {
+    "h": "Jemgyýetçilik eýeçiligi",
+    "p": [
+     "Bu saýt üçin edilen terjimeler jemgyýetçilik eýeçiligine berlendir (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>). Siz olary dolulygyna ýa-da bölekleýin, rugsat soramazdan we adymyzy görkezmezden okap, göçürip, çap edip, sese ýazyp, üýtgedip, terjime edip, sowgat berip ýa-da satyp bilersiňiz.",
+     "Düşündirişde, wagyzda ýa-da konspektde öz şertleri bolan bar bolan Mukaddes Kitap terjimesinden ýa-da başga eserden sitata getirilse, şol sitata öz şertlerini saklaýar. Çeşmäni görkezmek talap edilende, sahypada Mukaddes Kitabyň haýsy terjimesidigi ýazylýar."
+    ]
+   },
+   {
+    "h": "Mukaddes Kitabyň «Erkinlik» terjimeleri (Liberty Version)",
+    "p": [
+     "Erkin göçürip we paýlaşyp bolýan doly Mukaddes Kitap tapmadyk dillerimizde biz tutuş Mukaddes Kitabyň täze terjimelerini taýýarladyk: RHW özbekçe, gazakça, gyrgyzça, täjikçe we türkmençe «Erkinlik» terjimeleri. Olar şu ýörelgelere eýerýär:"
+    ],
+    "ul": [
+     "<b>Asyl dillerden.</b> Tekst ýewreý, arameý we grek dillerinden terjime edildi we jemgyýetçilik eýeçiligindäki hem-de açyk ygtyýarnamaly öwreniş maglumatlary bilen sözme-söz işlenildi. Jemgyýetçilik eýeçiligindäki Berean Standard Bible we King James Version manysyna düşünmekde ugrukdyryjy boldy.",
+     "<b>Esasan sözme-söz.</b> Terjime diliň mümkinçilik berşine görä asyl nusganyň sözlerine ýakyn galýar, şol bir wagtda-da tebigy okalýar. Ol asyl nusgadaky keşpleri we gaýtalamalary saklaýar, göni terjimesi düşnükli bolan ýerde düşündiriş bermeýär we başga sözler bilen gürrüň bermeýär.",
+     "<b>Esasy sözler birmeňzeş.</b> Merhemet, äht, dogruçyllyk, gazap ýatyryjy gurban we ten ýaly möhüm sözler manysy ýol berýän ähli ýerlerde birmeňzeş terjime edilýär. Şeýlelikde, okyjylar olary tutuş Mukaddes Ýazgylarda yzarlap bilýär.",
+     "<b>Hudaýyň ady.</b> Köne Ähtdäki Hudaýyň ady (YHWH) «Hojaýyn» sözünden tapawutlanýan, hemişe birmeňzeş öz terjimesine eýedir.",
+     "<b>Terjime edilen tekst.</b> Täze Äht häzirki zaman tankydy grek tekstine esaslanýar. Matta 17:21 we Ýahýa 5:4 ýaly diňe soňky golýazmalarda duş gelýän birnäçe aýat goýberildi, aýatlaryň belgileri bolsa üýtgedilmedi.",
+     "<b>Täze terjime.</b> Bu dillerdäki bar bolan hiç bir Mukaddes Kitap terjimesi göçürilmedi ýa-da uýgunlaşdyrylmady."
+    ]
+   },
+   {
+    "h": "Düşündirişler, wagyzlar we konspektler",
+    "ul": [
+     "<b>Doly.</b> Eser dolulygyna terjime edildi (konspektlerde getirilen birnäçe aýdym sözleri iňlis dilinde galýar). Köne awtoryň gaty sözlän ýa-da biziň onuň bilen ylalaşmajak ýerlerimizde-de hiç zat gysgaldylmady, ýumşadylmady ýa-da goýberilmedi.",
+     "<b>Awtora wepaly.</b> Terjime awtoryň aýdanyny öz düşündirişlerimizi goşmazdan, düşnükli we mertebeli dilde aýdýar.",
+     "<b>Aýatlar hakyky Mukaddes Kitaplardan.</b> Aýatlar adatça okyjynyň dilinde neşir edilen Mukaddes Kitapdan getirilýär. Awtoryň pikiri şol Mukaddes Kitapda ýok bolan anyk sözlere bagly bolsa, onuň öz sözleri terjime edilýär.",
+     "<b>Asyl nusga esasydyr.</b> Asyl tekst hem bu saýtda bar we ikisi tapawutlanýan ýerlerde asyl nusga esas bolup durýar."
+    ]
+   },
+   {
+    "h": "Olar nähili taýýarlandy",
+    "p": [
+     "Terjimeleriň garalamasyny emeli aň (AI) her dil üçin ýazylan düzgünler we sözlük esasynda parçama-parça taýýarlady. Soňra Mukaddes Kitap terjimeleri asyl dilleriň maglumatlary bilen aýatma-aýat barlandy, esasy sözleri, atlary we meňzeş ýerleri deňeşdirildi. Bu goşmaça barlaglary hem emeli aň geçirdi."
+    ]
+   },
+   {
+    "h": "Olary gowulandyrmaga kömek ediň",
+    "p": [
+     "Gowulandyryp bolmajak terjime ýokdur. Ýalňyşlyk ýa-da has gowy söz tapsaňyz, dili, parçany we teklibiňizi görkezip, <a href=\"mailto:info@readinghisword.com\">info@readinghisword.com</a> salgysyna ýazyň."
+    ]
+   }
+  ]
+ }
 }

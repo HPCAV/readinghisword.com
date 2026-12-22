@@ -35,7 +35,7 @@ const STATIC_FILES = ['style.css', 'site.js', 'config.js', 'favicon.svg', 'favic
   'icon-512.png', 'favicon.ico', 'manifest.json', 'dick-clark.jpg', 'LICENSE',
   'icons/icon-96.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png', 'icons/maskable-512.png',
   // email header graphics, one per language (backend/Code.gs EMAIL_HEADERS_)
-  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-zh-tw.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-ru.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-am.png', 'email/header-yo.png', 'email/header-ar.png', 'email/header-tl.png', 'email/header-ug.png', 'email/header-bn.png', 'email/header-ha.png', 'email/header-ln.png', 'email/header-my.png'];
+  'email/header-en.png', 'email/header-es.png', 'email/header-fr.png', 'email/header-de.png', 'email/header-zh.png', 'email/header-zh-tw.png', 'email/header-pt.png', 'email/header-pt-pt.png', 'email/header-it.png', 'email/header-nl.png', 'email/header-pl.png', 'email/header-uk.png', 'email/header-ru.png', 'email/header-vi.png', 'email/header-sw.png', 'email/header-ht.png', 'email/header-hi.png', 'email/header-ta.png', 'email/header-te.png', 'email/header-ko.png', 'email/header-am.png', 'email/header-yo.png', 'email/header-ar.png', 'email/header-tl.png', 'email/header-ug.png', 'email/header-bn.png', 'email/header-ha.png', 'email/header-ln.png', 'email/header-my.png', 'email/header-tk.png', 'email/header-tg.png', 'email/header-ky.png', 'email/header-kk.png', 'email/header-uz.png'];
 // The whole site is one installable app: /manifest.json and /sw.js (scope /) cover /, /lessons/, /series/ and
 // /study/ (the Study Tools, deployed separately to the same docroot; nothing here writes or deletes /study/).
 
@@ -448,7 +448,7 @@ ${body}
     <div class="wrap">
       <p>${esc(S.psalm)} — ${esc(S.psalmCite)}</p>
       <p class="muted">${fmt(S.cc0Footer.replace('{cc0}', CC0))}</p>
-      <p class="muted">${fmt(S.appFooter, esc(S.brand))} · <a href="${P}/subscribe/">${esc(S.byEmail)}</a> · <a href="/privacy/"${lang === 'en' ? '' : ' hreflang="en"'}>${esc(PRIVACY_LABEL[lang] || 'Privacy')}</a> · ${lang === 'en' ? '<a href="/translations/">Translations</a> · ' : ''}<a href="/app/"${lang === 'en' ? '' : ' hreflang="en"'}>Android app (beta)</a></p>
+      <p class="muted">${fmt(S.appFooter, esc(S.brand))} · <a href="${P}/subscribe/">${esc(S.byEmail)}</a> · <a href="/privacy/"${lang === 'en' ? '' : ' hreflang="en"'}>${esc(PRIVACY_LABEL[lang] || 'Privacy')}</a> · ${TRANS_NOTE[lang] ? `<a href="${P}/translations/">${esc(TRANS_NOTE[lang].label)}</a> · ` : ''}<a href="/app/"${lang === 'en' ? '' : ' hreflang="en"'}>Android app (beta)</a></p>
     </div>
   </footer>
 
@@ -535,6 +535,11 @@ const AUTHOR_LINK = {
   ha: 'Game da marubucin, Dick Clark →',
   ln: 'Mpo na mokomi, Dick Clark →',
   my: 'စာရေးသူအကြောင်း: Dick Clark →',
+  tk: "Awtor hakda: Dick Clark →",
+  tg: "Дар бораи муаллиф: Dick Clark →",
+  ky: "Автор жөнүндө: Dick Clark →",
+  kk: "Автор туралы: Dick Clark →",
+  uz: "Muallif haqida: Dick Clark →",
 };
 function lessonsPage(lib, all, lang = 'en') {
   const S = strings(lang);
@@ -823,7 +828,7 @@ function trLessonPage(l, lang, prev, next) {
   const title = trMain(l, lang);
   const body = `<div class="page-head"><div class="crumbs"><a href="${P}/lessons/">${esc(S.lessons)}</a> › <a href="${P}/series/${esc(l.seriesSlug)}/" lang="en">${esc(l.series)}</a></div>` +
     `<h1>${esc(title)}</h1><p><time datetime="${esc(l.date)}">${esc(dateIn(lang, l.date))}</time></p>` +
-    `<p class="muted small tr-note"><a href="/translations/">${esc(T.note)}</a> <a href="${l.url}" hreflang="en">${esc(T.english)} ${RTL.has(lang) ? '←' : '→'}</a></p></div>` +
+    `<p class="muted small tr-note"><a href="${TRANS_NOTE[lang] ? P : ''}/translations/">${esc(T.note)}</a> <a href="${l.url}" hreflang="en">${esc(T.english)} ${RTL.has(lang) ? '←' : '→'}</a></p></div>` +
     `<div class="reader">${l.tr[lang]}` +
     '<aside class="side">' +
     (pn ? `<div class="card pn"><h4>${esc(T.inSeries)}</h4>${pn}</div>` : '') +
@@ -1016,7 +1021,7 @@ function resourcePage(id, r, lib) {
 }
 
 /** Privacy (Dec 19, 2026): required for the Google Play listing; covers the website, the email plans and the Android app. English only. */
-const PRIVACY_LABEL = { en: 'Privacy', es: 'Privacidad', 'pt-PT': 'Privacidade', pt: 'Privacidade', fr: 'Confidentialité', it: 'Privacy', de: 'Datenschutz', nl: 'Privacy', pl: 'Prywatność', uk: 'Конфіденційність', ru: 'Конфиденциальность', ht: 'Konfidansyalite', sw: 'Faragha', am: 'ግላዊነት', yo: 'Àṣírí', ar: 'الخصوصية', ug: 'شەخسىيەت', hi: 'गोपनीयता', ta: 'தனியுரிமை', te: 'గోప్యత', zh: '隐私', 'zh-TW': '隱私', ko: '개인정보', vi: 'Quyền riêng tư', tl: 'Privacy', bn: 'গোপনীয়তা', ha: 'Sirri', my: 'ကိုယ်ရေးအချက်အလက်' };
+const PRIVACY_LABEL = { tk: "Gizlinlik", tg: "Махфият", ky: "Купуялуулук", kk: "Құпиялық", uz: "Maxfiylik", en: 'Privacy', es: 'Privacidad', 'pt-PT': 'Privacidade', pt: 'Privacidade', fr: 'Confidentialité', it: 'Privacy', de: 'Datenschutz', nl: 'Privacy', pl: 'Prywatność', uk: 'Конфіденційність', ru: 'Конфиденциальность', ht: 'Konfidansyalite', sw: 'Faragha', am: 'ግላዊነት', yo: 'Àṣírí', ar: 'الخصوصية', ug: 'شەخسىيەت', hi: 'गोपनीयता', ta: 'தனியுரிமை', te: 'గోప్యత', zh: '隐私', 'zh-TW': '隱私', ko: '개인정보', vi: 'Quyền riêng tư', tl: 'Privacy', bn: 'গোপনীয়তা', ha: 'Sirri', my: 'ကိုယ်ရေးအချက်အလက်' };
 function privacyPage() {
   const sec = (h, ...ps) => `<h2 class="about-h">${h}</h2>` + ps.map((x) => (x.startsWith('<ul') ? x : `<p>${x}</p>`)).join('');
   const body = '<article class="card prose"><h1>Privacy</h1>' +
@@ -1046,11 +1051,11 @@ function privacyPage() {
 
 /** How the AI translations were made, and that they are public domain (Dick, Dec 22, 2026). Text: build/translations-note.json, one entry per language. */
 const TRANS_NOTE = JSON.parse(await readFile(new URL('./translations-note.json', import.meta.url), 'utf8'));
-function translationsPage() {
-  const N = TRANS_NOTE.en;
+function translationsPage(lang = 'en') {
+  const N = TRANS_NOTE[lang];
   const body = `<article class="card prose"><h1>${N.title}</h1><p>${N.intro}</p>` + N.sections.map((x) => `<h2 class="about-h">${x.h}</h2>` +
     (x.p || []).map((p) => `<p>${p}</p>`).join('') + (x.ul ? `<ul>${x.ul.map((li) => `<li>${li}</li>`).join('')}</ul>` : '')).join('') + '</article>';
-  return layout({ path: '/translations/', title: N.title, body, description: N.desc });
+  return layout({ lang, path: prefix(lang) + '/translations/', title: N.title, body, description: N.desc });
 }
 
 function notFoundPage() {
@@ -1133,7 +1138,7 @@ async function main() {
   await write('/unsubscribe/', tokenPage('unsubscribe'));
   await write('/404.html', notFoundPage());
   await write('/privacy/', privacyPage());
-  await write('/translations/', translationsPage());
+  for (const l of Object.keys(TRANS_NOTE)) await write(prefix(l) + '/translations/', translationsPage(l));
   // The Android beta download: /app/ and /app/beta/ (build/app-beta.mjs).
   await writeAppBeta({ out: OUT, cacheDir: join(ROOT, '.cache'), layout, esc });
 
@@ -1204,7 +1209,7 @@ async function main() {
   const lastmod = (l) => (l.modified ? new Date(Number(l.modified)).toISOString().slice(0, 10) : l.date);
   const newest = all.map(lastmod).filter(Boolean).sort().pop();
   const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/sermons/'], [prefix(code) + '/subscribe/'], [prefix(code) + '/good-news/']])
-    .concat([['/study/'], ['/privacy/'], ['/translations/'], ['/app/']])
+    .concat([['/study/'], ['/privacy/'], ...Object.keys(TRANS_NOTE).map((l) => [prefix(l) + '/translations/']), ['/app/']])
     .concat(lib.series.map((s) => [`/series/${s.slug}/`, s.lessons.map(lastmod).filter(Boolean).sort().pop()]))
     .concat(all.map((l) => [l.url, lastmod(l)]))
     .concat([...TR_PAGES.values()].flatMap((m) => Object.values(m)).map((u) => [u]))

@@ -280,7 +280,7 @@ PORTRAITS = {
 # langpacks/bios/<code>.json (translations, same structure). Chrome (brand, menu, Psalm, CC0 line) from i18n.js.
 LP = '/home/claude/langpacks'
 UI = json.load(open(f'{LP}/ui-all.json'))
-SERMONS_LABEL = {'en': 'Sermons', 'es': 'Sermones', 'fr': 'Sermons', 'de': 'Predigten', 'zh': '讲道', 'pt': 'Sermões', 'pt-PT': 'Sermões', 'it': 'Sermoni', 'nl': 'Preken', 'pl': 'Kazania', 'uk': 'Проповіді', 'vi': 'Bài giảng', 'sw': 'Mahubiri', 'ht': 'Prèch', 'hi': 'उपदेश', 'ar': 'عظات', 'am': 'ስብከቶች', 'ta': 'பிரசங்கங்கள்', 'te': 'ప్రసంగాలు', 'ko': '설교', 'zh-TW': '講道', 'yo': 'Ìwàásù', 'tl': 'Mga Sermon', 'ru': 'Проповеди', 'ug': 'ۋەزلەر', 'bn': 'উপদেশ', 'ha': 'Wa’azozi', 'ln': 'Masakoli', 'my': 'တရားဒေသနာများ'}
+SERMONS_LABEL = {'tk': 'Wagyzlar', 'tg': 'Мавъизаҳо', 'ky': 'Насааттар', 'kk': 'Уағыздар', 'uz': 'Vaʼzlar', 'en': 'Sermons', 'es': 'Sermones', 'fr': 'Sermons', 'de': 'Predigten', 'zh': '讲道', 'pt': 'Sermões', 'pt-PT': 'Sermões', 'it': 'Sermoni', 'nl': 'Preken', 'pl': 'Kazania', 'uk': 'Проповіді', 'vi': 'Bài giảng', 'sw': 'Mahubiri', 'ht': 'Prèch', 'hi': 'उपदेश', 'ar': 'عظات', 'am': 'ስብከቶች', 'ta': 'பிரசங்கங்கள்', 'te': 'ప్రసంగాలు', 'ko': '설교', 'zh-TW': '講道', 'yo': 'Ìwàásù', 'tl': 'Mga Sermon', 'ru': 'Проповеди', 'ug': 'ۋەزلەر', 'bn': 'উপদেশ', 'ha': 'Wa’azozi', 'ln': 'Masakoli', 'my': 'တရားဒေသနာများ'}
 NAMES_EN = {b['id']: b['name'] for b in BOOKS}
 
 def export_en():

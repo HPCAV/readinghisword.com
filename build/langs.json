@@ -96,6 +96,31 @@
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#0099D8\"/><text x=\"10.5\" y=\"9.3\" font-size=\"7.2\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"ug\">ئۇيغۇر</text></svg>"
   },
   {
+   "code": "uz",
+   "name": "Oʻzbekcha",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.4H0V2a2 2 0 0 1 2-2z\" fill=\"#0099b5\"/><path d=\"M0 11.6h21v0.4a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#1eb53a\"/><path d=\"M0 2.4h21v0.45H0zM0 11.15h21v0.45H0z\" fill=\"#ce1126\"/><text x=\"10.5\" y=\"9.7\" font-size=\"7.4\" text-anchor=\"middle\" fill=\"#0072a3\" font-family=\"Inter, 'Noto Sans', sans-serif\" font-weight=\"700\" lang=\"uz\">UZ</text></svg>"
+  },
+  {
+   "code": "kk",
+   "name": "Қазақша",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#00afca\"/><text x=\"10.5\" y=\"9.7\" font-size=\"7.4\" text-anchor=\"middle\" fill=\"#fec50c\" font-family=\"Inter, 'Noto Sans', sans-serif\" font-weight=\"700\" lang=\"kk\">ҚАЗ</text></svg>"
+  },
+  {
+   "code": "ky",
+   "name": "Кыргызча",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#e8112d\"/><text x=\"10.5\" y=\"9.7\" font-size=\"7.4\" text-anchor=\"middle\" fill=\"#ffef00\" font-family=\"Inter, 'Noto Sans', sans-serif\" font-weight=\"700\" lang=\"ky\">КЫР</text></svg>"
+  },
+  {
+   "code": "tg",
+   "name": "Тоҷикӣ",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.4H0V2a2 2 0 0 1 2-2z\" fill=\"#cc0000\"/><path d=\"M0 11.6h21v0.4a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#006600\"/><text x=\"10.5\" y=\"9.7\" font-size=\"7.1\" text-anchor=\"middle\" fill=\"#cc0000\" font-family=\"Inter, 'Noto Sans', sans-serif\" font-weight=\"700\" lang=\"tg\">ТОҶ</text></svg>"
+  },
+  {
+   "code": "tk",
+   "name": "Türkmençe",
+   "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#00843d\"/><path d=\"M3 0h3.4v14H3z\" fill=\"#ca3745\"/><text x=\"13.4\" y=\"9.9\" font-size=\"7.9\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"Inter, 'Noto Sans', sans-serif\" font-weight=\"700\" lang=\"tk\">TK</text></svg>"
+  },
+  {
    "code": "hi",
    "name": "हिन्दी",
    "flag": "<svg viewBox=\"0 0 21 14\" width=\"21\" height=\"14\" aria-hidden=\"true\"><rect width=\"21\" height=\"14\" rx=\"2\" fill=\"#fff\"/><path d=\"M2 0h17a2 2 0 0 1 2 2v0.3999999999999999H0V2a2 2 0 0 1 2-2z\" fill=\"#ff9933\"/><path d=\"M0 11.6h21V12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z\" fill=\"#138808\"/><text x=\"10.5\" y=\"9.3\" font-size=\"7.45\" text-anchor=\"middle\" fill=\"#000080\" font-family=\"Inter, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans SC', 'Noto Sans TC', sans-serif\" font-weight=\"700\" lang=\"hi\">हिन्दी</text></svg>"
@@ -726,6 +751,106 @@
     "Rom": "ရောမဩဝါဒစာ"
    },
    "psalmWord": "ဆာလံ"
+  },
+  "uz": {
+   "brand": "Uning Soʻzini oʻqish",
+   "badge": "Oʻrganish",
+   "home": "Bosh sahifa",
+   "studyTools": "Oʻrganish vositalari",
+   "lessons": "Darslar",
+   "about": "Sayt haqida",
+   "langLabel": "Til",
+   "refPh": "Yahyo 3:16, Ibt 1, Rim 8:28–39",
+   "psalm": "«Soʻzing oyogʻimga chiroq, soʻqmogʻimga yorugʻlikdir.»",
+   "psalmCite": "Zabur 119:105 (UZLV)",
+   "getApp": "Ilovani oʻrnatish",
+   "readingPlan": "Oʻqish rejasi",
+   "books": {
+    "Psa": "Zabur",
+    "Jhn": "Yahyo",
+    "Rom": "Rimliklarga"
+   },
+   "psalmWord": "Zabur"
+  },
+  "kk": {
+   "brand": "Оның Сөзін оқу",
+   "badge": "Зерттеу",
+   "home": "Басты бет",
+   "studyTools": "Зерттеу құралдары",
+   "lessons": "Сабақтар",
+   "about": "Сайт туралы",
+   "langLabel": "Тіл",
+   "refPh": "Жохан 3:16, Жар 1, Рим 8:28–39",
+   "psalm": "«Сенің сөзің — аяғыма шырақ, соқпағыма жарық.»",
+   "psalmCite": "Забур 119:105 (KKLV)",
+   "getApp": "Қолданбаны алу",
+   "readingPlan": "Оқу жоспары",
+   "books": {
+    "Psa": "Забур",
+    "Jhn": "Жохан",
+    "Rom": "Римдіктерге"
+   },
+   "psalmWord": "Забур"
+  },
+  "ky": {
+   "brand": "Анын Сөзүн окуу",
+   "badge": "Изилдөө",
+   "home": "Башкы бет",
+   "studyTools": "Изилдөө куралдары",
+   "lessons": "Сабактар",
+   "about": "Биз жөнүндө",
+   "langLabel": "Тил",
+   "refPh": "Жакан 3:16, Баш 1, Рим 8:28–39",
+   "psalm": "«Сенин сөзүң – бутума чырак, чыйырыма жарык.»",
+   "psalmCite": "Забур 119:105 (KYLV)",
+   "getApp": "Колдонмону алуу",
+   "readingPlan": "Окуу планы",
+   "books": {
+    "Psa": "Забур",
+    "Jhn": "Жакан",
+    "Rom": "Римдиктерге"
+   },
+   "psalmWord": "Забур"
+  },
+  "tg": {
+   "brand": "Хондани Каломи Ӯ",
+   "badge": "Омӯзиш",
+   "home": "Саҳифаи асосӣ",
+   "studyTools": "Абзорҳои омӯзиш",
+   "lessons": "Дарсҳо",
+   "about": "Дар бораи мо",
+   "langLabel": "Забон",
+   "refPh": "Юҳанно 3:16, Ҳас 1, Рум 8:28–39",
+   "psalm": "«Каломи ту чароғи пойҳои ман ва нури роҳи ман аст.»",
+   "psalmCite": "Забур 119:105 (TGLV)",
+   "getApp": "Гирифтани барнома",
+   "readingPlan": "Нақшаи хониш",
+   "books": {
+    "Psa": "Забур",
+    "Jhn": "Юҳанно",
+    "Rom": "Румиён"
+   },
+   "psalmWord": "Забур"
+  },
+  "tk": {
+   "brand": "Onuň Sözüni okamak",
+   "badge": "Öwreniş",
+   "home": "Baş sahypa",
+   "studyTools": "Öwreniş gurallary",
+   "lessons": "Sapaklar",
+   "about": "Saýt hakda",
+   "langLabel": "Dil",
+   "refPh": "Ýahýa 3:16, Gel 1, Rim 8:28–39",
+   "psalm": "«Seniň sözüň aýagyma çyra, ýodama nurdur.»",
+   "psalmCite": "Zebur 119:105 (TKLV)",
+   "getApp": "Programmany almak",
+   "readingPlan": "Okaýyş meýilnamasy",
+   "books": {
+    "Psa": "Zebur",
+    "Jhn": "Ýahýa",
+    "Rom": "Rimliler"
+   },
+   "psalmWord": "Zebur"
   }
  }
 }
