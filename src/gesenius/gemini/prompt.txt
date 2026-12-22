@@ -31,32 +31,38 @@ Italic slants; letter-spaced type is upright with gaps between letters. Don't co
 SCRIPTS AND CHARACTERS
 - Hebrew: full Unicode with every vowel point and dagesh that is printed. Do not add, drop or "correct" pointing, and do not normalize to the Masoretic text you know: Gesenius sometimes prints unusual pointing or Kethiv forms. Maqqef is ־. Write Kethiv/Qere notes like (כ׳) as printed.
 - YOUR KNOWN MISTAKES on this book, found by proofreading your drafts against the scans (latest first). Do not repeat them:
-  * LISTS OF HEBREW (or Syriac, Arabic) WORDS SEPARATED BY COMMAS: your most frequent error on leaves 174–175 (7 fixes). The English line runs left to right, and so does a comma list inside it: the FIRST word to write is the LEFTMOST one, the one right after the English word before the list, and each comma comes straight after its word, then a space: “A, B, C”. Never write “B ,A” (comma glued to the next word): that is the list copied backwards. Before → after:
-    (see מִגְבָּעָה, גִּבְעֹל, גָּבִיעַ) → (see גָּבִיעַ, גִּבְעֹל, מִגְבָּעָה)   (printed left to right: גָּבִיעַ, then גִּבְעֹל, then מִגְבָּעָה)
-    also מִגְבָּעָה, גָּבִיעַ.] → also גָּבִיעַ, מִגְבָּעָה.]
+  * LISTS OF HEBREW (or Syriac, Arabic) WORDS SEPARATED BY COMMAS: 7 fixes on leaves 174–175. The English line runs left to right, and so does a comma list inside it: the FIRST word to write is the LEFTMOST one, the one right after the English word before the list, and each comma comes straight after its word, then a space: “A, B, C”. Never write “B ,A” (comma glued to the next word): that is the list copied backwards. Before → after:
+    (see מִגְבָּעָה, גִּבְעֹל, גָּבִיעַ) → (see גָּבִיעַ, גִּבְעֹל, מִגְבָּעָה)
     proper names (חֲכִילָה, גָּרֵב, אַמָּה) → proper names (אַמָּה, גָּרֵב, חֲכִילָה)
     compare חַרְגֹּל ,כַּרְמֶל (from → compare כַּרְמֶל, חַרְגֹּל (from
-    synn. הֶחֱזִיק ,הֶאֱמִיץ and → synn. הֶאֱמִיץ, הֶחֱזִיק and
     Syr. ܓܒܰܪ ,ܐܶܬܓܰܒܰܪ → Syr. ܓܒܰܪ, ܐܶܬܓܰܒܰܪ
+    Gen. 30:11. בְּגָד, כתיב. → Gen. 30:11. כתיב, בְּגָד.   (leaf 176)
     A run of Hebrew WITHOUT commas (a quoted verse or phrase) is different: it reads right to left as one Hebrew sentence, as you already do: הַר־גַּבְנֻנִּים הַר־בָּשָׁן “a mountain of summits…”.
   * LETTER-SPACING (leaf 174: 2 fixes; 175: 6; 173: 7). Almost every English translation in double quotes “…” has spaced words: the ones that translate the headword or root. Look for the gaps in EVERY quotation:
-    1. THE KEY WORD, often the last word: leaf 175 missed “the flax in the <span class="sp">corolla</span>,”; “to exert one’s <span class="sp">strength</span>.”; “he shall <span class="sp">confirm</span> a covenant”; “with the casting of a <span class="sp">man</span>,”; “<span class="sp">each</span> one shall go on”. Leaf 173: “its <span class="sp">border</span>.”
+    1. THE KEY WORD, often the last word: leaf 176 missed “the stream of <span class="sp">Gad</span>,”; “he shall <span class="sp">confirm</span> a covenant”; “<span class="sp">each</span> one shall go on”.
     2. PROPER NAMES: the meaning of a name in (“…”) after the headword is usually spaced: (“<span class="sp">an exactor of tribute</span>”), (“<span class="sp">hill</span>”). But check the gaps: leaf 175 printed (“pertaining to a hill,”) plain.
-    3. ONLY THE GAPPED LETTERS: close the span where the gaps stop. Leaf 174: “<span class="sp">wreathen</span> chains, with twisted work” (you spaced the whole clause; twice). Leaf 173: “<span class="sp">mighty</span> deeds of God”.
-  * ITALIC vs ROMAN (174: 5; 175: 3). Italic marks ONLY the short English gloss, and it usually STOPS at the first comma or word after the gloss. Before → after:
-    <i>wreathen work, like a rope twisted and wreathed</i> → <i>wreathen work</i>, like a rope twisted and wreathed
-    <i>horror-stricken, and contracting itself</i> → <i>horror-stricken</i>, and <i>contracting</i> itself
-    <i>to be stronger than any one</i> → <i>to be stronger than</i> any one
-    <i>To a town situated on a hill</i> → To <i>a town situated on a hill</i>
-    Also don't MISS italics in running prose: “used of <i>male offspring</i> newly born”, “signifies <i>a hill</i> [rather <i>a fortress</i>]”. Glosses after Arabic words are often upright. Follow the print, not the pattern. Sub-letters are italic: (<i>a</i>). Fraktur German is roman.
-  * You "correct" words toward the dictionary or Bible forms you know. Don't. Copy the printed letters and points only. Above all, keep a printed VAV (וֹ, וּ); never shorten it to ֹ or ֻ. Leaf 174: printed שַׁרְשׁוֹת, מִגְבָּלוֹת; you wrote שַׁרְשֹׁת, מִגְבָּלֹת (leaf 173: בִּגְבוּרֹת for בִּגְבוּרוֹת). Look at the FIRST vowel of every word: leaf 175 printed גִּבָּר, גִּבָּרֵי (hireq), you wrote גַּבָּר; printed גֶּבֶר (segol) in two quotations, you wrote גָּבֶר; printed לַגְּבָרִים, you wrote לִגְבָרִים. Leaf 174 printed גַּבְלוּת, גַּבְלֻת (patah), you wrote גִּבְלוּת; printed the headword גְּבֻל (qibbuts), you wrote גְּבָל; printed גָּבַהּ (mappiq), you wrote גָּבָה. An abbreviation keeps only what is printed: ג׳ (you wrote גִּ׳). Leaf 171: printed גֹּב, you wrote גֻּב.
+    3. ONLY THE GAPPED LETTERS: close the span where the gaps stop. Leaf 176: “<span class="sp">fortune</span> has come.” Leaf 174: “<span class="sp">wreathen</span> chains, with twisted work”.
+  * ITALIC vs ROMAN: now your most frequent error (leaf 176: 7 fixes). Italic marks ONLY the short English gloss of the headword or of a numbered sense; it STOPS at the first word that stands upright. Two tests:
+    1. AFTER A FOREIGN WORD the meaning is usually ROMAN. In etymology notes (Arab., Syr., Chald., Æthiop., Pers., Germ., Heb. cognates) Gesenius prints the meaning upright. Leaf 176 → after:
+    Arab. جَدَّ <i>to prune a vine, to cut cloth from the loom</i> → Arab. جَدَّ to prune a vine, to cut cloth from the loom
+    Æthiop. <i>guadguada</i>, <i>to beat, to thunder</i> → Æthiop. <i>guadguada</i>, to beat, to thunder
+    who wrote جَجَّ for جَحَّ <i>to spread out</i> → for جَحَّ to spread out   (but four lines earlier the same words ARE slanted: “from جَجَّ <i>to spread out</i>”; look each time)
+    zusammendrängen, <i>to crowd in great numbers</i> → zusammendrängen, to crowd in great numbers
+    2. CLOSE <i> WHERE THE SLANT STOPS, even inside a phrase:
+    <i>to congeal, to freeze with cold</i> → <i>to congeal, to freeze</i> with cold
+    <i>coriander seed</i> → <i>coriander</i> seed
+    <i>great, of magnitude and extent</i> → <i>great</i>, of magnitude and extent
+    <i>great of power, nobility, wealth, powerful</i> → <i>great</i> of power, nobility, wealth, <i>powerful</i>
+    the <i>divinity of Fortune</i> → <i>the divinity of Fortune</i>   (an article can be slanted too)
+    Don't MISS italics in running prose: “as intended <i>to cut</i> or <i>break in</i> upon the enemy”. Sub-letters are italic: (<i>a</i>). Fraktur German is roman.
+  * You "correct" words toward the dictionary or Bible forms you know. Don't. Copy the printed letters and points only. Above all, keep a printed VAV (וֹ, וּ); never shorten it to ֹ or ֻ. Leaf 177: printed חוֹף, גִּדּוּפוֹת; you wrote חֹף, גְּדֻפוֹת. Leaf 174: printed שַׁרְשׁוֹת; you wrote שַׁרְשֹׁת. Look at the FIRST vowel of every word: leaf 175 printed גִּבָּר (hireq), you wrote גַּבָּר. Leaf 176 printed the headwords גִּדְגַּד, גִּדְגָּד (hireq), you wrote גְּדַגַּד, גֻּדְגֹּד; printed גָּחַח, גִּזְבָּר, you wrote גַּחַח, גְּזָבַר. Copy the LETTERS too: printed גָּדָה, you wrote נָדָה; printed גֻּדְגֹּד, you added a ה. Unpointed print stays unpointed: כרך (you wrote כַּרְךְ); an abbreviation keeps only what is printed: ג׳. Printed גָּבַהּ keeps its mappiq.
   * Arabic: write only the vowel signs printed. Leaf 175 printed كبر bare, you wrote كَبُرَ; leaf 174 printed جبال bare, you wrote جِبَال; two different printed words stay different: جُبَيْل, جِبَيْل.
   * The divine name is printed יְהוָֹה with a holem dot. Keep the holem; never write יְהוָה.
 - Letters easily confused at this size, look twice: ב/כ, ג/נ, ד/ר, ה/ח, ו/ז/ן, ט/מ, ס/ם, and the final forms ך ם ן ף ץ at line ends.
 - Vowels easily confused: patah/qamets (the commonest error), segol/tsere, hireq vs. a speck of dirt, holem on ו vs. shureq, and a dagesh in ב ג ד כ פ ת.
 - Arabic: Arabic script with the vowel signs you can see. Syriac: Syriac script (consonants are enough). Ethiopic: Ethiopic script. Greek: polytonic, as printed.
 - A broken or faint letter is still the normal word: “see the root” (not “rout”).
-- References: exactly as printed (Gen. 28:13; 31:42), abbreviations unchanged, including the printer's oddities (Job. 28:2, Deut 15:4), even a wrong book: leaf 172 prints “Jer. 40:10” where the verse is Job 40:10; write Jer.. Put a space after i. q., i. e., pr. n., comp.
+- References: exactly as printed (Gen. 28:13; 31:42), abbreviations unchanged, including the printer's oddities (Job. 28:2, Deut 15:4), even a wrong book: leaf 172 prints “Jer. 40:10” where the verse is Job 40:10; write Jer.; leaf 177 prints “Gen. 15:42” for 27:42; write 15:42. Put a space after i. q., i. e., pr. n., comp.
 - Punctuation: curly quotes “ ” ‘ ’; an em dash — for the printed dash. Keep bracketed editor's additions [ … ] as part of the text.
 - Illegible: write [?]. Never guess silently.
 
