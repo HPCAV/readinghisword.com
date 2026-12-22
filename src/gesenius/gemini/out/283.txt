@@ -1,0 +1,33 @@
+=== LEAF 283 ===
+@@ new | ? | ? | חֲוָה
+<p><b>חֲוָה</b> Chald. not used in Kal.</p>
+<p><span class="sc">Pael</span> חַוִּא, i. q. Hebr. חִוָּה <i>to shew, to declare</i>, Dan. 2:11; followed by לְ of pers., Dan. 2:24, with suff. 5:7.</p>
+<p><span class="sc">Aphel</span> inf. הַחֲוָיָה, fut. יְהַחֲוֵה id.; followed by לְ Dan. 2:16, 27, acc. 2:6, 9.</p>
+<p>Derivative אַחֲוָיָה.</p>
+@@ new | ? | ? | חַוָּה
+<p><b>חַוָּה</b> i. q. חַיָּה (from the root חָוָה = חָיָה, comp. הָוָה and הָיָה), f.</p>
+<p>(1) <i>life</i>. Hence [<i>Eve</i>], pr. n. of the first woman, as being the mother of all living (אֵם כָּל־חָי), Gen. 3:20; 4:1. LXX. Εὔα (comp. חִוִּי, Εὐαῖος). Vulg. <i>Heva</i>.</p>
+<p>(2) i. q. חַיָּה No. 2, Arab. حَىٌّ a family, a tribe, especially of Nomades, hence <i>a village of Nomades, a village</i> [“prop. place where one lives, dwells, so Germ. <i>leben</i> in pr. n. Eisleben, Aschersleben”], (as on the contrary אֹהֶל, أَهْلٌ properly a tent, hence a family, men), Nu. 32:41; Deu. 3:14; Josh. 13:30; Judges 10:4; 1 Ki. 4:13. Another etymology has commonly been sought from Arab. حَوَى to collect, to gather together, V. to roll oneself in a circle; which is altogether needless.</p>
+@@ new | ? | ? | חָוַז
+<p><b>חָוַז</b> an unused root, whence מָחוֹז which see.</p>
+@@ new | ? | ? | חוֹזַי
+<p><b>חוֹזַי</b> (“prophet”), pr. n. m. 2 Ch. 33:19.</p>
+@@ new | ? | ? | חוֹחַ
+<p><b>חוֹחַ</b> m.—(1) [In Thes. this noun is rightly referred to the root חָחַח] <span class="sc">a thorn, a thorn-bush</span>, Job 31:40; Proverbs 26:9; 2 Ki. 14:9. Plur. חוֹחִים Cant. 2:2; and with ו moveable, חֲוָחִים 1 Sam. 13:6, <i>thorn-bushes, thickets</i>.</p>
+<p>(2) i. q. חָח <i>a hook, a ring</i>, put through the nostrils of the larger fishes after they were caught, which were then again put into the water, Job 40:26.</p>
+<p>(3) an instrument of a similar kind used for binding captives, 2 Ch. 33:11; comp. Am. 4:2. (In the cognate languages occur the words خَوْخٌ, ܫܰܘܟܳܐ, <i>prunus spinosa</i>, and also there are in Hebrew the cognate words חָח and חַחַי. No verb of a suitable signification can be found, and the noun itself appears to be primitive, sometimes following the analogy of verbs ע״ו, sometimes ע״ע and ל״ה, comp. אָח a brother, see Lehrg. p. 602.)</p>
+@@ new | ? | ? | חוּט
+<p><b>חוּט</b> Chald. <span class="sc">to sew, to sew together</span>, Syriac ܚܳܛ, Arab. خَاطَ Med. Ye id.</p>
+<p><span class="sc">Aphel</span>, <i>to repair</i> a wall, Ezr. 4:12; comp. רְפָא. Hence—</p>
+@@ new | ? | ? | חוּט
+<p><b>חוּט</b> m.—(1) <i>a thread, a line</i>, Judges 16:12; Ecc. 4:12; Cant. 4:3. A proverbial saying, Genesis 14:23, מִחוּט וְעַד שְׂרוֹךְ נַעַל “neither a <span class="sp">thread</span> nor a shoe-latchet,” i. e. not even the least or the most worthless thing. Similar is the Latin <i>neque hilum</i> (Lucr. iii. 784; Enn. ap. Varr. L. L. iv. 22), for <i>neque filum</i>, whence <i>nihil</i>. A similar proverb is used in Arabic لا فَتِيلًا, see Hamasa, Schultens, p. 404.</p>
+<p>(2) <i>a rope, cord</i> [collect. of No. 1 in Thes.], Josh. 2:18.</p>
+@@ new | ? | ? | חִוִּי
+<p><b>חִוִּי</b> (perh. “belonging to a village,” from חַוָּה = חַיָּה No. 2). A Gentile noun, <i>a Hivite</i>, generally used collectively, the Hivites (LXX. Εὐαῖος), a Canaanitish nation dwelling at the foot of Hermon and Antilibanus (Joshua 11:3; Jud. 3:3), but also in various other places, as for instance at Gibeon (Gen. 34:2; 2 Sa. 24:7; 1 Ki. 9:20; Josh. 11:19).</p>
+@@ new | ? | ? | חֲוִילָה
+<p><b>חֲוִילָה</b> [<i>Havilah</i>], pr. n.—(1) of a district of the Joktanite Arabs (Gen. 10:29), on the eastern borders of the Ishmaelites (Gen. 25:18), and of the Amalekites (1 Sa. 15:7). Probably the Χαυλοταῖοι of Strabo (xvi. p. 728, Casaub.), dwelling near the Persian gulf, on the shore of which Niebuhr (<i>Arabia</i> p. 342) mentions Chawîla as a town or district (حَوِيلَة) <i>Hawilah</i>.</p>
+<p>(2) of a district of the Cushites (Gen. 10:7; 1 Ch. 1:9), to be sought for in Æthiopia. I now consider that the Avalitæ are to be understood, who inhabit the shore of the Sinus Avalitis (now <i>Zeila</i>) to the south of the strait of Bab el Mandeb (Plin. vi. 28; Ptolem. iv. 7), Saadiah appears to have formed a similar judgment, since three times in Genesis he gives as the translation of חֲוִילָה زُوَيْلَة = زَيْلَة Zeila.</p>
+<p>(3) The first Havilah (No. 1) enables us I believe to discover the situation of <i>the land of Havilah</i> (אֶרֶץ הַחֲוִילָה), Gen. 2:11, abounding in <i>gold</i>, pearls (commonly taken as bdellium), and precious stones, around which flowed the Pishon (Indus?), since Havilah also (Gen. 10:29) is mentioned in connection with countries producing gold; and as being on the Persian gulf, it must be in the neighbourhood of India. Indeed it appears that India is to be understood, as used according to the custom of the ancients to comprehend also Arabia. See Assemani <i>Bibl. Orient.</i> tom. iii. P. ii. p. 568—70. Some erroneously understood it to mean <i>Chwala</i> on the Caspian sea, which in Russian is called Chwalinskoje More.</p>
+@@ new | ? | ? | חוּל
+<p><b>חוּל</b> &amp; <b>חִיל</b> fut. יָחוּל and יָחִיל, apoc. וַיָּחֶל (Psalm 97:4), וַיָּחָל (1 Sam. 31:3), וַתָּחַל (Jer. 51:29), imp</p>
+=== END LEAF 283 ===
