@@ -448,7 +448,7 @@ ${body}
     <div class="wrap">
       <p>${esc(S.psalm)} — ${esc(S.psalmCite)}</p>
       <p class="muted">${fmt(S.cc0Footer.replace('{cc0}', CC0))}</p>
-      <p class="muted">${fmt(S.appFooter, esc(S.brand))} · <a href="${P}/subscribe/">${esc(S.byEmail)}</a> · <a href="/privacy/"${lang === 'en' ? '' : ' hreflang="en"'}>${esc(PRIVACY_LABEL[lang] || 'Privacy')}</a> · <a href="/app/"${lang === 'en' ? '' : ' hreflang="en"'}>Android app (beta)</a></p>
+      <p class="muted">${fmt(S.appFooter, esc(S.brand))} · <a href="${P}/subscribe/">${esc(S.byEmail)}</a> · <a href="/privacy/"${lang === 'en' ? '' : ' hreflang="en"'}>${esc(PRIVACY_LABEL[lang] || 'Privacy')}</a> · ${lang === 'en' ? '<a href="/translations/">Translations</a> · ' : ''}<a href="/app/"${lang === 'en' ? '' : ' hreflang="en"'}>Android app (beta)</a></p>
     </div>
   </footer>
 
@@ -823,7 +823,7 @@ function trLessonPage(l, lang, prev, next) {
   const title = trMain(l, lang);
   const body = `<div class="page-head"><div class="crumbs"><a href="${P}/lessons/">${esc(S.lessons)}</a> › <a href="${P}/series/${esc(l.seriesSlug)}/" lang="en">${esc(l.series)}</a></div>` +
     `<h1>${esc(title)}</h1><p><time datetime="${esc(l.date)}">${esc(dateIn(lang, l.date))}</time></p>` +
-    `<p class="muted small tr-note">${esc(T.note)} <a href="${l.url}" hreflang="en">${esc(T.english)} ${RTL.has(lang) ? '←' : '→'}</a></p></div>` +
+    `<p class="muted small tr-note"><a href="/translations/">${esc(T.note)}</a> <a href="${l.url}" hreflang="en">${esc(T.english)} ${RTL.has(lang) ? '←' : '→'}</a></p></div>` +
     `<div class="reader">${l.tr[lang]}` +
     '<aside class="side">' +
     (pn ? `<div class="card pn"><h4>${esc(T.inSeries)}</h4>${pn}</div>` : '') +
@@ -1044,6 +1044,15 @@ function privacyPage() {
   return layout({ path: '/privacy/', title: 'Privacy', body, description: 'What Reading His Word collects (very little) and how it is used: the website, the reading-plan emails and the Android app.' });
 }
 
+/** How the AI translations were made, and that they are public domain (Dick, Dec 22, 2026). Text: build/translations-note.json, one entry per language. */
+const TRANS_NOTE = JSON.parse(await readFile(new URL('./translations-note.json', import.meta.url), 'utf8'));
+function translationsPage() {
+  const N = TRANS_NOTE.en;
+  const body = `<article class="card prose"><h1>${N.title}</h1><p>${N.intro}</p>` + N.sections.map((x) => `<h2 class="about-h">${x.h}</h2>` +
+    (x.p || []).map((p) => `<p>${p}</p>`).join('') + (x.ul ? `<ul>${x.ul.map((li) => `<li>${li}</li>`).join('')}</ul>` : '')).join('') + '</article>';
+  return layout({ path: '/translations/', title: N.title, body, description: N.desc });
+}
+
 function notFoundPage() {
   const body = '<div class="card notice"><h1>Page not found</h1><p>That page isn’t here. It may have moved when the site was reorganized.</p>' +
     '<p style="margin-top:22px"><a class="btn" href="/lessons/">Browse the lessons</a></p></div>';
@@ -1124,6 +1133,7 @@ async function main() {
   await write('/unsubscribe/', tokenPage('unsubscribe'));
   await write('/404.html', notFoundPage());
   await write('/privacy/', privacyPage());
+  await write('/translations/', translationsPage());
   // The Android beta download: /app/ and /app/beta/ (build/app-beta.mjs).
   await writeAppBeta({ out: OUT, cacheDir: join(ROOT, '.cache'), layout, esc });
 
@@ -1194,7 +1204,7 @@ async function main() {
   const lastmod = (l) => (l.modified ? new Date(Number(l.modified)).toISOString().slice(0, 10) : l.date);
   const newest = all.map(lastmod).filter(Boolean).sort().pop();
   const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/sermons/'], [prefix(code) + '/subscribe/'], [prefix(code) + '/good-news/']])
-    .concat([['/study/'], ['/privacy/'], ['/app/']])
+    .concat([['/study/'], ['/privacy/'], ['/translations/'], ['/app/']])
     .concat(lib.series.map((s) => [`/series/${s.slug}/`, s.lessons.map(lastmod).filter(Boolean).sort().pop()]))
     .concat(all.map((l) => [l.url, lastmod(l)]))
     .concat([...TR_PAGES.values()].flatMap((m) => Object.values(m)).map((u) => [u]))
