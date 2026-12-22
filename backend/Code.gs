@@ -973,6 +973,18 @@ const EMAIL_STR_ = {
   "weekly": "Yon leson chak semèn",
   "trNote": "Tradui soti nan angle avèk IA; plan an angle a se orijinal la."
  },
+ "tl": {
+  "nOfM": "Aralin {0} ng {1}",
+  "caughtUp": "Ito ang pinakabagong aralin. Ipadadala sa inyo ang mga bagong balangkas habang naisusulat ang mga ito.",
+  "last": "Ito ang huling aralin sa seryeng ito. Malapit na kayong makatanggap ng mensaheng nag-aanyaya sa inyong pumili ng susunod ninyong plano sa pagbabasa.",
+  "unsub": "Ihinto ang subscription",
+  "open": "Buksan ang pahina ng aralin",
+  "next": "Susunod: {0}",
+  "change": "Palitan ang inyong plano sa pagbabasa",
+  "daily": "Isang aralin bawat araw",
+  "weekly": "Isang aralin bawat linggo",
+  "trNote": "Isinalin mula sa Ingles gamit ang AI; ang balangkas sa Ingles ang orihinal. Mga sipi ng Bibliya: Ang Salita ng Diyos © Biblica, Inc., CC BY-SA 4.0."
+ },
  "am": {
   "nOfM": "ትምህርት {0} ከ{1}",
   "caughtUp": "ይህ የቅርብ ጊዜው ትምህርት ነው። አዳዲስ አስተዋጽኦዎች ሲጻፉ ይደርሱዎታል።",
