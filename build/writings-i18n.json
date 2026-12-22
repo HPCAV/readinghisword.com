@@ -248,5 +248,15 @@
   "fathersP": "基督教最初几个世纪的书信和其他著作，采用<cite>Ante-Nicene Fathers</cite>和<cite>Nicene and Post-Nicene Fathers</cite>英译本。",
   "lettersGo": "他的书信 →",
   "aboutAuthor": "关于作者"
+ },
+ "bn": {
+  "lettersCount": "{0}টি চিঠি",
+  "lettersCountOne": "{0}টি চিঠি",
+  "writingsCount": "{0}টি রচনা",
+  "writingsCountOne": "{0}টি রচনা",
+  "fathersH": "আদি মণ্ডলীর চিঠি ও রচনা",
+  "fathersP": "প্রথম খ্রিস্টীয় শতাব্দীগুলোর চিঠি ও অন্যান্য রচনা, <cite>Ante-Nicene Fathers</cite> ও <cite>Nicene and Post-Nicene Fathers</cite>-এর ইংরেজি অনুবাদে।",
+  "lettersGo": "তাঁর চিঠি →",
+  "aboutAuthor": "লেখক সম্পর্কে"
  }
 }

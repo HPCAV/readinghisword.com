@@ -2491,6 +2491,7 @@ const S = {
     byEmail: "ইমেলে পাঠ",
     nLessons: {"one": "{n}টি পাঠ", "other": "{n}টি পাঠ"},
     nOutlines: {"one": "{n}টি পাঠ", "other": "{n}টি পাঠ"},
+    sermonsHereH: "বাংলায় উপদেশ",
     sermonsEnH: "ইংরেজিতে উপদেশ",
   },
   ha: {

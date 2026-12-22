@@ -985,6 +985,18 @@ const EMAIL_STR_ = {
   "weekly": "Isang aralin bawat linggo",
   "trNote": "Isinalin mula sa Ingles gamit ang AI; ang balangkas sa Ingles ang orihinal. Mga sipi ng Bibliya: Ang Salita ng Diyos © Biblica, Inc., CC BY-SA 4.0."
  },
+ "ha": {
+  "nOfM": "Darasi na {0} cikin {1}",
+  "caughtUp": "Wannan shi ne darasi mafi sabo. Sababbin tsare-tsaren darussa za su iso gare ku yayin da ake rubuta su.",
+  "last": "Wannan shi ne darasi na ƙarshe a wannan jeri. Ba da daɗewa ba za ku karɓi saƙon da zai gayyace ku ku zaɓi tsarin karatunku na gaba.",
+  "unsub": "Ku daina karɓar imel",
+  "open": "Ku buɗe shafin darasin",
+  "next": "Na gaba: {0}",
+  "change": "Ku canja tsarin karatunku",
+  "daily": "Darasi ɗaya a rana",
+  "weekly": "Darasi ɗaya a mako",
+  "trNote": "An fassara daga Turanci da taimakon AI; tsarin darasin na Turanci shi ne na ainihi. Ambato daga Littafi Mai Tsarki: Littafi Mai Tsarki, Sabon Rai Don Kowa © Biblica, Inc., CC BY-SA 4.0."
+ },
  "am": {
   "nOfM": "ትምህርት {0} ከ{1}",
   "caughtUp": "ይህ የቅርብ ጊዜው ትምህርት ነው። አዳዲስ አስተዋጽኦዎች ሲጻፉ ይደርሱዎታል።",

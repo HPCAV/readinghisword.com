@@ -92,6 +92,8 @@ export const NATIVE = [
     fr: { name: 'Jacques Saurin', blurb: 'Pasteur de l’Église wallonne de La Haye, réfugié huguenot et le plus célèbre prédicateur protestant de langue française de son temps. Deux sermons sur le délai de la conversion, d’après le tome I de ses <cite>Sermons</cite> (1708).' } } },
   { id: 'monod', years: '1802–1856', count: 32, bio: 'fr', in: {
     fr: { name: 'Adolphe Monod', blurb: 'Pasteur de l’Église réformée de Paris, le grand prédicateur du Réveil en France. Deux sermons de 1828, ses cinq discours sur saint Paul (1851) et les vingt-cinq <cite>Adieux</cite> adressés de son lit de malade en 1855–1856.' } } },
+  { id: 'hmonod', years: '1814–1881', count: 33, bio: 'fr', in: {
+    fr: { name: 'Horace Monod', blurb: 'Pasteur de l’Église réformée à Marseille, où il prêcha une quarantaine d’années, et frère cadet d’Adolphe Monod. Trente-trois sermons de la première et de la troisième série de ses <cite>Sermons</cite> (Toulouse, 1853).' } } },
   { id: 'luther', years: '1483–1546', count: 96, bio: 'de', in: {
     de: { name: 'Martin Luther', blurb: 'Der Reformator, Professor in Wittenberg und Übersetzer der Bibel ins Deutsche. Predigten aus seinen Postillen und einzelne Sermone.' } } },
   { id: 'melle', years: '1659–1743', count: 1, bio: 'de', in: {
@@ -102,7 +104,7 @@ export const NATIVE = [
     de: { name: 'Christian Philipp Heinrich Brandt', blurb: 'Lutherischer Pfarrer und Dekan in Bayern, Gründer des Pfarrwaisenhauses in Windsbach und Herausgeber vieler Predigtbücher.' } } },
   { id: 'krummacher', years: '1796–1868', count: 205, bio: 'de', in: {
     de: { name: 'Friedrich Wilhelm Krummacher', blurb: 'Reformierter Prediger der Erweckungsbewegung in Elberfeld, Berlin und Potsdam, Verfasser von <cite>Elias der Thisbiter</cite>.' } } },
-  { id: 'hofacker', years: '1798–1828', count: 85, bio: 'de', in: {
+  { id: 'hofacker', years: '1798–1828', count: 103, bio: 'de', in: {
     de: { name: 'Ludwig Hofacker', blurb: 'Der württembergische Erweckungsprediger, an der Leonhardskirche in Stuttgart und in Rielingshausen. Predigten aus seinem Predigtbuch für alle Sonn-, Fest- und Feiertage, nebst Bußtagspredigten und Grabreden.' } } },
   { id: 'kohlbruegge', years: '1803–1875', count: 87, bio: 'de', in: {
     de: { name: 'Hermann Friedrich Kohlbrügge', blurb: 'Reformierter Pastor der niederländisch-reformierten Gemeinde in Elberfeld, der die Rechtfertigung des Gottlosen predigte.' } } },
@@ -162,6 +164,8 @@ export const NATIVE = [
     nl: { name: 'Nicolaas Beets', blurb: 'Predikant, dichter en schrijver van de <cite>Camera Obscura</cite>. Twaalf preken uit zijn jaren als predikant te Heemstede, in 1845 uitgegeven.' } } },
   { id: 'herwaarden', years: '1815–1855', count: 5, bio: 'nl', in: {
     nl: { name: 'Adrianus van Herwaarden', blurb: 'Hervormd predikant; vier preken met een levensbeschrijving door ds. Pieter Los.' } } },
+  { id: 'oosterzee', years: '1817–1882', count: 24, bio: 'nl', in: {
+    nl: { name: 'J. J. van Oosterzee', blurb: 'Hervormd predikant te Rotterdam, later hoogleraar in de theologie te Utrecht. Vierentwintig leerredenen uit zijn bundels <cite>Leerredenen</cite> (1846) en <cite>Woorden des levens</cite> (1851).' } } },
   { id: 'kuyper', years: '1837–1920', count: 71, bio: 'nl', in: {
     nl: { name: 'Abraham Kuyper', blurb: 'Predikant, theoloog en staatsman, voorman van de Doleantie en stichter van de Vrije Universiteit. Leerredenen uit zijn predikantsjaren en meditaties uit <cite>Gomer voor den Sabbath</cite>.' } } },
   { id: 'floor', years: '† 1876', yearsEn: 'd. 1876', count: 167, bio: 'nl', in: {
@@ -189,6 +193,8 @@ export const NATIVE = [
     ta: { name: 'என்றி பவர்', blurb: 'தென்னிந்தியாவில் பணியாற்றிய ஆங்கிலிக்கன் (SPG) மிஷனரி, தமிழ் வேதாகமத் திருத்தப் பணியில் பங்கேற்றவர். «பிரசங்க ரத்னாவளி» (சென்னை, 1875) நூலிலிருந்து பிரசங்கங்கள்.' } } },
   { id: 'dibs', years: '1833–1907', count: 8, bio: 'ar', in: {
     ar: { name: 'يوسف الدبس', blurb: 'مطران بيروت الماروني ومؤرّخ، صاحب «تاريخ سورية». ثماني عظات من كتابه المطبوع في بيروت سنة 1880: عظات الصوم الكبير سنة 1875 في الإيمان والنعمة والأسرار وكهنوت المسيح، وعظة عيد القربان (1874).' } } },
+  { id: 'osborne', years: 'বঙ্গদেশে 1840–1847', yearsEn: 'fl. 1840–1847', count: 12, bio: 'bn', in: {
+    bn: { name: 'জন ফ্রান্সিস অসবর্ন', blurb: 'চার্চ মিশনারি সোসাইটির অ্যাংলিকান মিশনারি, আগরপাড়া ও কলকাতায় কাজ করেছেন। বঙ্গদেশের খ্রীষ্টীয়ানদের জন্য লেখা তাঁর বারোটি উপদেশ, <cite>দ্বাদশ উপদেশ কথা</cite> (কলকাতা, 1845), পুরোনো বানানে।' } } },
   { id: 'galiatovsky', years: 'бл. 1620–1688', yearsEn: 'c. 1620–1688', count: 1, bio: 'uk', in: {
     uk: { name: 'Іоаникій Галятовський', blurb: 'Архімандрит, ректор Києво-Могилянської колегії, автор першого українського підручника гомілетики. Проповідь на свято Покрови з «Ключа разумѣнія» (1659), з сучасним перекладом.' } } },
   { id: 'baranovych', years: '1620–1693', count: 2, bio: 'uk', in: {

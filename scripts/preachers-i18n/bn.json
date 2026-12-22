@@ -1,0 +1,49 @@
+{
+ "p": {
+  "spurgeon": {
+   "name": "চার্লস হ্যাডন স্পার্জন",
+   "years": "1834–1892",
+   "blurb": "“প্রচারকদের রাজপুত্র” নামে পরিচিত, লন্ডনের মেট্রোপলিটন ট্যাবারনেকলের পালক। <cite>The New Park Street Pulpit</cite> ও <cite>The Metropolitan Tabernacle Pulpit</cite> থেকে তাঁর উপদেশ; এর মধ্যে 1,257টি এখানে মূল মুদ্রণের ভাষায় আছে, বাকিগুলো Christian Classics Ethereal Library-তে খোলে।"
+  },
+  "maclaren": {
+   "name": "আলেকজান্ডার ম্যাকলারেন",
+   "years": "1826–1910",
+   "blurb": "ম্যানচেস্টারের ব্যাপটিস্ট প্রচারক। সমগ্র বাইবেল জুড়ে তাঁর <cite>Expositions of Holy Scripture</cite> থেকে উপদেশ ও ব্যাখ্যা।"
+  },
+  "whitefield": {
+   "name": "জর্জ হোয়াইটফিল্ড",
+   "years": "1714–1770",
+   "blurb": "মহাজাগরণের সুসমাচার প্রচারক। তাঁর <cite>Works</cite> (1772)-এর 5 ও 6 নম্বর খণ্ড থেকে উপদেশ, মূল ভাষায়।"
+  },
+  "wesley": {
+   "name": "জন ওয়েসলি",
+   "years": "1703–1791",
+   "blurb": "তাঁর <cite>Works</cite> (1771)-এর 1–3 নম্বর খণ্ড থেকে <cite>Sermons on Several Occasions</cite>; এই সংস্করণ ওয়েসলি নিজেই প্রস্তুত করেছিলেন।"
+  },
+  "moody": {
+   "name": "ডি. এল. মুডি",
+   "years": "1837–1899",
+   "blurb": "শিকাগোর মার্কিন সুসমাচার প্রচারক। তাঁর আটটি বই থেকে উপদেশ ও ভাষণ, যার মধ্যে আছে <cite>Wondrous Love</cite>, <cite>The Way to God</cite> ও <cite>Weighed and Wanting</cite>।"
+  },
+  "mcheyne": {
+   "name": "রবার্ট মারে ম্যাকচেইন",
+   "years": "1813–1843",
+   "blurb": "চার্চ অব স্কটল্যান্ডের যাজক, ডান্ডির সেন্ট পিটার্স গির্জায়। তাঁর <cite>Memoir and Remains</cite> (1848) ও <cite>Additional Remains</cite> (1849) থেকে উপদেশ ও বক্তৃতা, ওই মুদ্রণগুলোর স্ক্যান থেকে পড়া।"
+  },
+  "ryle": {
+   "name": "জে. সি. রাইল",
+   "years": "1816–1900",
+   "blurb": "লিভারপুলের ইভ্যাঞ্জেলিক্যাল বিশপ। 1867–1900 সালে প্রকাশিত তাঁর ছয়টি বই থেকে উপদেশ ও প্রবন্ধ, যার মধ্যে আছে <cite>Holiness</cite>, <cite>Old Paths</cite> ও <cite>Practical Religion</cite>।"
+  },
+  "chrysostom": {
+   "name": "যোহন ক্রিসোস্টোম",
+   "years": "আনু. 347–407",
+   "blurb": "কনস্টান্টিনোপলের আর্চবিশপ। মথি, যোহন, প্রেরিত, রোমীয় ও ইব্রীয় পুস্তকের উপর পদ ধরে ধরে উপদেশ, <cite>Nicene and Post-Nicene Fathers</cite> অনুবাদে (1888–1890)।"
+  },
+  "augustine": {
+   "name": "হিপ্পোর অগাস্টিন",
+   "years": "354–430",
+   "blurb": "হিপ্পোর বিশপ। সুসমাচারের পাঠের উপর সাতানব্বইটি উপদেশ, তাঁর <cite>Sermons on Selected Lessons of the New Testament</cite>, <cite>Nicene and Post-Nicene Fathers</cite> অনুবাদে (1888)।"
+  }
+ }
+}
