@@ -27,6 +27,8 @@ Drafting began about 7:45 p.m. on Dec 21 and the last final pass ended about 7:1
 - **Publication:** "Publish all translated works. A general note on AI translated versions should state the general principles followed in preparing the translation and that it is in the public domain." (Dec 22)
 - No translator's notes in the text, and no "not reviewed by a fluent reader" notices on the site. The general note says plainly that AI did both the drafting and the checking.
 - No reader gets a Bible by default that isn't in their language. (Dec 23)
+- **Terms, including the divine name:** "Use prevailing conventions in local Baptist congregations." (Dec 23)
+- **Capitals for God:** "Follow local language conventions for reverential capitalization. We do not have a dogmatic position on this." (Dec 23) This replaces the earlier lower-case rule.
 
 ## 1.3 Sources
 Each chapter file (source/<Book>/<ch>.txt) gives four things for every verse:
@@ -97,7 +99,7 @@ Faults found in the 400-verse blind check, before they were fixed:
 | Church | jamoat | қауым | Жыйын | ҷамоат | ýygnak |
 | Pronouns for God | lower case | lower case | lower case | **capitals** | **capitals** |
 
-The ESV uses lower case, so Tajik and Turkmen depart from the rule. This is open: leave them, or correct them. New Bibles must follow one rule (see the plan).
+The first instructions called for lower case, as in the ESV. Dick's ruling of Dec 23 is to follow each language's convention. The published Bibles in all five languages capitalize, so Tajik and Turkmen stay as they are, and **Uzbek, Kazakh and Kyrgyz are to be changed to capitals** (not yet done).
 
 ## 1.8 Lessons for next time
 1. Names and terms drifted between the three Old Testament sections. Settle the name list and key terms **before** the split.
@@ -143,7 +145,7 @@ A complete translation from the public-domain English (Spurgeon and others) with
 # Part 3. Where the working files are
 - **Kits, drafts, reviews and scripts:** Claude's workspace (/home/claude/agents, /home/claude/biblekit). **That workspace is temporary.** The archive "liberty-versions-archive-dec23.zip", sent to Dick on Dec 23, holds the briefs, scripts, glossaries, review logs, reader questions and the full text of all five Bibles. Keep a copy in Drive.
 - **Published text:** the live site, study/<lang>lv/.
-- **Word decisions:** bibles/<lang>/_glossary*.md in the archive (too long for this project). Ready to add to the public GitHub repository as translation-records/ if Dick agrees.
+- **Permanent copy:** translation-records/ in the public GitHub repository HPCAV/readinghisword.com (added Dec 23 with Dick's approval): briefs, scripts, glossaries, review logs, reader questions and gloss style files. Add each new Bible's records there.
 
 # Change log
-- Dec 23: record created from the kits, briefs and review logs.
+- Dec 23: record created from the kits, briefs and review logs. Later the same day: rulings on local terms and capitals; records added to the repository.

@@ -1,6 +1,6 @@
 # Plan: ten more RHW Liberty Versions (Dec 23, 2026)
 
-**Status: proposal. Nothing starts until Dick approves.** Method: claude/translation-methodology.md.
+**Status: approved by Dick, Dec 23, 1:44 p.m. The Swahili pilot has started.** Method: claude/translation-methodology.md.
 
 **The need:** Swahili, Amharic, Yoruba, Hausa, Lingala, Hindi, Tamil, Telugu, Bengali and Uyghur readers have only CC BY-SA Bibles on the site. (Checked Dec 23 against the license lines in app.js.) Those may be copied, but adaptations must keep the same license and give credit. A CC0 Bible removes both conditions.
 
@@ -68,12 +68,12 @@ The order is my judgment of need and risk. It is easy to change.
 | Question | Proposed rule |
 |---|---|
 | YHWH | A fixed rendering, distinct from Adonai, using what evangelical churches in the language already say |
-| Pronouns for God | Lower case, as in the ESV (only Latin-script languages have the question) |
+| Pronouns for God | The language's own convention for reverential capitals (Dick, Dec 23) |
 | "Son of God" | Always literal, with no softening for Muslim readers |
 | Baptize | The word Baptist churches in the language use |
 | God | The churches' normal word: Mungu, እግዚአብሔር, Ọlọrun, Allah (Hausa), Nzambe, परमेश्वर, தேவன், దేవుడు, ঈশ্বর, خۇدا. To be confirmed on each term sheet. |
 
-**Hindi and Telugu are a real choice.** Churches there commonly read the name itself (यहोवा, యెహోవా), while the ESV pattern is a title, "the LORD". I recommend the name in those two: it is what readers know, and it keeps YHWH distinct from "Lord".
+**The divine name:** "Use prevailing conventions in local Baptist congregations." (Dick, Dec 23) For Hindi and Telugu that is expected to be the name itself (यहोवा, యెహోవా); confirm on each term sheet. The same ruling decides "baptize" and similar words.
 
 ## Work and time
 - **Size:** 1,189 chapters, 31,102 verses per language.
@@ -108,10 +108,16 @@ The order is my judgment of need and risk. It is easy to change.
 ## Later: historic Bibles (separate project)
 Yoruba (Crowther) first, then Hindi 1890s, Bengali 1909, Tamil 1871, Telugu 1880s. Each needs a dated scan, transcription from page images, and proofreading. The current rule is not to transcribe material that has no text layer, so this needs Dick's decision.
 
-## Decisions for Dick
-1. Approve the plan, beginning with the Swahili pilot?
-2. Hindi and Telugu: the name (recommended) or a title for YHWH?
-3. Tajik and Turkmen: change the capital pronouns for God to lower case, to match the ESV rule?
+## Dick's decisions (Dec 23)
+1. Swahili pilot: yes.
+2. Divine name: prevailing conventions in local Baptist congregations.
+3. Capitals for God: "Follow local language conventions for reverential capitalization. We do not have a dogmatic position on this."
+4. Working records may go in the public repository: yes (translation-records/, commit 66e8982).
+
+**What decision 3 means for the first five:** the published Bibles in all five languages capitalize these pronouns (checked Dec 23 in John 3:16 and other samples). Tajik and Turkmen already do. **Uzbek, Kazakh and Kyrgyz need changing.**
+
+## Kit
+/home/claude/biblekit/make_bible.py <lang> with README.tmpl (the rules above are written into it); names.tsv lists 3,045 names by Strong's number to settle before drafting.
 
 ## Sources for the survey
 Bible Society (UK) Yoruba page · Emory digital library 7719kd5305-cor · bible.com version 339 (Tamil) · Wikipedia: Bible translations into Telugu, Bengali, Uyghur, Hindi and Urdu · eBible swh1850 · archive.org holybibleinhindi00alla · Gaiya, "A History of the Hausa Bible" (1993) · worldscriptures.org (Lingala), quoted at ln.wikipedia · claude/amharic-bible.md
