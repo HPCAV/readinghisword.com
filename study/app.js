@@ -637,8 +637,10 @@
     var L = String(I18N.lang || "en").split("-")[0], own = I18N.defaultTr ? I18N.defaultTr() : [];
     var ids = L !== "en" ? own.concat(trList()) : trList().concat(own);
     ids = ids.concat((meta && meta.translations || []).filter(function (t) { return (t.lang || "en") === L; }).map(function (t) { return t.id; }));
-    for (var i = 0; i < ids.length; i++) if (plainDir(ids[i])) return { dir: plainDir(ids[i]), label: ids[i] };
-    return null;
+    var out = ids.filter(function (id, i) { return plainDir(id) && ids.indexOf(id) === i; }).map(function (id) { return { dir: plainDir(id), label: id }; });
+    if (!out.length) return null;
+    out[0].next = out.slice(1, 5);   // tried in turn when the first lacks the book
+    return out[0];
   }
   function popLabel(g) {
     var b = bookById(g.id), n = b ? (b.id === "Psa" && I18N.psalm ? I18N.psalm() : b.name) : g.id, sep = I18N.lang === "de" ? "," : ":";

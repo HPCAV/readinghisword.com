@@ -322,14 +322,19 @@
       if (!b || !b.dir) return;
       if (cur) cur.removeAttribute("aria-describedby");
       cur = a; a.setAttribute("aria-describedby", "refpop");
-      var lab = (opt.label ? opt.label(g) : a.textContent) + (b.label ? " (" + b.label + ")" : "");
+      var labOf = function (x) { return (opt.label ? opt.label(g) : a.textContent) + (x.label ? " (" + x.label + ")" : ""); }, lab = labOf(b);
       var go = opt.href ? opt.href(g, a) : a.getAttribute("href");
       var foot = go ? '<a class="rp-go" href="' + esc(go) + '">' + esc(txt.open || "Open in Study Tools") + " →</a>" : "";
       pop.innerHTML = "<h5>" + esc(lab) + '</h5><div class="rp-t"><p class="rp-more">…</p></div>' + foot;
       pop.hidden = false; place(a);
       var my = ++seq;
-      get(b.dir, g).then(function (d) {
+      // a Bible may lack the book (a New Testament only): then the next one the page offers (b.next) is tried
+      var tries = [b].concat(b.next || []), used = b, load = function (i) {
+        return get(tries[i].dir, g).then(function (d) { used = tries[i]; return d; }, function (e) { if (i + 1 < tries.length) return load(i + 1); throw e; });
+      };
+      load(0).then(function (d) {
         if (my !== seq) return;
+        if (used !== b) pop.querySelector("h5").textContent = labOf(used);
         var multiC = d.verses[0].c !== d.verses[d.verses.length - 1].c;
         pop.querySelector(".rp-t").innerHTML = d.verses.map(function (x) {
           return "<p><sup>" + (multiC ? x.c + ":" : "") + x.v + "</sup>" + esc(x.t) + "</p>";
