@@ -631,10 +631,14 @@
       return t.innerHTML;
     } catch (e) { return html; }
   }
-  function popBible() {   // English: the reader's first free Bible (KJV, BSB…); other languages: the language's own, else KJV
-    var own = I18N.defaultTr ? I18N.defaultTr() : [], ids = I18N.lang && I18N.lang !== "en" ? own.concat(trList()) : trList().concat(own);
+  // The verses in a pop-up: the reader's language's own Bible, else one the reader chose; never a Bible in another language
+  // that nobody asked for (Dick, Dec 23, 2026). With none, the pop-up stays shut and the link still opens the passage.
+  function popBible() {
+    var L = String(I18N.lang || "en").split("-")[0], own = I18N.defaultTr ? I18N.defaultTr() : [];
+    var ids = L !== "en" ? own.concat(trList()) : trList().concat(own);
+    ids = ids.concat((meta && meta.translations || []).filter(function (t) { return (t.lang || "en") === L; }).map(function (t) { return t.id; }));
     for (var i = 0; i < ids.length; i++) if (plainDir(ids[i])) return { dir: plainDir(ids[i]), label: ids[i] };
-    return { dir: "kjv", label: "KJV" };
+    return null;
   }
   function popLabel(g) {
     var b = bookById(g.id), n = b ? (b.id === "Psa" && I18N.psalm ? I18N.psalm() : b.name) : g.id, sep = I18N.lang === "de" ? "," : ":";
@@ -1162,7 +1166,7 @@
     var all = (meta.translations || []).map(function (t) { return t.id; });
     // Default (Dick, Dec 4, 2026): KJV, NIV, NASB, ESV. Where the licensed ones can't load (offline, preview), KJV + BSB.
     var sel = (state.tr || I18N.defaultTr()).filter(function (id) { return all.indexOf(id) >= 0; });
-    if (sel.length < 1) sel.push(all[0]);
+    if (sel.length < 1) sel.push(((meta.translations || []).filter(function (t) { return (t.lang || "en") === String(I18N.lang).split("-")[0]; })[0] || {}).id || all[0]);
     var out = all.filter(function (id) { return sel.indexOf(id) >= 0; }).slice(0, 4);
     // the interface language's own translations come first (Spanish columns lead on the Spanish site)
     var mine = function (id) { var t = (meta.translations || []).filter(function (x) { return x.id === id; })[0]; return t && (t.lang || "en") === String(I18N.lang).split("-")[0] ? 0 : 1; };
