@@ -1,0 +1,44 @@
+=== LEAF 291 ===
+@@ cont | ? | ? | חַטָּא
+<p>(2) <i>one who bears blame, one counted culpable</i>, 1 Ki. 1:21.</p>
+@@ new | ? | ? | חַטָּאָה
+<p><b>חַטָּאָה</b> f. <i>sin</i>, Gen. 20:9. [“(2) <i>a sacrifice for sin</i>, Ps. 40:7.”]</p>
+@@ new | ? | ? | חֲטָאָה
+<p><b>חֲטָאָה</b>—(1) f. of the word חַטָּא <i>a sinner</i> f., or <i>sinful</i>, Am. 9:8.</p>
+<p>(2) i. q. חַטָּאת—(<i>a</i>) <i>sin</i>, Ex. 34:7.—(<i>b</i>) <i>penalty of sin</i> (like חַטָּאת No. 3), Isa. 5:18.</p>
+@@ new | ? | ? | חֲטָאָה
+<p><b>חֲטָאָה</b> Ch. f. <i>a sacrifice for sin</i>, Ezr. 6:17 (ק׳).</p>
+@@ new | ? | ? | חַטָּאת
+<p><b>חַטָּאת</b> constr. חַטַּאת plur. חַטָּאוֹת f. [“<i>a miss, misstep, slip with the foot</i>, Pro. 13:6”].</p>
+<p>(1) <i>sin</i>, Ex. 34:9; Isa. 6:7, etc. [“Rarely for the habit of sinning, <i>sinfulness</i>, Prov. 14:34; Isa. 3:9.”] Also applied to that by which any one sins, e. g. idols, Hos. 10:8; Deut. 9:21; comp. 2 Ki. 13:2, <i>water of sin</i>, i. e. of expiation or purifying, Num. 8:7.</p>
+<p>(2) <i>a sin offering</i>, Levit. 6:18, 23; as to its difference from אָשָׁם see that word.</p>
+<p>(3) <i>penalty</i>, Lam. 4:6; Zec. 14:19; hence <i>calamity, misfortune</i>, Isa. 40:2; Prov. 10:16 (opp. to חַיִּים). [Is not this last sense wholly needless? and would not its introduction utterly mar the sense of the passages referred to in support of it?]</p>
+@@ new | ? | ? | חָטַב
+<p><b>חָטַב</b>—(1) <span class="sc">to cut, to hew</span> wood, Deu. 29:10; Josh. 9:21, 23; 2 Chr. 2:9; Jer. 46:22. Arabic حَطَبٌ hewn timber, حَطَبَ to go for timber. A kindred root is חָצַב to cut stones; also קָצַב and the words there cited.</p>
+<p>(2) Med. E. intrans. prop. <i>to be cut, to be smitten with a rod</i>, hence <i>to be <span class="sp">marked with stripes</span>, to be <span class="sp">striped</span></i>, compare חָבַר No. 3. Arabic خَطِبَ to be striped, to be variegated, used of a garment. Hence [part. pass.] pl. f. חֲטֻבוֹת <i>striped tapestry</i>, Pro. 7:16. Syr. ܡܰܚܛܒܳܐ a variegated vest, properly striped. The same signification is found in the cognate root قطف, see Castell, Heptagl. p. 3329.</p>
+<p><span class="sc">Pual</span> pass. of No. 1, <i>to be hewn out, carved</i>, Ps. 144:12.</p>
+@@ new | ? | ? | חֲטֻבוֹת
+<p>[<b>חֲטֻבוֹת</b> part. pass. f. pl. of the preceding verb.]</p>
+@@ new | ? | ? | חִטָּה
+<p><b>חִטָּה</b> f. <i>wheat</i>, in sing. especially as growing in the fields. Exod. 9:32; Deu. 8:8; Job 31:40; Isa. 28:25; Joel 1:11. The expression חֵלֶב חִטָּה Psal. 81:17, <i>fat of wheat</i>, is, however, to be explained of grains of wheat, and so חֵלֶב כִּלְיוֹת חִטָּה fat of kidneys of wheat, Deut. 32:14; fat thus used denoting the medulla or flour of the wheat, μυελὸν ἀνδρῶν; it is also called חֵלֶב חִטִּים Ps. 147:14.</p>
+<p>Plural חִטִּים grains of wheat (the sing. is found applied to one grain, חִטָּה, Mishn. Chelaim i. § 9), זֶרַע חִטִּים Jer. 12:13; קְצִיר חִטִּים Gen. 30:14; דּוּשׁ חִטִּים 1 Ch. 21:20; כֹּר חִטִּים 2 Ch. 27:5. By a Chaldaism חִטִּין Eze. 4:9.</p>
+<p>In the cognate languages it is חִנְטִין .Chald ,حِنْطٌ, حِنْطَةٌ, and some on this account regard חָנַט <i>to season</i>, as its root. But, however, the letter Nun may be inserted as originating in Teth doubled, so that the root may be חט. [In Thes. it is put under חָנַט, where it seems to belong.] The Gr. σῖτος, wheat, appears to answer to this word, the aspirate being changed into a sibilant. [“Bohlen compares Sanscr. <i>godhuma</i>, wheat, so called from its yellow colour. Pers. گندم.”]</p>
+@@ new | ? | ? | חַטּוּשׁ
+<p><b>חַטּוּשׁ</b> (prob. “<span class="sp">assembled</span>,” from the root חָטַשׁ), [<i>Hattush</i>], pr. n. m.—(1) 1 Chr. 3:22; Ezr. 8:2.—(2) Neh. 3:10.—(3) Neh. 10:5; 12:2.</p>
+@@ new | ? | ? | חָטַט
+<p><b>חָטַט</b> an unused root. Aram. ܚܛܰܛ to dig, to explore. Arabic خَطَّ to engrave, to write. Hence pr. n. חֲטִיטָא.</p>
+@@ new | ? | ? | חֲטָי
+<p><b>חֲטָי</b> m. Chald. <i>sin</i>, suff. חֲטָיָךְ Dan. 4:24, from the root חֲטָא i. q. Hebr. חָטָא.</p>
+@@ new | ? | ? | חֲטָיָא
+<p>[“<b>חֲטָיָא</b> Chald. f. <i>a sacrifice for sin</i>, Ezra 6:17 (כ׳).”]</p>
+@@ new | ? | ? | חֲטִיטָא
+<p><b>חֲטִיטָא</b> (“<span class="sp">digging</span>,” “<span class="sp">exploring</span>”), [<i>Hatita</i>], pr. n. m., Ezr. 2:42; Neh. 7:45; see חָטַט.</p>
+@@ new | ? | ? | חַטִּיל
+<p><b>חַטִּיל</b> (“<span class="sp">waving</span>”), [<i>Hattil</i>], pr. n. m., Ezr. 2:57; Neh. 7:59. Root חָטַל.</p>
+@@ new | ? | ? | חֲטִיפָא
+<p><b>חֲטִיפָא</b> (“<span class="sp">seized</span>,” “<span class="sp">caught</span>”), [<i>Hatipha</i>], pr. n. m., Ezr. 2:54; Neh. 7:56.</p>
+@@ new | ? | ? | חָטַל
+<p><b>חָטַל</b> an unused root. Arab. خَطِلَ to be pendulous, to be loose; kindred to חָטַר. Hence pr. n. חַטִּיל.</p>
+@@ new | ? | ? | חָטַם
+<p><b>חָטַם</b> <span class="sc">to stop</span> the mouth of an animal with a muzzle, <span class="sc">to muzzle</span>. (Arabic خَطَمَ, whence خِطَامٌ a muzzle. Cognate roots are חָסַם, עָצַם, also חָתַם, comp. my remarks on the signification of the syllables דם, טם, תם, p. <span class="sc">cciii</span>.) Of a kindred power to this root are <i>domare</i>, dämmen, zudämmen, zähmen. Metaph. Isa. 48:9, אֶחֱטָם־לָךְ “I <span class="sp">tame</span> or <span class="sp">muzzle</span> (myself [‘my anger’]) towards thee, I restrain myself.”</p>
+=== END LEAF 291 ===

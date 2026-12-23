@@ -1,0 +1,31 @@
+=== LEAF 290 ===
+@@ cont | ? | ? | חִזְקִיָּהוּ
+<p>and יְחִזְקִיָּהוּ for יִחְזְקִיָּהוּ ,יִחְזְקִיָּה, in the manner of derivatives of the future, (like יְחֶזְקֵאל for יֶחֶזְקֵאל), Hosea 1:1; Isa. 1:1.—(2) one of the ancestors of the prophet Zephaniah, whom many suppose to be the same as Hezekiah the king, Zeph. 1:1.—(3) 1 Ch. 3:23.—(4) Neh. 7:21; 10:18.</p>
+@@ new | ? | ? | חָזַר
+<p><b>חָזַר</b> see חֲזִיר [“an unused root, Ch. and Syr. חֲזַר, ܚܙܪ to return, to go round, to roll, Arab. خَزَرَ to have narrow (qu. piglike?) eyes: this may be a denominative.” Hence חֲזִיר, and the proper names חֵזִיר and יַחְזֵרָה.]</p>
+@@ new | ? | ? | חָח
+<p><b>חָח</b> with suff. חָחִי pl. חַחִים (with Dagesh forte implied, see Lehrg. § 38:1), properly <i>a thorn</i>, i. q. חוֹחַ which see. Hence—</p>
+<p>(1) <i>a ring</i>, put through the perforated nostrils of animals which are to be tamed, and to which a cord was attached. 2 Ki. 19:28; Isa. 37:29; Eze. 29:4 (comp. Job 40:26, and the remarks under the word חוֹחַ No. 2).</p>
+<p>(2) <i>a hook</i> or <i>clasp</i>, to fasten together the garments of women (compare <i>épingle</i>, Germ. Spindel, from <i>spinula</i>, see Tac. Germ. 17), Ex. 35:22. Others understand this to be a <i>nose ring</i>, elsewhere called נֶזֶם, see Bochart, Hieroz. i. p. 764. [Root חָנַח.]</p>
+@@ new | ? | ? | חָחִי
+<p><b>חָחִי</b> i. q. חָח, pl. Eze. 29:4, where כתיב is חַחִיִּים.</p>
+@@ new | ? | ? | חָטָא
+<p><b>חָטָא</b> fut. יֶחֱטָא—(1) <span class="sc">prop. to miss, to err from the mark</span>, speaking of an archer (the opposite idea to that of reaching the goal, to hit the mark), see <span class="sc">Hiph</span>. Jud. 20:16; of the feet, <i>to make a false step, to stumble</i> (Prov. 19:2), Germ. fehlen, verfehlen, specially fehlschießen, fehltreten. (The same origin is found in Arab. خَطِئَ to miss the mark, opposite to صَابَ to hit the mark, see Jeuhari in the specimen edited by Scheid, p. 67—71, and Greek ἁμαρτάνω, used of a dart, Il. x. 372; iv. 491; of a way, Od. vii. 292.) The opposite of מָצָא to hit upon, to find, German treffen. Prov. 8:36, חֹטְאִי חֹמֵס נַפְשׁוֹ “he who wanders from me, injures his own soul.” Opposed to מֹצְאִי verse 35. Job 5:24, “thou numberest thy flock, וְלֹא תֶחֱטָא and missest none;” none is wanting, all the flocks are there. (In this signification it agrees with the Æthiop. ኀጥአ፡ not to find, not to have, to lack, see Ludolf, Lex. Æthiop. p. 288.)</p>
+<p>(2) <i>to sin</i> (to miss or wander from the way, or to <i>stumble in the path of rectitude</i>), followed by לְ of the person <i>against</i> whom one sins, whence חָטָא לַיהוָֹה Gen. 20:6, 9; 1 Sa. 2:25; 7:6, etc.; also followed by בְּ of the thing in which one has sinned, Gen. 42:22; Lev. 4:23; Neh. 9:29; followed by עַל Levit. 5:22; Num. 6:11; Neh. 13:26. There is a pregnant construction in Lev. 5:16, אֵת אֲשֶׁר חָטָא מִן־הַקֹּדֶשׁ “that which he hath sinned (taken sinfully) from the holy things.”</p>
+<p>(3) <i>to become liable to a penalty</i> or <i>forfeiture of something</i> by sinning, followed by an acc. Lev. 5:7; comp. verse 11; Prov. 20:2, חוֹטֵא נַפְשׁוֹ “he becomes liable to the penalty of his life,” brings his life into danger, compare Hab. 2:10. Gen. 43:9, “unless I bring him back וְחָטָאתִי וגו׳ I shall be liable (i. e. I shall bear the blame) through all my life.”</p>
+<p><span class="sc">Piel</span> חִטֵּא—(1) <i>to bear the blame</i> (to take the consequence of sin), followed by an acc., Gen. 31:39: hence—</p>
+<p>(2) <i>to offer for sin</i>. Levit. 6:19, הַמְחַטֵּא אֹתָהּ “he who offers it” (the sin offering). Levit. 9:15, וַיְחַטְּאֵהוּ “and offered it as a sin-offering.”</p>
+<p>(3) <i>to expiate, to cleanse by a sacred ceremony</i>, i. q. כִּפֶּר, as men, Num. 19:19; Ps. 51:9; vessels, a house, etc. Lev. 8:15, followed by עַל Ex. 29:36.</p>
+<p><span class="sc">Hiphil</span> הֶחֱטִיא—(1) i. q. <span class="sc">Kal</span> No. 1, <i>to miss the mark</i> (as an archer), Jud. 20:16 (Arab. Conj. IV.).</p>
+<p>(2) causat. of No. 2, <i>to lead into sin, to seduce some one to sin</i>, Ex. 23:33. 1 Ki. 15:26, וּבְחַטָּאתוֹ אֲשֶׁר הֶחֱטִיא אֶת־יִשְׂרָאֵל “and in his sin which he made Israel to sin,” to which he seduced Israel (used here, as often in other places, concerning idolatry). 1 Ki. 16:26; 2 Ki. 3:3; 10:29.</p>
+<p>(3) [“<i>to cause to be accused of sin</i>, Deu. 24:4, Ecc. 5:5; also”] i. q. הִרְשִׁיעַ <i>to declare guilty, to condemn</i>, in a forensic sense, Isa. 29:21.</p>
+<p><span class="sc">Hithpael</span>—(1) i. q. <span class="sc">Kal</span> <i>to miss</i> or <i>wander from the way</i>, used of a man terrified and confounded, and thus in a precipitate flight mistaking the way. Job 41:17; comp. Schultens. Opp. Min. p. 94.</p>
+<p>(2) reflect. of Piel No. 3, <i>to purify oneself</i>, Nu. 19:12, seq. 31:20.</p>
+<p>The derived nouns follow immediately after.</p>
+@@ new | ? | ? | חֵטְא
+<p><b>חֵטְא</b> m. with suff. חֶטְאִי plur. חֲטָאִים const. חֲטָאֵי (which is from the form חֲטָא).</p>
+<p>[1] <i>sin, fault</i>, Lev. 19:17; 22:9. הָיָה חֵטְא בְּ <i>to be sin against any one</i>, i. e. for him to be reckoned guilty in the matter, Deu. 15:9.</p>
+<p>[“(2) <i>penalty of sin, hence calamity</i>, Lament. 3:39.” Thes.]</p>
+@@ new | ? | ? | חַטָּא
+<p><b>חַטָּא</b> m. [pl. חַטָּאִים, suff. חַטָּאֶיךָ], (with Kametz impure)—(1) <i>a sinner</i> [in an emphatic sense], Gen. 13:13.</p>
+=== END LEAF 290 ===

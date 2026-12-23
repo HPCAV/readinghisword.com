@@ -1,0 +1,33 @@
+=== LEAF 289 ===
+@@ cont | ? | ? | חָזַק
+<p>(4) <i>to be urgent upon any one, to be pressing</i>; followed by עַל Ex. 12:33; Eze. 3:14; followed by an acc., Jer. 20:7.</p>
+<p><span class="sc">Piel</span> חִזַּק—(1) causat. of Kal No. 1, <i>to bind a girdle on to some one, to gird him</i>; followed by two accusatives, Isa. 22:21; Nah. 2:2.</p>
+<p>(2) <i>to make strong, to strengthen</i>, especially to fortify a city, 2 Ch. 11:11, 12; 26:9; to repair ruins, 2 Ki. 12:8, 9, 13, 15; followed by לְ 1 Chron. 26:27; compare Neh. 3:19. Especially—(<i>a</i>) <i>to heal</i> (see Kal No. 3, <i>a</i>), Eze. 34:4, 16.—(<i>b</i>) <i>to strengthen one's hand</i>, i. e. to encourage him, Jud. 9:24; Jer. 23:14; Job 4:3; 1 Sa. 23:16. חִזַּק יָדָיו <i>to strengthen one's own hands, to take courage</i>, Neh. 2:18.—(<i>c</i>) <i>to aid or assist any one</i>, 2 Ch. 29:34. Ezr. 1:6, “and all their neighbours חִזְּקוּ בִידֵיהֶם strengthened them with vessels of silver,” i. e. gave to them, etc.—(<i>d</i>) in a bad sense, with the addition of לֵב <i>to harden the heart, to make obstinate</i>, Ex. 4:21. חִזַּק פָּנָיו ,לִבּוֹ to harden one's own heart or face, to be obstinate, Josh. 11:20; Jer. 5:3. Psal. 64:6, יְחַזְּקוּ לָמוֹ דָּבָר רָע “they are obstinate in doing wickedly.”</p>
+<p><span class="sc">Hiphil</span> הֶחֱזִיק—(1) <i>to bind fast to anything</i>, hence <i>to join to</i>, in the expression הֶחֱזִיק יָדוֹ בְּ to join one's hand to something, i. e. <i>to take hold of it</i> (compare Gr. ἴσχω, to hold). Gen. 21:18, הַחֲזִיקִי אֶת־יָדֵךְ בּוֹ “join thy hand to him,” i. e. take hold of him. Elsewhere without יָד, followed by בְּ of the person or thing, <i>to take hold of, to seize, to catch any one</i>, or any thing (comp. Gr. κρατεῖν τινος), Ex. 4:4; Deu. 22:25; 25:11; also followed by לְ 2 Sam. 15:5; עַל Job 18:9; poet. with acc. Isa. 41:9, 13; Jer. 6:23, 24; 8:21; 50:43; Mic. 4:9, הֶחֱזִיקֵךְ חִיל “pain has taken hold of thee,” and in the same sense [or rather with the figure inverted], Jer. 49:24, רֶטֶט הֶחֱזִיקָה “she has taken hold of terror.” (So in Latin the expression is used <i>ignis comprehendit ligna</i>, and <i>vice versâ, domus comprehendit ignem</i> [in English the fire catches the house, and the house catches fire], also <i>capere misericordiam, detrimentum</i>, we are taken hold of by compassion, etc. Compare Heb. אָחַז Job 18:20; 21:6.) But <i>to take hold of any one</i> is often—(<i>a</i>) i. q. <i>to hold fast, to retain</i>, Exod. 9:2; Jud. 19:4.—(<i>b</i>) <i>to receive, to take in, to hold</i>, as a vessel, 2 Ch. 4:5.—(<i>c</i>) <i>to get possession of</i>, Dan. 11:21.</p>
+<p>(2) <i>to adhere, to hold fast to any thing</i>, e.g. justice, innocence, Job 2:3, 9; 27:6; followed by עַל of pers. Neh. 10:30.</p>
+<p>(3) <i>to make strong or firm</i>, hence—(<i>a</i>) <i>to restore, rebuild or repair</i> (edifices [or any thing similar]), Nehem. 5:16; Ezek. 27:9, 27.—(<i>b</i>) <i>to strengthen</i> [persons], Eze. 30:25; and intrans. <i>to be strong, to be powerful</i> (comp. Lat. <i>robur facere</i>, Ital. <i>far forze</i>), 2 Ch. 26:8; Dan. 11:32.—(<i>c</i>) <i>to aid, assist</i>, followed by בְּ Levit. 25:35; compare מַחֲזִיק a helper, Dan. 11:1; followed by an acc., verse 6.</p>
+<p><span class="sc">Hithpael</span>.—(1) <i>to be confirmed, or established</i>, used of a new king, 2 Ch. 1:1; 12:13; 13:21; <i>to strengthen oneself</i>, i. e. to collect one's strength, Gen. 48:2; to take courage, 2 Ch. 15:8; 23:1; 25:11.</p>
+<p>(2) <i>to shew oneself strong, or energetic</i>, 2 Sam. 10:12; followed by לִפְנֵי? against some one, to withstand some one, 2 Ch. 13:7, 8.</p>
+<p>(3) <i>to aid, assist</i>, followed by בְּ and עִם 2 Sa. 3:6; 1 Ch. 11:10; Dan. 10:21.</p>
+<p>Hence the following words [also יְחֶזְקֵאל, יְחִזְקִיָּה, יְחִזְקִיָּהוּ]—</p>
+@@ new | ? | ? | חָזָק
+<p><b>חָזָק</b> m. verbal adj.—(1) <i>firm</i>, in a bad sense <i>hardened</i>. Eze. 3:9, חֲזַק־מֵצַח ,לֵב “hardened of forehead or heart,” i. e. obstinate. Eze. 2:4; 3:7; comp. verse 8.</p>
+<p>(2) <i>strong, mighty</i>. Isa. 40:10, יָבוֹא בְחָזָק “he will come as a mighty one,” see בְּ No. 17.</p>
+@@ new | ? | ? | חָזֵק
+<p><b>חָזֵק</b> id. <i>becoming strong</i>, Ex. 19:19; 2 Sa. 3:1.</p>
+@@ new | ? | ? | חֵזֶק
+<p><b>חֵזֶק</b> with suff. חִזְקִי <i>strength</i>, in the sense of help, Ps. 18:2.</p>
+@@ new | ? | ? | חֹזֶק
+<p><b>חֹזֶק</b> m. <i>strength</i>, Ex. 13:3, 14, 16; Am. 6:13.</p>
+@@ new | ? | ? | חָזְקָה
+<p><b>חָזְקָה</b> properly inf. of the verb חָזַק—(1) בְּחָזְקָתוֹ 2 Ch. 12:1; 26:16, “in his being strong,” when he had become strong.</p>
+<p>(2) Isa. 8:11, בְּחֶזְקַת־הַיָּד “in the hand (of God) being strong,” i. e. impelling me, being impelled by the Spirit of God, comp. the verb, Ezek. 3:14; Jer. 20:7.</p>
+<p>(3) Dan. 11:2, בְּחָזְקָתוֹ בְעָשְׁרוֹ “in his being strong in his riches,” i. e. confiding in them.</p>
+@@ new | ? | ? | חָזְקָה
+<p><b>חָזְקָה</b> f.—(1) <i>might, violence</i>. בְּחָזְקָה by force, violently, 1 Sam. 2:16; Eze. 34:4; <i>very, mightily</i>, Jud. 4:3; 8:1.</p>
+<p>(2) <i>repair of a house</i>, 2 Ki. 12:13; compare the verb, <span class="sc">Piel</span> No. 2.</p>
+@@ new | ? | ? | חִזְקִי
+<p><b>חִזְקִי</b> (“strong”), [<i>Hezeki</i>], pr. n. m. 1 Chron. 8:17.</p>
+@@ new | ? | ? | חִזְקִיָּה
+<p><b>חִזְקִיָּה</b> &amp; <b>חִזְקִיָּהוּ</b> (“the might of Jehovah,” i. e. given by Jehovah; like the Germ. Gotthard) [<i>Hezekiah, Hizkiah, Hizkijah</i>], pr. n. Gr. Ἐζεκίας, Lat. <i>Ezechias</i>, borne—(1) by a king of Judah 728—699 B.C., 2 Ki 18:1, 10; also called חִזְקִיָּה</p>
+=== END LEAF 289 ===
