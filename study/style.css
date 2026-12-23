@@ -11,9 +11,9 @@
   --ink: #23211d;
   --muted: #5f5a50;
   --sel: #f0e2bd;
-  --display: "Cormorant Garamond", "Garamond", Georgia, "Noto Serif Ethiopic", "Abyssinica SIL", Nyala, Kefa, "Noto Serif KR", "Nanum Myeongjo", AppleMyungjo, Batang, serif;
-  --body: "Source Serif 4", "Source Serif Pro", Georgia, "Noto Serif Ethiopic", "Abyssinica SIL", Nyala, Kefa, "Noto Serif KR", "Nanum Myeongjo", AppleMyungjo, Batang, serif;
-  --ui: "Inter", system-ui, -apple-system, "Segoe UI", "Noto Sans Ethiopic", Ebrima, Nyala, Kefa, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  --display: "Cormorant Garamond", "Garamond", Georgia, "Noto Serif Ethiopic", "Abyssinica SIL", Nyala, Kefa, "Noto Serif KR", "Nanum Myeongjo", AppleMyungjo, Batang, "Noto Sans Bengali", "Nirmala UI", "Kohinoor Bangla", "Bangla Sangam MN", "Noto Sans Myanmar", "Myanmar Text", "Myanmar Sangam MN", Padauk, serif;
+  --body: "Source Serif 4", "Source Serif Pro", Georgia, "Noto Serif Ethiopic", "Abyssinica SIL", Nyala, Kefa, "Noto Serif KR", "Nanum Myeongjo", AppleMyungjo, Batang, "Noto Sans Bengali", "Nirmala UI", "Kohinoor Bangla", "Bangla Sangam MN", "Noto Sans Myanmar", "Myanmar Text", "Myanmar Sangam MN", Padauk, serif;
+  --ui: "Inter", system-ui, -apple-system, "Segoe UI", "Noto Sans Ethiopic", Ebrima, Nyala, Kefa, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans Bengali", "Nirmala UI", "Kohinoor Bangla", "Bangla Sangam MN", "Noto Sans Myanmar", "Myanmar Text", "Myanmar Sangam MN", Padauk, sans-serif;
   --greek: "Gentium Plus", "Noto Serif", "Source Serif 4", "Times New Roman", serif;
   --hebrew: "SBL Hebrew", "Noto Serif Hebrew", "Ezra SIL", "Times New Roman", serif;
   --radius: 10px;
@@ -105,6 +105,10 @@ html:lang(ko) .masthead .wordmark { font-family: 'Cormorant Garamond', Georgia, 
 :lang(vi) .masthead .brand-text:not(:has(.tagline))::after { content: "Công cụ học Kinh Thánh và bài học Trường Chúa Nhật"; }
 :lang(tl) .masthead .brand-text:not(:has(.tagline))::after { content: "Mga kagamitan sa pag-aaral ng Bibliya at mga aralin sa Sunday School"; }
 :lang(ug) .masthead .brand-text:not(:has(.tagline))::after { content: "مۇقەددەس كىتاب ئۆگىنىش قوراللىرى ۋە يەكشەنبە مەكتىپى دەرسلىرى"; }
+:lang(bn) .masthead .brand-text:not(:has(.tagline))::after { content: "বাইবেল অধ্যয়নের সরঞ্জাম ও সানডে স্কুলের পাঠ"; }
+:lang(ha) .masthead .brand-text:not(:has(.tagline))::after { content: "Kayan nazarin Littafi Mai Tsarki da darussan Makarantar Lahadi"; }
+:lang(ln) .masthead .brand-text:not(:has(.tagline))::after { content: "Bisaleli ya boyekoli Biblia mpe mateya ya Eteyelo ya Lomingo"; }
+:lang(my) .masthead .brand-text:not(:has(.tagline))::after { content: "ကျမ်းစာလေ့လာရေး ကိရိယာများနှင့် တနင်္ဂနွေကျောင်း သင်ခန်းစာများ"; }
 .masthead .masthead-inner > .sitenav:last-child:not(:has(.lang-menu))::after { content: ""; width: 47.5px; height: 29px; }   /* where the language menu sits */
 
 /* ---------- toolbar ---------- */
@@ -184,7 +188,7 @@ html:has(> body > .toolbar) { scroll-padding-top: calc(var(--tb-h) + 44px); }   
 
 /* ---------- current verse ---------- */
 .cur-texts { margin: 0 0 12px; font-size: 1.02rem; }
-.cur-texts .tlabel { font: 600 .7rem/1 var(--ui); color: var(--gold-ink); letter-spacing: .06em; margin-right: 6px; }
+.cur-texts .tlabel { font: 600 .7rem/1 var(--ui); color: var(--gold-ink); letter-spacing: .06em; margin-inline-end: 6px; }
 .cur-texts span.t { display: block; margin-bottom: 4px; }
 .interlinear { display: flex; flex-wrap: wrap; gap: 6px 4px; }
 .iw {
@@ -252,7 +256,7 @@ html:has(> body > .toolbar) { scroll-padding-top: calc(var(--tb-h) + 44px); }   
   .prow.head { display: none; }
   .vnum { display: inline-block; padding: 10px 12px 0; font-size: .95rem; }
   .pcell { border-left: 0; padding: 2px 14px 8px; }
-  .pcell .tl { display: inline; font: 600 .68rem/1 var(--ui); color: var(--gold-ink); letter-spacing: .06em; margin-right: 6px; }
+  .pcell .tl { display: inline; font: 600 .68rem/1 var(--ui); color: var(--gold-ink); letter-spacing: .06em; margin-inline-end: 6px; }
   .prow .il-row { padding: 4px 10px 10px; }
   .ch-title { font-size: 2rem; }
   .iw { min-width: 2.6rem; padding: 4px 4px; }
@@ -518,11 +522,6 @@ select[lang="he"] { font-family: var(--hebrew); }
 [dir="rtl"] .skip:focus { right: .5rem; }
 [dir="rtl"] .menu-pop { left: auto; right: 0; }
 
-/* Translation picker: several columns so the list doesn't run off the page */
-#trList.menu-pop { width: min(760px, calc(100vw - 24px)); columns: 3 200px; column-gap: 22px; max-height: calc(100vh - var(--tb-h) - 16px); overflow-y: auto; }   /* the toolbar is sticky, so the list scrolls inside itself */
-#trList.menu-pop legend { float: none; column-span: all; }
-#trList.menu-pop label { break-inside: avoid; padding: 4px 0; }
-@media (max-width: 699px) { #trList.menu-pop { position: fixed; left: 12px; right: 12px; top: calc(var(--tb-h) + 6px); width: auto; max-height: calc(100vh - var(--tb-h) - 24px); overflow-y: auto; } }
 
 /* Interlinear switched off: no word-by-word lines anywhere */
 .layout.no-il .il-row, .layout.no-il #interlinear, .layout.no-il #parseLine { display: none !important; }
@@ -545,18 +544,11 @@ button.speak.playing { background: var(--navy); color: #fff; border-color: var(-
 .tr-x { border: 0; background: transparent; color: inherit; opacity: .65; cursor: pointer; font: 600 .8rem/1 var(--ui); padding: 4px 6px; border-radius: 4px; }
 .prow.head .tr-x { position: absolute; top: 50%; right: 6px; transform: translateY(-50%); }
 .tr-x:hover, .tr-x:focus-visible { opacity: 1; background: rgba(255,255,255,.18); }
-.tlabel .tr-x { margin-left: 2px; padding: 1px 4px; font-size: .7rem; }
+.tlabel .tr-x { margin-inline-start: 2px; padding: 1px 4px; font-size: .7rem; }
 .tlabel .tr-x:hover { background: rgba(31,58,95,.1); }
 @media print { .tr-x { display: none !important; } }
 
 
-/* Translation picker grouped by language */
-#trList .tr-group { margin: 0 0 10px; }
-#trList .tr-lang { break-after: avoid; }
-#trList .tr-group label:last-child { break-before: avoid; }
-#trList .tr-group + .tr-group { padding-top: 2px; }
-#trList .tr-lang { margin: 6px 0 2px; font: 700 .72rem/1.2 var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--gold-ink, #8a6a1f); border-bottom: 1px solid var(--line); padding-bottom: 3px; }
-#trList .tr-group:first-of-type .tr-lang { color: var(--navy); }
 
 /* Right-to-left interface (Arabic, Dec 5, 2026): Bible cells pick their own direction (dir=auto); Arabic text gets an
    Arabic-friendly face and a little more size and leading for its vowel marks; English commentary keeps its own direction. */
@@ -675,3 +667,46 @@ a.dict:hover, a.dict:focus { color: #1f3a5f; text-decoration-style: solid; }
 
 /* Printed pages carry the site's address (Dick, Dec 18, 2026) */
 @media print { body::after { content: "readinghisword.com"; display: block; margin-top: 18pt; padding-top: 6pt; border-top: 1px solid #ccc; text-align: center; font: 9pt Inter, system-ui, sans-serif; color: #555; } }
+
+/* Version picker: modern / older sub-headings inside big language groups (Dec 20, 2026) */
+/* Bengali and Burmese (Dec 20, 2026): system fonts follow the Latin ones in the stacks above (no web fonts).
+   Burmese stacks marks above and below its letters: a taller line keeps them from clipping. */
+html:lang(my) .masthead, html:lang(my) .comm-body, html:lang(my) .tr-text, .pcell[data-tr="JUDSON"] { line-height: 1.9; }
+:lang(bn), :lang(my) { letter-spacing: 0 !important; }   /* tracking pulls apart the letters of these scripts */
+html:lang(bn) .masthead .wordmark { font-family: 'Cormorant Garamond', Georgia, 'Noto Sans Bengali', 'Nirmala UI', 'Kohinoor Bangla', 'Bangla Sangam MN', serif; }
+html:lang(my) .masthead .wordmark { font-family: 'Cormorant Garamond', Georgia, 'Noto Sans Myanmar', 'Myanmar Text', 'Myanmar Sangam MN', Padauk, serif; }
+html:lang(bn) .masthead .brand-text { line-height: 1.3; }
+html:lang(my) .masthead .brand-text { line-height: 1.7; }   /* as on the main site */
+
+/* [TRPICK] Translation menu: a fixed top (chosen Bibles, search) over a list that scrolls by itself */
+#trMenu[open] #trList { display: flex; flex-direction: column; box-sizing: border-box; padding: 0; overflow: hidden; }
+#trList [hidden] { display: none !important; }
+.tr-top { flex: none; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.tr-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.tr-title { font-weight: 600; color: var(--muted); font-size: .82rem; }
+.tr-close { border: 0; background: transparent; color: var(--muted); font: 600 1rem/1 var(--ui); padding: 8px; margin: -4px -6px -4px 0; border-radius: 6px; cursor: pointer; }
+.tr-close:hover { background: var(--paper-2); color: var(--navy); }
+.tr-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.tr-chip { display: inline-flex; align-items: center; gap: 2px; background: var(--navy); color: #fff; border-radius: 999px; padding: 3px 11px; font-size: .84rem; font-weight: 600; }
+.tr-chip button { border: 0; background: transparent; color: inherit; font: 600 .8rem/1 var(--ui); padding: 5px 6px; margin-inline-end: -8px; border-radius: 999px; cursor: pointer; }
+.tr-chip button:hover, .tr-chip button:focus-visible { background: rgba(255,255,255,.22); }
+.tr-find { width: 100%; box-sizing: border-box; font: 400 1rem/1.3 var(--ui); padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: inherit; }
+.tr-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 4px 14px 14px; outline: none; }
+.tr-lang { margin: 8px 0 2px; font: 700 .95rem/1.3 var(--ui); color: var(--navy); }
+.tr-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0 18px; }
+#trList .tr-item { padding: 7px 0; line-height: 1.35; }
+#trList .tr-item:has(input:disabled:not(:checked)) { color: var(--muted); cursor: default; }
+.tr-other, .tr-own { border-bottom: 1px solid var(--line); }
+.tr-own { padding-bottom: 8px; }
+.tr-scroll summary { display: flex; align-items: center; gap: 8px; padding: 10px 2px; cursor: pointer; list-style: none; font-weight: 600; color: var(--navy); border-radius: 6px; }
+.tr-scroll summary::-webkit-details-marker { display: none; }
+.tr-scroll summary::before { content: ""; flex: none; width: 6px; height: 6px; margin: 0 4px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(-45deg); transition: transform .12s; }
+[dir="rtl"] .tr-scroll summary::before { transform: rotate(135deg); }
+.tr-scroll details[open] > summary::before { transform: rotate(45deg) !important; }
+.tr-scroll summary:hover { background: var(--paper-2); }
+.tr-h { flex: 1; }
+.tr-h small { font-weight: 400; color: var(--muted); margin-inline-start: 4px; }
+.tr-n { font-weight: 400; font-size: .84rem; color: var(--muted); }
+.tr-scroll details > .tr-items { padding: 0 0 8px 20px; }
+[dir="rtl"] .tr-scroll details > .tr-items { padding: 0 20px 8px 0; }
+.tr-none { color: var(--muted); margin: 14px 0; }

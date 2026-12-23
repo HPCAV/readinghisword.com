@@ -1575,48 +1575,105 @@
     $("nextV").addEventListener("click", function () { stepVerse(1); });
 
     // translations picker
-    var list = $("trList");
-    // Grouped by language, the reader's own language first, then English, then the rest (Dick, Dec 5, 2026)
-    var groups = {}, LN = {};
+    // [TRPICK] (Dick, Dec 23, 2026) The reader's own language is open at the top; every other language is one closed row.
+    // Chosen Bibles show as chips, a search box finds any Bible or language, and the list scrolls inside the menu.
+    var list = $("trList"), groups = {}, LN = {}, mineL = String(I18N.lang).split("-")[0];
     ((window.RHWI18N && RHWI18N.LANGS) || []).forEach(function (l) { LN[l.code] = l.name; });
     (meta.translations || []).forEach(function (t) { var g = t.lang || "en"; (groups[g] = groups[g] || []).push(t); });
     if (LN.pt) LN.pt = "Português";   // both Portuguese versions share one group
-
-    LN.la = LN.la || "Latina"; LN.he = LN.he || "עברית"; LN.grc = LN.grc || "Ἑλληνική"; LN.bn = LN.bn || "বাংলা"; LN.ha = LN.ha || "Hausa"; LN.ln = LN.ln || "Lingála"; LN.my = LN.my || "မြန်မာ"; LN.uz = LN.uz || "Oʻzbekcha"; LN.kk = LN.kk || "Қазақша"; LN.ky = LN.ky || "Кыргызча"; LN.tg = LN.tg || "Тоҷикӣ"; LN.tk = LN.tk || "Türkmençe";
-    var order = [String(I18N.lang).split("-")[0], "en"].concat(Object.keys(groups).sort(function (a, b) { return (LN[a] || a).localeCompare(LN[b] || b); }))
+    if (LN.zh && LN["zh-TW"]) LN.zh = "中文";   // and both Chinese ones
+    LN.la = LN.la || "Latina"; LN.he = LN.he || "עברית"; LN.grc = LN.grc || "Ἑλληνική";
+    // language names in the reader's language and in English, where the browser knows them
+    var names = function (code) {
+      try { var d = new Intl.DisplayNames([code], { type: "language", fallback: "none" }); return d.resolvedOptions().locale.split("-")[0] === code ? d : null; } catch (e) { return null; }
+    };
+    var dnMine = names(mineL), dnEn = names("en");
+    var lname = function (d, g) { try { return (d && d.of(g)) || ""; } catch (e) { return ""; } };
+    // many readers in Central Asia also read Russian, so it comes right after their own language
+    var near = { uz: ["ru"], kk: ["ru"], ky: ["ru"], tg: ["ru"], tk: ["ru"] }[mineL] || [];
+    var order = [mineL].concat(near, "en", Object.keys(groups).sort(function (a, b) { return (LN[a] || a).localeCompare(LN[b] || b); }))
       .filter(function (g, i, arr) { return groups[g] && arr.indexOf(g) === i; });
+    var YEAR = { DRC: 1752 }, prefTr = I18N.defaultTr();
+    var yr = function (t) { if (YEAR[t.id]) return YEAR[t.id]; var m = /\b(1[0-9]{3})\b/.exec(t.name || ""); return m ? +m[1] : 9999; };
+    var fold = function (x) { return String(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[ʻʼ’‘'`]/g, ""); };
+    var item = function (t, g) {
+      var nm = String(t.name).replace(/ \((Spanish|French|German|Portuguese|Italian|Dutch|Polish|Ukrainian|Vietnamese|Swahili|Haitian Creole)\)$/, ""), sh = trShort(t.id);
+      var e = el('<label class="tr-item"><input type="checkbox" value="' + esc(t.id) + '"> <span><b>' + esc(sh) + "</b>" + (nm === sh ? "" : " " + esc(nm)) + "</span></label>");
+      e.setAttribute("data-k", fold([t.id, sh, t.name, LN[g] || g, lname(dnMine, g), lname(dnEn, g)].join(" ")));
+      return e;
+    };
+    var fold2 = function (cls, head, n) {   // a closed row: its heading and how many Bibles it holds
+      return el('<details class="' + cls + '"><summary><span class="tr-h">' + head + '</span> <span class="tr-n">' + n + "</span></summary></details>");
+    };
+    var fill = function (box, g) {
+      var all = groups[g], add = function (to, ts) { var w = el('<div class="tr-items"></div>'); ts.forEach(function (t) { w.appendChild(item(t, g)); }); to.appendChild(w); };
+      // big groups: the default Bibles and the modern ones first, the older ones (by date) behind a closed row
+      var older = all.filter(function (t) { return yr(t) < 1950 && prefTr.indexOf(t.id) < 0; }).sort(function (a, b) { return yr(a) - yr(b); });
+      if (all.length > 8 && older.length > 3 && older.length < all.length) {
+        var first = all.filter(function (t) { return older.indexOf(t) < 0; }), rk = function (t) { var k = prefTr.indexOf(t.id); return k < 0 ? 99 : k; };
+        add(box, first.map(function (t, i) { return [rk(t), i, t]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; }));
+        var o = fold2("tr-old", esc(T("trOlder")), older.length); add(o, older); box.appendChild(o);
+      } else add(box, all);
+    };
+    list.innerHTML = '<div class="tr-top"><div class="tr-bar"><span class="tr-title" id="trTitle">' + esc(T("show1to4")) + '</span><button type="button" class="tr-close" aria-label="' + esc(T("close")) + '">✕</button></div>' +
+      '<div class="tr-chips" id="trChips"></div><input type="search" class="tr-find" id="trFind" autocomplete="off" spellcheck="false" placeholder="' + esc(T("search")) + '" aria-label="' + esc(T("search")) + '"></div>' +
+      '<div class="tr-scroll" id="trScroll" tabindex="-1"><p class="tr-none" role="status" hidden>' + esc(T("noMatch")) + "</p></div>";
+    var scr = $("trScroll"), find = $("trFind");
     order.forEach(function (g) {
-      var box = el('<div class="tr-group" lang="' + esc(g) + '"><h4 class="tr-lang">' + esc(LN[g] || g) + "</h4></div>");
-      // Big groups (English) are split into modern and older translations, the older ones by date (Dick, Dec 20, 2026)
-      var YEAR = { DRC: 1752 };
-      var yr = function (t) { if (YEAR[t.id]) return YEAR[t.id]; var m = /\b(1[0-9]{3})\b/.exec(t.name || ""); return m ? +m[1] : 9999; };
-      var item = function (t) {
-        return el('<label><input type="checkbox" value="' + esc(t.id) + '"> <span><b>' + esc(trShort(t.id)) + "</b> " + esc(t.name) +
-          (t.license ? " <small>(" + esc(t.license) + ")</small>" : "") + "</span></label>");
-      };
-      var all = groups[g], older = all.filter(function (t) { return yr(t) < 1950; });
-      if (all.length > 8 && older.length > 1 && older.length < all.length) {
-        var modern = all.filter(function (t) { return yr(t) >= 1950; });
-        older = older.slice().sort(function (a, b) { return yr(a) - yr(b); });
-        box.appendChild(el('<h5 class="tr-sub">' + esc(T("trModern")) + "</h5>")); modern.forEach(function (t) { box.appendChild(item(t)); });
-        box.appendChild(el('<h5 class="tr-sub">' + esc(T("trOlder")) + "</h5>")); older.forEach(function (t) { box.appendChild(item(t)); });
-      } else all.forEach(function (t) { box.appendChild(item(t)); });
-      list.appendChild(box);
+      var box, own = g === mineL, tip = lname(dnMine, g), nm = LN[g] || g;
+      if (own) box = el('<div class="tr-group tr-own"><h4 class="tr-lang">' + esc(nm) + "</h4></div>");
+      else box = fold2("tr-group tr-other", '<span lang="' + esc(g) + '">' + esc(nm) + "</span>" + (tip && fold(tip) !== fold(nm) ? ' <small>' + esc(tip) + "</small>" : ""), groups[g].length);
+      fill(box, g); scr.appendChild(box);
     });
     if (/^(ar|ug|he|fa|ur)$/.test(I18N.lang)) list.setAttribute("dir", "rtl");   // right-to-left languages start top right
-    list.addEventListener("change", function () {
-      var ids = Array.prototype.map.call(list.querySelectorAll("input:checked"), function (i) { return i.value; });
+    // search: show the matching Bibles and open the rows that hold them; clearing it closes them again
+    find.addEventListener("input", function () {
+      var q = fold(find.value).trim().split(/\s+/).filter(Boolean), hits = 0;
+      Array.prototype.forEach.call(scr.querySelectorAll(".tr-item"), function (e) {
+        var k = e.getAttribute("data-k"), on = q.every(function (w) { return k.indexOf(w) >= 0; }); e.hidden = !on; if (on) hits++;
+      });
+      Array.prototype.forEach.call(scr.querySelectorAll(".tr-group, .tr-old"), function (e) {
+        e.hidden = !e.querySelector(".tr-item:not([hidden])"); if (e.tagName === "DETAILS") e.open = !!q.length && !e.hidden;
+      });
+      scr.querySelector(".tr-none").hidden = hits > 0; scr.scrollTop = 0;
+    });
+    find.addEventListener("keydown", function (e) { if (e.key === "Enter") e.preventDefault(); });
+    var setTr = function (ids) {
       state.tr = ids; store.set("tr", ids); syncTrPicker(); renderChapter(); renderVerse(false);
       ensureLive().then(function () { renderChapter(); renderVerse(false); });
+    };
+    list.addEventListener("change", function (e) {
+      if (e.target.type !== "checkbox") return;
+      setTr(Array.prototype.map.call(list.querySelectorAll("input:checked"), function (i) { return i.value; }));
+    });
+    $("trChips").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-chip]"); if (!b) return;
+      e.stopPropagation();   // the chip is about to go, so the "click outside" test would close the menu
+      var ids = trList().filter(function (x) { return x !== b.getAttribute("data-chip"); }); if (!ids.length) return;
+      setTr(ids); var n = $("trChips").querySelector("[data-chip]"); (n || find).focus({ preventScroll: true });
+    });
+    var closeTr = function (back) { $("trMenu").open = false; if (back) $("trMenu").querySelector("summary").focus(); };
+    list.querySelector(".tr-close").addEventListener("click", function () { closeTr(true); });
+    $("trMenu").addEventListener("keydown", function (e) {
+      if (e.key !== "Escape" || !$("trMenu").open) return;
+      e.preventDefault(); e.stopPropagation(); if (find.value) { find.value = ""; find.dispatchEvent(new Event("input")); } else closeTr(true);
     });
     syncTrPicker();
-    // keep the (wide, multi-column) picker on screen: slide it left if it would run past the right edge
-    var fitTr = function () {
-      var m = $("trMenu"); list.style.left = "";
-      if (!m.open || window.innerWidth < 700) return;
-      var r = list.getBoundingClientRect(), over = r.right - (document.documentElement.clientWidth - 12);
-      if (over > 0) list.style.left = Math.max(-m.getBoundingClientRect().left + 12, -over) + "px";
+    // Keep the whole menu on screen: as wide as fits, and only as tall as the room below the button, so the list scrolls inside it
+    var fitTr = function (e) {
+      var m = $("trMenu"); if (!m.open) return;
+      var vv = window.visualViewport, vh = vv ? vv.height : window.innerHeight, vw = document.documentElement.clientWidth, W = Math.min(620, vw - 24);
+      if (e && e.type === "toggle") { var room = vh - m.getBoundingClientRect().bottom - 18; if (room < 380) window.scrollBy(0, Math.min(380 - room, m.getBoundingClientRect().top - 8)); }
+      var r = m.getBoundingClientRect(), left = list.dir === "rtl" ? r.right - W : r.left;
+      left = Math.max(12, Math.min(left, vw - 12 - W));
+      // on phones the toolbar scrolls sideways and would cut the menu off, so there it is placed on the screen itself
+      var phone = vw < 700, bar = document.querySelector(".tabbar"), low = phone && bar && getComputedStyle(bar).display !== "none" && vh > window.innerHeight - 80 ? bar.offsetHeight : 0;
+      list.style.position = phone ? "fixed" : "absolute"; list.style.top = phone ? (r.bottom + 6) + "px" : "";
+      list.style.width = W + "px"; list.style.right = "auto"; list.style.left = (phone ? 12 : left - r.left) + "px";
+      list.style.maxHeight = Math.max(240, Math.min(640, vh - r.bottom - 18 - low)) + "px";
     };
+    window.addEventListener("scroll", function () { fitTr(); }, { passive: true });
+    if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { fitTr(); });
     $("trMenu").addEventListener("toggle", fitTr);
     window.addEventListener("resize", fitTr);
     document.addEventListener("click", function (e) {
@@ -1665,12 +1722,16 @@
   });
   function syncTrPicker() {
     var sel = trList();
-    var boxes = $("trList").querySelectorAll("input");
+    var boxes = $("trList").querySelectorAll("input[type=checkbox]");
     Array.prototype.forEach.call(boxes, function (b) {
       b.checked = sel.indexOf(b.value) >= 0;
       b.disabled = (b.checked && sel.length <= 1) || (!b.checked && sel.length >= 4);
     });
     $("trCount").textContent = sel.length;
+    var chips = $("trChips");
+    if (chips) chips.innerHTML = sel.map(function (id) {
+      return '<span class="tr-chip" title="' + esc(trName(id)) + '">' + esc(trShort(id)) + (sel.length > 1 ? ' <button type="button" data-chip="' + esc(id) + '" aria-label="' + esc(T("removeX", trName(id))) + '">✕</button>' : "") + "</span>";
+    }).join("");
   }
   function stepVerse(d) {
     var ch = state.chapter, nb;
