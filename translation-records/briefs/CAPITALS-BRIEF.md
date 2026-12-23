@@ -8,3 +8,8 @@ Files in <lang>/parts/: `pN.txt` = verses to judge: reference, the verse with ev
 
 Output: `<lang>/out/pN.txt`, one line per verse that has at least one capital: `Jhn 3:16|1,3` (numbers of the pronouns to capitalize); leave out verses with none. `<lang>/out/aN.txt`: one line for each verse you correct, giving the full right list (`Jon 2:8|` with nothing after the bar = none). Judge every verse yourself by reading it; don't decide by script. Unsure who is meant? Look at the chapter: /home/claude/agents/bible-<lang>/source/<Book>/<ch>.txt and out/<lang>/<Book>.json. Truly ambiguous: follow the BSB, and list the reference in `<lang>/out/unsure_N.txt`.
 Work through the file in order with Read (offset/limit), appending results as you go, so nothing is lost if you are stopped. Change no Bible file. Start no agents, publish nothing. Final reply under 60 words.
+
+## Added after Uzbek and Kazakh (consistency)
+- Also capitalize: Psa 45:6-7 (the king addressed as God), Isa 61:1-3 (the one anointed), Psa 2:12.
+- Leave lower case: Deu 18:15, 18:18 (the prophet), Num 24:17, 2Sa 7:14, Psa 22, Psa 72.
+- Kyrgyz traps: "анда" = "then/there" and "ал" = "that" are not pronouns for God; "менен" is "with" (never listed); "ал жер/ал күн" = "that place/that day"; "ага" = "to him" only (also "elder brother").

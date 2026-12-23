@@ -97,9 +97,9 @@ Faults found in the 400-verse blind check, before they were fixed:
 | Lord (Christ) | Rabbiy | Ие | Теңир | Худованд | Reb |
 | Baptize | suvga choʻmdirmoq (immerse) | шомылдыру (immerse) | чөмүлдүрүү (immerse) | таъмид додан | suwa çümdürmek (immerse) |
 | Church | jamoat | қауым | Жыйын | ҷамоат | ýygnak |
-| Pronouns for God | lower case | lower case | lower case | **capitals** | **capitals** |
+| Pronouns for God | **capitals** | **capitals** | **capitals** | **capitals** | **capitals** |
 
-The first instructions called for lower case, as in the ESV. Dick's ruling of Dec 23 is to follow each language's convention. The published Bibles in all five languages capitalize, so Tajik and Turkmen stay as they are, and **Uzbek, Kazakh and Kyrgyz are to be changed to capitals** (not yet done).
+The first instructions called for lower case, as in the ESV. Dick's ruling of Dec 23 is to follow each language's convention. The published Bibles in all five languages capitalize, so Uzbek (about 4,800 verses), Kazakh (5,519) and Kyrgyz (5,985) were changed that day; Tajik and Turkmen already had capitals. How it was done: a script numbered every pronoun, readers (six for each of Kazakh and Kyrgyz) judged which ones refer to God, and a second script changed letter case only and proved that nothing else changed. The rules are in the capitals brief: pronouns for Father, Son and Spirit, and the messianic Psalms 2 and 45 and Isaiah 61, take capitals; Deuteronomy 18 (the prophet), Numbers 24:17, 2 Samuel 7:14 and Psalms 22 and 72 do not; words spoken by people who did not believe in Christ still take capitals. Bible quotations in the outlines and Matthew Henry follow by script. The rest of that text is still lower case.
 
 ## 1.8 Lessons for next time
 1. Names and terms drifted between the three Old Testament sections. Settle the name list and key terms **before** the split.
