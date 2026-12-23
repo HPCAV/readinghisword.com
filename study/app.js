@@ -1056,7 +1056,7 @@
   /* [/TRCOMM] */
 
   /* [GLOSS] translated interlinear glosses and parsing terms (Dec 21, 2026); data/gloss/<lang>/<book>.json keyed "Strong's\tEnglish gloss" */
-  var GL_LANGS = { uz: 1, kk: 1, ky: 1, tg: 1, ug: 1, ta: 1, te: 1, hi: 1, ar: 1, es: 1, ru: 1, ko: 1, zh: 1, "zh-TW": 1, nl: 1, bn: 1 }, GLM = null, GLMORPH = null, glKey = "";
+  var GL_LANGS = { uz: 1, kk: 1, ky: 1, tg: 1, tk: 1, ug: 1, ta: 1, te: 1, hi: 1, ar: 1, es: 1, ru: 1, ko: 1, zh: 1, "zh-TW": 1, nl: 1, bn: 1 }, GLM = null, GLMORPH = null, glKey = "";
   function glLang() { var l = String(I18N.lang || "en"); if (!GL_LANGS[l]) l = l.split("-")[0]; return GL_LANGS[l] ? l : ""; }
   function glLoad(slug) {
     var l = glLang(); if (!l) { GLM = GLMORPH = null; glKey = ""; return Promise.resolve(); }
