@@ -1,0 +1,2 @@
+evangelise = Xushxabar yetkazmoq; preach vaʼz qilmoq, proclaim eʼlon qilmoq; receive olmoq (a person: qabul qilmoq); destroy yoʻq qilmoq, tear down buzmoq; hold fast mahkam tutmoq; suffer/afflicted azob chekmoq; marvel hayratlanmoq, be amazed hayratda qolmoq; heal shifolamoq, be healed shifo topmoq; rebuke tanbeh bermoq; boast maqtanmoq, glory in faxrlanmoq; Noah's ark kema
+about to do = -moqchi / -ay deb turgan; soon = yaqinda; Greek "do X" = imperative (sg/pl by the verse)

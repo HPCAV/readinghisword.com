@@ -1,0 +1,117 @@
+# Plan: ten more RHW Liberty Versions (Dec 23, 2026)
+
+**Status: proposal. Nothing starts until Dick approves.** Method: claude/translation-methodology.md.
+
+**The need:** Swahili, Amharic, Yoruba, Hausa, Lingala, Hindi, Tamil, Telugu, Bengali and Uyghur readers have only CC BY-SA Bibles on the site. (Checked Dec 23 against the license lines in app.js.) Those may be copied, but adaptations must keep the same license and give credit. A CC0 Bible removes both conditions.
+
+## Recommendation in brief
+1. Make a **fresh** CC0 translation in each language, by the same ESV-style method as the first five. Don't revise an old missionary Bible.
+2. Start with **Swahili as a pilot**, New Testament first, and measure cost and quality before committing to the rest.
+3. Then go **one language at a time**.
+4. Treat the old missionary Bibles as a separate, later project: publish the good ones as historic Bibles in their own right.
+
+## Why fresh rather than revised
+| | Fresh translation | Revising an old missionary Bible |
+|---|---|---|
+| License | CC0, clean | Public domain, once the edition's date is proved |
+| Language | Modern | 100–200 years old; spelling reforms in several languages |
+| Text and accuracy | Critical text, checked against Hebrew and Greek | Varies; often follows older texts |
+| Starting material | Ready now for all ten | Mostly page scans needing transcription |
+| Trust among readers | Must be earned | Often high: Yoruba and Tamil churches still read descendants of theirs |
+
+## What the old Bibles offer
+From a first survey on Dec 23. Dates come from Bible-society, library and encyclopedia pages. **Prove each edition's date and rights before using it.**
+
+| Language | Old translation | Usable? |
+|---|---|---|
+| Yoruba | Crowther: whole Bible 1884, 1900 edition | Best candidate. An 1887 printing is scanned at Emory, marked no US copyright. The Old Testament still in print is the 1900 one. |
+| Hindi | Kellogg, Hooper and Lambert, 1890s; New Testament 1913 | Scans at archive.org, the whole Bible with machine-read text |
+| Tamil | Union Version, 1871 | The Bible Society of India claims rights in today's "Old Version". Use only an old printing. |
+| Telugu | Jewett's version, 1880s | Same caution as Tamil |
+| Bengali | Carey, 1801–09; Yates and Wenger, to 1873; Bible Society edition, 1909 | Carey's language is very dated; 1909 is the better text |
+| Swahili | Krapf, New Testament portions, about 1850; Steere's Zanzibar Bible, 1891 | Krapf is on eBible as public-domain text, in the Mombasa dialect. The well-known Union Version is from 1952: don't use it. |
+| Amharic | Abu Rumi and Krapf, printed 1886 | A scan of the New Testament exists. See claude/amharic-bible.md. |
+| Uyghur | Avetaranian and Raquette, New Testament 1914 | Alphabet reformed since; readers today would struggle. The 1950 Cairo Bible needs a rights check. |
+| Hausa | Schön, New Testament 1880; Miller, whole Bible 1932 | 1880 is dated. Miller's Bible is probably under US copyright through 2027; check in January 2028. |
+| Lingala | Portions from 1908; New Testament 1942 | Nothing complete is old enough |
+
+## Order
+| # | Language | Id | Why here |
+|---|---|---|---|
+| 1 | Swahili | SWLV | Pilot: Latin script, wide readership, a language the AI handles well |
+| 2 | Amharic | AMLV | Most urgent on rights. Parts of the open text looked copied from the 1962 Bible and had to be redone; a clean CC0 Bible ends the doubt. |
+| 3 | Hindi | HILV | Largest readership of the ten |
+| 4 | Bengali | BNLV | Very large; the current text needed 2,119 repairs |
+| 5 | Tamil | TALV | Strong Christian readership |
+| 6 | Telugu | TELV | Same family of work as Tamil |
+| 7 | Yoruba | YOLV | Tone marks and under-dots need their own checker |
+| 8 | Hausa | HALV | Hooked letters (ɓ ɗ ƙ); Muslim-background readers |
+| 9 | Lingala | LNLV | Less written material for the AI to have learned from, so more checking |
+| 10 | Uyghur | UGLV | Same reason; Arabic script, with a Latin copy made by script |
+
+The order is my judgment of need and risk. It is easy to change.
+
+## Method: what stays and what improves
+**Stays:** sources, ESV-style rules, New Testament first, three Old Testament sections, full review, final pass, blind check, reader questions, CC0, the general note.
+
+**Improvements over the first five:**
+1. **Term sheet first.** Before drafting, settle about 150 key terms and every proper name (by Strong's number), and screen them for unfortunate meanings. Dick sees the 15 or so that matter to doctrine.
+2. **A trial of five chapters** before the full draft: Genesis 1, Psalm 23, Isaiah 53, John 3, Romans 3.
+3. **Better regional source.** Replace the Russian line with a public-domain Bible in or near the language where a usable text exists; otherwise leave the line out. **Never put the CC BY-SA Bibles in the kit.** Copying from them would taint the CC0 claim.
+4. **Independence test.** After drafting, compare every verse by script with the open Bibles we host. Review any verse at least 80% the same, and any chapter where that is common. (Short or formulaic verses will match honestly.) Do the same with copyrighted Bibles where they can lawfully be consulted.
+5. **Two different checks.** One reviewer works from the Hebrew and Greek. A second, who has not seen the source, translates sample chapters back into English; that version is then compared with the original.
+6. **More script checks:** numbers, names, negatives, missing phrases by length, and spelling rules for each script.
+7. **Bigger blind check:** 1,000 verses instead of 400. **Pass mark:** no serious faults and no more than 0.5% moderate ones. If it fails, the weak section gets another full review.
+8. **Records:** term sheet, review logs, fault table and usage saved to this project as each Bible finishes.
+
+## Rules each language must settle first
+| Question | Proposed rule |
+|---|---|
+| YHWH | A fixed rendering, distinct from Adonai, using what evangelical churches in the language already say |
+| Pronouns for God | Lower case, as in the ESV (only Latin-script languages have the question) |
+| "Son of God" | Always literal, with no softening for Muslim readers |
+| Baptize | The word Baptist churches in the language use |
+| God | The churches' normal word: Mungu, እግዚአብሔር, Ọlọrun, Allah (Hausa), Nzambe, परमेश्वर, தேவன், దేవుడు, ঈশ্বর, خۇدا. To be confirmed on each term sheet. |
+
+**Hindi and Telugu are a real choice.** Churches there commonly read the name itself (यहोवा, యెహోవా), while the ESV pattern is a title, "the LORD". I recommend the name in those two: it is what readers know, and it keeps YHWH distinct from "Lord".
+
+## Work and time
+- **Size:** 1,189 chapters, 31,102 verses per language.
+- **Time:** the first five took about 11½ hours running together. One language, with the added checks, should fit in roughly a day of running time if usage allows.
+- **Usage is the real limit.** We didn't measure the first five. An earlier estimate for Amharic was 30–40 million tokens, unmeasured. Indian and Ethiopic scripts take more than Latin. The pilot will give a real figure.
+- **Money:** none beyond the Claude plan.
+
+## Stages for each language
+1. Term sheet, name list, five trial chapters → **Dick approves**
+2. New Testament draft and review
+3. Old Testament draft (three sections) and review
+4. Final pass, independence test, back-translation, 1,000-verse check
+5. Publish: Study Tools, the general note, license lines, app feed; records saved
+6. Reader questions sent to a native-speaking pastor, if one can be found; corrections made as they come
+
+**After the pilot, stop and report:** usage, fault rate, and whether to go on.
+
+## How they will appear on the site
+- In the reader's own language group, marked public domain.
+- **Second in line at first.** The existing Bible stays first for now, because the outlines and Henry already quote it. Dick can move the Liberty Version to first place at any time.
+- Existing translations are not requoted. New outlines or commentary could use the Liberty Version later.
+
+## Main risks
+| Risk | Answer |
+|---|---|
+| Echoing a Bible the AI has read | Rule 1, the independence test, and redoing any chapter that fails |
+| Unnatural wording nobody notices | Back-translation and native readers. This is the weakest point: only fluent readers can settle it. |
+| Errors in Lingala, Uyghur, Hausa, Yoruba | Last in line, with more review |
+| Readers distrust a new AI Bible | The general note says plainly how it was made; the familiar Bible stays |
+| Uyghur readers' safety | No accounts, no tracking by the Bible; nothing new needed |
+
+## Later: historic Bibles (separate project)
+Yoruba (Crowther) first, then Hindi 1890s, Bengali 1909, Tamil 1871, Telugu 1880s. Each needs a dated scan, transcription from page images, and proofreading. The current rule is not to transcribe material that has no text layer, so this needs Dick's decision.
+
+## Decisions for Dick
+1. Approve the plan, beginning with the Swahili pilot?
+2. Hindi and Telugu: the name (recommended) or a title for YHWH?
+3. Tajik and Turkmen: change the capital pronouns for God to lower case, to match the ESV rule?
+
+## Sources for the survey
+Bible Society (UK) Yoruba page · Emory digital library 7719kd5305-cor · bible.com version 339 (Tamil) · Wikipedia: Bible translations into Telugu, Bengali, Uyghur, Hindi and Urdu · eBible swh1850 · archive.org holybibleinhindi00alla · Gaiya, "A History of the Hausa Bible" (1993) · worldscriptures.org (Lingala), quoted at ln.wikipedia · claude/amharic-bible.md

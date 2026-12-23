@@ -1,0 +1,2 @@
+- 42086 the favored one of (Deu 33:24) рақым көргені; 68637 they will graze you (Jer 6:3) сыпырып жейді; 71600 (Lam 1:19) жан шақырсын; 63068–63069 breast(s) (Ecc 2:8) translated тоқал, тоқалдар after the usual reading, not the literal gloss.
+- 56494, 78377 Shiggaion / shiggionoth kept as шиггайон, шиггионот.

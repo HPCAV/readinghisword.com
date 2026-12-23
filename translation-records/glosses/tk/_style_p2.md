@@ -1,0 +1,2 @@
+- μέλλω alone in a row = -jak/-jek (+ person: -jakdy/-jekdi). εὐαγγελίζομαι Hoş Habary wagyz etmek; κηρύσσω wagyz etmek; καταγγέλλω yglan etmek; θεραπεύω, ἰάομαι şypa bermek, passive şypa tapmak; κρίνω höküm çykarmak (decide: karar etmek); μένω galmak; μετανοέω toba etmek.
+- ἔχω: the possessor in the locative carries the person (sizde bar, mende bardy, olarda bolar).

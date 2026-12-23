@@ -1,0 +1,1 @@
+- 5845 etc. (H6249) "one [plus]" = бір [қосу] (the "one" of eleven)

@@ -1,0 +1,3 @@
+- incense = хош иісті түтін; despise = кемсіту (positive form, safe beside a "not"); lacking = кем; mercy seat = күнә өтелетін қақпақ; goddess = тәңір ана.
+- preach the gospel = Ізгі хабарды жариялау; godliness = Құдайға берілгендік; be able (ἰσχύω) = шамасы келу; rebuke (ἐπιτιμάω) = тыйым салу; reprove (ἐλέγχω) = әшкерелеу.
+- about to (μέλλω) alone = -мақшы + person; have = бар with locative pronoun.

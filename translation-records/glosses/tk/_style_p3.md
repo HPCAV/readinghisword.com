@@ -1,0 +1,2 @@
+- προσεύχομαι doga etmek; παρακαλέω exhort ündemek, beg ýalbarmak, comfort teselli bermek, encourage göwünlendirmek; παραδίδωμι tabşyrmak (Judas: dönüklik etmek); πάσχω ejir çekmek; περισσεύω köpelmek, artykmaç; σῴζω halas etmek (healing: sagaltmak); σκανδαλίζω büdretmek; μιμ-/τύπος görelde, nusga.
+- σύν- verbs: bile + verb. πρωτότοκος ilkinji doglan. "[and]" = [we].

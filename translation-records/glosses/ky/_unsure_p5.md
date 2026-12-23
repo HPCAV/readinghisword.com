@@ -1,0 +1,3 @@
+- H1288 bless: rows show no verse, so "алкыш айтуу" (people bless God) against "бата берүү" was decided from the likely verse: 2152, 34606, 51062, 52850, 53735, 60092, 60839, 60858, 74880, 75308 have алкыш; 5727, 7445, 58210 have бата and may be mixed.
+- H0935/H1323 etc. Beth/Baal/Beer with a preposition: case put on the first part (Бейтте + Эл), though the Bible has Бейт-Элде.
+- 77883 (Mic 5:1): glossed as the English has it ("cut yourself"); the Kyrgyz Bible has чогул "gather".

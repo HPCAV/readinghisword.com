@@ -1,0 +1,3 @@
+- Split place names (Beth/Beer + X): bare first part keeps the hyphen (Бейт-, Беер-); with a preposition the case goes on the first part, where the English has it (in Beth Бейтте, from Beth Бейттен, to Beth Бейтке, of Beth Бейттин, in Beer Беерде). "-elite" etc. = -элдик, lower case.
+- trust ишенүү, rely таянуу; be ashamed уялуу, be put to shame уятка калуу, put to shame уятка калтыруу; plunder талап-тоноо, take as spoil олжолоо; despise (בָּזָה) жек көрүү, (בּוּז) кемсинтүү; terrified үрөйү учуу.
+- "certainly <to X>" keeps the brackets: сөзсүз <X-уу>.

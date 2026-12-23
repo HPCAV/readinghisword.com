@@ -1,0 +1,51 @@
+# Progress (uz)
+- Mat: 1-28 done
+- Mrk: 1-16 done
+- Luk: 1-24 done
+- Jhn: 1-21 done
+- Act: 1-28 done
+- Rom: 1-16 done
+- 1Co: 1-16 done
+- 2Co: 1-13 done
+- Gal: 1-6 done
+- Eph: 1-6 done
+- Php: 1-4 done
+- Col: 1-4 done
+- 1Th: 1-5 done
+- 2Th: 1-3 done
+- 1Ti: 1-6 done
+- 2Ti: 1-4 done
+- Tit: 1-3 done
+- Phm: 1 done
+- Heb: 1-13 done
+- Jas: 1-5 done
+- 1Pe: 1-5 done
+- 2Pe: 1-3 done
+- 1Jn: 1-5 done
+- 2Jn: 1 done
+- 3Jn: 1 done
+- Jud: 1 done
+- Rev: 1-22 done
+- NEW TESTAMENT COMPLETE.
+- Gen: 1-50 done
+- Exo: 1-40 done. 
+
+- Lev: 1-27 done, reread against ORIG
+- Num: 1-36 done, reread against ORIG
+- Deu: 1-34 done, reread against ORIG.
+- Jos: 1-24 done (checked against ORIG; 1-8 also reread from saved text)
+- Jdg: 1-21 done (checked against ORIG)
+- Rut: 1-4 done (checked against ORIG)
+- 1Sa: 1-31 done (checked against ORIG)
+- 2Sa: 1-24 done (checked against ORIG)
+- 1Ki: 1-22 done (checked against ORIG)
+- 2Ki: 1-25 done (checked against ORIG; 18-20 and 25 aligned with Isa 36-39, Jer 52).
+- 1Ch: 1-29 done (checked against ORIG)
+- 2Ch: 1-36 done
+- Ezr: 1-10 done
+- Neh: 1-13 done
+- Est: 1-10 done. Section A (Leviticus-Esther) is drafted; next book in this section: none.
+- 1Sa-Est: compared with ORIG while drafting. All numbers, names and verse lengths machine-compared with the BSB/ORIG and the differences looked at. NOT yet reread verse by verse from the saved text; this still needs a reviewer.
+- 1Sa-Est: reviewed verse by verse beside the ORIG glosses; see _review_1Sa.md.
+
+- Isa-Mal: reviewed against ORIG (see _review_Isa.md). Final pass on the whole Bible done: names, terms, parallels, quotations, blind check of 400 verses, _reader-questions.md.

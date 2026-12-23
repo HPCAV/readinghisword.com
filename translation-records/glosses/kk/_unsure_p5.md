@@ -1,0 +1,3 @@
+- 53735 (Job 1:5 "blessed" for cursed) = қарғады, following the Bible glossary; literal would be жарылқады.
+- 75612 (Dan 6:18, unknown word) = ойын-сауық, after the Bible; English has "thrusting [women]".
+- 51859, 51866 (Ezr 4:9 Dinay, Dehavites): Bible has билер, and no people name for the second; written билер, деһауиттер.

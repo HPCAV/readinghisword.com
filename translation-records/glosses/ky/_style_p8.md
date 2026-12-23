@@ -1,0 +1,5 @@
+- lampstand чырак тирек; grain offering эгин тартуусу; molten image куйма сөлөкөт; (sacred) pillar (ыйык) мамы; stand (мехона) түп койгуч; screen парда; installation offering кызматка бекитүү курмандыгы; forced labor мажбур эмгек; sanctuary ыйык жай; tabernacle ыйык чатыр, dwelling place жашаган жер.
+- refuge баш калкалоочу жай / баш калка; stronghold, fortress чеп; pasture жайыт; highway чоң жол.
+- rebel: מָרַד козголоң чыгаруу, מָרָה каршы чыгуу; act unfaithfully ишенимсиздик кылуу; anoint майлоо, anointed one майланган; prophesy пайгамбарлык кылуу; commit adultery ойноштук кылуу.
+- kingdom падышачылык; kingship, reign падышалык; proverb накыл сөз, byword макал, parable мисал; judgment өкүм, justice адилеттик; lyre лира.
+- withhold = кармап калуу (not бербөө), so that a separate "not" row does not give a double negative.

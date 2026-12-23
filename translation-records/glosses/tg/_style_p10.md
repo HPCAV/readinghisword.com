@@ -1,0 +1,5 @@
+- עָלָה: go up боло рафтан, come up боло омадан, bring up баровардан, offer up тақдим кардан, climb/ascend боло баромадан, lift up бардоштан.
+- פָּקַד: enroll номнавис кардан, visit боздид кардан, punish / visit [judgment] ҷазо додан, appoint таъин кардан, muster ба ҳисоб гирифтан.
+- redeem, ransom фидия додан; afflict ҷабр додан (oneself ранҷ додан), humble фурӯтан гардондан, humiliate хор кардан; afflicted ҷабрдида, poor камбағал, humble ҳалим.
+- foe, opponent צַר рақиб; distress тангӣ; oppress עָשַׁק ситам кардан; skin disease, leprosy махав, leprous махавӣ; justify сафед кардан; rock (God) Харсанг, else харсанг.
+- wonders аҷоибот; precepts дастурҳо; images ҳайкалҳо; prosper, succeed комёб шудан; escaped remnant бақияи наҷотёфта; Arabah Арабо.

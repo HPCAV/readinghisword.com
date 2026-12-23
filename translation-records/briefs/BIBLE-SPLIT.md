@@ -1,0 +1,9 @@
+# Splitting the Old Testament among three translators per language (Dec 21, 2026)
+Section A (existing translator): Genesis to Esther. Section B: Job, Psalms, Proverbs, Ecclesiastes, Song of Songs. Section C: Isaiah to Malachi.
+1. Read bible-<lang>/README.md and follow it, then out/<lang>/_glossary.md, _progress.md and (if there) _review.md, and a few finished chapters (Genesis 1, Exodus 15, Deuteronomy 32, Romans 3, Isaiah and Psalm quotations in Matthew, Romans, Hebrews) so your wording matches the finished New Testament and Pentateuch. Look at tools/ and tools the earlier translator made (see _progress.md); if a helper keeps state, use your own copy.
+2. Translate each verse yourself from ORIG (Hebrew/Aramaic), with BSB and KJV as guides: essentially literal, ESV-style decisions. No machine-translation service. Never reproduce an existing copyrighted Bible, nor the ESV's wording.
+3. Edit only the book files of YOUR section. Never write to another section's books or the New Testament. Key terms and names: the shared _glossary.md rules. New decisions go in your own file _glossary_B.md or _glossary_C.md (read the others' now and then). Progress goes in _progress_B.md / _progress_C.md, updated after every chapter group.
+4. Where the New Testament quotes your passage from the Hebrew, use matching words where the Greek and Hebrew agree. Parallel passages (2 Sam 22 = Ps 18; 2 Kings 18-20 = Isa 36-39; 2 Kings 25 = Jer 52; Ps 14 = 53) should match where the Hebrew does.
+5. Psalm titles: follow how the source files number them. Selah: one consistent rendering.
+6. Every chapter complete, every verse present; run tools/check.py after each book. Save after each chapter. Go as far as you possibly can; stop only after a finished chapter. Work alone, start no other agents, publish nothing.
+7. Final reply under 120 words: chapters done, next chapter, check result, main doubts.

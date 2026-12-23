@@ -1,0 +1,5 @@
+- Two-word place names: the first part always ends in a hyphen and takes no case (Beth, in Beth, from Beth = Бет-; also Беер-, Бағал-, Бат-, Бен-, Гат-); the second part is bare (Арбел); "and Beth" = және Бет-.
+- sojourner גֵּר келімсек, sojourn (verb) уақытша тұру; exile: жер аудару / жер аударылу, exiles жер аударылғандар; despise בָּזָה қор санау, בּוּז қор көру.
+- redeem גָּאַל: property құнын төлеп алу, people азат ету; kinsman-redeemer құтқарушы туыс; Redeemer Азат етуші; avenger кек алушы.
+- trust בָּטַח сенім арту, rely арқа сүйеу; mighty [man] батыр, warrior жауынгер; deal treacherously опасыздық жасау.
+- bless: people жарылқау; where God is the one blessed, мадақтау.

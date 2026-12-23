@@ -1,0 +1,3 @@
+- 24828 "Lair" (2Ki 19:13): given as "şäheriniň", as in the Turkmen Bible.
+- 14233, 20279 "palms and soles" (Joseph's robe): "uzyn nagyşly", as in Gen 37:3.
+- 36385 "a ransom" (Exo 8:23): azat ediliş.

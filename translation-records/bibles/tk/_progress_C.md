@@ -1,0 +1,21 @@
+# Turkmen (tk) progress, section C (Isaiah to Malachi)
+- Isa: DONE 1-66
+- Jer: DONE 1-52
+- Lam: DONE 1-5
+- Ezk: DONE 1-48
+- Dan: DONE 1-12
+- Hos: DONE 1-14
+- Jol: DONE 1-3
+- Amo: DONE 1-9
+- Oba: DONE 1
+- Jon: DONE 1-4
+- Mic: DONE 1-7
+- Nam: DONE 1-3
+- Hab: DONE 1-3
+- Zep: DONE 1-3
+- Hag: DONE 1-2
+- Zec: DONE 1-14
+- Mal: DONE 1-4
+- SECTION C COMPLETE (Isa to Mal)
+
+- REVIEW of Isa to Mal DONE (December 2026), see _review_Isa.md

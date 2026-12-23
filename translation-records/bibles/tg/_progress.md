@@ -1,0 +1,67 @@
+# Progress (Tajik)
+- Mat Matthew: 28/28 chapters DONE
+- Mrk Mark: 16/16 chapters DONE
+- Luk Luke: 24/24 chapters DONE
+- Jhn John: 21/21 chapters DONE
+- Act Acts: 28/28 chapters DONE
+- Rom Romans: 16/16 chapters DONE
+- 1Co 1 Corinthians: 16/16 chapters DONE
+- 2Co 2 Corinthians: 13/13 chapters DONE
+- Gal Galatians: 6/6 chapters DONE
+- Eph Ephesians: 6/6 chapters DONE
+- Php Philippians: 4/4 chapters DONE
+- Col Colossians: 4/4 chapters DONE
+- 1Th 1 Thessalonians: 5/5 chapters DONE
+- 2Th 2 Thessalonians: 3/3 chapters DONE
+- 1Ti 1 Timothy: 6/6 chapters DONE
+- 2Ti 2 Timothy: 4/4 chapters DONE
+- Tit Titus: 3/3 chapters DONE
+- Phm Philemon: 1/1 chapters DONE
+- Heb Hebrews: 13/13 chapters DONE
+- Jas James: 5/5 chapters DONE
+- 1Pe 1 Peter: 5/5 chapters DONE
+- 2Pe 2 Peter: 3/3 chapters DONE
+- 1Jn 1 John: 5/5 chapters DONE
+- 2Jn 2 John: 1/1 chapters DONE
+- 3Jn 3 John: 1/1 chapters DONE
+- Jud Jude: 1/1 chapters DONE
+- Rev Revelation: 22/22 chapters DONE
+- Gen Genesis: 50/50 chapters DONE
+- Exo Exodus: 40/40 chapters DONE
+- Lev Leviticus: 27/27 chapters DONE
+- Num Numbers: 36/36 chapters DONE
+- Deu Deuteronomy: 34/34 chapters DONE
+- Jos Joshua: 24/24 chapters DONE
+- Jdg Judges: 21/21 chapters DONE
+- Rut Ruth: 4/4 chapters DONE
+- 1Sa 1 Samuel: 31/31 chapters DONE
+- 2Sa 2 Samuel: 24/24 chapters DONE
+- 1Ki 1 Kings: 22/22 chapters DONE
+- 2Ki 2 Kings: 25/25 chapters DONE
+- 1Ch 1 Chronicles: 29/29 chapters DONE
+- 2Ch 2 Chronicles: 36/36 chapters DONE
+- Ezr Ezra: 10/10 chapters DONE
+- Neh Nehemiah: 13/13 chapters DONE
+- Est Esther: 10/10 chapters DONE
+- Job Job: 42/42 chapters DONE
+- Psa Psalms: 150/150 chapters DONE
+- Pro Proverbs: 31/31 chapters DONE
+- Ecc Ecclesiastes: 12/12 chapters DONE
+- Sng Song of Songs: 8/8 chapters DONE
+- Isa Isaiah: 66/66 chapters DONE
+- Jer Jeremiah: 52/52 chapters DONE
+- Lam Lamentations: 5/5 chapters DONE
+- Ezk Ezekiel: 48/48 chapters DONE
+- Dan Daniel: 12/12 chapters DONE
+- Hos Hosea: 14/14 chapters DONE
+- Jol Joel: 3/3 chapters DONE
+- Amo Amos: 9/9 chapters DONE
+- Oba Obadiah: 1/1 chapters DONE
+- Jon Jonah: 4/4 chapters DONE
+- Mic Micah: 7/7 chapters DONE
+- Nam Nahum: 3/3 chapters DONE
+- Hab Habakkuk: 3/3 chapters DONE
+- Zep Zephaniah: 3/3 chapters DONE
+- Hag Haggai: 2/2 chapters DONE
+- Zec Zechariah: 14/14 chapters DONE
+- Mal Malachi: 4/4 chapters DONE

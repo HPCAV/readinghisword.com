@@ -1,0 +1,5 @@
+- паҳлударӣ = doorpost; лоша = carcass, ҷасад = corpse; маскан = dwelling/tabernacle.
+- take/receive (לָקַח) гирифтан, accept қабул кардан, fetch/bring овардан, take away бурдан.
+- capture (city) забт кардан, be caught гирифтор шудан; rebel מָרַד исён кардан, מָרָה саркашӣ кардан; refuse, reject рад кардан; act unfaithfully хиёнат кардан; escape халос шудан; anoint тадҳин кардан.
+- judgment доварӣ, judgments/ordinance ҳукм(ҳо), justice инсоф, custom одат; ascents сууд; livestock чорпоён; Merodach/Marduk Мерӯдах.
+- let me/him = plain subjunctive (бигирам, бигирад).

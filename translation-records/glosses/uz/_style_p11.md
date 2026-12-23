@@ -1,0 +1,5 @@
+- קָדוֹשׁ of God "holy one of" = Muqaddasi; "holy place" muqaddas joy; "sanctuary" muqaddas maskan; "draw near" yaqinlashmoq, "bring near" yaqinlashtirmoq, "present" keltirmoq (offering: hadya).
+- קָרָא: call chaqirmoq, call out qichqirmoq, summon chaqirtirmoq, proclaim eʼlon qilmoq, read (aloud) oʻqimoq, invite taklif qilmoq; "it is called" ataladi.
+- שׁוּב: return, turn back qaytmoq; bring back, restore, repay qaytarmoq; repent tavba qilmoq.
+- קוּם: arise oʻrnidan turmoq; rise against qarshi turmoq; establish, set up oʻrnatmoq; raise up koʻtarmoq; carry out bajarmoq.
+- קָטַר make smoke tutatmoq; רָעָה graze oʻtlamoq, shepherd boqmoq; רִיב contend tortishmoq, conduct a case himoya qilmoq; קָוָה wait kutmoq; entrails ichki aʼzolar; Sabbath Shabbat.

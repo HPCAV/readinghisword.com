@@ -1,0 +1,2 @@
+- 45675 שָׁסַע "reprimanded" = qaytardi; 52593 תּוֹעָה "confusion" = sarosima.
+- 38370/38451 תֶּבֶל = buzuqlik; 7805 תַּחַשׁ "dolphin" = nafis teri (as the Uzbek Bible).

@@ -1,0 +1,15 @@
+# Glossary C (uz): Isaiah to Malachi. The shared _glossary.md comes first.
+- Speech tags without em dashes: "..., deydi Egamiz. ..." · thus says the LORD Egamiz shunday deydi · the word of the LORD came to me menga Egamizning soʻzi keldi · as I live men tirikman · behold, days are coming mana, shunday kunlar kelmoqda
+- Adonai YHWH Rabbiy Egamiz · LORD of hosts Sarvari Olam Egamiz · God of hosts Sarvari Olam Xudo · Holy One of Israel Isroilning Muqaddasi · Redeemer Xalos etuvchi · Savior Najotkor · Ancient of Days Qadimdan boʻlgan zot · Branch Novda · Anointed Prince Moylangan Amir
+- son of man (Ezekiel, Dan 8:17) inson oʻgʻli; Dan 7:13 Inson Oʻgʻliga oʻxshash zot (with the NT)
+- oracle (massa) bashorat, but yuk in Jer 23:33-38 · vision koʻrinish · remnant qoldiq · coastlands orollar · prince (nasi, sar in Dan) amir · satrap satrap · watcher kuzatuvchi · firmament falak
+- sword, famine, pestilence qilich, ocharchilik, oʻlat · nehoshet bronza · assembly (qahal) yigʻin · devote to destruction halokatga bagʻishlamoq · turn back the captivity asirlarini qaytarmoq
+- idols butlar · carved image oʻyma but · molten image quyma but · household gods uy butlari · Asherah poles Ashera ustunlari · high places sajdagoh tepaliklar · abomination jirkanchli (ish) · abomination of desolation vayronagarchilik jirkanchligi (Mat 24:15) · seventy sevens yetmish yettilik · time, times and half a time bir vaqt, vaqtlar va yarim vaqt
+- be gracious inoyat/marhamat koʻrsatmoq · steadfast love mehr-sadoqat, except Hos 6:6 rahm-shafqat (with Mat 9:13; 12:7) · relent fikridan qaytmoq · plumb line shoqul · scroll oʻrama kitob · ephah efa · Feast of Booths Chaylalar bayrami · high priest oliy ruhoniy
+- jackals chiyaboʻrilar · ostriches tuyaqushlar · hyenas sirtlonlar · goat demons echki jinlar · thorns and briers tikan va qushqoʻnmas · Rahav (sea monster) as in B, not Raxav (the woman)
+- Books and prophets: Ishayo, Yeremiyo, Hizqiyil, Doniyor, Hoʻsheya, Yoʻel, Amos, Ovadiyo, Yunus, Mixo, Naxum, Xabaqquq, Zafanyo, Haggay, Zakariyo, Malaki
+- Daniel: Beltashazar, Shadrax, Meshax, Aved-Nego, Ashpenaz, Aryox, Navuxadnezar, Belshazar, Doro, Kurush, Axashverosh, Shushan, Ulay, Dajla, Ufaz, Madiya (midiyaliklar), Fors, Yunoniston, Kittim Kipr, Mixail, Jabroil
+- Minor Prophets: Yehu, Gomer, Divlayim, Yizreel, Lo-Ruxama, Lo-Ammi, Giva, Bayt-Aven, Bayt-Arvel, Shalman, Shittim, Yehoshafat, Teqoa, Qeriyot, Sikkut, Kiyun, Lo-Devar, Qarnayim, Amaziyo, Zarfat, Sefarad, Yaffa, Tarshish, Naynavo, Moreshet-Gat, Bayt-Leafra, Shafir, Zaanan, Bayt-Ezel, Marot, Maresha, Elqosh, No-Omon (the city alone: No shahri), Kushan, Maxtesh, Zerubobil, Shaltiyol, Yeshua son of Yozadaq, Iddo, Xelday, Toviyo, Yedoyo, Xelem, Xen, Xadrax, Hadad-Rimmon, Azal
+## Points to check
+- Jer 27:1 follows the BSB (Zidqiyo), not the Hebrew (Jehoiakim). Mal 2:15-16, Hos 11:12, Hab 2:4-5, Zec 5:3 and Dan 9:24-27 are difficult; the text follows the BSB sense where the Hebrew is unclear.
+- Settled: Horeb is Xoreb in the whole Bible.

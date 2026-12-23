@@ -1,0 +1,1 @@
+- 87994 was reconciling; 92041 I have been conscious of; 54360 strong people; 45026/45106 (אָסַף forms); 13057 tin/plumb line = şakul, as in the Bible.

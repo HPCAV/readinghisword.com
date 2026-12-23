@@ -1,0 +1,1 @@
+H5921 bare "on/to it" etc. chosen without context; H6031 עָנָה afflict/humble shades; H6485 פָּקַד visit; H6699 צוּרָה design; H6696 צוּר provoke/secure; H5917 kept Ахар; rare words (H6575, H6574, H6446) follow sense, not certain.

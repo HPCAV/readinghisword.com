@@ -1,0 +1,5 @@
+offer up עָלָה hiph. = keltirmoq (as the Bible); rise = koʻtarilmoq; exult = shodlanmoq; Eyn-/Ir- split names: case ending on the split word (in En = Eynda).
+humble/afflict עָנָה = xoʻrlamoq (passive azob chekmoq; one's soul: qiynamoq); affliction עֳנִי = azob; poor/afflicted עָנִי = kambagʻal/ezilgan; toil עָמָל = mehnat, trouble = mashaqqat; tree daraxt, wood yogʻoch; dust tuproq; counsel maslahat, plan reja, purpose niyat; numerous koʻp sonli
+פָּקַד: enrolled = sanalgan, muster = sanamoq, visit = nazar solmoq, visit [judgment]/punish = jazolamoq, appoint = tayinlamoq, be missing = yetishmay qolmoq; young bull = yosh buqa; wonders = moʻjizalar; carved image/idol פֶּסֶל = oʻyma but; escapee = qochqin
+transgression פֶּשַׁע = xato, transgress/rebel פָּשַׁע = isyon qilmoq; righteous/be justified צָדַק = solih boʻlmoq / oqlanmoq; hosts beside Yahweh (no "of") = Sarvari Olam; simple/naive פֶּתִי = sodda
+Jussive/2nd person beside a separate "not": positive with -gin/-inglar/-sin (kechikkin, buzgin, yirtinglar). skin disease צָרַעַת = moxov; distress/trouble צַר/צָרָה = qiyinchilik, opponent/foe = raqib; cry out צָעַק = faryod qilmoq; gather קָבַץ = yigʻmoq

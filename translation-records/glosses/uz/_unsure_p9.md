@@ -1,0 +1,4 @@
+- 33976, 38778, 40088, 72906 "soothing" (Heb. nichoach before "aroma"): xush.
+- 48040 "crutches" (1Ki 18:21): ikki fikr, as in the Uzbek Bible.
+- 70811, 70812 "delouse" (Jer 43:12): oʻramoq, as in the Uzbek Bible.
+- 21476, 21477 "escape goat" (Lev 16): Azazel, as in the Uzbek Bible.

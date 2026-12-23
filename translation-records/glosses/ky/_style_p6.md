@@ -1,0 +1,5 @@
+# Part 6 decisions (H1892–H2930)
+- הלך go баруу, walk жүрүү, go about кыдырып жүрүү, lead жетектөө; הפך turn бурулуу/айлануу, overthrow кыйратуу, change өзгөрүү; הרג өлтүрүү; זבח курмандык чалуу; זנה сойкулук кылуу; זכר эстөө, bring to remembrance эске салуу; זעק кыйкыруу, summon чакыртуу; זר бөтөн.
+- חזק strong күчтүү, strengthen бекемдөө, take hold кармоо, repair оңдоо; חזה see көрүү, vision аян; חטא күнөө кылуу, cause to sin күнөөгө түртүү, cleanse from sin күнөөдөн тазалоо; חיה preserve alive тирүү сактоо, let live тирүү калтыруу; חיה animal жаныбар, living creature жандык; חכם акылман, skilled чебер.
+- חלל profane булгоо, begin баштоо; חנן show favor ырайым кылуу, seek favor ырайым суроо; חסד мээрим, shame уят; חסיד такыба; חסה баш калкалоо; חרם биротоло жок кылуу / биротоло арналган; חרף кордоо; חשב plan ниеттенүү, regard эсептөө; חתת чочуу, be shattered талкалануу; טמא арам болуу/арамдоо, declare unclean арам деп жарыялоо.
+- be silent (חרש, חשה) = тынч туруу, not унчукпоо, so that a separate "not" row does not give a double negative; spare, pity (חוס, חמל) аёо.

@@ -1,0 +1,18 @@
+# Progress, section C (Isaiah to Malachi)
+- Isa Isaiah: 66/66 DONE
+- Jer Jeremiah: 52/52 DONE
+- Lam Lamentations: 5/5 DONE
+- Ezk Ezekiel: 48/48 DONE
+- Dan Daniel: 12/12 DONE
+- Hos Hosea: 14/14 DONE
+- Jol Joel: 3/3 DONE
+- Amo Amos: 9/9 DONE
+- Oba Obadiah: 1/1 DONE
+- Jon Jonah: 4/4 DONE
+- Mic Micah: 7/7 DONE
+- Nam Nahum: 3/3 DONE
+- Hab Habakkuk: 3/3 DONE
+- Zep Zephaniah: 3/3 DONE
+- Hag Haggai: 2/2 DONE
+- Zec Zechariah: 14/14 DONE
+- Mal Malachi: 4/4 DONE

@@ -1,0 +1,4 @@
+- 13898, 6564, 2139 (bare מִן): written with the bare ending, as in _style.md.
+- 40163 (H4560 Num 31:16) "to offer": given as "sebäp bolmak", from the sense of the verse.
+- 49975, 49977, 49987 (H4853 1Ch 15) "lifting up": given as singing (aýdym aýtmak), as the Turkmen Bible has it.
+- 54595, 54030 (H4834 Job): follow the usual sense (provoke / be forceful), not "sick / painful".

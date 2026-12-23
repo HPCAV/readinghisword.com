@@ -1,0 +1,21 @@
+# Progress, section C (Isaiah to Malachi)
+- Isaiah complete
+- Jeremiah 1-32 done
+- Jeremiah 33-38 done
+- Jeremiah 39-45 done
+- Jeremiah complete
+- Lamentations complete
+- Ezekiel 1-8 done
+- Ezekiel 9-20 done
+- Ezekiel 21-25 done
+- Ezekiel 26-32 done
+- Ezekiel 33-38 done
+- Ezekiel 39-44 done
+- Ezekiel complete
+- Isaiah to Ezekiel aligned with the reviews (cedar, lyre, foreskin, Most High)
+- Daniel complete
+- Hosea complete
+- Joel, Amos complete
+- Obadiah, Jonah, Micah complete
+- Nahum, Habakkuk, Zephaniah, Haggai complete
+- Zechariah, Malachi complete. Section C (Isaiah to Malachi) finished, all chapters

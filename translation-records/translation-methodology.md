@@ -1,0 +1,149 @@
+# Translation methodology: the permanent record
+
+Started Dec 23, 2026, at Dick's request: "Make sure good records of the translation methodology are kept in the permanent project files." This is the reference for how every AI translation on ReadingHisWord.com was made. Update it whenever a method, rule or decision changes. Dates are 2026.
+
+**Related records:** claude/liberty-versions-plan.md (the next ten Bibles) · the glossaries, review logs and reader questions, in liberty-versions-archive-dec23.zip (Part 3) · claude/central-asian-bibles.md (status) · public statement: https://readinghisword.com/translations/ (build/translations-note.json).
+
+---
+
+# Part 1. The Liberty Version Bibles
+
+## 1.1 What exists
+| Bible | Id | Finished | Verses | License |
+|---|---|---|---|---|
+| RHW Uzbek Liberty Version | UZLV | Dec 22 | 31,104 | CC0 |
+| RHW Kazakh Liberty Version | KKLV | Dec 22 | 31,104 | CC0 |
+| RHW Kyrgyz Liberty Version | KYLV | Dec 22 | 31,104 | CC0 |
+| RHW Tajik Liberty Version | TGLV | Dec 22 | 31,104 | CC0 |
+| RHW Turkmen Liberty Version | TKLV | Dec 22 | 31,104 | CC0 |
+
+Drafting began about 7:45 p.m. on Dec 21 and the last final pass ended about 7:15 a.m. on Dec 22, with the five running side by side. No native speaker has read any of them. Drafting, reviewing and checking were all done by AI (Claude).
+
+## 1.2 Dick's rulings
+- **Why:** "There has to be a free bible in every language." (Dec 21)
+- **Name:** "RHW <Language> Liberty Version". (Dec 21)
+- **Philosophy:** "The bibles should be translated to emulate ESV decisionmaking." (Dec 21)
+- **License:** CC0, no exceptions.
+- **Publication:** "Publish all translated works. A general note on AI translated versions should state the general principles followed in preparing the translation and that it is in the public domain." (Dec 22)
+- No translator's notes in the text, and no "not reviewed by a fluent reader" notices on the site. The general note says plainly that AI did both the drafting and the checking.
+- No reader gets a Bible by default that isn't in their language. (Dec 23)
+
+## 1.3 Sources
+Each chapter file (source/<Book>/<ch>.txt) gives four things for every verse:
+1. **ORIG:** the Hebrew, Aramaic or Greek words in order, each with an English gloss and Strong's number. This is what is translated.
+2. **BSB** (Berean Standard Bible, public domain): guide to meaning, and it decides the New Testament text.
+3. **KJV** (public domain): traditional readings and verse numbering.
+4. **SYN** (Russian Synodal, public domain): only to see which religious terms readers in the region know. *Central Asia only; other languages need a different regional source.*
+
+**Never used:** any copyrighted or CC BY-SA Bible in the target language, and the ESV's wording. The ESV's *decisions* are imitated; its text was not in the kit.
+
+## 1.4 Translation rules
+1. **Fresh.** Never reproduce or adapt an existing Bible in the language, even from memory.
+2. **Essentially literal.** As word-for-word as natural grammar allows. Keep the original's order of ideas, images, idioms that make sense, and repetitions. Where the original's gloss and the BSB differ, lean to the more literal unless it would be unclear.
+3. **Concordant.** One key Hebrew or Greek term, one word in the language, wherever the sense allows, as recorded in the glossary.
+4. **Theological words kept:** justification, propitiation, sanctification, grace, covenant, "flesh", "seed/offspring", "fear of the LORD".
+5. **Divine name:** YHWH has one fixed rendering, distinct from Adonai ("Lord") in the Old Testament.
+6. **Generic masculines** ("brothers") stay where the original has them, as in the ESV.
+7. **Text:** the modern critical text, as in the BSB. The 16 verses it omits (Matthew 17:21 and John 5:4, for example) are empty strings, shown as "-", and the numbering is unchanged.
+8. **KJV versification** throughout.
+9. **Nothing added:** no notes, brackets, headings or alternatives. No line breaks inside a verse.
+10. **Register:** natural, modern, dignified, fit to be read aloud, with terms friendly to evangelical Baptists.
+11. **Names:** one spelling each, recorded in the glossary.
+12. **No machine-translation service.**
+
+## 1.5 Steps
+| Step | What was done | Brief |
+|---|---|---|
+| 1. Kit | biblekit/make_bible.py <lang> builds sources, README and checker | README.md in each kit |
+| 2. New Testament draft | One translator, Matthew to Revelation, setting the glossary as it went | README.md |
+| 3. New Testament review | A second agent read it against the Greek and logged each change | _review.md |
+| 4. Old Testament draft | Three translators: A Genesis–Esther, B Job–Song of Songs, C Isaiah–Malachi. Each first read the glossary, the finished New Testament and sample chapters. | BIBLE-SPLIT.md |
+| 5. Old Testament review | Every verse read against the Hebrew or Aramaic data. The reviewer was told to assume the draft had errors. | OT-REVIEW.md |
+| 6. Final pass | Differences between sections settled; names unified by Strong's number; parallel passages and New Testament quotations set side by side; numbers, very short or long verses, spelling and quotation marks checked by script | BIBLE-FINAL.md |
+| 7. Blind check | 400 verses drawn at random (seed 20261222: 200 law and history, 100 poetry and prophets, 100 New Testament), judged strictly, with every fault fixed and its repeats searched for | BIBLE-FINAL.md |
+| 8. Reader questions | 40–60 doubtful words or verses listed for a native Christian reader | _reader-questions.md |
+| 9. Publishing | Compact files in study/<lang>lv/, app.js entries, data/sizes.json, the general note | claude/central-asian-bibles.md |
+
+**Parallels compared:** 2 Kings 18–20 = Isaiah 36–39; 2 Kings 24–25 = Jeremiah 52; 2 Samuel 22 = Psalm 18; 1 Chronicles 16 = Psalms 96, 105, 106; Psalm 14 = 53; 40 = 70; 57 and 60 = 108; 115 = 135; Isaiah 2 = Micah 4.
+
+**Automatic checker (tools/check.py):** missing or empty verses, English left in, brackets or notes, text identical to the Russian, wrong script.
+
+## 1.6 Measured quality
+Faults found in the 400-verse blind check, before they were fixed:
+
+| | Serious | Moderate | Minor | Total | Rate |
+|---|---|---|---|---|---|
+| Kazakh | 0 | 6 | 3 | 9 | 2.3% |
+| Kyrgyz | 0 | 5 | 4 | 9 | 2.3% |
+| Turkmen | 0 | 2 | 6 | 8 | 2.0% |
+| Tajik | 0 | 2 (meaning), 2 (term) | 3 | 7 | 1.8% |
+| Uzbek | not separated: 2 touched meaning, 7 lesser | | | 9 | 2.3% |
+
+**What this means:** about 2% of 31,104 verses is roughly 600 verses per Bible that probably had some fault when the sample was drawn, nearly all of them small. Fixing the repeats removed some, but we don't know how many remain.
+
+**Limits, stated by the checkers themselves:**
+- The judge was the same kind of AI as the translator, so unnatural wording is probably undercounted.
+- The check used the word-by-word English glosses. It did not reread the Hebrew and Greek independently.
+- A verse read alone does not show inconsistency between books, which was the commoner fault.
+
+## 1.7 Choices that differ among the five
+| Question | uz | kk | ky | tg | tk |
+|---|---|---|---|---|---|
+| God | Xudo | Құдай | Кудай | Худо | Hudaý |
+| YHWH | Egamiz | Жаратқан Ие | ТЕҢИР (capitals) | Парвардигор | Reb |
+| Adonai | Rabbiy | Ие | Теңир | Худованд | Hojaýyn |
+| Lord (Christ) | Rabbiy | Ие | Теңир | Худованд | Reb |
+| Baptize | suvga choʻmdirmoq (immerse) | шомылдыру (immerse) | чөмүлдүрүү (immerse) | таъмид додан | suwa çümdürmek (immerse) |
+| Church | jamoat | қауым | Жыйын | ҷамоат | ýygnak |
+| Pronouns for God | lower case | lower case | lower case | **capitals** | **capitals** |
+
+The ESV uses lower case, so Tajik and Turkmen depart from the rule. This is open: leave them, or correct them. New Bibles must follow one rule (see the plan).
+
+## 1.8 Lessons for next time
+1. Names and terms drifted between the three Old Testament sections. Settle the name list and key terms **before** the split.
+2. Common words that sound like names, or like something improper, caused errors (Kyrgyz арамдык, "Aramean" and "uncleanness"). Screen the glossary for them.
+3. Rare Hebrew words were the main source of real mistakes ("lattice" for "honeycomb", Song 5:1).
+4. Quotation marks need one written convention from the first day.
+5. When a fault is found, search the whole Bible for it.
+6. The five were not compared with the copyrighted Bibles in their languages. The next ones should be, where a text can lawfully be consulted, to prove independence.
+7. We did not record the usage each Bible took. Record it from now on.
+
+## 1.9 Correcting a verse
+Edit agents/bible-<lang>/out/<lang>/<Book>.json, rebuild the compact file in <lang>lv/, update data/sizes.json, upload with real file dates, and note the change in the language's glossary.
+
+---
+
+# Part 2. The other translations
+
+**Rules shared by all:** complete, nothing shortened or softened; the original on the site stays the authority; Scripture quoted from a published Bible in the language, unless the author's point depends on words that Bible lacks; no translator's notes; every reference checked.
+
+## 2.1 Sunday School outlines
+- **Source:** the live English outlines from Drive, 350 per language.
+- **Method:** a kit per language (mkoutl.py) with the English, the Bible text for quotations and a style file; one agent per batch; assemble.py joins and checks; outlqa.py finds wording variants; livecmp.py compares the kit's English with the live site, because the outlines change.
+- **Special rules:** eight song lines in the 2025-09-28 John 21 outline stay in English. The 2025-11-11 note carries no street address and no wife's name. Corrected misspellings and references go into every translation.
+- **Order:** one language at a time (Dick, Dec 23).
+
+## 2.2 Matthew Henry's commentary
+- **Source:** the repaired English text (missing and cut-off sections restored from CCEL and the 1828 printing).
+- **Method:** a kit per language and book, a style file, chapter agents, then a script check that all paragraphs, references and Latin lines are there. Briefs: MH-BRIEF.md, MH-BRIEF-MATTHEW.md, MH-BRIEF-BOOK.md.
+- **Rule:** published uncut, harsh remarks included (Dick, Dec 22). The same goes for Gavazzi's sermon.
+
+## 2.3 Word glosses for the interlinear
+- **Source:** every distinct pair of Strong's number and English gloss: 100,353 pairs, covering all 1,189 chapters. About 96,400 are translated, and duplicates share a result.
+- **Method:** one agent settles the grammar terms, a style file and the 2,000 commonest pairs. Twelve agents then do the rest, grouped by lemma so one word gets one rendering. tools/w.py checks each batch; glqa.py flags wrong negatives, singular or plural "you", missing question marks and over-long glosses; the flagged rows are read.
+- **"You":** tags from the Hebrew and Greek parsing say whether "you" is one person or several. Where a pair occurs both ways, the commoner wins, so a few places will show the other.
+- **Not** is glossed on its own word, so the verb beside it stays positive.
+- **Central Asian set (Dec 23):** uz, kk, ky, tg, tk. No native speaker has checked them.
+
+## 2.4 Sermons
+A complete translation from the public-domain English (Spurgeon and others) with the same rules. Native-language sermons are transcriptions, not translations: see claude/native-sermons-plan.md.
+
+---
+
+# Part 3. Where the working files are
+- **Kits, drafts, reviews and scripts:** Claude's workspace (/home/claude/agents, /home/claude/biblekit). **That workspace is temporary.** The archive "liberty-versions-archive-dec23.zip", sent to Dick on Dec 23, holds the briefs, scripts, glossaries, review logs, reader questions and the full text of all five Bibles. Keep a copy in Drive.
+- **Published text:** the live site, study/<lang>lv/.
+- **Word decisions:** bibles/<lang>/_glossary*.md in the archive (too long for this project). Ready to add to the public GitHub repository as translation-records/ if Dick agrees.
+
+# Change log
+- Dec 23: record created from the kits, briefs and review logs.

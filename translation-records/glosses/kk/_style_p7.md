@@ -1,0 +1,11 @@
+# Part 7 (H2931–H3843)
+- יָכֹל be able: қолымнан/қолыңнан/қолынан келеді; prevail жеңу. יָכַח rebuke, reprove әшкерелеу; argue дауласу.
+- יָלַד bear, give birth туу; be born дүниеге келу; father әкесі болу; about to -мақшы.
+- יָצָא go/come out шығу; bring out алып шығу; bring forth шығару. יָרַד go down төмен түсу; come down түсу; bring down төмен түсіру.
+- יָרֵא fear, be afraid қорқу (+ -дан); awesome қорқынышты. יָרַשׁ take possession, possess иелену; dispossess қуып шығу; inherit мұраға алу.
+- יָשַׁב dwell мекендеу; sit отыру; remain қалу; inhabitant тұрғын. יָשַׁע save, deliver құтқару; יְשׁוּעָה құтқару, құтқарылу; victory жеңіс.
+- כָּבֵד heavy ауыр; honor құрметтеу; glorify дәріптеу; harden қатайту; כָּבוֹד glory ұлылық, honor құрмет, splendor салтанат.
+- כּוּן establish бекіту; prepare дайындау; direct бағыттау. כָּלָה finish аяқтау; come to an end таусылу; make an end жою, құрту; fail (eyes) талу.
+- כָּלַם humiliate қорлау; be put to shame масқара болу; be ashamed ұялу. כָּרַת cut off жою; cut down кесу; make (covenant) жасау.
+- כִּפֶּר make atonement өтеу жасау; כֶּ֫סֶף silver, money күміс; כַּף hand, palm алақан; sole табан; כֶּ֫בֶשׂ lamb қозы; כִּיֹּר laver легең; כֹּתֶרֶת capital қапител.
+- "In" (H3808) is a damaged "No": Жоқ.
