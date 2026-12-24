@@ -283,6 +283,9 @@ Text: critical text as in the BSB; a verse with no BSB line is an empty string. 
 - Exo 3:14 ehyeh: "Niko Yule Niliyeko"; then "Niko amenituma kwenu" (provisional; review at Exodus). Exo 3:15 and 6:3: "jina langu BWANA". egō eimi used absolutely (Jhn 8:58): "Mimi niko".
 - At the start of a verse or quotation BWANA and Bwana look alike to a listener. That loss is accepted, as in English.
 
+## Approved (Dick, Dec 23, 2026)
+Dick approved the key terms, with *mwangalizi* for overseer. Capitals: "I like reverential capitalization, but only where it is reasonably common in that language." Measured: the open Swahili Bible capitalizes a pronoun for God mid-sentence 24 times against about 19,000 in lower case, so the rule in section 3 stands. Baptist usage decides terms; change none of the approved ones.
+
 ## 3. Capitals of reverence
 Swahili Christian writing is not uniform. Titles are always capitalised, but pronouns for God usually are not, and writers who do capitalise them do so irregularly. Rule for this Bible:
 - Capital: Mungu, Bwana, Baba (God), Mwana (Son of God, Son of Man), Roho, Roho Mtakatifu, Kristo, Masihi, Mwokozi (of God or Christ), Mwenyezi, Neno (Jhn 1; 1Jn 1:1; Rev 19:13), Mwana-Kondoo (Christ), Mtakatifu wa Israeli.
@@ -343,3 +346,232 @@ Customary forms come first (Musa, Yesu, Yohana, Daudi, Misri, Sayuni). All other
 - **Different people or places with one form** (67 cases, mostly the same name in two spellings) are listed in `_names-identical.tsv`. Those that need a helping word in context: Amoni (the people; King Amon), Yuda (Judah, Judas, Jude), Yakobo (Jacob, James), Gadi, Sela (the city; Zelah), Harani (city; man).
 - Rows marked `→ glossary` are titles or common nouns. Rows marked `[si jina: kitenzi]` are Hebrew verbs that the name list caught by mistake: translate them.
 - "Mto" with a capital: the Euphrates where the Hebrew says "the River". The Nile (ye'or): Mto Nile at first mention, then mto.
+
+## Settled between the New Testament sections (Dec 23, 2026)
+- Right hand / right side (δεξιός G1188): **kulia** everywhere (mkono wa kulia; upande wa kulia), the standard modern word; not *kuume*, which is older and also means "the male side". Left: kushoto.
+- δυνάμεις (mighty works): **matendo ya nguvu**; σημεῖα ishara; τέρατα maajabu. *Miujiza* only for the gift of "working miracles" (1Co 12:10, 28, 29).
+
+## 10. New Testament decisions (final pass, Dec 2026)
+This section replaces the three section lists (_glossary_NT-A, -B, -C.md), which stay on disk only as a record. Where they differ, this list stands. Old Testament translators: the same Hebrew idea takes the same word, and an OT verse quoted in the New Testament should read as it does there wherever the Hebrew allows (see "Quotations already fixed").
+
+### Settled at the final pass
+| Point | Decision |
+|---|---|
+| hema (tent, tabernacle) | class 5 everywhere: hema la, lile hema, hema lililo; plural mahema. σκηνή: hema for the tent of Moses and in Hebrews; maskani where God dwells (Rev 13:6; 21:3; Jhn 1:14); vibanda for the shelters of Mat 17:4 |
+| always (πάντοτε, ἀεί, διὰ παντός) | sikuzote, one word. "siku zote" (two words) only for "all the days" (Mat 28:20; Rom 14:5) |
+| knock (κρούω) | piga hodi |
+| believe (πιστεύω, πείθομαι of faith) | amini; never sadiki |
+| διαθήκη, Heb 9:15-20 | agano; in vv. 16-17 agano la wosia, so that the argument keeps its one word |
+| ἐπιστάτα (Luke) | Mkuu; not Bwana Mkubwa |
+| ἱλάσθητι, Luk 18:13 | nirehemu; kipatanisho has no natural verb form for a prayer |
+| πατριάρχης | babu mkuu; the twelve: mababu wakuu |
+| κράτος; ἰσχύς; δύναμις | uweza (and in every doxology); uwezo or nguvu; nguvu |
+| πλοῦτος | utajiri |
+| ὑποτάσσω | tiisha, jitiisha chini ya; also Psa 8:6: ulivitiisha vitu vyote chini ya miguu yake |
+| παιδεύω, παιδεία | adibisha, maadibisho; adhibu only of Pilate (Luk 23) |
+| καταβολὴ κόσμου | kuwekwa misingi ya ulimwengu |
+| ἐλεέω | rehemu (also Jud 22-23) |
+| before God | mbele za Mungu, mbele za Bwana, mbele za Baba; before people and things mbele ya |
+| malaika, mabwana | possessive wake, wao: malaika wake, mabwana wao. Husbands and wives: waume zao, wake zao |
+| umati, makundi ya watu, jamii, kundi | the verb agrees with the noun: umati ukamfuata, makundi ya watu yakamfuata |
+| mataifa | lower case (nations) class 6: mataifa yote; Mataifa (Gentiles as people) wa-: Mataifa wote |
+| taji | class 5: taji la, plural mataji |
+| spellings | vema (adverb), nyosha, kumwua, mwuaji, akiisha, arusi |
+| Sala (Luk 3:32) | Sala, the father of Boaz; Shela is the man of Luk 3:35 |
+
+### Fixed phrases
+| Greek | English | Swahili | Note |
+|---|---|---|---|
+| ἵνα πληρωθῇ τὸ ῥηθέν ... λέγοντος | to fulfill what was spoken ... saying | ili yatimie yale yaliyosemwa ... aliposema |  |
+| γέγραπται | it is written | Imeandikwa; kama ilivyoandikwa |  |
+| μετανοεῖτε· ἤγγικεν ... | Repent, for the kingdom is at hand | Tubuni, kwa kuwa ufalme ... umekaribia |  |
+| ἀμὴν λέγω ὑμῖν | Truly I tell you | Amin, nawaambia | singular nakuambia |
+| ὁ ἔχων ὦτα ἀκουέτω | He who has ears | Aliye na masikio, na asikie |  |
+| ὁ κλαυθμὸς καὶ ὁ βρυγμός | weeping and gnashing | huko kutakuwa na kilio na kusaga meno | outer darkness: giza la nje |
+| οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός | This is my beloved Son | Huyu ndiye Mwanangu mpendwa | εὐδόκησα: napendezwa |
+| τί ἡμῖν καὶ σοί | What have you to do with us | Tuna nini nawe |  |
+| γύναι | "Woman" (address) | Mwanamke | literal; Jhn 2:4; 4:21; 19:26 |
+| ἐγώ εἰμι + predicate | I am the ... | Mimi ndimi | "it is I": ni mimi; 8:24, 28; 13:19; 18:5: mimi ndiye; 8:58: mimi niko |
+| ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος | who is and was and is to come | aliyeko, na aliyekuwako, na ajaye |  |
+| ὁ νικῶν | the one who conquers | yeye anayeshinda |  |
+| ὁ ἔχων οὖς ἀκουσάτω | he who has an ear | Aliye na sikio, na asikie Roho anasema nini na makanisa |  |
+| ἀγαπητοί; τεκνία; παιδία | beloved; little children; children | Wapendwa; watoto wadogo; watoto |  |
+| χάρις ὑμῖν καὶ εἰρήνη ἀπὸ ... | Grace to you and peace from | Neema kwenu na amani kutoka kwa Mungu Baba yetu na kwa Bwana Yesu Kristo | opening of the letters |
+| εὐλογητὸς ὁ θεὸς καὶ πατήρ | Blessed be the God and Father | Ahimidiwe Mungu, Baba wa Bwana wetu Yesu Kristo | 2Co 1:3; Eph 1:3; 1Pe 1:3 |
+| χάρις τῷ θεῷ | thanks be to God | Mungu ashukuriwe |  |
+| καθὼς γέγραπται | as it is written | kama ilivyoandikwa |  |
+| ἐλογίσθη εἰς δικαιοσύνην | counted as righteousness | ikahesabiwa kwake kuwa haki |  |
+| ὁ δίκαιος ἐκ πίστεως ζήσεται | the righteous shall live by faith | Mwenye haki ataishi kwa imani | Rom 1:17; Gal 3:11; Heb 10:38 |
+| ἀνάθεμα ἔστω | let him be accursed | na alaaniwe |  |
+| πιστὸς ὁ λόγος | the saying is trustworthy | Neno hili ni la kuaminika |  |
+| ἐν Χριστῷ | in Christ | katika Kristo |  |
+
+### Terms: Gospels (Matthew, Mark, Luke)
+| Greek | English | Swahili | Note |
+|---|---|---|---|
+| πνεῦμα ἀκάθαρτον; δαιμονιζόμενος | unclean spirit; demon-possessed | pepo mchafu; aliyepagawa na pepo |  |
+| δυνάμεις | mighty works | matendo ya nguvu | all books; miujiza only 1Co 12:10, 28, 29 |
+| ὄχλος, ὄχλοι | crowd, crowds | umati (wa watu); makundi ya watu |  |
+| εὐθύς, εὐθέως | immediately | mara | kept each time in Mark |
+| ἀνάκειμαι, κατάκειμαι | recline at table | keti mezani |  |
+| ὀλιγόπιστοι | of little faith | enyi wenye imani ndogo |  |
+| σῴζω of healing | make well | ponya | Luk 7:50: okoa |
+| σκανδαλίζω | cause to stumble; take offense | kwaza; kwazwa na, jikwaa |  |
+| συντέλεια τοῦ αἰῶνος | end of the age | mwisho wa zama | this age: zama hizi (with section C); the age to come: zama zijazo |
+| θλῖψις | tribulation | dhiki |  |
+| βδέλυγμα τῆς ἐρημώσεως | abomination of desolation | chukizo la ukiwa |  |
+| παρουσία | coming | kuja kwake |  |
+| μάγοι | magi | mamajusi |  |
+| συνέδριον | Sanhedrin; councils | Baraza; mabaraza |  |
+| ἀπολύω (wife); βιβλίον ἀποστασίου | divorce; certificate | acha; hati ya talaka |  |
+| λεπρός; παραλυτικός | leper; paralytic | mwenye ukoma; aliyepooza |  |
+| τετραάρχης | tetrarch | tetrarka |  |
+| ἄρτοι τῆς προθέσεως | bread of the Presence | mikate iliyowekwa mbele za Mungu |  |
+| ἄζυμα | Unleavened Bread | Mikate Isiyotiwa Chachu |  |
+| κεφαλὴ γωνίας | cornerstone | jiwe kuu la pembeni |  |
+| λῃστής | robber | mnyang'anyi |  |
+| μαμωνᾶς | mammon | mali |  |
+| κληθῆναι, Ναζωραῖος, Ναζαρηνός | Nazarene, of Nazareth | Mnazareti; wa Nazareti |  |
+| νομικός | lawyer | mtaalamu wa sheria |  |
+| ἐπιστάτα (Luke) | Master | Mkuu | changed at review |
+| ἐκ δεξιῶν τῆς δυνάμεως | right hand of Power | mkono wa kulia wa Nguvu |  |
+| Ἀσάφ, Ἀμώς (Mat 1:7-10) | Asaph, Amos | Asafu, Amosi | as the Greek, ESV style (BSB: Asa, Amon) |
+| αἱρέω ψυχήν, ψυχή lost or saved | life | uhai | Mat 16:26 and parallels: nafsi |
+| βασιλεὺς τῶν Ἰουδαίων | King of the Jews | Mfalme wa Wayahudi | capital; Mat 2:2 lower case |
+| ἀνάμνησις | remembrance | kwa ukumbusho wangu | Luk 22:19, as 1Co 11:24 |
+| δίκτυον; σαγήνη | net; dragnet | wavu; wavu mkubwa |  |
+| πλεονεξία; ἀσέλγεια | greed; sensuality | choyo; ufuska |  |
+| ἱλάσθητι (Luk 18:13) | be merciful | nirehemu | kept at the final pass: no form of kipatanisho reads naturally as a prayer |
+| μονογενής of children (Luk 7:12; 8:42; 9:38) | only child | wa pekee |  |
+
+### Terms: John, Acts, letters of John, Revelation
+| Greek | English | Swahili | Note |
+|---|---|---|---|
+| ὁ προφήτης (Jhn 1:21; 6:14; 7:40) | the Prophet | yule Nabii | capital |
+| οἱ δώδεκα | the Twelve | wale Kumi na Wawili |  |
+| γραφή (sg.) | the Scripture | Andiko | pl. Maandiko |
+| ὕδωρ ζῶν | living water | maji yaliyo hai | Rev "water of life": maji ya uzima |
+| ἔργα (of God, of Jesus) | works | kazi | human deeds: matendo |
+| μένω | abide, remain | kaa | of food etc.: dumu |
+| παραδίδωμι (Judas) | betray | saliti | otherwise kabidhi, tia mikononi |
+| ὑπηρέται (temple) | officers | walinzi |  |
+| συναγωγή | synagogue | sinagogi |  |
+| σκηνοπηγία | Booths | Sikukuu ya Vibanda |  |
+| κράβαττος | mat, bed | mkeka |  |
+| ἱερόν | temple (courts) | hekalu, hekaluni | naos also hekalu |
+| ἐγείρω ἐκ νεκρῶν | raise from the dead | fufua kutoka kwa wafu |  |
+| ἀφ᾽ ἑαυτοῦ | of himself | kwa nafsi yake mwenyewe |  |
+| hours | sixth hour | saa sita | the Swahili clock counts as the Greek does |
+| χιλίαρχος | tribune, commander | jemadari |  |
+| σπεῖρα | cohort | kikosi |  |
+| πραιτώριον | praetorium | jumba la gavana |  |
+| παρασκευή | Preparation | siku ya Maandalizi |  |
+| μία τῶν σαββάτων | first day of the week | siku ya kwanza ya juma |  |
+| τετέλεσται (19:28, 30) | finished | -kamilika; Imekamilika |  |
+| ὁ ἄρχων τοῦ κόσμου τούτου | ruler of this world | mtawala wa ulimwengu huu |  |
+| λίτρα; πῆχυς | pound; cubit | ratili; dhiraa |  |
+| ἐλέγχω (16:8) | convict | thibitishia kosa |  |
+| δοῦλος in the Upper Room | servant, slave | mtumwa | Jhn 13:16; 15:15, 20 |
+| speech over a chapter break |  | close at the end of the chapter, open again | Jhn 13-16 |
+| παῖς (of Jesus, David; Act 3-4) | servant | mtumishi |  |
+| ἀνθύπατος | proconsul | liwali | hēgemōn: gavana |
+| κοινός | common | chafu | with akathartos najisi |
+| προσήλυτος | proselyte | mwongofu |  |
+| ἡ ὁδός (Act 9:2 etc.) | the Way | ile Njia | capital |
+| ἐν ὕδατι / ὕδατι | in / with water | katika maji / kwa maji | en pneumati: katika Roho Mtakatifu |
+| ἐνύπνια, ὅραμα | vision | maono |  |
+| ἔκστασις | trance | roho kutekwa |  |
+| στρατηγὸς τοῦ ἱεροῦ | captain of the temple | mkuu wa walinzi wa hekalu |  |
+| στοὰ Σολομῶντος | Solomon's Portico | ukumbi wa Sulemani |  |
+| δοῦλος (Rev, of God); σύνδουλος | servant; fellow servant | mtumishi; mtumishi mwenzako | as the main glossary; slaves: mtumwa |
+| ζῷα (Rev) | living creatures | viumbe hai | class 8: viumbe hai vinne |
+| ἑπτὰ πνεύματα | seven spirits | roho saba | lower case, class 9/10, as ESV |
+| θρόνος; φιάλη; σφραγίς | throne; bowl; seal | kiti cha enzi; bakuli; muhuri |  |
+| θηρίον; δράκων | beast; dragon | mnyama; joka | animate |
+| χοῖνιξ | quart | kibaba |  |
+| βιβλίον (Rev 5, 6, 10) | scroll | gombo | the book of life: kitabu cha uzima |
+| ἀντίχριστος; χρῖσμα | antichrist; anointing | mpinga Kristo; upako |  |
+| 3Jn 15 |  | "" | source has no BSB line; its words stand in verse 14 (KJV numbering) |
+
+### Terms: Romans to Jude
+| Greek | English | Swahili | Note |
+|---|---|---|---|
+| κατά + acc. (flesh, Spirit) | according to | kulingana na |  |
+| κατάκριμα | condemnation | adhabu ya hatia |  |
+| ἀσέβεια, ἀσεβής | ungodliness, ungodly | kutomcha Mungu; asiyemcha Mungu | εὐσέβεια: uchaji wa Mungu |
+| ὑπομονή; μακροθυμία; ἀνοχή | endurance; patience; forbearance | saburi; uvumilivu; ustahimilivu |  |
+| δοκιμή, δόκιμος, δοκιμάζω | proven character; approved; test | uthabiti; aliyethibitishwa; pima, jaribu |  |
+| χρηστότης; ἀγαθωσύνη; ἐπιείκεια | kindness; goodness; gentleness | utu wema (of God: wema); wema; utu mwema |  |
+| πραΰτης; ταπεινοφροσύνη; ἐγκράτεια | meekness; humility; self-control | upole; unyenyekevu; kujitawala | σώφρων: mwenye kiasi |
+| παράκλησις, παρακαλέω | comfort; encourage; urge | faraja, fariji; tia moyo; sihi |  |
+| γνῶσις; ἐπίγνωσις | knowledge | maarifa; ujuzi |  |
+| ὁ παλαιὸς / ἔσω ἄνθρωπος | old self; inner self | mtu wetu wa kale; mtu wa ndani | literal |
+| φρονέω, φρόνημα | set the mind on | weka nia; nia |  |
+| ψυχικός; σαρκικός; πνευματικός | natural; fleshly; spiritual | wa asili; wa mwili; wa kiroho |  |
+| καταργέω | nullify, bring to nothing | batilisha |  |
+| ἀρχαί καὶ ἐξουσίαι | rulers and authorities | tawala na mamlaka |  |
+| στοιχεῖα τοῦ κόσμου | elements of the world | kanuni za awali za ulimwengu |  |
+| ἀρραβών | pledge, down payment | arabuni |  |
+| παιδαγωγός | guardian | mlezi |  |
+| ἀσέλγεια; ἀκαθαρσία; πλεονεξία; ἐριθεία | debauchery; impurity; greed; rivalry | ufuska; uchafu; choyo; ubinafsi |  |
+| εἰδωλόθυτον; εἰδωλολατρία | food offered to idols; idolatry | chakula kilichotolewa dhabihu kwa sanamu; ibada ya sanamu |  |
+| καυχάομαι | boast, rejoice in | jisifu | kept in Rom 5 also |
+| μαλακοί, ἀρσενοκοῖται | 1Co 6:9 | wanaume wanaojitoa kwa wanaume, wanaume wanaolala na wanaume | 1Ti 1:10 also |
+| κατ᾽ οἶκον ἐκκλησία | the church in their house | kanisa lililo nyumbani mwao |  |
+| παρουσία; ἐπιφάνεια; ἀποκάλυψις | coming; appearing; revelation | kuja; kuonekana; ufunuo |  |
+| ὑγιαίνουσα διδασκαλία | sound doctrine | mafundisho yenye uzima |  |
+| κεφαλή | head | kichwa | also of Christ and husband |
+| κοιμάομαι | fall asleep (die) | lala |  |
+| ἄνθρωπος, ἀνήρ | man | mtu, mwanadamu; mwanamume, mume |  |
+| νηφάλιος; νήφω | sober-minded; be sober | mwangalifu; kuwa makini |  |
+| μῦθοι | myths | hadithi za kubuni |  |
+| παραθήκη | deposit | amana |  |
+| πρεσβυτέριον | council of elders | baraza la wazee |  |
+| εὐαγγελιστής | evangelist | mwinjilisti |  |
+| βέβηλος | irreverent | -siyo -takatifu |  |
+| παλιγγενεσία | regeneration | kuzaliwa upya | Tit 3:5 |
+| θεόπνευστος | God-breathed | -liyotolewa kwa pumzi ya Mungu | 2Ti 3:16 |
+| δεσπότης | master | bwana; of God or Christ Bwana, and Bwana Mwenye Enzi in address (Luk 2:29; Act 4:24; Rev 6:10) and beside kyrios (Jud 4) |  |
+| παιδεία, παιδεύω | discipline | maadibisho; adibisha | 1Co 11:32 also |
+| ἀρχηγός | founder | mwanzilishi (Act 3:15 Mwanzilishi; Heb 2:10; 12:2); kiongozi (Act 5:31 Kiongozi) |  |
+| ὁμολογία | confession | ungamo | verb kiri |
+| κατάπαυσις | rest | pumziko | Heb 3-4 |
+| διαθήκη (Heb 9:16-17) | will | agano la wosia | elsewhere agano |
+| ἱλάσκομαι (Heb 2:17) | make propitiation | fanya kipatanisho |  |
+| τάξις Μελχισεδέκ | order of Melchizedek | utaratibu wa Melkisedeki |  |
+| ἐφάπαξ, ἅπαξ | once for all | mara moja kwa wakati wote |  |
+| παρεπίδημος, πάροικος | exile, sojourner | mgeni; mpitaji |  |
+| ἀκρογωνιαῖος, κεφαλὴ γωνίας | cornerstone | jiwe kuu la pembeni |  |
+| ταρταρόω (2Pe 2:4) | cast into Tartarus | tupa katika vilindi vya Kuzimu | not Jehanamu (Gehenna) |
+| στοιχεῖα (2Pe 3:10, 12) | elements | vitu vya asili |  |
+| δόξαι (2Pe 2:10; Jud 8) | glorious ones | walio na utukufu |  |
+
+### sarx and sōma side by side
+Rom 8:13 both mwili (sarx against the Spirit); 1Co 6:16 both mwili mmoja (Gen 2:24); 1Co 15:39, 50 mwili wa nyama; 2Co 4:10-11; Col 1:22; 2:11 mwili and mwili wa nyama; Col 2:17 sōma against shadow: kilicho halisi.
+
+### Quotations already fixed
+Use this wording in the Old Testament unless the Hebrew differs.
+| OT | Swahili in the NT | Where |
+|---|---|---|
+| Gen 2:24 | Kwa sababu hii mwanamume atamwacha baba yake na mama yake, naye ataambatana na mke wake, na hao wawili watakuwa mwili mmoja | Mat 19:5; Mrk 10:7-8; Eph 5:31 |
+| Gen 15:6 | Abrahamu alimwamini Mungu, na hilo likahesabiwa kwake kuwa haki | Rom 4:3; Gal 3:6; Jas 2:23 |
+| Exo 20:12 | Mheshimu baba yako na mama yako | Mat 15:4; Eph 6:2 |
+| Lev 19:18 | Mpende jirani yako kama nafsi yako | eight places |
+| Deu 6:5 | Mpende Bwana, Mungu wako, kwa moyo wako wote, kwa nafsi yako yote | Mat 22:37; Luk 10:27 |
+| Deu 25:4 | Usimfunge ng'ombe kinywa anapopura nafaka | 1Co 9:9; 1Ti 5:18 |
+| Psa 2:7 | Wewe ni Mwana wangu, leo mimi nimekuzaa | Act 13:33; Heb 1:5; 5:5 |
+| Psa 8:6 | ulivitiisha vitu vyote chini ya miguu yake | Heb 2:8; 1Co 15:27; Eph 1:22 |
+| Psa 95:7-8 | Leo, mkiisikia sauti yake, msiifanye migumu mioyo yenu | Heb 3:7, 15; 4:7 |
+| Psa 110:1 | Bwana alimwambia Bwana wangu, "Keti mkono wangu wa kulia, mpaka nitakapowaweka adui zako kuwa mahali pa kuwekea miguu yako" | Luk 20:42-43; Act 2:34-35; Heb 1:13 |
+| Psa 110:4 | Wewe ni kuhani milele kwa utaratibu wa Melkisedeki | Heb 5:6; 7:17 |
+| Psa 118:22 | Jiwe walilolikataa waashi, hilo limekuwa jiwe kuu la pembeni | Mat 21:42; Mrk 12:10; Luk 20:17; 1Pe 2:7 |
+| Pro 3:34 | Mungu huwapinga wenye kiburi, lakini huwapa neema wanyenyekevu | Jas 4:6; 1Pe 5:5 |
+| Isa 6:9-10 | Kusikia mtasikia, lakini hamtaelewa kamwe; na kutazama mtatazama, lakini hamtaona kamwe | Mat 13:14-15; Act 28:26-27 |
+| Isa 29:13 | Watu hawa huniheshimu kwa midomo yao, lakini moyo wao uko mbali nami | Mat 15:8; Mrk 7:6 |
+| Isa 53:1 | Bwana, ni nani aliyeamini ujumbe wetu? | Jhn 12:38; Rom 10:16 |
+| Joe 2:32 | Kila atakayeliitia jina la Bwana ataokolewa | Act 2:21; Rom 10:13 |
+| Hab 2:4 | Mwenye haki ataishi kwa imani | Rom 1:17; Gal 3:11 |
+
+In the Old Testament, Bwana in these lines becomes BWANA where the Hebrew has the divine name.
+
+- Round brackets: allowed only for asides that belong to the text itself (Jhn 1:38; Act 1:18-19), as in the ESV; never for added notes.

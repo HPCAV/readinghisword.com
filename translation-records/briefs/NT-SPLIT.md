@@ -1,0 +1,9 @@
+# Swahili New Testament: three translators (Dec 23, 2026)
+Section A: Mat, Mrk, Luk. Section B: Jhn, Act, 1Jn, 2Jn, 3Jn, Rev. Section C: Rom, 1Co, 2Co, Gal, Eph, Php, Col, 1Th, 2Th, 1Ti, 2Ti, Tit, Phm, Heb, Jas, 1Pe, 2Pe, Jud.
+1. Read README.md and follow it, then out/sw/_glossary.md in full (binding, approved by Dick), and the trial chapters (Gen 1, Psa 23, Isa 53, Jhn 3, Rom 3). Look names up in out/sw/_names.tsv by Strong's number (grep; don't read it all).
+2. Translate every verse yourself from ORIG in source/<Book>/<ch>.txt, BSB and KJV as guides: essentially literal, ESV-style decisions, natural Kiswahili Sanifu. No machine-translation service; no script that substitutes words. Rule 1 of the README is strict: open no Swahili Bible, and phrase famous verses freshly from the Greek.
+3. Edit only the books of YOUR section (Jhn 3 and Rom 3 exist: keep them unless you find a fault, and add the other chapters to the same file). Never write _glossary.md or _names.tsv; new decisions go in out/sw/_glossary_NT-<A|B|C>.md, progress in out/sw/_progress_NT-<A|B|C>.md after every chapter. Look at the other sections' glossary files now and then and follow whichever decision came first.
+4. The same Greek phrase gets the same Swahili: in parallel Gospel passages, repeated formulas ("Truly, truly, I say to you"; "grace to you and peace"), and OT quotations repeated between books. Capitals: pronouns for God stay lower case; titles as in glossary section 3. Quotation marks as in the glossary.
+5. Every chapter complete, every verse present; save after each chapter; run python3 tools/check.py <Book> after each book. Use a small helper of your own for saving if useful, in tools/nt-<a|b|c>/.
+6. Go as far as you possibly can; stop only after a finished chapter. If you were stopped, read your progress file and carry on. Work alone, start no agents, publish nothing.
+7. Final reply under 100 words: chapters done, next chapter if any, check result, main doubts.
