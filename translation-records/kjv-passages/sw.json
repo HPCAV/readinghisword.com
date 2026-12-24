@@ -1,0 +1,827 @@
+{
+ "templates": {
+  "V_early": "Baadhi ya hati za kale hazina mstari huu.",
+  "V_most": "Nyingi kati ya hati za Kiyunani hazina mstari huu.",
+  "W_early": "Baadhi ya hati za kale hazina maneno {X}.",
+  "W_most": "Nyingi kati ya hati za Kiyunani hazina maneno {X}.",
+  "Mrk16": "Baadhi ya hati za kale zaidi hazina 16:9–20.",
+  "Jhn8": "Hati za kale zaidi hazina 7:53–8:11.",
+  "Luk22": "Baadhi ya hati za kale hazina mstari wa 43 na wa 44."
+ },
+ "verses": {
+  "Mat 5:22": {
+   "text": "Lakini mimi nawaambia kwamba kila amkasirikiaye ndugu yake bila sababu atastahili hukumu; na yeyote atakayemwambia ndugu yake, ‘Raka,’ atastahili kushtakiwa mbele ya Baraza; na yeyote atakayesema, ‘Mpumbavu wewe,’ atastahili Jehanamu ya moto.",
+   "added": [
+    "bila sababu"
+   ]
+  },
+  "Mat 5:44": {
+   "text": "Lakini mimi nawaambia, wapendeni adui zenu, wabarikini wanaowalaani, watendeeni mema wanaowachukia, na waombeeni wanaowatendea jeuri na wanaowatesa,",
+   "added": [
+    "wabarikini wanaowalaani, watendeeni mema wanaowachukia",
+    "wanaowatendea jeuri na"
+   ]
+  },
+  "Mat 6:4": {
+   "text": "ili msaada wako uwe wa siri; na Baba yako aonaye sirini atakupa thawabu waziwazi.",
+   "added": [
+    "waziwazi"
+   ]
+  },
+  "Mat 6:6": {
+   "text": "Lakini wewe unapoomba, ingia katika chumba chako cha ndani, na ukiisha kufunga mlango wako, mwombe Baba yako aliye sirini; na Baba yako aonaye sirini atakupa thawabu waziwazi.",
+   "added": [
+    "waziwazi"
+   ]
+  },
+  "Mat 6:13": {
+   "text": "Wala usituingize katika jaribu, bali utuokoe kutoka kwa yule mwovu. Kwa maana ufalme, na nguvu, na utukufu ni vyako milele. Amina.’",
+   "added": [
+    "Kwa maana ufalme, na nguvu, na utukufu ni vyako milele. Amina"
+   ]
+  },
+  "Mat 6:18": {
+   "text": "ili usionekane na watu kwamba unafunga, bali na Baba yako aliye sirini; na Baba yako aonaye sirini atakupa thawabu waziwazi.",
+   "added": [
+    "waziwazi"
+   ]
+  },
+  "Mat 9:13": {
+   "text": "Lakini nendeni mkajifunze neno hili lina maana gani: ‘Nataka rehema, wala si dhabihu.’ Kwa maana sikuja kuwaita wenye haki, bali wenye dhambi waje kwenye toba.”",
+   "added": [
+    "waje kwenye toba"
+   ]
+  },
+  "Mat 15:8": {
+   "text": "‘Watu hawa hunikaribia kwa vinywa vyao, na huniheshimu kwa midomo yao, lakini moyo wao uko mbali nami.",
+   "added": [
+    "hunikaribia kwa vinywa vyao, na"
+   ]
+  },
+  "Mat 17:21": {
+   "text": "“Lakini namna hii haitoki ila kwa maombi na kufunga.”",
+   "added": []
+  },
+  "Mat 18:11": {
+   "text": "Kwa maana Mwana wa Adamu alikuja kukiokoa kile kilichopotea.",
+   "added": []
+  },
+  "Mat 19:9": {
+   "text": "Nami nawaambia, yeyote atakayemwacha mke wake, isipokuwa kwa uasherati, na kumwoa mwingine, anazini; na amwoaye mwanamke aliyeachwa, anazini.”",
+   "added": [
+    "na amwoaye mwanamke aliyeachwa, anazini"
+   ]
+  },
+  "Mat 20:7": {
+   "text": "Wakamwambia, ‘Kwa sababu hakuna mtu aliyetuajiri.’ Akawaambia, ‘Nendeni ninyi nanyi katika shamba la mizabibu, nanyi mtapokea chochote kilicho haki.’",
+   "added": [
+    "nanyi mtapokea chochote kilicho haki"
+   ]
+  },
+  "Mat 20:16": {
+   "text": "Hivyo wa mwisho watakuwa wa kwanza, na wa kwanza wa mwisho; kwa maana wengi ndio walioitwa, lakini wachache ndio wateule.”",
+   "added": [
+    "kwa maana wengi ndio walioitwa, lakini wachache ndio wateule"
+   ]
+  },
+  "Mat 20:22": {
+   "text": "Yesu akajibu, akasema, “Hamjui mnaloliomba. Je, mnaweza kukinywea kikombe ambacho mimi nitakinywea, na kubatizwa ubatizo ambao mimi nabatizwa?” Wakamwambia, “Tunaweza.”",
+   "added": [
+    "na kubatizwa ubatizo ambao mimi nabatizwa"
+   ]
+  },
+  "Mat 20:23": {
+   "text": "Akawaambia, “Kikombe changu mtakinywea, na ubatizo ambao mimi nabatizwa mtabatizwa; lakini kuketi mkono wangu wa kulia na wa kushoto, hilo si langu kutoa, bali ni kwa wale waliotayarishiwa na Baba yangu.”",
+   "added": [
+    "na ubatizo ambao mimi nabatizwa mtabatizwa"
+   ]
+  },
+  "Mat 23:14": {
+   "text": "Ole wenu, waandishi na Mafarisayo, wanafiki! Kwa maana mnakula nyumba za wajane, na kwa kujionyesha mnaomba maombi marefu; kwa hiyo mtapata hukumu iliyo kubwa zaidi.",
+   "added": []
+  },
+  "Mat 25:13": {
+   "text": "Basi kesheni, kwa kuwa hamwijui siku wala saa atakayokuja Mwana wa Adamu.",
+   "added": [
+    "atakayokuja Mwana wa Adamu"
+   ]
+  },
+  "Mat 27:35": {
+   "text": "Na walipokwisha kumsulubisha, waligawana mavazi yake kwa kupiga kura, ili yatimie yale yaliyosemwa na nabii, “Waligawana mavazi yangu kati yao, na vazi langu walilipigia kura.”",
+   "added": [
+    "ili yatimie yale yaliyosemwa na nabii, “Waligawana mavazi yangu kati yao, na vazi langu walilipigia kura.”"
+   ]
+  },
+  "Mat 28:9": {
+   "text": "Na walipokuwa wakienda kuwapasha wanafunzi wake habari, tazama, Yesu akakutana nao, akasema, “Salamu!” Wakamwendea, wakamshika miguu, wakamsujudia.",
+   "added": [
+    "walipokuwa wakienda kuwapasha wanafunzi wake habari"
+   ]
+  },
+  "Mrk 2:17": {
+   "text": "Naye Yesu, akisikia hayo, aliwaambia, “Walio na afya hawahitaji tabibu, bali walio wagonjwa. Sikuja kuwaita wenye haki, bali wenye dhambi waje kwenye toba.”",
+   "added": [
+    "waje kwenye toba"
+   ]
+  },
+  "Mrk 6:11": {
+   "text": "Na mahali popote wasipowapokea wala kuwasikiliza, mtokapo huko, yakung'uteni mavumbi yaliyo chini ya miguu yenu, iwe ushuhuda dhidi yao. Amin, nawaambia, siku ya hukumu itakuwa rahisi zaidi kwa Sodomu au Gomora kuistahimili kuliko kwa mji huo.”",
+   "added": [
+    "Amin, nawaambia, siku ya hukumu itakuwa rahisi zaidi kwa Sodomu au Gomora kuistahimili kuliko kwa mji huo"
+   ]
+  },
+  "Mrk 7:8": {
+   "text": "Mnaiacha amri ya Mungu, na kuyashika mapokeo ya wanadamu, kama kuosha mitungi na vikombe; nanyi mnafanya mambo mengine mengi ya namna hiyo.”",
+   "added": [
+    "kama kuosha mitungi na vikombe; nanyi mnafanya mambo mengine mengi ya namna hiyo"
+   ]
+  },
+  "Mrk 7:16": {
+   "text": "“Mtu akiwa na masikio ya kusikia, na asikie.”",
+   "added": []
+  },
+  "Mrk 8:26": {
+   "text": "Akamtuma nyumbani kwake, akisema, “Hata kijijini usiingie, wala usimwambie mtu yeyote kijijini.”",
+   "added": [
+    "wala usimwambie mtu yeyote kijijini"
+   ]
+  },
+  "Mrk 9:29": {
+   "text": "Akawaambia, “Namna hii haiwezi kutoka kwa njia yoyote ila kwa maombi na kufunga.”",
+   "added": [
+    "na kufunga"
+   ]
+  },
+  "Mrk 9:44": {
+   "text": "ambako ‘funza wao hafi, wala moto hauzimiki.’",
+   "added": []
+  },
+  "Mrk 9:45": {
+   "text": "Na mguu wako ukikukwaza, ukate; ni afadhali kwako kuingia katika uzima ukiwa kiwete, kuliko kutupwa katika Jehanamu, katika moto usiozimika, ukiwa na miguu miwili,",
+   "added": [
+    "katika moto usiozimika"
+   ]
+  },
+  "Mrk 9:46": {
+   "text": "ambako ‘funza wao hafi, wala moto hauzimiki.’",
+   "added": []
+  },
+  "Mrk 9:49": {
+   "text": "Kwa maana kila mtu atatiwa chumvi kwa moto, na kila dhabihu itatiwa chumvi.",
+   "added": [
+    "na kila dhabihu itatiwa chumvi"
+   ]
+  },
+  "Mrk 10:21": {
+   "text": "Yesu akamkazia macho, akampenda, akamwambia, “Umepungukiwa na jambo moja: nenda, uza vyote ulivyo navyo, uwape maskini, nawe utakuwa na hazina mbinguni; kisha njoo, ujitwike msalaba, unifuate.”",
+   "added": [
+    "ujitwike msalaba"
+   ]
+  },
+  "Mrk 10:24": {
+   "text": "Wanafunzi wakashangazwa na maneno yake. Lakini Yesu akajibu tena, akawaambia, “Watoto, jinsi ilivyo vigumu kwa wale wanaotumainia mali kuingia katika ufalme wa Mungu!",
+   "added": [
+    "kwa wale wanaotumainia mali"
+   ]
+  },
+  "Mrk 11:26": {
+   "text": "“Lakini ninyi msiposamehe, Baba yenu aliye mbinguni naye hatawasamehe ninyi makosa yenu.”",
+   "added": []
+  },
+  "Mrk 12:30": {
+   "text": "Nawe umpende Bwana, Mungu wako, kwa moyo wako wote, kwa nafsi yako yote, kwa akili zako zote, na kwa nguvu zako zote.’ Hii ndiyo amri ya kwanza.",
+   "added": [
+    "Hii ndiyo amri ya kwanza"
+   ]
+  },
+  "Mrk 13:14": {
+   "text": "Lakini mtakapoliona chukizo la ukiwa, lililonenwa na nabii Danieli, limesimama pasipolipasa, asomaye na aelewe, ndipo walio Yudea na wakimbilie milimani;",
+   "added": [
+    "lililonenwa na nabii Danieli"
+   ]
+  },
+  "Mrk 14:27": {
+   "text": "Yesu akawaambia, “Nyote mtakwazwa na mimi usiku huu, kwa kuwa imeandikwa, ‘Nitampiga mchungaji, na kondoo watatawanyika.’",
+   "added": [
+    "na mimi usiku huu"
+   ]
+  },
+  "Mrk 14:70": {
+   "text": "Lakini akakana tena. Na baada ya muda kidogo, waliosimama hapo wakamwambia Petro tena, “Hakika wewe ni mmoja wao, kwa maana wewe nawe ni Mgalilaya, na usemi wako unalingana na hilo.”",
+   "added": [
+    "na usemi wako unalingana na hilo"
+   ]
+  },
+  "Mrk 15:3": {
+   "text": "Wakuu wa makuhani wakamshtaki mambo mengi; lakini yeye hakujibu neno.",
+   "added": [
+    "lakini yeye hakujibu neno"
+   ]
+  },
+  "Mrk 15:28": {
+   "text": "Nalo Andiko likatimia, lisemalo, “Naye alihesabiwa pamoja na waasi.”",
+   "added": []
+  },
+  "Luk 1:28": {
+   "text": "Akaingia kwake, akasema, “Salamu, wewe uliyepewa neema! Bwana yu pamoja nawe. Umebarikiwa wewe kati ya wanawake.”",
+   "added": [
+    "Umebarikiwa wewe kati ya wanawake"
+   ]
+  },
+  "Luk 4:4": {
+   "text": "Yesu akamjibu, “Imeandikwa, ‘Mtu hataishi kwa mkate peke yake, bali kwa kila neno la Mungu.’”",
+   "added": [
+    "bali kwa kila neno la Mungu"
+   ]
+  },
+  "Luk 4:5": {
+   "text": "Akampandisha juu mpaka mlima mrefu, akamwonyesha falme zote za dunia kwa muda wa kufumba na kufumbua.",
+   "added": [
+    "mpaka mlima mrefu"
+   ]
+  },
+  "Luk 4:8": {
+   "text": "Yesu akajibu, akamwambia, “Rudi nyuma yangu, Shetani! Kwa maana imeandikwa, ‘Bwana, Mungu wako, ndiye utakayemwabudu, na ndiye peke yake utakayemtumikia.’”",
+   "added": [
+    "Rudi nyuma yangu, Shetani! Kwa maana"
+   ]
+  },
+  "Luk 4:18": {
+   "text": "“Roho wa Bwana yu juu yangu, kwa kuwa amenipaka mafuta ili niwahubirie maskini habari njema. Amenituma niwaponye waliovunjika moyo, niwatangazie mateka kufunguliwa kwao, na vipofu kuona tena, niwaweke huru walioonewa,",
+   "added": [
+    "niwaponye waliovunjika moyo"
+   ]
+  },
+  "Luk 5:38": {
+   "text": "Bali divai mpya sharti itiwe katika viriba vipya, na vyote viwili huhifadhika.",
+   "added": [
+    "na vyote viwili huhifadhika"
+   ]
+  },
+  "Luk 8:45": {
+   "text": "Yesu akasema, “Ni nani aliyenigusa?” Wote walipokana, Petro akasema, “Mkuu, makundi ya watu yanakuzunguka na kukusonga, nawe unasema, ‘Ni nani aliyenigusa?’”",
+   "added": [
+    "nawe unasema, ‘Ni nani aliyenigusa?’"
+   ]
+  },
+  "Luk 9:54": {
+   "text": "Wanafunzi Yakobo na Yohana walipoona hayo, wakasema, “Bwana, je, unataka tuamuru moto ushuke kutoka mbinguni, uwateketeze, kama Eliya naye alivyofanya?”",
+   "added": [
+    "kama Eliya naye alivyofanya"
+   ]
+  },
+  "Luk 9:55": {
+   "text": "Lakini akageuka, akawakemea, akasema, “Hamjui ninyi ni wa roho ya namna gani.",
+   "added": [
+    "akasema",
+    "Hamjui ninyi ni wa roho ya namna gani"
+   ]
+  },
+  "Luk 9:56": {
+   "text": "Kwa maana Mwana wa Adamu hakuja kuuangamiza uhai wa watu, bali kuuokoa.” Wakaenda mpaka kijiji kingine.",
+   "added": [
+    "Kwa maana Mwana wa Adamu hakuja kuuangamiza uhai wa watu, bali kuuokoa"
+   ]
+  },
+  "Luk 11:2": {
+   "text": "Akawaambia, “Mnapoomba, semeni: ‘Baba yetu uliye mbinguni, jina lako na litakaswe. Ufalme wako na uje. Mapenzi yako na yafanyike, kama mbinguni, vivyo hivyo duniani.",
+   "added": [
+    "yetu uliye mbinguni",
+    "Mapenzi yako na yafanyike, kama mbinguni, vivyo hivyo duniani"
+   ]
+  },
+  "Luk 11:4": {
+   "text": "Utusamehe dhambi zetu, kwa maana sisi wenyewe nasi tunamsamehe kila mtu aliye na deni kwetu. Wala usituingize katika jaribu, bali utuokoe kutoka kwa yule mwovu.’”",
+   "added": [
+    "bali utuokoe kutoka kwa yule mwovu"
+   ]
+  },
+  "Luk 11:11": {
+   "text": "Ni baba gani kati yenu ambaye mwanawe akimwomba mkate, atampa jiwe? Au akimwomba samaki, badala ya samaki atampa nyoka?",
+   "added": [
+    "mkate, atampa jiwe? Au akimwomba"
+   ]
+  },
+  "Luk 11:44": {
+   "text": "Ole wenu, waandishi na Mafarisayo, wanafiki! Kwa maana mko kama makaburi yasiyoonekana, ambayo watu hutembea juu yake bila kujua.”",
+   "added": [
+    "waandishi na Mafarisayo, wanafiki"
+   ]
+  },
+  "Luk 11:54": {
+   "text": "wakimvizia ili wanase neno litokalo kinywani mwake, wapate kumshtaki.",
+   "added": [
+    "wapate kumshtaki"
+   ]
+  },
+  "Luk 17:36": {
+   "text": "“Watu wawili watakuwa shambani; mmoja atachukuliwa, na mwingine ataachwa.”",
+   "added": []
+  },
+  "Luk 22:64": {
+   "text": "Wakamfunga macho, wakampiga usoni, wakamwuliza, wakisema, “Tabiri! Ni nani aliyekupiga?”",
+   "added": [
+    "wakampiga usoni"
+   ]
+  },
+  "Luk 22:68": {
+   "text": "na nikiwauliza, hamtajibu kamwe, wala hamtanifungua.",
+   "added": [
+    "wala hamtanifungua"
+   ]
+  },
+  "Luk 23:17": {
+   "text": "Kwa maana ilimlazimu kuwafungulia mtu mmoja wakati wa sikukuu.",
+   "added": []
+  },
+  "Luk 23:34": {
+   "text": "Yesu akasema, “Baba, wasamehe, kwa maana hawajui wanalolifanya.” Wakagawana mavazi yake, wakipiga kura.",
+   "added": [
+    "Yesu akasema, “Baba, wasamehe, kwa maana hawajui wanalolifanya.”"
+   ],
+   "why": "The live text already has these words; nothing changed, only the note is needed."
+  },
+  "Luk 23:38": {
+   "text": "Tena juu yake kulikuwa na maandishi kwa herufi za Kiyunani, na Kilatini, na Kiebrania, “Huyu ni Mfalme wa Wayahudi.”",
+   "added": [
+    "kwa herufi za Kiyunani, na Kilatini, na Kiebrania"
+   ]
+  },
+  "Luk 24:1": {
+   "text": "Lakini siku ya kwanza ya juma, alfajiri na mapema sana, wakaenda kaburini, wakileta manukato waliyoyatayarisha, na wengine kadhaa walikuwa pamoja nao.",
+   "added": [
+    "na wengine kadhaa walikuwa pamoja nao"
+   ]
+  },
+  "Luk 24:42": {
+   "text": "Wakampa kipande cha samaki wa kuchoma, na kipande cha sega la asali;",
+   "added": [
+    "na kipande cha sega la asali"
+   ]
+  },
+  "Jhn 1:27": {
+   "text": "yule ajaye nyuma yangu, aliye mbele yangu, ambaye mimi sistahili hata kuilegeza kamba ya kiatu chake.”",
+   "added": [
+    "aliye mbele yangu"
+   ]
+  },
+  "Jhn 3:13": {
+   "text": "Na hakuna aliyepanda kwenda mbinguni isipokuwa yule aliyeshuka kutoka mbinguni, Mwana wa Adamu, aliye mbinguni.",
+   "added": [
+    "aliye mbinguni"
+   ]
+  },
+  "Jhn 3:15": {
+   "text": "ili kila mtu anayemwamini asiangamie, bali apate kuwa na uzima wa milele.",
+   "added": [
+    "asiangamie, bali"
+   ]
+  },
+  "Jhn 5:3": {
+   "text": "Ndani ya matao hayo walilala wagonjwa wengi sana, vipofu, viwete, na waliopooza, wakingojea maji yatibuliwe.",
+   "added": [
+    "wakingojea maji yatibuliwe"
+   ]
+  },
+  "Jhn 5:4": {
+   "text": "Kwa maana malaika alikuwa akishuka bwawani kwa wakati fulani na kuyatibua maji; basi yule aliyeingia wa kwanza baada ya maji kutibuliwa alikuwa akiponywa ugonjwa wowote uliokuwa umempata.",
+   "added": []
+  },
+  "Jhn 5:16": {
+   "text": "Na kwa sababu hii Wayahudi walikuwa wakimtesa Yesu, na kutafuta kumwua, kwa kuwa alikuwa akifanya mambo haya siku ya Sabato.",
+   "added": [
+    "na kutafuta kumwua"
+   ]
+  },
+  "Jhn 6:11": {
+   "text": "Kisha Yesu akaitwaa ile mikate, akashukuru, akawagawia wanafunzi, nao wanafunzi wakawagawia wale walioketi; vivyo hivyo na wale samaki, kadiri walivyotaka.",
+   "added": [
+    "wanafunzi, nao wanafunzi wakawagawia"
+   ]
+  },
+  "Jhn 6:22": {
+   "text": "Siku iliyofuata, umati uliokuwa umebaki ng'ambo ya bahari uliona kwamba hapakuwa na mashua nyingine huko isipokuwa ile moja ambamo wanafunzi wake walikuwa wameingia, na kwamba Yesu hakuingia katika mashua hiyo pamoja na wanafunzi wake, bali wanafunzi wake walikwenda peke yao.",
+   "added": [
+    "ambamo wanafunzi wake walikuwa wameingia"
+   ]
+  },
+  "Jhn 8:6": {
+   "text": "Walisema hivi ili kumjaribu, wapate jambo la kumshtaki. Lakini Yesu akainama, akaandika ardhini kwa kidole chake, kana kwamba hakuwasikia.",
+   "added": [
+    "kana kwamba hakuwasikia"
+   ]
+  },
+  "Jhn 8:9": {
+   "text": "Nao waliposikia, wakithibitishiwa kosa na dhamiri zao wenyewe, wakaondoka mmoja mmoja, wakianzia wazee, akabaki Yesu peke yake, na yule mwanamke akiwa amesimama katikati.",
+   "added": [
+    "wakithibitishiwa kosa na dhamiri zao wenyewe"
+   ]
+  },
+  "Jhn 8:10": {
+   "text": "Yesu akajiinua, asimwone mtu yeyote ila yule mwanamke, akamwambia, “Mwanamke, wako wapi wao? Je, hakuna aliyekuhukumu kuwa na hatia?”",
+   "added": [
+    "asimwone mtu yeyote ila yule mwanamke"
+   ]
+  },
+  "Jhn 8:59": {
+   "text": "Basi wakaokota mawe ili wamtupie; lakini Yesu akajificha, akatoka hekaluni, akipita katikati yao, na hivyo akaenda zake.",
+   "added": [
+    "akipita katikati yao, na hivyo akaenda zake"
+   ]
+  },
+  "Jhn 10:26": {
+   "text": "Lakini ninyi hamuamini, kwa sababu ninyi si wa kondoo wangu, kama nilivyowaambia.",
+   "added": [
+    "kama nilivyowaambia"
+   ]
+  },
+  "Jhn 11:41": {
+   "text": "Basi wakaliondoa lile jiwe kutoka mahali alipokuwa amelazwa yule aliyekufa. Yesu akainua macho yake juu, akasema, “Baba, nakushukuru kwamba umenisikia.",
+   "added": [
+    "kutoka mahali alipokuwa amelazwa yule aliyekufa"
+   ]
+  },
+  "Jhn 16:16": {
+   "text": "Kitambo kidogo, nanyi hamtaniona tena; na tena kitambo kidogo, nanyi mtaniona, kwa sababu ninaenda kwa Baba.”",
+   "added": [
+    "kwa sababu ninaenda kwa Baba"
+   ]
+  },
+  "Act 2:30": {
+   "text": "Basi kwa kuwa alikuwa nabii, na alijua kwamba Mungu alimwapia kwa kiapo kwamba kutoka katika uzao wa viuno vyake, kulingana na mwili, atamwinua Kristo, ili amketishe katika kiti chake cha enzi,",
+   "added": [
+    "kulingana na mwili, atamwinua Kristo"
+   ],
+   "why": "The added verb (raise up Christ) becomes the main verb; 'seat him' now depends on it, as in the Greek and KJV."
+  },
+  "Act 8:37": {
+   "text": "Filipo akasema, “Ikiwa unaamini kwa moyo wako wote, unaruhusiwa.” Naye akajibu, akasema, “Ninaamini kwamba Yesu Kristo ni Mwana wa Mungu.”",
+   "added": []
+  },
+  "Act 9:5": {
+   "text": "Akasema, “U nani wewe, Bwana?” Naye akasema, “Mimi ni Yesu, ambaye wewe unamtesa. Ni vigumu kwako kuipiga mateke michokoo.”",
+   "added": [
+    "Ni vigumu kwako kuipiga mateke michokoo"
+   ]
+  },
+  "Act 9:6": {
+   "text": "Naye, akitetemeka na kushangaa, akasema, “Bwana, unataka nifanye nini?” Bwana akamwambia, “Inuka, uingie mjini, nawe utaambiwa ikupasayo kufanya.”",
+   "added": [
+    "Naye, akitetemeka na kushangaa, akasema, “Bwana, unataka nifanye nini?” Bwana akamwambia"
+   ],
+   "why": "'Lakini' (but) falls away: the longer text begins a new speech with 'Arise', without 'but', as the KJV."
+  },
+  "Act 10:6": {
+   "text": "Huyo ni mgeni wa Simoni, mtengenezaji wa ngozi, ambaye nyumba yake iko kando ya bahari; yeye atakuambia ikupasayo kufanya.”",
+   "added": [
+    "yeye atakuambia ikupasayo kufanya"
+   ]
+  },
+  "Act 10:21": {
+   "text": "Petro akashuka kwa wale watu waliotumwa kwake kutoka kwa Kornelio, akasema, “Tazameni, mimi ndiye mnayemtafuta. Mmekuja kwa sababu gani?”",
+   "added": [
+    "waliotumwa kwake kutoka kwa Kornelio"
+   ]
+  },
+  "Act 10:32": {
+   "text": "Basi tuma watu Yafa, ukamwite Simoni, aitwaye pia Petro; huyo ni mgeni katika nyumba ya Simoni, mtengenezaji wa ngozi, kando ya bahari; naye atakapokuja, atasema nawe.’",
+   "added": [
+    "naye atakapokuja, atasema nawe"
+   ]
+  },
+  "Act 15:18": {
+   "text": "yaliyojulikana tangu zamani; kazi zake zote zinajulikana kwa Mungu.’",
+   "added": [
+    "kazi zake zote zinajulikana kwa Mungu"
+   ]
+  },
+  "Act 15:24": {
+   "text": "Kwa kuwa tumesikia kwamba watu fulani waliotoka kwetu wamewasumbua kwa maneno, na kuzifadhaisha nafsi zenu, wakisema kwamba ni lazima mtahiriwe na kuishika sheria, ingawa hatukuwapa agizo lolote,",
+   "added": [
+    "wakisema kwamba ni lazima mtahiriwe na kuishika sheria"
+   ]
+  },
+  "Act 15:34": {
+   "text": "Lakini ilimpendeza Sila kukaa huko.",
+   "added": []
+  },
+  "Act 18:21": {
+   "text": "bali aliagana nao, akasema, “Ni lazima kwa vyovyote niiadhimishe sikukuu hii inayokuja huko Yerusalemu; lakini nitarudi kwenu tena, Mungu akipenda.” Akasafiri baharini kutoka Efeso.",
+   "added": [
+    "Ni lazima kwa vyovyote niiadhimishe sikukuu hii inayokuja huko Yerusalemu; lakini"
+   ]
+  },
+  "Act 20:15": {
+   "text": "Na kutoka huko tukasafiri, tukafika siku iliyofuata mahali panapoelekea Kio; siku iliyofuata tukagusa Samo, tukakaa Trogilio, na siku iliyofuata hiyo tukafika Mileto.",
+   "added": [
+    "tukakaa Trogilio"
+   ]
+  },
+  "Act 21:25": {
+   "text": "Lakini kuhusu Mataifa walioamini, tuliwaandikia tukiamua kwamba wasishike jambo lolote la namna hiyo, ila tu wajiepushe na chakula kilichotolewa dhabihu kwa sanamu, na damu, na nyama za wanyama walionyongwa, na uasherati.”",
+   "added": [
+    "wasishike jambo lolote la namna hiyo, ila tu"
+   ]
+  },
+  "Act 22:9": {
+   "text": "Wale waliokuwa pamoja nami waliiona nuru, wakaingiwa na hofu, lakini hawakuielewa sauti ya yule aliyesema nami.",
+   "added": [
+    "wakaingiwa na hofu"
+   ]
+  },
+  "Act 22:20": {
+   "text": "Na damu ya Stefano, shahidi wako, ilipokuwa ikimwagwa, mimi mwenyewe pia nilikuwa nimesimama karibu, nikikubali kuuawa kwake, na kuyalinda mavazi ya wale waliomwua.’",
+   "added": [
+    "kuuawa kwake"
+   ]
+  },
+  "Act 23:9": {
+   "text": "Kukatokea kelele kubwa, na baadhi ya waandishi wa upande wa Mafarisayo wakasimama, wakabishana vikali, wakisema, “Hatuoni ubaya wowote katika mtu huyu. Lakini ikiwa roho amesema naye, au malaika, tusipigane na Mungu.”",
+   "added": [
+    "tusipigane na Mungu"
+   ],
+   "why": "With the added clause the broken-off question 'what if' becomes 'but if ..., let us not fight against God', as in the Greek and KJV."
+  },
+  "Act 24:6": {
+   "text": "Tena alijaribu kulitia hekalu unajisi, nasi tukamkamata, tukataka kumhukumu kulingana na sheria yetu.",
+   "added": [
+    "tukataka kumhukumu kulingana na sheria yetu"
+   ]
+  },
+  "Act 24:7": {
+   "text": "Lakini jemadari Lisia akaja, akamwondoa mikononi mwetu kwa nguvu nyingi,",
+   "added": []
+  },
+  "Act 24:8": {
+   "text": "akiwaamuru washtaki wake waje kwako. Ukimhoji wewe mwenyewe, utaweza kujua kutoka kwake habari za mambo haya yote tunayomshtaki.”",
+   "added": [
+    "akiwaamuru washtaki wake waje kwako"
+   ]
+  },
+  "Act 24:26": {
+   "text": "Wakati huo huo alikuwa akitumaini kwamba atapewa fedha na Paulo, ili amfungue; kwa hiyo alimwita mara nyingi zaidi na kuzungumza naye.",
+   "added": [
+    "ili amfungue"
+   ]
+  },
+  "Act 28:16": {
+   "text": "Tulipoingia Rumi, akida akawakabidhi wafungwa kwa mkuu wa walinzi; lakini Paulo aliruhusiwa kukaa peke yake pamoja na askari aliyemlinda.",
+   "added": [
+    "akida akawakabidhi wafungwa kwa mkuu wa walinzi; lakini"
+   ]
+  },
+  "Act 28:29": {
+   "text": "Naye alipokwisha kusema hayo, Wayahudi wakaondoka, wakiwa na mabishano makubwa kati yao.",
+   "added": []
+  },
+  "Rom 8:1": {
+   "text": "Basi sasa hakuna adhabu ya hatia kwa wale walio katika Kristo Yesu, wasioenenda kulingana na mwili, bali kulingana na Roho.",
+   "added": [
+    "wasioenenda kulingana na mwili, bali kulingana na Roho"
+   ]
+  },
+  "Rom 9:28": {
+   "text": "kwa maana atalitimiza neno lake kikamilifu na kwa upesi katika haki; kwa kuwa neno lililofupishwa Bwana atalifanya duniani.”",
+   "added": [
+    "katika haki; kwa kuwa neno lililofupishwa"
+   ],
+   "why": "In the longer text 'the Lord' and 'on the earth' belong to the second, added clause, so they move there with a verb (will do/make)."
+  },
+  "Rom 10:15": {
+   "text": "Na watahubirije wasipotumwa? Kama ilivyoandikwa, “Jinsi ilivyo mizuri miguu ya wale waihubirio Injili ya amani, waletao habari njema!”",
+   "added": [
+    "waihubirio Injili ya amani"
+   ]
+  },
+  "Rom 11:6": {
+   "text": "Lakini ikiwa ni kwa neema, si kwa matendo tena; kama sivyo, neema haingekuwa neema tena. Lakini ikiwa ni kwa matendo, si neema tena; kama sivyo, matendo hayangekuwa matendo tena.",
+   "added": [
+    "Lakini ikiwa ni kwa matendo, si neema tena; kama sivyo, matendo hayangekuwa matendo tena"
+   ]
+  },
+  "Rom 13:9": {
+   "text": "Kwa maana amri hizi, “Usizini, usiue, usiibe, usishuhudie uongo, usitamani,” na amri nyingine yoyote, zimejumlishwa katika neno hili, “Mpende jirani yako kama nafsi yako.”",
+   "added": [
+    "usishuhudie uongo"
+   ]
+  },
+  "Rom 14:6": {
+   "text": "Anayeiadhimisha siku, anaiadhimisha kwa ajili ya Bwana; naye asiyeiadhimisha siku, anaacha kuiadhimisha kwa ajili ya Bwana. Anayekula, anakula kwa ajili ya Bwana, kwa kuwa anamshukuru Mungu; naye asiyekula, anaacha kula kwa ajili ya Bwana, naye anamshukuru Mungu.",
+   "added": [
+    "naye asiyeiadhimisha siku, anaacha kuiadhimisha kwa ajili ya Bwana"
+   ]
+  },
+  "Rom 14:21": {
+   "text": "Ni vema kutokula nyama, wala kunywa divai, wala kutenda lolote ambalo ndugu yako anajikwaa kwalo, au anakwazwa, au anakuwa dhaifu.",
+   "added": [
+    "au anakwazwa, au anakuwa dhaifu"
+   ]
+  },
+  "Rom 15:24": {
+   "text": "nitakapokwenda Hispania, nitakuja kwenu; kwa maana natumaini kuwaona nikiwa njiani, na kusaidiwa nanyi katika safari yangu ya kwenda huko, nikiisha kwanza kufurahia ushirika wenu kwa kitambo.",
+   "added": [
+    "nitakuja kwenu"
+   ],
+   "why": "The added main clause belongs to 'when I go to Spain', so Spain moves to the front and 'for I hope' follows, as in the Greek and KJV."
+  },
+  "Rom 15:29": {
+   "text": "Nami najua kwamba nitakapokuja kwenu, nitakuja katika utimilifu wa baraka ya Injili ya Kristo.",
+   "added": [
+    "ya Injili"
+   ]
+  },
+  "Rom 16:24": {
+   "text": "Neema ya Bwana wetu Yesu Kristo iwe pamoja nanyi nyote. Amina.",
+   "added": []
+  },
+  "1Co 6:20": {
+   "text": "Kwa maana mlinunuliwa kwa bei. Basi mtukuzeni Mungu katika mwili wenu, na katika roho yenu, ambavyo ni vya Mungu.",
+   "added": [
+    "na katika roho yenu, ambavyo ni vya Mungu"
+   ]
+  },
+  "1Co 7:5": {
+   "text": "Msinyimane, isipokuwa kwa kupatana kwa muda, ili mpate nafasi ya kufunga na maombi; kisha rudianeni tena, Shetani asije akawajaribu kwa sababu ya kukosa kujitawala kwenu.",
+   "added": [
+    "kufunga na"
+   ]
+  },
+  "1Co 10:28": {
+   "text": "Lakini mtu akiwaambia, “Hiki kilitolewa dhabihu,” msile, kwa ajili ya yeye aliyewajulisha, na kwa ajili ya dhamiri; kwa maana dunia ni ya Bwana, na vyote viijazavyo.",
+   "added": [
+    "kwa maana dunia ni ya Bwana, na vyote viijazavyo"
+   ]
+  },
+  "1Co 11:24": {
+   "text": "na alipokwisha kushukuru, akaumega, akasema, “Twaeni, mle; huu ni mwili wangu, unaomegwa kwa ajili yenu; fanyeni hivi kwa ukumbusho wangu.”",
+   "added": [
+    "Twaeni, mle",
+    "unaomegwa"
+   ],
+   "why": "'ulio' (which is) gives way to 'unaomegwa' (which is broken), the same verb as 'akaumega' in this verse, as in the Greek."
+  },
+  "Gal 3:1": {
+   "text": "Enyi Wagalatia msio na akili! Ni nani aliyewaroga, hata msiitii kweli, ninyi ambao Yesu Kristo aliwekwa wazi mbele ya macho yenu kuwa amesulubishwa?",
+   "added": [
+    "hata msiitii kweli"
+   ]
+  },
+  "Eph 3:14": {
+   "text": "Kwa sababu hii nampigia magoti Baba wa Bwana wetu Yesu Kristo,",
+   "added": [
+    "wa Bwana wetu Yesu Kristo"
+   ],
+   "why": "'magoti' moves before 'Baba' so that the added words stand directly after 'Baba'."
+  },
+  "Eph 5:30": {
+   "text": "kwa kuwa sisi ni viungo vya mwili wake, vya nyama yake, na vya mifupa yake.",
+   "added": [
+    "vya nyama yake, na vya mifupa yake"
+   ]
+  },
+  "Php 3:16": {
+   "text": "Ila tu, katika lile tulilolifikia, na tuenende kwa kanuni hiyo hiyo, tuwe na nia moja.",
+   "added": [
+    "kanuni hiyo hiyo, tuwe na nia moja"
+   ],
+   "why": "'in that same thing' becomes 'by that same rule', since the longer text supplies the noun 'rule'."
+  },
+  "Col 1:2": {
+   "text": "kwa watakatifu na ndugu waaminifu katika Kristo walio Kolosai: Neema kwenu na amani kutoka kwa Mungu Baba yetu na kwa Bwana Yesu Kristo.",
+   "added": [
+    "na kwa Bwana Yesu Kristo"
+   ]
+  },
+  "Col 1:14": {
+   "text": "Katika yeye tuna ukombozi kupitia damu yake, msamaha wa dhambi.",
+   "added": [
+    "kupitia damu yake"
+   ]
+  },
+  "Col 3:6": {
+   "text": "Kwa sababu ya mambo hayo ghadhabu ya Mungu huja juu ya wana wa kutotii.",
+   "added": [
+    "juu ya wana wa kutotii"
+   ],
+   "why": "The live text already has these words; nothing changed, only the note is needed."
+  },
+  "1Th 1:1": {
+   "text": "Paulo, na Silwano, na Timotheo, kwa kanisa la Wathesalonike lililo katika Mungu Baba na Bwana Yesu Kristo: Neema kwenu na amani kutoka kwa Mungu Baba yetu na kwa Bwana Yesu Kristo.",
+   "added": [
+    "kutoka kwa Mungu Baba yetu na kwa Bwana Yesu Kristo"
+   ]
+  },
+  "1Ti 6:5": {
+   "text": "na msuguano wa daima kati ya watu walioharibika akili na kunyang'anywa kweli, wanaodhani kwamba uchaji wa Mungu ni njia ya kupata faida. Jiepushe na watu kama hao.",
+   "added": [
+    "Jiepushe na watu kama hao"
+   ]
+  },
+  "Heb 2:7": {
+   "text": "Ulimfanya kuwa mdogo kuliko malaika kwa kitambo kidogo; ulimvika taji la utukufu na heshima, ukamtawaza juu ya kazi za mikono yako;",
+   "added": [
+    "ukamtawaza juu ya kazi za mikono yako"
+   ]
+  },
+  "Heb 7:21": {
+   "text": "lakini huyu kwa kiapo, kupitia yeye aliyemwambia, “Bwana ameapa, wala hatabadili nia yake: ‘Wewe ni kuhani milele kwa utaratibu wa Melkisedeki.’”",
+   "added": [
+    "kwa utaratibu wa Melkisedeki"
+   ]
+  },
+  "Heb 10:34": {
+   "text": "Kwa maana mliwahurumia wale waliofungwa, na mkakubali kwa furaha kunyang'anywa mali zenu, mkijua kwamba ninyi wenyewe mna mali mbinguni iliyo bora zaidi na inayodumu.",
+   "added": [
+    "mbinguni"
+   ]
+  },
+  "Heb 12:20": {
+   "text": "Kwa maana hawakuweza kuistahimili amri hii, “Hata mnyama akiugusa mlima, atapigwa kwa mawe au atachomwa kwa mshale.”",
+   "added": [
+    "au atachomwa kwa mshale"
+   ]
+  },
+  "1Pe 1:22": {
+   "text": "Kwa kuwa mmezitakasa nafsi zenu kwa kuitii kweli kupitia Roho, mpate upendo wa kindugu usio na unafiki, pendaneni kwa bidii kutoka katika moyo safi,",
+   "added": [
+    "kupitia Roho"
+   ]
+  },
+  "1Pe 4:14": {
+   "text": "Mkitukanwa kwa jina la Kristo, ninyi ni wenye heri, kwa kuwa Roho wa utukufu, aliye Roho wa Mungu, anakaa juu yenu. Kwa upande wao anakufuriwa, lakini kwa upande wenu anatukuzwa.",
+   "added": [
+    "Kwa upande wao anakufuriwa, lakini kwa upande wenu anatukuzwa"
+   ]
+  },
+  "1Jn 4:3": {
+   "text": "na kila roho isiyokiri kwamba Yesu Kristo amekuja katika mwili haitoki kwa Mungu. Hiyo ndiyo roho ya mpinga Kristo, ambayo mmesikia kwamba inakuja, na sasa imekwisha kuwamo ulimwenguni.",
+   "added": [
+    "Kristo amekuja katika mwili"
+   ],
+   "why": "The object marker gives way to 'kwamba' (that), because a clause now follows; same wording as 4:2."
+  },
+  "1Jn 5:7": {
+   "text": "Kwa maana wako watatu wanaoshuhudia mbinguni: Baba, Neno, na Roho Mtakatifu; na hawa watatu ni mmoja.",
+   "added": [
+    "mbinguni: Baba, Neno, na Roho Mtakatifu; na hawa watatu ni mmoja"
+   ]
+  },
+  "1Jn 5:8": {
+   "text": "Nao wako watatu wanaoshuhudia duniani: Roho, na maji, na damu; na hao watatu wanakubaliana kuwa kitu kimoja.",
+   "added": [
+    "Nao wako watatu wanaoshuhudia duniani"
+   ]
+  },
+  "1Jn 5:13": {
+   "text": "Mambo haya nimewaandikia ninyi mnaoliamini jina la Mwana wa Mungu, ili mjue kwamba mna uzima wa milele, na mpate kuliamini jina la Mwana wa Mungu.",
+   "added": [
+    "na mpate kuliamini jina la Mwana wa Mungu"
+   ]
+  },
+  "Rev 1:8": {
+   "text": "“Mimi ndimi Alfa na Omega, mwanzo na mwisho,” asema Bwana Mungu, yeye aliyeko, na aliyekuwako, na ajaye, Mwenyezi.",
+   "added": [
+    "mwanzo na mwisho"
+   ]
+  },
+  "Rev 1:11": {
+   "text": "ikisema, “Mimi ndimi Alfa na Omega, wa Kwanza na wa Mwisho; na unayoyaona, yaandike katika kitabu, ukipeleke kwa makanisa saba yaliyo Asia: Efeso, na Smirna, na Pergamo, na Thiatira, na Sardi, na Filadelfia, na Laodikia.”",
+   "added": [
+    "Mimi ndimi Alfa na Omega, wa Kwanza na wa Mwisho; na",
+    "yaliyo Asia"
+   ]
+  },
+  "Rev 5:14": {
+   "text": "Na vile viumbe hai vinne vikasema, “Amina!” Na wale wazee wakaanguka, wakamwabudu yeye aliye hai milele na milele.",
+   "added": [
+    "yeye aliye hai milele na milele"
+   ],
+   "why": "'wakaabudu' takes the object marker because the verb now has an object."
+  },
+  "Rev 11:1": {
+   "text": "Nikapewa mwanzi wa kupimia, uliofanana na fimbo; naye malaika akasimama, akisema, “Inuka, ulipime hekalu la Mungu, na madhabahu, na wale wanaoabudu humo.",
+   "added": [
+    "naye malaika akasimama"
+   ],
+   "why": "With the angel named, he is the speaker: 'saying' instead of 'I was told', as in the Greek and KJV."
+  },
+  "Rev 14:5": {
+   "text": "Na katika kinywa chao haukuonekana uongo; wao hawana lawama mbele ya kiti cha enzi cha Mungu.",
+   "added": [
+    "mbele ya kiti cha enzi cha Mungu"
+   ]
+  },
+  "Rev 15:2": {
+   "text": "Nikaona kitu kama bahari ya kioo iliyochanganywa na moto, na wale waliomshinda yule mnyama na sanamu yake na chapa yake na hesabu ya jina lake, wamesimama kando ya bahari ya kioo, wakiwa na vinubi vya Mungu.",
+   "added": [
+    "na chapa yake"
+   ]
+  },
+  "Rev 21:24": {
+   "text": "Na mataifa ya wale wanaookolewa yatatembea kwa nuru yake, na wafalme wa dunia wanaleta utukufu wao ndani yake.",
+   "added": [
+    "ya wale wanaookolewa"
+   ]
+  }
+ }
+}

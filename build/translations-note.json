@@ -15,14 +15,14 @@
    {
     "h": "The Liberty Version Bibles",
     "p": [
-     "We made new translations of the whole Bible in languages where we could find no complete Bible that was free to copy and share: the RHW Uzbek, Kazakh, Kyrgyz, Tajik and Turkmen Liberty Versions. The RHW Swahili Liberty Version is under way: its New Testament is finished and published, and the Old Testament is being translated. These versions follow these principles:"
+     "We made new translations of the whole Bible in languages where we could find no complete Bible that was free to copy and share: the RHW Uzbek, Kazakh, Kyrgyz, Tajik, Turkmen and Swahili Liberty Versions. They follow these principles:"
     ],
     "ul": [
      "<b>From the original languages.</b> The text is translated from the Hebrew, Aramaic and Greek, worked through word by word with public-domain and openly licensed study data. The public-domain Berean Standard Bible and King James Version served as guides to the meaning.",
      "<b>Essentially literal.</b> The translation stays as close to the words of the original as the language allows while still reading naturally. It keeps the original’s images and repetitions, and does not explain or paraphrase where a plain rendering is clear.",
      "<b>Consistent key words.</b> Important words, such as grace, covenant, righteousness, propitiation and flesh, are rendered the same way wherever the sense allows, so that readers can follow them through Scripture.",
      "<b>The name of God.</b> The divine name in the Old Testament (YHWH) has its own consistent rendering, distinct from the word for “Lord”.",
-     "<b>The text translated.</b> The New Testament follows the modern critical Greek text. A few verses found only in later manuscripts, such as Matthew 17:21 and John 5:4, are left out, with the verse numbers unchanged.",
+     "<b>The text translated.</b> The New Testament follows the modern critical Greek text. Passages that are in the King James Version but not in that text, such as Matthew 17:21, John 5:4 and the end of the Lord’s Prayer in Matthew 6:13, are included as well. A footnote marks each one and says that some early manuscripts, or most Greek manuscripts, do not have it.",
      "<b>A fresh translation.</b> No existing Bible in these languages was copied or adapted."
     ]
    },
@@ -65,14 +65,14 @@
    {
     "h": "Liberty Version Muqaddas Kitoblari",
     "p": [
-     "Erkin nusxalash va ulashish mumkin boʻlgan toʻliq Muqaddas Kitobni topa olmagan tillar uchun butun Muqaddas Kitobni yangidan tarjima qildik: RHW oʻzbekcha, qozoqcha, qirgʻizcha, tojikcha va turkmancha Liberty Version. Ular quyidagi tamoyillarga amal qiladi:"
+     "Erkin nusxalash va ulashish mumkin boʻlgan toʻliq Muqaddas Kitobni topa olmagan tillar uchun butun Muqaddas Kitobni yangidan tarjima qildik: RHW oʻzbekcha, qozoqcha, qirgʻizcha, tojikcha, turkmancha va suahilicha Liberty Version. Ular quyidagi tamoyillarga amal qiladi:"
     ],
     "ul": [
      "<b>Asl tillardan.</b> Matn ibroniy, oromiy va yunon tillaridan, jamoat mulki boʻlgan va ochiq litsenziyali tadqiqot maʼlumotlari yordamida soʻzma-soʻz ishlab chiqib tarjima qilingan. Maʼnoni aniqlashda jamoat mulki boʻlgan Berean Standard Bible va King James Version yoʻl koʻrsatuvchi boʻlib xizmat qilgan.",
      "<b>Asosan soʻzma-soʻz.</b> Tarjima tabiiy oʻqiladigan boʻlib qolgani holda, til imkon bergan darajada asl matn soʻzlariga yaqin turadi. U asl matnning obrazlari va takrorlarini saqlaydi, oddiy tarjima tushunarli boʻlgan joyda izoh bermaydi va oʻz soʻzi bilan qayta hikoya qilmaydi.",
      "<b>Muhim soʻzlar bir xil.</b> Inoyat, ahd, solihlik, kafforat va tan kabi muhim soʻzlar maʼno imkon bergan har bir joyda bir xil tarjima qilingan; shunda oʻquvchi ularni butun Muqaddas Yozuv boʻylab kuzata oladi.",
      "<b>Xudoning ismi.</b> Eski Ahddagi ilohiy ism (YHWH) «Rabbiy» soʻzidan farqli, oʻzining doimiy tarjimasiga ega.",
-     "<b>Tarjima qilingan matn.</b> Yangi Ahd zamonaviy tanqidiy yunoncha matnga asoslangan. Faqat keyingi davr qoʻlyozmalarida uchraydigan bir necha oyat, masalan, Matto 17:21 va Yahyo 5:4, tushirib qoldirilgan, oyatlarning raqamlari esa oʻzgartirilmagan.",
+     "<b>Tarjima qilingan matn.</b> Yangi Ahd zamonaviy tanqidiy yunoncha matnga asoslangan. King James Versionda bor, lekin bu matnda yoʻq joylar, masalan, Matto 17:21, Yahyo 5:4 va Matto 6:13 dagi Rabbiy ibodatining oxiri ham kiritilgan. Ularning har biriga izoh berilgan; unda bu soʻzlar baʼzi qadimiy qoʻlyozmalarda yoki koʻpchilik yunoncha qoʻlyozmalarda yoʻqligi aytiladi.",
      "<b>Yangi tarjima.</b> Bu tillardagi mavjud Muqaddas Kitoblarning hech biridan koʻchirilmagan va hech biri moslashtirilmagan."
     ]
    },
@@ -115,14 +115,14 @@
    {
     "h": "«Бостандық» аудармалары (Liberty Version)",
     "p": [
-     "Еркін көшіріп, таратуға болатын толық Киелі Кітап таба алмаған тілдерімізге біз бүкіл Киелі Кітапты жаңадан аудардық: RHW өзбек, қазақ, қырғыз, тәжік және түрікмен «Бостандық» аудармалары (Liberty Version). Олар мына қағидаларға сүйенеді:"
+     "Еркін көшіріп, таратуға болатын толық Киелі Кітап таба алмаған тілдерімізге біз бүкіл Киелі Кітапты жаңадан аудардық: RHW өзбек, қазақ, қырғыз, тәжік, түрікмен және суахили «Бостандық» аудармалары (Liberty Version). Олар мына қағидаларға сүйенеді:"
     ],
     "ul": [
      "<b>Түпнұсқа тілдерден.</b> Мәтін еврей, арамей және грек тілдерінен, қоғамдық игіліктегі және ашық лицензиялы зерттеу деректерімен сөзбе-сөз қарап шығып аударылды. Мағынасын анықтауға қоғамдық игіліктегі Berean Standard Bible мен King James Version бағдар болды.",
      "<b>Негізінен сөзбе-сөз.</b> Аударма табиғи оқыла отырып, тіл мүмкіндік бергенше түпнұсқа сөздеріне жақын болады. Ол түпнұсқаның бейнелері мен қайталауларын сақтайды және тура аудармасы түсінікті жерде мағынаны түсіндіріп не басқаша айтып бермейді.",
      "<b>Негізгі сөздер бірізді.</b> Рақым, келісім, әділдік, күнәні өтейтін құрбандық және тән сияқты маңызды сөздер мағынасы мүмкіндік берген жердің бәрінде бірдей аударылады, сондықтан оқырман оларды бүкіл Киелі Жазба бойынша қадағалай алады.",
      "<b>Құдайдың есімі.</b> Ескі Келісімдегі Құдайдың есімі (YHWH) «Ие» сөзінен бөлек, өзінің бірізді аудармасымен беріледі.",
-     "<b>Аударылған мәтін.</b> Жаңа Келісім қазіргі сыни грек мәтініне негізделген. Матай 17:21 және Жохан 5:4 сияқты тек кейінгі қолжазбаларда кездесетін бірнеше аят түсірілген, ал аят нөмірлері өзгертілмеген.",
+     "<b>Аударылған мәтін.</b> Жаңа Келісім қазіргі сыни грек мәтініне негізделген. King James Version аудармасында бар, бірақ бұл мәтінде жоқ үзінділер де енгізілген, мысалы, Матай 17:21, Жохан 5:4 және Матай 6:13-тегі Иеміздің дұғасының соңы. Олардың әрқайсысына ескертпе берілген; онда бұл сөздердің кейбір ежелгі қолжазбаларда немесе грек қолжазбаларының көпшілігінде жоқ екені айтылады.",
      "<b>Жаңа аударма.</b> Бұл тілдердегі бұрыннан бар ешбір Киелі Кітап көшірілген де, бейімделген де жоқ."
     ]
    },
@@ -165,14 +165,14 @@
    {
     "h": "Ыйык Китептин «Эркиндик» котормолору (Liberty Version)",
     "p": [
-     "Эркин көчүрүүгө жана бөлүшүүгө боло турган толук Ыйык Китеп таба албаган тилдерде биз бүт Ыйык Китептин жаңы котормолорун жасадык: RHW өзбекче, казакча, кыргызча, тажикче жана түркмөнчө «Эркиндик» котормолору. Алар төмөнкү эрежелерге таянат:"
+     "Эркин көчүрүүгө жана бөлүшүүгө боло турган толук Ыйык Китеп таба албаган тилдерде биз бүт Ыйык Китептин жаңы котормолорун жасадык: RHW өзбекче, казакча, кыргызча, тажикче, түркмөнчө жана суахиличе «Эркиндик» котормолору. Алар төмөнкү эрежелерге таянат:"
     ],
     "ul": [
      "<b>Түпнуска тилдерден.</b> Текст еврей, арамей жана грек тилдеринен которулган; ар бир сөз коомдук менчиктеги жана ачык лицензиялуу изилдөө маалыматтары менен талданган. Маанисин тактоодо коомдук менчиктеги Berean Standard Bible жана King James Version котормолору жол көрсөткүч болгон.",
      "<b>Негизинен сөзмө-сөз.</b> Котормо табигый окулган бойдон, тил мүмкүндүк берген чекте түпнусканын сөздөрүнө жакын болот. Түпнусканын образдарын жана кайталоолорун сактайт, ал эми түз котормо түшүнүктүү болгон жерде түшүндүрбөйт жана башка сөз менен айтып бербейт.",
      "<b>Негизги сөздөр бирдей которулат.</b> Ырайым, келишим, адилдик, каарды кайтаруучу курмандык жана эт сыяктуу маанилүү сөздөр мааниси жол берген жердин баарында бирдей которулган, ошондуктан окурман аларды бүт Ыйык Жазуу боюнча байкап чыга алат.",
      "<b>Кудайдын аты.</b> Эски Келишимдеги Кудайдын аты (YHWH) дайыма бирдей берилет жана «Теңир» (Lord) деген сөздөн айырмаланып жазылат.",
-     "<b>Которулган текст.</b> Жаңы Келишим азыркы сын-илимий грек текстине таянат. Матай 17:21 жана Жакан 5:4 сыяктуу кийинки кол жазмаларда гана кездешкен бир нече аят киргизилген эмес, бирок аяттардын номерлери өзгөртүлгөн жок.",
+     "<b>Которулган текст.</b> Жаңы Келишим азыркы сын-илимий грек текстине таянат. King James Version котормосунда бар, бирок бул текстте жок үзүндүлөр да киргизилген, мисалы, Матай 17:21, Жакан 5:4 жана Матай 6:13төгү Теңирдин тиленүүсүнүн аягы. Алардын ар бирине эскертүү берилген; анда бул сөздөр айрым байыркы кол жазмаларда же грек кол жазмаларынын көпчүлүгүндө жок экени айтылат.",
      "<b>Жаңы котормо.</b> Бул тилдердеги Ыйык Китептин мурунку котормолорунун бири да көчүрүлгөн же кайра иштелген эмес."
     ]
    },
@@ -215,14 +215,14 @@
    {
     "h": "Тарҷумаҳои Liberty Version",
     "p": [
-     "Мо тамоми Китоби Муқаддасро аз нав ба забонҳое тарҷума кардем, ки барои онҳо ягон тарҷумаи пурраи барои нусхабардорӣ ва паҳнкунӣ озодро наёфтем: RHW Liberty Version ба забонҳои ӯзбекӣ, қазоқӣ, қирғизӣ, тоҷикӣ ва туркманӣ. Онҳо ба чунин принсипҳо такя мекунанд:"
+     "Мо тамоми Китоби Муқаддасро аз нав ба забонҳое тарҷума кардем, ки барои онҳо ягон тарҷумаи пурраи барои нусхабардорӣ ва паҳнкунӣ озодро наёфтем: RHW Liberty Version ба забонҳои ӯзбекӣ, қазоқӣ, қирғизӣ, тоҷикӣ, туркманӣ ва суоҳилӣ. Онҳо ба чунин принсипҳо такя мекунанд:"
     ],
     "ul": [
      "<b>Аз забонҳои аслӣ.</b> Матн аз забонҳои ибрӣ, оромӣ ва юнонӣ тарҷума шудааст; ҳар калима бо ёрии маводи омӯзишие, ки моликияти ҷамъиятӣ аст ё литсензияи озод дорад, баррасӣ гардидааст. Тарҷумаҳои Berean Standard Bible ва King James Version, ки моликияти ҷамъиятӣ мебошанд, дар фаҳмидани маъно роҳнамо буданд.",
      "<b>Асосан таҳтуллафзӣ.</b> Тарҷума то ҳадде ки забон иҷозат медиҳад ва хониш табиӣ мемонад, ба калимаҳои матни аслӣ наздик аст. Он образҳо ва такрорҳои матни аслиро нигоҳ медорад ва дар ҷое ки тарҷумаи сода фаҳмо аст, шарҳ намедиҳад ва бо суханони дигар баён намекунад.",
      "<b>Калимаҳои калидии якхела.</b> Калимаҳои муҳим, аз қабили файз, аҳд, адолат, кафорат ва ҷисм, дар ҳар ҷое ки маъно имкон медиҳад, якхела тарҷума шудаанд, то хонандагон онҳоро дар саросари Навиштаҳо пайгирӣ карда тавонанд.",
      "<b>Номи Худо.</b> Номи илоҳӣ дар Аҳди Қадим (YHWH) тарҷумаи доимии худро дорад, ки аз калимаи «Худованд» фарқ мекунад.",
-     "<b>Матни тарҷумашуда.</b> Аҳди Ҷадид ба матни муосири интиқодии юнонӣ такя мекунад. Чанд ояте, ки танҳо дар дастнависҳои баъдтар вомехӯранд, масалан Матто 17:21 ва Юҳанно 5:4, партофта шудаанд, вале рақамгузории оятҳо тағйир наёфтааст.",
+     "<b>Матни тарҷумашуда.</b> Аҳди Ҷадид ба матни муосири интиқодии юнонӣ такя мекунад. Порчаҳое, ки дар King James Version ҳастанд, вале дар ин матн нестанд, масалан Матто 17:21, Юҳанно 5:4 ва охири дуои Худованд дар Матто 6:13, низ дохил карда шудаанд. Ба ҳар яки онҳо эзоҳ дода шудааст, ки мегӯяд: ин суханон дар баъзе дастнависҳои қадимӣ ё дар бештари дастнависҳои юнонӣ нестанд.",
      "<b>Тарҷумаи нав.</b> Ягон тарҷумаи мавҷудаи Китоби Муқаддас ба ин забонҳо нусхабардорӣ ё мутобиқ карда нашудааст."
     ]
    },
@@ -265,14 +265,14 @@
    {
     "h": "Mukaddes Kitabyň «Erkinlik» terjimeleri (Liberty Version)",
     "p": [
-     "Erkin göçürip we paýlaşyp bolýan doly Mukaddes Kitap tapmadyk dillerimizde biz tutuş Mukaddes Kitabyň täze terjimelerini taýýarladyk: RHW özbekçe, gazakça, gyrgyzça, täjikçe we türkmençe «Erkinlik» terjimeleri. Olar şu ýörelgelere eýerýär:"
+     "Erkin göçürip we paýlaşyp bolýan doly Mukaddes Kitap tapmadyk dillerimizde biz tutuş Mukaddes Kitabyň täze terjimelerini taýýarladyk: RHW özbekçe, gazakça, gyrgyzça, täjikçe, türkmençe we suahilice «Erkinlik» terjimeleri. Olar şu ýörelgelere eýerýär:"
     ],
     "ul": [
      "<b>Asyl dillerden.</b> Tekst ýewreý, arameý we grek dillerinden terjime edildi we jemgyýetçilik eýeçiligindäki hem-de açyk ygtyýarnamaly öwreniş maglumatlary bilen sözme-söz işlenildi. Jemgyýetçilik eýeçiligindäki Berean Standard Bible we King James Version manysyna düşünmekde ugrukdyryjy boldy.",
      "<b>Esasan sözme-söz.</b> Terjime diliň mümkinçilik berşine görä asyl nusganyň sözlerine ýakyn galýar, şol bir wagtda-da tebigy okalýar. Ol asyl nusgadaky keşpleri we gaýtalamalary saklaýar, göni terjimesi düşnükli bolan ýerde düşündiriş bermeýär we başga sözler bilen gürrüň bermeýär.",
      "<b>Esasy sözler birmeňzeş.</b> Merhemet, äht, dogruçyllyk, gazap ýatyryjy gurban we ten ýaly möhüm sözler manysy ýol berýän ähli ýerlerde birmeňzeş terjime edilýär. Şeýlelikde, okyjylar olary tutuş Mukaddes Ýazgylarda yzarlap bilýär.",
      "<b>Hudaýyň ady.</b> Köne Ähtdäki Hudaýyň ady (YHWH) «Hojaýyn» sözünden tapawutlanýan, hemişe birmeňzeş öz terjimesine eýedir.",
-     "<b>Terjime edilen tekst.</b> Täze Äht häzirki zaman tankydy grek tekstine esaslanýar. Matta 17:21 we Ýahýa 5:4 ýaly diňe soňky golýazmalarda duş gelýän birnäçe aýat goýberildi, aýatlaryň belgileri bolsa üýtgedilmedi.",
+     "<b>Terjime edilen tekst.</b> Täze Äht häzirki zaman tankydy grek tekstine esaslanýar. King James Versionda bar, ýöne bu tekstde ýok bölekler hem goşuldy, mysal üçin, Matta 17:21, Ýahýa 5:4 we Matta 6:13-däki Rebbiň dogasynyň soňy. Olaryň her birine bellik berildi; onda bu sözleriň käbir gadymy golýazmalarda ýa-da grek golýazmalarynyň köpüsinde ýokdugy aýdylýar.",
      "<b>Täze terjime.</b> Bu dillerdäki bar bolan hiç bir Mukaddes Kitap terjimesi göçürilmedi ýa-da uýgunlaşdyrylmady."
     ]
    },

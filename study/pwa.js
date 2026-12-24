@@ -27,7 +27,7 @@
   // Interface text comes from i18n.js (English fallback there); TN picks the singular or plural string.
   function T() { return window.RHWI18N ? RHWI18N.t.apply(RHWI18N, arguments) : String(arguments[0]); }
   function TN(n, one, many) { return T(n === 1 ? one : many, n); }
-  function locale() { var l = (window.RHWI18N && RHWI18N.lang) || "en"; return l === "en" ? "en-US" : l === "ar" ? "ar-u-nu-latn" : l; }   // Latin digits, as elsewhere
+  function locale() { var l = (window.RHWI18N && RHWI18N.lang) || "en"; return l === "en" ? "en-US" : /^(ar|bn|my)$/.test(l) ? l + "-u-nu-latn" : l; }   // Latin digits, as elsewhere (Bengali and Burmese too)
 
   /* ---------- storage ---------- */
   var db = {
@@ -879,9 +879,11 @@
       });
     });
   }
+  var OWN_BIBLE = /^[a-z]{2,3}lv$/;   // our own Bibles have footnotes in notes.json
   function localUrls(bk) {
     var s = study(), list = (s && s.localBibles) ? s.localBibles() : [];
-    return list.map(function (t) { return new URL(t.dir + "/" + bk.id + ".json", APP_BASE).href; });
+    return list.map(function (t) { return new URL(t.dir + "/" + bk.id + ".json", APP_BASE).href; })
+      .concat(list.filter(function (t) { return OWN_BIBLE.test(t.dir); }).map(function (t) { return new URL(t.dir + "/notes.json", APP_BASE).href; }));
   }
   function localBytes(sz, bk) {
     var s = study(), list = (s && s.localBibles) ? s.localBibles() : [];
@@ -961,7 +963,7 @@
         if (!ok) return;
         askPersist(); prog.hidden = false;
         return caches.open(DATA_CACHE).then(function (cache) {
-          return pool(books.map(function (b) { return new URL(v.dir + "/" + b + ".json", APP_BASE).href; }), 4, function (u) { return addIfMissing(cache, u); },
+          return pool(books.concat(OWN_BIBLE.test(v.dir) ? ["notes"] : []).map(function (b) { return new URL(v.dir + "/" + b + ".json", APP_BASE).href; }), 4, function (u) { return addIfMissing(cache, u); },
             function (d, n) { prog.textContent = T("savingBooks", v.name, d, n); });
         }).then(function (r) {
           if (!r.failed) { var sv = savedMap(); sv.versions = sv.versions || {}; sv.versions[v.id] = { ts: Date.now(), dir: v.dir }; db.set("saved", sv); toast(T("xSaved", v.name)); }

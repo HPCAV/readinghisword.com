@@ -11,11 +11,12 @@ Started Dec 23, 2026, at Dick's request: "Make sure good records of the translat
 ## 1.1 What exists
 | Bible | Id | Finished | Verses | License |
 |---|---|---|---|---|
-| RHW Uzbek Liberty Version | UZLV | Dec 22 | 31,104 | CC0 |
-| RHW Kazakh Liberty Version | KKLV | Dec 22 | 31,104 | CC0 |
-| RHW Kyrgyz Liberty Version | KYLV | Dec 22 | 31,104 | CC0 |
-| RHW Tajik Liberty Version | TGLV | Dec 22 | 31,104 | CC0 |
-| RHW Turkmen Liberty Version | TKLV | Dec 22 | 31,104 | CC0 |
+| RHW Uzbek Liberty Version | UZLV | Dec 22 | 31,102 | CC0 |
+| RHW Kazakh Liberty Version | KKLV | Dec 22 | 31,102 | CC0 |
+| RHW Kyrgyz Liberty Version | KYLV | Dec 22 | 31,102 | CC0 |
+| RHW Tajik Liberty Version | TGLV | Dec 22 | 31,102 | CC0 |
+| RHW Turkmen Liberty Version | TKLV | Dec 22 | 31,102 | CC0 |
+| RHW Swahili Liberty Version | SWLV | Dec 24 | 31,102 | CC0 |
 
 Drafting began about 7:45 p.m. on Dec 21 and the last final pass ended about 7:15 a.m. on Dec 22, with the five running side by side. No native speaker has read any of them. Drafting, reviewing and checking were all done by AI (Claude).
 
@@ -30,6 +31,7 @@ Drafting began about 7:45 p.m. on Dec 21 and the last final pass ended about 7:1
 - **Terms, including the divine name:** "Use prevailing conventions in local Baptist congregations." (Dec 23)
 - **Capitals for God:** "Follow local language conventions for reverential capitalization. We do not have a dogmatic position on this." (Dec 23) This replaces the earlier lower-case rule. Clarified the same evening: "I like reverential capitalization, but only where it is reasonably common in that language." The test is what published Christian texts in the language do. Swahili: lower case (the open Swahili Bible capitalizes a pronoun for God mid-sentence 24 times against about 19,000 in lower case).
 - **Swahili key terms:** approved, with *mwangalizi* for "overseer". (Dec 23)
+- **Passages in the KJV but not in the critical text:** "All those passages that are in the KJV but not in the critical text should be included but with a footnote. This is the rule for all translations across the site." (Dec 24) This replaces the earlier rule that left 16 verses blank.
 
 ## 1.3 Sources
 Each chapter file (source/<Book>/<ch>.txt) gives four things for every verse:
@@ -47,9 +49,9 @@ Each chapter file (source/<Book>/<ch>.txt) gives four things for every verse:
 4. **Theological words kept:** justification, propitiation, sanctification, grace, covenant, "flesh", "seed/offspring", "fear of the LORD".
 5. **Divine name:** YHWH has one fixed rendering, distinct from Adonai ("Lord") in the Old Testament.
 6. **Generic masculines** ("brothers") stay where the original has them, as in the ESV.
-7. **Text:** the modern critical text, as in the BSB. The 16 verses it omits (Matthew 17:21 and John 5:4, for example) are empty strings, shown as "-", and the numbering is unchanged.
+7. **Text:** the modern critical text, as in the BSB, **plus every passage that is in the KJV but not in that text, each with a footnote** (Dick, Dec 24). See 1.10. KJV numbering.
 8. **KJV versification** throughout.
-9. **Nothing added:** no notes, brackets, headings or alternatives. No line breaks inside a verse.
+9. **Nothing added:** no brackets, headings or alternatives, and no notes except the footnotes in 1.10, which are kept in a separate file. No line breaks inside a verse.
 10. **Register:** natural, modern, dignified, fit to be read aloud, with terms friendly to evangelical Baptists.
 11. **Names:** one spelling each, recorded in the glossary.
 12. **No machine-translation service.**
@@ -84,6 +86,10 @@ Faults found in the 400-verse blind check, before they were fixed:
 
 **What this means:** about 2% of 31,104 verses is roughly 600 verses per Bible that probably had some fault when the sample was drawn, nearly all of them small. Fixing the repeats removed some, but we don't know how many remain.
 
+**Uzbek after proofreading (Dec 24):** 1,364 corrections in 1,281 verses, then a blind check of 1,000 new verses (seed 20261224): 0 serious, 7 moderate (0.7%), 38 minor. The judges were stricter than on Dec 22, so the totals can't be compared. Method, decisions and usage: claude/handoff-liberty-proofreading.md.
+
+**Swahili (Dec 24):** New Testament, 400 verses: 0 serious, 7 moderate (1.75%), 30 minor. Old Testament, 1,000 verses: 0 serious, 22 moderate (2.2%), 49 minor, then mended and not measured again. Both miss the 0.5% mark; Dick approved publishing.
+
 **Limits, stated by the checkers themselves:**
 - The judge was the same kind of AI as the translator, so unnatural wording is probably undercounted.
 - The check used the word-by-word English glosses. It did not reread the Hebrew and Greek independently.
@@ -98,9 +104,9 @@ Faults found in the 400-verse blind check, before they were fixed:
 | Lord (Christ) | Rabbiy | Ие | Теңир | Худованд | Reb |
 | Baptize | suvga choʻmdirmoq (immerse) | шомылдыру (immerse) | чөмүлдүрүү (immerse) | таъмид додан | suwa çümdürmek (immerse) |
 | Church | jamoat | қауым | Жыйын | ҷамоат | ýygnak |
-| Pronouns for God | **capitals** | **capitals** | **capitals** | **capitals** | **capitals** |
+| Pronouns for God | **capitals** | **capitals** | **capitals** | **lower case; capitals still to be done** | **capitals** |
 
-The first instructions called for lower case, as in the ESV. Dick's ruling of Dec 23 is to follow each language's convention. The published Bibles in all five languages capitalize, so Uzbek (about 4,800 verses), Kazakh (5,519) and Kyrgyz (5,985) were changed that day; Tajik and Turkmen already had capitals. How it was done: a script numbered every pronoun, readers (six for each of Kazakh and Kyrgyz) judged which ones refer to God, and a second script changed letter case only and proved that nothing else changed. The rules are in the capitals brief: pronouns for Father, Son and Spirit, and the messianic Psalms 2 and 45 and Isaiah 61, take capitals; Deuteronomy 18 (the prophet), Numbers 24:17, 2 Samuel 7:14 and Psalms 22 and 72 do not; words spoken by people who did not believe in Christ still take capitals. Bible quotations in the outlines and Matthew Henry followed by script, and the rest of that text was judged the same way (about 6,450 capitals: uz 2,164, kk 2,038, ky 2,248), finished about 9:10 p.m. A second reading covered 2,825 verses the script had skipped because the English had no pronoun to go by (Hebrews 2:10); 232 of them needed capitals. **Lesson:** never let the English decide which verses are read; also search for joined forms (Uzbek sendadir, udir; Kazakh оныкі; Kyrgyz анданмын).
+The first instructions called for lower case, as in the ESV. Dick's ruling of Dec 23 is to follow each language's convention. The published Bibles in all five languages capitalize, so Uzbek (about 4,800 verses), Kazakh (5,519) and Kyrgyz (5,985) were changed that day; Turkmen already had capitals. **Correction (Dec 23, about 8:15 p.m. Central):** this record had said Tajik had them too. The live Tajik text does not (John 3:16 "худро", "ба ӯ"); its glossary was switched to lower case during the New Testament review. Tajik is to be changed during the proofreading (claude/handoff-liberty-proofreading.md). How it was done: a script numbered every pronoun, readers (six for each of Kazakh and Kyrgyz) judged which ones refer to God, and a second script changed letter case only and proved that nothing else changed. The rules are in the capitals brief: pronouns for Father, Son and Spirit, and the messianic Psalms 2 and 45 and Isaiah 61, take capitals; Deuteronomy 18 (the prophet), Numbers 24:17, 2 Samuel 7:14 and Psalms 22 and 72 do not; words spoken by people who did not believe in Christ still take capitals. Bible quotations in the outlines and Matthew Henry followed by script, and the rest of that text was judged the same way (about 6,450 capitals: uz 2,164, kk 2,038, ky 2,248), finished about 9:10 p.m. A second reading covered 2,825 verses the script had skipped because the English had no pronoun to go by (Hebrews 2:10); 232 of them needed capitals. **Lesson:** never let the English decide which verses are read; also search for joined forms (Uzbek sendadir, udir; Kazakh оныкі; Kyrgyz анданмын).
 
 ## 1.8 Lessons for next time
 1. Names and terms drifted between the three Old Testament sections. Settle the name list and key terms **before** the split.
@@ -113,6 +119,14 @@ The first instructions called for lower case, as in the ESV. Dick's ruling of De
 
 ## 1.9 Correcting a verse
 Edit agents/bible-<lang>/out/<lang>/<Book>.json, rebuild the compact file in <lang>lv/, update data/sizes.json, upload with real file dates, and note the change in the language's glossary.
+
+## 1.10 Passages in the KJV but not in the critical text (Dec 24)
+- **The list:** 141 entries (kjv-passages/items.json in translation-records/): the 16 whole verses, 122 verses with extra words, and three passages that were already in the text but had no note (Mark 16:9–20, John 7:53–8:11, Luke 22:43–44). It was made by comparing the Greek behind the KJV (Scrivener's text) with Tischendorf by script, then choosing by hand with the BSB beside it.
+- **What counts:** words that add something a reader would notice, usually three Greek words or more, and the well-known shorter ones (Matthew 5:22, Mark 9:29). Single-word variants, names supplied for "he", and changes of wording or order were left out. Known omissions from the list: Matthew 27:24 "just", Luke 4:5 "the devil", Luke 8:45 "and they that were with him", John 8:9 "even unto the last", Revelation 5:14 "four and twenty", Revelation 21:24 "and honour".
+- **The note:** "Some early manuscripts do not have…" or "Most Greek manuscripts do not have…". The second is used for 26 entries whose words are also missing from the Robinson–Pierpont Byzantine text (Acts 8:37, 1 John 5:7–8, for example). It names the words.
+- **Method:** one translator per language, from the Greek, following that Bible's glossary; a script (check.py) proved that the rest of each verse was unchanged or the reason was given. Each was reread once by its own translator. **No second reviewer or blind check has read these verses.**
+- **Where it lives:** the text in <lang>lv/<Book>.json; the notes in <lang>lv/notes.json ({book: {"17:21": note}}). app.js shows the note under the verse, refpop.js in the pop-ups, and pwa.js saves it for offline reading.
+- **Other people's Bibles** on the site were not changed. Their text belongs to their translators, and altering it would misstate what they published.
 
 ---
 
@@ -150,3 +164,5 @@ A complete translation from the public-domain English (Spurgeon and others) with
 
 # Change log
 - Dec 23: record created from the kits, briefs and review logs. Later the same day: rulings on local terms and capitals; records added to the repository.
+- Dec 24: Uzbek proofread, corrected and uploaded. Uzbek terms changed: Hebrew pesha is now "isyon" (rebellion), not "xato", except in 9 verses about offenses between people; emet beside hesed is "sodiqlik"; "all flesh" is "butun insoniyat" or "barcha jonzot"; "zot" takes a capital for God.
+- Dec 24, afternoon: whole Swahili Bible published; KJV passages and footnotes added to all six Liberty Versions.

@@ -1,0 +1,829 @@
+{
+ "templates": {
+  "V_early": "Käbir irki golýazmalarda bu aýat ýok.",
+  "V_most": "Grek golýazmalarynyň köpüsinde bu aýat ýok.",
+  "W_early": "Käbir irki golýazmalarda {X} diýen sözler ýok.",
+  "W_most": "Grek golýazmalarynyň köpüsinde {X} diýen sözler ýok.",
+  "Mrk16": "Iň irki golýazmalaryň käbirinde 16:9–20 aýatlar ýok.",
+  "Jhn8": "Iň irki golýazmalarda 7:53–8:11 aýatlar ýok.",
+  "Luk22": "Käbir irki golýazmalarda 43-nji we 44-nji aýatlar ýok."
+ },
+ "verses": {
+  "Mat 5:22": {
+   "text": "Emma Men size aýdýaryn: kim öz doganyna sebäpsiz gaharlansa, höküme jogapkär bolar. Kim öz doganyna: \"Raka!\" diýse, Ýokary Maslahata jogapkär bolar. Kim: \"Akmak!\" diýse, dowzah odyna jogapkär bolar.",
+   "added": [
+    "sebäpsiz"
+   ]
+  },
+  "Mat 5:44": {
+   "text": "Emma Men size aýdýaryn: duşmanlaryňyzy söýüň, sizi näletleýänlere ak pata beriň, sizi ýigrenýänlere ýagşylyk ediň we sizi horlaýanlar hem-de yzarlaýanlar üçin doga ediň,",
+   "added": [
+    "sizi näletleýänlere ak pata beriň, sizi ýigrenýänlere ýagşylyk ediň",
+    "horlaýanlar hem-de"
+   ]
+  },
+  "Mat 6:4": {
+   "text": "şeýdip, seniň sadakaň gizlin bolsun. Gizlinde görýän Ataň saňa aç-açan sylag berer.",
+   "added": [
+    "aç-açan"
+   ]
+  },
+  "Mat 6:6": {
+   "text": "Emma sen doga edeniňde, içki otagyňa gir-de, gapyňy ýapyp, gizlindäki Ataňa doga et. Gizlinde görýän Ataň saňa aç-açan sylag berer.",
+   "added": [
+    "aç-açan"
+   ]
+  },
+  "Mat 6:13": {
+   "text": "Bizi synaga salma, erbet olandan halas et. Çünki patyşalyk, gudrat we şöhrat ebedi Seniňkidir. Omyn\".",
+   "added": [
+    "Çünki patyşalyk, gudrat we şöhrat ebedi Seniňkidir. Omyn"
+   ]
+  },
+  "Mat 6:18": {
+   "text": "şeýdip, oraza tutýandygyň adamlara däl-de, gizlindäki Ataňa görünsin. Gizlinde görýän Ataň saňa aç-açan sylag berer.",
+   "added": [
+    "aç-açan"
+   ]
+  },
+  "Mat 9:13": {
+   "text": "Gidiň-de, \"Men gurbanlyk däl-de, rehim isleýärin\" diýen sözüň manysyny öwreniň. Çünki Men dogruçyllary däl-de, günäkärleri toba çagyrmaga geldim» diýdi.",
+   "added": [
+    "toba"
+   ]
+  },
+  "Mat 15:8": {
+   "text": "\"Bu halk Maňa agzy bilen ýakynlaşýar we Meni dodaklary bilen hormatlaýar, emma ýürekleri Menden uzakdadyr.",
+   "added": [
+    "Maňa agzy bilen ýakynlaşýar we"
+   ]
+  },
+  "Mat 17:21": {
+   "text": "«Emma bu görnüşlisi dogadan we orazadan başga hiç zat bilen çykmaýar».",
+   "added": []
+  },
+  "Mat 18:11": {
+   "text": "Çünki Ynsan Ogly ýitip gideni halas etmäge geldi.",
+   "added": []
+  },
+  "Mat 19:9": {
+   "text": "Size aýdýaryn: kim aýalyny jynsy ahlaksyzlykdan başga sebäp bilen boşadyp, başga aýala öýlense, zyna edýär. Kim boşadylan aýala öýlense, zyna edýär» diýdi.",
+   "added": [
+    "Kim boşadylan aýala öýlense, zyna edýär"
+   ]
+  },
+  "Mat 20:7": {
+   "text": "Olar oňa: \"Bizi hiç kim işe tutmady\" diýdiler. Ol olara: \"Siz hem üzümçilige gidiň, dogry näme bolsa, şony alarsyňyz\" diýdi.",
+   "added": [
+    "dogry näme bolsa, şony alarsyňyz"
+   ]
+  },
+  "Mat 20:16": {
+   "text": "Şeýdip, soňkular birinji, birinjiler hem soňky bolar. Çünki çagyrylanlar köp, emma saýlananlar azdyr».",
+   "added": [
+    "Çünki çagyrylanlar köp, emma saýlananlar azdyr"
+   ]
+  },
+  "Mat 20:22": {
+   "text": "Isa jogap berip: «Siz nämäni dileýändigiňizi bilmeýärsiňiz. Meniň içjek käsämi içip we Meniň çümdürilýän suwa çümdürilmäm bilen çümdürilip bilersiňizmi?» diýdi. Olar: «Bileris» diýdiler.",
+   "added": [
+    "we Meniň çümdürilýän suwa çümdürilmäm bilen çümdürilip"
+   ]
+  },
+  "Mat 20:23": {
+   "text": "Isa olara: «Meniň käsämi hakykatdan hem içersiňiz we Meniň çümdürilýän suwa çümdürilmäm bilen çümdürilersiňiz, emma Meniň sagymda we solumda oturmak Meniň berjek zadym däldir. Bu ýerler Atamyň taýýarlan adamlary üçindir» diýdi.",
+   "added": [
+    "we Meniň çümdürilýän suwa çümdürilmäm bilen çümdürilersiňiz"
+   ]
+  },
+  "Mat 23:14": {
+   "text": "Waý siziň halyňyza, eý, ikiýüzli Kanun mugallymlary we fariseýler! Çünki siz dul aýallaryň öýlerini iýýärsiňiz we görünmek üçin uzak doga edýärsiňiz. Şonuň üçin has agyr höküm alarsyňyz.",
+   "added": []
+  },
+  "Mat 25:13": {
+   "text": "Şonuň üçin oýa boluň, çünki siz Ynsan Oglunyň geljek gününi-de, sagadyny-da bilmeýärsiňiz.",
+   "added": [
+    "Ynsan Oglunyň geljek"
+   ],
+   "why": "the added words govern \"day\" and \"hour\", which now take the possessive ending; negation moved to the verb"
+  },
+  "Mat 27:35": {
+   "text": "Olar Ony haça çüýläp, bije atyp, eşiklerini paýlaşdylar. Bu pygamber arkaly aýdylan şu sözüň berjaý bolmagy üçin boldy: «Olar Meniň eşiklerimi öz aralarynda paýlaşdylar, geýimim üçin bije atdylar».",
+   "added": [
+    "Bu pygamber arkaly aýdylan şu sözüň berjaý bolmagy üçin boldy: «Olar Meniň eşiklerimi öz aralarynda paýlaşdylar, geýimim üçin bije atdylar»"
+   ]
+  },
+  "Mat 28:9": {
+   "text": "Olar Onuň şägirtlerine habar bermäge barýarkalar, ine, Isa olaryň öňünden çykyp: «Salam!» diýdi. Olar golaýyna gelip, Onuň aýaklaryndan tutdular we Oňa sežde etdiler.",
+   "added": [
+    "Olar Onuň şägirtlerine habar bermäge barýarkalar"
+   ]
+  },
+  "Mrk 2:17": {
+   "text": "Isa muny eşidip, olara: «Sagdynlara däl-de, syrkawlara lukman gerekdir. Men dogruçyllary däl-de, günäkärleri toba çagyrmaga geldim» diýdi.",
+   "added": [
+    "toba"
+   ]
+  },
+  "Mrk 6:11": {
+   "text": "Haýsy ýer sizi kabul etmese we sizi diňlemeseler, ol ýerden çykyp barýarkaňyz, olara garşy şaýatlyk bolsun diýip, aýagyňyzyň aşagyndaky tozany kakyň. Size dogrusyny aýdýaryn: höküm güni Sodomyň we Gomorranyň ýagdaýy şol şäheriňkiden ýeňil bolar».",
+   "added": [
+    "Size dogrusyny aýdýaryn: höküm güni Sodomyň we Gomorranyň ýagdaýy şol şäheriňkiden ýeňil bolar"
+   ]
+  },
+  "Mrk 7:8": {
+   "text": "Siz Hudaýyň buýrugyny taşlap, adamlaryň däp-dessuryny berk tutýarsyňyz: küýzeleri we käseleri ýuwýarsyňyz, şuňa meňzeş başga-da köp zatlary edýärsiňiz».",
+   "added": [
+    "küýzeleri we käseleri ýuwýarsyňyz, şuňa meňzeş başga-da köp zatlary edýärsiňiz"
+   ]
+  },
+  "Mrk 7:16": {
+   "text": "«Kimiň eşitmäge gulagy bar bolsa, eşitsin!»",
+   "added": []
+  },
+  "Mrk 8:26": {
+   "text": "Isa ony öýüne iberip: «Oba girme, obada muny hiç kime-de aýtma» diýdi.",
+   "added": [
+    "obada muny hiç kime-de aýtma"
+   ]
+  },
+  "Mrk 9:29": {
+   "text": "Ol olara: «Bu görnüşlisi dogadan we orazadan başga hiç zat bilen çykyp bilmez» diýdi.",
+   "added": [
+    "we orazadan"
+   ]
+  },
+  "Mrk 9:44": {
+   "text": "Ol ýerde \"olaryň gurçugy ölmez, ot hem sönmez\".",
+   "added": []
+  },
+  "Mrk 9:45": {
+   "text": "Eger aýagyň seni büdredýän bolsa, ony kes. Iki aýagyň bolup, dowzaha, sönmeýän oda taşlanandan, agsak bolup ýaşaýşa girmek seniň üçin gowudyr.",
+   "added": [
+    "sönmeýän oda"
+   ]
+  },
+  "Mrk 9:46": {
+   "text": "Ol ýerde \"olaryň gurçugy ölmez, ot hem sönmez\".",
+   "added": []
+  },
+  "Mrk 9:49": {
+   "text": "Çünki her kes ot bilen duzlanar, her bir gurbanlyk hem duz bilen duzlanar.",
+   "added": [
+    "her bir gurbanlyk hem duz bilen duzlanar"
+   ]
+  },
+  "Mrk 10:21": {
+   "text": "Isa oňa seredip, ony söýdi we: «Seniň bir zadyň kem: git-de, bar zadyňy satyp, garyplara ber, şonda gökde hazynaň bolar. Soňra gel-de, haçyňy alyp, Meniň yzyma eýer» diýdi.",
+   "added": [
+    "haçyňy alyp"
+   ]
+  },
+  "Mrk 10:24": {
+   "text": "Şägirtler Onuň sözlerine haýran galdylar. Emma Isa ýene olara şeýle diýdi: «Çagalar, baýlyga bil baglaýanlar üçin Hudaýyň Patyşalygyna girmek nähili kyn!",
+   "added": [
+    "baýlyga bil baglaýanlar üçin"
+   ]
+  },
+  "Mrk 11:26": {
+   "text": "«Emma siz bagyşlamasaňyz, gökdäki Ataňyz hem siziň etmişleriňizi bagyşlamaz».",
+   "added": []
+  },
+  "Mrk 12:30": {
+   "text": "Hudaýyň bolan Rebbi bütin ýüregiň, bütin janyň, bütin aňyň we bütin güýjüň bilen söý\". Bu birinji buýrukdyr.",
+   "added": [
+    "Bu birinji buýrukdyr"
+   ]
+  },
+  "Mrk 13:14": {
+   "text": "Danyýel pygamber arkaly aýdylan \"weýran ediji ýigrenji zadyň\" durmaly däl ýerinde durandygyny göreniňizde – okaýan düşünsin – şonda Ýahudeýadakylar daglara gaçsyn.",
+   "added": [
+    "Danyýel pygamber arkaly aýdylan"
+   ]
+  },
+  "Mrk 14:27": {
+   "text": "Isa olara şeýle diýdi: «Siziň hemmäňiz şu gije Meniň sebäbimden büdrärsiňiz, çünki: \"Men Çopany uraryn, goýunlar dargar\" diýip ýazylandyr.",
+   "added": [
+    "şu gije Meniň sebäbimden"
+   ]
+  },
+  "Mrk 14:70": {
+   "text": "Emma ol ýene inkär etdi. Biraz salymdan soň, ol ýerde duranlar Petrusa ýene: «Sen hakykatdan olaryň birisiň, çünki sen hem jelilelisiň, gepleýşiň-de olaryňka meňzeýär» diýdiler.",
+   "added": [
+    "gepleýşiň-de olaryňka meňzeýär"
+   ]
+  },
+  "Mrk 15:3": {
+   "text": "Baş ruhanylar Ony köp zatda aýyplaýardylar, emma Ol hiç jogap bermedi.",
+   "added": [
+    "emma Ol hiç jogap bermedi"
+   ]
+  },
+  "Mrk 15:28": {
+   "text": "Şeýdip, «Ol jenaýatçylar bilen bile hasaplandy» diýen Mukaddes Ýazgy berjaý boldy.",
+   "added": []
+  },
+  "Luk 1:28": {
+   "text": "Perişde onuň ýanyna girip: «Salam, eý, merhemet edilen! Reb seniň bilendir. Sen aýallaryň arasynda ýalkanansyň» diýdi.",
+   "added": [
+    "Sen aýallaryň arasynda ýalkanansyň"
+   ]
+  },
+  "Luk 4:4": {
+   "text": "Isa oňa: «\"Ynsan diňe çörek bilen ýaşamaz, eýsem Hudaýyň her bir sözi bilen ýaşar\" diýip ýazylandyr» diýip jogap berdi.",
+   "added": [
+    "eýsem Hudaýyň her bir sözi bilen ýaşar"
+   ]
+  },
+  "Luk 4:5": {
+   "text": "Iblis Ony ýokaryk, beýik bir dagyň üstüne alyp çykyp, bir pursatda dünýäniň ähli patyşalyklaryny Oňa görkezdi.",
+   "added": [
+    "beýik bir dagyň üstüne"
+   ]
+  },
+  "Luk 4:8": {
+   "text": "Isa oňa jogap berip: «Arkama geç, Şeýtan! Çünki \"Hudaýyň bolan Rebbe sežde et we diňe Oňa gulluk et\" diýip ýazylandyr» diýdi.",
+   "added": [
+    "Arkama geç, Şeýtan! Çünki"
+   ]
+  },
+  "Luk 4:18": {
+   "text": "«Rebbiň Ruhy Meniň üstümdedir, çünki Ol garyplara Hoş Habar wagyz etmek üçin Maňa ýag çaldy. Ol ýüregi döwükleri sagaltmak, tussaglara azatlygy, körlere görmegi yglan etmek, ezilenleri azat etmek",
+   "added": [
+    "ýüregi döwükleri sagaltmak"
+   ]
+  },
+  "Luk 5:38": {
+   "text": "Gaýtam täze şeraby täze meşiklere guýmaly, şonda ikisi hem saklanýar.",
+   "added": [
+    "şonda ikisi hem saklanýar"
+   ]
+  },
+  "Luk 8:45": {
+   "text": "Isa: «Maňa kim degdi?» diýdi. Hemmeler inkär edende, Petrus: «Halypa, mähelleler Seni gurşap gysýarlar, Sen bolsa: \"Maňa kim degdi?\" diýýärsiňmi?» diýdi.",
+   "added": [
+    "Sen bolsa: \"Maňa kim degdi?\" diýýärsiňmi"
+   ]
+  },
+  "Luk 9:54": {
+   "text": "Şägirtleri Ýakup bilen Ýahýa muny görüp: «Ýa Reb, Ilýasyň edişi ýaly, gökden ot inip, olary ýok etsin diýip buýurmagymyzy isleýärsiňmi?» diýdiler.",
+   "added": [
+    "Ilýasyň edişi ýaly"
+   ]
+  },
+  "Luk 9:55": {
+   "text": "Emma Isa öwrülip, olara käýedi we şeýle diýdi: «Siz özüňiziň nähili ruhdandygyňyzy bilmeýärsiňiz.",
+   "added": [
+    "we şeýle diýdi",
+    "Siz özüňiziň nähili ruhdandygyňyzy bilmeýärsiňiz"
+   ]
+  },
+  "Luk 9:56": {
+   "text": "Çünki Ynsan Ogly adamlaryň janlaryny heläk etmäge däl-de, halas etmäge geldi». Olar başga bir oba gitdiler.",
+   "added": [
+    "Çünki Ynsan Ogly adamlaryň janlaryny heläk etmäge däl-de, halas etmäge geldi"
+   ]
+  },
+  "Luk 11:2": {
+   "text": "Isa olara şeýle diýdi: «Doga edeniňizde, şeýle diýiň: \"Eý, gökdäki Atamyz! Seniň adyň mukaddes tutulsyn. Seniň Patyşalygyň gelsin. Seniň islegiň gökde bolşy ýaly, ýerde hem bolsun.",
+   "added": [
+    "gökdäki",
+    "Seniň islegiň gökde bolşy ýaly, ýerde hem bolsun"
+   ],
+   "why": "\"Our\" is the ending of Atamyz (was Ata), as in Mat 6:9"
+  },
+  "Luk 11:4": {
+   "text": "Günälerimizi bagyşla, çünki biz hem bize bergili bolanlaryň hemmesini bagyşlaýarys. Bizi synaga salma, erbet olandan halas et\"».",
+   "added": [
+    "erbet olandan halas et"
+   ]
+  },
+  "Luk 11:11": {
+   "text": "Siziň araňyzda haýsy ata ogly çörek dilese, oňa daş berer? Ýa-da balyk dilese, oňa balygyň deregine ýylan berer?",
+   "added": [
+    "çörek dilese, oňa daş berer? Ýa-da"
+   ]
+  },
+  "Luk 11:44": {
+   "text": "Waý siziň halyňyza, eý, ikiýüzli Kanun mugallymlary we fariseýler! Çünki siz görünmeýän mazarlara meňzeýärsiňiz, adamlar bilmän, onuň üstünden ýöreýärler».",
+   "added": [
+    "eý, ikiýüzli Kanun mugallymlary we fariseýler"
+   ]
+  },
+  "Luk 11:54": {
+   "text": "Olar Ony aýyplar ýaly, Onuň agzyndan çykjak bir sözde tutmak üçin Ony aňtaýardylar.",
+   "added": [
+    "Ony aýyplar ýaly"
+   ]
+  },
+  "Luk 17:36": {
+   "text": "«Iki adam meýdanda bolar: biri alnar, beýlekisi galdyrylar».",
+   "added": []
+  },
+  "Luk 22:64": {
+   "text": "Onuň gözlerini daňyp, ýüzüne urýardylar we: «Pygamberlik et! Seni uran kim?» diýip soraýardylar.",
+   "added": [
+    "ýüzüne urýardylar we"
+   ]
+  },
+  "Luk 22:68": {
+   "text": "Eger sorasam, jogap bermersiňiz we Meni goýbermersiňiz.",
+   "added": [
+    "we Meni goýbermersiňiz"
+   ]
+  },
+  "Luk 23:17": {
+   "text": "Ol her baýramda olar üçin bir tussagy hökman boşatmalydy.",
+   "added": []
+  },
+  "Luk 23:34": {
+   "text": "Isa: «Ata, olary bagyşla, çünki olar näme edýändiklerini bilmeýärler» diýdi. Olar bije atyp, Onuň eşiklerini paýlaşdylar.",
+   "added": [
+    "Isa: «Ata, olary bagyşla, çünki olar näme edýändiklerini bilmeýärler» diýdi"
+   ],
+   "why": "text unchanged: the words are already there"
+  },
+  "Luk 23:38": {
+   "text": "Onuň ýokarsynda grek, latyn we ýewreý harplary bilen ýazylan «Bu ýahudylaryň Patyşasydyr» diýen ýazgy bardy.",
+   "added": [
+    "grek, latyn we ýewreý harplary bilen ýazylan"
+   ]
+  },
+  "Luk 24:1": {
+   "text": "Hepdäniň birinji güni, gaty ir säher bilen aýallar taýýarlan hoşboý ysly zatlaryny alyp, mazara geldiler, olar bilen bile käbir başgalar hem bardy.",
+   "added": [
+    "olar bilen bile käbir başgalar hem bardy"
+   ]
+  },
+  "Luk 24:42": {
+   "text": "Olar Oňa bir bölek gowrulan balyk we bir bölek bal öýjügi berdiler.",
+   "added": [
+    "we bir bölek bal öýjügi"
+   ]
+  },
+  "Jhn 1:27": {
+   "text": "Ol menden soň gelýändir, menden öňe geçendir, men Onuň çarygynyň bagyny çözmäge-de mynasyp däl» diýdi.",
+   "added": [
+    "menden öňe geçendir"
+   ]
+  },
+  "Jhn 3:13": {
+   "text": "Gökden inen, gökde bolan Ynsan Oglundan başga hiç kim göge çykmandyr.",
+   "added": [
+    "gökde bolan"
+   ]
+  },
+  "Jhn 3:15": {
+   "text": "goý, Oňa iman edýän her kes heläk bolman, ebedi ýaşaýşa eýe bolsun.",
+   "added": [
+    "heläk bolman"
+   ]
+  },
+  "Jhn 5:3": {
+   "text": "Şol eýwanlarda syrkawlaryň, körleriň, agsaklaryň, ysmazlaryň uly köpçüligi suwuň hereketlenmegine garaşyp ýatýardy.",
+   "added": [
+    "suwuň hereketlenmegine garaşyp"
+   ]
+  },
+  "Jhn 5:4": {
+   "text": "Çünki wagtal-wagtal bir perişde howuza inip, suwy bulandyrýardy. Suw bulanandan soň, howuza ilkinji bolup giren, haýsy kesele uçran bolsa-da, sagalýardy.",
+   "added": []
+  },
+  "Jhn 5:16": {
+   "text": "Isa bu zatlary Sabat güni edýändigi üçin ýahudylar Ony yzarlaýardylar we öldürmäge çalyşýardylar.",
+   "added": [
+    "we öldürmäge çalyşýardylar"
+   ]
+  },
+  "Jhn 6:11": {
+   "text": "Isa çörekleri alyp, şükür etdi-de, şägirtlerine, şägirtleri bolsa oturanlara paýlady, balyklardan hem isleýişleriçe paýlady.",
+   "added": [
+    "şägirtlerine, şägirtleri bolsa"
+   ]
+  },
+  "Jhn 6:22": {
+   "text": "Ertesi gün deňziň beýleki kenarynda galan mähelle ol ýerde diňe bir gaýygyň – Onuň şägirtleriniň münen gaýygynyň – bolandygyny, Isanyň şägirtleri bilen gaýyga münmändigini, şägirtleriniň ýeke özleriniň gidendiklerini gördi.",
+   "added": [
+    "Onuň şägirtleriniň münen gaýygynyň"
+   ]
+  },
+  "Jhn 8:6": {
+   "text": "Olar muny Ony synamak, Ony aýyplamaga bahana tapmak üçin aýtdylar. Isa bolsa olary eşitmedik ýaly bolup, aşak egilip, barmagy bilen ýere ýazyp başlady.",
+   "added": [
+    "olary eşitmedik ýaly bolup"
+   ]
+  },
+  "Jhn 8:9": {
+   "text": "Olar muny eşidip, öz wyždanlary tarapyndan paş edilip, ýaşulularyndan başlap, ýeke-ýekeden çykyp gitdiler. Isa ortada duran aýal bilen ýalňyz galdy.",
+   "added": [
+    "öz wyždanlary tarapyndan paş edilip"
+   ]
+  },
+  "Jhn 8:10": {
+   "text": "Isa dikelip, aýaldan başga hiç kimi görmän, oňa: «Eý, zenan, olar nirede? Hiç kim seni ýazgarmadymy?» diýdi.",
+   "added": [
+    "aýaldan başga hiç kimi görmän"
+   ]
+  },
+  "Jhn 8:59": {
+   "text": "Şonda olar Ony daşlamak üçin daş aldylar. Emma Isa gizlenip, ybadathanadan çykyp gitdi. Ol olaryň arasyndan geçip, şeýdip ötüp gitdi.",
+   "added": [
+    "Ol olaryň arasyndan geçip, şeýdip ötüp gitdi"
+   ]
+  },
+  "Jhn 10:26": {
+   "text": "Emma siz iman etmeýärsiňiz, çünki, size aýdyşym ýaly, siz Meniň goýunlarymdan däl.",
+   "added": [
+    "size aýdyşym ýaly"
+   ]
+  },
+  "Jhn 11:41": {
+   "text": "Olar daşy öleniň ýatan ýerinden aýyrdylar. Isa gözlerini ýokary galdyryp şeýle diýdi: «Ata, Meni eşideniň üçin Saňa şükür edýärin.",
+   "added": [
+    "öleniň ýatan ýerinden"
+   ]
+  },
+  "Jhn 16:16": {
+   "text": "Azajyk wagtdan siz Meni görmersiňiz, ýene azajyk wagtdan Meni görersiňiz, çünki Men Atanyň ýanyna gidýärin».",
+   "added": [
+    "çünki Men Atanyň ýanyna gidýärin"
+   ]
+  },
+  "Act 2:30": {
+   "text": "Ol pygamberdi we Hudaýyň onuň neslinden tene görä Mesihi çykaryp, onuň tagtynda oturtmaga ant içendigini bilýärdi.",
+   "added": [
+    "tene görä Mesihi çykaryp"
+   ],
+   "why": "\"birini\" (one) gives way to the object now named, \"Mesihi\""
+  },
+  "Act 8:37": {
+   "text": "Filip oňa: «Eger bütin ýüregiň bilen iman edýän bolsaň, mümkindir» diýdi. Ol jogap berip: «Isa Mesihiň Hudaýyň Oglydygyna iman edýärin» diýdi.",
+   "added": []
+  },
+  "Act 9:5": {
+   "text": "Ol: «Ýa Reb, Sen kim?» diýdi. Reb: «Men seniň yzarlaýan Isaňdyryn. Taýaga garşy depmek saňa agyrdyr» diýdi.",
+   "added": [
+    "Taýaga garşy depmek saňa agyrdyr"
+   ],
+   "why": "the speech now ends in this verse, so it needs its closing mark and \"diýdi\""
+  },
+  "Act 9:6": {
+   "text": "Ol titräp we haýran galyp: «Ýa Reb, näme etmegimi isleýärsiň?» diýdi. Reb oňa: «Indi tur-da, şähere gir, näme etmelidigiň saňa aýdylar» diýdi.",
+   "added": [
+    "Ol titräp we haýran galyp: «Ýa Reb, näme etmegimi isleýärsiň?» diýdi. Reb oňa"
+   ]
+  },
+  "Act 10:6": {
+   "text": "Ol öýi deňiz kenarynda bolan deri eýleýji Simunyň ýanynda myhman bolup ýatyr. Ol näme etmelidigiňi saňa aýdar».",
+   "added": [
+    "Ol näme etmelidigiňi saňa aýdar"
+   ]
+  },
+  "Act 10:21": {
+   "text": "Petrus aşak düşüp, Korneliý tarapyndan ýanyna iberilen ol adamlara: «Ine, siziň gözleýäniňiz mendirin. Siz näme sebäp bilen geldiňiz?» diýdi.",
+   "added": [
+    "Korneliý tarapyndan ýanyna iberilen"
+   ]
+  },
+  "Act 10:32": {
+   "text": "Indi Ýafa adam iberip, Petrus diýilýän Simuny çagyrt. Ol deňiz kenarynda, deri eýleýji Simunyň öýünde myhman bolup ýatyr. Ol gelip, seniň bilen gepleşer\".",
+   "added": [
+    "Ol gelip, seniň bilen gepleşer"
+   ]
+  },
+  "Act 15:18": {
+   "text": "olary gadymdan bäri bildirýän Reb aýdýar\". Hudaýa Öz ähli işleri mälimdir.",
+   "added": [
+    "Hudaýa Öz ähli işleri mälimdir"
+   ]
+  },
+  "Act 15:24": {
+   "text": "Biz özümiziň buýruk bermedik käbir adamlarymyzyň aramyzdan çykyp, \"Siz sünnet edilmelisiňiz we Kanuny berjaý etmelisiňiz\" diýip, öz sözleri bilen sizi biynjalyk edip, janlaryňyzy aljyradandyklaryny eşitdik.",
+   "added": [
+    "\"Siz sünnet edilmelisiňiz we Kanuny berjaý etmelisiňiz\" diýip"
+   ]
+  },
+  "Act 15:34": {
+   "text": "Emma Sila ol ýerde galmagy makul bildi.",
+   "added": []
+  },
+  "Act 18:21": {
+   "text": "Ol: «Men gelýän baýramy hökman Iýerusalimde bellemelidirin, emma Hudaý islese, siziň ýanyňyza ýene gaýdyp gelerin» diýip, olar bilen hoşlaşyp, Efesden ýüzüp gitdi.",
+   "added": [
+    "Men gelýän baýramy hökman Iýerusalimde bellemelidirin, emma"
+   ]
+  },
+  "Act 20:15": {
+   "text": "Ol ýerden ýüzüp, ertesi gün Hiosuň garşysyna ýetdik, indiki gün Samosa bardyk we Trogilliýde galdyk, ondan ertesi gün Milete geldik.",
+   "added": [
+    "we Trogilliýde galdyk"
+   ]
+  },
+  "Act 21:25": {
+   "text": "Iman eden başga milletlere bolsa, olaryň beýle zatlaryň hiç birini berjaý etmän, diňe butlara berlen gurbandan, gandan, bogulyp öldürilen haýwandan we jynsy ahlaksyzlykdan saklanmaklary hakdaky kararymyzy ýazypdyk».",
+   "added": [
+    "olaryň beýle zatlaryň hiç birini berjaý etmän, diňe"
+   ]
+  },
+  "Act 22:9": {
+   "text": "Ýanymdakylar nury gördüler we gorkdular, emma meniň bilen Gepleşeniň sesini eşitmediler.",
+   "added": [
+    "we gorkdular"
+   ]
+  },
+  "Act 22:20": {
+   "text": "Seniň şaýadyň Stefanyň gany dökülende-de, men şol ýerde durup, onuň öldürilmegini makul görüp, ony öldürýänleriň eşiklerini goraýardym\".",
+   "added": [
+    "onuň öldürilmegini"
+   ],
+   "why": "\"muny\" (this) gives way to the object now named; wording as Act 8:1"
+  },
+  "Act 23:9": {
+   "text": "Uly galmagal turdy. Fariseýler toparyndan käbir Kanun mugallymlary turup, jedelleşip: «Biz bu adamda hiç hili erbetlik tapmaýarys. Eger onuň bilen ruh ýa-da perişde gepleşen bolsa, Hudaýa garşy söweşmäliň» diýdiler.",
+   "added": [
+    "Hudaýa garşy söweşmäliň"
+   ],
+   "why": "the sentence now has its main clause, so \"näme?\" (what if) falls away"
+  },
+  "Act 24:6": {
+   "text": "Ol hatda ybadathanany-da haramlamaga synanyşdy, biz ony tutduk we oňa öz Kanunymyza görä höküm çykarmak isledik.",
+   "added": [
+    "we oňa öz Kanunymyza görä höküm çykarmak isledik"
+   ]
+  },
+  "Act 24:7": {
+   "text": "Emma müňbaşy Lisiý gelip, ony uly zorluk bilen biziň elimizden alyp gitdi.",
+   "added": []
+  },
+  "Act 24:8": {
+   "text": "Ol ony aýyplaýanlara seniň ýanyňa gelmegi buýurdy. Ony özüň sorag edip, biziň ony aýyplaýan zatlarymyzyň hemmesini ondan bilip bilersiň».",
+   "added": [
+    "Ol ony aýyplaýanlara seniň ýanyňa gelmegi buýurdy"
+   ]
+  },
+  "Act 24:26": {
+   "text": "Şol bir wagtda ol Pawlus, özüni boşatmagym üçin, maňa pul berer diýip umyt edýärdi. Şonuň üçin ony ýygy-ýygydan çagyryp, onuň bilen gürrüňleşýärdi.",
+   "added": [
+    "özüni boşatmagym üçin"
+   ]
+  },
+  "Act 28:16": {
+   "text": "Biz Rime gelenimizde, ýüzbaşy tussaglary garawullaryň baştutanyna tabşyrdy, emma Pawlusa özüni goraýan esger bilen aýratyn ýaşamaga rugsat berildi.",
+   "added": [
+    "ýüzbaşy tussaglary garawullaryň baştutanyna tabşyrdy, emma"
+   ]
+  },
+  "Act 28:29": {
+   "text": "Ol bu sözleri aýdandan soň, ýahudylar öz aralarynda uly jedel edip gitdiler.",
+   "added": []
+  },
+  "Rom 8:1": {
+   "text": "Şonuň üçin indi Mesih Isada bolanlara, tene görä däl-de, Ruha görä ýöreýänlere hiç hili ýazgarylma ýokdur.",
+   "added": [
+    "tene görä däl-de, Ruha görä ýöreýänlere"
+   ]
+  },
+  "Rom 9:28": {
+   "text": "Çünki Reb ýerde Öz sözüni dogruçyllykda doly we çalt ýerine ýetirer, sebäbi Ol çalt ýerine ýetirilýän sözi amala aşyrar».",
+   "added": [
+    "dogruçyllykda",
+    "sebäbi Ol çalt ýerine ýetirilýän sözi amala aşyrar"
+   ]
+  },
+  "Rom 10:15": {
+   "text": "Iberilmeseler, nädip wagyz etsinler? Şeýle ýazylyşy ýalydyr: «Parahatlygyň hoş habaryny getirýänleriň, gowy zatlaryň hoş habaryny getirýänleriň aýaklary nähili owadan!»",
+   "added": [
+    "Parahatlygyň hoş habaryny getirýänleriň"
+   ]
+  },
+  "Rom 11:6": {
+   "text": "Eger bu merhemet bilen bolsa, indi işler bilen däldir. Ýogsam merhemet indi merhemet bolmazdy. Eger bu işler bilen bolsa, indi merhemet däldir. Ýogsam iş indi iş bolmazdy.",
+   "added": [
+    "Eger bu işler bilen bolsa, indi merhemet däldir. Ýogsam iş indi iş bolmazdy"
+   ]
+  },
+  "Rom 13:9": {
+   "text": "Çünki «Zyna etme, adam öldürme, ogurlyk etme, ýalan şaýatlyk etme, göz dikme» diýen we başga-da islendik buýruk şu sözde jemlenýär: «Ýakynyňy özüňi söýşüň ýaly söý».",
+   "added": [
+    "ýalan şaýatlyk etme"
+   ]
+  },
+  "Rom 14:6": {
+   "text": "Güni saýgarýan Reb üçin saýgarýar, güni saýgarmaýan hem Reb üçin saýgarmaýar. Iýýän Reb üçin iýýär, çünki ol Hudaýa şükür edýär. Iýmeýän Reb üçin iýmeýär, ol hem Hudaýa şükür edýär.",
+   "added": [
+    "güni saýgarmaýan hem Reb üçin saýgarmaýar"
+   ]
+  },
+  "Rom 14:21": {
+   "text": "Et iýmezlik, şerap içmezlik we doganyňy büdredýän, ýoldan azdyrýan ýa-da ejizledýän hiç bir zady etmezlik gowudyr.",
+   "added": [
+    "ýoldan azdyrýan ýa-da ejizledýän"
+   ]
+  },
+  "Rom 15:24": {
+   "text": "Şonuň üçin Ispaniýa gidenimde, siziň ýanyňyza bararyn. Çünki ýolda sizi görmegi we ilki siziň bilen birneme göwün hoşlap, siz tarapyndan ol ýere ugradylmagy umyt edýärin.",
+   "added": [
+    "siziň ýanyňyza bararyn. Çünki"
+   ]
+  },
+  "Rom 15:29": {
+   "text": "Siziň ýanyňyza baranymda, Mesihiň Hoş Habarynyň ýalkamasynyň dolulygy bilen barjakdygymy bilýärin.",
+   "added": [
+    "Hoş Habarynyň"
+   ]
+  },
+  "Rom 16:24": {
+   "text": "Rebbimiz Isa Mesihiň merhemeti siziň hemmäňiz bilen bolsun! Omyn.",
+   "added": []
+  },
+  "1Co 6:20": {
+   "text": "çünki siz baha bilen satyn alyndyňyz. Şonuň üçin Hudaýy bedeniňizde we ruhuňyzda şöhratlandyryň, olar Hudaýyňkydyr.",
+   "added": [
+    "we ruhuňyzda",
+    "olar Hudaýyňkydyr"
+   ]
+  },
+  "1Co 7:5": {
+   "text": "Biri-biriňizi mahrum etmäň, diňe özüňizi oraza we doga bagyş etmek üçin ylalaşyp, bir wagtlyk aýry boluň. Soňra özüňizi saklap bilmeýändigiňiz üçin Şeýtan sizi synamaz ýaly, ýene bile boluň.",
+   "added": [
+    "oraza we"
+   ]
+  },
+  "1Co 10:28": {
+   "text": "Emma kimdir biri size: «Bu gurban eti» diýse, muny aýdan adam sebäpli we wyždan sebäpli iýmäň, çünki «ýer we ondaky ähli zat Rebbiňkidir».",
+   "added": [
+    "çünki «ýer we ondaky ähli zat Rebbiňkidir»"
+   ]
+  },
+  "1Co 11:24": {
+   "text": "şükür etdi-de, ony döwüp şeýle diýdi: «Alyň, iýiň. Bu siziň üçin döwülýän Meniň bedenimdir. Meni ýatlap, şeýle ediň».",
+   "added": [
+    "Alyň, iýiň",
+    "döwülýän"
+   ],
+   "why": "\"bolan\" (which is) gives way to \"döwülýän\" (which is broken)"
+  },
+  "Gal 3:1": {
+   "text": "Eý, akylsyz galatiýalylar! Haça çüýlenen Isa Mesih gözüňiziň öňünde aç-açan görkezildi. Hakykata boýun egmez ýaly, sizi kim jadylady?",
+   "added": [
+    "Hakykata boýun egmez ýaly"
+   ]
+  },
+  "Eph 3:14": {
+   "text": "Şonuň üçin men Rebbimiz Isa Mesihiň, gökdäki we ýerdäki her bir maşgalanyň at alýan",
+   "added": [
+    "Rebbimiz Isa Mesihiň"
+   ]
+  },
+  "Eph 5:30": {
+   "text": "sebäbi biz Onuň bedeniniň agzalarydyrys, Onuň teninden we Onuň süňklerindendiris.",
+   "added": [
+    "Onuň teninden we Onuň süňklerindendiris"
+   ]
+  },
+  "Php 3:16": {
+   "text": "Emma ýeten derejämize laýyk, şol bir düzgün boýunça ýöräliň, bir pikirde bolalyň.",
+   "added": [
+    "şol bir düzgün boýunça",
+    "bir pikirde bolalyň"
+   ]
+  },
+  "Col 1:2": {
+   "text": "Kolosedäki mukaddeslere, Mesihde wepaly doganlara: Atamyz Hudaýdan we Reb Isa Mesihden size merhemet we parahatlyk bolsun!",
+   "added": [
+    "we Reb Isa Mesihden"
+   ]
+  },
+  "Col 1:14": {
+   "text": "Onda, Onuň gany arkaly, biziň azat edilişimiz, günäleriň bagyşlanmagy bardyr.",
+   "added": [
+    "Onuň gany arkaly"
+   ]
+  },
+  "Col 3:6": {
+   "text": "Şu zatlar sebäpli boýun egmezlik ogullarynyň üstüne Hudaýyň gazaby gelýär.",
+   "added": [
+    "boýun egmezlik ogullarynyň üstüne"
+   ],
+   "why": "text unchanged: the words are already there"
+  },
+  "1Th 1:1": {
+   "text": "Pawlusdan, Silwandan we Timoteýden. Ata Hudaýda we Reb Isa Mesihde bolan tessalonikalylaryň ýygnagyna: Atamyz Hudaýdan we Reb Isa Mesihden size merhemet we parahatlyk bolsun!",
+   "added": [
+    "Atamyz Hudaýdan we Reb Isa Mesihden"
+   ]
+  },
+  "1Ti 6:5": {
+   "text": "aňy bozulan, hakykatdan mahrum bolan adamlaryň arasynda yzygiderli çaknyşyk döreýär. Olar hudaýhonlugy peýda serişdesi hasaplaýarlar. Şeýle adamlardan sowul.",
+   "added": [
+    "Şeýle adamlardan sowul"
+   ]
+  },
+  "Heb 2:7": {
+   "text": "Sen ony perişdelerden azajyk pes etdiň, oňa şöhrat we hormat täjini geýdirdiň, ony elleriňiň işleriniň üstünden hökümdar etdiň,",
+   "added": [
+    "ony elleriňiň işleriniň üstünden hökümdar etdiň"
+   ]
+  },
+  "Heb 7:21": {
+   "text": "Isa bolsa Özüne: «Reb ant içdi we pikirinden dänmez: Sen Melkisedegiň tertibi boýunça ebedi ruhanysyň» Diýeniň anty bilen ruhany boldy.",
+   "added": [
+    "Melkisedegiň tertibi boýunça"
+   ]
+  },
+  "Heb 10:34": {
+   "text": "Çünki siz tussaglara duýgudaş bolduňyz we gökde özüňizde has gowy hem galjak emlägiň bardygyny bilip, malyňyzyň talanmagyny şatlyk bilen kabul etdiňiz.",
+   "added": [
+    "gökde"
+   ]
+  },
+  "Heb 12:20": {
+   "text": "Çünki olar: «Hatda haýwan daga degse, daşlanyp ýa-da ok atylyp öldürilmelidir» diýen buýruga çydap bilmediler.",
+   "added": [
+    "ýa-da ok atylyp"
+   ]
+  },
+  "1Pe 1:22": {
+   "text": "Siz Ruh arkaly hakykata boýun egmek bilen ikiýüzlüliksiz doganlyk söýgüsi üçin janlaryňyzy päklediňiz. Şonuň üçin biri-biriňizi päk ýürekden jan-tenden söýüň.",
+   "added": [
+    "Ruh arkaly"
+   ]
+  },
+  "1Pe 4:14": {
+   "text": "Mesihiň ady üçin masgaralanýan bolsaňyz, bagtlysyňyz, çünki şöhrat Ruhy, Hudaýyň Ruhy siziň üstüňizde galýar. Olar tarapyndan Oňa dil ýetirilýär, siziň tarapyňyzdan bolsa Ol şöhratlandyrylýar.",
+   "added": [
+    "Olar tarapyndan Oňa dil ýetirilýär, siziň tarapyňyzdan bolsa Ol şöhratlandyrylýar"
+   ]
+  },
+  "1Jn 4:3": {
+   "text": "Isa Mesihiň tende gelendigini ykrar etmeýän hiç bir ruh Hudaýdan däldir. Bu Mesihe garşy çykýanyň ruhudyr. Siz onuň geljekdigini eşitdiňiz, indi bolsa ol eýýäm dünýädedir.",
+   "added": [
+    "Mesihiň tende gelendigini"
+   ],
+   "why": "\"Isany\" becomes \"Isa\" before the added words; wording as 1Jn 4:2"
+  },
+  "1Jn 5:7": {
+   "text": "Gökde şaýatlyk edýänler üçdür: Ata, Söz we Mukaddes Ruh. Bu üçüsi birdir.",
+   "added": [
+    "Gökde",
+    "Ata, Söz we Mukaddes Ruh. Bu üçüsi birdir"
+   ]
+  },
+  "1Jn 5:8": {
+   "text": "Ýerde hem şaýatlyk edýänler üçdür: Ruh, suw we gan. Bu üçüsi hem birdir.",
+   "added": [
+    "Ýerde hem şaýatlyk edýänler üçdür"
+   ]
+  },
+  "1Jn 5:13": {
+   "text": "Hudaýyň Oglunyň adyna iman edýän size muny ebedi ýaşaýşyňyzyň bardygyny bilmegiňiz we Hudaýyň Oglunyň adyna iman etmegiňiz üçin ýazdym.",
+   "added": [
+    "we Hudaýyň Oglunyň adyna iman etmegiňiz"
+   ]
+  },
+  "Rev 1:8": {
+   "text": "«Men Alfa we Omegadyryn, Başlangyç we Ahyrdyryn» diýýär bar Bolan, öň Bolan we Gelýän, Gudratygüýçli Reb Hudaý.",
+   "added": [
+    "Başlangyç we Ahyrdyryn"
+   ]
+  },
+  "Rev 1:11": {
+   "text": "Ol: «Men Alfa we Omega, Ilkinji we Soňkudyryn. Görýän zadyňy kitaba ýaz-da, Aziýadaky ýedi ýygnaga: Efese, Smirna, Pergama, Tiatira, Sardise, Filadelfiýa we Laodikeýa iber» diýdi.",
+   "added": [
+    "Men Alfa we Omega, Ilkinji we Soňkudyryn",
+    "Aziýadaky"
+   ]
+  },
+  "Rev 5:14": {
+   "text": "Dört janly mahluk: «Omyn!» diýdi. Ýaşulular hem ýüzin ýykylyp, asyrlar boýy ebedi Ýaşaýana sežde etdiler.",
+   "added": [
+    "asyrlar boýy ebedi Ýaşaýana"
+   ]
+  },
+  "Rev 11:1": {
+   "text": "Maňa hasa meňzeş ölçeg gamşy berildi we perişde durup, şeýle diýdi: «Tur-da, Hudaýyň mukaddes öýüni, gurbanlyk sypasyny we ol ýerde sežde edýänleri ölçe.",
+   "added": [
+    "perişde durup"
+   ],
+   "why": "the angel is now the speaker, so \"diýildi\" (was said) becomes \"diýdi\" (said)"
+  },
+  "Rev 14:5": {
+   "text": "Olaryň agzynda ýalan tapylmady, olar Hudaýyň tagtynyň öňünde aýypsyzdyr.",
+   "added": [
+    "Hudaýyň tagtynyň öňünde"
+   ]
+  },
+  "Rev 15:2": {
+   "text": "Men ot garylan aýna deňze meňzeş bir zat gördüm. Ýyrtyjyny, onuň keşbini, onuň belgisini we adynyň sanyny ýeňenler ellerinde Hudaýyň arfalary bilen aýna deňziň ýanynda durýardylar.",
+   "added": [
+    "onuň belgisini"
+   ]
+  },
+  "Rev 21:24": {
+   "text": "Halas bolan milletler onuň nurunda ýörärler, ýer ýüzüniň patyşalary öz şöhratyny onuň içine getirerler.",
+   "added": [
+    "Halas bolan"
+   ]
+  }
+ }
+}

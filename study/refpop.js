@@ -262,7 +262,7 @@
     "font:15px/1.5 'Source Serif 4',Georgia,serif;text-align:start}" +
     ".refpop h5{margin:0 0 4px;font:600 12px/1.3 Inter,system-ui,sans-serif;letter-spacing:.03em;text-transform:uppercase;color:#1f3a5f}" +
     ".refpop .rp-t{max-height:min(40vh,280px);overflow:auto}.refpop p{margin:0 0 4px}.refpop sup{font:600 10px Inter,system-ui,sans-serif;color:#8a6d2c;margin-inline-end:3px}" +
-    ".refpop .rp-more{color:#666;font-style:italic}.refpop .rp-go{display:inline-block;margin-top:4px;font:500 13px Inter,system-ui,sans-serif;color:#1f3a5f}" +
+    ".refpop p small{display:block;font-size:.82em;opacity:.8}.refpop .rp-more{color:#666;font-style:italic}.refpop .rp-go{display:inline-block;margin-top:4px;font:500 13px Inter,system-ui,sans-serif;color:#1f3a5f}" +
     "a.xref{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-decoration-color:#d4a94e;text-underline-offset:2px}" +
     "a.xref:hover,a.xref:focus{color:#1f3a5f;text-decoration-style:solid}" +
     "@media (prefers-color-scheme:dark){.refpop.rp-auto{background:#1c2430;color:#e8e3d8;border-color:#8a6d2c}.refpop.rp-auto h5,.refpop.rp-auto .rp-go{color:#d4a94e}}" +
@@ -307,6 +307,12 @@
       cache[k].catch(function () { delete cache[k]; });
       return cache[k];
     }
+    // footnotes of our own Bibles (<dir>/notes.json)
+    function notes(dir) {
+      if (!/^[a-z]{2,3}lv$/.test(dir)) return Promise.resolve({});
+      if (!cache["n|" + dir]) cache["n|" + dir] = fetch(base + dir + "/notes.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
+      return cache["n|" + dir];
+    }
     function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
     function place(a) {
       var r = a.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
@@ -330,14 +336,14 @@
       var my = ++seq;
       // a Bible may lack the book (a New Testament only): then the next one the page offers (b.next) is tried
       var tries = [b].concat(b.next || []), used = b, load = function (i) {
-        return get(tries[i].dir, g).then(function (d) { used = tries[i]; return d; }, function (e) { if (i + 1 < tries.length) return load(i + 1); throw e; });
+        return get(tries[i].dir, g).then(function (d) { used = tries[i]; return notes(used.dir).then(function (n) { d.nb = n[g.id] || {}; return d; }); }, function (e) { if (i + 1 < tries.length) return load(i + 1); throw e; });
       };
       load(0).then(function (d) {
         if (my !== seq) return;
         if (used !== b) pop.querySelector("h5").textContent = labOf(used);
         var multiC = d.verses[0].c !== d.verses[d.verses.length - 1].c;
         pop.querySelector(".rp-t").innerHTML = d.verses.map(function (x) {
-          return "<p><sup>" + (multiC ? x.c + ":" : "") + x.v + "</sup>" + esc(x.t) + "</p>";
+          return "<p><sup>" + (multiC ? x.c + ":" : "") + x.v + "</sup>" + esc(x.t) + (d.nb[x.c + ":" + x.v] ? "<sup>*</sup><small>* " + esc(d.nb[x.c + ":" + x.v]) + "</small>" : "") + "</p>";
         }).join("") + (d.more ? '<p class="rp-more">' + esc(txt.more || "…") + "</p>" : "");
         place(a);
       }, function () {

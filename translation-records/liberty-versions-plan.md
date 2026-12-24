@@ -1,6 +1,6 @@
 # Plan: ten more RHW Liberty Versions (Dec 23, 2026)
 
-**Status, Dec 24, 6:15 a.m. Eastern: the Swahili New Testament is live (Dick approved it although it misses the pass mark). The Old Testament is drafted, reviewed once, checked and mended, and staged for upload (/home/claude/sw_stage); it also misses the pass mark, so it waits for Dick's word. No other language has been started.** Method: claude/translation-methodology.md.
+**Status, Dec 24, about 1:30 p.m. Eastern: the whole Swahili Bible is live (Dick: "Go ahead and publish"), although both Testaments miss the pass mark. Passages in the KJV but not in the critical text are in all six Liberty Versions, with footnotes. No other language has been started; Amharic is next if Dick says so.** Method: claude/translation-methodology.md.
 
 **The need:** Swahili, Amharic, Yoruba, Hausa, Lingala, Hindi, Tamil, Telugu, Bengali and Uyghur readers have only CC BY-SA Bibles on the site. (Checked Dec 23 against the license lines in app.js.) Those may be copied, but adaptations must keep the same license and give credit. A CC0 Bible removes both conditions.
 
@@ -15,7 +15,7 @@
 |---|---|---|
 | License | CC0, clean | Public domain, once the edition's date is proved |
 | Language | Modern | 100–200 years old; spelling reforms in several languages |
-| Text and accuracy | Critical text, checked against Hebrew and Greek | Varies; often follows older texts |
+| Text and accuracy | Critical text plus the KJV's extra passages (with footnotes), checked against Hebrew and Greek | Varies; often follows older texts |
 | Starting material | Ready now for all ten | Mostly page scans needing transcription |
 | Trust among readers | Must be earned | Often high: Yoruba and Tamil churches still read descendants of theirs |
 
@@ -150,7 +150,9 @@ Yoruba (Crowther) first, then Hindi 1890s, Bengali 1909, Tamil 1871, Telugu 1880
 3. Capitals for God: "Follow local language conventions for reverential capitalization. We do not have a dogmatic position on this."
 4. Working records may go in the public repository: yes (translation-records/, commit 66e8982).
 
-**What decision 3 means for the first five:** the published Bibles in all five languages capitalize these pronouns (checked Dec 23 in John 3:16 and other samples). Tajik and Turkmen already do. **Uzbek, Kazakh and Kyrgyz need changing.**
+5. Passages in the KJV but not in the critical text: "should be included but with a footnote. This is the rule for all translations across the site." (Dec 24)
+
+Capitals: Uzbek, Kazakh and Kyrgyz were changed on Dec 23. Turkmen had them. Tajik still needs them (proofreading chat).
 
 ## Kit
 /home/claude/biblekit/make_bible.py <lang> with README.tmpl (the rules above are written into it); names.tsv lists 3,045 names by Strong's number to settle before drafting.

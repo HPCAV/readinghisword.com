@@ -1,0 +1,832 @@
+{
+ "templates": {
+  "V_early": "Baʼzi qadimgi qoʻlyozmalarda bu oyat yoʻq.",
+  "V_most": "Koʻpchilik yunoncha qoʻlyozmalarda bu oyat yoʻq.",
+  "W_early": "Baʼzi qadimgi qoʻlyozmalarda {X} soʻzlari yoʻq.",
+  "W_most": "Koʻpchilik yunoncha qoʻlyozmalarda {X} soʻzlari yoʻq.",
+  "Mrk16": "Eng qadimgi qoʻlyozmalarning baʼzilarida 16:9–20 oyatlari yoʻq.",
+  "Jhn8": "Eng qadimgi qoʻlyozmalarda 7:53–8:11 oyatlari yoʻq.",
+  "Luk22": "Baʼzi qadimgi qoʻlyozmalarda 43- va 44-oyatlar yoʻq."
+ },
+ "verses": {
+  "Mat 5:22": {
+   "text": "Lekin Men sizlarga aytaman: birodariga sababsiz gʻazablangan har kim hukmga javobgar boʻladi. Kim birodariga: „Raka!“ desa, Oliy Kengashga javobgar boʻladi. Kim esa: „Ahmoq!“ desa, olovli doʻzaxga javobgar boʻladi.",
+   "added": [
+    "sababsiz"
+   ]
+  },
+  "Mat 5:44": {
+   "text": "Lekin Men sizlarga aytaman: dushmanlaringizni sevinglar, sizlarni laʼnatlaydiganlarni duo qilinglar, sizlardan nafratlanadiganlarga yaxshilik qilinglar, sizlarga yomon munosabatda boʻladiganlar va sizlarni quvgʻin qilayotganlar uchun ibodat qilinglar,",
+   "added": [
+    "sizlarni laʼnatlaydiganlarni duo qilinglar, sizlardan nafratlanadiganlarga yaxshilik qilinglar, sizlarga yomon munosabatda boʻladiganlar"
+   ]
+  },
+  "Mat 6:4": {
+   "text": "toki sadaqang yashirin boʻlsin. Shunda yashirin narsani koʻradigan Otang senga oshkora mukofot beradi.",
+   "added": [
+    "oshkora"
+   ]
+  },
+  "Mat 6:6": {
+   "text": "Sen esa ibodat qilganingda, ichki xonangga kir, eshigingni yopib, yashirin boʻlgan Otangga ibodat qil. Shunda yashirin narsani koʻradigan Otang senga oshkora mukofot beradi.",
+   "added": [
+    "oshkora"
+   ]
+  },
+  "Mat 6:13": {
+   "text": "Bizni vasvasaga olib kirma, balki yovuzdan qutqar. Chunki Shohlik, qudrat va ulugʻvorlik abadiy Senikidir. Omin“.",
+   "added": [
+    "Chunki Shohlik, qudrat va ulugʻvorlik abadiy Senikidir. Omin"
+   ]
+  },
+  "Mat 6:18": {
+   "text": "toki roʻza tutayotganing odamlarga emas, balki yashirin boʻlgan Otangga koʻrinsin. Shunda yashirin narsani koʻradigan Otang senga oshkora mukofot beradi.",
+   "added": [
+    "oshkora"
+   ]
+  },
+  "Mat 9:13": {
+   "text": "Borib, „Men qurbonlikni emas, rahm-shafqatni istayman“, degan soʻz nimani anglatishini oʻrganinglar. Chunki Men solihlarni emas, gunohkorlarni tavbaga chaqirish uchun keldim».",
+   "added": [
+    "tavbaga"
+   ]
+  },
+  "Mat 15:8": {
+   "text": "„Bu xalq ogʻzi bilan Menga yaqinlashadi va Meni lablari bilan hurmat qiladi, lekin yuragi Mendan uzoqdir.",
+   "added": [
+    "ogʻzi bilan Menga yaqinlashadi va"
+   ]
+  },
+  "Mat 17:21": {
+   "text": "«Lekin bu xildagi jin ibodatdan va roʻzadan boshqa hech narsa bilan chiqmaydi».",
+   "added": []
+  },
+  "Mat 18:11": {
+   "text": "Chunki Inson Oʻgʻli yoʻqolganni qutqarish uchun keldi.",
+   "added": []
+  },
+  "Mat 19:9": {
+   "text": "Sizlarga aytaman: kim jinsiy axloqsizlikdan boshqa sabab bilan xotinini qoʻyib yuborib, boshqasiga uylansa, zino qiladi. Qoʻyib yuborilgan ayolga uylangan kishi ham zino qiladi».",
+   "added": [
+    "Qoʻyib yuborilgan ayolga uylangan kishi ham zino qiladi"
+   ]
+  },
+  "Mat 20:7": {
+   "text": "Ular unga: „Bizni hech kim yollamadi“, dedilar. U ularga dedi: „Sizlar ham uzumzorga boringlar va haqqingiz nima boʻlsa, oʻshani olasizlar“.",
+   "added": [
+    "va haqqingiz nima boʻlsa, oʻshani olasizlar"
+   ]
+  },
+  "Mat 20:16": {
+   "text": "Shunday qilib, oxirgilar birinchi, birinchilar esa oxirgi boʻladi. Chunki chaqirilganlar koʻp, lekin tanlanganlar oz».",
+   "added": [
+    "Chunki chaqirilganlar koʻp, lekin tanlanganlar oz"
+   ]
+  },
+  "Mat 20:22": {
+   "text": "Iso javob berib, dedi: «Sizlar nima soʻrayotganingizni bilmaysizlar. Men ichmoqchi boʻlgan kosani icha olasizlarmi va Men choʻmadigan choʻmdirishga choʻma olasizlarmi?» Ular Unga: «Qila olamiz», dedilar.",
+   "added": [
+    "va Men choʻmadigan choʻmdirishga choʻma olasizlarmi"
+   ],
+   "why": "\"Icha olamiz\" (we can drink) no longer answers both questions; \"Qila olamiz\" (we are able) as in Mrk 10:39"
+  },
+  "Mat 20:23": {
+   "text": "U ularga dedi: «Mening kosamni haqiqatan ham ichasizlar va Men choʻmadigan choʻmdirishga choʻmasizlar, lekin oʻng va chap tomonimda oʻtirishni berish Menga tegishli emas, balki u Otam tomonidan kimlar uchun tayyorlangan boʻlsa, oʻshalarnikidir».",
+   "added": [
+    "va Men choʻmadigan choʻmdirishga choʻmasizlar"
+   ]
+  },
+  "Mat 23:14": {
+   "text": "Holingizga voy, ey ikkiyuzlamachi ulamolar va farziylar! Chunki sizlar beva ayollarning uylarini yamlab yutasizlar va koʻz uchun uzoq ibodat qilasizlar. Shuning uchun yanada ogʻirroq hukm olasizlar.",
+   "added": []
+  },
+  "Mat 25:13": {
+   "text": "Shunday ekan, hushyor boʻlinglar, chunki sizlar Inson Oʻgʻli keladigan na kunni, na soatni bilasizlar.",
+   "added": [
+    "Inson Oʻgʻli keladigan"
+   ]
+  },
+  "Mat 27:35": {
+   "text": "Uni xochga mixlagach, qurʼa tashlab, Uning kiyimlarini boʻlishib oldilar. Bu paygʻambar orqali aytilgan soʻz bajo boʻlishi uchun yuz berdi: «Ular kiyimlarimni oʻzaro boʻlishib oldilar va libosim uchun qurʼa tashladilar».",
+   "added": [
+    "Bu paygʻambar orqali aytilgan soʻz bajo boʻlishi uchun yuz berdi: «Ular kiyimlarimni oʻzaro boʻlishib oldilar va libosim uchun qurʼa tashladilar»"
+   ]
+  },
+  "Mat 28:9": {
+   "text": "Ular Uning shogirdlariga xabar berish uchun ketayotganlarida, mana, Iso ularni kutib olib: «Salom!» dedi. Ular kelib, Uning oyoqlarini quchoqladilar va Unga sajda qildilar.",
+   "added": [
+    "Ular Uning shogirdlariga xabar berish uchun ketayotganlarida"
+   ],
+   "why": "the verse now opens with the time clause, so \"Va\" before \"mana\" drops out"
+  },
+  "Mrk 2:17": {
+   "text": "Iso buni eshitib, ularga dedi: «Sogʻlomlar emas, xastalar tabibga muhtojdir. Men solihlarni emas, gunohkorlarni tavbaga chaqirish uchun keldim».",
+   "added": [
+    "tavbaga"
+   ]
+  },
+  "Mrk 6:11": {
+   "text": "Agar biror joyda sizlarni qabul qilmasalar va sizlarni eshitmasalar, u yerdan chiqib ketayotganingizda, ularga qarshi guvohlik boʻlsin deb, oyoqlaringiz ostidagi changni qoqib tashlanglar. Sizlarga haqiqatni aytaman: hukm kunida Sadom va Gamoraning holi oʻsha shaharnikidan yengilroq boʻladi».",
+   "added": [
+    "Sizlarga haqiqatni aytaman: hukm kunida Sadom va Gamoraning holi oʻsha shaharnikidan yengilroq boʻladi"
+   ]
+  },
+  "Mrk 7:8": {
+   "text": "Sizlar Xudoning amrini tark etib, insonlarning anʼanasiga rioya qilasizlar: koʻzalar va kosalarni yuvasizlar, shunga oʻxshash boshqa koʻp narsalarni ham qilasizlar».",
+   "added": [
+    "koʻzalar va kosalarni yuvasizlar, shunga oʻxshash boshqa koʻp narsalarni ham qilasizlar"
+   ]
+  },
+  "Mrk 7:16": {
+   "text": "«Kimning eshitishga quloqlari boʻlsa, eshitsin».",
+   "added": []
+  },
+  "Mrk 8:26": {
+   "text": "Iso uni uyiga joʻnatib, dedi: «Qishloqqa kirma ham, qishloqdagi hech kimga aytma ham».",
+   "added": [
+    "qishloqdagi hech kimga aytma ham"
+   ]
+  },
+  "Mrk 9:29": {
+   "text": "U ularga dedi: «Bu xildagi jin ibodatdan va roʻzadan boshqa hech narsa bilan chiqmaydi».",
+   "added": [
+    "va roʻzadan"
+   ]
+  },
+  "Mrk 9:44": {
+   "text": "U yerda „ularning qurti oʻlmaydi va olov oʻchmaydi“.",
+   "added": []
+  },
+  "Mrk 9:45": {
+   "text": "Agar oyogʻing seni qoqiltirsa, uni kesib tashla. Ikki oyogʻing boʻlib, doʻzaxga, oʻchmas olovga tashlanishingdan koʻra, choʻloq holda hayotga kirishing senga yaxshiroqdir.",
+   "added": [
+    "oʻchmas olovga"
+   ]
+  },
+  "Mrk 9:46": {
+   "text": "U yerda „ularning qurti oʻlmaydi va olov oʻchmaydi“.",
+   "added": []
+  },
+  "Mrk 9:49": {
+   "text": "Chunki har kim olov bilan tuzlanadi va har bir qurbonlik tuz bilan tuzlanadi.",
+   "added": [
+    "va har bir qurbonlik tuz bilan tuzlanadi"
+   ]
+  },
+  "Mrk 10:21": {
+   "text": "Iso unga qarab, uni sevdi va unga dedi: «Senga bitta narsa yetishmaydi: bor, bor-yoʻgʻingni sotib, kambagʻallarga ber, shunda osmonda xazinang boʻladi. Keyin kelib, xochni koʻtarib, Menga ergash».",
+   "added": [
+    "xochni koʻtarib"
+   ]
+  },
+  "Mrk 10:24": {
+   "text": "Shogirdlar Uning soʻzlaridan hayratda qoldilar. Lekin Iso yana ularga dedi: «Bolalarim, boylikka ishonganlar uchun Xudoning Shohligiga kirish naqadar qiyin!",
+   "added": [
+    "boylikka ishonganlar uchun"
+   ]
+  },
+  "Mrk 11:26": {
+   "text": "«Lekin agar sizlar kechirmasangiz, osmonlardagi Otangiz ham sizlarning xatolaringizni kechirmaydi».",
+   "added": []
+  },
+  "Mrk 12:30": {
+   "text": "Rabbiy Xudoyingni butun yuraging bilan, butun joning bilan, butun aqling bilan va butun kuching bilan sev“. Birinchi amr shudir.",
+   "added": [
+    "Birinchi amr shudir"
+   ]
+  },
+  "Mrk 13:14": {
+   "text": "Doniyor paygʻambar orqali aytilgan „vayronagarchilik jirkanchligi“ning turmasligi kerak boʻlgan joyda turganini koʻrganingizda, oʻquvchi tushunsin, oʻshanda Yahudiyada boʻlganlar togʻlarga qochsinlar.",
+   "added": [
+    "Doniyor paygʻambar orqali aytilgan"
+   ]
+  },
+  "Mrk 14:27": {
+   "text": "Iso ularga dedi: «Hammangiz bu kecha Men tufayli qoqilasizlar. Chunki yozilgan: „Choʻponni uraman va qoʻylar tarqalib ketadi“.",
+   "added": [
+    "bu kecha Men tufayli"
+   ]
+  },
+  "Mrk 14:70": {
+   "text": "Lekin u yana tondi. Biroz vaqtdan keyin u yerda turganlar yana Butrusga dedilar: «Haqiqatan ham sen ulardansan, chunki sen ham jalilaliksan va shevang ham shunga mos keladi».",
+   "added": [
+    "va shevang ham shunga mos keladi"
+   ]
+  },
+  "Mrk 15:3": {
+   "text": "Bosh ruhoniylar Uni koʻp narsada aybladilar, lekin U hech narsa javob bermadi.",
+   "added": [
+    "lekin U hech narsa javob bermadi"
+   ]
+  },
+  "Mrk 15:28": {
+   "text": "Shunday qilib, «U qonunsizlar qatoriga qoʻshildi», degan Muqaddas Yozuv bajo boʻldi.",
+   "added": []
+  },
+  "Luk 1:28": {
+   "text": "Farishta uning oldiga kirib, dedi: «Salom, ey inoyatga sazovor boʻlgan! Rabbiy sen bilandir. Sen ayollar orasida muboraksan».",
+   "added": [
+    "Sen ayollar orasida muboraksan"
+   ]
+  },
+  "Luk 4:4": {
+   "text": "Iso unga javob berdi: «Yozilgan: „Inson faqat non bilan yashamaydi, balki Xudoning har bir soʻzi bilan yashaydi“».",
+   "added": [
+    "balki Xudoning har bir soʻzi bilan yashaydi"
+   ]
+  },
+  "Luk 4:5": {
+   "text": "Iblis Uni yuqoriga, baland bir togʻga olib chiqib, Unga bir lahzada dunyoning barcha shohliklarini koʻrsatdi",
+   "added": [
+    "baland bir togʻga"
+   ]
+  },
+  "Luk 4:8": {
+   "text": "Iso unga javob berib, dedi: «Ket ortimga, Shayton! Chunki yozilgan: „Rabbiy Xudoyingga sajda qil va faqat Ungagina xizmat qil“».",
+   "added": [
+    "Ket ortimga, Shayton! Chunki"
+   ]
+  },
+  "Luk 4:18": {
+   "text": "«Rabbiyning Ruhi Mening ustimdadir, chunki U kambagʻallarga xushxabar yetkazish uchun Meni moylagan. U Meni yuragi siniqlarga shifo berish, asirlarga ozodlikni va koʻrlarga koʻzlari ochilishini eʼlon qilish, ezilganlarni ozod qilish",
+   "added": [
+    "yuragi siniqlarga shifo berish"
+   ]
+  },
+  "Luk 5:38": {
+   "text": "Balki yangi sharob yangi meshlarga quyilishi kerak, shunda ikkalasi ham saqlanadi.",
+   "added": [
+    "shunda ikkalasi ham saqlanadi"
+   ]
+  },
+  "Luk 8:45": {
+   "text": "Iso: «Menga kim tegdi?» dedi. Hamma inkor qilganida, Butrus dedi: «Ustoz, olomon Seni oʻrab olib, siqyapti-ku, yana: „Menga kim tegdi?“ deysanmi?»",
+   "added": [
+    "yana: „Menga kim tegdi?“ deysanmi"
+   ]
+  },
+  "Luk 9:54": {
+   "text": "Shogirdlari Yoqub va Yahyo buni koʻrib, dedilar: «Rabbiy, Ilyos qilganidek, osmondan olov tushib, ularni yeb bitirsin, deb aytishimizni istaysanmi?»",
+   "added": [
+    "Ilyos qilganidek"
+   ]
+  },
+  "Luk 9:55": {
+   "text": "Lekin U oʻgirilib, ularga tanbeh berdi va dedi: «Sizlar qanday ruhdan ekanligingizni bilmaysizlar.",
+   "added": [
+    "va dedi",
+    "Sizlar qanday ruhdan ekanligingizni bilmaysizlar"
+   ]
+  },
+  "Luk 9:56": {
+   "text": "Chunki Inson Oʻgʻli odamlarning jonlarini halok qilish uchun emas, balki qutqarish uchun keldi». Va ular boshqa qishloqqa ketdilar.",
+   "added": [
+    "Chunki Inson Oʻgʻli odamlarning jonlarini halok qilish uchun emas, balki qutqarish uchun keldi"
+   ]
+  },
+  "Luk 11:2": {
+   "text": "U ularga dedi: «Ibodat qilganingizda, shunday aytinglar: „Osmonlardagi Otamiz, Sening noming muqaddas tutilsin. Sening Shohliging kelsin. Sening irodang osmonda boʻlgani kabi, yerda ham bajo boʻlsin.",
+   "added": [
+    "Osmonlardagi Otamiz",
+    "Sening irodang osmonda boʻlgani kabi, yerda ham bajo boʻlsin"
+   ],
+   "why": "\"Ota\" becomes \"Otamiz\" (our Father), as in Mat 6:9"
+  },
+  "Luk 11:4": {
+   "text": "Gunohlarimizni kechir, chunki biz ham bizga qarzdor boʻlgan har kimni kechiramiz. Va bizni vasvasaga olib kirma, balki yovuzdan qutqar“».",
+   "added": [
+    "balki yovuzdan qutqar"
+   ]
+  },
+  "Luk 11:11": {
+   "text": "Orangizda qaysi ota oʻgʻli undan non soʻrasa, unga tosh beradi yoki baliq soʻrasa, unga baliq oʻrniga ilon beradi?",
+   "added": [
+    "non soʻrasa, unga tosh beradi yoki"
+   ]
+  },
+  "Luk 11:44": {
+   "text": "Holingizga voy, ey ikkiyuzlamachi ulamolar va farziylar! Chunki sizlar bilinmaydigan qabrlarga oʻxshaysizlar, odamlar bilmasdan ularning ustidan yuradilar».",
+   "added": [
+    "ey ikkiyuzlamachi ulamolar va farziylar"
+   ]
+  },
+  "Luk 11:54": {
+   "text": "va Uni ayblash maqsadida ogʻzidan chiqadigan biror soʻzda tutish uchun poylab turardilar.",
+   "added": [
+    "ayblash maqsadida"
+   ]
+  },
+  "Luk 17:36": {
+   "text": "«Ikki kishi dalada boʻladi: biri olinadi, ikkinchisi qoldiriladi».",
+   "added": []
+  },
+  "Luk 22:64": {
+   "text": "Uning koʻzlarini bogʻlab, yuziga urardilar va: «Bashorat qil! Seni kim urdi?» deb soʻrardilar.",
+   "added": [
+    "yuziga urardilar va"
+   ]
+  },
+  "Luk 22:68": {
+   "text": "Agar sizlardan soʻrasam, javob bermaysizlar va Meni qoʻyib ham yubormaysizlar.",
+   "added": [
+    "va Meni qoʻyib ham yubormaysizlar"
+   ]
+  },
+  "Luk 23:17": {
+   "text": "Chunki u har bayramda ularga bir kishini qoʻyib yuborishi shart edi.",
+   "added": []
+  },
+  "Luk 23:34": {
+   "text": "Iso dedi: «Ota, ularni kechir, chunki ular nima qilayotganlarini bilmaydilar». Ular Uning kiyimlarini boʻlishib, qurʼa tashladilar.",
+   "added": [
+    "Iso dedi: «Ota, ularni kechir, chunki ular nima qilayotganlarini bilmaydilar»"
+   ],
+   "why": "text unchanged: the words are already there"
+  },
+  "Luk 23:38": {
+   "text": "Uning ustida yunon, lotin va ibroniy harflari bilan: «BU YAHUDIYLARNING SHOHIDIR», degan yozuv ham bor edi.",
+   "added": [
+    "yunon, lotin va ibroniy harflari bilan"
+   ]
+  },
+  "Luk 24:1": {
+   "text": "Haftaning birinchi kuni, juda erta tongda ular tayyorlagan ziravorlarini olib, qabrga keldilar. Ular bilan birga baʼzi boshqalar ham bor edi.",
+   "added": [
+    "Ular bilan birga baʼzi boshqalar ham bor edi"
+   ]
+  },
+  "Luk 24:42": {
+   "text": "Ular Unga bir boʻlak olovda pishirilgan baliq va asal mumi berdilar.",
+   "added": [
+    "va asal mumi"
+   ]
+  },
+  "Jhn 1:27": {
+   "text": "U mendan keyin keladi, lekin mendan ustun boʻldi, men Uning chorigʻining bogʻichini yechishga loyiq emasman».",
+   "added": [
+    "lekin mendan ustun boʻldi"
+   ]
+  },
+  "Jhn 3:13": {
+   "text": "Osmondan tushgan Zotdan, osmondagi Inson Oʻgʻlidan boshqa hech kim osmonga chiqmagan.",
+   "added": [
+    "osmondagi"
+   ]
+  },
+  "Jhn 3:15": {
+   "text": "toki Unga ishongan har kim halok boʻlmasin, balki abadiy hayotga ega boʻlsin.",
+   "added": [
+    "halok boʻlmasin, balki"
+   ]
+  },
+  "Jhn 5:3": {
+   "text": "U yerda koʻp xastalar, koʻrlar, choʻloqlar va qurib qolganlar suvning chayqalishini kutib yotardi.",
+   "added": [
+    "suvning chayqalishini kutib"
+   ]
+  },
+  "Jhn 5:4": {
+   "text": "Chunki vaqti-vaqti bilan bir farishta hovuzga tushib, suvni chayqatardi. Suv chayqalgandan keyin birinchi boʻlib hovuzga tushgan kishi, qanday kasallikka chalingan boʻlsa ham, sogʻ boʻlardi.",
+   "added": []
+  },
+  "Jhn 5:16": {
+   "text": "Iso bularni Shabbat kuni qilgani uchun yahudiylar Uni quvgʻin qila boshladilar va Uni oʻldirishga intildilar.",
+   "added": [
+    "va Uni oʻldirishga intildilar"
+   ]
+  },
+  "Jhn 6:11": {
+   "text": "Iso nonlarni olib, shukrona aytib, shogirdlariga berdi, shogirdlari esa oʻtirganlarga tarqatdilar. Baliqlarni ham shunday qildi, ular istaganlaricha oldilar.",
+   "added": [
+    "shogirdlariga berdi, shogirdlari esa"
+   ],
+   "why": "the subject of \"tarqatdi\" is now the disciples, so the verb is plural"
+  },
+  "Jhn 6:22": {
+   "text": "Ertasi kuni dengizning narigi tomonida qolgan olomon u yerda Uning shogirdlari chiqqan oʻsha bittadan boshqa qayiq boʻlmaganini va Iso shogirdlari bilan birga qayiqqa chiqmaganini, balki shogirdlari yolgʻiz ketganini koʻrdi.",
+   "added": [
+    "Uning shogirdlari chiqqan oʻsha"
+   ]
+  },
+  "Jhn 8:6": {
+   "text": "Ular buni Uni sinash, Uni ayblashga sabab topish uchun aytdilar. Lekin Iso ularni eshitmagandek egilib, barmogʻi bilan yerga yoza boshladi.",
+   "added": [
+    "ularni eshitmagandek"
+   ]
+  },
+  "Jhn 8:9": {
+   "text": "Ular buni eshitib, oʻz vijdonlari tomonidan fosh qilinib, kattalaridan boshlab birin-ketin chiqib ketdilar. Iso yolgʻiz qoldi, ayol esa oʻrtada turardi.",
+   "added": [
+    "oʻz vijdonlari tomonidan fosh qilinib"
+   ]
+  },
+  "Jhn 8:10": {
+   "text": "Iso qaddini rostlab, ayoldan boshqa hech kimni koʻrmay, unga dedi: «Ey ayol, ular qayerda? Hech kim seni qoralamadimi?»",
+   "added": [
+    "ayoldan boshqa hech kimni koʻrmay"
+   ]
+  },
+  "Jhn 8:59": {
+   "text": "Shunda ular Unga otish uchun tosh oldilar. Lekin Iso yashirindi va maʼbaddan chiqib ketdi. U ularning orasidan yurib, shu tarzda oʻtib ketdi.",
+   "added": [
+    "U ularning orasidan yurib, shu tarzda oʻtib ketdi"
+   ]
+  },
+  "Jhn 10:26": {
+   "text": "Lekin sizlar ishonmaysizlar, chunki Mening qoʻylarimdan emassizlar, sizlarga aytganimdek.",
+   "added": [
+    "sizlarga aytganimdek"
+   ]
+  },
+  "Jhn 11:41": {
+   "text": "Ular toshni oʻlgan kishi qoʻyilgan joydan oldilar. Iso koʻzlarini yuqoriga koʻtarib, dedi: «Ota, Meni eshitganing uchun Senga shukrona aytaman.",
+   "added": [
+    "oʻlgan kishi qoʻyilgan joydan"
+   ]
+  },
+  "Jhn 16:16": {
+   "text": "Ozgina vaqtdan keyin sizlar Meni endi koʻrmaysizlar, yana ozgina vaqtdan keyin esa Meni koʻrasizlar, chunki Men Otaning oldiga ketaman».",
+   "added": [
+    "chunki Men Otaning oldiga ketaman"
+   ]
+  },
+  "Act 2:30": {
+   "text": "Lekin u paygʻambar boʻlib, Xudo uning belidan chiqqan nasldan tanga koʻra Masihni chiqarib, taxtiga oʻtqazishini unga qasam ichib vaʼda qilganini bilardi.",
+   "added": [
+    "tanga koʻra Masihni chiqarib"
+   ],
+   "why": "\"birini\" (one of) gives way to the named object, Christ"
+  },
+  "Act 8:37": {
+   "text": "Filip dedi: «Agar butun yuraging bilan ishonsang, mumkin». U javob berib, dedi: «Iso Masih Xudoning Oʻgʻli ekanligiga ishonaman».",
+   "added": []
+  },
+  "Act 9:5": {
+   "text": "U: «Sen kimsan, Rabbiy?» dedi. U dedi: «Men sen quvgʻin qilayotgan Isoman. Oʻtkir tayoqqa qarshi tepish senga qiyin».",
+   "added": [
+    "Oʻtkir tayoqqa qarshi tepish senga qiyin"
+   ]
+  },
+  "Act 9:6": {
+   "text": "U titrab va hayratda qolib, dedi: «Rabbiy, nima qilishimni istaysan?» Rabbiy unga dedi: «Endi tur, shaharga kir va senga nima qilishing kerakligi aytiladi».",
+   "added": [
+    "U titrab va hayratda qolib, dedi: «Rabbiy, nima qilishimni istaysan?» Rabbiy unga dedi"
+   ]
+  },
+  "Act 10:6": {
+   "text": "U uyi dengiz boʻyida boʻlgan koʻnchi Simunnikida mehmondir. U senga nima qilishing kerakligini aytadi».",
+   "added": [
+    "U senga nima qilishing kerakligini aytadi"
+   ]
+  },
+  "Act 10:21": {
+   "text": "Butrus oʻziga Korniliydan yuborilgan oʻsha odamlarning oldiga tushib: «Mana, sizlar qidirayotgan kishi menman. Nima sababdan keldingizlar?» dedi.",
+   "added": [
+    "oʻziga Korniliydan yuborilgan"
+   ]
+  },
+  "Act 10:32": {
+   "text": "Shunday ekan, Yaffaga odam yuborib, Butrus laqabli Simunni chaqir. U dengiz boʻyida, koʻnchi Simunning uyida mehmondir. U kelib, senga gapiradi“.",
+   "added": [
+    "U kelib, senga gapiradi"
+   ]
+  },
+  "Act 15:18": {
+   "text": "Xudoga esa Oʻzining barcha ishlari azaldan maʼlumdir“.",
+   "added": [
+    "Xudoga esa Oʻzining barcha ishlari"
+   ],
+   "why": "\"bular\" (these things) is replaced by the fuller subject \"all his works\""
+  },
+  "Act 15:24": {
+   "text": "Biz oramizdan baʼzilari biz buyurmagan holda borib, xatna qilinishingiz va Qonunga rioya qilishingiz kerak, deb aytib, soʻzlari bilan sizlarni sarosimaga solib, jonlaringizni bezovta qilganini eshitdik.",
+   "added": [
+    "xatna qilinishingiz va Qonunga rioya qilishingiz kerak, deb aytib"
+   ]
+  },
+  "Act 15:34": {
+   "text": "Lekin Silas u yerda qolishni maʼqul koʻrdi.",
+   "added": []
+  },
+  "Act 18:21": {
+   "text": "lekin ular bilan xayrlashib: «Kelayotgan bayramni albatta Quddusda oʻtkazishim kerak, lekin Xudo xohlasa, yana sizlarga qaytaman», dedi va Efesdan suzib ketdi.",
+   "added": [
+    "Kelayotgan bayramni albatta Quddusda oʻtkazishim kerak, lekin"
+   ]
+  },
+  "Act 20:15": {
+   "text": "U yerdan suzib, ertasi kuni Xios roʻparasiga yetdik. Keyingi kuni Samosga yetib, Trogilliyda toʻxtadik, undan keyingi kuni Miletga keldik.",
+   "added": [
+    "yetib, Trogilliyda toʻxtadik"
+   ]
+  },
+  "Act 21:25": {
+   "text": "Ishongan gʻayriyahudiylarga esa biz bunday narsalarning hech biriga rioya qilmasliklari, faqat butlarga qurbon qilingan narsalardan, qondan, boʻgʻib oʻldirilgan hayvondan va jinsiy axloqsizlikdan saqlanishlari haqida qarorimizni yozib yuborganmiz».",
+   "added": [
+    "bunday narsalarning hech biriga rioya qilmasliklari, faqat"
+   ]
+  },
+  "Act 22:9": {
+   "text": "Men bilan birga boʻlganlar yorugʻlikni koʻrdilar va qoʻrqib ketdilar, lekin menga gapirayotgan Zotning ovozini tushunmadilar.",
+   "added": [
+    "va qoʻrqib ketdilar"
+   ]
+  },
+  "Act 22:20": {
+   "text": "Sening guvohing Stefanning qoni toʻkilayotganda, oʻzim ham yonida turib, uning oʻldirilishini maʼqullab, uni oʻldirayotganlarning kiyimlarini qoʻriqlayotgan edim“.",
+   "added": [
+    "uning oʻldirilishini"
+   ]
+  },
+  "Act 23:9": {
+   "text": "Katta shovqin koʻtarildi. Farziylar tomonidagi ulamolardan baʼzilari turib, qattiq bahslashib: «Biz bu odamda hech qanday yomonlik topmayapmiz. Agar unga ruh yoki farishta gapirgan boʻlsa, Xudoga qarshi kurashmaylik!» dedilar.",
+   "added": [
+    "Xudoga qarshi kurashmaylik"
+   ],
+   "why": "the open question \"boʻlsa-chi?\" (what if) becomes the if-clause of the added words"
+  },
+  "Act 24:6": {
+   "text": "U hatto maʼbadni ham nopok qilishga urindi, shuning uchun uni ushladik va Qonunimizga koʻra hukm qilmoqchi boʻldik.",
+   "added": [
+    "va Qonunimizga koʻra hukm qilmoqchi boʻldik"
+   ]
+  },
+  "Act 24:7": {
+   "text": "Lekin mingboshi Lisiy kelib, uni katta zoʻravonlik bilan qoʻlimizdan tortib oldi",
+   "added": []
+  },
+  "Act 24:8": {
+   "text": "va uning ayblovchilariga sening oldingga kelishni buyurdi. Uni oʻzing soʻroq qilib, biz uni ayblayotgan bularning hammasini bilib olishing mumkin».",
+   "added": [
+    "va uning ayblovchilariga sening oldingga kelishni buyurdi"
+   ]
+  },
+  "Act 24:26": {
+   "text": "Shu bilan birga, u Pavlus ozod qilinishi uchun unga pul beradi deb umid qilardi. Shuning uchun uni tez-tez chaqirtirib, u bilan suhbatlashardi.",
+   "added": [
+    "ozod qilinishi uchun"
+   ]
+  },
+  "Act 28:16": {
+   "text": "Biz Rimga kelganimizda, yuzboshi mahbuslarni soqchilar boshligʻiga topshirdi, lekin Pavlusga uni qoʻriqlaydigan askar bilan birga alohida yashashga ruxsat berildi.",
+   "added": [
+    "yuzboshi mahbuslarni soqchilar boshligʻiga topshirdi, lekin"
+   ]
+  },
+  "Act 28:29": {
+   "text": "U bu soʻzlarni aytgach, yahudiylar oʻzaro qattiq bahslashib, ketdilar.",
+   "added": []
+  },
+  "Rom 8:1": {
+   "text": "Shunday qilib, endi Masih Isoda boʻlganlarga, tanga koʻra emas, balki Ruhga koʻra yuradiganlarga, hech qanday qoralash yoʻq.",
+   "added": [
+    "tanga koʻra emas, balki Ruhga koʻra yuradiganlarga"
+   ]
+  },
+  "Rom 9:28": {
+   "text": "Chunki U hukmini solihlik bilan toʻliq va tezda bajaradi, zero Rabbiy yer yuzida tezkor hukmni amalga oshiradi».",
+   "added": [
+    "solihlik bilan",
+    "tezkor hukmni"
+   ],
+   "why": "the longer text has two clauses, so \"Rabbiy yer yuzida\" moves to the second, as in the Greek and the KJV"
+  },
+  "Rom 10:15": {
+   "text": "Yuborilmasalar, qanday vaʼz qiladilar? Yozilganidek: «Tinchlik xushxabarini eʼlon qiladiganlarning, xush xabar yetkazadiganlarning oyoqlari qanday goʻzal!»",
+   "added": [
+    "Tinchlik xushxabarini eʼlon qiladiganlarning"
+   ]
+  },
+  "Rom 11:6": {
+   "text": "Agar bu inoyat bilan boʻlsa, endi ishlar bilan emas, aks holda inoyat endi inoyat boʻlmasdi. Agar ishlar bilan boʻlsa, endi inoyat emas, aks holda ish endi ish boʻlmasdi.",
+   "added": [
+    "Agar ishlar bilan boʻlsa, endi inoyat emas, aks holda ish endi ish boʻlmasdi"
+   ]
+  },
+  "Rom 13:9": {
+   "text": "Chunki: «Zino qilma», «Qotillik qilma», «Oʻgʻirlama», «Yolgʻon guvohlik berma», «Havas qilma» degan va boshqa har qanday amr shu soʻzda jamlangan: «Yaqiningni oʻzingni sevgandek sev».",
+   "added": [
+    "Yolgʻon guvohlik berma"
+   ]
+  },
+  "Rom 14:6": {
+   "text": "Kunni ajratadigan Rabbiy uchun ajratadi. Kunni ajratmaydigan ham Rabbiy uchun ajratmaydi. Yeydigan Rabbiy uchun yeydi, chunki Xudoga shukr qiladi. Yemaydigan ham Rabbiy uchun yemaydi va Xudoga shukr qiladi.",
+   "added": [
+    "Kunni ajratmaydigan ham Rabbiy uchun ajratmaydi"
+   ]
+  },
+  "Rom 14:21": {
+   "text": "Goʻsht yemaslik, sharob ichmaslik va birodaring qoqiladigan, tuzoqqa tushadigan yoki zaiflashadigan hech narsa qilmaslik yaxshidir.",
+   "added": [
+    "tuzoqqa tushadigan yoki zaiflashadigan"
+   ]
+  },
+  "Rom 15:24": {
+   "text": "Ispaniyaga ketayotib, oldingizga boraman, chunki yoʻlda sizlarni koʻrishga va avval sizlardan biroz bahramand boʻlib, u yerga sizlar tomonidan kuzatib qoʻyilishimga umid qilaman.",
+   "added": [
+    "oldingizga boraman, chunki"
+   ]
+  },
+  "Rom 15:29": {
+   "text": "Bilamanki, oldingizga borganimda, Masihning Xushxabari barakasi toʻliqligi bilan boraman.",
+   "added": [
+    "Xushxabari"
+   ]
+  },
+  "Rom 16:24": {
+   "text": "Rabbimiz Iso Masihning inoyati hammangiz bilan boʻlsin. Omin.",
+   "added": []
+  },
+  "1Co 6:20": {
+   "text": "chunki baho bilan sotib olindingizlar. Shuning uchun tanangizda va ruhingizda Xudoni ulugʻlanglar, ular Xudonikidir.",
+   "added": [
+    "va ruhingizda",
+    "ular Xudonikidir"
+   ]
+  },
+  "1Co 7:5": {
+   "text": "Bir-biringizni mahrum qilmanglar, faqat roʻza va ibodatga berilish uchun oʻzaro rozilik bilan bir muddatga boʻlishi mumkin. Keyin yana birga boʻlinglar, toki oʻzingizni tuta olmasligingiz tufayli Shayton sizlarni vasvasa qilmasin.",
+   "added": [
+    "roʻza va"
+   ]
+  },
+  "1Co 10:28": {
+   "text": "Lekin agar kimdir sizlarga: «Bu qurbonlik qilingan», desa, aytgan kishi uchun va vijdon uchun yemanglar, chunki yer va uni toʻldirgan hamma narsa Rabbiynikidir.",
+   "added": [
+    "chunki yer va uni toʻldirgan hamma narsa Rabbiynikidir"
+   ]
+  },
+  "1Co 11:24": {
+   "text": "va shukr qilib, uni sindirib, dedi: «Olinglar, yenglar, bu sizlar uchun sindirilgan Mening tanamdir. Buni Meni eslash uchun qilinglar».",
+   "added": [
+    "Olinglar, yenglar",
+    "sindirilgan"
+   ],
+   "why": "\"boʻlgan\" (which is) gives way to \"sindirilgan\" (broken)"
+  },
+  "Gal 3:1": {
+   "text": "Ey nodon galatiyaliklar! Haqiqatga itoat qilmasligingiz uchun sizlarni kim sehrlab qoʻydi? Koʻzlaringiz oldida Iso Masih xochga mixlangan holda aniq koʻrsatilgan edi-ku!",
+   "added": [
+    "Haqiqatga itoat qilmasligingiz uchun"
+   ]
+  },
+  "Eph 3:14": {
+   "text": "Shuning uchun men Rabbimiz Iso Masihning Otasi oldida tiz choʻkaman.",
+   "added": [
+    "Rabbimiz Iso Masihning"
+   ],
+   "why": "\"Otaning\" becomes \"Otasi\" (Father of), since the genitive now stands on \"Masihning\""
+  },
+  "Eph 5:30": {
+   "text": "chunki biz Uning tanasining aʼzolarimiz, Uning tanidan va suyaklaridanmiz.",
+   "added": [
+    "Uning tanidan va suyaklaridanmiz"
+   ]
+  },
+  "Php 3:16": {
+   "text": "Lekin nimaga erishgan boʻlsak, oʻshanga koʻra, bir qoida boʻyicha yuraylik, bir narsani oʻylaylik.",
+   "added": [
+    "bir qoida boʻyicha",
+    "bir narsani oʻylaylik"
+   ]
+  },
+  "Col 1:2": {
+   "text": "Kolossadagi azizlarga, Masihdagi sodiq birodarlarga: Otamiz Xudodan va Rabbiy Iso Masihdan sizlarga inoyat va tinchlik boʻlsin.",
+   "added": [
+    "va Rabbiy Iso Masihdan"
+   ]
+  },
+  "Col 1:14": {
+   "text": "Unda bizda Uning qoni orqali xalos etilish, yaʼni gunohlarning kechirilishi bor.",
+   "added": [
+    "Uning qoni orqali"
+   ]
+  },
+  "Col 3:6": {
+   "text": "Bular tufayli Xudoning gʻazabi itoatsizlik oʻgʻillari ustiga keladi.",
+   "added": [
+    "itoatsizlik oʻgʻillari ustiga"
+   ],
+   "why": "text unchanged: the words are already there"
+  },
+  "1Th 1:1": {
+   "text": "Pavlus, Silvan va Timoteydan. Ota Xudoda va Rabbiy Iso Masihda boʻlgan salonikaliklar jamoatiga: Otamiz Xudodan va Rabbiy Iso Masihdan sizlarga inoyat va tinchlik boʻlsin.",
+   "added": [
+    "Otamiz Xudodan va Rabbiy Iso Masihdan"
+   ]
+  },
+  "1Ti 6:5": {
+   "text": "va aqli buzilgan, haqiqatdan mahrum boʻlgan odamlar orasida doimiy nizolar chiqadi. Ular xudojoʻylikni foyda vositasi deb oʻylaydilar. Bundaylardan uzoqlash.",
+   "added": [
+    "Bundaylardan uzoqlash"
+   ]
+  },
+  "Heb 2:7": {
+   "text": "Sen uni farishtalardan bir oz past qilding, unga ulugʻvorlik va izzat tojini kiydirding, uni qoʻllaringning ishlari ustidan hukmdor qilding,",
+   "added": [
+    "uni qoʻllaringning ishlari ustidan hukmdor qilding"
+   ]
+  },
+  "Heb 7:21": {
+   "text": "U esa Unga: «Rabbiy qasam ichdi va fikrini oʻzgartirmaydi: „Sen Malkisidq tartibiga koʻra abadiy ruhoniysan“», degan Zotning qasami bilan ruhoniy boʻldi.",
+   "added": [
+    "Malkisidq tartibiga koʻra"
+   ]
+  },
+  "Heb 10:34": {
+   "text": "Chunki mahbuslarga hamdard boʻldingizlar va mol-mulkingiz talanganda buni quvonch bilan qabul qildingizlar, zero osmonda oʻzingiz uchun yaxshiroq va doimiy boylik borligini bilardingizlar.",
+   "added": [
+    "osmonda"
+   ],
+   "why": "\"osmonda oʻzingizda\" would be two clashing locatives; \"oʻzingiz uchun\" (for yourselves) keeps the sense"
+  },
+  "Heb 12:20": {
+   "text": "Chunki ular: «Hatto hayvon toqqa tegsa ham, toshboʻron qilinsin yoki oʻq bilan otilsin», degan buyruqqa chiday olmadilar.",
+   "added": [
+    "yoki oʻq bilan otilsin"
+   ]
+  },
+  "1Pe 1:22": {
+   "text": "Haqiqatga Ruh orqali itoat qilib, ikkiyuzlamachiliksiz birodarlik sevgisi uchun jonlaringizni poklagan ekansizlar, bir-biringizni pok yurakdan qattiq sevinglar.",
+   "added": [
+    "Ruh orqali"
+   ]
+  },
+  "1Pe 4:14": {
+   "text": "Agar Masihning nomi uchun haqorat qilinsangizlar, baxtlisizlar, chunki ulugʻvorlik va Xudoning Ruhi ustingizda turadi. Ular tomonidan Unga kufr aytiladi, sizlar tomoningizdan esa U ulugʻlanadi.",
+   "added": [
+    "Ular tomonidan Unga kufr aytiladi, sizlar tomoningizdan esa U ulugʻlanadi"
+   ]
+  },
+  "1Jn 4:3": {
+   "text": "Iso Masih tanda kelganini tan olmaydigan har bir ruh esa Xudodan emas. Bu masihga qarshining ruhidir, uning kelishini eshitgansizlar va hozir u allaqachon dunyodadir.",
+   "added": [
+    "Masih tanda kelganini"
+   ],
+   "why": "\"Isoni\" becomes \"Iso\", the subject of the added clause (as in 4:2)"
+  },
+  "1Jn 5:7": {
+   "text": "Chunki osmonda guvohlik beradiganlar uchtadir: Ota, Soʻz va Muqaddas Ruh. Bu uchtasi birdir.",
+   "added": [
+    "osmonda",
+    "Ota, Soʻz va Muqaddas Ruh. Bu uchtasi birdir"
+   ]
+  },
+  "1Jn 5:8": {
+   "text": "Yer yuzida guvohlik beradiganlar ham uchtadir: Ruh, suv va qon. Bu uchtasi bir fikrdadir.",
+   "added": [
+    "Yer yuzida guvohlik beradiganlar ham uchtadir"
+   ]
+  },
+  "1Jn 5:13": {
+   "text": "Xudoning Oʻgʻli nomiga ishonadigan sizlarga bularni abadiy hayotingiz borligini bilishingiz va Xudoning Oʻgʻli nomiga ishonishingiz uchun yozdim.",
+   "added": [
+    "va Xudoning Oʻgʻli nomiga ishonishingiz"
+   ]
+  },
+  "Rev 1:8": {
+   "text": "«Men Alfa va Omegaman, Boshlanish va Oxirman», deydi bor boʻlgan, avval ham boʻlgan va keladigan Rabbiy Xudo, Qodiri Mutlaq.",
+   "added": [
+    "Boshlanish va Oxirman"
+   ]
+  },
+  "Rev 1:11": {
+   "text": "U dedi: «Men Alfa va Omega, Birinchi va Oxirgiman. Koʻrganingni kitobga yoz va Asiyadagi yetti jamoatga: Efesga, Smirnaga, Pergamga, Tiyatiraga, Sardisga, Filadelfiyaga va Laodikiyaga yubor».",
+   "added": [
+    "Men Alfa va Omega, Birinchi va Oxirgiman",
+    "Asiyadagi"
+   ]
+  },
+  "Rev 5:14": {
+   "text": "Toʻrtta jonzot: «Omin», derdi, oqsoqollar esa yiqilib, abadulabad yashaydigan Zotga sajda qildilar.",
+   "added": [
+    "abadulabad yashaydigan Zotga"
+   ]
+  },
+  "Rev 11:1": {
+   "text": "Menga hassaga oʻxshash oʻlchov qamishi berildi va farishta turib, dedi: «Tur, Xudoning maʼbadini, qurbongohni va u yerda sajda qiladiganlarni oʻlcha.",
+   "added": [
+    "farishta turib"
+   ],
+   "why": "the angel is now the speaker, so passive \"aytildi\" (it was said) becomes \"dedi\" (said)"
+  },
+  "Rev 14:5": {
+   "text": "Ularning ogʻzida yolgʻon topilmadi, ular Xudoning taxti oldida benuqsondir.",
+   "added": [
+    "Xudoning taxti oldida"
+   ]
+  },
+  "Rev 15:2": {
+   "text": "Men olov aralash shisha dengizdek narsani koʻrdim. Yirtqich hayvonni, uning suratini, tamgʻasini va nomining sonini yengganlar shisha dengiz yonida turardilar, ularda Xudoning liralari bor edi.",
+   "added": [
+    "tamgʻasini"
+   ]
+  },
+  "Rev 21:24": {
+   "text": "Najot topgan xalqlar uning yorugʻligida yuradilar va yerdagi shohlar oʻz ulugʻvorliklarini unga olib keladilar.",
+   "added": [
+    "Najot topgan"
+   ]
+  }
+ }
+}

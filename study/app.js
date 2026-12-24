@@ -1332,7 +1332,7 @@
     { id: "ONBV", name: "Open Nueva Biblia Viva (Spanish)", live: true, lang: "es", notice: "Open Nueva Biblia Viva © 2006, 2008 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: section headings and footnotes omitted; KJV verse numbering." },
     { id: "PDDPT", name: "Palabra de Dios para ti (Spanish)", live: true, lang: "es", notice: "Palabra de Dios para ti © 2020 Asociación Bíblica Latinoamericana. Licensed under CC BY 4.0 (an exception to this site’s CC0 dedication). Changes: headings, footnotes and Strong’s tags omitted; KJV verse numbering; omission brackets removed. The licensor does not necessarily endorse these changes." },
     { id: "ONEN", name: "Neno: Biblia Takatifu (Swahili)", live: true, lang: "sw", notice: "Biblica® Open Kiswahili Contemporary Version (Neno) © 1984, 1989, 2009, 2015 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
-    { id: "SWLV", name: "Agano Jipya: Tafsiri ya RHW «Uhuru» (RHW Swahili Liberty Version, New Testament, 2026)", live: true, lang: "sw", notice: "Tafsiri mpya kutoka Kigiriki, iliyofanywa kwa msaada wa akili bandia (AI). Mali ya umma (CC0): soma, nakili na sambaza bila malipo. Agano la Kale bado linatafsiriwa. · RHW Swahili Liberty Version, New Testament: a new AI translation from the Greek, essentially literal, public domain (CC0). The Old Testament is in progress. How it was made: readinghisword.com/translations/" },
+    { id: "SWLV", name: "Biblia Takatifu: Tafsiri ya RHW «Uhuru» (RHW Swahili Liberty Version, 2026)", live: true, lang: "sw", notice: "Tafsiri mpya kutoka Kiebrania, Kiaramu na Kigiriki, iliyofanywa kwa msaada wa akili bandia (AI). Mali ya umma (CC0): soma, nakili na sambaza bila malipo. · RHW Swahili Liberty Version: a new AI translation from the Hebrew, Aramaic and Greek, essentially literal, public domain (CC0). How it was made: readinghisword.com/translations/" },
     { id: "BIBLA", name: "Bib La 1985 (Haitian Creole)", live: true, lang: "ht", notice: "Bib La (1985): domèn piblik (public domain)." },
     { id: "BSA", name: "Bib Sen An (Haitian Creole)", live: true, lang: "ht", notice: "Bib Sen An, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "IRV", name: "इंडियन रिवाइज्ड वर्जन (Hindi IRV)", live: true, lang: "hi", notice: "Indian Revised Version (Hindi) © Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
@@ -1369,6 +1369,9 @@
   // The Bibles built into the chapter data, also as plain per-book files, so any free version can be downloaded on its own
   var BUILTINDIR = {"KJV": "kjv", "BSB": "bsb", "WEB": "web", "ASV": "asv", "YLT": "ylt", "Darby": "darby", "Geneva": "geneva", "DRC": "drc"};
   function plainDir(id) { return LOCALDIR[id] || BUILTINDIR[id] || null; }
+  // Footnotes for our own Bibles (passages in the KJV but not in the critical text): <dir>/notes.json, {book: {"17:21": note}}
+  function bibleNotes(dir) { return /^[a-z]{2,3}lv$/.test(dir) ? getJSON(dir + "/notes.json").catch(function () { return {}; }) : Promise.resolve({}); }
+  function fnHtml(x, id) { var n = x.notes && x.notes[id]; return n ? '<sup class="fn-m" aria-hidden="true">*</sup><small class="fn">* ' + esc(n) + "</small>" : ""; }
   function savedVersions() { try { var v = JSON.parse(localStorage.getItem("rhw.app.saved") || "{}").versions || {}; return Object.keys(v); } catch (e) { return []; } }
   function ensureLive() {
     var ch = state.chapter, b = curBook();
@@ -1387,9 +1390,10 @@
     }
     return Promise.all(need.map(function (id) {
       if (LOCALDIR[id]) {
-        return getJSON(LOCALDIR[id] + "/" + b.id + ".json").then(function (book) {
+        return Promise.all([getJSON(LOCALDIR[id] + "/" + b.id + ".json"), bibleNotes(LOCALDIR[id])]).then(function (got) {
+          var book = got[0], nb = got[1][b.id] || {};
           if (state.chapter !== ch) return;
-          ch.verses.forEach(function (x) { var t = book[String(x.c || state.c)] && book[String(x.c || state.c)][x.v]; if (t) { x.texts = x.texts || {}; x.texts[id] = t; } });
+          ch.verses.forEach(function (x) { var t = book[String(x.c || state.c)] && book[String(x.c || state.c)][x.v]; if (t) { x.texts = x.texts || {}; x.texts[id] = t; var n = nb[(x.c || state.c) + ":" + x.v]; if (n) { x.notes = x.notes || {}; x.notes[id] = n; } } });
           ch.live = ch.live || {}; ch.live[id] = true;
         }).catch(function () { return viaApi(id); });
       }
@@ -1794,7 +1798,7 @@
       ids.forEach(function (id) {
         var t = x.texts && x.texts[id];
         html.push('<div class="pcell' + (t ? "" : " missing") + '" role="cell" dir="auto" data-tr="' + esc(id) + '"><span class="tl">' + esc(trShort(id)) + "</span>" +
-          (t ? esc(t) : esc(T("notAvail"))) + "</div>");
+          (t ? esc(t) + fnHtml(x, id) : esc(T("notAvail"))) + "</div>");
       });
       if (state.allIL) {
         var ws = wordsFor(x);
@@ -1847,7 +1851,7 @@
     setRefBox();   /* [MODES] "Read all of …" links */
     var ids = trList();
     $("curTexts").innerHTML = vo ? ids.filter(function (id) { return vo.texts && vo.texts[id]; }).map(function (id) {
-      return '<span class="t" dir="auto" data-tr="' + esc(id) + '"><span class="tlabel">' + esc(trShort(id)) + trX(id, ids) + "</span>" + esc(vo.texts[id]) + "</span>";
+      return '<span class="t" dir="auto" data-tr="' + esc(id) + '"><span class="tlabel">' + esc(trShort(id)) + trX(id, ids) + "</span>" + esc(vo.texts[id]) + fnHtml(vo, id) + "</span>";
     }).join("") : "";
     applyDictLinks();
     renderCurExtra();
