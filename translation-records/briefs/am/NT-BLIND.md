@@ -1,0 +1,7 @@
+# Blind quality check of the Amharic New Testament
+You have not seen this text; do not read logs, reviews, section glossaries or drafts. Read README.md, out/am/_glossary.md only.
+1. Your 250 verses are drawn already (seed 20261226, 500 in all): tools/blind/sample<N>.tsv, N = your number. Another judge has the other half; do not compare notes.
+2. For each, FIRST write in one line what the Amharic says to a native hearer who knows no Greek; THEN compare with ORIG in source/ (BSB, KJV as guides), as a strict critic, before changing anything: omission, addition, wrong sense, wrong term, wrong person, number or referent, grammar, unnatural or comic Amharic, punctuation. KJV-only passages listed in kjv-passages/items.json belong in the text.
+3. Record every fault in out/am/_blind_NT-<N>.md: reference, fault, severity (serious = changes doctrine or reverses the sense; moderate = meaning altered, a wrong key term, or a clear grammar fault that misleads; minor = style, spelling, punctuation, slight nuance) and correction. Report honestly, neither harsher nor softer. Count also verses that are correct but unnatural.
+4. Only when every verse is judged and recorded, fix the faults; for any kind that could repeat, search the whole NT and fix the repeats (count them).
+5. tools/check.py and tools/like.py on changed books. No agents, no git, nothing on the website; open no Amharic Bible. Final reply under 120 words: counts by severity out of 250, repeats, worst kinds, how far you trust your own ear for Amharic.

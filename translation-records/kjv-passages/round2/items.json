@@ -1,0 +1,122 @@
+[
+ {
+  "ref": "Mrk 6:36",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "for they have nothing to eat",
+  "add_greek": "τί γὰρ φάγωσιν οὐκ ἔχουσιν",
+  "kjv": "Send them away, that they may go into the country round about, and into the villages, and buy themselves bread: for they have nothing to eat.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 9:38",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and he followeth not us",
+  "add_greek": "ὃς οὐκ ἀκολουθεῖ ἡμῖν",
+  "kjv": "And John answered him, saying, Master, we saw one casting out devils in thy name, and he followeth not us: and we forbad him, because he followeth not us.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 11:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and strawed them in the way",
+  "add_greek": "καὶ ἐστρώννυον εἰς τὴν ὁδόν",
+  "kjv": "And many spread their garments in the way: and others cut down branches off the trees, and strawed them in the way.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 14:19",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and another said, Is it I?",
+  "add_greek": "καὶ ἄλλος, Μήτι ἐγώ;",
+  "kjv": "And they began to be sorrowful, and to say unto him one by one, Is it I? and another said, Is it I?",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 8:54",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "he put them all out, and",
+  "add_greek": "ἐκβαλὼν ἔξω πάντας, καί",
+  "kjv": "And he put them all out, and took her by the hand, and called, saying, Maid, arise.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 20:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Why tempt ye me?",
+  "add_greek": "Τί με πειράζετε;",
+  "kjv": "But he perceived their craftiness, and said unto them, Why tempt ye me?",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 20:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "took her to wife, and he died childless",
+  "add_greek": "ἔλαβεν ... τὴν γυναῖκα, καὶ οὗτος ἀπέθανεν ἄτεκνος",
+  "kjv": "And the second took her to wife, and he died childless.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 7:37",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "the Lord ... him shall ye hear",
+  "add_greek": "Κύριος ... αὐτοῦ ἀκούσεσθε",
+  "kjv": "This is that Moses, which said unto the children of Israel, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 20:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "none of these things move me, neither ... with joy",
+  "add_greek": "λόγον ποιοῦμαι, οὐδὲ ἔχω ... μετὰ χαρᾶς",
+  "kjv": "But none of these things move me, neither count I my life dear unto myself, so that I might finish my course with joy, and the ministry, which I have received of the Lord Jesus, to testify the gospel of the grace of God.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 21:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the multitude must needs come together",
+  "add_greek": "πάντως δεῖ πλῆθος συνελθεῖν",
+  "kjv": "What is it therefore? the multitude must needs come together: for they will hear that thou art come.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Heb 11:13",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "and were persuaded of them",
+  "add_greek": "καὶ πεισθέντες",
+  "kjv": "These all died in faith, not having received the promises, but having seen them afar off, and were persuaded of them, and embraced them, and confessed that they were strangers and pilgrims on the earth.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rev 2:15",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "which thing I hate",
+  "add_greek": "ὃ μισῶ",
+  "kjv": "So hast thou also them that hold the doctrine of the Nicolaitans, which thing I hate.",
+  "tier": 1,
+  "new": true
+ }
+]

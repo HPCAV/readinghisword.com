@@ -1,0 +1,93 @@
+{
+ "templates": {
+  "V_early": "Käbir irki golýazmalarda bu aýat ýok.",
+  "V_most": "Grek golýazmalarynyň köpüsinde bu aýat ýok.",
+  "W_early": "Käbir irki golýazmalarda {X} diýen sözler ýok.",
+  "W_most": "Grek golýazmalarynyň köpüsinde {X} diýen sözler ýok.",
+  "Mrk16": "Iň irki golýazmalaryň käbirinde 16:9–20 aýatlar ýok.",
+  "Jhn8": "Iň irki golýazmalarda 7:53–8:11 aýatlar ýok.",
+  "Luk22": "Käbir irki golýazmalarda 43-nji we 44-nji aýatlar ýok."
+ },
+ "verses": {
+  "Mrk 6:36": {
+   "text": "Olary goýber, goý, töwerekdäki obalara we kentlere gidip, özlerine çörek satyn alsynlar, çünki olaryň iýere zatlary ýok» diýdiler.",
+   "added": [
+    "çünki olaryň iýere zatlary ýok"
+   ],
+   "why": "longer Greek has ἄρτους (KJV bread) where the short text has 'something to eat'; also avoids saying it twice"
+  },
+  "Mrk 9:38": {
+   "text": "Ýahýa Oňa: «Mugallym, biz Seniň adyň bilen jynlary kowýan, biziň yzymyza eýermeýän birini gördük we oňa päsgel berdik, çünki ol biziň yzymyza eýermeýärdi» diýdi.",
+   "added": [
+    "biziň yzymyza eýermeýän"
+   ]
+  },
+  "Mrk 11:8": {
+   "text": "Köpler donlaryny ýola ýazdylar, beýlekiler bolsa meýdanlardan kesen ýaprakly şahalaryny ýola ýazdylar.",
+   "added": [
+    "ýola ýazdylar"
+   ],
+   "why": "the live verse already has the words (its second «ýola ýazdylar»); text kept"
+  },
+  "Mrk 14:19": {
+   "text": "Olar gynanyp, biri-biriniň yzyndan Oňa: «Ol men däldirin-dä?» diýip başladylar. Başga biri hem: «Ol men däldirin-dä?» diýdi.",
+   "added": [
+    "Başga biri hem: «Ol men däldirin-dä?» diýdi"
+   ]
+  },
+  "Luk 8:54": {
+   "text": "Emma Isa hemmesini daşaryk çykaryp, onuň elinden tutup: «Çaga, tur!» diýip gygyrdy.",
+   "added": [
+    "hemmesini daşaryk çykaryp"
+   ]
+  },
+  "Luk 20:23": {
+   "text": "Emma Isa olaryň hilesini duýup, olara: «Näme üçin Meni synaýarsyňyz?» diýdi.",
+   "added": [
+    "Näme üçin Meni synaýarsyňyz?"
+   ],
+   "why": "diýdi closes the speech, which now ends in this verse"
+  },
+  "Luk 20:30": {
+   "text": "Ikinjisi şol aýaly aldy, ol hem çagasyz öldi,",
+   "added": [
+    "şol aýaly aldy, ol hem çagasyz öldi"
+   ]
+  },
+  "Act 7:37": {
+   "text": "Ysraýyl ogullaryna: \"Hudaýyňyz Reb siziň üçin doganlaryňyzyň arasyndan meniň ýaly bir Pygamber çykarar. Ony diňläň\" diýen Musa şudur.",
+   "added": [
+    "Reb",
+    "Ony diňläň"
+   ],
+   "why": "'the Lord your God': Hudaý becomes Hudaýyňyz, as in Act 3:22"
+  },
+  "Act 20:24": {
+   "text": "Emma men bularyň hiç birini hasaba almaýaryn, janymy özüm üçin hiç zatça hem gymmatly görmeýärin, diňe şatlyk bilen ýaryşymy we Reb Isadan alan hyzmatymy – Hudaýyň merhemetiniň Hoş Habaryna şaýatlyk etmegi tamamlasam bolýar.",
+   "added": [
+    "bularyň hiç birini hasaba almaýaryn",
+    "şatlyk bilen"
+   ]
+  },
+  "Act 21:22": {
+   "text": "Onda näme etmeli? Köpçülik hökman ýygnanmaly bolar, çünki olar seniň gelendigiňi eşiderler.",
+   "added": [
+    "Köpçülik",
+    "ýygnanmaly bolar, çünki"
+   ],
+   "why": "in the longer Greek πάντως (hökman) goes with 'must come together'"
+  },
+  "Heb 11:13": {
+   "text": "Bularyň hemmesi iman bilen öldüler. Olar wada berlen zatlary almadylar, emma olary uzakdan görüp, olara ynanyp, salamladylar we ýer ýüzünde keseki hem gelmişekdiklerini ykrar etdiler.",
+   "added": [
+    "olara ynanyp"
+   ]
+  },
+  "Rev 2:15": {
+   "text": "Edil şonuň ýaly, sende hem nikolaýçylaryň taglymatyny tutýanlar bar. Men ony ýigrenýärin.",
+   "added": [
+    "Men ony ýigrenýärin"
+   ]
+  }
+ }
+}

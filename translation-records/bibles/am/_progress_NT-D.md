@@ -1,0 +1,74 @@
+# Progress NT-D (Rom, 1Co, 2Co, Gal, Eph, Php, Col)
+- Rom 1 done
+- Rom 2 done
+- Rom 3 done
+- Rom 4 done
+- Rom 5 done
+- Rom 6 done
+- Rom 7 done
+- Rom 8 done
+- Rom 9 done
+- Rom 10 done
+- Rom 11 done
+- Rom 12 done
+- Rom 13 done
+- Rom 14 done
+- Rom 15 done
+- Rom 16 done
+- 1Co 1 done
+- 1Co 2 done
+- 1Co 3 done
+- 1Co 4 done
+- 1Co 5 done
+- 1Co 6 done
+- 1Co 7 done
+- 1Co 8 done
+- 1Co 9 done
+- 1Co 10 done
+- 1Co 11 done
+- 1Co 12 done
+- 1Co 13 done
+- 1Co 14 done
+- 1Co 15 done
+- 1Co 16 done
+- 2Co 1 done
+- 2Co 2 done
+- 2Co 3 done
+- 2Co 4 done
+- 2Co 5 done
+- 2Co 6 done
+- 2Co 7 done
+- 2Co 8 done
+- 2Co 9 done
+- 2Co 10 done
+- 2Co 11 done
+- 2Co 12 done
+- 2Co 13 done
+- Gal 1 done
+- Gal 2 done
+- Gal 3 done
+- Gal 4 done
+- Gal 5 done
+- Gal 6 done
+- Eph 1 done
+- Eph 2 done
+- Eph 3 done
+- Eph 4 done
+- Eph 5 done
+- Eph 6 done
+- Php 1 done
+- Php 2 done
+- Php 3 done
+- Php 4 done
+- Col 1 done
+- Col 2 done
+- Col 3 done
+- Col 4 done
+- Rom reread once in Amharic, corrected
+- 1Co reread once in Amharic, corrected
+- 2Co reread once in Amharic, corrected
+- Gal reread once in Amharic, corrected
+- Eph reread once in Amharic, corrected
+- Php reread once in Amharic, corrected
+- Col reread once in Amharic, corrected
+ALL SEVEN BOOKS DONE; notes and glossary written.

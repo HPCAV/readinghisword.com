@@ -1,0 +1,85 @@
+{
+ "templates": {
+  "V_early": "Baʼzi qadimgi qoʻlyozmalarda bu oyat yoʻq.",
+  "V_most": "Koʻpchilik yunoncha qoʻlyozmalarda bu oyat yoʻq.",
+  "W_early": "Baʼzi qadimgi qoʻlyozmalarda {X} soʻzlari yoʻq.",
+  "W_most": "Koʻpchilik yunoncha qoʻlyozmalarda {X} soʻzlari yoʻq.",
+  "Mrk16": "Eng qadimgi qoʻlyozmalarning baʼzilarida 16:9–20 oyatlari yoʻq.",
+  "Jhn8": "Eng qadimgi qoʻlyozmalarda 7:53–8:11 oyatlari yoʻq.",
+  "Luk22": "Baʼzi qadimgi qoʻlyozmalarda 43- va 44-oyatlar yoʻq."
+ },
+ "verses": {
+  "Mrk 9:38": {
+   "text": "Yahyo Unga dedi: «Ustoz, biz Sening noming bilan jinlarni quvib chiqarayotgan, bizga ergashmaydigan bir kishini koʻrdik va uni toʻxtatmoqchi boʻldik, chunki u bizga ergashmaydi».",
+   "added": [
+    "bizga ergashmaydigan"
+   ]
+  },
+  "Mrk 11:8": {
+   "text": "Koʻpchilik yoʻlga choponlarini toʻshadi, boshqalar esa dalalardan kesib olgan shoxlarini yoʻlga toʻshadilar.",
+   "added": [
+    "yoʻlga toʻshadilar"
+   ],
+   "why": "The live verse already has the verb 'spread' (supplied); 'in the way' is added to it, and the verb stands for ἐστρώννυον"
+  },
+  "Mrk 14:19": {
+   "text": "Ular qaygʻurib, birin-ketin Unga: «Men emasdirman?» deya boshladilar. Boshqasi ham: «Men emasdirman?» dedi.",
+   "added": [
+    "Boshqasi ham: «Men emasdirman?» dedi"
+   ]
+  },
+  "Luk 8:54": {
+   "text": "Lekin U hammani tashqariga chiqarib, qizning qoʻlidan ushlab, xitob qildi: «Bolam, tur!»",
+   "added": [
+    "hammani tashqariga chiqarib"
+   ]
+  },
+  "Luk 20:23": {
+   "text": "U ularning hiylasini sezib, ularga dedi: «Nega Meni sinayapsizlar?»",
+   "added": [
+    "Nega Meni sinayapsizlar?"
+   ]
+  },
+  "Luk 20:30": {
+   "text": "Keyin ikkinchisi uni xotinlikka oldi va u ham farzandsiz oʻldi,",
+   "added": [
+    "uni xotinlikka oldi va u ham farzandsiz oʻldi"
+   ]
+  },
+  "Act 7:37": {
+   "text": "Isroil oʻgʻillariga: „Rabbiy Xudoyingiz sizlar uchun birodarlaringiz orasidan men kabi bir paygʻambarni chiqaradi. Uni eshitinglar“, degan Muso shudir.",
+   "added": [
+    "Rabbiy",
+    "Uni eshitinglar"
+   ],
+   "why": "KJV/TR 'the Lord your God', worded as in Act 3:22"
+  },
+  "Act 20:24": {
+   "text": "Lekin bularning hech biriga parvo qilmayman, jonimni ham oʻzim uchun qimmatli deb hisoblamayman, faqat yoʻlimni va Rabbiy Isodan olgan xizmatimni, Xudo inoyatining Xushxabariga guvohlik berishni quvonch bilan tugatsam, bas.",
+   "added": [
+    "bularning hech biriga parvo qilmayman",
+    "quvonch bilan"
+   ],
+   "why": "'also/neither' (οὐδέ) joins the second clause to the added one"
+  },
+  "Act 21:22": {
+   "text": "Endi nima qilish kerak? Koʻpchilikning yigʻilishi muqarrar, chunki ular sening kelganingni eshitadilar.",
+   "added": [
+    "Koʻpchilikning yigʻilishi muqarrar"
+   ],
+   "why": "In the longer Greek text πάντως ('certainly') belongs to the added clause, not to 'they will hear'; γάρ needs 'for'"
+  },
+  "Heb 11:13": {
+   "text": "Ularning hammasi vaʼdalarni olmay, imonda oʻldilar. Lekin ularni uzoqdan koʻrib, ularga amin boʻlib, olqishladilar va yer yuzida begona va musofir ekanliklarini tan oldilar.",
+   "added": [
+    "ularga amin boʻlib"
+   ]
+  },
+  "Rev 2:15": {
+   "text": "Shunga oʻxshab, senda ham nikolaychilarning taʼlimotini tutadiganlar bor. Men bundan nafratlanaman.",
+   "added": [
+    "Men bundan nafratlanaman"
+   ]
+  }
+ }
+}

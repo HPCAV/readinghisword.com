@@ -1,0 +1,5947 @@
+[
+ {
+  "ref": "Mat 1:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the king",
+  "add_greek": "ὁ βασιλεύς",
+  "kjv": "And Jesse begat David the king; and David the king begat Solomon of her that had been the wife of Urias;",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 1:25",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "her firstborn",
+  "add_greek": "αὐτῆς τὸν πρωτότοκον",
+  "kjv": "And knew her not till she had brought forth her firstborn son: and he called his name JESUS.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 2:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "lamentation, and",
+  "add_greek": "θρῆνος καί",
+  "kjv": "In Rama was there a voice heard, lamentation, and weeping, and great mourning, Rachel weeping for her children, and would not be comforted, because they are not.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 5:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "without a cause",
+  "add_greek": "εἰκῇ",
+  "kjv": "But I say unto you, That whosoever is angry with his brother without a cause shall be in danger of the judgment: and whosoever shall say to his brother, Raca, shall be in danger of the council: but whosoever shall say, Thou fool, shall be in danger of hell fire.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 5:27",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "by them of old time",
+  "add_greek": "τοῖς ἀρχαίοις",
+  "kjv": "Ye have heard that it was said by them of old time, Thou shalt not commit adultery:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 5:44",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "bless them that curse you, do good to them that hate you ... which despitefully use you, and",
+  "add_greek": "εὐλογεῖτε τοὺς καταρωμένους ὑμᾶς, καλῶς ποιεῖτε τοὺς μισοῦντας ὑμᾶς, ... ἐπηρεαζόντων ὑμᾶς, καὶ",
+  "kjv": "But I say unto you, Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you;",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 6:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "openly",
+  "add_greek": "ἐν τῷ φανερῷ",
+  "kjv": "That thine alms may be in secret: and thy Father which seeth in secret himself shall reward thee openly.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 6:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "openly",
+  "add_greek": "ἐν τῷ φανερῷ",
+  "kjv": "But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret; and thy Father which seeth in secret shall reward thee openly.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 6:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "For thine is the kingdom, and the power, and the glory, for ever. Amen.",
+  "add_greek": "ὅτι σοῦ ἐστιν ἡ βασιλεία καὶ ἡ δύναμις καὶ ἡ δόξα εἰς τοὺς αἰῶνας. ἀμήν.",
+  "kjv": "And lead us not into temptation, but deliver us from evil: For thine is the kingdom, and the power, and the glory, for ever. Amen.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 6:18",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "openly",
+  "add_greek": "ἐν τῷ φανερῷ",
+  "kjv": "That thou appear not unto men to fast, but unto thy Father which is in secret: and thy Father, which seeth in secret, shall reward thee openly.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 8:29",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus",
+  "add_greek": "Ἰησοῦ",
+  "kjv": "And, behold, they cried out, saying, What have we to do with thee, Jesus, thou Son of God? art thou come hither to torment us before the time?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 8:32",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the herd of",
+  "add_greek": "τὴν ἀγέλην τῶν χοίρων",
+  "kjv": "And he said unto them, Go. And when they were come out, they went into the herd of swine: and, behold, the whole herd of swine ran violently down a steep place into the sea, and perished in the waters.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 9:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to repentance",
+  "add_greek": "εἰς μετάνοιαν",
+  "kjv": "But go ye and learn what that meaneth, I will have mercy, and not sacrifice: for I am not come to call the righteous, but sinners to repentance.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 9:35",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "among the people",
+  "add_greek": "ἐν τῷ λαῷ",
+  "kjv": "And Jesus went about all the cities and villages, teaching in their synagogues, and preaching the gospel of the kingdom, and healing every sickness and every disease among the people.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 10:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Lebbeus, whose surname was",
+  "add_greek": "Λεββαῖος ὁ ἐπικληθείς",
+  "kjv": "Philip, and Bartholomew; Thomas, and Matthew the publican; James the son of Alpheus, and Lebbeus, whose surname was Thaddeus;",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 11:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "two of",
+  "add_greek": "δύο τῶν",
+  "kjv": "Now when John had heard in the prison the works of Christ, he sent two of his disciples,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 11:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to hear",
+  "add_greek": "ἀκούειν",
+  "kjv": "He that hath ears to hear, let him hear.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 12:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "blind and",
+  "add_greek": "τυφλὸν καί",
+  "kjv": "Then was brought unto him one possessed with a devil, blind, and dumb: and he healed him, insomuch that the blind and dumb both spake and saw.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 12:31",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "unto men",
+  "add_greek": "τοῖς ἀνθρώποις",
+  "kjv": "Wherefore I say unto you, All manner of sin and blasphemy shall be forgiven unto men: but the blasphemy against the Holy Ghost shall not be forgiven unto men.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 12:35",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "of the heart",
+  "add_greek": "τῆς καρδίας",
+  "kjv": "A good man out of the good treasure of the heart bringeth forth good things: and an evil man out of the evil treasure bringeth forth evil things.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 13:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to hear",
+  "add_greek": "ἀκούειν",
+  "kjv": "Who hath ears to hear, let him hear.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 13:43",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to hear",
+  "add_greek": "ἀκούειν",
+  "kjv": "Then shall the righteous shine forth as the sun in the kingdom of their Father. Who hath ears to hear, let him hear.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 13:44",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Again",
+  "add_greek": "Πάλιν",
+  "kjv": "Again, the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 13:51",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus saith unto them ... Lord",
+  "add_greek": "λέγει αὐτοῖς ὁ Ἰησοῦς ... Κύριε",
+  "kjv": "Jesus saith unto them, Have ye understood all these things? They say unto him, Yea, Lord.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 14:33",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "came and",
+  "add_greek": "ἐλθόντες",
+  "kjv": "Then they that were in the ship came and worshipped him, saying, Of a truth thou art the Son of God.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 15:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "draweth nigh unto me with their mouth, and",
+  "add_greek": "Ἐγγίζει μοι ... τῷ στόματι αὐτῶν, καὶ",
+  "kjv": "This people draweth nigh unto me with their mouth, and honoureth me with their lips; but their heart is far from me.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 16:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "O ye hypocrites",
+  "add_greek": "ὑποκριταί",
+  "kjv": "And in the morning, It will be foul weather to day: for the sky is red and lowring. O ye hypocrites, ye can discern the face of the sky; but can ye not discern the signs of the times?",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 16:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the prophet",
+  "add_greek": "τοῦ προφήτου",
+  "kjv": "A wicked and adulterous generation seeketh after a sign; and there shall no sign be given unto it, but the sign of the prophet Jonas. And he left them, and departed.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 16:20",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus",
+  "add_greek": "Ἰησοῦς",
+  "kjv": "Then charged he his disciples that they should tell no man that he was Jesus the Christ.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 17:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "first",
+  "add_greek": "πρῶτον",
+  "kjv": "And Jesus answered and said unto them, Elias truly shall first come, and restore all things.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 17:21",
+  "kind": "V",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "Howbeit this kind goeth not out but by prayer and fasting.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 18:11",
+  "kind": "V",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "For the Son of man is come to save that which was lost.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 18:26",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Lord",
+  "add_greek": "Κύριε",
+  "kjv": "The servant therefore fell down, and worshipped him, saying, Lord, have patience with me, and I will pay thee all.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 18:29",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "at his feet ... all",
+  "add_greek": "εἰς τοὺς πόδας αὐτοῦ ... πάντα",
+  "kjv": "And his fellowservant fell down at his feet, and besought him, saying, Have patience with me, and I will pay thee all.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 18:35",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "their trespasses",
+  "add_greek": "τὰ παραπτώματα αὐτῶν",
+  "kjv": "So likewise shall my heavenly Father do also unto you, if ye from your hearts forgive not every one his brother their trespasses.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 19:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and whoso marrieth her which is put away doth commit adultery",
+  "add_greek": "καὶ ὁ ἀπολελυμένην γαμήσας μοιχᾶται",
+  "kjv": "And I say unto you, Whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery: and whoso marrieth her which is put away doth commit adultery.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 19:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Good",
+  "add_greek": "ἀγαθέ",
+  "kjv": "And, behold, one came and said unto him, Good Master, what good thing shall I do, that I may have eternal life?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 19:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "that is, God",
+  "add_greek": "ὁ Θεός",
+  "kjv": "And he said unto him, Why callest thou me good? there is none good but one, that is, God: but if thou wilt enter into life, keep the commandments.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 19:20",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "from my youth up",
+  "add_greek": "ἐκ νεότητός μου",
+  "kjv": "The young man saith unto him, All these things have I kept from my youth up: what lack I yet?",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 20:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "idle",
+  "add_greek": "ἀργούς",
+  "kjv": "And about the eleventh hour he went out, and found others standing idle, and saith unto them, Why stand ye here all the day idle?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 20:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and whatsoever is right, that shall ye receive",
+  "add_greek": "καὶ ὃ ἐὰν ᾖ δίκαιον λήψεσθε",
+  "kjv": "They say unto him, Because no man hath hired us. He saith unto them, Go ye also into the vineyard; and whatsoever is right, that shall ye receive.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 20:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "for many be called, but few chosen",
+  "add_greek": "πολλοὶ γάρ εἰσι κλητοί, ὀλίγοι δὲ ἐκλεκτοί",
+  "kjv": "So the last shall be first, and the first last: for many be called, but few chosen.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 20:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and to be baptized with the baptism that I am baptized with",
+  "add_greek": "καὶ τὸ βάπτισμα ὃ ἐγὼ βαπτίζομαι βαπτισθῆναι",
+  "kjv": "But Jesus answered and said, Ye know not what ye ask. Are ye able to drink of the cup that I shall drink of, and to be baptized with the baptism that I am baptized with? They say unto him, We are able.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 20:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and be baptized with the baptism that I am baptized with",
+  "add_greek": "καὶ τὸ βάπτισμα ὃ ἐγὼ βαπτίζομαι βαπτισθήσεσθε",
+  "kjv": "And he saith unto them, Ye shall drink indeed of my cup, and be baptized with the baptism that I am baptized with: but to sit on my right hand, and on my left, is not mine to give, but it shall be given to them for whom it is prepared of my Father.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 21:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "All",
+  "add_greek": "ὅλον",
+  "kjv": "All this was done, that it might be fulfilled which was spoken by the prophet, saying,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 21:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of God",
+  "add_greek": "τοῦ Θεοῦ",
+  "kjv": "And Jesus went into the temple of God, and cast out all them that sold and bought in the temple, and overthrew the tables of the moneychangers, and the seats of them that sold doves,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 22:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "when the king heard thereof",
+  "add_greek": "Ἀκούσας",
+  "kjv": "But when the king heard thereof, he was wroth: and he sent forth his armies, and destroyed those murderers, and burned up their city.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 22:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and take him away",
+  "add_greek": "ἄρατε αὐτὸν καί",
+  "kjv": "Then said the king to the servants, Bind him hand and foot, and take him away, and cast him into outer darkness; there shall be weeping and gnashing of teeth.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 22:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of God",
+  "add_greek": "τοῦ Θεοῦ",
+  "kjv": "For in the resurrection they neither marry, nor are given in marriage, but are as the angels of God in heaven.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 23:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "observe",
+  "add_greek": "τηρεῖν",
+  "kjv": "All therefore whatsoever they bid you observe, that observe and do; but do not ye after their works: for they say, and do not.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 23:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of their garments",
+  "add_greek": "τῶν ἱματίων αὐτῶν",
+  "kjv": "But all their works they do for to be seen of men: they make broad their phylacteries, and enlarge the borders of their garments,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 23:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Rabbi",
+  "add_greek": "ῥαββί",
+  "kjv": "And greetings in the markets, and to be called of men, Rabbi, Rabbi.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 23:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "even Christ",
+  "add_greek": "ὁ Χριστός",
+  "kjv": "But be not ye called Rabbi: for one is your Master, even Christ; and all ye are brethren.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 23:14",
+  "kind": "V",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "Woe unto you, scribes and Pharisees, hypocrites! for ye devour widows’ houses, and for a pretence make long prayer: therefore ye shall receive the greater damnation.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 23:19",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "fools and",
+  "add_greek": "μωροὶ καί",
+  "kjv": "Ye fools and blind: for whether is greater, the gift, or the altar that sanctifieth the gift?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 24:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "all",
+  "add_greek": "πάντα",
+  "kjv": "And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 24:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and pestilences",
+  "add_greek": "καὶ λοιμοί",
+  "kjv": "For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 24:48",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "his coming",
+  "add_greek": "ἐλθεῖν",
+  "kjv": "But and if that evil servant shall say in his heart, My lord delayeth his coming;",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 25:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "cometh",
+  "add_greek": "ἔρχεται",
+  "kjv": "And at midnight there was a cry made, Behold, the bridegroom cometh; go ye out to meet him.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 25:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "wherein the Son of man cometh",
+  "add_greek": "ἐν ᾗ ὁ υἱὸς τοῦ ἀνθρώπου ἔρχεται",
+  "kjv": "Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 25:20",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "beside them",
+  "add_greek": "ἐπ’ αὐτοῖς",
+  "kjv": "And so he that had received five talents came and brought other five talents, saying, Lord, thou deliveredst unto me five talents: behold, I have gained beside them five talents more.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 25:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "beside them",
+  "add_greek": "ἐπ’ αὐτοῖς",
+  "kjv": "He also that had received two talents came and said, Lord, thou deliveredst unto me two talents: behold, I have gained two other talents beside them.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 25:31",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "holy",
+  "add_greek": "ἅγιοι",
+  "kjv": "When the Son of man shall come in his glory, and all the holy angels with him, then shall he sit upon the throne of his glory:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 26:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and the scribes",
+  "add_greek": "καὶ οἱ γραμματεῖς",
+  "kjv": "Then assembled together the chief priests, and the scribes, and the elders of the people, unto the palace of the high priest, who was called Caiaphas,",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 26:28",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "new",
+  "add_greek": "καινῆς",
+  "kjv": "For this is my blood of the new testament, which is shed for many for the remission of sins.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 26:42",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "from me",
+  "add_greek": "ἀπ’ ἐμοῦ",
+  "kjv": "He went away again the second time, and prayed, saying, O my Father, if this cup may not pass away from me, except I drink it, thy will be done.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 26:55",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "with you",
+  "add_greek": "πρὸς ὑμᾶς",
+  "kjv": "In that same hour said Jesus to the multitudes, Are ye come out as against a thief with swords and staves for to take me? I sat daily with you teaching in the temple, and ye laid no hold on me.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 26:59",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and elders",
+  "add_greek": "καὶ οἱ πρεσβύτεροι",
+  "kjv": "Now the chief priests, and elders, and all the council, sought false witness against Jesus, to put him to death;",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 26:60",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "yet found they none ... false witnesses",
+  "add_greek": "οὐχ εὗρον ... ψευδομάρτυρες",
+  "kjv": "But found none: yea, though many false witnesses came, yet found they none. At the last came two false witnesses,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 27:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Pontius",
+  "add_greek": "Ποντίῳ",
+  "kjv": "And when they had bound him, they led him away, and delivered him to Pontius Pilate the governor.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mat 27:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "just",
+  "add_greek": "τοῦ δικαίου",
+  "kjv": "When Pilate saw that he could prevail nothing, but that rather a tumult was made, he took water, and washed his hands before the multitude, saying, I am innocent of the blood of this just person: see ye to it.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 27:35",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "that it might be fulfilled which was spoken by the prophet, They parted my garments among them, and upon my vesture did they cast lots",
+  "add_greek": "ἵνα πληρωθῇ τὸ ῥηθὲν ὑπὸ τοῦ προφήτου, Διεμερίσαντο τὰ ἱμάτιά μου ἑαυτοῖς, καὶ ἐπὶ τὸν ἱματισμόν μου ἔβαλον κλῆρον",
+  "kjv": "And they crucified him, and parted his garments, casting lots: that it might be fulfilled which was spoken by the prophet, They parted my garments among them, and upon my vesture did they cast lots.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 27:64",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "by night",
+  "add_greek": "νυκτός",
+  "kjv": "Command therefore that the sepulchre be made sure until the third day, lest his disciples come by night, and steal him away, and say unto the people, He is risen from the dead: so the last error shall be worse than the first.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 28:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "from the door",
+  "add_greek": "ἀπὸ τῆς θύρας",
+  "kjv": "And, behold, there was a great earthquake: for the angel of the Lord descended from heaven, and came and rolled back the stone from the door, and sat upon it.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 28:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Lord",
+  "add_greek": "ὁ Κύριος",
+  "kjv": "He is not here: for he is risen, as he said. Come, see the place where the Lord lay.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mat 28:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "And as they went to tell his disciples",
+  "add_greek": "ὡς δὲ ἐπορεύοντο ἀπαγγεῖλαι τοῖς μαθηταῖς αὐτοῦ",
+  "kjv": "And as they went to tell his disciples, behold, Jesus met them, saying, All hail. And they came and held him by the feet, and worshipped him.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mat 28:20",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 1:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "before thee",
+  "add_greek": "ἔμπροσθέν σου",
+  "kjv": "As it is written in the prophets, Behold, I send my messenger before thy face, which shall prepare thy way before thee.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 1:14",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of the kingdom",
+  "add_greek": "τῆς βασιλείας",
+  "kjv": "Now after that John was put in prison, Jesus came into Galilee, preaching the gospel of the kingdom of God,",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 1:19",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "thence",
+  "add_greek": "ἐκεῖθεν",
+  "kjv": "And when he had gone a little further thence, he saw James the son of Zebedee, and John his brother, who also were in the ship mending their nets.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 1:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Let us alone",
+  "add_greek": "Ἔα",
+  "kjv": "Saying, Let us alone; what have we to do with thee, thou Jesus of Nazareth? art thou come to destroy us? I know thee who thou art, the Holy One of God.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 1:31",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "immediately",
+  "add_greek": "εὐθέως",
+  "kjv": "And he came and took her by the hand, and lifted her up; and immediately the fever left her, and she ministered unto them.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 1:42",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "as soon as he had spoken",
+  "add_greek": "εἰπόντος αὐτοῦ",
+  "kjv": "And as soon as he had spoken, immediately the leprosy departed from him, and he was cleansed.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 2:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "straightway",
+  "add_greek": "εὐθέως",
+  "kjv": "And straightway many were gathered together, insomuch that there was no room to receive them, no, not so much as about the door: and he preached the word unto them.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 2:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and drinketh",
+  "add_greek": "καὶ πίνει",
+  "kjv": "And when the scribes and Pharisees saw him eat with publicans and sinners, they said unto his disciples, How is it that he eateth and drinketh with publicans and sinners?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 2:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to repentance",
+  "add_greek": "εἰς μετάνοιαν",
+  "kjv": "When Jesus heard it, he saith unto them, They that are whole have no need of the physician, but they that are sick: I came not to call the righteous, but sinners to repentance.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 2:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "new",
+  "add_greek": "ὁ νέος",
+  "kjv": "And no man putteth new wine into old bottles: else the new wine doth burst the bottles, and the wine is spilled, and the bottles will be marred: but new wine must be put into new bottles.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 3:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "whole as the other",
+  "add_greek": "ὑγιὴς ὡς ἡ ἄλλη",
+  "kjv": "And when he had looked round about on them with anger, being grieved for the hardness of their hearts, he saith unto the man, Stretch forth thine hand. And he stretched it out: and his hand was restored whole as the other.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 3:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to heal sicknesses, and",
+  "add_greek": "θεραπεύειν τὰς νόσους, καί",
+  "kjv": "And to have power to heal sicknesses, and to cast out devils:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 4:4",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "of the air",
+  "add_greek": "τοῦ οὐρανοῦ",
+  "kjv": "And it came to pass, as he sowed, some fell by the way side, and the fowls of the air came and devoured it up.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 4:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to know",
+  "add_greek": "γνῶναι",
+  "kjv": "And he said unto them, Unto you it is given to know the mystery of the kingdom of God: but unto them that are without, all these things are done in parables:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 4:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "their sins",
+  "add_greek": "τὰ ἁμαρτήματα",
+  "kjv": "That seeing they may see, and not perceive; and hearing they may hear, and not understand; lest at any time they should be converted, and their sins should be forgiven them.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 4:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in their hearts",
+  "add_greek": "ἐν ταῖς καρδίαις αὐτῶν",
+  "kjv": "And these are they by the way side, where the word is sown; but when they have heard, Satan cometh immediately, and taketh away the word that was sown in their hearts.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 4:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "likewise",
+  "add_greek": "ὁμοίως",
+  "kjv": "And these are they likewise which are sown on stony ground; who, when they have heard the word, immediately receive it with gladness;",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 4:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "unto you that hear",
+  "add_greek": "τοῖς ἀκούουσιν",
+  "kjv": "And he said unto them, Take heed what ye hear: with what measure ye mete, it shall be measured to you: and unto you that hear shall more be given.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 5:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "all",
+  "add_greek": "πάντες",
+  "kjv": "And all the devils besought him, saying, Send us into the swine, that we may enter into them.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 5:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "forthwith",
+  "add_greek": "εὐθέως",
+  "kjv": "And forthwith Jesus gave them leave. And the unclean spirits went out, and entered into the swine: and the herd ran violently down a steep place into the sea, (they were about two thousand;) and were choked in the sea.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 5:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "behold",
+  "add_greek": "ἰδού",
+  "kjv": "And, behold, there cometh one of the rulers of the synagogue, Jairus by name; and when he saw him, he fell at his feet,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 5:36",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "As soon as",
+  "add_greek": "εὐθέως",
+  "kjv": "As soon as Jesus heard the word that was spoken, he saith unto the ruler of the synagogue, Be not afraid, only believe.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 5:40",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "lying",
+  "add_greek": "ἀνακείμενον",
+  "kjv": "And they laughed him to scorn. But when he had put them all out, he taketh the father and the mother of the damsel, and them that were with him, and entereth in where the damsel was lying.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 6:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Verily I say unto you, It shall be more tolerable for Sodom and Gomorrha in the day of judgment, than for that city.",
+  "add_greek": "ἀμὴν λέγω ὑμῖν, ἀνεκτότερον ἔσται Σοδόμοις ἢ Γομόρροις ἐν ἡμέρᾳ κρίσεως, ἢ τῇ πόλει ἐκείνῃ.",
+  "kjv": "And whosoever shall not receive you, nor hear you, when ye depart thence, shake off the dust under your feet for a testimony against them. Verily I say unto you, It shall be more tolerable for Sodom and Gomorrha in the day of judgment, than for that city.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 6:33",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and came together unto him",
+  "add_greek": "καὶ συνῆλθον πρὸς αὐτόν",
+  "kjv": "And the people saw them departing, and many knew him, and ran afoot thither out of all cities, and outwent them, and came together unto him.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 6:36",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "for they have nothing to eat",
+  "add_greek": "τί γὰρ φάγωσιν οὐκ ἔχουσιν",
+  "kjv": "Send them away, that they may go into the country round about, and into the villages, and buy themselves bread: for they have nothing to eat.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 6:44",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "about",
+  "add_greek": "ὡσεί",
+  "kjv": "And they that did eat of the loaves were about five thousand men.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 6:51",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and wondered",
+  "add_greek": "καὶ ἐθαύμαζον",
+  "kjv": "And he went up unto them into the ship; and the wind ceased: and they were sore amazed in themselves beyond measure, and wondered.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 7:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "they found fault",
+  "add_greek": "ἐμέμψαντο",
+  "kjv": "And when they saw some of his disciples eat bread with defiled, that is to say, with unwashen, hands, they found fault.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 7:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "as the washing of pots and cups: and many other such like things ye do",
+  "add_greek": "βαπτισμοὺς ξεστῶν καὶ ποτηρίων, καὶ ἄλλα παρόμοια τοιαῦτα πολλὰ ποιεῖτε",
+  "kjv": "For laying aside the commandment of God, ye hold the tradition of men, as the washing of pots and cups: and many other such like things ye do.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 7:16",
+  "kind": "V",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "If any man have ears to hear, let him hear.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 7:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and Sidon",
+  "add_greek": "καὶ Σιδῶνος",
+  "kjv": "And from thence he arose, and went into the borders of Tyre and Sidon, and entered into an house, and would have no man know it: but he could not be hid.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 8:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "they that had eaten",
+  "add_greek": "οἱ φαγόντες",
+  "kjv": "And they that had eaten were about four thousand: and he sent them away.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 8:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "yet",
+  "add_greek": "ἔτι",
+  "kjv": "And when Jesus knew it, he saith unto them, Why reason ye, because ye have no bread? perceive ye not yet, neither understand? have ye your heart yet hardened?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 8:26",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "nor tell it to any in the town",
+  "add_greek": "μηδὲ εἴπῃς τινὶ ἐν τῇ κώμῃ",
+  "kjv": "And he sent him away to his house, saying, Neither go into the town, nor tell it to any in the town.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 9:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "as snow",
+  "add_greek": "ὡς χιών",
+  "kjv": "And his raiment became shining, exceeding white as snow; so as no fuller on earth can white them.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 9:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the scribes",
+  "add_greek": "τοὺς γραμματεῖς",
+  "kjv": "And he asked the scribes, What question ye with them?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 9:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "believe",
+  "add_greek": "πιστεῦσαι",
+  "kjv": "Jesus said unto him, If thou canst believe, all things are possible to him that believeth.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 9:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "with tears, Lord",
+  "add_greek": "μετὰ δακρύων ... Κύριε",
+  "kjv": "And straightway the father of the child cried out, and said with tears, Lord, I believe; help thou mine unbelief.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 9:29",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and fasting",
+  "add_greek": "καὶ νηστείᾳ",
+  "kjv": "And he said unto them, This kind can come forth by nothing, but by prayer and fasting.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 9:38",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and he followeth not us",
+  "add_greek": "ὃς οὐκ ἀκολουθεῖ ἡμῖν",
+  "kjv": "And John answered him, saying, Master, we saw one casting out devils in thy name, and he followeth not us: and we forbad him, because he followeth not us.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 9:44",
+  "kind": "V",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "Where their worm dieth not, and the fire is not quenched.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 9:45",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "into the fire that never shall be quenched",
+  "add_greek": "εἰς τὸ πῦρ τὸ ἄσβεστον",
+  "kjv": "And if thy foot offend thee, cut it off: it is better for thee to enter halt into life, than having two feet to be cast into hell, into the fire that never shall be quenched:",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 9:46",
+  "kind": "V",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "Where their worm dieth not, and the fire is not quenched.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 9:47",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "fire",
+  "add_greek": "τοῦ πυρός",
+  "kjv": "And if thine eye offend thee, pluck it out: it is better for thee to enter into the kingdom of God with one eye, than having two eyes to be cast into hell fire:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 9:49",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and every sacrifice shall be salted with salt",
+  "add_greek": "καὶ πᾶσα θυσία ἁλὶ ἁλισθήσεται",
+  "kjv": "For every one shall be salted with fire, and every sacrifice shall be salted with salt.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 10:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "take up the cross, and",
+  "add_greek": "ἄρας τὸν σταυρόν",
+  "kjv": "Then Jesus beholding him loved him, and said unto him, One thing thou lackest: go thy way, sell whatsoever thou hast, and give to the poor, and thou shalt have treasure in heaven: and come, take up the cross, and follow me.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 10:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "for them that trust in riches",
+  "add_greek": "τοὺς πεποιθότας ἐπὶ τοῖς χρήμασιν",
+  "kjv": "And the disciples were astonished at his words. But Jesus answereth again, and saith unto them, Children, how hard is it for them that trust in riches to enter into the kingdom of God!",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 10:29",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "or wife",
+  "add_greek": "ἢ γυναῖκα",
+  "kjv": "And Jesus answered and said, Verily I say unto you, There is no man that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my sake, and the gospel’s,",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 11:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and strawed them in the way",
+  "add_greek": "καὶ ἐστρώννυον εἰς τὴν ὁδόν",
+  "kjv": "And many spread their garments in the way: and others cut down branches off the trees, and strawed them in the way.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 11:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in the name of the Lord",
+  "add_greek": "ἐν ὀνόματι Κυρίου",
+  "kjv": "Blessed be the kingdom of our father David, that cometh in the name of the Lord: Hosanna in the highest.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 11:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "whatsoever he saith",
+  "add_greek": "ὃ ἐὰν εἴπῃ",
+  "kjv": "For verily I say unto you, That whosoever shall say unto this mountain, Be thou removed, and be thou cast into the sea; and shall not doubt in his heart, but shall believe that those things which he saith shall come to pass; he shall have whatsoever he saith.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 11:26",
+  "kind": "V",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "But if ye do not forgive, neither will your Father which is in heaven forgive your trespasses.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 12:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "at him they cast stones ... sent him away",
+  "add_greek": "λιθοβολήσαντες ... ἀπέστειλαν",
+  "kjv": "And again he sent unto them another servant; and at him they cast stones, and wounded him in the head, and sent him away shamefully handled.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 12:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "had her",
+  "add_greek": "ἔλαβον αὐτήν",
+  "kjv": "And the seven had her, and left no seed: last of all the woman died also.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 12:29",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of all the commandments",
+  "add_greek": "πασῶν τῶν ἐντολῶν",
+  "kjv": "And Jesus answered him, The first of all the commandments is, Hear, O Israel; The Lord our God is one Lord:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 12:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "this is the first commandment",
+  "add_greek": "αὕτη πρώτη ἐντολή",
+  "kjv": "And thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind, and with all thy strength: this is the first commandment.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 12:31",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "like",
+  "add_greek": "ὁμοία",
+  "kjv": "And the second is like, namely this, Thou shalt love thy neighbour as thyself. There is none other commandment greater than these.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 12:33",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and with all the soul",
+  "add_greek": "καὶ ἐξ ὅλης τῆς ψυχῆς",
+  "kjv": "And to love him with all the heart, and with all the understanding, and with all the soul, and with all the strength, and to love his neighbour as himself, is more than all whole burnt offerings and sacrifices.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 13:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and troubles",
+  "add_greek": "καὶ ταραχαί",
+  "kjv": "For nation shall rise against nation, and kingdom against kingdom: and there shall be earthquakes in divers places, and there shall be famines and troubles: these are the beginnings of sorrows.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 13:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "neither do ye premeditate",
+  "add_greek": "μηδὲ μελετᾶτε",
+  "kjv": "But when they shall lead you, and deliver you up, take no thought beforehand what ye shall speak, neither do ye premeditate: but whatsoever shall be given you in that hour, that speak ye: for it is not ye that speak, but the Holy Ghost.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 13:14",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "spoken of by Daniel the prophet",
+  "add_greek": "τὸ ῥηθὲν ὑπὸ Δανιὴλ τοῦ προφήτου",
+  "kjv": "But when ye shall see the abomination of desolation, spoken of by Daniel the prophet, standing where it ought not, (let him that readeth understand,) then let them that be in Judea flee to the mountains:",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 13:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "into the house",
+  "add_greek": "εἰς τὴν οἰκίαν",
+  "kjv": "And let him that is on the housetop not go down into the house, neither enter therein, to take any thing out of his house:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 13:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "your flight",
+  "add_greek": "ἡ φυγὴ ὑμῶν",
+  "kjv": "And pray ye that your flight be not in the winter.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 13:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "behold",
+  "add_greek": "ἰδού",
+  "kjv": "But take ye heed: behold, I have foretold you all things.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 13:33",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and pray",
+  "add_greek": "καὶ προσεύχεσθε",
+  "kjv": "Take ye heed, watch and pray: for ye know not when the time is.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 14:19",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and another said, Is it I?",
+  "add_greek": "καὶ ἄλλος, Μήτι ἐγώ;",
+  "kjv": "And they began to be sorrowful, and to say unto him one by one, Is it I? and another said, Is it I?",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 14:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "eat",
+  "add_greek": "φάγετε",
+  "kjv": "And as they did eat, Jesus took bread, and blessed, and brake it, and gave to them, and said, Take, eat: this is my body.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 14:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "new",
+  "add_greek": "καινῆς",
+  "kjv": "And he said unto them, This is my blood of the new testament, which is shed for many.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 14:27",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "because of me this night",
+  "add_greek": "ἐν ἐμοὶ ἐν τῇ νυκτὶ ταύτῃ",
+  "kjv": "And Jesus saith unto them, All ye shall be offended because of me this night: for it is written, I will smite the shepherd, and the sheep shall be scattered.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 14:43",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "great",
+  "add_greek": "πολύς",
+  "kjv": "And immediately, while he yet spake, cometh Judas, one of the twelve, and with him a great multitude with swords and staves, from the chief priests and the scribes and the elders.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 14:45",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "master",
+  "add_greek": "ῥαββί",
+  "kjv": "And as soon as he was come, he goeth straightway to him, and saith, Master, master; and kissed him.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 14:51",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the young men",
+  "add_greek": "οἱ νεανίσκοι",
+  "kjv": "And there followed him a certain young man, having a linen cloth cast about his naked body; and the young men laid hold on him:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 14:70",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and thy speech agreeth thereto",
+  "add_greek": "καὶ ἡ λαλιά σου ὁμοιάζει",
+  "kjv": "And he denied it again. And a little after, they that stood by said again to Peter, Surely thou art one of them: for thou art a Galilean, and thy speech agreeth thereto.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 15:3",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "but he answered nothing",
+  "add_greek": "αὐτὸς δὲ οὐδὲν ἀπεκρίνατο",
+  "kjv": "And the chief priests accused him of many things: but he answered nothing.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 15:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to drink",
+  "add_greek": "πιεῖν",
+  "kjv": "And they gave him to drink wine mingled with myrrh: but he received it not.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 15:28",
+  "kind": "V",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "And the scripture was fulfilled, which saith, And he was numbered with the transgressors.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 15:39",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "cried out",
+  "add_greek": "κράξας",
+  "kjv": "And when the centurion, which stood over against him, saw that he so cried out, and gave up the ghost, he said, Truly this man was the Son of God.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Mrk 16:8",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "quickly",
+  "add_greek": "ταχύ",
+  "kjv": "And they went out quickly, and fled from the sepulchre; for they trembled and were amazed: neither said they any thing to any man; for they were afraid.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Mrk 16:9-20",
+  "kind": "S",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Mrk 16:20",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "And they went forth, and preached every where, the Lord working with them, and confirming the word with signs following. Amen.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 1:28",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "blessed art thou among women",
+  "add_greek": "εὐλογημένη σὺ ἐν γυναιξίν",
+  "kjv": "And the angel came in unto her, and said, Hail, thou that art highly favoured, the Lord is with thee: blessed art thou among women.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 1:29",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "when she saw him",
+  "add_greek": "ἰδοῦσα",
+  "kjv": "And when she saw him, she was troubled at his saying, and cast in her mind what manner of salutation this should be.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 2:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "wife",
+  "add_greek": "γυναικί",
+  "kjv": "To be taxed with Mary his espoused wife, being great with child.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 2:40",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in spirit",
+  "add_greek": "πνεύματι",
+  "kjv": "And the child grew, and waxed strong in spirit, filled with wisdom: and the grace of God was upon him.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 2:42",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to Jerusalem",
+  "add_greek": "εἰς Ἱεροσόλυμα",
+  "kjv": "And when he was twelve years old, they went up to Jerusalem after the custom of the feast.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 3:19",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "Philip's",
+  "add_greek": "Φιλίππου",
+  "kjv": "But Herod the tetrarch, being reproved by him for Herodias his brother Philip’s wife, and for all the evils which Herod had done,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 4:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "afterward",
+  "add_greek": "ὕστερον",
+  "kjv": "Being forty days tempted of the devil. And in those days he did eat nothing: and when they were ended, he afterward hungered.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 4:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "but by every word of God",
+  "add_greek": "ἀλλ’ ἐπὶ παντὶ ῥήματι Θεοῦ",
+  "kjv": "And Jesus answered him, saying, It is written, That man shall not live by bread alone, but by every word of God.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 4:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "into an high mountain",
+  "add_greek": "εἰς ὄρος ὑψηλόν",
+  "kjv": "And the devil, taking him up into an high mountain, shewed unto him all the kingdoms of the world in a moment of time.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 4:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Get thee behind me, Satan: for",
+  "add_greek": "Ὕπαγε ὀπίσω μου, Σατανᾶ· ... γάρ",
+  "kjv": "And Jesus answered and said unto him, Get thee behind me, Satan: for it is written, Thou shalt worship the Lord thy God, and him only shalt thou serve.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 4:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to heal the brokenhearted",
+  "add_greek": "ἰάσασθαι τοὺς συντετριμμένους τὴν καρδίαν",
+  "kjv": "The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 4:41",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ",
+  "add_greek": "ὁ Χριστός",
+  "kjv": "And devils also came out of many, crying out, and saying, Thou art Christ the Son of God. And he rebuking them suffered them not to speak: for they knew that he was Christ.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 5:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "by him",
+  "add_greek": "ὑπ’ αὐτοῦ",
+  "kjv": "But so much the more went there a fame abroad of him: and great multitudes came together to hear, and to be healed by him of their infirmities.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 5:33",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Why",
+  "add_greek": "Διὰ τί",
+  "kjv": "And they said unto him, Why do the disciples of John fast often, and make prayers, and likewise the disciples of the Pharisees; but thine eat and drink?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 5:38",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and both are preserved",
+  "add_greek": "καὶ ἀμφότεροι συντηροῦνται",
+  "kjv": "But new wine must be put into new bottles; and both are preserved.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 5:39",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "straightway",
+  "add_greek": "εὐθέως",
+  "kjv": "No man also having drunk old wine straightway desireth new: for he saith, The old is better.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 6:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "second ... after the first",
+  "add_greek": "δευτεροπρώτῳ",
+  "kjv": "And it came to pass on the second sabbath after the first, that he went through the corn fields; and his disciples plucked the ears of corn, and did eat, rubbing them in their hands.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 6:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "whole as the other",
+  "add_greek": "ὑγιὴς ὡς ἡ ἄλλη",
+  "kjv": "And looking round about upon them all, he said unto the man, Stretch forth thy hand. And he did so: and his hand was restored whole as the other.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 7:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "that had been sick",
+  "add_greek": "ἀσθενοῦντα",
+  "kjv": "And they that were sent, returning to the house, found the servant whole that had been sick.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 7:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "many of",
+  "add_greek": "ἱκανοί",
+  "kjv": "And it came to pass the day after, that he went into a city called Nain; and many of his disciples went with him, and much people.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 7:28",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "prophet ... the Baptist",
+  "add_greek": "προφήτης ... τοῦ βαπτιστοῦ",
+  "kjv": "For I say unto you, Among those that are born of women there is not a greater prophet than John the Baptist: but he that is least in the kingdom of God is greater than he.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 7:31",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "And the Lord said",
+  "add_greek": "εἶπε δὲ ὁ Κύριος",
+  "kjv": "And the Lord said, Whereunto then shall I liken the men of this generation? and to what are they like?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 7:42",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Tell me",
+  "add_greek": "εἰπέ",
+  "kjv": "And when they had nothing to pay, he frankly forgave them both. Tell me therefore, which of them will love him most?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 7:44",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of her head",
+  "add_greek": "τῆς κεφαλῆς",
+  "kjv": "And he turned to the woman, and said unto Simon, Seest thou this woman? I entered into thine house, thou gavest me no water for my feet: but she hath washed my feet with tears, and wiped them with the hairs of her head.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 8:34",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "went and",
+  "add_greek": "ἀπελθόντες",
+  "kjv": "When they that fed them saw what was done, they fled, and went and told it in the city and in the country.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 8:45",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and they that were with him ... and sayest thou, Who touched me?",
+  "add_greek": "καὶ οἱ μετ’ αὐτοῦ ... καὶ λέγεις, Τίς ὁ ἁψάμενός μου;",
+  "kjv": "And Jesus said, Who touched me? When all denied, Peter and they that were with him said, Master, the multitude throng thee and press thee, and sayest thou, Who touched me?",
+  "tier": 1,
+  "new": false,
+  "was": {
+   "add_kjv": "and sayest thou, Who touched me?",
+   "add_greek": "καὶ λέγεις, Τίς ὁ ἁψάμενός μου;",
+   "grade": "early"
+  }
+ },
+ {
+  "ref": "Luk 8:48",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "be of good comfort",
+  "add_greek": "θάρσει",
+  "kjv": "And he said unto her, Daughter, be of good comfort: thy faith hath made thee whole; go in peace.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 8:54",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "he put them all out, and",
+  "add_greek": "ἐκβαλὼν ἔξω πάντας, καί",
+  "kjv": "And he put them all out, and took her by the hand, and called, saying, Maid, arise.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 9:1",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "disciples",
+  "add_greek": "μαθητὰς αὐτοῦ",
+  "kjv": "Then he called his twelve disciples together, and gave them power and authority over all devils, and to cure diseases.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 9:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "by him",
+  "add_greek": "ὑπ’ αὐτοῦ",
+  "kjv": "Now Herod the tetrarch heard of all that was done by him: and he was perplexed, because that it was said of some, that John was risen from the dead;",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 9:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "a desert place",
+  "add_greek": "τόπον ἔρημον",
+  "kjv": "And the apostles, when they were returned, told him all that they had done. And he took them, and went aside privately into a desert place belonging to the city called Bethsaida.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 9:54",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "even as Elias did",
+  "add_greek": "ὡς καὶ Ἠλίας ἐποίησε",
+  "kjv": "And when his disciples James and John saw this, they said, Lord, wilt thou that we command fire to come down from heaven, and consume them, even as Elias did?",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 9:55",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and said, Ye know not what manner of spirit ye are of.",
+  "add_greek": "καὶ εἶπεν, Οὐκ οἴδατε οἵου πνεύματός ἐστε ὑμεῖς·",
+  "kjv": "But he turned, and rebuked them, and said, Ye know not what manner of spirit ye are of.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 9:56",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "For the Son of man is not come to destroy men's lives, but to save them.",
+  "add_greek": "ὁ γὰρ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθε ψυχὰς ἀνθρώπων ἀπολέσαι, ἀλλὰ σῶσαι.",
+  "kjv": "For the Son of man is not come to destroy men’s lives, but to save them. And they went to another village.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 9:57",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Lord",
+  "add_greek": "Κύριε",
+  "kjv": "And it came to pass, that, as they went in the way, a certain man said unto him, Lord, I will follow thee whithersoever thou goest.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 10:20",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "rather",
+  "add_greek": "μᾶλλον",
+  "kjv": "Notwithstanding in this rejoice not, that the spirits are subject unto you; but rather rejoice, because your names are written in heaven.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 10:35",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "when he departed",
+  "add_greek": "ἐξελθών",
+  "kjv": "And on the morrow when he departed, he took out two pence, and gave them to the host, and said unto him, Take care of him; and whatsoever thou spendest more, when I come again, I will repay thee.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 11:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Our ... which art in heaven ... Thy will be done, as in heaven, so in earth.",
+  "add_greek": "ἡμῶν ὁ ἐν τοῖς οὐρανοῖς ... γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ, καὶ ἐπὶ τῆς γῆς.",
+  "kjv": "And he said unto them, When ye pray, say, Our Father which art in heaven, Hallowed be thy name. Thy kingdom come. Thy will be done, as in heaven, so in earth.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 11:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "but deliver us from evil",
+  "add_greek": "ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ",
+  "kjv": "And forgive us our sins; for we also forgive every one that is indebted to us. And lead us not into temptation; but deliver us from evil.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 11:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "bread ... will he give him a stone? or if he ask",
+  "add_greek": "ἄρτον ... μὴ λίθον ἐπιδώσει αὐτῷ; ἢ καὶ",
+  "kjv": "If a son shall ask bread of any of you that is a father, will he give him a stone? or if he ask a fish, will he for a fish give him a serpent?",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 11:29",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the prophet",
+  "add_greek": "τοῦ προφήτου",
+  "kjv": "And when the people were gathered thick together, he began to say, This is an evil generation: they seek a sign; and there shall no sign be given it, but the sign of Jonas the prophet.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 11:44",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "scribes and Pharisees, hypocrites!",
+  "add_greek": "γραμματεῖς καὶ Φαρισαῖοι, ὑποκριταί",
+  "kjv": "Woe unto you, scribes and Pharisees, hypocrites! for ye are as graves which appear not, and the men that walk over them are not aware of them.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 11:53",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "as he said these things unto them",
+  "add_greek": "λέγοντος δὲ αὐτοῦ ταῦτα πρὸς αὐτούς",
+  "kjv": "And as he said these things unto them, the scribes and the Pharisees began to urge him vehemently, and to provoke him to speak of many things:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 11:54",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "seeking ... that they might accuse him",
+  "add_greek": "ζητοῦντες ... ἵνα κατηγορήσωσιν αὐτοῦ",
+  "kjv": "Laying wait for him, and seeking to catch something out of his mouth, that they might accuse him.",
+  "tier": 1,
+  "new": false,
+  "was": {
+   "add_kjv": "that they might accuse him",
+   "add_greek": "ἵνα κατηγορήσωσιν αὐτοῦ",
+   "grade": "early"
+  }
+ },
+ {
+  "ref": "Luk 12:31",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "all",
+  "add_greek": "πάντα",
+  "kjv": "But rather seek ye the kingdom of God; and all these things shall be added unto you.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 12:39",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "he would have watched, and",
+  "add_greek": "ἐγρηγόρησεν ἄν, καί",
+  "kjv": "And this know, that if the goodman of the house had known what hour the thief would come, he would have watched, and not have suffered his house to be broken through.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 13:19",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "great",
+  "add_greek": "μέγα",
+  "kjv": "It is like a grain of mustard seed, which a man took, and cast into his garden; and it grew, and waxed a great tree; and the fowls of the air lodged in the branches of it.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 13:25",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Lord",
+  "add_greek": "Κύριε",
+  "kjv": "When once the master of the house is risen up, and hath shut to the door, and ye begin to stand without, and to knock at the door, saying, Lord, Lord, open unto us; and he shall answer and say unto you, I know you not whence ye are:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 13:35",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "verily",
+  "add_greek": "ἀμήν",
+  "kjv": "Behold, your house is left unto you desolate: and verily I say unto you, Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 17:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "against thee",
+  "add_greek": "εἰς σέ",
+  "kjv": "Take heed to yourselves: If thy brother trespass against thee, rebuke him; and if he repent, forgive him.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 17:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in a day",
+  "add_greek": "τῆς ἡμέρας",
+  "kjv": "And if he trespass against thee seven times in a day, and seven times in a day turn again to thee, saying, I repent; thou shalt forgive him.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 17:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "I trow not",
+  "add_greek": "οὐ δοκῶ",
+  "kjv": "Doth he thank that servant because he did the things that were commanded him? I trow not.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 17:36",
+  "kind": "V",
+  "grade": "most",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "Two men shall be in the field; the one shall be taken, and the other left.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 19:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and saw him",
+  "add_greek": "εἶδεν αὐτόν, καί",
+  "kjv": "And when Jesus came to the place, he looked up, and saw him, and said unto him, Zaccheus, make haste, and come down; for to day I must abide at thy house.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 19:45",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "therein, and them that bought",
+  "add_greek": "ἐν αὐτῷ καὶ ἀγοράζοντας",
+  "kjv": "And he went into the temple, and began to cast out them that sold therein, and them that bought;",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 20:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "one",
+  "add_greek": "ἕνα",
+  "kjv": "And he answered and said unto them, I will also ask you one thing; and answer me:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 20:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "when they see him",
+  "add_greek": "ἰδόντες",
+  "kjv": "Then said the lord of the vineyard, What shall I do? I will send my beloved son: it may be they will reverence him when they see him.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 20:14",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "come",
+  "add_greek": "δεῦτε",
+  "kjv": "But when the husbandmen saw him, they reasoned among themselves, saying, This is the heir: come, let us kill him, that the inheritance may be ours.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 20:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Why tempt ye me?",
+  "add_greek": "Τί με πειράζετε;",
+  "kjv": "But he perceived their craftiness, and said unto them, Why tempt ye me?",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 20:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "took her to wife, and he died childless",
+  "add_greek": "ἔλαβεν ... τὴν γυναῖκα, καὶ οὗτος ἀπέθανεν ἄτεκνος",
+  "kjv": "And the second took her to wife, and he died childless.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 21:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of God",
+  "add_greek": "τοῦ Θεοῦ",
+  "kjv": "For all these have of their abundance cast in unto the offerings of God: but she of her penury hath cast in all the living that she had.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 22:14",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "twelve",
+  "add_greek": "δώδεκα",
+  "kjv": "And when the hour was come, he sat down, and the twelve apostles with him.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 22:31",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "And the Lord said",
+  "add_greek": "εἶπε δὲ ὁ Κύριος",
+  "kjv": "And the Lord said, Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 22:37",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "yet",
+  "add_greek": "ἔτι",
+  "kjv": "For I say unto you, that this that is written must yet be accomplished in me, And he was reckoned among the transgressors: for the things concerning me have an end.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 22:43-44",
+  "kind": "S",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 22:64",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "they struck him on the face",
+  "add_greek": "ἔτυπτον αὐτοῦ τὸ πρόσωπον",
+  "kjv": "And when they had blindfolded him, they struck him on the face, and asked him, saying, Prophesy, who is it that smote thee?",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 22:68",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "nor let me go",
+  "add_greek": "ἢ ἀπολύσητε",
+  "kjv": "And if I also ask you, ye will not answer me, nor let me go.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 23:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of Galilee",
+  "add_greek": "Γαλιλαίαν",
+  "kjv": "When Pilate heard of Galilee, he asked whether the man were a Galilean.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 23:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "many things",
+  "add_greek": "πολλά",
+  "kjv": "And when Herod saw Jesus, he was exceeding glad: for he was desirous to see him of a long season, because he had heard many things of him; and he hoped to have seen some miracle done by him.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 23:17",
+  "kind": "V",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "(For of necessity he must release one unto them at the feast.)",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 23:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and of the chief priests",
+  "add_greek": "καὶ τῶν ἀρχιερέων",
+  "kjv": "And they were instant with loud voices, requiring that he might be crucified. And the voices of them and of the chief priests prevailed.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 23:34",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Then said Jesus, Father, forgive them; for they know not what they do. (already in the text; add only the note)",
+  "add_greek": "ὁ δὲ Ἰησοῦς ἔλεγε, Πάτερ, ἄφες αὐτοῖς· οὐ γὰρ οἴδασι τί ποιοῦσι.",
+  "kjv": "Then said Jesus, Father, forgive them; for they know not what they do. And they parted his raiment, and cast lots.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 23:35",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "with them",
+  "add_greek": "σὺν αὐτοῖς",
+  "kjv": "And the people stood beholding. And the rulers also with them derided him, saying, He saved others; let him save himself, if he be Christ, the chosen of God.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 23:38",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in letters of Greek, and Latin, and Hebrew",
+  "add_greek": "γράμμασιν Ἑλληνικοῖς καὶ Ῥωμαϊκοῖς καὶ Ἑβραϊκοῖς",
+  "kjv": "And a superscription also was written over him in letters of Greek, and Latin, and Hebrew, THIS IS THE KING OF THE JEWS.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 23:42",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Lord",
+  "add_greek": "Κύριε",
+  "kjv": "And he said unto Jesus, Lord, remember me when thou comest into thy kingdom.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 24:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and certain others with them",
+  "add_greek": "καί τινες σὺν αὐταῖς",
+  "kjv": "Now upon the first day of the week, very early in the morning, they came unto the sepulchre, bringing the spices which they had prepared, and certain others with them.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 24:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "laid",
+  "add_greek": "κείμενα",
+  "kjv": "Then arose Peter, and ran unto the sepulchre; and stooping down, he beheld the linen clothes laid by themselves, and departed, wondering in himself at that which was come to pass.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 24:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to day",
+  "add_greek": "σήμερον",
+  "kjv": "But we trusted that it had been he which should have redeemed Israel: and beside all this, to day is the third day since these things were done.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 24:42",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and of an honeycomb",
+  "add_greek": "καὶ ἀπὸ μελισσίου κηρίου",
+  "kjv": "And they gave him a piece of a broiled fish, and of an honeycomb.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Luk 24:46",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and thus it behoved",
+  "add_greek": "καὶ οὕτως ἔδει",
+  "kjv": "And said unto them, Thus it is written, and thus it behoved Christ to suffer, and to rise from the dead the third day:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Luk 24:49",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of Jerusalem",
+  "add_greek": "Ἱερουσαλήμ",
+  "kjv": "And, behold, I send the promise of my Father upon you: but tarry ye in the city of Jerusalem, until ye be endued with power from on high.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Luk 24:53",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "praising and ... Amen",
+  "add_greek": "αἰνοῦντες καί ... ἀμήν",
+  "kjv": "And were continually in the temple, praising and blessing God. Amen.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 1:27",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "is preferred before me",
+  "add_greek": "ὃς ἔμπροσθέν μου γέγονεν",
+  "kjv": "He it is, who coming after me is preferred before me, whose shoe’s latchet I am not worthy to unloose.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 1:51",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Hereafter",
+  "add_greek": "ἀπ’ ἄρτι",
+  "kjv": "And he saith unto him, Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 3:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "which is in heaven",
+  "add_greek": "ὁ ὢν ἐν τῷ οὐρανῷ",
+  "kjv": "And no man hath ascended up to heaven, but he that came down from heaven, even the Son of man which is in heaven.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 3:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "should not perish, but",
+  "add_greek": "μὴ ἀπόληται, ἀλλ’",
+  "kjv": "That whosoever believeth in him should not perish, but have eternal life.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 4:42",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Christ",
+  "add_greek": "ὁ Χριστός",
+  "kjv": "And said unto the woman, Now we believe, not because of thy saying: for we have heard him ourselves, and know that this is indeed the Christ, the Saviour of the world.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Jhn 5:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "waiting for the moving of the water",
+  "add_greek": "ἐκδεχομένων τὴν τοῦ ὕδατος κίνησιν",
+  "kjv": "In these lay a great multitude of impotent folk, of blind, halt, withered, waiting for the moving of the water.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 5:4",
+  "kind": "V",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "For an angel went down at a certain season into the pool, and troubled the water: whosoever then first after the troubling of the water stepped in was made whole of whatsoever disease he had.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 5:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "thy bed",
+  "add_greek": "τὸν κράββατόν σου",
+  "kjv": "Then asked they him, What man is that which said unto thee, Take up thy bed, and walk?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 5:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and sought to slay him",
+  "add_greek": "καὶ ἐζήτουν αὐτὸν ἀποκτεῖναι",
+  "kjv": "And therefore did the Jews persecute Jesus, and sought to slay him, because he had done these things on the sabbath day.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 5:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Father",
+  "add_greek": "πατρός",
+  "kjv": "I can of mine own self do nothing: as I hear, I judge: and my judgment is just; because I seek not mine own will, but the will of the Father which hath sent me.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 6:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to the disciples, and the disciples",
+  "add_greek": "τοῖς μαθηταῖς, οἱ δὲ μαθηταί",
+  "kjv": "And Jesus took the loaves; and when he had given thanks, he distributed to the disciples, and the disciples to them that were set down; and likewise of the fishes as much as they would.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 6:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "whereinto his disciples were entered",
+  "add_greek": "ἐκεῖνο εἰς ὃ ἐνέβησαν οἱ μαθηταὶ αὐτοῦ",
+  "kjv": "The day following, when the people which stood on the other side of the sea saw that there was none other boat there, save that one whereinto his disciples were entered, and that Jesus went not with his disciples into the boat, but that his disciples were gone away alone;",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 6:39",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Father's",
+  "add_greek": "πατρός",
+  "kjv": "And this is the Father’s will which hath sent me, that of all which he hath given me I should lose nothing, but should raise it up again at the last day.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 6:47",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "on me",
+  "add_greek": "εἰς ἐμέ",
+  "kjv": "Verily, verily, I say unto you, He that believeth on me hath everlasting life.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 6:69",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ, the Son ... living",
+  "add_greek": "ὁ Χριστὸς ὁ υἱός ... τοῦ ζῶντος",
+  "kjv": "And we believe and are sure that thou art that Christ, the Son of the living God.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 7:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "yet",
+  "add_greek": "οὔπω",
+  "kjv": "Go ye up unto this feast: I go not up yet unto this feast; for my time is not yet full come.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 7:26",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "very",
+  "add_greek": "ἀληθῶς",
+  "kjv": "But, lo, he speaketh boldly, and they say nothing unto him. Do the rulers know indeed that this is the very Christ?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 7:39",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Holy",
+  "add_greek": "Ἅγιον",
+  "kjv": "(But this spake he of the Spirit, which they that believe on him should receive: for the Holy Ghost was not yet given; because that Jesus was not yet glorified.)",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 7:40",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Many",
+  "add_greek": "πολλοί",
+  "kjv": "Many of the people therefore, when they heard this saying, said, Of a truth this is the Prophet.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 7:50",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "by night",
+  "add_greek": "νυκτός",
+  "kjv": "Nicodemus saith unto them, (he that came to Jesus by night, being one of them,)",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Jhn 7:53-8:11",
+  "kind": "S",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 8:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "as though he heard them not",
+  "add_greek": "μὴ προσποιούμενος",
+  "kjv": "This they said, tempting him, that they might have to accuse him. But Jesus stooped down, and with his finger wrote on the ground, as though he heard them not.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 8:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "being convicted by their own conscience ... even unto the last",
+  "add_greek": "καὶ ὑπὸ τῆς συνειδήσεως ἐλεγχόμενοι ... ἕως τῶν ἐσχάτων",
+  "kjv": "And they which heard it, being convicted by their own conscience, went out one by one, beginning at the eldest, even unto the last: and Jesus was left alone, and the woman standing in the midst.",
+  "tier": 1,
+  "new": false,
+  "was": {
+   "add_kjv": "being convicted by their own conscience",
+   "add_greek": "καὶ ὑπὸ τῆς συνειδήσεως ἐλεγχόμενοι",
+   "grade": "early"
+  }
+ },
+ {
+  "ref": "Jhn 8:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and saw none but the woman ... those thine accusers",
+  "add_greek": "καὶ μηδένα θεασάμενος πλὴν τῆς γυναικός ... ἐκεῖνοι οἱ κατήγοροί σου",
+  "kjv": "When Jesus had lifted up himself, and saw none but the woman, he said unto her, Woman, where are those thine accusers? hath no man condemned thee?",
+  "tier": 1,
+  "new": false,
+  "was": {
+   "add_kjv": "and saw none but the woman",
+   "add_greek": "καὶ μηδένα θεασάμενος πλὴν τῆς γυναικός",
+   "grade": "early"
+  }
+ },
+ {
+  "ref": "Jhn 8:29",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Father",
+  "add_greek": "ὁ πατήρ",
+  "kjv": "And he that sent me is with me: the Father hath not left me alone; for I do always those things that please him.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 8:59",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "going through the midst of them, and so passed by",
+  "add_greek": "διελθὼν διὰ μέσου αὐτῶν· καὶ παρῆγεν οὕτως",
+  "kjv": "Then took they up stones to cast at him: but Jesus hid himself, and went out of the temple, going through the midst of them, and so passed by.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 9:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of the blind man",
+  "add_greek": "τοῦ τυφλοῦ",
+  "kjv": "When he had thus spoken, he spat on the ground, and made clay of the spittle, and he anointed the eyes of the blind man with the clay,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 9:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the pool of",
+  "add_greek": "τὴν κολυμβήθραν τοῦ",
+  "kjv": "He answered and said, A man that is called Jesus made clay, and anointed mine eyes, and said unto me, Go to the pool of Siloam, and wash: and I went and washed, and I received sight.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 9:26",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "again",
+  "add_greek": "πάλιν",
+  "kjv": "Then said they to him again, What did he to thee? how opened he thine eyes?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 10:26",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "as I said unto you",
+  "add_greek": "καθὼς εἶπον ὑμῖν",
+  "kjv": "But ye believe not, because ye are not of my sheep, as I said unto you.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 11:41",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "from the place where the dead was laid",
+  "add_greek": "οὗ ἦν ὁ τεθνηκὼς κείμενος",
+  "kjv": "Then they took away the stone from the place where the dead was laid. And Jesus lifted up his eyes, and said, Father, I thank thee that thou hast heard me.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 12:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "which had been dead",
+  "add_greek": "ὁ τεθνηκώς",
+  "kjv": "Then Jesus six days before the passover came to Bethany, where Lazarus was which had been dead, whom he raised from the dead.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Jhn 12:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Simon's son",
+  "add_greek": "Σίμωνος",
+  "kjv": "Then saith one of his disciples, Judas Iscariot, Simon’s son, which should betray him,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 14:28",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "I said",
+  "add_greek": "εἶπον",
+  "kjv": "Ye have heard how I said unto you, I go away, and come again unto you. If ye loved me, ye would rejoice, because I said, I go unto the Father: for my Father is greater than I.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 16:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "because I go to the Father",
+  "add_greek": "ὅτι ἐγὼ ὑπάγω πρὸς τὸν πατέρα",
+  "kjv": "A little while, and ye shall not see me: and again, a little while, and ye shall see me, because I go to the Father.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Jhn 17:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in the world",
+  "add_greek": "ἐν τῷ κόσμῳ",
+  "kjv": "While I was with them in the world, I kept them in thy name: those that thou gavest me I have kept, and none of them is lost, but the son of perdition; that the scripture might be fulfilled.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Jhn 17:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "one",
+  "add_greek": "ἕν",
+  "kjv": "That they all may be one; as thou, Father, art in me, and I in thee, that they also may be one in us: that the world may believe that thou hast sent me.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 18:40",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "all",
+  "add_greek": "πάντες",
+  "kjv": "Then cried they all again, saying, Not this man, but Barabbas. Now Barabbas was a robber.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 19:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and led him away",
+  "add_greek": "καὶ ἀπήγαγον",
+  "kjv": "Then delivered he him therefore unto them to be crucified. And they took Jesus, and led him away.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 20:29",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "Thomas",
+  "add_greek": "Θωμᾶ",
+  "kjv": "Jesus saith unto him, Thomas, because thou hast seen me, thou hast believed: blessed are they that have not seen, and yet have believed.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 21:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "immediately",
+  "add_greek": "εὐθύς",
+  "kjv": "Simon Peter saith unto them, I go a fishing. They say unto him, We also go with thee. They went forth, and entered into a ship immediately; and that night they caught nothing.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jhn 21:25",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "And there are also many other things which Jesus did, the which, if they should be written every one, I suppose that even the world itself could not contain the books that should be written. Amen.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 1:14",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and supplication",
+  "add_greek": "καὶ τῇ δεήσει",
+  "kjv": "These all continued with one accord in prayer and supplication, with the women, and Mary the mother of Jesus, and with his brethren.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 2:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "one to another",
+  "add_greek": "πρὸς ἀλλήλους",
+  "kjv": "And they were all amazed and marvelled, saying one to another, Behold, are not all these which speak Galileans?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 2:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "have taken",
+  "add_greek": "λαβόντες",
+  "kjv": "Him, being delivered by the determinate counsel and foreknowledge of God, ye have taken, and by wicked hands have crucified and slain:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 2:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "according to the flesh, he would raise up Christ",
+  "add_greek": "τὸ κατὰ σάρκα ἀναστήσειν τὸν Χριστόν",
+  "kjv": "Therefore being a prophet, and knowing that God had sworn with an oath to him, that of the fruit of his loins, according to the flesh, he would raise up Christ to sit on his throne;",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 2:31",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "his soul",
+  "add_greek": "ἡ ψυχὴ αὐτοῦ",
+  "kjv": "He seeing this before spake of the resurrection of Christ, that his soul was not left in hell, neither his flesh did see corruption.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 2:41",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "gladly",
+  "add_greek": "ἀσμένως",
+  "kjv": "Then they that gladly received his word were baptized: and the same day there were added unto them about three thousand souls.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 2:47",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to the church",
+  "add_greek": "τῇ ἐκκλησίᾳ",
+  "kjv": "Praising God, and having favour with all the people. And the Lord added to the church daily such as should be saved.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 3:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "lame man which was healed",
+  "add_greek": "τοῦ ἰαθέντος χωλοῦ",
+  "kjv": "And as the lame man which was healed held Peter and John, all the people ran together unto them in the porch that is called Solomon’s, greatly wondering.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 3:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "all",
+  "add_greek": "πάντων",
+  "kjv": "Whom the heaven must receive until the times of restitution of all things, which God hath spoken by the mouth of all his holy prophets since the world began.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 3:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "unto the fathers",
+  "add_greek": "πρὸς τοὺς πατέρας",
+  "kjv": "For Moses truly said unto the fathers, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear in all things whatsoever he shall say unto you.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 3:26",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus",
+  "add_greek": "Ἰησοῦν",
+  "kjv": "Unto you first God, having raised up his Son Jesus, sent him to bless you, in turning away every one of you from his iniquities.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 4:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of Israel",
+  "add_greek": "τοῦ Ἰσραήλ",
+  "kjv": "Then Peter, filled with the Holy Ghost, said unto them, Ye rulers of the people, and elders of Israel,",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 4:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "straitly",
+  "add_greek": "ἀπειλῇ",
+  "kjv": "But that it spread no further among the people, let us straitly threaten them, that they speak henceforth to no man in this name.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 4:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "thou art God",
+  "add_greek": "σὺ ὁ Θεός",
+  "kjv": "And when they heard that, they lifted up their voice to God with one accord, and said, Lord, thou art God, which hast made heaven, and earth, and the sea, and all that in them is:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 5:23",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "without",
+  "add_greek": "ἔξω",
+  "kjv": "Saying, The prison truly found we shut with all safety, and the keepers standing without before the doors: but when we had opened, we found no man within.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 5:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the high priest and",
+  "add_greek": "ἱερεὺς καί",
+  "kjv": "Now when the high priest and the captain of the temple and the chief priests heard these things, they doubted of them whereunto this would grow.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 5:37",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "much",
+  "add_greek": "ἱκανόν",
+  "kjv": "After this man rose up Judas of Galilee in the days of the taxing, and drew away much people after him: he also perished; and all, even as many as obeyed him, were dispersed.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 6:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Holy",
+  "add_greek": "Ἁγίου",
+  "kjv": "Wherefore, brethren, look ye out among you seven men of honest report, full of the Holy Ghost and wisdom, whom we may appoint over this business.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 6:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "blasphemous",
+  "add_greek": "βλάσφημα",
+  "kjv": "And set up false witnesses, which said, This man ceaseth not to speak blasphemous words against this holy place, and the law:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 7:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the land of",
+  "add_greek": "τὴν γῆν",
+  "kjv": "Now there came a dearth over all the land of Egypt and Chanaan, and great affliction: and our fathers found no sustenance.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 7:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of the Lord",
+  "add_greek": "Κυρίου",
+  "kjv": "And when forty years were expired, there appeared to him in the wilderness of mount Sina an angel of the Lord in a flame of fire in a bush.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 7:37",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "the Lord ... him shall ye hear",
+  "add_greek": "Κύριος ... αὐτοῦ ἀκούσεσθε",
+  "kjv": "This is that Moses, which said unto the children of Israel, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 8:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Holy",
+  "add_greek": "τὸ Ἅγιον",
+  "kjv": "And when Simon saw that through laying on of the apostles’ hands the Holy Ghost was given, he offered them money,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 8:37",
+  "kind": "V",
+  "grade": "most",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "And Philip said, If thou believest with all thine heart, thou mayest. And he answered and said, I believe that Jesus Christ is the Son of God.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 9:5",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "the Lord said ... it is hard for thee to kick against the pricks",
+  "add_greek": "Κύριος εἶπεν ... σκληρόν σοι πρὸς κέντρα λακτίζειν",
+  "kjv": "And he said, Who art thou, Lord? And the Lord said, I am Jesus whom thou persecutest: it is hard for thee to kick against the pricks.",
+  "tier": 1,
+  "new": false,
+  "was": {
+   "add_kjv": "it is hard for thee to kick against the pricks",
+   "add_greek": "σκληρόν σοι πρὸς κέντρα λακτίζειν",
+   "grade": "most"
+  }
+ },
+ {
+  "ref": "Act 9:6",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "And he trembling and astonished said, Lord, what wilt thou have me to do? And the Lord said unto him",
+  "add_greek": "τρέμων τε καὶ θαμβῶν εἶπε, Κύριε, τί με θέλεις ποιῆσαι; καὶ ὁ Κύριος πρὸς αὐτόν",
+  "kjv": "And he trembling and astonished said, Lord, what wilt thou have me to do? And the Lord said unto him, Arise, and go into the city, and it shall be told thee what thou must do.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 9:18",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "forthwith",
+  "add_greek": "παραχρῆμα",
+  "kjv": "And immediately there fell from his eyes as it had been scales: and he received sight forthwith, and arose, and was baptized.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 9:29",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus",
+  "add_greek": "Ἰησοῦ",
+  "kjv": "And he spake boldly in the name of the Lord Jesus, and disputed against the Grecians: but they went about to slay him.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 10:6",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "he shall tell thee what thou oughtest to do",
+  "add_greek": "οὗτος λαλήσει σοι τί σε δεῖ ποιεῖν",
+  "kjv": "He lodgeth with one Simon a tanner, whose house is by the sea side: he shall tell thee what thou oughtest to do.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 10:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "unto him ... knit",
+  "add_greek": "ἐπ’ αὐτόν ... δεδεμένον",
+  "kjv": "And saw heaven opened, and a certain vessel descending unto him, as it had been a great sheet knit at the four corners, and let down to the earth:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 10:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and wild beasts",
+  "add_greek": "καὶ τὰ θηρία",
+  "kjv": "Wherein were all manner of fourfooted beasts of the earth, and wild beasts, and creeping things, and fowls of the air.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 10:21",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "which were sent unto him from Cornelius",
+  "add_greek": "τοὺς ἀπεσταλμένους ἀπὸ τοῦ Κορνηλίου πρὸς αὐτόν",
+  "kjv": "Then Peter went down to the men which were sent unto him from Cornelius; and said, Behold, I am he whom ye seek: what is the cause wherefore ye are come?",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 10:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "fasting",
+  "add_greek": "νηστεύων",
+  "kjv": "And Cornelius said, Four days ago I was fasting until this hour; and at the ninth hour I prayed in my house, and, behold, a man stood before me in bright clothing,",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 10:32",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "who, when he cometh, shall speak unto thee",
+  "add_greek": "ὃς παραγενόμενος λαλήσει σοι",
+  "kjv": "Send therefore to Joppa, and call hither Simon, whose surname is Peter; he is lodged in the house of one Simon a tanner by the sea side: who, when he cometh, shall speak unto thee.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 11:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "men",
+  "add_greek": "ἄνδρας",
+  "kjv": "And he shewed us how he had seen an angel in his house, which stood and said unto him, Send men to Joppa, and call for Simon, whose surname is Peter;",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 11:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "that he should go",
+  "add_greek": "διελθεῖν",
+  "kjv": "Then tidings of these things came unto the ears of the church which was in Jerusalem: and they sent forth Barnabas, that he should go as far as Antioch.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 11:28",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Cesar",
+  "add_greek": "Καίσαρος",
+  "kjv": "And there stood up one of them named Agabus, and signified by the spirit that there should be great dearth throughout all the world: which came to pass in the days of Claudius Cesar.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 13:42",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Jews ... the Gentiles",
+  "add_greek": "τῶν Ἰουδαίων ... τὰ ἔθνη",
+  "kjv": "And when the Jews were gone out of the synagogue, the Gentiles besought that these words might be preached to them the next sabbath.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 13:45",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "contradicting and",
+  "add_greek": "ἀντιλέγοντες καί",
+  "kjv": "But when the Jews saw the multitudes, they were filled with envy, and spake against those things which were spoken by Paul, contradicting and blaspheming.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 15:11",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστοῦ",
+  "kjv": "But we believe that through the grace of the Lord Jesus Christ we shall be saved, even as they.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 15:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "all",
+  "add_greek": "πάντα",
+  "kjv": "That the residue of men might seek after the Lord, and all the Gentiles, upon whom my name is called, saith the Lord, who doeth all these things.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 15:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Known unto God are all his works",
+  "add_greek": "ἐστι τῷ Θεῷ πάντα τὰ ἔργα αὐτοῦ",
+  "kjv": "Known unto God are all his works from the beginning of the world.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 15:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "saying, Ye must be circumcised, and keep the law",
+  "add_greek": "λέγοντες περιτέμνεσθαι καὶ τηρεῖν τὸν νόμον",
+  "kjv": "Forasmuch as we have heard, that certain which went out from us have troubled you with words, subverting your souls, saying, Ye must be circumcised, and keep the law: to whom we gave no such commandment:",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 15:34",
+  "kind": "V",
+  "grade": "most",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "Notwithstanding it pleased Silas to abide there still.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 16:31",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστόν",
+  "kjv": "And they said, Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 17:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "which believed not",
+  "add_greek": "ἀπειθοῦντες",
+  "kjv": "But the Jews which believed not, moved with envy, took unto them certain lewd fellows of the baser sort, and gathered a company, and set all the city on an uproar, and assaulted the house of Jason, and sought to bring them out to the people.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 17:26",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "blood",
+  "add_greek": "αἵματος",
+  "kjv": "And hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed, and the bounds of their habitation;",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 18:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Greeks",
+  "add_greek": "οἱ Ἕλληνες",
+  "kjv": "Then all the Greeks took Sosthenes, the chief ruler of the synagogue, and beat him before the judgment seat. And Gallio cared for none of those things.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 18:20",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "with them",
+  "add_greek": "παρ’ αὐτοῖς",
+  "kjv": "When they desired him to tarry longer time with them, he consented not;",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 18:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "I must by all means keep this feast that cometh in Jerusalem: but",
+  "add_greek": "Δεῖ με πάντως τὴν ἑορτὴν τὴν ἐρχομένην ποιῆσαι εἰς Ἱεροσόλυμα· ... δὲ",
+  "kjv": "But bade them farewell, saying, I must by all means keep this feast that cometh in Jerusalem: but I will return again unto you, if God will. And he sailed from Ephesus.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 19:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστόν",
+  "kjv": "Then said Paul, John verily baptized with the baptism of repentance, saying unto the people, that they should believe on him which should come after him, that is, on Christ Jesus.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 19:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus",
+  "add_greek": "Ἰησοῦ",
+  "kjv": "And this continued by the space of two years; so that all they which dwelt in Asia heard the word of the Lord Jesus, both Jews and Greeks.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 19:35",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "goddess",
+  "add_greek": "θεᾶς",
+  "kjv": "And when the townclerk had appeased the people, he said, Ye men of Ephesus, what man is there that knoweth not how that the city of the Ephesians is a worshipper of the great goddess Diana, and of the image which fell down from Jupiter?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 20:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "into Asia",
+  "add_greek": "ἄχρι τῆς Ἀσίας",
+  "kjv": "And there accompanied him into Asia Sopater of Berea; and of the Thessalonians, Aristarchus and Secundus; and Gaius of Derbe, and Timotheus; and of Asia, Tychicus and Trophimus.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 20:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the disciples",
+  "add_greek": "τῶν μαθητῶν",
+  "kjv": "And upon the first day of the week, when the disciples came together to break bread, Paul preached unto them, ready to depart on the morrow; and continued his speech until midnight.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 20:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and tarried at Trogyllium",
+  "add_greek": "καὶ μείναντες ἐν Τρωγυλλίῳ",
+  "kjv": "And we sailed thence, and came the next day over against Chios; and the next day we arrived at Samos, and tarried at Trogyllium; and the next day we came to Miletus.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 20:19",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "many",
+  "add_greek": "πολλῶν",
+  "kjv": "Serving the Lord with all humility of mind, and with many tears, and temptations, which befell me by the lying in wait of the Jews:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 20:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "none of these things move me, neither ... with joy",
+  "add_greek": "λόγον ποιοῦμαι, οὐδὲ ἔχω ... μετὰ χαρᾶς",
+  "kjv": "But none of these things move me, neither count I my life dear unto myself, so that I might finish my course with joy, and the ministry, which I have received of the Lord Jesus, to testify the gospel of the grace of God.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 20:25",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of God",
+  "add_greek": "τοῦ Θεοῦ",
+  "kjv": "And now, behold, I know that ye all, among whom I have gone preaching the kingdom of God, shall see my face no more.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 20:32",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "brethren",
+  "add_greek": "ἀδελφοί",
+  "kjv": "And now, brethren, I commend you to God, and to the word of his grace, which is able to build you up, and to give you an inheritance among all them which are sanctified.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 21:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "that were of Paul's company",
+  "add_greek": "οἱ περὶ τὸν Παῦλον",
+  "kjv": "And the next day we that were of Paul’s company departed, and came unto Cesarea: and we entered into the house of Philip the evangelist, which was one of the seven; and abode with him.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 21:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the multitude must needs come together",
+  "add_greek": "πάντως δεῖ πλῆθος συνελθεῖν",
+  "kjv": "What is it therefore? the multitude must needs come together: for they will hear that thou art come.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 21:25",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "that they observe no such thing, save only",
+  "add_greek": "μηδὲν τοιοῦτον τηρεῖν αὐτούς, εἰ μή",
+  "kjv": "As touching the Gentiles which believe, we have written and concluded that they observe no such thing, save only that they keep themselves from things offered to idols, and from blood, and from strangled, and from fornication.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 22:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and were afraid",
+  "add_greek": "καὶ ἔμφοβοι ἐγένοντο",
+  "kjv": "And they that were with me saw indeed the light, and were afraid; but they heard not the voice of him that spake to me.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 22:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of the Lord",
+  "add_greek": "τοῦ Κυρίου",
+  "kjv": "And now why tarriest thou? arise, and be baptized, and wash away thy sins, calling on the name of the Lord.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 22:20",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "unto his death",
+  "add_greek": "τῇ ἀναιρέσει αὐτοῦ",
+  "kjv": "And when the blood of thy martyr Stephen was shed, I also was standing by, and consenting unto his death, and kept the raiment of them that slew him.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 22:26",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Take heed",
+  "add_greek": "Ὅρα",
+  "kjv": "When the centurion heard that, he went and told the chief captain, saying, Take heed what thou doest: for this man is a Roman.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 22:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "from his bands",
+  "add_greek": "ἀπὸ τῶν δεσμῶν",
+  "kjv": "On the morrow, because he would have known the certainty wherefore he was accused of the Jews, he loosed him from his bands, and commanded the chief priests and all their council to appear, and brought Paul down, and set him before them.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 23:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "let us not fight against God",
+  "add_greek": "μὴ θεομαχῶμεν",
+  "kjv": "And there arose a great cry: and the scribes that were of the Pharisees’ part arose, and strove, saying, We find no evil in this man: but if a spirit or an angel hath spoken to him, let us not fight against God.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 23:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Paul",
+  "add_greek": "Παῦλε",
+  "kjv": "And the night following the Lord stood by him, and said, Be of good cheer, Paul: for as thou hast testified of me in Jerusalem, so must thou bear witness also at Rome.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 23:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "certain of",
+  "add_greek": "τινες τῶν",
+  "kjv": "And when it was day, certain of the Jews banded together, and bound themselves under a curse, saying that they would neither eat nor drink till they had killed Paul.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 23:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to morrow",
+  "add_greek": "αὔριον",
+  "kjv": "Now therefore ye with the council signify to the chief captain that he bring him down unto you to morrow, as though ye would enquire something more perfectly concerning him: and we, or ever he come near, are ready to kill him.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 23:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Jews ... Farewell",
+  "add_greek": "ὑπὸ τῶν Ἰουδαίων ... Ἔρρωσο",
+  "kjv": "And when it was told me how that the Jews laid wait for the man, I sent straightway to thee, and gave commandment to his accusers also to say before thee what they had against him. Farewell.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 24:6",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "and would have judged according to our law",
+  "add_greek": "καὶ κατὰ τὸν ἡμέτερον νόμον ἠθελήσαμεν κρίνειν",
+  "kjv": "Who also hath gone about to profane the temple: whom we took, and would have judged according to our law.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 24:7",
+  "kind": "V",
+  "grade": "most",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "But the chief captain Lysias came upon us, and with great violence took him away out of our hands,",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 24:8",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "Commanding his accusers to come unto thee",
+  "add_greek": "κελεύσας τοὺς κατηγόρους αὐτοῦ ἔρχεσθαι ἐπὶ σέ",
+  "kjv": "Commanding his accusers to come unto thee: by examining of whom thyself mayest take knowledge of all these things, whereof we accuse him.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 24:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of the dead",
+  "add_greek": "νεκρῶν",
+  "kjv": "And have hope toward God, which they themselves also allow, that there shall be a resurrection of the dead, both of the just and unjust.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 24:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "heard these things",
+  "add_greek": "Ἀκούσας δὲ ταῦτα",
+  "kjv": "And when Felix heard these things, having more perfect knowledge of that way, he deferred them, and said, When Lysias the chief captain shall come down, I will know the uttermost of your matter.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 24:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "or come",
+  "add_greek": "ἢ προσέρχεσθαι",
+  "kjv": "And he commanded a centurion to keep Paul, and to let him have liberty, and that he should forbid none of his acquaintance to minister or come unto him.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 24:26",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "that he might loose him",
+  "add_greek": "ὅπως λύσῃ αὐτόν",
+  "kjv": "He hoped also that money should have been given him of Paul, that he might loose him: wherefore he sent for him the oftener, and communed with him.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 25:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "against Paul",
+  "add_greek": "κατὰ τοῦ Παύλου",
+  "kjv": "And when he was come, the Jews which came down from Jerusalem stood round about, and laid many and grievous complaints against Paul, which they could not prove.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 25:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to die",
+  "add_greek": "εἰς ἀπώλειαν",
+  "kjv": "To whom I answered, It is not the manner of the Romans to deliver any man to die, before that he which is accused have the accusers face to face, and have licence to answer for himself concerning the crime laid against him.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 26:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Agrippa",
+  "add_greek": "Ἀγρίππα",
+  "kjv": "Unto which promise our twelve tribes, instantly serving God day and night, hope to come. For which hope’s sake, king Agrippa, I am accused of the Jews.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 26:17",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "now",
+  "add_greek": "νῦν",
+  "kjv": "Delivering thee from the people, and from the Gentiles, unto whom now I send thee,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Act 26:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "when he had thus spoken",
+  "add_greek": "ταῦτα εἰπόντος αὐτοῦ",
+  "kjv": "And when he had thus spoken, the king rose up, and the governor, and Bernice, and they that sat with them:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Act 28:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the centurion delivered the prisoners to the captain of the guard: but",
+  "add_greek": "ὁ ἑκατόνταρχος παρέδωκε τοὺς δεσμίους τῷ στρατοπεδάρχῃ· τῷ δὲ",
+  "kjv": "And when we came to Rome, the centurion delivered the prisoners to the captain of the guard: but Paul was suffered to dwell by himself with a soldier that kept him.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Act 28:29",
+  "kind": "V",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "And when he had said these words, the Jews departed, and had great reasoning among themselves.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rom 1:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of Christ",
+  "add_greek": "τοῦ Χριστοῦ",
+  "kjv": "For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rom 1:29",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "fornication",
+  "add_greek": "πορνείᾳ",
+  "kjv": "Being filled with all unrighteousness, fornication, wickedness, covetousness, maliciousness; full of envy, murder, debate, deceit, malignity; whisperers,",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rom 1:31",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "implacable",
+  "add_greek": "ἀσπόνδους",
+  "kjv": "Without understanding, covenantbreakers, without natural affection, implacable, unmerciful:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rom 3:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and upon all",
+  "add_greek": "καὶ ἐπὶ πάντας",
+  "kjv": "Even the righteousness of God which is by faith of Jesus Christ unto all and upon all them that believe: for there is no difference:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rom 4:19",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "not",
+  "add_greek": "οὐ κατενόησε",
+  "kjv": "And being not weak in faith, he considered not his own body now dead, when he was about an hundred years old, neither yet the deadness of Sara’s womb:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rom 6:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "our Lord",
+  "add_greek": "τῷ Κυρίῳ ἡμῶν",
+  "kjv": "Likewise reckon ye also yourselves to be dead indeed unto sin, but alive unto God through Jesus Christ our Lord.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rom 7:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "I find",
+  "add_greek": "εὑρίσκω",
+  "kjv": "For I know that in me (that is, in my flesh,) dwelleth no good thing: for to will is present with me; but how to perform that which is good I find not.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rom 8:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "who walk not after the flesh, but after the Spirit",
+  "add_greek": "μὴ κατὰ σάρκα περιπατοῦσιν, ἀλλὰ κατὰ πνεῦμα",
+  "kjv": "There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rom 8:26",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "for us",
+  "add_greek": "ὑπὲρ ἡμῶν",
+  "kjv": "Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rom 9:28",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in righteousness: because a short work",
+  "add_greek": "ἐν δικαιοσύνῃ· ὅτι λόγον συντετμημένον",
+  "kjv": "For he will finish the work, and cut it short in righteousness: because a short work will the Lord make upon the earth.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rom 9:31",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of righteousness",
+  "add_greek": "δικαιοσύνης",
+  "kjv": "But Israel, which followed after the law of righteousness, hath not attained to the law of righteousness.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rom 9:32",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of the law",
+  "add_greek": "νόμου",
+  "kjv": "Wherefore? Because they sought it not by faith, but as it were by the works of the law. For they stumbled at that stumblingstone;",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rom 10:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "them that preach the gospel of peace",
+  "add_greek": "τῶν εὐαγγελιζομένων εἰρήνην",
+  "kjv": "And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things!",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rom 11:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "But if it be of works, then is it no more grace: otherwise work is no more work.",
+  "add_greek": "εἰ δὲ ἐξ ἔργων, οὐκέτι ἐστὶ χάρις· ἐπεὶ τὸ ἔργον οὐκέτι ἐστὶν ἔργον.",
+  "kjv": "And if by grace, then is it no more of works: otherwise grace is no more grace. But if it be of works, then is it no more grace: otherwise work is no more work.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rom 13:9",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "Thou shalt not bear false witness",
+  "add_greek": "οὐ ψευδομαρτυρήσεις",
+  "kjv": "For this, Thou shalt not commit adultery, Thou shalt not kill, Thou shalt not steal, Thou shalt not bear false witness, Thou shalt not covet; and if there be any other commandment, it is briefly comprehended in this saying, namely, Thou shalt love thy neighbour as thyself.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rom 14:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and he that regardeth not the day, to the Lord he doth not regard it",
+  "add_greek": "καὶ ὁ μὴ φρονῶν τὴν ἡμέραν, Κυρίῳ οὐ φρονεῖ",
+  "kjv": "He that regardeth the day, regardeth it unto the Lord; and he that regardeth not the day, to the Lord he doth not regard it. He that eateth, eateth to the Lord, for he giveth God thanks; and he that eateth not, to the Lord he eateth not, and giveth God thanks.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rom 14:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and rose",
+  "add_greek": "καὶ ἀνέστη",
+  "kjv": "For to this end Christ both died, and rose, and revived, that he might be Lord both of the dead and living.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rom 14:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "or is offended, or is made weak",
+  "add_greek": "ἢ σκανδαλίζεται ἢ ἀσθενεῖ",
+  "kjv": "It is good neither to eat flesh, nor to drink wine, nor any thing whereby thy brother stumbleth, or is offended, or is made weak.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rom 15:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus",
+  "add_greek": "Ἰησοῦν",
+  "kjv": "Now I say that Jesus Christ was a minister of the circumcision for the truth of God, to confirm the promises made unto the fathers:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rom 15:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "brethren",
+  "add_greek": "ἀδελφοί",
+  "kjv": "Nevertheless, brethren, I have written the more boldly unto you in some sort, as putting you in mind, because of the grace that is given to me of God,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rom 15:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "I will come to you",
+  "add_greek": "ἐλεύσομαι πρὸς ὑμᾶς",
+  "kjv": "Whensoever I take my journey into Spain, I will come to you: for I trust to see you in my journey, and to be brought on my way thitherward by you, if first I be somewhat filled with your company.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rom 15:29",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of the gospel",
+  "add_greek": "τοῦ εὐαγγελίου τοῦ",
+  "kjv": "And I am sure that, when I come unto you, I shall come in the fulness of the blessing of the gospel of Christ.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rom 16:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus",
+  "add_greek": "Ἰησοῦ",
+  "kjv": "For they that are such serve not our Lord Jesus Christ, but their own belly; and by good words and fair speeches deceive the hearts of the simple.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rom 16:20",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "And the God of peace shall bruise Satan under your feet shortly. The grace of our Lord Jesus Christ be with you. Amen.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rom 16:24",
+  "kind": "V",
+  "grade": "early",
+  "add_kjv": "",
+  "add_greek": "",
+  "kjv": "The grace of our Lord Jesus Christ be with you all. Amen.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Co 2:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "man's",
+  "add_greek": "ἀνθρωπίνης",
+  "kjv": "And my speech and my preaching was not with enticing words of man’s wisdom, but in demonstration of the Spirit and of power:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 2:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Holy",
+  "add_greek": "Ἁγίου",
+  "kjv": "Which things also we speak, not in the words which man’s wisdom teacheth, but which the Holy Ghost teacheth; comparing spiritual things with spiritual.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 3:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and divisions",
+  "add_greek": "καὶ διχοστασίαι",
+  "kjv": "For ye are yet carnal: for whereas there is among you envying, and strife, and divisions, are ye not carnal, and walk as men?",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Co 4:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "to think",
+  "add_greek": "φρονεῖν",
+  "kjv": "And these things, brethren, I have in a figure transferred to myself and to Apollos for your sakes; that ye might learn in us not to think of men above that which is written, that no one of you be puffed up for one against another.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 5:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "named",
+  "add_greek": "ὀνομάζεται",
+  "kjv": "It is reported commonly that there is fornication among you, and such fornication as is not so much as named among the Gentiles, that one should have his father’s wife.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 5:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ ... Christ",
+  "add_greek": "Χριστοῦ ... Χριστοῦ",
+  "kjv": "In the name of our Lord Jesus Christ, when ye are gathered together, and my spirit, with the power of our Lord Jesus Christ,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 5:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus",
+  "add_greek": "Ἰησοῦ",
+  "kjv": "To deliver such an one unto Satan for the destruction of the flesh, that the spirit may be saved in the day of the Lord Jesus.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 5:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "for us",
+  "add_greek": "ὑπὲρ ἡμῶν",
+  "kjv": "Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even Christ our passover is sacrificed for us:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Co 6:20",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and in your spirit, which are God's",
+  "add_greek": "καὶ ἐν τῷ πνεύματι ὑμῶν, ἅτινά ἐστι τοῦ Θεοῦ",
+  "kjv": "For ye are bought with a price: therefore glorify God in your body, and in your spirit, which are God’s.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Co 7:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "benevolence",
+  "add_greek": "εὔνοιαν",
+  "kjv": "Let the husband render unto the wife due benevolence: and likewise also the wife unto the husband.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 7:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "fasting and",
+  "add_greek": "τῇ νηστείᾳ καί",
+  "kjv": "Defraud ye not one the other, except it be with consent for a time, that ye may give yourselves to fasting and prayer; and come together again, that Satan tempt you not for your incontinency.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Co 7:39",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "by the law",
+  "add_greek": "νόμῳ",
+  "kjv": "The wife is bound by the law as long as her husband liveth; but if her husband be dead, she is at liberty to be married to whom she will; only in the Lord.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Co 8:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "other",
+  "add_greek": "ἕτερος",
+  "kjv": "As concerning therefore the eating of those things that are offered in sacrifice unto idols, we know that an idol is nothing in the world, and that there is none other God but one.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 9:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστόν",
+  "kjv": "Am I not an apostle? am I not free? have I not seen Jesus Christ our Lord? are not ye my work in the Lord?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 9:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of his hope",
+  "add_greek": "τῆς ἐλπίδος αὐτοῦ",
+  "kjv": "Or saith he it altogether for our sakes? For our sakes, no doubt, this is written: that he that ploweth should plow in hope; and that he that thresheth in hope should be partaker of his hope.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 9:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of Christ",
+  "add_greek": "τοῦ Χριστοῦ",
+  "kjv": "What is my reward then? Verily that, when I preach the gospel, I may make the gospel of Christ without charge, that I abuse not my power in the gospel.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 10:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "all",
+  "add_greek": "πάντα",
+  "kjv": "Now all these things happened unto them for ensamples: and they are written for our admonition, upon whom the ends of the world are come.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 10:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "for me ... for me",
+  "add_greek": "μοι ... μοι",
+  "kjv": "All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 10:28",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "for the earth is the Lord's, and the fulness thereof",
+  "add_greek": "τοῦ γὰρ Κυρίου ἡ γῆ καὶ τὸ πλήρωμα αὐτῆς",
+  "kjv": "But if any man say unto you, This is offered in sacrifice unto idols, eat not for his sake that shewed it, and for conscience sake: for the earth is the Lord’s, and the fulness thereof:",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Co 11:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "brethren",
+  "add_greek": "ἀδελφοί",
+  "kjv": "Now I praise you, brethren, that ye remember me in all things, and keep the ordinances, as I delivered them to you.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 11:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Take, eat ... broken",
+  "add_greek": "Λάβετε, φάγετε ... κλώμενον",
+  "kjv": "And when he had given thanks, he brake it, and said, Take, eat: this is my body, which is broken for you: this do in remembrance of me.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Co 11:29",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "unworthily ... Lord's",
+  "add_greek": "ἀναξίως ... τοῦ Κυρίου",
+  "kjv": "For he that eateth and drinketh unworthily, eateth and drinketh damnation to himself, not discerning the Lord’s body.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Co 12:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "one",
+  "add_greek": "τοῦ ἑνός",
+  "kjv": "For as the body is one, and hath many members, and all the members of that one body, being many, are one body: so also is Christ.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 15:20",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "become",
+  "add_greek": "ἐγένετο",
+  "kjv": "But now is Christ risen from the dead, and become the firstfruits of them that slept.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 15:47",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Lord",
+  "add_greek": "ὁ Κύριος",
+  "kjv": "The first man is of the earth, earthy: the second man is the Lord from heaven.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Co 16:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus Christ",
+  "add_greek": "Ἰησοῦν Χριστόν",
+  "kjv": "If any man love not the Lord Jesus Christ, let him be Anathema Maran-atha.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Co 16:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστοῦ",
+  "kjv": "The grace of our Lord Jesus Christ be with you.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Co 3:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of commendation",
+  "add_greek": "συστατικῶν",
+  "kjv": "Do we begin again to commend ourselves? or need we, as some others, epistles of commendation to you, or letters of commendation from you?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Co 4:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Lord",
+  "add_greek": "τοῦ Κυρίου",
+  "kjv": "Always bearing about in the body the dying of the Lord Jesus, that the life also of Jesus might be made manifest in our body.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Co 5:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "all things",
+  "add_greek": "τὰ πάντα",
+  "kjv": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Co 5:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus",
+  "add_greek": "Ἰησοῦ",
+  "kjv": "And all things are of God, who hath reconciled us to himself by Jesus Christ, and hath given to us the ministry of reconciliation;",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Co 8:4",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "that we would receive",
+  "add_greek": "δέξασθαι ἡμᾶς",
+  "kjv": "Praying us with much intreaty that we would receive the gift, and take upon us the fellowship of the ministering to the saints.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "2Co 11:31",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "our ... Christ",
+  "add_greek": "ἡμῶν ... Χριστοῦ",
+  "kjv": "The God and Father of our Lord Jesus Christ, which is blessed for evermore, knoweth that I lie not.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Co 11:32",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "desirous",
+  "add_greek": "θέλων",
+  "kjv": "In Damascus the governor under Aretas the king kept the city of the Damascenes with a garrison, desirous to apprehend me:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Co 12:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in glorying",
+  "add_greek": "καυχώμενος",
+  "kjv": "I am become a fool in glorying; ye have compelled me: for I ought to have been commended of you: for in nothing am I behind the very chiefest apostles, though I be nothing.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Co 13:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "I write",
+  "add_greek": "γράφω",
+  "kjv": "I told you before, and foretell you, as if I were present, the second time; and being absent now I write to them which heretofore have sinned, and to all other, that, if I come again, I will not spare:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Co 13:14",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost, be with you all. Amen. The second epistle to the Corinthians was written from Philippi, a city of Macedonia, by Titus and Lucas.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Gal 3:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "that ye should not obey the truth ... among you",
+  "add_greek": "τῇ ἀληθείᾳ μὴ πείθεσθαι ... ἐν ὑμῖν",
+  "kjv": "O foolish Galatians, who hath bewitched you, that ye should not obey the truth, before whose eyes Jesus Christ hath been evidently set forth, crucified among you?",
+  "tier": 1,
+  "new": false,
+  "was": {
+   "add_kjv": "that ye should not obey the truth",
+   "add_greek": "τῇ ἀληθείᾳ μὴ πείθεσθαι",
+   "grade": "early"
+  }
+ },
+ {
+  "ref": "Gal 3:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in Christ",
+  "add_greek": "εἰς Χριστόν",
+  "kjv": "And this I say, that the covenant, that was confirmed before of God in Christ, the law, which was four hundred and thirty years after, cannot disannul, that it should make the promise of none effect.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Gal 4:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "through Christ",
+  "add_greek": "διὰ Χριστοῦ",
+  "kjv": "Wherefore thou art no more a servant, but a son; and if a son, then an heir of God through Christ.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Gal 4:26",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "all",
+  "add_greek": "πάντων",
+  "kjv": "But Jerusalem which is above is free, which is the mother of us all.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Gal 5:19",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Adultery",
+  "add_greek": "μοιχεία",
+  "kjv": "Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness,",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Gal 5:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "murders",
+  "add_greek": "φόνοι",
+  "kjv": "Envyings, murders, drunkenness, revellings, and such like: of the which I tell you before, as I have also told you in time past, that they which do such things shall not inherit the kingdom of God.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Gal 6:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in Christ Jesus",
+  "add_greek": "ἐν γὰρ Χριστῷ Ἰησοῦ",
+  "kjv": "For in Christ Jesus neither circumcision availeth any thing, nor uncircumcision, but a new creature.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Gal 6:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Lord",
+  "add_greek": "τοῦ Κυρίου",
+  "kjv": "From henceforth let no man trouble me: for I bear in my body the marks of the Lord Jesus.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Eph 3:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "by Jesus Christ",
+  "add_greek": "διὰ Ἰησοῦ Χριστοῦ",
+  "kjv": "And to make all men see what is the fellowship of the mystery, which from the beginning of the world hath been hid in God, who created all things by Jesus Christ:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Eph 3:14",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of our Lord Jesus Christ",
+  "add_greek": "τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ",
+  "kjv": "For this cause I bow my knees unto the Father of our Lord Jesus Christ,",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Eph 4:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "first",
+  "add_greek": "πρῶτον",
+  "kjv": "(Now that he ascended, what is it but that he also descended first into the lower parts of the earth?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Eph 4:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "other",
+  "add_greek": "λοιπά",
+  "kjv": "This I say therefore, and testify in the Lord, that ye henceforth walk not as other Gentiles walk, in the vanity of their mind,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Eph 5:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "own",
+  "add_greek": "ἰδίοις",
+  "kjv": "Therefore as the church is subject unto Christ, so let the wives be to their own husbands in every thing.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Eph 5:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of his flesh, and of his bones",
+  "add_greek": "ἐκ τῆς σαρκὸς αὐτοῦ καὶ ἐκ τῶν ὀστέων αὐτοῦ",
+  "kjv": "For we are members of his body, of his flesh, and of his bones.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Eph 6:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "my brethren",
+  "add_greek": "ἀδελφοί μου",
+  "kjv": "Finally, my brethren, be strong in the Lord, and in the power of his might.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Php 3:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "rule, let us mind the same thing",
+  "add_greek": "κανόνι, τὸ αὐτὸ φρονεῖν",
+  "kjv": "Nevertheless, whereto we have already attained, let us walk by the same rule, let us mind the same thing.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Php 4:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "The grace of our Lord Jesus Christ be with you all. Amen. It was written to the Philippians from Rome by Epaphroditus.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Col 1:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and the Lord Jesus Christ",
+  "add_greek": "καὶ Κυρίου Ἰησοῦ Χριστοῦ",
+  "kjv": "To the saints and faithful brethren in Christ which are at Colosse: Grace be unto you, and peace, from God our Father and the Lord Jesus Christ.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Col 1:14",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "through his blood",
+  "add_greek": "διὰ τοῦ αἵματος αὐτοῦ",
+  "kjv": "In whom we have redemption through his blood, even the forgiveness of sins:",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Col 1:28",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus",
+  "add_greek": "Ἰησοῦ",
+  "kjv": "Whom we preach, warning every man, and teaching every man in all wisdom; that we may present every man perfect in Christ Jesus:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Col 2:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and of the Father, and",
+  "add_greek": "καὶ πατρὸς καὶ τοῦ",
+  "kjv": "That their hearts might be comforted, being knit together in love, and unto all riches of the full assurance of understanding, to the acknowledgement of the mystery of God, and of the Father, and of Christ;",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Col 2:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of the sins",
+  "add_greek": "τῶν ἁμαρτιῶν",
+  "kjv": "In whom also ye are circumcised with the circumcision made without hands, in putting off the body of the sins of the flesh by the circumcision of Christ:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Col 2:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "not",
+  "add_greek": "μὴ ἑώρακεν",
+  "kjv": "Let no man beguile you of your reward in a voluntary humility and worshipping of angels, intruding into those things which he hath not seen, vainly puffed up by his fleshly mind,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Col 3:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "on the children of disobedience",
+  "add_greek": "ἐπὶ τοὺς υἱοὺς τῆς ἀπειθείας",
+  "kjv": "For which things’ sake the wrath of God cometh on the children of disobedience:",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Col 3:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "own",
+  "add_greek": "ἰδίοις",
+  "kjv": "Wives, submit yourselves unto your own husbands, as it is fit in the Lord.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Col 4:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "The salutation by the hand of me Paul. Remember my bonds. Grace be with you. Amen. Written from Rome to the Colossians by Tychicus and Onesimus.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Th 1:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "from God our Father, and the Lord Jesus Christ",
+  "add_greek": "ἀπὸ Θεοῦ πατρὸς ἡμῶν καὶ Κυρίου Ἰησοῦ Χριστοῦ",
+  "kjv": "Paul, and Silvanus, and Timotheus, unto the church of the Thessalonians which is in God the Father and in the Lord Jesus Christ: Grace be unto you, and peace, from God our Father, and the Lord Jesus Christ.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Th 2:19",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστοῦ",
+  "kjv": "For what is our hope, or joy, or crown of rejoicing? Are not even ye in the presence of our Lord Jesus Christ at his coming?",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Th 3:2",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and minister",
+  "add_greek": "καὶ διάκονον",
+  "kjv": "And sent Timotheus, our brother, and minister of God, and our fellowlabourer in the gospel of Christ, to establish you, and to comfort you concerning your faith:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Th 3:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστός",
+  "kjv": "Now God himself and our Father, and our Lord Jesus Christ, direct our way unto you.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Th 3:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστοῦ",
+  "kjv": "To the end he may stablish your hearts unblameable in holiness before God, even our Father, at the coming of our Lord Jesus Christ with all his saints.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Th 5:27",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "holy",
+  "add_greek": "ἁγίοις",
+  "kjv": "I charge you by the Lord that this epistle be read unto all the holy brethren.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Th 5:28",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "The grace of our Lord Jesus Christ be with you. Amen. The first epistle unto the Thessalonians was written from Athens.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Th 1:8",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστοῦ",
+  "kjv": "In flaming fire taking vengeance on them that know not God, and that obey not the gospel of our Lord Jesus Christ:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Th 1:12",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστοῦ",
+  "kjv": "That the name of our Lord Jesus Christ may be glorified in you, and ye in him, according to the grace of our God and the Lord Jesus Christ.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Th 2:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "as God",
+  "add_greek": "ὡς Θεόν",
+  "kjv": "Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "2Th 3:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "The grace of our Lord Jesus Christ be with you all. Amen. The second epistle to the Thessalonians was written from Athens.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Ti 1:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Lord",
+  "add_greek": "Κυρίου",
+  "kjv": "Paul, an apostle of Jesus Christ by the commandment of God our Saviour, and Lord Jesus Christ, which is our hope;",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Ti 1:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "wise",
+  "add_greek": "σοφῷ",
+  "kjv": "Now unto the King eternal, immortal, invisible, the only wise God, be honour and glory for ever and ever. Amen.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Ti 2:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in Christ",
+  "add_greek": "ἐν Χριστῷ",
+  "kjv": "Whereunto I am ordained a preacher, and an apostle, (I speak the truth in Christ, and lie not;) a teacher of the Gentiles in faith and verity.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Ti 3:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "not greedy of filthy lucre",
+  "add_greek": "μὴ αἰσχροκερδῆ",
+  "kjv": "Not given to wine, no striker, not greedy of filthy lucre; but patient, not a brawler, not covetous;",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Ti 3:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "God",
+  "add_greek": "Θεός",
+  "kjv": "And without controversy great is the mystery of godliness: God was manifest in the flesh, justified in the Spirit, seen of angels, preached unto the Gentiles, believed on in the world, received up into glory.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Ti 4:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in spirit",
+  "add_greek": "ἐν πνεύματι",
+  "kjv": "Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Ti 5:4",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "good and",
+  "add_greek": "καλὸν καί",
+  "kjv": "But if any widow have children or nephews, let them learn first to shew piety at home, and to requite their parents: for that is good and acceptable before God.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Ti 5:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "man or",
+  "add_greek": "πιστὸς ἤ",
+  "kjv": "If any man or woman that believeth have widows, let them relieve them, and let not the church be charged; that it may relieve them that are widows indeed.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Ti 5:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Lord",
+  "add_greek": "Κυρίου",
+  "kjv": "I charge thee before God, and the Lord Jesus Christ, and the elect angels, that thou observe these things without preferring one before another, doing nothing by partiality.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Ti 6:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "from such withdraw thyself",
+  "add_greek": "ἀφίστασο ἀπὸ τῶν τοιούτων",
+  "kjv": "Perverse disputings of men of corrupt minds, and destitute of the truth, supposing that gain is godliness: from such withdraw thyself.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Ti 6:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "it is certain",
+  "add_greek": "δῆλον",
+  "kjv": "For we brought nothing into this world, and it is certain we can carry nothing out.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Ti 6:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "living",
+  "add_greek": "τῷ ζῶντι",
+  "kjv": "Charge them that are rich in this world, that they be not highminded, nor trust in uncertain riches, but in the living God, who giveth us richly all things to enjoy;",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Ti 6:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "Which some professing have erred concerning the faith. Grace be with thee. Amen. The first to Timothy was written from Laodicea, which is the chiefest city of Phrygia Pacatiana.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Ti 1:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of the Gentiles",
+  "add_greek": "ἐθνῶν",
+  "kjv": "Whereunto I am appointed a preacher, and an apostle, and a teacher of the Gentiles.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "2Ti 4:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Lord",
+  "add_greek": "τοῦ Κυρίου",
+  "kjv": "I charge thee therefore before God, and the Lord Jesus Christ, who shall judge the quick and the dead at his appearing and his kingdom;",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Ti 4:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus Christ ... Amen",
+  "add_greek": "Ἰησοῦς Χριστός ... ἀμήν",
+  "kjv": "The Lord Jesus Christ be with thy spirit. Grace be with you. Amen. The second epistle unto Timotheus, ordained the first bishop of the church of the Ephesians, was written from Rome, when Paul was brought before Nero the second time.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Tit 1:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "mercy ... the Lord",
+  "add_greek": "ἔλεος ... Κυρίου",
+  "kjv": "To Titus, mine own son after the common faith: Grace, mercy, and peace, from God the Father and the Lord Jesus Christ our Saviour.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Tit 2:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "sincerity",
+  "add_greek": "ἀφθαρσίαν",
+  "kjv": "In all things shewing thyself a pattern of good works: in doctrine shewing uncorruptness, gravity, sincerity,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Tit 3:15",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "All that are with me salute thee. Greet them that love us in the faith. Grace be with you all. Amen. It was written to Titus, ordained the first bishop of the church of the Cretians, from Nicopolis of Macedonia.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Phm 1:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus",
+  "add_greek": "Ἰησοῦν",
+  "kjv": "That the communication of thy faith may become effectual by the acknowledging of every good thing which is in you in Christ Jesus.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Phm 1:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "receive",
+  "add_greek": "προσλαβοῦ",
+  "kjv": "Whom I have sent again: thou therefore receive him, that is, mine own bowels:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Phm 1:25",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "The grace of our Lord Jesus Christ be with your spirit. Amen. Written from Rome to Philemon, by Onesimus a servant.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Heb 1:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "by himself",
+  "add_greek": "δι’ ἑαυτοῦ",
+  "kjv": "Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high;",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Heb 2:7",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "and didst set him over the works of thy hands",
+  "add_greek": "καὶ κατέστησας αὐτὸν ἐπὶ τὰ ἔργα τῶν χειρῶν σου",
+  "kjv": "Thou madest him a little lower than the angels; thou crownedst him with glory and honour, and didst set him over the works of thy hands:",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Heb 3:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστόν",
+  "kjv": "Wherefore, holy brethren, partakers of the heavenly calling, consider the Apostle and High Priest of our profession, Christ Jesus;",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Heb 3:6",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "firm unto the end",
+  "add_greek": "μέχρι τέλους βεβαίαν",
+  "kjv": "But Christ as a son over his own house; whose house are we, if we hold fast the confidence and the rejoicing of the hope firm unto the end.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Heb 6:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "labour of",
+  "add_greek": "τοῦ κόπου",
+  "kjv": "For God is not unrighteous to forget your work and labour of love, which ye have shewed toward his name, in that ye have ministered to the saints, and do minister.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Heb 7:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "after the order of Melchisedec",
+  "add_greek": "κατὰ τὴν τάξιν Μελχισεδέκ",
+  "kjv": "(For those priests were made without an oath; but this with an oath by him that said unto him, The Lord sware and will not repent, Thou art a priest for ever after the order of Melchisedec:)",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Heb 8:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and their iniquities",
+  "add_greek": "καὶ τῶν ἀνομιῶν αὐτῶν",
+  "kjv": "For I will be merciful to their unrighteousness, and their sins and their iniquities will I remember no more.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Heb 10:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "O God",
+  "add_greek": "ὁ Θεός",
+  "kjv": "Then said he, Lo, I come to do thy will, O God. He taketh away the first, that he may establish the second.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Heb 10:30",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "saith the Lord",
+  "add_greek": "λέγει Κύριος",
+  "kjv": "For we know him that hath said, Vengeance belongeth unto me, I will recompense, saith the Lord. And again, The Lord shall judge his people.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Heb 10:34",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of me in my bonds ... in heaven",
+  "add_greek": "τοῖς δεσμοῖς μου ... ἐν οὐρανοῖς",
+  "kjv": "For ye had compassion of me in my bonds, and took joyfully the spoiling of your goods, knowing in yourselves that ye have in heaven a better and an enduring substance.",
+  "tier": 1,
+  "new": false,
+  "was": {
+   "add_kjv": "in heaven",
+   "add_greek": "ἐν οὐρανοῖς",
+   "grade": "early"
+  }
+ },
+ {
+  "ref": "Heb 11:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "was delivered of a child",
+  "add_greek": "ἔτεκεν",
+  "kjv": "Through faith also Sara herself received strength to conceive seed, and was delivered of a child when she was past age, because she judged him faithful who had promised.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Heb 11:13",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "and were persuaded of them",
+  "add_greek": "καὶ πεισθέντες",
+  "kjv": "These all died in faith, not having received the promises, but having seen them afar off, and were persuaded of them, and embraced them, and confessed that they were strangers and pilgrims on the earth.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Heb 11:37",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "were tempted",
+  "add_greek": "ἐπειράσθησαν",
+  "kjv": "They were stoned, they were sawn asunder, were tempted, were slain with the sword: they wandered about in sheepskins and goatskins; being destitute, afflicted, tormented;",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Heb 12:20",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "or thrust through with a dart",
+  "add_greek": "ἢ βολίδι κατατοξευθήσεται",
+  "kjv": "(For they could not endure that which was commanded, And if so much as a beast touch the mountain, it shall be stoned, or thrust through with a dart:",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Heb 13:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "work",
+  "add_greek": "ἔργῳ",
+  "kjv": "Make you perfect in every good work to do his will, working in you that which is wellpleasing in his sight, through Jesus Christ; to whom be glory for ever and ever. Amen.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Heb 13:25",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "Grace be with you all. Amen. Written to the Hebrews from Italy by Timothy.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jas 1:12",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Lord",
+  "add_greek": "ὁ Κύριος",
+  "kjv": "Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jas 1:26",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "among you",
+  "add_greek": "ἐν ὑμῖν",
+  "kjv": "If any man among you seem to be religious, and bridleth not his tongue, but deceiveth his own heart, this man’s religion is vain.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jas 2:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "here",
+  "add_greek": "ὧδε",
+  "kjv": "And ye have respect to him that weareth the gay clothing, and say unto him, Sit thou here in a good place; and say to the poor, Stand thou there, or sit here under my footstool:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jas 4:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "adulterers and",
+  "add_greek": "Μοιχοὶ καί",
+  "kjv": "Ye adulterers and adulteresses, know ye not that the friendship of the world is enmity with God? whosoever therefore will be a friend of the world is the enemy of God.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Pe 1:22",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "through the Spirit",
+  "add_greek": "διὰ Πνεύματος",
+  "kjv": "Seeing ye have purified your souls in obeying the truth through the Spirit unto unfeigned love of the brethren, see that ye love one another with a pure heart fervently:",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Pe 1:23",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "for ever",
+  "add_greek": "εἰς τὸν αἰῶνα",
+  "kjv": "Being born again, not of corruptible seed, but of incorruptible, by the word of God, which liveth and abideth for ever.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Pe 1:24",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of man",
+  "add_greek": "ἀνθρώπου",
+  "kjv": "For all flesh is as grass, and all the glory of man as the flower of grass. The grass withereth, and the flower thereof falleth away:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Pe 3:16",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "as of evildoers",
+  "add_greek": "ὡς κακοποιῶν",
+  "kjv": "Having a good conscience; that, whereas they speak evil of you, as of evildoers, they may be ashamed that falsely accuse your good conversation in Christ.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Pe 3:20",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "once",
+  "add_greek": "ἅπαξ",
+  "kjv": "Which sometime were disobedient, when once the longsuffering of God waited in the days of Noah, while the ark was a preparing, wherein few, that is, eight souls were saved by water.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Pe 4:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "for us",
+  "add_greek": "ὑπὲρ ἡμῶν",
+  "kjv": "Forasmuch then as Christ hath suffered for us in the flesh, arm yourselves likewise with the same mind: for he that hath suffered in the flesh hath ceased from sin;",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Pe 4:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of our life",
+  "add_greek": "τοῦ βίου",
+  "kjv": "For the time past of our life may suffice us to have wrought the will of the Gentiles, when we walked in lasciviousness, lusts, excess of wine, revellings, banquetings, and abominable idolatries:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Pe 4:14",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "on their part he is evil spoken of, but on your part he is glorified",
+  "add_greek": "κατὰ μὲν αὐτοὺς βλασφημεῖται, κατὰ δὲ ὑμᾶς δοξάζεται",
+  "kjv": "If ye be reproached for the name of Christ, happy are ye; for the spirit of glory and of God resteth upon you: on their part he is evil spoken of, but on your part he is glorified.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Pe 5:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "be subject",
+  "add_greek": "ὑποτασσόμενοι",
+  "kjv": "Likewise, ye younger, submit yourselves unto the elder. Yea, all of you be subject one to another, and be clothed with humility: for God resisteth the proud, and giveth grace to the humble.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Pe 5:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus",
+  "add_greek": "Ἰησοῦ",
+  "kjv": "But the God of all grace, who hath called us unto his eternal glory by Christ Jesus, after that ye have suffered a while, make you perfect, stablish, strengthen, settle you.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Pe 5:11",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "glory and",
+  "add_greek": "ἡ δόξα καί",
+  "kjv": "To him be glory and dominion for ever and ever. Amen.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Pe 5:14",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Jesus ... Amen",
+  "add_greek": "Ἰησοῦ ... ἀμήν",
+  "kjv": "Greet ye one another with a kiss of charity. Peace be with you all that are in Christ Jesus. Amen.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Pe 1:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "holy",
+  "add_greek": "ἅγιοι",
+  "kjv": "For the prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Pe 2:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "for ever",
+  "add_greek": "εἰς αἰῶνα",
+  "kjv": "These are wells without water, clouds that are carried with a tempest; to whom the mist of darkness is reserved for ever.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "2Pe 3:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "in the night",
+  "add_greek": "ἐν νυκτί",
+  "kjv": "But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Jn 1:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστοῦ",
+  "kjv": "But if we walk in the light, as he is in the light, we have fellowship one with another, and the blood of Jesus Christ his Son cleanseth us from all sin.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Jn 2:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "from the beginning",
+  "add_greek": "ἀπ’ ἀρχῆς",
+  "kjv": "Brethren, I write no new commandment unto you, but an old commandment which ye had from the beginning. The old commandment is the word which ye have heard from the beginning.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Jn 3:14",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "his brother",
+  "add_greek": "τὸν ἀδελφόν",
+  "kjv": "We know that we have passed from death unto life, because we love the brethren. He that loveth not his brother abideth in death.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "1Jn 3:16",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "of God",
+  "add_greek": "τοῦ Θεοῦ",
+  "kjv": "Hereby perceive we the love of God, because he laid down his life for us: and we ought to lay down our lives for the brethren.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "1Jn 4:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ is come in the flesh",
+  "add_greek": "Χριστὸν ἐν σαρκὶ ἐληλυθότα",
+  "kjv": "And every spirit that confesseth not that Jesus Christ is come in the flesh is not of God: and this is that spirit of antichrist, whereof ye have heard that it should come; and even now already is it in the world.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Jn 5:7",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "in heaven, the Father, the Word, and the Holy Ghost: and these three are one",
+  "add_greek": "ἐν τῷ οὐρανῷ, ὁ πατήρ, ὁ λόγος, καὶ τὸ Ἅγιον Πνεῦμα· καὶ οὗτοι οἱ τρεῖς ἕν εἰσι",
+  "kjv": "For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Jn 5:8",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "And there are three that bear witness in earth",
+  "add_greek": "καὶ τρεῖς εἰσιν οἱ μαρτυροῦντες ἐν τῇ γῇ",
+  "kjv": "And there are three that bear witness in earth, the spirit, and the water, and the blood: and these three agree in one.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Jn 5:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and that ye may believe on the name of the Son of God",
+  "add_greek": "καὶ ἵνα πιστεύητε εἰς τὸ ὄνομα τοῦ υἱοῦ τοῦ Θεοῦ",
+  "kjv": "These things have I written unto you that believe on the name of the Son of God; that ye may know that ye have eternal life, and that ye may believe on the name of the Son of God.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "1Jn 5:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "Little children, keep yourselves from idols. Amen.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Jn 1:3",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "the Lord",
+  "add_greek": "Κυρίου",
+  "kjv": "Grace be with you, mercy, and peace, from God the Father, and from the Lord Jesus Christ, the Son of the Father, in truth and love.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Jn 1:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of Christ",
+  "add_greek": "τοῦ Χριστοῦ",
+  "kjv": "Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "2Jn 1:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "The children of thy elect sister greet thee. Amen.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jud 1:4",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "God",
+  "add_greek": "Θεόν",
+  "kjv": "For there are certain men crept in unawares, who were before of old ordained to this condemnation, ungodly men, turning the grace of our God into lasciviousness, and denying the only Lord God, and our Lord Jesus Christ.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Jud 1:25",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "wise",
+  "add_greek": "σοφῷ",
+  "kjv": "To the only wise God our Saviour, be glory and majesty, dominion and power, both now and ever. Amen.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 1:8",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "the beginning and the ending",
+  "add_greek": "ἀρχὴ καὶ τέλος",
+  "kjv": "I am Alpha and Omega, the beginning and the ending, saith the Lord, which is, and which was, and which is to come, the Almighty.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rev 1:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Christ ... Christ",
+  "add_greek": "Χριστοῦ ... Χριστοῦ",
+  "kjv": "I John, who also am your brother, and companion in tribulation, and in the kingdom and patience of Jesus Christ, was in the isle that is called Patmos, for the word of God, and for the testimony of Jesus Christ.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 1:11",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "I am Alpha and Omega, the first and the last: and ... which are in Asia",
+  "add_greek": "Ἐγώ εἰμι τὸ Α καὶ τὸ Ω, ὁ πρῶτος καὶ ὁ ἔσχατος· καί ... ταῖς ἐν Ἀσίᾳ",
+  "kjv": "Saying, I am Alpha and Omega, the first and the last: and, What thou seest, write in a book, and send it unto the seven churches which are in Asia; unto Ephesus, and unto Smyrna, and unto Pergamos, and unto Thyatira, and unto Sardis, and unto Philadelphia, and unto Laodicea.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rev 1:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "seven",
+  "add_greek": "ἑπτά",
+  "kjv": "And in the midst of the seven candlesticks one like unto the Son of man, clothed with a garment down to the foot, and girt about the paps with a golden girdle.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 1:18",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Amen",
+  "add_greek": "ἀμήν",
+  "kjv": "I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 1:20",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "which thou sawest",
+  "add_greek": "ἃς εἶδες",
+  "kjv": "The mystery of the seven stars which thou sawest in my right hand, and the seven golden candlesticks. The seven stars are the angels of the seven churches: and the seven candlesticks which thou sawest are the seven churches.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 2:3",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "hast laboured",
+  "add_greek": "κεκοπίακας",
+  "kjv": "And hast borne, and hast patience, and for my name’s sake hast laboured, and hast not fainted.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 2:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "quickly",
+  "add_greek": "ταχύ",
+  "kjv": "Remember therefore from whence thou art fallen, and repent, and do the first works; or else I will come unto thee quickly, and will remove thy candlestick out of his place, except thou repent.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 2:7",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "the midst of",
+  "add_greek": "ἐν μέσῳ",
+  "kjv": "He that hath an ear, let him hear what the Spirit saith unto the churches; To him that overcometh will I give to eat of the tree of life, which is in the midst of the paradise of God.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 2:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "works, and",
+  "add_greek": "τὰ ἔργα καί",
+  "kjv": "I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rev 2:13",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "thy works, and",
+  "add_greek": "τὰ ἔργα σου καί",
+  "kjv": "I know thy works, and where thou dwellest, even where Satan’s seat is: and thou holdest fast my name, and hast not denied my faith, even in those days wherein Antipas was my faithful martyr, who was slain among you, where Satan dwelleth.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rev 2:15",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "which thing I hate",
+  "add_greek": "ὃ μισῶ",
+  "kjv": "So hast thou also them that hold the doctrine of the Nicolaitans, which thing I hate.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rev 2:17",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "to eat of",
+  "add_greek": "φαγεῖν ἀπό",
+  "kjv": "He that hath an ear, let him hear what the Spirit saith unto the churches; To him that overcometh will I give to eat of the hidden manna, and will give him a white stone, and in the stone a new name written, which no man knoweth saving he that receiveth it.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 2:20",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "a few things",
+  "add_greek": "ὀλίγα",
+  "kjv": "Notwithstanding I have a few things against thee, because thou sufferest that woman Jezebel, which calleth herself a prophetess, to teach and to seduce my servants to commit fornication, and to eat things sacrificed unto idols.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 3:11",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "Behold",
+  "add_greek": "ἰδού",
+  "kjv": "Behold, I come quickly: hold that fast which thou hast, that no man take thy crown.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 4:4",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "I saw",
+  "add_greek": "εἶδον",
+  "kjv": "And round about the throne were four and twenty seats: and upon the seats I saw four and twenty elders sitting, clothed in white raiment; and they had on their heads crowns of gold.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 5:4",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "and to read",
+  "add_greek": "καὶ ἀναγνῶναι",
+  "kjv": "And I wept much, because no man was found worthy to open and to read the book, neither to look thereon.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rev 5:5",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "to loose",
+  "add_greek": "λῦσαι",
+  "kjv": "And one of the elders saith unto me, Weep not: behold, the Lion of the tribe of Juda, the Root of David, hath prevailed to open the book, and to loose the seven seals thereof.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 5:6",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "lo",
+  "add_greek": "ἰδού",
+  "kjv": "And I beheld, and, lo, in the midst of the throne and of the four beasts, and in the midst of the elders, stood a Lamb as it had been slain, having seven horns and seven eyes, which are the seven Spirits of God sent forth into all the earth.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 5:14",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "four and twenty ... him that liveth for ever and ever",
+  "add_greek": "εἰκοσιτέσσαρες ... ζῶντι εἰς τοὺς αἰῶνας τῶν αἰώνων",
+  "kjv": "And the four beasts said, Amen. And the four and twenty elders fell down and worshipped him that liveth for ever and ever.",
+  "tier": 1,
+  "new": false,
+  "was": {
+   "add_kjv": "him that liveth for ever and ever",
+   "add_greek": "ζῶντι εἰς τοὺς αἰῶνας τῶν αἰώνων",
+   "grade": "most"
+  }
+ },
+ {
+  "ref": "Rev 6:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and see",
+  "add_greek": "καὶ βλέπε",
+  "kjv": "And I saw when the Lamb opened one of the seals, and I heard, as it were the noise of thunder, one of the four beasts saying, Come and see.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 6:3",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "and see",
+  "add_greek": "καὶ βλέπε",
+  "kjv": "And when he had opened the second seal, I heard the second beast say, Come and see.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 6:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and see",
+  "add_greek": "καὶ βλέπε",
+  "kjv": "And when he had opened the third seal, I heard the third beast say, Come and see. And I beheld, and lo a black horse; and he that sat on him had a pair of balances in his hand.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 6:7",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "and see",
+  "add_greek": "καὶ βλέπε",
+  "kjv": "And when he had opened the fourth seal, I heard the voice of the fourth beast say, Come and see.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 7:5",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "were sealed ... were sealed",
+  "add_greek": "ἐσφραγισμένοι ... ἐσφραγισμένοι",
+  "kjv": "Of the tribe of Juda were sealed twelve thousand. Of the tribe of Reuben were sealed twelve thousand. Of the tribe of Gad were sealed twelve thousand.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 7:6",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "were sealed ... were sealed ... were sealed",
+  "add_greek": "ἐσφραγισμένοι ... ἐσφραγισμένοι ... ἐσφραγισμένοι",
+  "kjv": "Of the tribe of Aser were sealed twelve thousand. Of the tribe of Nepthalim were sealed twelve thousand. Of the tribe of Manasses were sealed twelve thousand.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 7:7",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "were sealed ... were sealed ... were sealed",
+  "add_greek": "ἐσφραγισμένοι ... ἐσφραγισμένοι ... ἐσφραγισμένοι",
+  "kjv": "Of the tribe of Simeon were sealed twelve thousand. Of the tribe of Levi were sealed twelve thousand. Of the tribe of Issachar were sealed twelve thousand.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 7:8",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "were sealed ... were sealed",
+  "add_greek": "ἐσφραγισμένοι ... ἐσφραγισμένοι",
+  "kjv": "Of the tribe of Zabulon were sealed twelve thousand. Of the tribe of Joseph were sealed twelve thousand. Of the tribe of Benjamin were sealed twelve thousand.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 10:4",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "their voices ... unto me",
+  "add_greek": "τὰς φωνὰς ἑαυτῶν ... μοι",
+  "kjv": "And when the seven thunders had uttered their voices, I was about to write: and I heard a voice from heaven saying unto me, Seal up those things which the seven thunders uttered, and write them not.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 11:1",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "and the angel stood",
+  "add_greek": "καὶ ὁ ἄγγελος εἱστήκει",
+  "kjv": "And there was given me a reed like unto a rod: and the angel stood, saying, Rise, and measure the temple of God, and the altar, and them that worship therein.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rev 11:17",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "and art to come",
+  "add_greek": "καὶ ὁ ἐρχόμενος",
+  "kjv": "Saying, We give thee thanks, O Lord God Almighty, which art, and wast, and art to come; because thou hast taken to thee thy great power, and hast reigned.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rev 12:12",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "the inhabiters of",
+  "add_greek": "τοῖς κατοικοῦσι",
+  "kjv": "Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 12:17",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "Christ",
+  "add_greek": "Χριστοῦ",
+  "kjv": "And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 13:3",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "I saw",
+  "add_greek": "εἶδον",
+  "kjv": "And I saw one of his heads as it were wounded to death; and his deadly wound was healed: and all the world wondered after the beast.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 14:5",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "before the throne of God",
+  "add_greek": "ἐνώπιον τοῦ θρόνου τοῦ Θεοῦ",
+  "kjv": "And in their mouth was found no guile: for they are without fault before the throne of God.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rev 14:8",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "city",
+  "add_greek": "ἡ πόλις",
+  "kjv": "And there followed another angel, saying, Babylon is fallen, is fallen, that great city, because she made all nations drink of the wine of the wrath of her fornication.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 14:12",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "here are",
+  "add_greek": "ὧδε",
+  "kjv": "Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 15:2",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "and over his mark",
+  "add_greek": "ἐκ τοῦ χαράγματος αὐτοῦ",
+  "kjv": "And I saw as it were a sea of glass mingled with fire: and them that had gotten the victory over the beast, and over his image, and over his mark, and over the number of his name, stand on the sea of glass, having the harps of God.",
+  "tier": 1,
+  "new": false
+ },
+ {
+  "ref": "Rev 15:5",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "behold",
+  "add_greek": "ἰδού",
+  "kjv": "And after that I looked, and, behold, the temple of the tabernacle of the testimony in heaven was opened:",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 16:5",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "O Lord ... and shalt be",
+  "add_greek": "Κύριε ... καὶ ὁ ἐσόμενος",
+  "kjv": "And I heard the angel of the waters say, Thou art righteous, O Lord, which art, and wast, and shalt be, because thou hast judged thus.",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rev 16:7",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "another out of",
+  "add_greek": "ἄλλου ἐκ",
+  "kjv": "And I heard another out of the altar say, Even so, Lord God Almighty, true and righteous are thy judgments.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 16:17",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "of heaven",
+  "add_greek": "τοῦ οὐρανοῦ",
+  "kjv": "And the seventh angel poured out his vial into the air; and there came a great voice out of the temple of heaven, from the throne, saying, It is done.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 19:1",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "and honour ... the Lord",
+  "add_greek": "καὶ ἡ τιμή ... Κυρίῳ",
+  "kjv": "And after these things I heard a great voice of much people in heaven, saying, Alleluia; Salvation, and glory, and honour, and power, unto the Lord our God:",
+  "tier": 1,
+  "new": true
+ },
+ {
+  "ref": "Rev 20:9",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "from God",
+  "add_greek": "ἀπὸ τοῦ Θεοῦ",
+  "kjv": "And they went up on the breadth of the earth, and compassed the camp of the saints about, and the beloved city: and fire came down from God out of heaven, and devoured them.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 21:2",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "John",
+  "add_greek": "Ἰωάννης",
+  "kjv": "And I John saw the holy city, new Jerusalem, coming down from God out of heaven, prepared as a bride adorned for her husband.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 21:4",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "God",
+  "add_greek": "ὁ Θεός",
+  "kjv": "And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 21:10",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "great",
+  "add_greek": "τὴν μεγάλην",
+  "kjv": "And he carried me away in the spirit to a great and high mountain, and shewed me that great city, the holy Jerusalem, descending out of heaven from God,",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 21:24",
+  "kind": "W",
+  "grade": "most",
+  "add_kjv": "of them which are saved ... and honour",
+  "add_greek": "τῶν σωζομένων ... καὶ τὴν τιμήν",
+  "kjv": "And the nations of them which are saved shall walk in the light of it: and the kings of the earth do bring their glory and honour into it.",
+  "tier": 1,
+  "new": false,
+  "was": {
+   "add_kjv": "of them which are saved",
+   "add_greek": "τῶν σωζομένων",
+   "grade": "most"
+  }
+ },
+ {
+  "ref": "Rev 22:1",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "pure",
+  "add_greek": "καθαρόν",
+  "kjv": "And he shewed me a pure river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 22:20",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "Even so",
+  "add_greek": "ναί",
+  "kjv": "He which testifieth these things saith, Surely I come quickly. Amen. Even so, come, Lord Jesus.",
+  "tier": 2,
+  "new": true
+ },
+ {
+  "ref": "Rev 22:21",
+  "kind": "W",
+  "grade": "early",
+  "add_kjv": "our ... Christ",
+  "add_greek": "ἡμῶν ... Χριστοῦ",
+  "kjv": "The grace of our Lord Jesus Christ be with you all. Amen.",
+  "tier": 2,
+  "new": true
+ }
+]

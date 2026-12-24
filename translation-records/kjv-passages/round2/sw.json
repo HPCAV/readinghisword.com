@@ -1,0 +1,88 @@
+{
+ "templates": {
+  "V_early": "Baadhi ya hati za kale hazina mstari huu.",
+  "V_most": "Nyingi kati ya hati za Kiyunani hazina mstari huu.",
+  "W_early": "Baadhi ya hati za kale hazina maneno {X}.",
+  "W_most": "Nyingi kati ya hati za Kiyunani hazina maneno {X}.",
+  "Mrk16": "Baadhi ya hati za kale zaidi hazina 16:9–20.",
+  "Jhn8": "Hati za kale zaidi hazina 7:53–8:11.",
+  "Luk22": "Baadhi ya hati za kale hazina mstari wa 43 na wa 44."
+ },
+ "verses": {
+  "Mrk 6:36": {
+   "text": "waage, waende katika mashamba na vijiji vya kandokando, wakajinunulie chakula, kwa maana hawana kitu cha kula.”",
+   "added": [
+    "kwa maana hawana kitu cha kula"
+   ]
+  },
+  "Mrk 9:38": {
+   "text": "Yohana akamwambia, “Mwalimu, tulimwona mtu akitoa pepo kwa jina lako, naye hatufuati, tukamzuia, kwa sababu hakuwa akitufuata.”",
+   "added": [
+    "naye hatufuati"
+   ]
+  },
+  "Mrk 11:8": {
+   "text": "Wengi wakatandaza mavazi yao njiani, na wengine matawi yenye majani, waliyoyakata mashambani, wakayatandaza njiani.",
+   "added": [
+    "wakayatandaza njiani"
+   ]
+  },
+  "Mrk 14:19": {
+   "text": "Wakaanza kuhuzunika, na kumwambia mmoja mmoja, “Je, ni mimi?” na mwingine akasema, “Je, ni mimi?”",
+   "added": [
+    "na mwingine akasema, “Je, ni mimi?”"
+   ]
+  },
+  "Luk 8:54": {
+   "text": "Lakini yeye akawatoa nje wote, akamshika mkono, akaita, akisema, “Mtoto, inuka.”",
+   "added": [
+    "akawatoa nje wote"
+   ]
+  },
+  "Luk 20:23": {
+   "text": "Lakini akautambua ujanja wao, akawaambia, “Mbona mnanijaribu?”",
+   "added": [
+    "Mbona mnanijaribu?"
+   ]
+  },
+  "Luk 20:30": {
+   "text": "Na wa pili akamchukua mwanamke huyo kuwa mke wake, naye akafa bila mtoto,",
+   "added": [
+    "akamchukua mwanamke huyo kuwa mke wake, naye akafa bila mtoto"
+   ]
+  },
+  "Act 7:37": {
+   "text": "Huyu ndiye Musa aliyewaambia wana wa Israeli, ‘Bwana Mungu wenu atawainulia kutoka kwa ndugu zenu nabii kama mimi; msikilizeni yeye.’",
+   "added": [
+    "Bwana",
+    "msikilizeni yeye"
+   ],
+   "why": "'the Lord your God': wenu added, as in Act 3:22"
+  },
+  "Act 20:24": {
+   "text": "Lakini sijali hata moja la mambo haya, wala siuhesabu uhai wangu kuwa kitu cha thamani kwangu mwenyewe, ili niumalize mwendo wangu kwa furaha, na ile huduma niliyoipokea kutoka kwa Bwana Yesu, ya kuishuhudia Injili ya neema ya Mungu.",
+   "added": [
+    "sijali hata moja la mambo haya, wala",
+    "kwa furaha"
+   ]
+  },
+  "Act 21:22": {
+   "text": "Basi tufanye nini? Hakika umati hauna budi kukusanyika, kwa maana watasikia kwamba umekuja.",
+   "added": [
+    "umati hauna budi kukusanyika, kwa maana"
+   ]
+  },
+  "Heb 11:13": {
+   "text": "Hawa wote walikufa katika imani, bila kuzipokea ahadi, bali waliziona kwa mbali, wakawa na hakika nazo, na kuzisalimu, wakikiri kwamba wao ni wageni na wasafiri juu ya dunia.",
+   "added": [
+    "wakawa na hakika nazo"
+   ]
+  },
+  "Rev 2:15": {
+   "text": "Vivyo hivyo wewe nawe unao watu wanaoyashika mafundisho ya Wanikolai, ambayo mimi nayachukia.",
+   "added": [
+    "ambayo mimi nayachukia"
+   ]
+  }
+ }
+}
