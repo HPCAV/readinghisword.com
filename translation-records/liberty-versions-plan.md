@@ -1,6 +1,6 @@
 # Plan: ten more RHW Liberty Versions (Dec 23, 2026)
 
-**Status: approved by Dick, Dec 23, 1:44 p.m. The Swahili pilot has started.** Method: claude/translation-methodology.md.
+**Status: approved by Dick, Dec 23, 1:44 p.m. The Swahili New Testament (pilot) is drafted, reviewed twice and checked (Dec 23, 9:52 p.m.), but NOT published: it misses the pass mark. Waiting for Dick's decision. The Old Testament has not been started.** Method: claude/translation-methodology.md.
 
 **The need:** Swahili, Amharic, Yoruba, Hausa, Lingala, Hindi, Tamil, Telugu, Bengali and Uyghur readers have only CC BY-SA Bibles on the site. (Checked Dec 23 against the license lines in app.js.) Those may be copied, but adaptations must keep the same license and give credit. A CC0 Bible removes both conditions.
 
@@ -90,6 +90,24 @@ The order is my judgment of need and risk. It is easy to change.
 6. Reader questions sent to a native-speaking pastor, if one can be found; corrections made as they come
 
 **After the pilot, stop and report:** usage, fault rate, and whether to go on.
+
+## Pilot result: Swahili New Testament (Dec 23, 2026)
+| Step | Tokens | Found and fixed |
+|---|---|---|
+| Terms, names, five trial chapters | 0.35 million | |
+| Draft, three translators (23 minutes) | 2.02 million | |
+| First review, from the Greek | 1.90 million | 3 serious, 53 moderate, 223 minor |
+| Consistency pass | 0.61 million | 106 verses |
+| Blind check 1, 200 verses | 0.26 million | 0 serious, 4 verses moderate (2.0%), 16 minor (8%) |
+| Second review, by reading the Swahili back | 1.59 million | 0 serious, about 26 moderate, about 59 minor |
+| Blind check 2, 400 new verses | 0.29 million | 0 serious, 7 moderate (1.75%), 30 minor (7.5%) |
+| **Total** | **7.0 million, about an hour** | |
+
+- **Against the pass mark** (no serious faults; 0.5% moderate): serious passes, moderate fails. 1.75% of 400 means a true rate somewhere between about 1% and 3.5%. The second review did not measurably lower it, so another review of the same kind probably won't either; a native reader is the next real gain. The first five Bibles were published with 0.5% to 1.5% moderate faults on their own checks.
+- **Own wording:** 3.3% of verses are nearly the same as the open Swahili Bible (10.3% before rewording). English pairs on the same test: BSB and ASV 8.6%, BSB and KJV 6.1%.
+- **Projection:** the Old Testament is 2.9 times as long, so a whole Swahili Bible comes to about 26 million tokens with both reviews (about 20 million with one). Other scripts will probably cost more.
+- **For every later Bible:** search for object relatives heard with the wrong subject; read the draft back without the source; check likeness before the first review.
+- Reader questions (40): translation-records/bibles/sw/_reader-questions.md.
 
 ## How they will appear on the site
 - In the reader's own language group, marked public domain.
