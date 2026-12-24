@@ -1,0 +1,45 @@
+=== LEAF 294 ===
+@@ cont | ? | ? | חַיָּה
+<p><i><span class="sp">soul</span>, <span class="sp">desire</span>, <span class="sp">will</span></i>, like נֶפֶשׁ No. 3; to which, besides other things, desire and blood-thirstiness are ascribed (Ps. 27:12; 41:3). So I interpret, Ps. 74:19, אַל־תִּתֵּן לְחַיַּת נֶפֶשׁ תּוֹרֶךָ “give not to the <span class="sp">desire</span> (of blood-thirsty foes [bloody-minded troop, No. 2, Ges. corr.]) thy turtle dove,” i. e. thy innocent people.</p>
+@@ new | ? | ? | חֵיוָא
+<p><b>חֵיוָא</b> emphat. חֵיוְתָא, חֶיְוְתָא f. Chald. <i>an <span class="sp">animal</span>, a <span class="sp">beast</span></i>, Dan. 4:12, seq.; 7:3, 12, 17 for חַיָּה, double Yod being changed into ו.</p>
+@@ new | ? | ? | חַיּוּת
+<p><b>חַיּוּת</b> f. <i><span class="sp">life</span></i>, 2 Sa. 20:3.</p>
+@@ new | ? | ? | חָיַי
+<p><b>חָיַי</b> i. q. חָיָה <span class="sc">to live</span>, but with the middle radical doubled, like the Arab. حَيَّ. To this belongs 3 Pret. חַי, Gen. 5:5, כָּל־יְמֵי אָדָם אֲשֶׁר־חַי “all the days of Adam which he <span class="sp">lived</span>;” 3:22, וְאָכַל וָחַי לְעֹלָם “(lest) he should eat and <span class="sp">live</span> for ever;” Num. 21:8. Care is necessary not to refer to the verb the occurrences in which חַי is an adjective, as הַעוֹד אֲבִיכֶם חַי “is your father yet <span class="sp">alive</span>?” Gen. 43:7. Hence חַי, חַיָּה, חַיּוּת.</p>
+@@ new | ? | ? | חִיל
+<p><b>חִיל</b> see חוּל.</p>
+@@ new | ? | ? | חַיִל
+<p><b>חַיִל</b> m. constr. חֵיל, with suff. חֵילִי pl. חֲיָלִים (see חוּל No. 6), <i><span class="sp">strength</span>, <span class="sp">power</span>, <span class="sp">might</span></i> (especially warlike), <i><span class="sp">valour</span></i>, Psal. 18:33, 40; 33:16. עָשָׂה חַיִל <i>to <span class="sp">shew oneself strong</span>, to <span class="sp">display valour</span></i>, Nu. 24:18; Ps. 60:14; 108:14. Hence—</p>
+<p>(2) <i><span class="sp">forces</span>, a <span class="sp">host</span></i>, Ex. 14:28. שַׂר הַחַיִל leader of the army, 2 Sa. 24:2. אַנְשֵׁי, בְּנֵי חַיִל soldiers, Deu. 3:18; 1 Sa. 14:52; Ps. 110:3, בְּיוֹם חֵילֶךָ “in the day of thy <span class="sp">warfare</span>,” i. e. of thy warlike expedition; [that is, the day of the sending of the rod of Messiah's strength out of Zion, when he rules in the midst of his enemies, and strikes through kings in the day of his wrath].</p>
+<p>(3) <i><span class="sp">ability</span></i>, hence wealth, riches, Gen. 34:29; Job 20:15. עָשָׂה חַיִל to acquire wealth; Deut. 8:17, 18; Ruth 4:11; Pro. 31:29.</p>
+<p>(4) <i><span class="sp">virtue</span>, <span class="sp">uprightness</span>, <span class="sp">integrity</span></i>, also <i><span class="sp">fitness</span></i>. אַנְשֵׁי חַיִל men of capacity, Gen. 47:6; Ex. 18:21, 25. אֵשֶׁת חַיִל a virtuous woman, Ruth 3:11; Prov. 12:4; 31:10. בֶּן חַיִל an honest, or upright man, 1 Ki. 1:52.</p>
+<p>(5) <i>the <span class="sp">strength</span></i> of a tree, spoken poetically of its fruits, Joel 2:22; compare כֹּחַ Job 31:39.</p>
+@@ new | ? | ? | חַיִל
+<p><b>חַיִל</b> m. Chald.—(1) <i><span class="sp">strength</span>, <span class="sp">might</span></i>, Dan. 3:4.</p>
+<p>(2) <i><span class="sp">host</span>, <span class="sp">army</span></i>, Dan. 3:20; 4:32.</p>
+@@ new | ? | ? | חֵיל
+<p><b>חֵיל</b> &amp; <b>חֵל</b> m. properly i. q. חַיִל, especially—</p>
+<p>(1) <i>an <span class="sp">army</span>, a <span class="sp">host</span></i>, 2 Ki. 18:17; once חֵל Obad. 20; also Ps. 10:10, according to קרי, where חֵיל־כָּאִים may be rendered the host of the afflicted; but it is preferable to follow כתיב, see חֵילְכָה.</p>
+<p>(2) <i><span class="sp">defence</span>, <span class="sp">fortification</span></i>, especially a particular part of the fortifications, namely, a ditch, with the <i>antemurale</i> surrounding it, 2 Sam. 20:15; Isa. 26:1; Nah. 3:8; Lam. 2:8; comp. 1 Ki. 21:23; Ps. 48:14; 122:7. LXX. προτείχισμα, περίτειχος. Vulg. <i>antemurale</i>. (In the Talmud חֵיל is used for a space surrounding the wall of the temple, see Lightfoot, Opp. t. ii. p. 193).</p>
+@@ new | ? | ? | חִיל
+<p><b>חִיל</b> m. &amp; <b>חִילָה</b> f. Job 6:10.</p>
+<p>(1) <i><span class="sp">pain</span></i>, especially of parturient women, Ps. 48:7; Jer. 6:24; 22:23; Mic. 4:9.</p>
+<p>(2) <i><span class="sp">fear</span>, <span class="sp">trembling</span></i>, Ex. 15:14; see חוּל No. 3, 5.</p>
+@@ new | ? | ? | חֵילָה
+<p><b>חֵילָה</b> Ps. 48:14, according to the common reading, i. q. חֵיל No. 2; but LXX., Vulg., Syr., Chaldee, Jerome, and 18 codices read it with the addition of Mappik חֵילָהּ, from the word חֵיל; and it is preferable to take it thus.</p>
+@@ new | ? | ? | חֵילָם
+<p><b>חֵילָם</b> [<i>Helam</i>], 2 Sam. 10:16, and חֵלָאם verse 17, pr. n. of a town near the Euphrates, the scene of a battle of David with Hadadezer.</p>
+@@ new | ? | ? | חֵילָן
+<p><b>חֵילָן</b> [<i>Helan</i>], pr. n. of a sacerdotal town in the tribe of Judah, 1 Chron. 6:43. [Called חֹלֹן, Josh. 21:15.]</p>
+@@ new | ? | ? | חִין
+<p><b>חִין</b> m. Job 41:4, i. q. חֵן <i><span class="sp">grace</span>, <span class="sp">beauty</span></i>, whence חִין עֶרְכּוֹ “the <span class="sp">beauty</span> of his structure.” The form imitates the Chaldee, in which חֵין, חִנָּא, חֵינָא are i. q. Heb. חֵן, like גִּין, גִּינָּא for גַּן. [“Comp. שִׁין the name of the letter, for שֵׁן.”] The word with which this is compared by Alb. Schultens, Arab. حِينٌ opportunity, is only used in speaking of time.</p>
+@@ new | ? | ? | חַיִץ
+<p><b>חַיִץ</b> m. <i>a <span class="sp">wall</span></i>, Eze. 13:10. Arab. حَائِطٌ id., see the root חוּץ.</p>
+@@ new | ? | ? | חִיצוֹן
+<p><b>חִיצוֹן</b> m. חִיצוֹנָה f. (adj. from the word חוּץ), <i><span class="sp">outer</span>, <span class="sp">exterior</span></i>, Eze. 10:5; 40:17, 31; hence <i><span class="sp">civil</span></i> (as opposed to sacred), 1 Ch. 26:29; comp. Neh. 11:16. לַחִיצוֹן <i><span class="sp">without</span>, on the outside</i>, 1 Ki. 6:29, 30.</p>
+@@ new | ? | ? | חִיק
+<p><b>חִיק</b> an unused root. Arabic حاق Med. Ye, <span class="sc">to surround</span>, kindred to חוּק, עוּג which see. Hence properly חֵיק. [In Thes. this root is omitted, and חֵיק is inserted; see that root in this Lexicon.]</p>
+@@ new | ? | ? | חֵיק
+<p><b>חֵיק</b> rarely חֶק Prov. 17:23, with suff. חֵיקִי Psalm 35:13, and חֵקִי Job 19:27, m. [“<i>the <span class="sp">bosom</span></i>, i. e. the breast with the arms so called from embracing see the root חוק”].</p>
+=== END LEAF 294 ===

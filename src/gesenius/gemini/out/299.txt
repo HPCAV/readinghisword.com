@@ -1,0 +1,32 @@
+=== LEAF 299 ===
+@@ new | ? | ? | חֹלוֹן
+<p><b>חֹלוֹן</b> [<i>Holon</i>], pr. n. ([“<span class="sp">sandy</span>”] according to Simonis, “<span class="sp">delay</span>”).—(1) of a sacerdotal town in the tribe of Judah, perhaps the same as that elsewhere called חִילֵן?, 1 Ch. 6:43; Josh. 15:51; 21:15.—(2) of a town of the Moabites, Jer. 48:21; probably i. q. חֹרֹן.</p>
+@@ new | ? | ? | חֲלוֹף
+<p><b>חֲלוֹף</b> m. <i>that which is left behind</i> (when one dies). Pro. 31:8, בְּנֵי חֲלוֹף “children <span class="sp">left behind</span>,” orphans (Arab. خلف II. to leave children when dying, Mark 12:19, 20; Acts 18:21). [“<i>A going away</i> (see the root חָלַף No. 1), especially when others are left behind, hence the death of parents. Arab. خلف to leave children at death.”]</p>
+@@ new | ? | ? | חֲלוּשָׁה
+<p><b>חֲלוּשָׁה</b> f. <i>slaughter</i> [“properly a prostrating of men”], from the root חָלַשׁ.</p>
+@@ new | ? | ? | חֲלַח
+<p><b>חֲלַח</b> [<i>Halah</i>] pr. n. of a province of Assyria, whither a portion of the ten tribes were taken by Shalmanezer; it is probably Calachene (Καλαχηνή, Strab. xvi. 1; Καλακινή, Ptol. vi. 1), the northern province of Assyria, on the confines of Armenia, 2 Ki. 17:6; 18:11. Compare כֶּלַח.</p>
+@@ new | ? | ? | חַלְחוּל
+<p>[<b>חַלְחוּל</b> <i>Halhul</i>, pr. n. Josh. 15:58, now called Hŭlhûl, حلحول, Rob. i. 319.]</p>
+@@ new | ? | ? | חַלְחָלָה
+<p><b>חַלְחָלָה</b> f. (from the root חִיל Pilp.)—(1) <i>pain of a parturient woman</i>, Isa. 21:3.</p>
+<p>(2) <i>trembling, terror</i>, Nah. 2:11; Eze. 30:4, 9.</p>
+@@ new | ? | ? | חָלַט
+<p><b>חָלַט</b> a root unused in Kal. In the Talmud in Kal and Hiphil, <span class="sc">to declare, to confirm</span> (see Mishn. Surenh. v. p. 216; vi. p. 42), and this meaning may be applied to the Hebrew words [Hiphil], 1 Ki. 20:33, וַיְמַהֲרוּ וַיַּחְלְטוּ הֲמִמֶּנּוּ “and they hastened, and made him <span class="sp">declare</span>, whether (this was uttered) by him,” i. e. they carefully so acted, that the king should again declare and confirm what he had said. וַיַּחְלְטוּ is for וַיַּחְלִיטוּ [compare 1 Sa. 14:22; 31:2; Lehrg. p. 322. Arab. حلط is to affirm zealously, to swear, a meaning little suited to the passage in question. [In Corr i. q. Arab. حَلَطَ, حَلَطَ to be quick and hasty in any thing.] LXX. ἀνελέξαντο τὸν λόγον ἐκ τοῦ στόματος αὐτοῦ. Vulg. <i>rapuerunt verbum ex ore ejus:</i> (חָלַט for חָלַץ).</p>
+@@ new | ? | ? | חֲלִי
+<p><b>חֲלִי</b> m. pl. חֲלָאִים for חֲלָיִים (Lehrg. p. 575) <i>a necklace, a neck chain</i>, so called from being polished, see חָלָה No. 1. Pro. 25:12; Cant. 7:2. (Arab. حَلْىٌ id.).</p>
+<p>[(2) <i>Hali</i>, pr. n. Josh. 19:25.]</p>
+@@ new | ? | ? | חֳלִי
+<p><b>חֳלִי</b> in pause חָלִי with suff. חָלְיוֹ pl. חֳלָיִים m.</p>
+<p>(1) <i>disease</i> (from the root חָלָה No. 3), whether internal, Deu. 7:15; 28:61; or external, Isa. 1:5.</p>
+<p>(2) <i>affliction, sadness</i>, Eccles. 5:16, חֳלִי for חֳלִי לוֹ.</p>
+<p>(3) <i>an evil, a calamity</i>, ein Uebel, Ecc. 6:2.</p>
+@@ new | ? | ? | חֶלְיָה
+<p><b>חֶלְיָה</b> f. of the word חֲלִי <i>a necklace</i>, Hos. 2:15, from the root חָלָה No. 1.</p>
+@@ new | ? | ? | חָלִיל
+<p><b>חָלִיל</b>—(1) subst. m. <i>a pipe, a flute</i>, so called from its being pierced (see the root חָלַל No. 1), Isa. 5:12; 30:29; 1 Ki. 1:40.</p>
+<p>(2) adj. <i>profane</i> (see the root Piel No. 3, <i>b</i>, and Hiphil No. 3), and neut. <i>any thing profane</i>, whence with ה parag. חָלִילָה, חָלִלָה (Milêl) properly, <i>to profane things! ad profana</i>, i. e. <i>absit, far be it!</i> (Talmud. חולין לך), an exclamation of abhorrence. 1 Sa. 20:2, חָלִילָה לֹּא תָמוּת “<span class="sp">far be it!</span> thou shalt not die;” comp. 1 Sa. 2:30. It is used—(<i>a</i>) חָלִילָה לִי followed by מִן with an inf. “<span class="sp">far be it</span> from me that I should (so) do,” Genesis 18:25; 44:7, 17; Joshua 24:16; comp. Job 34:10.—(<i>b</i>) followed by אִם with a future, Job 27:5; 1 Sa. 14:45; (without לִי) 2 Sa. 20:20. To both of these expressions there is sometimes added מֵיהוָֹה 1 Sa. 24:7; 26:11; 1 Ki. 21:3, with the sense of, to places profaned or accursed by the Lord (see מִן 2, <i>b</i>); or, the primary signification being neglected, a curse be to me from the Lord, if, etc. Josh. 22:29, חָלִילָה לָּנוּ מִמֶּנּוּ לִמְרֹד בַּיהוָֹה “<span class="sp">woe be to us</span> from him (i. e. Jehovah), if we should sin against Jehovah.” The idea is a little different, 1 Sa. 20:9, “<span class="sp">far be it</span> from thee, (for me) that if I know I tell thee not.” [“In this passage instead of the dat. of the person detesting, there is added a dat. of the person for whose benefit these things are sworn.”]</p>
+@@ new | ? | ? | חֲלִיפָה
+<p><b>חֲלִיפָה</b> f. (from the root חָלַף) <i>change</i>. 2 Ki. 5:5, עֶשֶׂר חֲלִיפוֹת בְּגָדִים “ten <span class="sp">changes</span> of raiment,” that is, ten sets of garments, so that the whole might be changed ten times. 2 Ki. 5:22, 23; Jud. 14:12, 13; Genesis 45:22; also without בְּגָדִים Jud. 14:19. Specially used of soldiers keeping guard by turns, whence metaph. Job 14:14, “all the days of my warfare I will wait עַד־בּוֹא חֲלִיפָתִי until <span class="sp">others take my place</span>,” (lit. till my exchanging come:) the miserable condition in <i>Orcus</i> being compared to the hardships of a soldier on watch. [I know not whence this strange piece of theology originated; certainly such ideas form no part of God’s revealed truth.] Elsewhere used of a fresh band succeeding in the stead of those who are wearied; Job 10:17, חֲלִיפוֹת וְצָבָא עִמִּי by ἓν διὰ δυοῖν: “<span class="sp">changes</span> and hosts are against me.”</p>
+=== END LEAF 299 ===

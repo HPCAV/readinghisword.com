@@ -1,0 +1,39 @@
+=== LEAF 298 ===
+@@ cont | ? | ? | חָלַד
+<p>Thes. Gesenius rejects this latter meaning for this root; and gives it the signification of <i>moving smoothly and quickly</i>, connecting both the derivatives with this meaning. In Corr. “<i>to be smooth, slippery</i>.”]</p>
+@@ new | ? | ? | חֶלֶד
+<p><b>חֶלֶד</b> m.—(1) <i>duration</i>, or <i>time of life</i> [“<i>life</i>, as passing away quickly.”], Ps. 39:6; 89:48; whence <i>life</i>, Job 11:17; according to others, <i>time</i> (like עוֹלָם).</p>
+<p>(2) <i>the world</i> (compare עוֹלָם). Ps. 49:2; 17:14, מְתִים מֵחֶלֶד “those who love the things of the <span class="sp">world</span>;” compare κόσμος, John 15:18, 19.</p>
+@@ new | ? | ? | חֹלֶד
+<p><b>חֹלֶד</b> m. <i>a mole</i> [“<i>weasel</i>, so called from its swift gliding motion, or from its gliding into holes; comp. Syr. ܚܠܕ to insinuate oneself. So Vulg., Targ. Jon., and so Talmud חוּלְדָּה.”], Lev. 11:29. (Syr. ܚܽܘܠܕܳܐ, Arabic خُلْدٌ, خُلَدٌ a mole). See Bochart, Hieroz. t. i. p. 1022. Oedmann, Verm. Sammlungen aus der Naturkunde, ii. p. 50.</p>
+@@ new | ? | ? | חֻלְדָּה
+<p><b>חֻלְדָּה</b> (“<span class="sp">a mole</span>?” [“<span class="sp">weasel</span>”]), [<i>Huldah</i>], pr. n. of a prophetess, 2 Ki. 22:14; 2 Ch. 34:22.</p>
+@@ new | ? | ? | חֶלְדַּי
+<p><b>חֶלְדַּי</b> (“<span class="sp">worldly</span>,” “<span class="sp">terrestrial</span>” [“<span class="sp">vital</span>”]), [<i>Heldai</i>], pr. n. m.—(1) see חֵלֶד.—(2) Zec. 6:10; for which verse 14, there is חֵלֶם (“<span class="sp">a dream</span>”).</p>
+@@ new | ? | ? | חָלָה
+<p><b>חָלָה</b> properly, <i>to be rubbed</i> (compare חָלָא), hence—(1) <span class="sc">to be polished, smooth</span>, whence חֲלִי, חֶלְיָה ornaments of a woman, so called from polishing; so the Arab. حلى to adorn with a woman’s ornaments, Syr. ܚܠܺܝ to be sweet, pleasant (properly smooth), Pael to adorn, ܚܰܠܝܳܐ sweet.</p>
+<p>(2) <i>to be worn down in strength, to be infirm</i>, Jud. 16:7, seq.; Isa. 57:10.</p>
+<p>(3) <i>to be sick, diseased</i>, Gen. 48:1. חָלָה חֳלִי, like the Greek νοσεῖν νόσον, 2 Ki. 13:14. חָלָה אֶת רַגְלָיו to be diseased in the feet, 1 Ki. 15:23. Of disease from a wound or hurt, 2 Ki. 1:2; 8:29, רָעָה חוֹלָה a diseased evil, i. e. one which can scarcely be healed. Ecc. 5:12, 15, חוֹלַת אַהֲבָה sick with love, Cant. 2:5; 5:8.</p>
+<p>(4) <i>to be pained</i>, Pro. 23:35; hence metaph. <i>to be careful, or solicitous</i>, followed by עַל, 1 Sa. 22:8. (Corresponding is Æthiopic ሐለየ: to be careful or solicitous, for the Gr. μεριμνᾷν, Mat. 6:28; see Lud. De Dieu, h. l.).</p>
+<p><span class="sc">Niphal</span>, נֶחְלָה—(1) <i>to be worn down in strength, to become wearied</i>, Jer. 12:13.</p>
+<p>(2) <i>to be or become sick</i>, Dan. 8:27. Part. f. נַחְלָה e. g. מַכָּה נַחְלָה a sickly wound, one which can hardly be healed, Jer. 14:17; 30:12, comp. 10:19; Nah. 3:19.</p>
+<p>(3) <i>to be careful, or solicitous</i>, followed by עַל, Am. 6:6.</p>
+<p><span class="sc">Piel</span>, חִלָּה—(1) <i>to stroke, to smooth</i> any one’ face, from the primary idea of the roots חָלָא and חָלָה, i. e. that of rubbing, rubbing away, comp. Gr. κηλέω, to soothe, to caress. It is always fully expressed, חִלָּה פְּנֵי פ׳ to stroke some one’s face—(<i>a</i>) of soothing, flattering, a king or a noble. Job 11:19; Prov. 19:6; Ps. 45:13, “the richest of the nations shall <span class="sp">make suit</span> to thee with gifts.”—(<i>b</i>) of asking or intreating, imploring any one’s favor, Ex. 32:11; 1 Sa. 13:12; 1 Ki. 13:6; 2 Ki. 13:4; Dan. 9:13; compare Iliad. viii. 371; x. 454, seq.</p>
+<p>(2) <i>to make sick, to afflict with sickness</i>. Deut. 29:21; Psal. 77:11, חַלּוֹתִי הִיא “this has <span class="sp">made me sick</span>.”</p>
+<p><span class="sc">Pual</span>, pass. <i>to be made weak</i> (used of a departed spirit in Hades), Isa. 14:10.</p>
+<p><span class="sc">Hiphil</span>, pret. הֶחֱלִי (Syriac form for הֶחֱלָה), Isa. 53:10.</p>
+<p>(1) <i>to make sick or grievous</i> (of a wound), Isa. loc. cit., Mic. 6:13, <i>to make oneself sick</i>. Hosea 7:5, “in the day of our king הֶחֱלוּ שָׂרִים חֲמַת מִיַּיִן the princes <span class="sp">made</span> (themselves) <span class="sp">sick</span> with the heat of wine.”</p>
+<p>(2) <i>to make sad</i>, Pro. 13:12.</p>
+<p><span class="sc">Hophal</span>, <i>to be wounded</i>, 1 Ki. 22:34.</p>
+<p><span class="sc">Hithpael</span>.—(1) <i>to become sick</i> (with grief), 2 Sa. 13:2.</p>
+<p>(2) <i>to feign oneself sick</i>, ibid. verse 5, 6.</p>
+<p>The derivatives formed from the idea of <i>polishing</i>, are given under Kal No. 1 [to which add מַחֲלַת]; those which have the idea of sickness are חֳלִי, מַחֲלָה, מַחֲלֶה, מַחֲלַיִּים [and some proper names].</p>
+@@ new | ? | ? | חַלָּה
+<p><b>חַלָּה</b> f. <i>a cake</i>, 2 Sa. 6:19; especially such as was offered in sacrifices, Lev. 8:26; 24:5; from the root חָלַל No. 1, to perforate, such cakes having been perforated, as is still the custom of the Arabs and modern Jews.</p>
+@@ new | ? | ? | חֲלוֹם
+<p><b>חֲלוֹם</b> pl. חֲלֹמוֹת m. <i>a dream</i>, Gen. 20:3, 6; 31:10, 11, 24. Dreams used for <i>trifles</i>, Ecc. 5:6; comp. 2. Root חָלַם.</p>
+@@ new | ? | ? | חַלּוֹן
+<p><b>חַלּוֹן</b> comm. (Josh. 2:18; Eze. 41:16), pl. ־ִים Joel 2:9; and וֹת־ Eze. 40:16, <i>a window</i>, so called from being perforated, see the root חָלַל. בְּעַד הַחַלּוֹן through the window, Gen. 26:8; Josh. 2:15; Jud. 5:28.</p>
+@@ new | ? | ? | חֵלוֹן
+<p>[“<b>חֵלוֹן</b> (“<span class="sp">strong</span>”), pr. n. of a man, Num. 1:9; 2:7.”]</p>
+=== END LEAF 298 ===
