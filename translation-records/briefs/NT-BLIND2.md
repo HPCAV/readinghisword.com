@@ -1,0 +1,7 @@
+# Blind quality check of the Swahili New Testament
+You have not seen this text before; do not read the logs, reviews or drafts. Read README.md and out/sw/_glossary.md only.
+1. With Python random.seed(20261224), draw 400 verses from the 27 NT books, equal chance for each non-empty verse. Save the list first in tools/blind2/sample.tsv.
+2. Judge each against ORIG in source/ as a strict critic, before changing anything: omission, addition, wrong sense, wrong term, agreement and grammar, unnatural Swahili, punctuation. Record every fault in out/sw/_blind2_NT.md with reference, fault, severity (serious = changes doctrine or reverses the sense; moderate = meaning altered or a clear grammar fault; minor = style, punctuation, slight nuance) and correction. Report honestly; do not soften. Say also how many verses you would call unnatural though correct.
+3. Then fix the faults, and for any kind that could repeat, search the whole NT and fix the repeats (count them).
+4. Run tools/check.py. Work alone, start no agents, publish nothing, open no Swahili Bible. Final reply under 120 words: counts by severity out of 400, repeats found, worst kinds of fault, how far you trust your own judgment of natural Swahili.
+7. Look hard at object relatives (yule aliyem-/asiyem- heard with the wrong subject), at who does what to whom, and at agreement. Judge severity by the same words as above, neither harsher nor softer.
