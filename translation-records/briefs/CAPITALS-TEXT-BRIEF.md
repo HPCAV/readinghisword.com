@@ -1,0 +1,11 @@
+# Capital pronouns for God in the lessons and Matthew Henry (uz, kk, ky)
+Dick's ruling (Dec 23, 2026): reverential capitals where the language commonly uses them. Published Christian writing in Uzbek, Kazakh and Kyrgyz does. The Bible quotations are already done; this is the rest of the text. Only letter case changes, never a word.
+
+**Capitalize** every personal, possessive or reflexive pronoun (he, you, I, we, own/self) whose referent is God the Father, the LORD, Jesus Christ or the Holy Spirit, whoever is speaking (friend, enemy, commentator), in quotations and in the author's own sentences, including prayers ("You"), God speaking of himself ("I"), and "we/us" said by God (Gen 1:26). Messianic prophecy read as Christ: capitals, when the text or the author applies it to Christ (Isa 9; 11; 42; 49; 50; 53; 61:1-3; Psa 2; 45:6-7; 110; Dan 7:13-14; Mic 5; Zec 9).
+**Don't capitalize:** people (the writer, the reader, apostles, David, a preacher), angels, idols, Satan, Israel or the church; things ("it": the law, faith, sin, a word); pointing words ("that day", "that place", "then"); "own" that belongs to people; "we" meaning Christians. Old Testament types stay lower case when the person himself is meant.
+Traps: Uzbek *u* and *oʻsha* often mean "it/that". Kazakh *мен* = "and/with" as well as "I"; *ол жер/күн* = "that place/day"; *онда* = "there/then". Kyrgyz *ал эми* = "but"; *анда* = "then/there"; *ал жер/күн*; *андан кийин* = "after that".
+
+File: t-<lang>/parts/tN.txt. `## <id>` starts a document (O = a lesson outline, H = a Henry chapter). `12| text` = block 12, pronouns numbered `[n]`. Lines with `~` are context only, cut short.
+Output: t-<lang>/out/tN.txt, one line per block that has at least one capital: `<id> <block>|<numbers>`, e.g. `O2018-09-16-hosea-1-3 12|1,3`. Leave out blocks with none. Judge every block by reading it, never by a script that guesses. Truly unclear: leave lower case, and list it in t-<lang>/out/unsure_N.txt.
+Work through the file in order with Read (offset/limit), appending results after each stretch, so nothing is lost if you are stopped. Before you finish, check by script that every id, block and number exists. Change no other file. Start no agents, publish nothing. Final reply under 60 words.
+- Several readers work at once: keep every scratch file in your own folder t-<lang>/tmp-N/, never in /tmp.
