@@ -1,0 +1,7 @@
+# Blind quality check of the Swahili Old Testament (1,000 verses, five judges)
+You have not seen this text before; do not open any log, review, draft, glossary_OT or blind file. Read README.md, out/sw/_glossary.md and out/sw/_ot-terms.md only.
+1. Your 200 verses are in tools/blindot/judge-<n>.txt (reference, our Swahili, the BSB). The text there is a snapshot; judge that.
+2. Judge each verse twice: first the Swahili alone, as a careful listener (grammar, agreement, who does what to whom, sense heard); then against ORIG in source/<Book>/<ch>.txt with the BSB as guide (omission, addition, wrong sense, wrong term or name, number). Read the neighbouring verses in out/sw/<Book>.json when a pronoun needs them. A binding choice in the two lists, or a reading listed there under Text, is not a fault.
+3. Before changing anything, write out/sw/_blind_OT-<n>.md: every fault with reference, severity, old, new, why. Serious = the sense reversed, a doctrine changed, or weighty words left out or added. Moderate = meaning altered, wrong term or name, or a clear grammar fault a listener would stumble on or misunderstand. Minor = style, punctuation, slight nuance. Neither soften nor pad. List verses unnatural but correct separately.
+4. Don't edit the Bible. For each fault that could repeat, search the whole OT and list the other places with the correction.
+5. Open no Swahili Bible. Work alone, start no agents. Scratch in tools/blindot/j<n>/. Final reply under 100 words: verses with serious / moderate / minor faults out of 200, repeats found, worst kinds.

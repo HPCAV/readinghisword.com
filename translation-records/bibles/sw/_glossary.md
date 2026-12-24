@@ -33,7 +33,7 @@ Text: critical text as in the BSB; a verse with no BSB line is an empty string. 
 |---|---|---|---|
 | יְשׁוּעָה H3444, σωτηρία G4991 | salvation | wokovu |  |
 | חֵן H2580, χάρις G5485 | grace, favor | neema | "find favor in the eyes of": kupata kibali machoni pa |
-| חֶסֶד H2617 | hesed, steadfast love | fadhili | hesed and emet: fadhili na kweli |
+| חֶסֶד H2617 | hesed, steadfast love | fadhili | hesed and emet: fadhili na uaminifu (OT terms list, Dec 24) |
 | רַחֲמִים H7356, ἔλεος G1656 | mercy | rehema | have mercy: rehemu |
 | οἰκτιρμός G3628 | compassion | huruma |  |
 | אֱמוּנָה H0530, πίστις G4102 | faith, faithfulness | imani; uaminifu | human trust imani; God's or a person's reliability uaminifu |

@@ -1,6 +1,6 @@
 # Plan: ten more RHW Liberty Versions (Dec 23, 2026)
 
-**Status: approved by Dick, Dec 23, 1:44 p.m. The Swahili New Testament (pilot) is drafted, reviewed twice and checked (Dec 23, 9:52 p.m.), but NOT published: it misses the pass mark. Waiting for Dick's decision. The Old Testament has not been started.** Method: claude/translation-methodology.md.
+**Status, Dec 24, 6:15 a.m. Eastern: the Swahili New Testament is live (Dick approved it although it misses the pass mark). The Old Testament is drafted, reviewed once, checked and mended, and staged for upload (/home/claude/sw_stage); it also misses the pass mark, so it waits for Dick's word. No other language has been started.** Method: claude/translation-methodology.md.
 
 **The need:** Swahili, Amharic, Yoruba, Hausa, Lingala, Hindi, Tamil, Telugu, Bengali and Uyghur readers have only CC BY-SA Bibles on the site. (Checked Dec 23 against the license lines in app.js.) Those may be copied, but adaptations must keep the same license and give credit. A CC0 Bible removes both conditions.
 
@@ -108,6 +108,24 @@ The order is my judgment of need and risk. It is easy to change.
 - **Projection:** the Old Testament is 2.9 times as long, so a whole Swahili Bible comes to about 26 million tokens with both reviews (about 20 million with one). Other scripts will probably cost more.
 - **For every later Bible:** search for object relatives heard with the wrong subject; read the draft back without the source; check likeness before the first review.
 - Reader questions (40): translation-records/bibles/sw/_reader-questions.md.
+
+## Swahili Old Testament (Dec 24, 2026)
+| Step | Tokens counted | Result |
+|---|---|---|
+| Term list for the Old Testament, from the faults found in Uzbek | 0.5 million | about 100 idioms, all lists |
+| Draft, seven translators (about 35 minutes) | 2.8 million counted, probably about 5 | 23,145 verses |
+| One full review, seven reviewers | 4.8 million | verses with faults: 10 serious, 160 moderate, 483 minor |
+| Consistency pass, three agents | 2.0 million | 1,058 verses changed |
+| Blind check, 1,000 verses, five judges (seed 20261225) | 1.1 million | 0 serious, 22 moderate (2.2%), 49 minor (4.9%) |
+| Mending those faults and their repeats | 0.6 million | 763 verses changed |
+| **Total** | **about 12 million counted, probably 14** | about 1 hour 40 minutes |
+
+- **Pass mark missed** (22 moderate against 5). The mending came after the check, so the rate now is unmeasured but should be lower.
+- **The count is too low** for agents whose context was compacted: it restarts. Use the account's usage page.
+- **Own wording:** about 3.4% of verses nearly the same as the open Swahili Bible, mostly names and formulas.
+- **Text rule used:** the Hebrew, except where the ESV and the BSB both leave it. ESV readings were judged from memory; a check against a printed ESV would be good (lists in translation-records/bibles/sw/_glossary_OT-*.md and _review_OT-*.md).
+- **For Dick, if he wants the ESV's reading in all six Liberty Versions:** Dan 9:25 (one period or two), Mal 2:16 (who hates divorce).
+- Reader questions: 60 (35 Old Testament, 25 New).
 
 ## How they will appear on the site
 - In the reader's own language group, marked public domain.
