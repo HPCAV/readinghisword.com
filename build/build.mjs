@@ -676,7 +676,10 @@ function homeNotice(lang, all) {
   if (translated) here.push(fmt(N.sermonsTr, num(translated)));
   const own = HOME_FACTS.comms.filter((c) => c.lang === base);
   if (own.length) here.push(fmt(N.comm, own.map((c) => c.name).join(', ')));
-  en.push(own.length ? N.commOtherEn : N.commEn, N.wordsEn, native || translated ? N.sermonsMostEn : N.sermonsEn);
+  // glosses under the interlinear and the Strong's dictionary, both in the language (Dec 25, 2026)
+  const wordHelps = /^(am|ar|bn|de|es|fr|ha|hi|ht|it|ko|ln|my|nl|pl|pt|ru|sw|ta|te|tl|ug|uk|vi|yo|zh)$/.test(base);
+  if (wordHelps) here.push(N.wordsEn);
+  en.push(own.length ? N.commOtherEn : N.commEn, ...(wordHelps ? [] : [N.wordsEn]), native || translated ? N.sermonsMostEn : N.sermonsEn);
   const card = (h, items) => `<div class="card other-lang"><h3>${esc(h)}</h3><ul>${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>`;
   return `<section class="other-langs home-langs">${card(N.inH, here)}${card(N.enH, en)}</section>`;
 }
@@ -957,7 +960,7 @@ function sermonsPage(lang = 'en') {
   const locOf = (idx, href) => (lang === 'en' || LOCIDX_404.has(locIdxPath(lang, idx)) ? href : locIdxPath(lang, idx));
   const englishCard = (x) => {
     const t = lang !== 'en' && I[x.id], nl = lang !== 'en' && !t ? ' lang="en"' : '';   // untranslated: marked English
-    const tr = T && T[x.id], trHref = `/study/sermons/${lang.toLowerCase()}/${x.id}.html`;
+    const tr = T && T[x.id], trHref = `/study/sermons/${lang === 'pt-PT' ? 'pt' : lang.toLowerCase()}/${x.id}.html`;
     const loc = locOf(x.idx || x.id, x.href), locHl = loc === x.href ? enHl : '';
     // Augustine: his letters too (Dick, Dec 18, 2026)
     const more = x.more ? (() => { const m = locOf(x.more.idx, x.more.href); return `<a class="go" href="${m}"${m === x.more.href ? enHl : ''}>${esc(W.lettersGo)}</a>`; })() : '';
