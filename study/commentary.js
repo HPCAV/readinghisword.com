@@ -63,9 +63,36 @@
         parts.push('<section class="ca-sec" id="v' + x.v + '"><h2><a href="./?comm=' + encodeURIComponent(r.cid) + "#/" + b.slug + "/" + r.c + "/" + x.v + '">' + esc(b.name + " " + rg) + "</a></h2>" + clean(x.comm[r.cid]) + "</section>");
       });
       $("caBody").innerHTML = parts.length ? parts.join("") : '<p class="note">' + esc(info.name) + " has no commentary on " + esc(name) + ".</p>";
+      linkRefs(r.cid);
       window.scrollTo(0, 0);
     }, function () { $("caBody").innerHTML = '<p class="note">This chapter could not be loaded.</p>'; });
   }
+  /* Scripture references in the commentary, linked, with the verses in a pop-up (refpop.js): every English commentary. */
+  var NOLINK = { rieger: 1, kant: 1 }, scans = {};
+  function linkRefs(cid) {
+    if (NOLINK[cid] || !window.RHWPop) return;
+    var bk = (bookBySlug(parse().slug) || {}).id, key = cid + " " + bk;   // "Jud" depends on the commentator and the book (refpop.js)
+    var scan = scans[key] || (scans[key] = window.RHWPop.commScanner(cid, bk));
+    var byId = {}; books().forEach(function (b) { byId[b.id] = b; });
+    try {
+      window.RHWPop.linkify($("caBody"), scan, function (h) {
+        var a = document.createElement("a"), g = window.RHWPop.parse(h.r), b = g && byId[g.id];
+        a.className = "ref xref"; a.setAttribute("data-r", h.r);
+        if (b) a.href = "./#/" + b.slug + "/" + g.c1 + "/" + (g.v1 || 1);
+        return a;
+      });
+      window.RHWPop.commFix($("caBody"));
+    } catch (e) { /* the text stays plain */ }
+  }
+  if (window.RHWPop) window.RHWPop.init({
+    sel: "a.ref[data-r], a.xref[data-r]", base: "", bible: function () { return { dir: "kjv", label: "KJV" }; },
+    label: function (g) {
+      var b = books().filter(function (x) { return x.id === g.id; })[0], n = b ? b.name : g.id, a = g.c1 + (g.v1 ? ":" + g.v1 : "");
+      if (g.c2 === g.c1 && g.v2 === g.v1) return n + " " + a;
+      return n + " " + a + "–" + (g.c2 !== g.c1 ? g.c2 + (g.v2 ? ":" + g.v2 : "") : g.v2);
+    },
+    text: { open: "Open in Study Tools", more: "…", err: "The verses couldn’t be loaded just now." }
+  });
   $("caPrint").addEventListener("click", function () { window.print(); });
   getJSON("data/meta.json").then(function (m) { meta = m; window.addEventListener("hashchange", render); render(); });
 })();
