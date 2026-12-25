@@ -1,0 +1,55 @@
+# Hearing Psa (reader K7)
+- Serious | 10:3 | ашкөз Жаратқан Иеге тіл тигізіп, оны | ашкөз адам Жаратқан Иеге тіл тигізіп, Оны | "he reviles the greedy LORD"
+- Serious | 7:12 | Ол семсерін қайрайды | Құдай семсерін қайрайды | the unrepentant man sharpens his sword and bends his bow
+- Serious | 55:20 | Ол өзімен | Сол досым өзімен | God (last subject, v19) attacks those at peace with him and breaks his covenant
+- Serious | 78:45 | үйір-үйір шыбын жіберді, олар оларды жеді, бақа жіберді, олар оларды құртты. | өздерін жейтін үйір-үйір шыбын, өздерін құртатын бақа жіберді. | the Egyptians ate the flies and destroyed the frogs
+- Moderate | 7:6 | Сен сотқа бұйырдың | Сен сотты белгіледің | "You gave an order to the court"
+- Moderate | 9:12 | қан үшін сұрайтын Құдай | қан үшін есеп сұрайтын Құдай | God who asks for blood
+- Minor | 9:18 | мұқтаж мәңгі ұмытылмайды, қасірет шеккендердің үміті мәңгі | мұқтаж мәңгілікке ұмыт қалмайды, қасірет шеккендердің үміті мәңгілікке | "never at all forgotten" for "not forgotten for ever"
+- Moderate | 10:10 | Ол жаншылып, бүгіледі, шарасыздар оның | Шарасыздар жаншылып, бүгіледі, оның | the wicked man himself (subject of v8-9) is crushed and bowed
+- Minor | 12:5 | Мен енді тұрамын | Мен енді орнымнан тұрамын | "I will now live here/stand" for "arise"
+- Minor | 18:32 | Құдай — маған | Құдай маған | dash before a finite verb: unfinished sentence
+- Moderate | 18:35 | оң қолың мені сүйеді | оң қолың мені сүйеп тұрды | сүйеді = "loves": "Your right hand loves me"
+- Moderate | 94:18 | мейірімің мені сүйеді | мейірімің мені сүйейді | "Your mercy loves me" for "holds me up"
+- Minor | 19:11 | ескертіледі | ескерту алады | "Your servant is mentioned"
+- Minor | 22:27 | сенің алдыңда | Сенің алдыңда | small letter for God
+- Minor | 24:10 | Патшасы сол | Патшасы Сол | small letter for God
+- Minor | 25:15 | тордан сол | тордан Сол | small letter for God
+- Minor | 34:16 | қарсы, ол олар | қарсы, Ол олар | small letter for God
+- Moderate | 35:19 | Жалған жауларым маған | Өтірікпен маған жау болғандар маған | "my pretended enemies"
+- Moderate | 38:19 | мені жалған жек | мені өтірікпен жек | "those who only pretend to hate me"
+- Moderate | 69:4 | келетін жалған жауларым күшті | келетін, өтірікпен маған жау болғандар күшті | "my pretended enemies"
+- Moderate | 41:3 | Сен оның сырқат жатқан бүкіл төсегін өзгертесің | ол сырқаттанғанда, Сен оның төсек тартқан бүкіл халін өзгертесің | God changes his bed(ding)
+- Moderate | 44:2 | шығып, оларды отырғыздың, халықтарды талқандап, оларға | шығып, ата-бабаларымызды отырғыздың, халықтарды талқандап, ата-бабаларымызға | God planted the heathen nations and gave them room
+- Minor | 50:16 | Сенің жарлықтарымды айтуға, келісімімді аузыңа алуға не | Жарлықтарымды айтуға, келісімімді аузыңа алуға сенің не | "your My-statutes"
+- Moderate | 58:9 | тұрып, шикі болсын, жанған болсын, Ол оны | тұрып-ақ, жасыл болсын, жанып жатқан болсын, Ол оларды | "let it be raw, let it be burnt, He blows it off": no sense
+- Minor | 62:1 | құтқарылуым — содан | құтқарылуым — Одан | small letter for God; "from then on"
+- Minor | 62:2 | Тек сол ғана | Тек Ол ғана | small letter for God
+- Minor | 62:5 | үмітім — содан | үмітім — Одан | small letter for God
+- Minor | 62:6 | Тек сол ғана | Тек Ол ғана | small letter for God
+- Moderate | 63:11 | Онымен ант беретіндердің | Құдайдың атымен ант беретіндердің | those who swear together with the king
+- Moderate | 68:8 | Құдайдың алдында, анау Синай, Исраилдің Құдайының алдында жер | Синайдағы Құдайдың алдында, Исраилдің Құдайының алдында жер | "before God, that Sinai over there": broken
+- Moderate | 69:12 | мен арақ ішушілердің | мен ащы ішімдік ішушілердің | vodka drinkers
+- Minor | 72:5 | сенен | Сенен | small letter: the psalm is spoken to God (Hebrew "You")
+- Moderate | 79:9 | күнәларымызды өте. | күнәларымызды өтей гөр. | ends "... our sins very" (өте = very)
+- Moderate | 80:16 | Ол отқа өртелді | Жүзім ағашы отқа өртелді | the son (last word of v15) was burned and cut down
+- Minor | 81:15 | оған жағынар | Оған жағынар | small letter for God
+- Minor | 87:7 | бұлақтарым — Сенде | бұлақтарым — сенде | capital though Zion is addressed (Hebrew feminine)
+- Minor | 95:5 | оны сол жасады | оны Ол жасады | small letter for God
+- Minor | 104:13 | жер сенің | жер Сенің | small letter for God
+- Moderate | 106:29 | істерімен оны | істерімен Жаратқан Иені | they angered him: Baal of Peor, the last named
+- Moderate | 106:32 | қасында оны | қасында Жаратқан Иені | they angered Phinehas (v30-31)
+- Minor | 106:33 | Оның рухына | Оның Рухына | small letter for God's Spirit
+- Moderate | 137:7 | Едом ұлдарына Иерусалимнің | Едом ұлдарына қарсы Иерусалимнің | "remember the day to/for the sons of Edom"
+- Moderate | 139:14 | мен қорқынышты әрі ғажайып жаратылғанмын | мен үрей туғызарлықтай ғажайып жаратылғанмын | "I was created frightful"
+- Minor | 145:12 | оның құдіретті | Оның құдіретті | small letter for God
+- Minor | 37:1 | жасаушыларға қызғанба | жасаушыларға қызықпа | қызғану with dative is not Kazakh for envy (as _repeats)
+- Minor | 106:16 | Мұсаны, Жаратқан Иенің киелісі Һаронды қызғанды | Мұсаға, Жаратқан Иенің киелісі Һаронға қызғанышпен қарады | was "Мұсаға ... Һаронға қызғанды": not Kazakh for envy
+- Serious | 135:5 | Мен Жаратқан Иенің ұлы екенін, Иеміздің барлық құдайлардан жоғары екенін білемін. | Мен білемін: Жаратқан Ие ұлы, Иеміз барлық құдайлардан жоғары. | "I know that he is the LORD's son" (Иенің ұлы)
+- Moderate | 136:23 | Ол төмендеген кезімізде бізді есіне алды | Ол бізді төмендеген кезімізде есіне алды | "when He was brought low"
+- Serious | 146:3 | құтқара алмайтын адам ұлына сенім | құтқара алмайтын адам баласына сенім | "do not trust the Son of Man, who cannot save" (sounds exactly like Jesus' title Адам Ұлы)
+- Moderate | 105:18 | Оның аяқтарын кісенмен қинады | Оның аяқтары кісенмен қиналды | God (subject of v16-17) tormented Joseph's feet
+- Moderate | 105:37 | Ол оларды күміспен | Ол Исраилді күміспен | He brought the Egyptians (v36) out with silver and gold
+- Moderate | 77:16 | Сені көріп, толғатты | Сені көріп, үрейленді | the waters went into labour (as _repeats)
+- Minor | 102:7 | шатырдағы жалғыз | үйдің төбесіндегі жалғыз | a bird on/in a tent (as _repeats)
+- Minor | 129:6 | Олар шатырдағы, жұлынбай | Олар үйдің төбесіндегі, жұлынбай | grass in a tent, not on a housetop

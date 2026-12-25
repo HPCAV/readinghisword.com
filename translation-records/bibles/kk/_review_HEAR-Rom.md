@@ -1,0 +1,26 @@
+- Serious | Rom 2:12 | Заңсыз күнә жасағандардың бәрі Заңсыз жойылады | Заңы болмай күнә жасағандардың бәрі Заңсыз-ақ жойылады | those who sinned illegally will be illegally destroyed (заңсыз = unlawful)
+- Moderate | Rom 3:5 | Мен адамша айтып отырмын | Мен адам көзқарасымен айтып отырмын | "I am speaking decently"
+- Moderate | Rom 3:9 | Біз артықпыз ба? | Біз басқалардан артықпыз ба? | "are we superfluous?"
+- Moderate | Rom 4:12 | Ол сүндеттелгендердің де, тек сүндеттелгендердің ғана емес, атамыз Ыбырайымның сүндетсіз кезіндегі сенімінің ізімен жүретіндердің де атасы болды. | Ол сүндеттелгендердің де атасы болды: тек сүндеттелген ғана емес, атамыз Ыбырайымның сүндетсіз кезіндегі сенімінің ізімен де жүретіндердің атасы. | circumcision alone makes one Abraham's child, believers being a second group
+- Minor | Rom 5:7 | біреу өлуге батылы барар да | біреудің өлуге батылы барар да | ungrammatical
+- Minor | Rom 5:14 | келуге тиіс кісінің | келуге тиіс Кісінің | capital for Christ
+- Minor | Rom 5:17 | алатындар бір кісі, | алатындар бір Кісі, | capital for Christ
+- Minor | Rom 5:19 | бір кісінің бойсұнуынан | бір Кісінің бойсұнуынан | capital for Christ
+- Moderate | Rom 6:19 | адамша айтып отырмын | адам көзқарасымен айтып отырмын | "I am speaking decently"
+- Minor | Rom 7:4 | өлгендерден тірілген кісіге | өлгендерден тірілген Кісіге | capital for Christ
+- Serious | Rom 7:8 | Заңсыз күнә өлі | Заң болмаса, күнә өлі | unlawful sin is dead
+- Serious | Rom 7:9 | Мен бір кезде Заңсыз өмір сүрдім | Бір кезде, Заң болмағанда, мен тірі едім | I once lived an unlawful, criminal life; alive/dead contrast lost
+- Minor | Rom 8:29 | сонда Ұлы көп бауырлардың | сонда Оның Ұлы көп бауырлардың | "a great many brothers" (ұлы great = his Son)
+- Minor | Rom 8:37 | сүйген кісі арқылы | сүйген Кісі арқылы | capital for Christ
+- Serious | Rom 9:7 | Ыбырайымның ұрпағы болғандықтан, бәрі оның балалары да емес | Ыбырайымның ұрпағы болғаны үшін олардың бәрі бірдей оның балалары емес | because they descend from Abraham none of them is his child (none for not all)
+- Moderate | Rom 9:12 | шақырушыға байланысты берік болуы үшін, оған: | Шақырушыға байланысты берік болуы үшін, Ребекаға: | "the older will serve the younger" told to the caller; capital for God
+- Moderate | Rom 9:18 | соны қатал етеді | соның жүрегін қатайтады | God makes whom He will cruel; Exodus has жүрегін қатайту
+- Minor | Rom 10:4 | Мәсіх — әрбір | Өйткені Мәсіх — әрбір | "for" of the argument missing
+- Minor | Rom 10:14 | сенбеген кісіні | сенбеген Кісіні | capital for the Lord
+- Minor | Rom 11:35 | «Немесе оған кім | «Немесе Оған кім | capital for God
+- Minor | Rom 13:11 | сендердің ұйқыдан оянатын сағат келді | сендерге ұйқыдан оянатын сағат келді | ungrammatical
+- Serious | Rom 14:15 | Мәсіх ол үшін өлген адамды тамағыңмен жойма | Тамағыңмен ол адамды жойма, Мәсіх ол үшін өлді ғой | the man who died for Him, for Christ
+- Moderate | Rom 15:6 | Құдайы мен Әкесін | Құдайы әрі Әкесін | two persons: the God, and the Father, of Christ
+- Minor | Rom 15:12 | көтерілетін кісі | көтерілетін Кісі | capital for Christ
+- Moderate | Rom 16:19 | жақсылықта дана, жамандықта кіршіксіз | жақсылыққа келгенде дана, ал жамандыққа келгенде кіршіксіз | spotless in doing evil
+- left for the judge | Rom 1:16, 1:29, 3:22 | - | - | KJV words not in the text and without a note: of Christ (1:16), fornication (1:29), and upon all (3:22)

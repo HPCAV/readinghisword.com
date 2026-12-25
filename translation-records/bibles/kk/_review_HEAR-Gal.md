@@ -1,0 +1,9 @@
+- Moderate | Gal 1:4 | Құдайымыз бен Әкеміздің | Құдайымыз әрі Әкеміздің | two persons: our God, and our Father
+- Serious | Gal 1:12 | Иса Мәсіхтің ашуы арқылы алдым | Иса Мәсіхтің маған ашып көрсетуі арқылы алдым | received the gospel through the anger of Jesus Christ (ашуы)
+- Serious | Gal 1:16 | Оны менде ашуды жөн көргенде | Оны менде ашып көрсетуді жөн көргенде | ашу = anger; "reveal" not heard
+- Moderate | Gal 2:2 | Мен ашылу бойынша барып | Мен аян бойынша барып | "according to opening": meaningless
+- Minor | Gal 2:4 | жалған бауырлар үшін туды | жалған бауырлардың кесірінен туды | arose for the sake of the false brothers
+- Moderate | Gal 3:15 | адамша айтамын | адам көзқарасымен айтамын | "I speak decently"
+- Minor | Gal 4:13 | тәнімнің әлсіздігі үшін жариялағанымды | тәнімнің әлсіздігі себепті жариялағанымды | for the sake of my weakness
+- Minor | Gal 5:8 | шақырушыдан емес | Шақырушыдан емес | capital for God
+- left for the judge | Gal 5:19, 5:21 | - | - | KJV words not in the text and without a note: adultery (5:19), murders (5:21)

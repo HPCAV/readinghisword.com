@@ -1,0 +1,35 @@
+- Minor | Mrk 1:32 | күн батқанда, оған барлық | күн батқанда, Исаға барлық | the sick were brought to the mother-in-law just named; small letter for Jesus
+- Minor | Mrk 1:35 | қараңғыда ол тұрып | қараңғыда Ол тұрып | small letter for Jesus
+- Moderate | Mrk 1:44 | Мұса бұйырғанды тарт | Мұса бұйырған сыйды тарт | "pull what Moses commanded": no offering heard (as Mat 8:4)
+- Moderate | Mrk 3:6 | шыға сала, оны жоюдың жолын іздеп, Иродтың жақтастарымен бірге оған қарсы | шыға сала, Исаны жоюдың жолын іздеп, Иродтың жақтастарымен бірге Оған қарсы | they plotted to destroy the man just healed; small letters for Jesus
+- Moderate | Mrk 3:19 | және оны ұстап берген | және Исаны ұстап берген | after "Simon the Zealot": Judas betrayed Simon; small letter
+- Minor | Mrk 5:12 | Жындар оған | Жындар Оған | small letter for Jesus
+- Serious | Mrk 5:36 | Қорықпа, тек сен | Қорықпа, тек сене бер | "Do not fear, only you": "believe" (сен) is heard as the pronoun "you", so the call to faith is lost
+- Moderate | Mrk 6:16 | Менің басын шаптырған Жоханым тірілді! | Мен басын шаптырған Жохан тірілді! | "my John ... my, his head": owner and doer muddled
+- Minor | Mrk 6:47 | ал ол жалғыз құрлықта | ал Иса жалғыз құрлықта | "it (the boat) alone on land"; small letter for Jesus
+- Minor | Mrk 7:5 | мұғалімдері одан | мұғалімдері Одан | small letter for Jesus
+- Minor | Mrk 7:19 | Осылайша ол барлық | Осылайша Ол барлық | small letter for Jesus
+- Minor | Mrk 7:29 | Сонда ол оған | Сонда Ол оған | small letter for Jesus
+- Moderate | Mrk 8:7 | Ол оларға бата беріп, оларды да халықтың алдына қоюды айтты | Ол балықтарға бата беріп, бұларды да халықтың алдына қоюды айтты | He blessed the people and had them (the people) set before the crowd
+- Minor | Mrk 8:19 | Олар оған | Олар Оған | small letter for Jesus
+- Minor | Mrk 8:20 | Олар оған | Олар Оған | small letter for Jesus
+- Minor | Mrk 8:22 | Адамдар оған | Адамдар Оған | small letter for Jesus
+- Minor | Mrk 8:28 | Олар оған | Олар Оған | small letter for Jesus
+- Minor | Mrk 9:11 | Олар одан | Олар Одан | small letter for Jesus
+- Minor | Mrk 10:10 | туралы одан | туралы Одан | small letter for Jesus
+- Moderate | Mrk 10:13 | оларға қолын тигізсін деп | үстеріне қолын қойсын деп | "lay a hand on them" = strike or harm (so used in Exo 24:11)
+- Minor | Mrk 11:3 | керек, ол оны | керек, Ол оны | small letter for the Lord
+- Minor | Mrk 11:12 | шыққанда, ол ашықты | шыққанда, Ол ашықты | small letter for Jesus
+- Minor | Mrk 11:21 | түсіріп, оған | түсіріп, Оған | small letter for Jesus
+- Minor | Mrk 12:15 | Бірақ ол олардың | Бірақ Ол олардың | small letter for Jesus
+- Minor | Mrk 12:37 | Ол қалайша Оның ұлы | Ол қалайша оның Ұлы | capital on David, small letter on the Christ
+- Moderate | Mrk 12:38 | базарларда сәлем беруді | базарларда өздеріне сәлем берілуін | the scribes love to give greetings; they love to receive them
+- Minor | Mrk 13:26 | Адам Ұлының бұлттардың | адамдар Адам Ұлының бұлттардың | nobody was heard as seeing Him
+- Minor | Mrk 14:3 | майды оның басына | майды Исаның басына | on Simon's or the jar's head; small letter for Jesus
+- Moderate | Mrk 14:10 | Яһуда Искариот оны ұстап | Яһуда Искариот Исаны ұстап | Judas went to betray the woman just praised ("in memory of her"); small letter
+- Minor | Mrk 14:51 | жас жігіт оның | жас жігіт Оның | small letter for Jesus
+- Minor | Mrk 14:56 | көп адам оған | көп адам Оған | small letter for Jesus
+- Minor | Mrk 15:10 | қызметкерлердің оны | қызметкерлердің Оны | small letter for Jesus
+- Minor | Mrk 16:1 | барып, оның денесіне | барып, Исаның денесіне | "her body", after Salome; small letter for Jesus
+- Minor | Mrk 16:12 | кейін ол басқа | кейін Ол басқа | small letter for Jesus
+- Minor | Mrk 7:28 | Әйел оған | Әйел Оған | small letter for Jesus

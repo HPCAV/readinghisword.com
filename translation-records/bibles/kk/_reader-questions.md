@@ -6,7 +6,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 1. Exo 3:15
 - Current wording / Қазіргі мәтін: **Жаратқан Ие**
-- Verse / Тармақ: Құдай Мұсаға тағы былай деді: «Исраил ұлдарына былай деп айт: „Ата-бабаларыңның Құдайы, Ыбырайымның Құдайы, Ысқақтың Құдайы және Жақыптың Құдайы Жаратқан Ие мені сендерге жіберді“. Менің мәңгілік есімім осы, ұрпақтан-ұрпаққа мен осылай еске алынамын.
+- Verse / Тармақ: Құдай Мұсаға тағы былай деді: «Исраил ұлдарына былай деп айт: „Ата-бабаларыңның Құдайы, Ыбырайымның Құдайы, Ысқақтың Құдайы және Жақыптың Құдайы Жаратқан Ие мені сендерге жіберді“. Менің мәңгілік есімім осы, ұрпақтан-ұрпаққа Мен осылай еске алынамын.
 - Meant to say / Мағынасы: the LORD (YHWH), about 6,800 times in the Old Testament
 - Alternatives / Басқа нұсқалар: Жаратушы Ие; Иеміз; Ехоба/Яхве
 - Question: Does this rendering of the divine name sound natural when read aloud in church?
@@ -14,7 +14,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 2. Rom 10:9
 - Current wording / Қазіргі мәтін: **Иса — Ие**
-- Verse / Тармақ: Егер аузыңмен: «Иса — Ие», — деп мойындасаң және Құдайдың оны өлгендерден тірілткеніне жүрегіңмен сенсең, құтқарыласың.
+- Verse / Тармақ: Егер аузыңмен: «Иса — Ие», — деп мойындасаң және Құдайдың Оны өлгендерден тірілткеніне жүрегіңмен сенсең, құтқарыласың.
 - Meant to say / Мағынасы: the Lord (Jesus is Lord)
 - Alternatives / Басқа нұсқалар: Иеміз; Раббы
 - Question: Standing alone, does it sound like "owner" rather than "Lord"?
@@ -29,8 +29,8 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 - Сұрақ: Бұл сөз анық әрі салмақты естіле ме?
 
 ## 4. Jhn 8:24
-- Current wording / Қазіргі мәтін: **менің сол екеніме**
-- Verse / Тармақ: Сондықтан мен сендерге күнәларыңда өлесіңдер деп айттым. Өйткені менің сол екеніме сенбесеңдер, күнәларыңда өлесіңдер».
+- Current wording / Қазіргі мәтін: **Менің Сол екеніме**
+- Verse / Тармақ: Сондықтан Мен сендерге күнәларыңда өлесіңдер деп айттым. Өйткені Менің Сол екеніме сенбесеңдер, күнәларыңда өлесіңдер».
 - Meant to say / Мағынасы: that I am he
 - Alternatives / Басқа нұсқалар: менің Мен екеніме; менің Бар екеніме
 - Question: Is the meaning clear, and should "Сол" have a capital?
@@ -38,7 +38,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 5. Jhn 1:14
 - Current wording / Қазіргі мәтін: **ұлылығын**
-- Verse / Тармақ: Сөз тән болып, арамызда мекендеді. Біз оның ұлылығын көрдік, ол — Әкеден келген жалғыз Ұлдың рақым мен шындыққа толы ұлылығы.
+- Verse / Тармақ: Сөз тән болып, арамызда мекендеді. Біз Оның ұлылығын көрдік, ол — Әкеден келген жалғыз Ұлдың рақым мен шындыққа толы ұлылығы.
 - Meant to say / Мағынасы: glory (Hebrew kavod, Greek doxa)
 - Alternatives / Басқа нұсқалар: салтанат; даңқ
 - Question: The word usually means "greatness". Does it work for God's glory?
@@ -54,7 +54,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 7. Psa 136:1
 - Current wording / Қазіргі мәтін: **адал мейірімі**
-- Verse / Тармақ: Жаратқан Иеге алғыс айтыңдар, өйткені ол игі, оның адал мейірімі мәңгі!
+- Verse / Тармақ: Жаратқан Иеге алғыс айтыңдар, өйткені Ол игі, Оның адал мейірімі мәңгі!
 - Meant to say / Мағынасы: steadfast love (hesed)
 - Alternatives / Басқа нұсқалар: шексіз мейірім; адал сүйіспеншілік
 - Question: Is it a natural phrase?
@@ -62,7 +62,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 8. Rom 3:24
 - Current wording / Қазіргі мәтін: **ақталады**
-- Verse / Тармақ: Олар Мәсіх Исадағы құн төленіп құтқарылу арқылы оның рақымымен тегін ақталады.
+- Verse / Тармақ: Олар Мәсіх Исадағы құн төленіп құтқарылу арқылы Оның рақымымен тегін ақталады.
 - Meant to say / Мағынасы: are justified
 - Alternatives / Басқа нұсқалар: әділ деп танылады
 - Question: Does it carry the courtroom sense of "declared righteous"?
@@ -70,7 +70,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 9. Rom 3:25
 - Current wording / Қазіргі мәтін: **күнәні өтейтін құрбандық**
-- Verse / Тармақ: Құдай оны оның қанындағы сенім арқылы күнәні өтейтін құрбандық етіп ұсынды. Бұл оның әділдігін көрсету үшін болды, өйткені Құдай шыдамдылықпен бұрын жасалған күнәларды елемей өткізген еді.
+- Verse / Тармақ: Құдай Оны Оның қанындағы сенім арқылы күнәні өтейтін құрбандық етіп ұсынды. Бұл Оның әділдігін көрсету үшін болды, өйткені Құдай шыдамдылықпен бұрын жасалған күнәларды елемей өткізген еді.
 - Meant to say / Мағынасы: a propitiation
 - Alternatives / Басқа нұсқалар: Құдайдың қаһарын басатын құрбандық
 - Question: Is it felt that God's wrath is turned away?
@@ -86,7 +86,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 11. Jer 31:31
 - Current wording / Қазіргі мәтін: **жаңа келісім**
-- Verse / Тармақ: Міне, күндер келеді, — деп жариялайды Жаратқан Ие, — сонда мен Исраил үйімен және Яһуда үйімен жаңа келісім жасаймын.
+- Verse / Тармақ: Міне, күндер келеді, — деп жариялайды Жаратқан Ие, — сонда Мен Исраил үйімен және Яһуда үйімен жаңа келісім жасаймын.
 - Meant to say / Мағынасы: a new covenant
 - Alternatives / Басқа нұсқалар: өсиет; уағда
 - Question: Does it sound like an ordinary contract?
@@ -94,7 +94,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 12. Mat 16:18
 - Current wording / Қазіргі мәтін: **қауымымды**
-- Verse / Тармақ: Мен де саған айтамын: сен — Петірсің, мен өз қауымымды осы жартастың үстіне саламын, өліктер әлемінің қақпалары оны жеңе алмайды.
+- Verse / Тармақ: Мен де саған айтамын: сен — Петірсің, Мен Өз қауымымды осы жартастың үстіне саламын, өліктер әлемінің қақпалары оны жеңе алмайды.
 - Meant to say / Мағынасы: my church
 - Alternatives / Басқа нұсқалар: шіркеуімді
 - Question: Is "congregation" or the word "шіркеу" right?
@@ -102,7 +102,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 13. Mat 16:24
 - Current wording / Қазіргі мәтін: **айқышын**
-- Verse / Тармақ: Сонда Иса шәкірттеріне былай деді: «Кім менің соңымнан ергісі келсе, өзінен бас тартып, өз айқышын алып, менің соңымнан ерсін.
+- Verse / Тармақ: Сонда Иса шәкірттеріне былай деді: «Кім Менің соңымнан ергісі келсе, өзінен бас тартып, өз айқышын алып, Менің соңымнан ерсін.
 - Meant to say / Мағынасы: his cross
 - Alternatives / Басқа нұсқалар: крестін
 - Question: Does everyone understand this word for the cross?
@@ -142,7 +142,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 18. Mat 6:13
 - Current wording / Қазіргі мәтін: **Зұлымнан**
-- Verse / Тармақ: Бізді азғыруға енгізбе, бірақ Зұлымнан құтқар“.
+- Verse / Тармақ: Бізді азғыруға енгізбе, бірақ Зұлымнан құтқар. Өйткені Патшалық, құдірет және ұлылық мәңгілікке Сенікі. Әумин“.
 - Meant to say / Мағынасы: from the evil one (the devil)
 - Alternatives / Басқа нұсқалар: жамандықтан; ібілістен
 - Question: Is it clear that the devil is meant?
@@ -166,7 +166,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 21. Jhn 14:16
 - Current wording / Қазіргі мәтін: **Жәрдемшіні**
-- Verse / Тармақ: Мен Әкеден сұраймын, ол сендерге мәңгі бірге болуы үшін басқа Жәрдемшіні береді.
+- Verse / Тармақ: Мен Әкеден сұраймын, Ол сендерге мәңгі бірге болуы үшін басқа Жәрдемшіні береді.
 - Meant to say / Мағынасы: the Helper (Paraclete)
 - Alternatives / Басқа нұсқалар: Жұбатушы; Қорғаушы
 - Question: Which word is best for the Holy Spirit?
@@ -174,7 +174,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 22. Psa 16:10
 - Current wording / Қазіргі мәтін: **өліктер әлемінде**
-- Verse / Тармақ: Өйткені сен жанымды өліктер әлемінде қалдырмайсың және өз Киеліңнің шіруді көруіне жол бермейсің.
+- Verse / Тармақ: Өйткені Сен жанымды өліктер әлемінде қалдырмайсың және Өз Киеліңнің шіруді көруіне жол бермейсің.
 - Meant to say / Мағынасы: in Sheol / Hades
 - Alternatives / Басқа нұсқалар: о дүние; көр
 - Question: Is it natural, or too long?
@@ -182,15 +182,15 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 23. Job 19:25
 - Current wording / Қазіргі мәтін: **Азат етушімнің**
-- Verse / Тармақ: Ал мен Азат етушімнің тірі екенін, ақырында оның топырақтың үстінде тұратынын білемін.
+- Verse / Тармақ: Ал мен Азат етушімнің тірі екенін, ақырында Оның топырақтың үстінде тұратынын білемін.
 - Meant to say / Мағынасы: my Redeemer (goel)
 - Alternatives / Басқа нұсқалар: Құтқарушым; Құнымды төлеушім
 - Question: We keep Құтқарушы for Savior and Азат етуші for goel. Is that right?
 - Сұрақ: Savior — Құтқарушы, goel — Азат етуші деп айырдық. Дұрыс па?
 
 ## 24. Psa 2:12
-- Current wording / Қазіргі мәтін: **Ұлды сүйіңдер**
-- Verse / Тармақ: Ұлды сүйіңдер, әйтпесе ол ашуланып, сендер жолда жойыласыңдар, өйткені оның қаһары тез тұтанады. Оны паналайтындардың бәрі бақытты!
+- Current wording / Қазіргі мәтін: **Ұлды сүйіп, тағзым етіңдер**
+- Verse / Тармақ: Ұлды сүйіп, тағзым етіңдер, әйтпесе Ол ашуланып, сендер жолда жойыласыңдар, өйткені Оның қаһары тез тұтанады. Оны паналайтындардың бәрі бақытты!
 - Meant to say / Мағынасы: Kiss the Son (homage)
 - Alternatives / Басқа нұсқалар: Ұлдан сүйіңдер; Ұлға бас иіңдер
 - Question: Will it be heard as "love the Son"? A kiss of homage is meant.
@@ -222,7 +222,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 28. Psa 92:12
 - Current wording / Қазіргі мәтін: **балқарағайдай**
-- Verse / Тармақ: Әділ құрма ағашындай гүлдейді, Ливандағы балқарағайдай өседі.
+- Verse / Тармақ: Әділ адам құрма ағашындай гүлдейді, Ливандағы балқарағайдай өседі.
 - Meant to say / Мағынасы: like a cedar
 - Alternatives / Басқа нұсқалар: самырсын; кедр
 - Question: Балқарағай is strictly the larch. What is the right word for cedar?
@@ -238,7 +238,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 30. Pro 8:22
 - Current wording / Қазіргі мәтін: **иеленді**
-- Verse / Тармақ: Жаратқан Ие мені өз жолының басында, ежелгі істерінен бұрын иеленді.
+- Verse / Тармақ: Жаратқан Ие мені Өз жолының басында, ежелгі істерінен бұрын иеленді.
 - Meant to say / Мағынасы: possessed me
 - Alternatives / Басқа нұсқалар: жаратты
 - Question: Is it clear when wisdom is speaking?
@@ -269,10 +269,10 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 - Сұрақ: Есім бе, әлде қызмет атауы ма?
 
 ## 34. Isa 7:14
-- Current wording / Қазіргі мәтін: **бойжеткен қыз**
-- Verse / Тармақ: Сондықтан Иенің өзі сендерге белгі береді: міне, бойжеткен қыз жүкті болып, Ұл туады, оның атын Иммануил деп қояды.
+- Current wording / Қазіргі мәтін: **пәк қыз**
+- Verse / Тармақ: Сондықтан Иенің Өзі сендерге белгі береді: міне, пәк қыз жүкті болып, Ұл туады, Оның атын Иммануил деп қояды.
 - Meant to say / Мағынасы: the virgin (almah), as in Mat 1:23
-- Alternatives / Басқа нұсқалар: пәк қыз
+- Alternatives / Басқа нұсқалар: бойжеткен қыз
 - Question: Is it clear that she is a virgin?
 - Сұрақ: Пәк қыз екені анық па?
 
@@ -294,15 +294,15 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 37. Isa 65:11
 - Current wording / Қазіргі мәтін: **Гад құдайға**
-- Verse / Тармақ: Ал сендер, Жаратқан Иені тастап, менің киелі тауымды ұмытқандар, Гад құдайға дастарқан жайып, Мени құдайға араластырылған шарап құятындар,
+- Verse / Тармақ: Ал сендер, Жаратқан Иені тастап, Менің киелі тауымды ұмытқандар, Гад құдайға дастарқан жайып, Мени құдайға араластырылған шарап құятындар,
 - Meant to say / Мағынасы: for Gad (Fortune), a pagan god
 - Alternatives / Басқа нұсқалар: Бақыт құдайына
 - Question: "құдай" (god) was added to explain the name. Should it stay?
 - Сұрақ: «Құдай» сөзі түсіндіру үшін қосылды. Қалсын ба?
 
 ## 38. Ezk 13:9
-- Current wording / Қазіргі мәтін: **менің Иелерің Жаратқан Ие екенімді**
-- Verse / Тармақ: Менің қолым жалған аян көріп, өтірік бал ашатын пайғамбарларға қарсы болады. Олар халқымның кеңесінде болмайды, Исраил үйінің тізіміне жазылмайды, Исраил жеріне кірмейді. Сонда сендер менің Иелерің Жаратқан Ие екенімді білесіңдер.
+- Current wording / Қазіргі мәтін: **Менің Иелерің Жаратқан Ие екенімді**
+- Verse / Тармақ: Менің қолым жалған аян көріп, өтірік бал ашатын пайғамбарларға қарсы болады. Олар халқымның кеңесінде болмайды, Исраил үйінің тізіміне жазылмайды, Исраил жеріне кірмейді. Сонда сендер Менің Иелерің Жаратқан Ие екенімді білесіңдер.
 - Meant to say / Мағынасы: that I am the Lord GOD
 - Alternatives / Басқа нұсқалар: менің Иеміз Жаратқан Ие екенімді; менің Егемен Жаратқан Ие екенімді
 - Question: Two words for Lord stand together. Is it too heavy?
@@ -318,7 +318,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 40. Dan 7:13
 - Current wording / Қазіргі мәтін: **адам ұлына ұқсас біреу**
-- Verse / Тармақ: Мен түнгі аяндарда қарасам, міне, көктің бұлттарымен адам ұлына ұқсас біреу келе жатыр екен. Ол Күндері Ежелгіге жетіп, оның алдына жақындатылды.
+- Verse / Тармақ: Мен түнгі аяндарда қарасам, міне, көктің бұлттарымен адам ұлына ұқсас біреу келе жатыр екен. Ол Күндері Ежелгіге жетіп, Оның алдына жақындатылды.
 - Meant to say / Мағынасы: one like a son of man
 - Alternatives / Басқа нұсқалар: Адам Ұлы сияқты Біреу
 - Question: Is the link with Jesus' title "Son of Man" felt?
@@ -430,7 +430,7 @@ Kazakh Bible (kk), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 54. 1Ki 17:4
 - Current wording / Қазіргі мәтін: **құзғындарға**
-- Verse / Тармақ: Сен өзеннен су ішесің, мен құзғындарға саған сонда азық беруді бұйырдым».
+- Verse / Тармақ: Сен өзеннен су ішесің, Мен құзғындарға саған сонда азық беруді бұйырдым».
 - Meant to say / Мағынасы: the ravens (was қарға, "crows")
 - Alternatives / Басқа нұсқалар: қарғаларға
 - Question: Which bird is right in the Bible?

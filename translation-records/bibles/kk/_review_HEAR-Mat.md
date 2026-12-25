@@ -1,0 +1,32 @@
+- Minor | Mat 3:11 | келе жатқан кісі менен | келе жатқан Кісі менен | small letter for Christ
+- Minor | Mat 4:10 | тек соған ғана | тек Соған ғана | small letter for God
+- Moderate | Mat 4:19 | адам аулаушылар етемін | адамдарды аулайтын балықшылар етемін | hunters of men (manhunters), not fishers
+- Serious | Mat 7:21 | деген әркім Көктің Патшалығына кірмейді | дегендердің бәрі бірдей Көктің Патшалығына кіре бермейді | no one who calls Jesus Lord enters the kingdom (none for not all)
+- Serious | Mat 8:14 | Оның енесінің | Петірдің енесінің | Jesus' own mother-in-law lay sick
+- Minor | Mat 9:25 | ол ішке кіріп | Ол ішке кіріп | small letter for Jesus
+- Minor | Mat 9:32 | міне, оған жын | міне, Оған жын | small letter for Jesus
+- Minor | Mat 12:14 | оған қарсы кеңес | Оған қарсы кеңес | small letter for Jesus
+- Minor | Mat 13:10 | келіп, одан: | келіп, Одан: | small letter for Jesus
+- Moderate | Mat 13:31 | адам алып, өз | бір адам қолына алып, өз | having taken a man, sowed
+- Serious | Mat 13:33 | бір әйел алып, үш | бір әйел қолына алып, үш | having married a woman (әйел алу), mixed it into flour
+- Minor | Mat 13:51 | Олар оған: | Олар Оған: | small letter for Jesus
+- Moderate | Mat 17:2 | Ол олардың алдында бейнесі өзгерді | Олардың алдында Оның бейнесі өзгерді | broken sentence: 'He His form changed'
+- Minor | Mat 19:7 | Олар одан: | Олар Одан: | small letter for Jesus
+- Minor | Mat 19:16 | біреу оған келіп | біреу Оған келіп | small letter for Jesus
+- Minor | Mat 19:17 | Жақсы біреу ғана | Жақсы Біреу ғана | small letter for God
+- Minor | Mat 19:20 | Жас жігіт оған: | Жас жігіт Оған: | small letter for Jesus
+- Minor | Mat 20:33 | Олар оған: | Олар Оған: | small letter for Jesus
+- Moderate | Mat 21:32 | кейін өкініп, оған сенбедіңдер | кейін де өкінбедіңдер, оған сенбедіңдер | you repented afterwards but did not believe him
+- Minor | Mat 22:21 | Олар оған: «Кесардікі», — деді. Сонда ол оларға | Олар Оған: «Кесардікі», — деді. Сонда Ол оларға | small letters for Jesus
+- Minor | Mat 22:34 | Парызшылдар оның | Парызшылдар Оның | small letter for Jesus
+- Moderate | Mat 23:7 | базарларда сәлем беруді | базарларда өздеріне сәлем берілуін | they love to give greetings (from _repeats)
+- Serious | Mat 23:35 | ғибадатхана мен құрбандық үстелінің арасында өлтірген Берекияның ұлы Зәкәрияның қанына | сендер ғибадатхана мен құрбандық үстелінің арасында өлтірген Зәкәрияның, Берекияның ұлының, қанына | Berekiah (or Zechariah) killed someone by the altar: the murderer, not the victim
+- Moderate | Mat 24:15 | оқушы түсінсін | оқыған адам түсінсін | let the pupil understand
+- Moderate | Mat 26:48 | Кімді сүйсем, сол | Кімнің бетінен сүйсем, сол | whomever I love, it is he
+- Moderate | Mat 26:49 | деп, Оны сүйді | деп, Оның бетінен сүйді | Judas loved Him
+- Moderate | Mat 26:53 | Әлде Мен Әкеме | Әлде Мені Әкеме | broken sentence: 'I ... cannot he pray to My Father'
+- Minor | Mat 27:9 | бағалаған кісінің | бағалаған Кісінің | small letter for Christ
+- Minor | Mat 27:14 | Бірақ ол оған | Бірақ Ол оған | small letter for Jesus
+- Minor | Mat 27:18 | Өйткені ол оны | Өйткені ол Оны | small letter for Jesus
+- Moderate | Mat 27:53 | Олар оның қайта | Олар Исаның қайта | whose resurrection? (small letter too)
+- Moderate | Mat 24:15 | оқыған адам түсінсін | оқып отырған адам түсінсін | own first cure withdrawn: оқыған адам = an educated man

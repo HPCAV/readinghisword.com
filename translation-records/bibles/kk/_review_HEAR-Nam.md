@@ -1,0 +1,1 @@
+- Moderate | Nam 3:19 | саған қол шапалақтайды | сені табалап, қол шапалақтайды | everyone applauds Nineveh

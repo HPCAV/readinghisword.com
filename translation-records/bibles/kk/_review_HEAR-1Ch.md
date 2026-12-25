@@ -1,0 +1,29 @@
+- Moderate | 1Ch 1:46 | Моаб даласында мидияндықтарды жеңген Бедадтың ұлы Хадад патшалық етті, оның қаласының аты — Ауит. | Бедадтың ұлы Хадад патшалық етті. Ол Моаб даласында мидияндықтарды жеңген еді. Оның қаласының аты — Ауит. | Bedad, not Hadad, defeated Midian
+- Minor | 1Ch 2:3 | сондықтан ол оны | сондықтан Ол оны | small letter for the LORD
+- Moderate | 1Ch 2:4 | Оның келіні Тамар | Яһуданың келіні Тамар | "his" fell on Er (or the LORD) just named
+- Moderate | 1Ch 2:21 | Махирдің қызына кірді. Ол оны алғанда, алпыс жаста еді. Ол оған | Махирдің қызының қасына кірді. Ол оны алғанда, алпыс жаста еді. Әйелі оған | Hezron himself bore Segub; "went into the daughter" not Kazakh
+- Moderate | 1Ch 4:9 | бауырларынан құрметті | бауырларынан құрметтірек | no comparative: "honourable from his brothers"
+- Minor | 1Ch 4:40 | майлы әрі | шұрайлы әрі | greasy pasture
+- Moderate | 1Ch 5:6 | Ашшур патшасы Тиглат-Пилесер оны жер аударды, ол рубендіктердің басшысы еді. | Ол рубендіктердің басшысы еді, Ашшур патшасы Тиглат-Пилесер оны жер аударды. | the king of Assyria was the Reubenites' leader
+- Moderate | 1Ch 6:31 | Сандық тыныштық тапқаннан | Сандық тұрақ тапқаннан | the ark "found peace", said of the dead
+- Moderate | 1Ch 6:39 | Оның оң жағында | Хеманның оң жағында | "his" fell on Israel or Levi, end of the long line of fathers
+- Minor | 1Ch 7:23 | әйеліне кірді | әйелінің қасына кірді | word-for-word; as in Genesis
+- Moderate | 1Ch 10:7 | адамдары олардың қашқанын | адамдары өз әскерінің қашқанын | not heard who fled (themselves? the Philistines?)
+- Moderate | 1Ch 10:9 | айналасына жіберді | айналасына хабаршылар жіберді | nothing named: heard as sending the head and armour round
+- Moderate | 1Ch 10:14 | Сондықтан ол оны өлтіріп | Сондықтан Ол оны өлтіріп | small letter: a man, not the LORD, killed Saul
+- Moderate | 1Ch 11:14 | Бірақ олар егістіктің | Бірақ бұл екеуі егістіктің | the people who had just fled stood their ground
+- Moderate | 1Ch 11:23 | оны өз найзасымен | оны сол найзаның өзімен | Benaiah used his own spear
+- Moderate | 1Ch 12:18 | қонды: «Біз сенікіміз | қонды. Амасай былай деді: «Біз сенікіміз | no speaker: the Spirit says "We are yours, David"
+- Moderate | 1Ch 12:19 | Ол біздің басымызды беріп, қожайыны Саулға өтіп кетеді», — деп, оны жіберді | Ол біздің басымыздың құнымен қожайыны Саулға өтіп кетеді», — деп, оны кері жіберді | "giving our head"; "they sent him" (to the battle?)
+- Moderate | 1Ch 13:6 | Ол керубтердің | Бұл сандық керубтердің | David (or the town) is called by the name of the LORD
+- Moderate | 1Ch 14:12 | бұйрығымен олар отқа | бұйрығымен ол құдайлар отқа | the Philistines themselves were burned
+- Minor | 1Ch 15:18 | екінші дәрежелі | екінші қатардағы | second-rate brothers
+- Moderate | 1Ch 15:29 | патшаның билеп, қуанғанын | патшаның секіріп билеп, қуанғанын | with "king" билеп is heard as ruling
+- Serious | 1Ch 17:11 | ұлдарыңның бірінен болатын | ұлдарыңның бірі болатын | the builder of the house is David's grandson, born from one of his sons
+- Moderate | 1Ch 18:10 | Ол алтыннан | Тоу алтыннан | Hadadezer sent the gifts
+- Moderate | 1Ch 20:3 | араларға, темір шоттарға және балталарға қойып, жұмыс істетті | арамен, темір шотпен және балтамен жұмыс істетті | "put them to/between saws ... and made them work"
+- Minor | 1Ch 23:30 | айтып, оны мадақтауға | айтып, Оны мадақтауға | small letter for the LORD
+- Minor | 1Ch 25:3 | айтып, оны мадақтады | айтып, Оны мадақтады | small letter for the LORD
+- Moderate | 1Ch 26:5 | өйткені Құдай оны | өйткені Құдай Обед-Едомды | God had blessed Peullethai, last named
+- Moderate | 1Ch 28:19 | Осының бәрін, үлгінің барлық жұмысын, маған қолы үстімде болған Жаратқан Ие | Қолы менің үстімде болған Жаратқан Ие осының бәрін, үлгінің барлық жұмысын, маған | tangled order
+- Moderate | 1Ch 29:3 | менің өз алтын-күміс қазынам бар. Киелі үй үшін дайындағанымның бәрінен артық мен Құдайымның үйіне | менде бар алтын-күміс өз қазынамды да Құдайымның үйіне беремін. Киелі үй үшін дайындағанымның бәрінен артық мен | "because I love the house I own treasure": the gift not heard

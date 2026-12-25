@@ -1,0 +1,2 @@
+- Moderate | Hab 1:12 | Сен оны тәрбиелеу үшін орнаттың | Сен оны жазалап түзетуші етіп орнаттың | the Chaldean is set up in order to be educated
+- Moderate | Hab 3:3 | Құдай Теманнан, Киелі Паран тауынан келеді | Құдай Теманнан, Паран тауынан Киелі Өзі келеді | 'from holy Mount Paran': the Holy One not heard

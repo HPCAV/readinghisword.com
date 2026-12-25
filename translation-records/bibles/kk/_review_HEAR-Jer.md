@@ -1,0 +1,33 @@
+- Moderate | 2:8 | Заңды ұстаушылар | Заңмен айналысатындар | "those who KEEP the law did not know Me"
+- Minor | 2:13 | жарық қоймаларды | жарылған қоймаларды | "bright cisterns"
+- Moderate | 2:30 | Мен балаларыңды бекер ұрдым, олар | Мен балаларыңды ұрдым, бірақ одан пайда болмады: олар | God admitting He had struck them without cause
+- Minor | 4:11 | ол ұшыруға да | ол астық ұшыруға да | "not to make (something) fly"
+- Moderate | 4:12 | Маған одан да күшті | Менен одан да күшті | a stronger wind blowing upon God
+- Minor | 4:19 | Ішім менің, ішім менің! | Жан азабым менің, жан азабым менің! | a stomach-ache ("my belly, my belly!")
+- Minor | 6:16 | Сонымен жүріңдер | Сол жолмен жүріңдер | "so then, walk"
+- Moderate | 7:29 | Шашыңды қырқып | Уа, Иерусалим, шашыңды қырқып | Jeremiah himself told to cut off his hair
+- Moderate | 8:13 | мүлдем жинап аламын | мүлдем жинап, жоямын | a promise of gathering them in
+- Serious | 8:16 | Даннан оның аттарының | Даннан жау аттарының | the LORD's own horses (last one named)
+- Serious | 9:5 | заңсыздық жасаудан шаршайды | шаршағанша заңсыздық жасайды | they are tired OF wrongdoing (as if giving it up)
+- Moderate | 9:6 | Олар жалғандықтан Мені танудан | Олар жалғандығының кесірінен Мені танудан | two "from" endings: "refuse from falsehood from knowing Me"
+- Moderate | 10:5 | қияр егістігіндегі қарақшыдай | қияр егістігіне қойылған қарақшыдай | "like a robber in a cucumber field"
+- Minor | 10:18 | оларды сезінсін деп қысымға | сезінсін деп, оларды қысымға | sentence stumbles
+- Moderate | 12:14 | Жаратқан Ие халқым Исраилге берген мұраға тиетін барлық зұлым көршілерім туралы былай дейді: «Міне | Жаратқан Ие былай дейді: «Халқым Исраилге Мен берген мұраға тиетін барлық зұлым көршілеріме келсек, міне | Jeremiah's own neighbours; God not heard speaking
+- Moderate | 15:7 | Мен оларды жердің қақпаларында күрекпен ұшырдым | Мен оларды жердің қақпаларында астықтай күрекпен ұшырдым | "sent them flying with a shovel"
+- Moderate | 15:17 | Сенің қолыңнан мен жалғыз отырдым | Сенің қолың үстімде болғандықтан, мен жалғыз отырдым | "from Your hand I sat alone"
+- Serious | 21:2 | біз үшін әрекет етіп, Ол бізден кетер | біз үшін әрекет етер де, Небухаднезар бізден шегініп кетер | the king hoping that the LORD (capital Ол) will leave them
+- Moderate | 22:15 | Әкең ішіп-жемеді ме, бірақ әділ сот | Әкең де тамақ жеп, сусын ішпеді ме? Ол әділ сот | "did not your father embezzle/squander?" (idiom ішіп-жеу)
+- Moderate | 25:27 | Мен араларыңа жіберетін семсерден ішіп, мас болып, құсып, құлаңдар да, тұрмаңдар! | Ішіп, мас болып, құсыңдар! Мен араларыңа жіберетін семсерден құлаңдар да, тұрмаңдар! | "drink from the sword"
+- Minor | 29:4 | Жаратқан Ие Мен Иерусалимнен | Жаратқан Ие Өзі Иерусалимнен | "the LORD I ..." run together
+- Moderate | 49:10 | оның жасырын жерлерін аштым | оның жасырынатын жерлерін аштым | after "stripped naked": his private parts
+- Minor | 50:9 | ол сол жақтан алынады | ол сол жерден алынады | "taken from the left side"
+- Moderate | 51:2 | оны ұшыратын бөтендерді | оны астықтай ұшыратын бөтендерді | strangers who make her fly (up)
+- Moderate | 51:59 | Серая қонақжай бастығы еді | Серая сапарда түнейтін жерлердің бастығы еді | "Seraiah was a hospitable chief"
+Jer 27:1 reads Седекия with the BSB; ORIG and KJV have Jehoiakim: left for the judge.
+- Moderate | 11:21 | Сондықтан Жаратқан Ие жаныңды іздейтін: «Жаратқан Иенің атымен пайғамбарлық етпе, әйтпесе біздің қолымыздан өлесің», — дейтін Анатот адамдары туралы былай дейді | Сондықтан жаныңды іздеп: «Жаратқан Иенің атымен пайғамбарлық етпе, әйтпесе біздің қолымыздан өлесің», — дейтін Анатот адамдары туралы Жаратқан Ие былай дейді | "the LORD who seeks your life"
+- Minor | 12:13 | Жаратқан Иенің жалындаған қаһарынан өнімдеріңнен | Жаратқан Иенің жалындаған қаһарының салдарынан өнімдеріңнен | two "from" endings run together
+- Serious | 29:14 | Сендерді Өзім жер аударған жерге қайтарамын | Мен сендерді қай жерден жер аударсам, сол жерге қайтарамын | "I will return you TO the place I exiled you to" (Babylon): the promise reversed
+- Moderate | 32:29 | Олар Мені ашуландыру үшін төбелерінде | Олар тұрғындары Мені ашуландыру үшін төбелерінде | the Chaldeans burning incense to Baal on the roofs
+- Moderate | 34:5 | Ата-бабаларыңа, сенен бұрын болған алдыңғы патшаларға, от жаққандай, саған да от жағады | Ата-бабаларыңның, сенен бұрын болған алдыңғы патшалардың құрметіне от жаққандай, сенің құрметіңе де от жағады | "they will set fire to you too" beside "die in peace" (wording of 2Ch 16:14, 21:19)
+- Moderate | 36:23 | патша оны хатшының пышағымен кесіп | патша оқылған бөлікті хатшының пышағымен кесіп | "him/it": the king cutting up Jehudi (last named) and throwing him into the fire
+- Minor | 37:11 | перғауынның әскерінен Иерусалимнен шегінгенде | перғауын әскерінің кесірінен Иерусалимнен шегінгенде | two "from" endings run together

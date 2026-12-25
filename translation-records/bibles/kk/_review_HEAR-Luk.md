@@ -1,0 +1,45 @@
+- Minor | Luk 1:17 | күшімен оның алдынан | күшімен Оның алдынан | small letter for the Lord
+- Minor | Luk 2:42 | бойынша жоғары шықты | бойынша Иерусалимге көтерілді | "went upstairs / to the top": where was not heard
+- Moderate | Luk 3:11 | болса, жоққа берсін | болса, жоқ адамға берсін | "let him give it to nothing": the man who has none is not heard
+- Minor | Luk 4:8 | тек соған ғана | тек Соған ғана | small letter for God
+- Minor | Luk 5:8 | Менен кет | менен кет | capital letter for Peter in his words to Jesus
+- Moderate | Luk 5:20 | «Адам, күнәларың | «Ей, адам, күнәларың | heard as a man named Adam
+- Minor | Luk 6:6 | күні ол мәжілісханаға | күні Ол мәжілісханаға | small letter for Jesus
+- Minor | Luk 6:8 | Бірақ ол олардың | Бірақ Ол олардың | small letter for Jesus
+- Serious | Luk 8:50 | Қорықпа, тек сен, сонда | Қорықпа, тек сене бер, сонда | "Do not fear, only you, then she will be well": "believe" (сен) is heard as "you", so the call to faith is lost
+- Minor | Luk 8:56 | Бірақ ол оларға | Бірақ Ол оларға | small letter for Jesus
+- Minor | Luk 9:30 | адам онымен | адам Онымен | small letter for Jesus
+- Moderate | Luk 9:45 | Ол олар ұқпасын | Ол сөз олар ұқпасын | Jesus hid Himself from them; it is the saying that was hidden
+- Minor | Luk 9:57 | біреу оған | біреу Оған | small letter for Jesus
+- Minor | Luk 11:17 | Бірақ ол олардың | Бірақ Ол олардың | small letter for Jesus
+- Minor | Luk 11:29 | жатқанда, ол былай | жатқанда, Ол былай | small letter for Jesus
+- Minor | Luk 11:38 | Парызшыл оның | Парызшыл Оның | small letter for Jesus
+- Moderate | Luk 11:43 | базарларда сәлем беруді | базарларда өздеріңе сәлем берілуін | they love to give greetings; they love to receive them
+- Moderate | Luk 12:14 | «Адам, Мені | «Ей, адам, Мені | heard as a man named Adam
+- Minor | Luk 13:18 | Сонда ол былай | Сонда Ол былай | small letter for Jesus
+- Minor | Luk 15:3 | Сонда ол оларға | Сонда Ол оларға | small letter for Jesus
+- Minor | Luk 17:18 | осы бөтен ұлттан басқа | осы бөтен ұлт адамынан басқа | "except this foreign nation": one man is meant
+- Minor | Luk 17:37 | Олар одан | Олар Одан | small letter for Jesus
+- Moderate | Luk 18:15 | Адамдар Исаға қолын тигізсін деп сәбилерді де алып келді | Адамдар Исаға сәбилерді де үстеріне қолын қойсын деп алып келді | the babies were brought so that they (or the people) should lay a hand on Jesus
+- Minor | Luk 19:32 | барып, ол өздеріне | барып, Ол өздеріне | small letter for Jesus
+- Minor | Luk 20:17 | Бірақ ол оларға | Бірақ Ол оларға | small letter for Jesus
+- Minor | Luk 20:44 | қалайша Оның ұлы | қалайша оның Ұлы | capital on David, small letter on the Christ
+- Moderate | Luk 20:46 | базарларда сәлем беруді | базарларда өздеріне сәлем берілуін | they love to give greetings; they love to receive them
+- Minor | Luk 21:7 | Олар одан | Олар Одан | small letter for Jesus
+- Minor | Luk 21:27 | Сол кезде Адам Ұлының | Сол кезде адамдар Адам Ұлының | nobody was heard as seeing Him
+- Minor | Luk 22:9 | Олар оған | Олар Оған | small letter for Jesus
+- Moderate | Luk 22:44 | Оның тері жерге тамған | Одан аққан тер жерге тамған | "His skin became like drops of blood" (тері = his sweat or skin)
+- Moderate | Luk 22:58 | «Адам, мен | «Ей, адам, мен | heard as a man named Adam
+- Moderate | Luk 22:60 | «Адам, не | «Ей, адам, не | heard as a man named Adam
+- Minor | Luk 22:66 | жиналып, оны | жиналып, Оны | small letter for Jesus
+- Minor | Luk 22:70 | Менің сол екенімді | Менің Сол екенімді | small letter for Jesus
+- Minor | Luk 23:23 | дауыспен оның | дауыспен Оның | small letter for Jesus
+- Serious | Luk 23:32 | өлтіруге басқа екі қылмыскерді де | өлтіруге тағы екі адамды, екі қылмыскерді де | "two other criminals": Jesus counted as a criminal by the narrator
+- Moderate | Luk 24:16 | олардың көздері Оны танудан ұсталып тұрды | олардың көздері байланып, Оны тани алмады | "their eyes were being caught from knowing Him": not understood
+- Minor | Luk 24:21 | құтқаратын сол деп | құтқаратын Сол деп | small letter for Jesus
+- Minor | Luk 24:25 | Сонда ол оларға | Сонда Ол оларға | small letter for Jesus
+- Minor | Luk 24:35 | бөлгенде оны | бөлгенде Оны | small letter for Jesus
+- Minor | Luk 24:38 | Бірақ ол оларға | Бірақ Ол оларға | small letter for Jesus
+- Minor | Luk 12:5 | айтамын: содан қорқыңдар | айтамын: Содан қорқыңдар | small letter for God
+- Moderate | Luk 1:15 | алдында ұлы болады | алдында ұлы адам болады | "he will be a son before the Lord" (ұлы = great, or his son)
+- Moderate | Luk 1:32 | Ол ұлы болады | Ол зор болады | "He will be his son" (ұлы = great, or his son)

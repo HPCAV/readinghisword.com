@@ -1,0 +1,18 @@
+- Minor | 2Ki 2:18 | Олар Иерихонда қалған оған қайтып | Олар Иерихонда қалған Елишаға қайтып | participle on a pronoun; does not parse by ear
+- Moderate | 2Ki 3:11 | «Мұнда Ілиястың қолына су құйған Шафаттың ұлы Елиша бар» | «Мұнда Шафаттың ұлы Елиша бар, ол Ілиястың қолына су құйған» | Shaphat, not Elisha, poured water on Elijah's hands
+- Moderate | 2Ki 4:23 | «Тыныштық» | «Аманшылық» | "Silence" or "peace and quiet" as her answer; all is well is meant
+- Minor | 2Ki 12:2 | Йоаш діни қызметкер Йояда оған үйреткен барлық күндерінде | Йоаш өзіне діни қызметкер Йояда үйреткен барлық күндерінде | "Joash the priest"
+- Moderate | 2Ki 12:18 | жіберді. Ол Иерусалимнен кетті | жіберді. Сонда Хазаел Иерусалимнен кетті | Joash himself left Jerusalem
+- Minor | 2Ki 14:22 | оны Яһудаға қайтарған сол еді | оны Яһудаға қайтарған Азария еді | the dead king built Elath?
+- Moderate | 2Ki 14:25 | Гат-Хеферден шыққан қызметшісі Амиттайдың ұлы Жүніс пайғамбар арқылы айтқан сөзі бойынша, ол Исраилдің | Өз қызметшісі, Гат-Хеферден шыққан Жүніс пайғамбар, Амиттайдың ұлы, арқылы айтқан сөзі бойынша, Еробам Исраилдің | Amittai was God's servant from Gath-hepher; Jonah, or God, restored the border
+- Minor | 2Ki 14:28 | қалай соғысқандағы ерлігі және | ерлігі, қалай соғысқаны және | ungrammatical
+- Serious | 2Ki 16:2 | Ол атасы Дәуіттей Құдайы Жаратқан Иенің көзіне дұрыс нәрсені істемеді | Ол Құдайы Жаратқан Иенің көзіне дұрыс нәрсені атасы Дәуіт істегендей істемеді | like David, he did not do right in the eyes of God
+- Minor | 2Ki 16:3 | отпен өткіз | оттан өткіз | "passed him with fire"; оттан as Deu 18:10, Jer 32:35
+- Minor | 2Ki 17:17 | отпен өткіз | оттан өткіз | "passed him with fire"; оттан as Deu 18:10, Jer 32:35
+- Minor | 2Ki 21:6 | отпен өткіз | оттан өткіз | "passed him with fire"; оттан as Deu 18:10, Jer 32:35
+- Minor | 2Ki 23:10 | отпен өткіз | оттан өткіз | "passed him with fire"; оттан as Deu 18:10, Jer 32:35
+- Minor | 2Ki 17:36 | соған тағзым етіңдер, соған құрбандық | Соған тағзым етіңдер, Соған құрбандық | small letter for God
+- Moderate | 2Ki 18:18 | үйді басқаратын Хилқияның ұлы Елиаким, хатшы Шебна және жылнамашы Асафтың ұлы Йоах | Хилқияның ұлы, үйді басқаратын Елиаким, хатшы Шебна және Асафтың ұлы, жылнамашы Йоах | Hilkiah was over the house, Asaph was the recorder
+- Moderate | 2Ki 18:37 | үйді басқаратын Хилқияның ұлы Елиаким, хатшы Шебна және жылнамашы Асафтың ұлы Йоах | Хилқияның ұлы, үйді басқаратын Елиаким, хатшы Шебна және Асафтың ұлы, жылнамашы Йоах | Hilkiah was over the house, Asaph was the recorder
+- Minor | 2Ki 20:18 | сенен шығатын | Сенен шығатын | small letter opening a sentence
+- Moderate | 2Ki 25:27 | Иоахиннің басын түрмеден көтерді | Иоахиннің басын көтеріп, оны түрмеден шығарды | "lifted his head out of the prison"; as Jer 52:31

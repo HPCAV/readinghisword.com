@@ -1,0 +1,9 @@
+- Moderate | Ezr 1:3 | бірге болсын. Ол Яһудадағы | бірге болсын. Сол адам Яһудадағы | God, just named, is to go up to Jerusalem and build
+- Minor | Ezr 8:31 | ол бізді жолда | Ол бізді жолда | small letter for God
+- Moderate | Ezr 10:2 | бөтен әйел | жатжерлік әйел | "took other women": the adulteress of Pro 2:16, 5:3, 7:5, not foreign wives (as 1Ki 11:1)
+- Moderate | Ezr 10:10 | бөтен әйел | жатжерлік әйел | "took other women": the adulteress of Pro 2:16, 5:3, 7:5, not foreign wives (as 1Ki 11:1)
+- Moderate | Ezr 10:11 | бөтен әйел | жатжерлік әйел | "took other women": the adulteress of Pro 2:16, 5:3, 7:5, not foreign wives (as 1Ki 11:1)
+- Moderate | Ezr 10:14 | бөтен әйел | жатжерлік әйел | "took other women": the adulteress of Pro 2:16, 5:3, 7:5, not foreign wives (as 1Ki 11:1)
+- Moderate | Ezr 10:17 | бөтен әйел | жатжерлік әйел | "took other women": the adulteress of Pro 2:16, 5:3, 7:5, not foreign wives (as 1Ki 11:1)
+- Moderate | Ezr 10:18 | бөтен әйел | жатжерлік әйел | "took other women": the adulteress of Pro 2:16, 5:3, 7:5, not foreign wives (as 1Ki 11:1)
+- Moderate | Ezr 10:44 | бөтен әйел | жатжерлік әйел | "took other women": the adulteress of Pro 2:16, 5:3, 7:5, not foreign wives (as 1Ki 11:1)

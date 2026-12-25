@@ -1,0 +1,9 @@
+- Minor | 2Sa 3:29 | Ол Йоабтың басына | Ол қан Йоабтың басына | "let him (it?) fall on Joab's head"
+- Serious | 2Sa 4:1 | Саулдың ұлы Абнердің Хебронда өлгенін естігенде, оның қолдары әлсіреді | Абнердің Хебронда өлгенін естігенде, Саулдың ұлының қолдары әлсіреді | Abner was Saul's son, and he died; who lost heart was not heard
+- Moderate | 2Sa 7:15 | Бірақ Мен сенің алдыңнан кетірген Саулдан адал мейірімімді тартып алғанымдай, одан адал мейірімім кетпейді. | Бірақ ұлыңнан адал мейірімім кетпейді, сенің алдыңнан кетірген Саулдан тартып алғанымдай болмайды. | "as I took my mercy from Saul, it will not depart from him (Saul)"
+- Serious | 2Sa 17:25 | Ол Нахаштың қызы, | Итра Нахаштың қызы, | Amasa himself went in to Abigail, his own mother
+- Minor | 2Sa 21:16 | ол жаңа қару байланған болатын | ол жаңа қару асынған болатын | he had been tied up (passive), not girded
+- Moderate | 2Sa 12:31 | оларды араларға, темір шоттарға және темір балталарға қойды, оларды кірпіш қалыптарында | оларға арамен, темір шотпен және темір балтамен жұмыс істетті, кірпіш қалыптарында да | put them to, or between, saws and axes (from _repeats)
+- Moderate | 2Sa 14:33 | патша Абшаломды сүйді | патша Абшаломды сүйіп қарсы алды | the king loved Absalom; the kiss was not heard
+- Minor | 2Sa 16:22 | Абшаломға шатырда шатыр тікті | Абшаломға үйдің төбесіне шатыр тікті | pitched a tent in a tent
+- Moderate | 2Sa 23:21 | оны өз найзасымен өлтірді | оны сол найзаның өзімен өлтірді | killed him with Benaiah's own spear (from _repeats)

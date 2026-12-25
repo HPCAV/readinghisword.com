@@ -1,0 +1,21 @@
+- Moderate | 2Ch 2:4 | салып, оны соған арнағалы | салып, оны Оған арнағалы | dedicating the house to "that one", not to Him
+- Moderate | 2Ch 6:28 | жаулары қалалары бар жерінде оны қоршаса | жаулары халқыңды өз қалалары бар жерінде қоршаса | the enemies' own cities; not heard whom they besiege
+- Moderate | 2Ch 9:4 | көргенде, оның демі тоқтап қалды | көргенде, таңғалғаннан демін ала алмай қалды | her breathing stopped: she died (or he did)
+- Minor | 2Ch 9:26 | Ол өзеннен филістірлердің | Ол Евфрат өзенінен филістірлердің | "from a river"
+- Moderate | 2Ch 14:13 | Олар өте көп олжа алды | Яһуда адамдары өте көп олжа алды | the crushed Cushites took the spoil
+- Moderate | 2Ch 16:6 | бүкіл Яһуданы алды | бүкіл Яһуданы жинап алды | Asa captured all Judah
+- Moderate | 2Ch 19:10 | қан мен қан туралы | қан төгу туралы | "about blood and blood": not understood
+- Moderate | 2Ch 21:10 | өйткені ол ата-бабаларының | өйткені Иорам ата-бабаларының | Libnah had forsaken the LORD
+- Moderate | 2Ch 22:11 | сондықтан ол оны өлтірмеді | сондықтан Аталия оны өлтірмеді | Jehoshabeath did not kill him
+- Moderate | 2Ch 22:12 | Ол олармен бірге | Йоаш олармен бірге | Athaliah (or Jehoshabeath) lived in hiding
+- Moderate | 2Ch 24:22 | Ол өліп бара жатып | Зәкәрия өліп бара жатып | the dying king Joash says it
+- Moderate | 2Ch 24:24 | өйткені олар ата-бабаларының Құдайы Жаратқан Иені тастаған еді. Олар Йоашқа | өйткені Яһуда ата-бабаларының Құдайы Жаратқан Иені тастаған еді. Осылай арамейлер Йоашқа | the Arameans had forsaken the LORD
+- Moderate | 2Ch 25:20 | іздегендіктен, ол оларды жаудың | іздегендіктен, Ол оларды жаудың | small letter: Amaziah, not God, was handing them over
+- Moderate | 2Ch 28:5 | қолына да берілді, ол оған | қолына да берілді, сол патша оған | Ahaz dealt the king of Israel a great blow
+- Moderate | 2Ch 28:21 | басшылардың үйінен алып | басшылардың үйінен бір бөлігін алып | not heard what he took
+- Moderate | 2Ch 30:8 | Жаратқан Иеге қол беріп | Жаратқан Иеге мойынсұнып | "shake hands with the LORD" (or become a sheikh's pupil)
+- Serious | 2Ch 32:21 | құртты. Ол ұятпен | құртты. Сол патша ұятпен | the ANGEL of the LORD went home in shame and was killed by his sons
+- Moderate | 2Ch 32:24 | дұға етті, ол оған | дұға етті, Ол оған | small letter for the LORD
+- Moderate | 2Ch 36:8 | және онда табылғаны | және оған қарсы табылғаны | "what was found there"
+- Serious | 2Ch 36:14 | Жаратқан Ие Иерусалимде киелі еткен үйін арамдады | Жаратқан Иенің Иерусалимде Өзі киелі еткен үйін арамдады | the LORD Himself defiled the house He had consecrated
+- Moderate | 2Ch 36:17 | көтерді. Ол олардың | көтерді. Сол патша олардың | God Himself slew the young men in the sanctuary

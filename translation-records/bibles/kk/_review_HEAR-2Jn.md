@@ -1,0 +1,1 @@
+- none | 2Jn | every verse heard, no change

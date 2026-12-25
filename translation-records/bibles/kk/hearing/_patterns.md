@@ -1,0 +1,59 @@
+# Agreed wordings (first judge to write a line decides)
+## OT2
+- жастық (youth) with a possessive is heard as "pillow" (жастығың): жас шағың / жас кезің. Psa 103:5, 110:3, Ecc 11:9.
+- "He scattered, gave to the poor" (Psa 112:9 = 2Co 9:9): шашты = "the hair": «Ол молынан таратты, мұқтаждарға берді». NT judge: 2Co 9:9 the same.
+- "my glory" for the self (Psa 7:5 stays; 16:9, 30:12, 57:8, 108:1): жан-дүнием.
+- bare әділ as a noun where it can be heard as an adjective or adverb: әділ адам.
+- Rahab the sea monster: Раһаб (Job 9:13, 26:12, Psa 87:4, 89:10, Isa 30:7, 51:9).
+- Virgin Isa 7:14 = Mat 1:23 (Luk 1:27, 1:34): пәк қыз.
+- Begotten: I follow the NT line below («бүгін Мен Сені тудым»); Psa 2:7 done.
+# Agreed wordings (first judge to write a line decides; add your initials)
+- Syria (OT1): *Арам патшасы* → **арамейлер патшасы** (plural арамейлердің патшалары); the land/state *Арамға, Арамда, Арамнан* → **Арамей еліне, Арамей елінде, Арамей елінен**; *Арам әскері / жасақтары* → **арамейлер әскері / жасақтары**; "between Aram and Israel" арамейлер мен Исраилдің. *Дамаскінің Арамы* → Дамаскідегі Арамей елі. Kept: the man Арам (Gen 10:22-23, 22:21, 1Ch 1:17, 7:34) and the compound names Паддан-Арам, Арам-Нахарайым, Арам-Мааха.
+- Sons of Belial (OT1): **оңбаған адам(дар)**, never арам адам(дар).
+- Virgin, the prophecy (OT1): **пәк қыз**.
+- Reprove (OT1): of God or a father correcting **сөгу** (сөгіп түзету where correction is the point) / **ескерту жасау**; әшкерелеу only for exposing sin.
+- Heart struck him (OT1): **жүрегі өзін айыптады**.
+- Judge the people as their judge (OT1): **халыққа төрелік айту**.
+- Seek the life (OT1): **жанын алмақ болу**.
+- Dung of the sacrifices, peresh (OT1): **тезегі** (never жын).
+- Partiality (OT1): **адамды бет-жүзіне қарап бөлу** (as Jas 2:1); "God shows no partiality" адамдарды бет-жүзіне қарап бөлмейді.
+- Salvation with God as owner (OT1): **құтқаруы** (Менің / Сенің / Құдайдың құтқаруы).
+- Revelation from God (OT1): **аян**; to reveal аян ету / ашып көрсету.
+- Loved, in narrative between people (OT1): **жақсы көрді**; kissed: **сүйіп қоштасты / сүйіп амандасты / бетінен сүйді**.
+- Foreign wives (OT1): **жатжерлік әйел(дер)**.
+- Afflict, God as subject (OT1): **қиындыққа салу** (жазалау where punishment is meant).
+- The testimony given to the king (OT1): **Заң куәлігі**.
+## NT
+- Begotten Psa 2:7 = Act 13:33, Heb 1:5, 5:5 (NT, settled): «Сен — Менің Ұлымсың, **бүгін Мен Сені тудым**» (туу already has God as subject in 1Pe 1:3; тудырдым means "caused, provoked").
+- God is one (NT): **бір** («Құдай — бір», «Құдай бір ғана»), never біреу.
+- All flesh = mankind (NT): **бүкіл адамзат**; with a negative **ешбір адам**; where the animals are included **барлық тіршілік иесі**. (Luk 3:6 = Isa 40:5; 1Pe 1:24 = Isa 40:6; Act 2:17 = Jol 2:28.)
+- To be revealed, of a person, wrath, glory, salvation, the arm of the Lord (NT): **аян болу** (ашылу = to open, blossom). Jhn 12:38 = Isa 53:1. A secret may still be ашылу.
+- The man Adam (NT): **Адам ата** (Hos 6:7 too).
+- Reprove, Pro 3:11-12 = Heb 12:5 (NT): «Ол сені **сөккенде**».
+- Fell asleep = died, in the New Testament (NT): өлім ұйқысына кету. OT "slept with his fathers" stays.
+- "the Man / the One who" for Christ or God (NT): Кісі, Біреу with a capital.
+## OT1, whole-Bible patterns
+- "All flesh" (барлық / бүкіл тән is heard "the whole body"): mankind → **бүкіл адамзат** (negative: ешбір адам); beasts and men together → **барлық тіршілік иесі**. "The life of the flesh is in the blood" Lev 17:11 stays тән.
+- "Swear by" (instrumental -мен ант ету = swear together with): **Жаратқан Иенің атымен / Құдайдың атымен ант ету**; God by Himself **Өз атыммен / Өз атымен ант ету**. Things sworn by in Mat 23 stay as they are (temple, gold).
+- "Gates" for towns in the laws: қақпа alone = one's yard gate → **қалаларыңда(ғы)**; in the Ten Commandments (Exo 20:10, Deu 5:14) **қалаларыңның қақпаларының ішіндегі**. Real gates (Deu 6:9, 11:20) stay.
+- "Sons of the prophets" → **пайғамбарлар тобының адамдары** (one of them: пайғамбарлар тобының бірі). Amo 7:14 "nor a prophet's son" stays.
+- "Zealous for": қызғану / қызғанышпен = jealous of a rival → **құлшыну, құлшыныспен**; жігер where the text already has it. "Jealous God" stays қызғаншақ Құдай.
+- Joram: king of Israel (son of Ahab) **Иорам**; king of Judah (son of Jehoshaphat) **Йехорам**, Mat 1:8 too.
+- Left, not misheard in Kazakh: thousands (мыңдық is a known clan/army unit), Shechem азаматтары, шарбы of the liver, steadfast love and адалдық, қылмыс (pesha; it is "crime", never a slip), хош иісті зат түтету, colours, зіл/қоңырау, jubilee босатылады.
+- ұлы as predicate (ұлы болады / етті) heard as "son": зор болады / зор етті; "over the housetops": үй(дің) төбесі.
+- roof: шатыр is only a tent; үйдің төбесі.
+- Reprove in Job–Mal (OT2): noun **ескерту** in Proverbs («ескертуді қабылдау / жек көру»), verb **сөгу**; әшкерелеу stays at Psa 50:21, Pro 10:9, 30:6, Isa 16:3.
+- strong drink: **ащы ішімдік**, never арақ (vodka). kiss: ерін тигізу / сүйіп (тағзым ету) where сүю is heard as "love". Swear, seek life etc. as OT1.
+- (OT2) cover the moustache (mourning, shame): **бетінің төменгі жағын жабу** (Mic 3:7, Ezk 24:17, 24:22; OT1: Lev 13:45).
+- (OT2) "Peace, peace" as a cry: «Тыныштық болады» (alone it is "Silence!").
+- (OT2) roof, Bel (Бел құдай), сүйейді / сүйеп тұрды (сүйеді = loves), алып шық (шығар at the end = "perhaps"), орында for "pay your vow" (өте at the end = "very").
+- (OT2) Amo 1-2 "I will not turn back the punishment": **Мен жаза туралы үкімімнен қайтпаймын**. Building a people: **тұрғызу**, not салу.
+- Laying on hands (NT): **үстіне қол(дар)ын қою** (біреуге қол қою = to sign).
+- Great as a predicate of a person (NT): **ұлы адам / зор / ұлырақ**, never bare ұлы.
+- "The One who sent / who comes" (NT): Мені **Жіберуші**, Иенің атымен **Келуші** (Psa 118:26) with a capital.
+- "Loved" beside a kiss: сүйіспеншілік көрсету (Luk 7:47). The command "believe!": сене бер / сенгін / сенші, never bare сен.
+- "Great" ұлы as predicate or before a comma, with a person: heard "(his) son": **зор (адам), зорая берді, зор ету** (2Sa 22:36 = Psa 18:35 "made me great": мені зор етті).
+- A verse that begins "Ол Жаратқан Ие ..." with a relative clause about the LORD: heard "He, the LORD, did ...": put the main clause first.
+- "Тыныштық!" as a cry or answer (all is well): **Бәрі аман! / Аманшылық**; "is it well with X?" X аман ба?
+- To reveal (God): ашты "opened" → **аян етті**; roof: төбе, never шатыр; кіру into a woman: қасына кіру.
+- "The fear/dread of X fell on them": X-тің үрейі = Xs own panic: **X-ден үрей түсті**; үрей / қорқыныш of the LORD the same (OT1).

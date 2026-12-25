@@ -1,0 +1,7 @@
+- Moderate | Zec 5:6 | бүкіл жердегі түрі | бүкіл жердегі заңсыздығы | 'this is their looks in all the land': no sense; follows the BSB/ESV text
+- Moderate | Zec 7:3 | — деп айтуы керек еді. | — деп сұрауға келді. | they were supposed to ask (but did not)
+- Moderate | Zec 9:13 | Уа, Сион, Мен сенің ұлдарыңды, уа, Грекия, сенің ұлдарыңа қарсы оятамын | Уа, Грекия, сенің ұлдарыңа қарсы Мен сенің ұлдарыңды, уа, Сион, оятамын | Greece, last addressed, is made the warrior's sword
+- Minor | Zec 11:13 | олар мені бағалаған | олар Мені бағалаған | small letter in the LORD's own speech
+- Minor | Zec 12:10 | түйреген кісіге | түйреген Кісіге | small letter for Christ
+- Minor | Zec 13:9 | Менің Құдайым | менің Құдайым | capital on the people's own 'my'
+- Serious | Zec 14:9 | Жаратқан Ие біреу, Оның есімі біреу болады | Жаратқан Ие бір, Оның есімі де бір болады | the LORD will be somebody and His name somebody

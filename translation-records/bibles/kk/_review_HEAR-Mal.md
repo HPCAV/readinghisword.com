@@ -1,0 +1,3 @@
+- Moderate | Mal 2:10 | Бәріміздің әкеміз біреу емес пе? | Бәріміздің Әкеміз бір емес пе? | our father is somebody; God meant
+- Moderate | Mal 2:15 | Ол бірі нені іздейді? | Ол бір Құдай нені іздейді? | broken: 'what does that one of them seek?'
+- Moderate | Mal 4:2 | шипасы бар әділдік күні шығады | шипасы бар әділдіктің Күн көзі шығады | a day of righteousness will come out (күн day/sun)

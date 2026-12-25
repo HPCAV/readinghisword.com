@@ -1,0 +1,2 @@
+- Moderate | Zep 3:9 | Мен халықтарға таза ерін қайтарамын | Мен халықтардың ернін өзгертіп, таза етемін | I will give a clean lip back to the peoples: not understood
+- Moderate | Zep 3:9 | бір иықпен қызмет | иық тіресіп қызмет | serve with one shoulder (half-heartedly)

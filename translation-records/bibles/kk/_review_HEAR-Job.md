@@ -1,0 +1,26 @@
+# Hearing: Job (reader K8)
+- moderate | Job 3:24 | нанымнан бұрын күрсінуім келеді | ас ішер алдымда күрсінемін | "before my belief I feel like sighing"
+- minor | Job 4:8 | бәлені жыртып | бәле үшін жер жыртып | tearing trouble up, not ploughing it
+- minor | Job 7:6 | тоқымашының қайығынан | тоқымашының қайықшасынан | the weaver's boat
+- moderate | Job 8:7 | Сенің басың кішкентай болса да, соңың өте үлкен болады | Бастапқы күндерің шағын болса да, соңғы күндерің өте зор болады | "your head is small but your rear will be very big"
+- minor | Job 11:17 | таңдай болады | таң атқандай болады | "its darkness will be a palate"
+- moderate | Job 13:8 | Оған тартасыңдар ма | Оған бұра тартасыңдар ма | "do you take after Him?" instead of showing partiality
+- moderate | Job 13:10 | біреуге тартсаңдар | біреуге бұра тартсаңдар | "if you secretly take after someone"
+- moderate | Job 13:28 | Адам шірігендей | Адам шіріген нәрседей | "as though a man had rotted"; the sentence lost its subject
+- serious | Job 17:6 | мен бетке түкіретін адам болдым | олар менің бетіме түкіреді | Job himself had become a man who spits in people's faces
+- moderate | Job 19:26 | мен тәнімнен Құдайды көремін | мен өз тәнімде тұрып, Құдайды көремін | "I see God out of my body"; the hope of seeing God in the flesh lost
+- moderate | Job 21:19 | Ол өзіне қайтарсын | Құдай оның өзіне қайтарсын | "let him return to himself"; God as doer and the wicked man as receiver lost
+- serious | Job 22:4 | Өзінен қорқуың үшін | Өзінен қорқатының үшін | "does He rebuke you to make you fear Him?"; cause heard as purpose
+- moderate | Job 23:2 | қолы ауыр тиеді | Оның қолы маған ауыр тиеді | no telling whose hand is heavy
+- moderate | Job 23:13 | Ол — біреу | Ол — бір | "But He is just some person"
+- minor | Job 28:23 | сол біледі | Ол біледі | "that one knows"; small letter for God
+- serious | Job 32:9 | Көп жасағандар ғана дана емес, қарттар ғана әділ сотты түсінбейді | Дана болатындар тек көп жасағандар емес, әділ сотты түсінетіндер тек қарттар емес | "only the old do not understand justice"
+- moderate | Job 32:21 | Мен ешкімге тартпаймын | Мен ешкімге бұра тартпаймын | "I take after no one"
+- moderate | Job 34:19 | Ол әміршілерге тартпайды | Ол әміршілерге бұра тартпайды | "He does not take after rulers"
+- moderate | Job 34:23 | адамды оның алдына сотқа келсін деп | адамды Өз алдына сотқа келсін деп | before some other person's judgment seat; small letter for God
+- moderate | Job 34:30 | Осылай ол құдайсыз | Осылай Ол құдайсыз | small letter: "that godless man" prevents; God's action lost
+- minor | Job 5:13 | Ол даналарды өз қулығымен ұстайды | Ол даналарды олардың өз қулығымен ұстайды | God catches them by His own slyness (from _repeats)
+- minor | Job 1:3 | барлық ұлдарынан ұлы болды | барлық ұлдарынан зор болды | ұлы (great) heard as "his son" straight after ұлдарынан (from _repeats)
+- minor | Job 7:1 | жалдамалының күндеріндей | жалдамалы жұмысшының күндеріндей | "a mercenary's days" (from _repeats; Lev 19:13)
+- minor | Job 7:2 | күткен жалдамалыдай | күткен жалдамалы жұмысшыдай | "like a mercenary" (from _repeats)
+- minor | Job 14:6 | ол жалдамалыдай күніне | ол жалдамалы жұмысшыдай күніне | "like a mercenary" (from _repeats)

@@ -1,0 +1,10 @@
+- Moderate | Eph 1:3 | Құдайы мен Әкесі мадақты | Құдайы әрі Әкесі мадақты | two persons: the God, and the Father, of Christ
+- Moderate | Eph 1:6 | Бұл сүйіктісінде бізге | Бұл Сүйікті Ұлында бізге | in His darling, His sweetheart; small letter for Christ
+- Moderate | Eph 1:19 | Ол — Оның зор күшінің әрекеті | Бұл — Оның зор күшінің әрекеті бойынша | He is the working of His might; "according to" missing
+- Moderate | Eph 2:2 | ауа билігінің билеушісі, қазір бойсұнбау | ауа билігінің билеушісі, яғни қазір бойсұнбау | "the ruler of the air" hung loose in an unfinished sentence
+- Minor | Eph 3:15 | әр әулет одан ат алады | әр әулет Одан ат алады | capital for God
+- Moderate | Eph 4:6 | Құдайы мен Әкесі біреу | Құдайы әрі Әкесі біреу | two: a God and a Father
+- Minor | Eph 4:10 | Түскен кісі — | Түскен Кісі — | capital for Christ
+- Minor | Eph 5:32 | Бұл сыр ұлы, бірақ | Бұл — ұлы сыр, бірақ | "this secret is his son" (ұлы great = ұлы his son)
+- left for the judge | Eph 3:9, 4:6, 6:24 | - | - | KJV words not in the text and without a note: by Jesus Christ (3:9), in you all (4:6), Amen (6:24)
+- Minor | Eph 1:6 | Бұл Сүйікті Ұлында | Бұл Өзінің сүйікті Ұлында | own first correction heard again: "in this beloved Son"; wording as Col 1:13

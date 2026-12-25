@@ -1,0 +1,9 @@
+- Moderate | Hos 2:11 | бүкіл көңілін, | бүкіл қуанышын, | stop her whole heart/mood
+- Moderate | Hos 2:16 | „Бағалым“ | „Бағал ием“ | 'my precious one' (бағалым)
+- Minor | Hos 2:23 | Менің Құдайымсың | менің Құдайымсың | capital on the people's own 'my'
+- Moderate | Hos 4:8 | жандарын олардың заңсыздығына аңсатады | жандары олардың заңсыздығын аңсайды | ungrammatical causative; who longs for what not heard
+- Moderate | Hos 4:17 | оны тастаңдар! | оны өз жайына қалдырыңдар! | throw it away / cast him off
+- Moderate | Hos 5:14 | Мен, Мен Өзім талап, кетемін | Мен, Мен Өзім оларды талап тастап, кетемін | талап heard as 'demand', no object
+- Serious | Hos 12:3 | Ол құрсақта | Жақып құрсақта | the LORD, last subject, took his brother's heel in the womb
+- Moderate | Hos 12:14 | Ефрайым оны қатты ашуландырды | Ефрайым қатты ашу тудырды | Ephraim angered the prophet
+- Serious | Hos 14:4 | опасыздығын жазамын | опасыздығын сауықтырамын | I will write down their treachery (жазу write/heal)

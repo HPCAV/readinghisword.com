@@ -1,0 +1,45 @@
+# Hearing Gen (reader K1)
+- Minor | Gen 1:26 | өз бейнемізде, өзімізге | Өз бейнемізде, Өзімізге | small letter for God
+- Moderate | Gen 3:16 | Қалауың күйеуіңде болады | Қалауың күйеуіңе ауады | "your wish will be located in your husband": not understood
+- Moderate | Gen 4:7 | Оның қалауы сенде, бірақ | Оның қалауы саған ауып тұр, бірақ | "the choice about it is yours", not sin desiring Cain
+- Moderate | Gen 6:4 | адамдардың қыздарына кіріп | адамдардың қыздарының қасына кіріп | "entered the daughters": crude or not understood; elsewhere қасына кіру
+- Moderate | Gen 6:9 | өз ұрпағы арасында мінсіз | өз замандастары арасында мінсіз | "blameless among his own offspring"
+- Serious | Gen 14:13 | Ол кезде Ыбрам Ешкол мен Анердің бауыры, аморлық Мамренің емендерінің қасында тұратын. Бұлар Ыбраммен | Ол кезде Ыбрам аморлық Мамренің емендерінің қасында тұратын. Мамре Ешкол мен Анердің бауыры еді, бұлар Ыбраммен | Abram the brother of Eshcol and Aner
+- Serious | Gen 14:17 | Кедорлаомерді және онымен бірге болған патшаларды жеңіп қайтқаннан кейін, Содом патшасы оны | Ыбрам Кедорлаомерді және онымен бірге болған патшаларды жеңіп қайтқаннан кейін, Содом патшасы оны | the king of Sodom had defeated Chedorlaomer
+- Moderate | Gen 15:13 | Олар оларға құл болады, оларға төрт жүз жыл бойы қысым көрсетіледі | Олар сол елдің адамдарына құл болып, төрт жүз жыл бойы қысым көреді | they were slaves to them, them oppressed: who to whom lost
+- Minor | Gen 18:15 | Бірақ ол: «Жоқ | Бірақ Ол: «Жоқ | small letter for the LORD; heard as Abraham
+- Moderate | Gen 19:16 | Жаратқан Ие оған жаны | Жаратқан Иенің оған жаны | ungrammatical, the one who pitied has no case ending
+- Minor | Gen 19:18 | Жоқ, Ием, өтінемін | Жоқ, мырзаларым, өтінемін | angels addressed as the Lord (Ием), then small сенің; as 19:2 and BSB
+- Moderate | Gen 19:31 | бізге кіретін еркек | қасымызға кіретін еркек | "a man who enters us": crude; elsewhere қасына кіру
+- Minor | Gen 22:12 | Енді мен сенің | Енді Мен сенің | capital, God speaking through the angel, as 21:18
+- Minor | Gen 22:12 | ұлыңды менен аямадың | ұлыңды Менен аямадың | same
+- Minor | Gen 23:4 | араларыңдағы келімсек | араларыңыздағы келімсек | familiar and polite "you" in one breath
+- Minor | Gen 24:3 | сен менің ұлыма мен араларында | сен менің ұлыма өзім араларында | мен heard as "and" (my son and ...)
+- Minor | Gen 24:37 | Менің ұлыма мен жерінде | Менің ұлыма өзім жерінде | same
+- Moderate | Gen 24:27 | «Қожайыным Ыбырайымнан мейірімі мен адалдығын тартып алмаған қожайыным Ыбырайымның Құдайы Жаратқан Ие мадақты! Мені | «Қожайыным Ыбырайымның Құдайы Жаратқан Ие мадақты! Ол қожайынымнан Өзінің мейірімі мен адалдығын тартып алмады. Мені | "my master who did not withdraw his mercy from Abraham"
+- Moderate | Gen 24:35 | ол ұлы болды | ол зор адам болды | ұлы болды is the usual phrase for "had a son"
+- Moderate | Gen 24:48 | қожайынымның бауырының қызын оның ұлына алу үшін мені дұрыс жолмен жетелеген қожайыным Ыбырайымның Құдайы Жаратқан Иені мадақтадым | қожайыным Ыбырайымның Құдайы Жаратқан Иені мадақтадым, өйткені Ол қожайынымның бауырының қызын оның ұлына алу үшін мені дұрыс жолмен жетеледі | "my master who led me by the right way"
+- Moderate | Gen 25:8 | демін тоқтатып, жақсы кәрілікте, қартайып, өмірге тойып өлді | жан тапсырып, жақсы кәрілікте, қартайып, күндеріне тойып өлді | he stopped his own breath, being fed up with life
+- Moderate | Gen 25:17 | демін тоқтатып өлді де | жан тапсырып өлді де | he died by stopping his own breath
+- Moderate | Gen 35:29 | демін тоқтатып | жан тапсырып | same
+- Moderate | Gen 49:33 | демін тоқтатып | жан тапсырып | same
+- Moderate | Gen 26:13 | Ол кісі ұлы болды, барған сайын ұлғайып, өте ұлы болды | Ол кісі зорайды, барған сайын ұлғайып, өте зор адам болды | "that man had a son"
+- Serious | Gen 26:18 | Ол оларға әкесі берген аттардың өзін берді | Ол құдықтарды әкесі қалай атаса, дәл солай атады | "he gave them the very horses his father had given" (ат = horse/name)
+- Moderate | Gen 30:8 | Мен әпкеммен Құдайдың күресімен күрестім және жеңдім | Мен әпкеммен аса қатты күресіп, жеңдім | "wrestled with God's wrestling": not Kazakh, not understood
+- Minor | Gen 31:10 | отарға шапқан текелер | отармен шағылысып жатқан текелер | goats charging or raiding the flock
+- Minor | Gen 31:12 | отарға шапқан барлық текелер | отармен шағылысып жатқан барлық текелер | same
+- Moderate | Gen 34:5 | Жақып оның қызы Динаны арамдағанын естіді | Жақып өзінің қызы Динаны Шехемнің арамдағанын естіді | whose daughter, and who defiled her, not heard
+- Minor | Gen 35:10 | Осылай ол оны | Осылай Ол оны | small letter for God
+- Moderate | Gen 36:35 | оның орнына Моаб даласында мидияндықтарды жеңген Бедадтың ұлы Хадад патшалық етті, оның | оның орнына Бедадтың ұлы Хадад патшалық етті. Ол Моаб даласында мидияндықтарды жеңген еді, оның | Bedad, not Hadad, defeated Midian
+- Moderate | Gen 41:33 | оны Мысыр жеріне қойсын | оны Мысыр жеріне басшы етіп қойсын | "put him into the land of Egypt": no "over"
+- Moderate | Gen 41:41 | бүкіл Мысыр жеріне қойдым | бүкіл Мысыр жеріне басшы етіп қойдым | same
+- Moderate | Gen 41:43 | оны бүкіл Мысыр жеріне қойды | оны бүкіл Мысыр жеріне басшы етіп қойды | same
+- Moderate | Gen 42:9 | жалаңаш жерін | қорғансыз жерін | "to see the country's naked parts"
+- Moderate | Gen 42:12 | жалаңаш жерін | қорғансыз жерін | same
+- Moderate | Gen 48:19 | ол да ұлы болады | ол да зор болады | "he too will be his son"
+- Moderate | Gen 11:6 | Енді олар ойлағандарының ешқайсысы өздеріне мүмкін болмай қалмайды | Енді олар не ойласа да, соны істей алады | knot of negatives and broken grammar; a hearer loses the sense
+- Moderate | Gen 27:26 | мені сүй, ұлым | бетімнен сүй, ұлым | "love me, my son"; сүю alone is also "to love"
+- Moderate | Gen 27:27 | Ол жақындап, оны сүйді | Ол жақындап, оның бетінен сүйді | "he loved him"; сүю alone is also "to love"
+- Moderate | Gen 29:11 | Рахиляны сүйіп, дауысын | Рахилямен сүйіп амандасып, дауысын | "loved Rachel" at first meeting; сүю alone is also "to love"
+- Moderate | Gen 31:28 | қыздарымды сүюіме де | қыздарыммен сүйіп қоштасуыма да | "you did not let me love my children"; сүю alone is also "to love"
+- Minor | Gen 31:55 | немерелері мен қыздарын сүйіп, оларды | немерелерімен және қыздарымен сүйіп қоштасып, оларды | сүю alone is also "to love"

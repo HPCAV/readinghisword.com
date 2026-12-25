@@ -1,0 +1,22 @@
+- Moderate | Act 1:4 | Менен естіген Әкенің уәдесін күтіңдер | Әкенің сендер Менен естіген уәдесін күтіңдер | the promise of the Father who heard it from Me
+- Serious | Act 1:25 | Ол Яһуда өз жеріне кету үшін тастап кеткен осы қызмет пен елшіліктің орнын алсын | Сол адам осы қызмет пен елшіліктің орнын алсын, Яһуда оны өз жеріне кету үшін тастап кетті | let that Judas take the place of this ministry
+- Serious | Act 2:6 | әрқайсысы олардың өз тілінде сөйлегенін естіді | әрқайсысы олардың сөйлегенін өз тілінде естіді | each heard the disciples speaking in the disciples' own language: the miracle lost
+- Minor | Act 3:19 | бұрылыңдар | қайта бұрылыңдар | bare "turn aside", not "turn back"
+- Serious | Act 4:2 | Иса арқылы өлгендердің қайта тірілуін | өлгендердің Иса арқылы қайта тірілуін | resurrection of those who died through Jesus
+- Minor | Act 4:17 | енді бұл есім туралы ешкімге айтпасын | енді бұл есіммен ешкімге сөйлемесін | "about this name", not "in this name" (cf. 4:18)
+- Moderate | Act 6:10 | ол сөйлеген Рухқа | оны сөйлеткен Рухқа | the Spirit that he uttered
+- Minor | Act 7:8 | Содан ол Ыбырайымға | Содан Ол Ыбырайымға | capital for God
+- Moderate | Act 7:16 | Оларды Шехемге апарып, Ыбырайым Шехемдегі Хамор ұлдарынан күміске сатып алған қабірге қойды | Олар Шехемге апарылып, Ыбырайым Шехемдегі Хамор ұлдарынан күміске сатып алған қабірге қойылды | Abraham, long dead, carried and buried Jacob and the fathers
+- Serious | Act 8:10 | Құдайдың „Ұлы“ деп аталатын құдіреті | Құдайдың „Зор“ деп аталатын құдіреті | read aloud: the power called "Son of God", said of Simon the sorcerer (ұлы great = ұлы his son)
+- Minor | Act 8:16 | Өйткені ол әлі | Өйткені Ол әлі | capital for the Spirit
+- Moderate | Act 9:27 | және Дамаскіде Исаның атымен қалай батыл айтқанын | және оның Дамаскіде Исаның атымен қалай батыл сөйлегенін | the Lord spoke boldly in the name of Jesus
+- Minor | Act 10:39 | Оны ағашқа іліп өлтірді | Олар Оны ағашқа іліп өлтірді | no doer after "we"
+- Minor | Act 10:42 | тағайындаған кісі — сол екеніне | тағайындаған Кісі — Ол екеніне | capitals for Christ
+- Minor | Act 13:20 | Содан кейін ол оларға | Содан кейін Ол оларға | capital for God
+- Minor | Act 13:37 | тірілткен кісі | тірілткен Кісі | capital for Christ
+- Moderate | Act 13:38 | ол арқылы сендерге | Ол арқылы сендерге | small letter: forgiveness through David or a mere man
+- Moderate | Act 13:39 | Мұсаның Заңы бойынша ақтала алмаған нәрселеріңнің бәрінен Ол арқылы сенетін әркім ақталады | Сенетін әркім сендер Мұсаның Заңы бойынша ақтала алмаған нәрселердің бәрінен Ол арқылы ақталады | believes through Him, not justified through Him
+- Moderate | Act 15:26 | Олар — Иеміз | Бұл екеуі — Иеміз | the delegates, not Barnabas and Paul, risked their lives
+- Minor | Act 17:31 | тағайындаған кісі | тағайындаған Кісі | capital for Christ
+- Minor | Act 18:14 | мен сендерді тыңдауға себеп болар еді | менің сендерді тыңдауыма себеп болар еді | ungrammatical
+- Serious | Act 28:28 | Құдайдың бұл құтқарылуы | Құдайдың бұл құтқаруы | God's being saved was sent to the Gentiles

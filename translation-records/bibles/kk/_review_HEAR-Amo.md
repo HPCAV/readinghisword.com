@@ -1,0 +1,6 @@
+- Moderate | Amo 1:5 | таяқ ұстаушыны | билік таяғын ұстаушыны | a man holding a stick, not a ruler
+- Moderate | Amo 1:8 | таяқ ұстаушыны | билік таяғын ұстаушыны | a man holding a stick, not a ruler
+- Serious | Amo 1:11 | Оның ашуы үнемі талады | Оның ашуы үнемі жыртып жатты | his anger always grew tired (талу faint/tear)
+- Moderate | Amo 4:3 | әрқайсың өз алдарыңмен шығып | әрқайсың тура алдарыңа қарай шығып | 'going out with your own front': no sense
+- Moderate | Amo 9:1 | Мен Иенің құрбандық үстелінің қасында тұрғанын көрдім. Ол былай деді | Мен Иені көрдім, Ол құрбандық үстелінің қасында тұр екен. Ол былай деді | I saw someone standing by the Lord's altar
+- Moderate | Amo 4:3 | қабырғаның жарықтарынан | қабырғаның бұзылған жерлерінен | going out by the lights of the wall (жарық light/crack)

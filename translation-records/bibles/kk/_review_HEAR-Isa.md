@@ -1,0 +1,24 @@
+# Hearing: Isa (reader K8)
+- minor | Isa 1:6 | Табаннан басқа дейін | Табаннан төбеге дейін | "from the sole to something else": басқа is also "other"
+- minor | Isa 8:13 | үрейленетіндерің де сол болсын | үрейленетіндерің де Ол болсын | "let it be that thing"; small letter for the LORD
+- serious | Isa 10:16 | азғындату жібереді | жүдететін дерт жібереді | the Lord sends moral corruption among them; the Hebrew is a wasting sickness (as Psa 106:15)
+- minor | Isa 22:11 | мұны жасағанға қарамадыңдар, мұны ежелден жоспарлағанды | мұны Жасағанға қарамадыңдар, мұны ежелден Жоспарлағанды | small letter for God, read as "what was done"
+- moderate | Isa 27:7 | Ол Исраилді ұрғандарды ұрғандай ұрды ма? | Ол Исраилді ұрғандарды ұрғандай, Исраилдің өзін де ұрды ма? | whom God struck was not said; the comparison was lost
+- moderate | Isa 27:8 | ол оны қатал демімен | Ол оны Өзінің қатал демімен | someone else's breath drove Israel out; small letter for God
+- serious | Isa 29:6 | сені күн күркіреуімен, жер сілкінісімен, зор гуілмен, құйынмен, дауылмен және жалмаушы от жалынымен жоқтайды | саған күн күркіреуімен, жер сілкінісімен, зор гуілмен, құйынмен, дауылмен және жалмаушы от жалынымен келеді | the LORD mourns for the city as for the dead; the Hebrew is "visits"
+- minor | Isa 41:14 | уа, құрт Жақып | уа, құрт болған Жақып | құрт is also the command "destroy!"; heard "O destroy Jacob"
+- minor | Isa 42:6 | Жаратқан Ие, сені әділдікпен шақырдым. Мен сенің қолыңнан ұстаймын, сені сақтаймын, сені халыққа | Жаратқан Ие, Сені әділдікпен шақырдым. Мен Сенің қолыңнан ұстаймын, Сені сақтаймын, Сені халыққа | small letter for the Servant, who has the capital in 42:1-4 and 49:6
+- minor | Isa 45:25 | және онымен мақтанады | және Онымен мақтанады | small letter for the LORD
+- moderate | Isa 46:1 | Бел бүгіледі | Бел құдай бүгіледі | "the waist bends": the god's name is the word for waist (құдай as in 65:11)
+- moderate | Isa 52:15 | көп ұлттарға бүркеді | көп ұлттардың үстіне себеді | "He covered/veiled to many nations"; the sprinkling (себу in Leviticus, Ezekiel 36:25, Hebrews) lost
+- moderate | Isa 58:8 | жарығың таңдай жарып шығады | жарығың таң шапағындай жарып шығады | "your light splits out through the palate"
+- serious | Isa 58:12 | Сені жарықты бітеуші | Сені бұзылған қабырғаны бітеуші | "you will be called the one who blocks the light", two verses after "your light will rise"
+- moderate | Isa 59:20 | Жақыптағы қылмысынан бет бұрғандарға | Жақыптың ішінде қылмысынан бет бұрғандарға | those who turned from a crime against Jacob
+- minor | Isa 62:6 | Жаратқан Иеге есіне салатындар | Жаратқан Иенің есіне салатындар | ungrammatical: "to the LORD to his memory"
+- minor | Isa 2:21 | жартастардың жарықтары мен құздардың қуыстарына | жартастардың қуыстары мен құздардың үңгірлеріне | "into the lights of the rocks" (жарық; from _repeats, Exo 33:22)
+- minor | Isa 7:19 | жартастардың жарықтарына | жартастардың қуыстарына | "onto the lights of the rocks" (from _repeats)
+- minor | Isa 16:14 | Жалдамалының жылдарындай | Жалдамалы жұмысшының жылдарындай | "a mercenary's years" (from _repeats)
+- minor | Isa 21:16 | Жалдамалының жылдарындай | Жалдамалы жұмысшының жылдарындай | "a mercenary's years" (from _repeats)
+- moderate | Isa 30:13 | биік қабырғадағы құлағалы тұрған, шығып тұрған жарықтай | биік қабырғаның құлағалы тұрған, бұлтиып шыққан жеріндей | "like a light sticking out on a high wall"
+- minor | Isa 57:5 | жартастардың жарықтарында | жартастардың қуыстарында | "in the lights of the rocks" (from _repeats)
+- moderate | Isa 57:16 | Мен мәңгі дауласпаймын | Мен мәңгі дауласа бермеймін | "I will never contend at all" for "not contend for ever"

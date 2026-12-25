@@ -1,0 +1,5 @@
+- Moderate | Php 2:22 | Ал оның сыннан өткенін | Ал Тімөтенің сыннан өткенін | after "not the things of Jesus Christ": Christ was proved and served with me
+- Moderate | Php 3:1 | ал сендерге сенімді | ал сендерді қауіптен сақтайды | "to you it is trustworthy", not a safeguard
+- Serious | Php 3:13 | мен өзімді ұстап алдым деп санамаймын | мен оны ұстап алдым деп санамаймын | I do not think I have caught myself
+- Moderate | Php 3:21 | біздің төмен денемізді | біздің қарапайым денемізді | our lower body (below the waist)
+- left for the judge | Php 4:23, Col 4:18 | - | - | KJV Amen not in the text (it is in Rom, Gal and others)

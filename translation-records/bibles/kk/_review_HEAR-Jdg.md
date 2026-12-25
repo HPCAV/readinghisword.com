@@ -1,0 +1,16 @@
+- Moderate | Jdg 1:19 | бірге болды, ол таулы өлкені иеленді. | бірге болды. Яһуда таулы өлкені иеленді. | "ол" could be the LORD: God unable to drive them out because of iron chariots
+- Moderate | Jdg 1:28 | оларды мүлде қуып шықпады | оларды толық қуып шықпады | did not drive them out at all (Hebrew: not completely)
+- Minor | Jdg 3:20 | Ол өзіне ғана арналған | Патша өзіне ғана арналған | Ehud sitting in the upper room
+- Moderate | Jdg 5:2 | халық ерікті түрде берілгені үшін | халық өзін ерікті түрде ұсынғаны үшін | the people surrendered voluntarily
+- Minor | Jdg 5:27 | қырылып құлады | өлі құлады | "was massacred" or "wheezed", said of one man
+- Moderate | Jdg 6:11 | Оның ұлы Гедеон | Йоаштың ұлы Гедеон | Gideon the son of the angel
+- Serious | Jdg 9:56 | Осылай Құдай Абимелехтің жетпіс бауырын өлтіріп, әкесіне жасаған зұлымдығын қайтарды. | Абимелех жетпіс бауырын өлтіріп, әкесіне зұлымдық жасаған еді. Осылай Құдай оның бұл зұлымдығын өзіне қайтарды. | God killed Abimelech's seventy brothers
+- Minor | Jdg 10:18 | Сол Ғиладтың | Сол адам Ғиладтың | "of that Gilead"
+- Moderate | Jdg 11:17 | Ол Моаб патшасына да жіберді | Исраил Моаб патшасына да жіберді | the king of Edom sent to the king of Moab
+- Minor | Jdg 11:35 | Сен мені мүлде еңсемді түсірдің | Сен менің еңсемді мүлде түсірдің | broken grammar
+- Moderate | Jdg 11:39 | Ол өзі берген нәзірін оған орындады | Әкесі өзі берген нәзірін оған орындады | the daughter fulfilled her own vow
+- Moderate | Jdg 20:45 | Олар жолдарда олардың | Исраил адамдары жолдарда олардың | the fugitives killed five thousand
+- Moderate | Jdg 15:8 | жартасының жарығында | жартасының қуысында | in the light of the rock (from _repeats)
+- Moderate | Jdg 15:11 | жартасының жарығына | жартасының қуысына | went down into the light of the rock (from _repeats)
+- Moderate | Jdg 16:27 | еркек пен әйел шатырда болды | еркек пен әйел үйдің төбесінде болды | three thousand people in a tent, not on the roof
+- Moderate | Jdg 21:15 | тайпаларында жарық ашқан еді | тайпаларына жарықшақ түсірген еді | the LORD had opened a light among the tribes (a breach is meant)

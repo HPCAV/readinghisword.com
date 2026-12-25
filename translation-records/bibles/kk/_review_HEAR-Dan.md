@@ -1,0 +1,8 @@
+- Moderate | 1:2 | Ол оларды Шинар жеріне | Небухаднезар оларды Шинар жеріне | the Lord (last subject) taking the vessels to "his own god's" house
+- Moderate | 9:24 | күнәға соңын салу | күнәға нүкте қою | "put its end into sin": not Kazakh, sense lost
+- Serious | 9:25 | Ол алаңымен және орымен | Қала алаңымен және орымен | the Anointed Prince being rebuilt with square and moat
+- Minor | 9:26 | жойылады, оның ештеңесі | жойылады, Оның ештеңесі | capital for the Anointed One
+- Moderate | 5:2 | Белшацар шараптың дәмін татқанда, әкесі | Белшацар, шараптың дәмін татып отырып, әкесі | Nebuchadnezzar giving the order at his son's feast
+- Moderate | 9:9 | өйткені біз Оған қарсы бүлік шығардық | біз Оған қарсы бүлік шығарсақ та | forgiveness is God's BECAUSE we rebelled
+- Moderate | 9:26 | Майланған жойылады, Оның | Майланған кесіліп алынады, Оның | the Anointed ceases to exist, is annihilated (now the verb of Isa 53:8)
+- Moderate | 12:2 | Жердің топырағында ұйықтап жатқандардың көбі оянады | Жердің топырағында ұйықтап жатқандардан көп адам оянады | MOST of the dead rise, the rest never

@@ -1,0 +1,3 @@
+- Serious | Jol 1:18 | сасып жүр | абдырап жүр | the herds stink
+- Minor | Jol 2:20 | өйткені Ол асқан | өйткені ол асқан | capital: God, instead of the northern army, as the cause of the stench
+- Moderate | Jol 3:21 | Мен кешірмеген қандарын кешіремін | Мен олардың төгілген қанының алынбаған кегін аламын | I will forgive the blood of theirs I did not forgive

@@ -1,0 +1,20 @@
+- Minor | 1Sa 2:3 | істер сонымен өлшенеді | істерді Сол өлшейді | "weighed by that" (what?), not by God
+- Serious | 1Sa 4:2 | Олар ұрыс даласында сапта төрт мыңдай адамды өлтірді. | Филістірлер ұрыс даласында сапта төрт мыңдай адамды өлтірді. | Israel, the last subject, killed four thousand
+- Moderate | 1Sa 6:9 | апатты сол жасағаны | апатты Жаратқан Иенің Өзі жасағаны | the ark or the cart did the harm; small letter for God
+- Minor | 1Sa 7:3 | тек соған ғана | тек Соған ғана | small letter for God
+- Minor | 1Sa 10:14 | Саул әкесінің бауыры | Саулдың әкесінің бауыры | "Saul, his father's brother"
+- Minor | 1Sa 10:15 | Саул әкесінің бауыры | Саулдың әкесінің бауыры | "Saul, his father's brother"
+- Minor | 1Sa 12:17 | шақырамын, ол күн | шақырамын, Ол күн | small letter for God
+- Moderate | 1Sa 14:13 | Олар Жонатанның алдында құлады | Филістірлер Жонатанның алдында құлады | Jonathan and his armour-bearer, just named, fell
+- Moderate | 1Sa 14:37 | ол күні ол оған жауап бермеді | ол күні Құдай оған жауап бермеді | not clear who did not answer whom; small letter for God
+- Minor | 1Sa 14:50 | ол Саул әкесінің бауыры | ол Саулдың әкесінің бауыры | broken genitive: Saul himself the brother
+- Moderate | 1Sa 16:23 | Құдайдан рух Саулға келгенде | Құдайдан жаман рух Саулға келгенде | God's good Spirit came on Saul, whom David then played to
+- Minor | 1Sa 17:37 | құтқаратын сол | құтқаратын Сол | small letter for God
+- Moderate | 1Sa 20:38 | Жонатанның баласы жебелерді | Жонатанның қызметші баласы жебелерді | Jonathan's own son
+- Moderate | 1Sa 22:10 | Ол ол үшін | Ахимелех ол үшін | David, the last subject, enquired; stumbling "ол ол"
+- Minor | 1Sa 25:39 | Набал мені масқаралаған дауымды қорғап | Набалдан көрген масқарам үшін дауымды қорғап | "my cause in which Nabal shamed me" does not parse
+- Moderate | 1Sa 9:25 | Саулмен шатырда сөйлесті | Саулмен үйдің төбесінде сөйлесті | spoke in a tent, not on the roof
+- Moderate | 1Sa 9:26 | Саулды шатырға шақырып | үйдің төбесіндегі Саулды шақырып | called Saul into a tent
+- Minor | 1Sa 18:7 | Ойнап жүрген әйелдер | Думандатып жүрген әйелдер | women playing about, with a loose sense
+- Minor | 1Sa 20:41 | бірін-бірі сүйіп, бірге жылады | бірін-бірі сүйіп қоштасып, бірге жылады | "loving each other": a farewell kiss was not heard
+- Moderate | 1Sa 31:9 | жерінің айналасына жіберді | жерінің айналасына хабаршылар жіберді | sent the head and the armour round (from _repeats)

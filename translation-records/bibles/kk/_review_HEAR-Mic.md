@@ -1,0 +1,2 @@
+- Moderate | Mic 4:13 | Тұрып, баста, уа | Тұрып, астық бастыр, уа | rise and begin/lead (баста), not thresh
+- Minor | Mic 7:18 | мұрасының қалдығына қылмысын көрмей өтетін | мұрасының қалдығының қылмысын көрмей өтетін | whose transgression, and what is done to the remnant, not clear

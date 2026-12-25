@@ -1,0 +1,42 @@
+- Minor | Jhn 1:30 | бір кісі келе | бір Кісі келе | small letter for Jesus
+- Minor | Jhn 1:33 | шомылдыратын — сол“ | шомылдыратын — Сол“ | small letter for Jesus
+- Minor | Jhn 1:45 | жазған кісіні | жазған Кісіні | small letter for the Christ
+- Minor | Jhn 2:18 | яһудилер оған | яһудилер Оған | small letter for Jesus
+- Minor | Jhn 3:26 | бәрі соған | бәрі Соған | small letter for Jesus
+- Minor | Jhn 3:34 | жіберген кісі | жіберген Кісі | small letter for Jesus
+- Minor | Jhn 4:9 | әйел оған | әйел Оған | small letter for Jesus
+- Serious | Jhn 4:21 | Маған сен: сағат | Маған сенші: сағат | "Woman, to Me you": "believe" (сен) is heard as "you", so the call to faith is lost
+- Minor | Jhn 4:26 | Мен — солмын | Мен — Солмын | small letter for Jesus
+- Minor | Jhn 4:43 | кейін ол ол | кейін Ол ол | small letter for Jesus
+- Moderate | Jhn 5:23 | Осылайша бәрі Әкені құрметтегендей, Ұлды да құрметтейді. | Бұл — барлық адамдар Әкені құрметтегендей, Ұлды да құрметтеуі үшін. | a statement that all men do honour the Son; the Father's purpose was not heard
+- Minor | Jhn 5:38 | жіберген кісіге | жіберген Кісіге | small letter for Jesus
+- Minor | Jhn 6:7 | Філіп оған | Філіп Оған | small letter for Jesus
+- Minor | Jhn 6:28 | Олар одан | Олар Одан | small letter for Jesus
+- Minor | Jhn 6:29 | жіберген кісіге | жіберген Кісіге | small letter for Jesus
+- Minor | Jhn 6:33 | беретін кісі | беретін Кісі | small letter for Jesus
+- Minor | Jhn 6:34 | Олар оған | Олар Оған | small letter for Jesus
+- Minor | Jhn 6:53 | және оның қанын | және Оның қанын | small letter for the Son of Man
+- Minor | Jhn 7:9 | айтып, ол | айтып, Ол | small letter for Jesus
+- Minor | Jhn 8:24 | Менің сол екеніме | Менің Сол екеніме | small letter for Jesus (glossary: Менің Сол екенім)
+- Minor | Jhn 8:28 | Менің сол екенімді | Менің Сол екенімді | small letter for Jesus
+- Minor | Jhn 8:39 | Олар оған | Олар Оған | small letter for Jesus
+- Minor | Jhn 9:37 | тұрған — сол | тұрған — Сол | small letter for Jesus
+- Minor | Jhn 9:38 | деп, оған тағзым | деп, Оған тағзым | small letter for Jesus
+- Minor | Jhn 10:36 | жіберген кісіге | жіберген Кісіге | small letter for Jesus
+- Minor | Jhn 10:42 | адам оған | адам Оған | small letter for Jesus
+- Minor | Jhn 11:24 | Марта оған | Марта Оған | small letter for Jesus
+- Minor | Jhn 11:39 | Марта оған | Марта Оған | small letter for Jesus
+- Minor | Jhn 12:3 | жағып, оның | жағып, Оның | small letter for Jesus
+- Minor | Jhn 13:13 | Мен солмын | Мен Солмын | small letter for Jesus
+- Minor | Jhn 13:19 | Менің сол | Менің Сол | small letter for Jesus
+- Minor | Jhn 13:28 | ешқайсысы оның оған | ешқайсысы Оның оған | small letter for Jesus
+- Minor | Jhn 18:37 | Сен айтып тұрсың | сен айтып тұрсың | capital letter for Pilate
+- Serious | Jhn 19:18 | екеуін екі жағынан, ал Исаны ортасынан шегеледі | екеуін екі жағына, ал Исаны ортаға шегеледі | "Jesus they nailed through the middle (of His body)", the two others through both sides
+- Minor | Jhn 19:37 | түйреген кісіге | түйреген Кісіге | small letter for Jesus
+- Minor | Jhn 20:9 | олар оның | олар Оның | small letter for Jesus
+- Minor | Jhn 20:14 | бірақ оның Иса | бірақ Оның Иса | small letter for Jesus
+- Moderate | Jhn 20:17 | Маған жармаспа | Мені ұстап тұрма | "Stop pestering / picking a quarrel with Me"
+- Serious | Jhn 20:27 | керісінше, сен!» | керісінше, сенетін бол!» | "Do not be faithless; on the contrary, you!": "believe" (сен) is heard as "you"
+- Minor | Jhn 21:4 | шәкірттер оның | шәкірттер Оның | small letter for Jesus
+- Moderate | Jhn 10:12 | Ал жалдамалы бақташы емес | Ал жалдамалы жұмысшы бақташы емес | "the mercenary", or "not a hired shepherd"
+- Moderate | Jhn 10:13 | ол — жалдамалы және | ол — жалдамалы жұмысшы және | heard as "mercenary"

@@ -1,0 +1,23 @@
+# Hearing Deu (reader K3)
+- moderate | Deu 2:25 | дірілдеп, толғатады | дірілдеп, қатты қиналады | all nations go into labour
+- minor | Deu 3:12 | бірге мен рубендіктер | бірге рубендіктер | мен (I) heard as "and"
+- moderate | Deu 5:9 | Мені жек көретіндердің әкелерінің заңсыздығы үшін балаларын үшінші | Мені жек көретіндердің балаларын әкелерінің заңсыздығы үшін үшінші | God punishes for the sin of the fathers of those who hate Him
+- minor | Deu 5:26 | Барлық тәннің ішінде | Барлық тәннің арасында | inside the whole body
+- minor | Deu 6:13 | тек соған ғана | тек Соған ғана | small letter for God
+- moderate | Deu 7:4 | олар басқа құдайларға қызмет етеді | ұлың басқа құдайларға қызмет етеді | it is the foreign daughters who will serve other gods, not the son
+- minor | Deu 8:18 | күш беретін — сол. | күш беретін — Сол. | small letter for God
+- minor | Deu 10:21 | саған сол жасады | саған Сол жасады | small letter for God
+- serious | Deu 11:14 | Мен жерлеріңе өз мезгілінде жаңбыр, күзгі және көктемгі жаңбыр, беремін | Ол жерлеріңе өз мезгілінде жаңбыр, күзгі және көктемгі жаңбыр, береді | Moses, who is speaking, promises to give the rain (third person as the ESV; Hebrew, KJV, BSB "I")
+- serious | Deu 11:15 | Мен егістігіңде малың үшін шөп беремін | Ол егістігіңде малың үшін шөп береді | Moses makes the grass grow (as 11:14)
+- minor | Deu 15:19 | Өгіздеріңнің тұңғышымен | Сиырларыңның тұңғышымен | firstborn of castrated oxen
+- minor | Deu 17:19 | Ол оның қасында болсын, ол оны | Ол кітап оның қасында болсын, ол оны | he is to be beside him and read him
+- minor | Deu 18:1 | және оның мұрасын | және Оның мұрасын | small letter for God
+- moderate | Deu 18:3 | екі жақты және | екі жақ сүйегін және | "two-sided", not two jaws
+- serious | Deu 19:5 | жақынына тиіп, ол өледі. Ол осы қалалардың | жақынына тиіп, жақыны өледі. Өлтірген адам осы қалалардың | the dead man flees to the city and lives
+- moderate | Deu 22:9 | киелі болып қалады | киелі орынға тиесілі болып қалады | the mixed crop becomes holy, a blessing
+- moderate | Deu 30:12 | Ол: „Біз тыңдап, орындауымыз үшін, біз үшін көкке кім көтеріледі, оны бізге кім алып келеді?“ — дейтіндей, көкте емес. | Ол көкте емес, сондықтан сен: „Біз тыңдап, орындауымыз үшін, біз үшін көкке кім көтеріледі, оны бізге кім алып келеді?“ — деп айтпайсың. | "He says: who will go up ..." and a broken end
+- moderate | Deu 30:13 | Ол: „Біз тыңдап, орындауымыз үшін, біз үшін теңіздің арғы жағына кім өтеді, оны бізге кім алып келеді?“ — дейтіндей, теңіздің арғы жағында да емес. | Ол теңіздің арғы жағында да емес, сондықтан сен: „Біз тыңдап, орындауымыз үшін, біз үшін теңіздің арғы жағына кім өтеді, оны бізге кім алып келеді?“ — деп айтпайсың. | as 30:12
+- minor | Deu 32:6 | әкең сол емес пе | Әкең Сол емес пе | small letters for God
+- serious | Deu 33:5 | ол Ешұрунда патша болды | Жаратқан Ие Ешұрунда Патша болды | Moses (just named) was king
+- minor | Deu 33:16 | бұтада тұрғанның | бұтада Тұрғанның | small letter for God
+- moderate | Deu 33:20 | Гадты кеңейтетін мадақталсын! Ол арыстандай | Гадты Кеңейтетін мадақталсын! Гад арыстандай | He who enlarges Gad (God) lies like a lion and tears arms

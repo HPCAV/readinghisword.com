@@ -1,0 +1,5 @@
+- Moderate | Neh 1:6 | біздің Саған қарсы жасаған Исраил ұлдарының күнәларын мойындаймын | біз, Исраил ұлдары, Саған қарсы жасаған күнәларды мойындаймын | "the sons of Israel whom we made against You"
+- Moderate | Neh 4:4 | өйткені бізді менсінбейді | өйткені олар бізді менсінбейді | no subject: God (just addressed) despises us
+- Moderate | Neh 5:10 | қызметшілерім де оларға күміс | қызметшілерім де халыққа күміс | lending to the enemies and nations just named
+- Moderate | Neh 6:12 | Ол маған қарсы | Ол адам маған қарсы | God prophesied against Nehemiah
+- Minor | Neh 8:15 | деп жариялауы керек еді. | деп жариялауы керек екені де жазылған еді. | "they should have proclaimed it" (but had not)

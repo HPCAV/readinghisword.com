@@ -1,0 +1,2 @@
+- Moderate | Col 1:23 | Тек сенімде негізделіп, берік қалып, естіген Ізгі хабардың үмітінен қозғалмасаңдар. | Бұл тек сенімде негізделіп, берік қалып, естіген Ізгі хабардың үмітінен қозғалмасаңдар ғана болады. | unfinished sentence, heard as "just don't be moved": the condition lost
+- left for the judge | Php 4:23, Col 4:18 | - | - | KJV Amen not in the text (it is in Rom, Gal and others)

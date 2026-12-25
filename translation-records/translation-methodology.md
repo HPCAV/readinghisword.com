@@ -234,3 +234,18 @@ Dick approved it at 1:11 a.m. Central. Fourteen readers, all 66 books, Amharic o
 - Ezekiel 36:1 and Jeremiah 2:1 were too near the older Amharic Bible and were translated afresh.
 - Usage: about 10 million tokens counted, probably nearer 11.
 - Briefs: LISTENER2.md, HEAR2-FINAL.md, LISTEN-TEST.md in translation-records/briefs/am/.
+
+## Kazakh (KKLV): hearing the whole text, December 25
+Dick asked at 9:24 a.m. Central for the readers to go through Kazakh, Kyrgyz, Tajik and Turkmen, one after another. Kazakh, 10:03 a.m. Central (live 11:03 a.m. Eastern):
+| Step | Verses | Serious | Moderate | Minor |
+|---|---|---|---|---|
+| Fourteen readers, Kazakh only, then checked against the Hebrew and Greek | all | 91 | 381 | 325 |
+| Three judges (Gen–Est, Job–Mal, NT) | changes, repeats, patterns | 55 | 584 | 228 |
+| Test: whole random chapters, fresh hearers | 1,663 | 2 | 44 | 52 |
+
+1,759 verses changed; quotations of them corrected in 34 lessons and 10 chapters of Matthew Henry.
+- **Wordings decided from Dick's standing rules:** virgin (пәк қыз) at Isa 7:14 and Mat 1:23; "I have begotten You" at Psa 2:7, Act 13:33, Heb 1:5, 5:5; God is "one" (бір, not біреу "somebody"); Syria as the Arameans (Арам sounds like арам, unclean); revelation (аян, since ашылу sounded like anger or opening); God's reproof (сөгу, not "expose"); company of the prophets; mankind for "all flesh"; the full list is bibles/kk/hearing/_patterns.md.
+- **"Fell asleep"** of believers (12 New Testament verses) is now "went to the sleep of death": the bare word means dozing off. One word more than the ESV; Dick has been told.
+- Where Matthew Henry explains the literal word ("no flesh", Rom 3:20; "fear", Lev 19:3) his quotation keeps the literal wording.
+- Old helper scripts from before December 23 lower-cased God's pronouns. Two readers ran one; every book was compared with the copy taken before, the damage undone, and the scripts removed from all kits.
+- Left for a Kazakh speaker or Dick: bibles/kk/hearing/_for-dick.md.

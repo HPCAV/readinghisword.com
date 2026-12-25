@@ -1,0 +1,1 @@
+- none | Tit | every verse heard, no change

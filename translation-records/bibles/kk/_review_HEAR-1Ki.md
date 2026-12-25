@@ -1,0 +1,18 @@
+- Minor | 1Ki 2:31 | Оған тап беріп, оны жерле | Оған тап беріп, өлтіріп, жерле | "attack him and bury him": no word that he is to be killed
+- Serious | 1Ki 2:32 | — тап беріп, әкем Дәуіт білмей, оларды семсермен өлтірді. | — тап беріп, оларды семсермен өлтірді, ал әкем Дәуіт мұны білмеді. | "my father David, unknowing, killed them with the sword": David the killer
+- Moderate | 1Ki 4:26 | төрт мың ақыры | қырық мың ақыры | four thousand stalls; Hebrew and KJV have forty thousand
+- Moderate | 1Ki 5:3 | Әкем Дәуіттің Жаратқан Ие жауларын оның табандарының астына салғанша, айналасындағы соғыстарға бола, Құдайы | Әкем Дәуіттің, айналасындағы соғыстарға бола, Жаратқан Ие жауларын оның табандарының астына салғанша, Құдайы | "my father David's LORD ... his enemies": the sentence cannot be followed
+- Moderate | 1Ki 8:9 | Онда Жаратқан Ие Мысыр | Хоребте Жаратқан Ие Мысыр | "in it", inside the ark, the LORD made the covenant
+- Minor | 1Ki 8:50 | олардың оларға жаны ашысын | сол адамдардың оларға жаны ашысын | "their to them": who pities whom?
+- Serious | 1Ki 8:54 | ол қолдарын көкке жайып тізерлеп тұрған Жаратқан Иенің құрбандық үстелінің алдынан тұрды | ол Жаратқан Иенің құрбандық үстелінің алдынан, қолдарын көкке жайып тізерлеп тұрған жерінен, тұрды | the LORD was kneeling with His hands spread to heaven
+- Moderate | 1Ki 9:24 | Сүлеймен өзіне салған үйіне көтерілгеннен кейін, ол Миллоны | Сүлеймен оған салған үйге көтерілгеннен кейін, Сүлеймен Миллоны | Pharaoh's daughter built Millo; the house Solomon built for himself
+- Moderate | 1Ki 11:4 | Оның жүрегі әкесі Дәуіттің жүрегіндей Құдайы Жаратқан Иеге толық | Оның жүрегі Құдайы Жаратқан Иеге әкесі Дәуіттің жүрегіндей толық | like David's heart, his was not wholly the LORD's (David's not either)
+- Serious | 1Ki 11:6 | әкесі Дәуіт сияқты Жаратқан Иенің соңынан толық ермеді | Жаратқан Иенің соңынан әкесі Дәуіт ергендей толық ермеді | like his father David, he did not follow the LORD fully (David failed too)
+- Serious | 1Ki 11:33 | Олар оның әкесі Дәуіт сияқты Менің жолдарыммен жүріп, Менің көзіме дұрыс нәрсені, жарлықтарым мен үкімдерімді, орындамады | Олар Менің жолдарыммен жүрмей, оның әкесі Дәуіт орындаған, Менің көзіме дұрыс нәрсені, жарлықтарым мен үкімдерімді, орындамады | like David, they did not keep God's statutes
+- Moderate | 1Ki 14:8 | Бірақ сен өсиеттерімді сақтап, Менің соңымнан бүкіл жүрегімен еріп, тек Менің көзіме дұрыс нәрсені істеген қызметшім Дәуіттей болмадың. | Бірақ сен қызметшім Дәуіттей болмадың: ол өсиеттерімді сақтап, Менің соңымнан бүкіл жүрегімен еріп, тек Менің көзіме дұрыс нәрсені істеген еді. | "but you, keeping My commandments and following Me ...": Jeroboam praised until the last word
+- Moderate | 1Ki 14:16 | күнәлары үшін береді | күнәлары үшін тастайды | "He gives Israel": to whom, what? unfinished
+- Moderate | 1Ki 15:3 | оның жүрегі атасы Дәуіттің жүрегіндей Құдайы Жаратқан Иеге толық | оның жүрегі Құдайы Жаратқан Иеге атасы Дәуіттің жүрегіндей толық | as 11:4
+- Minor | 1Ki 15:5 | күндерінде оның өзіне | күндерінде Оның өзіне | small letter for God
+- Minor | 1Ki 18:21 | Құдай болса, соның соңынан | Құдай болса, Соның соңынан | small letter for God
+- Moderate | 1Ki 21:9 | халықтың басына отырғыз | халықтың алдында төрге отырғыз | Naboth made ruler over the people, or seated on their heads
+- Moderate | 1Ki 21:12 | халықтың басына отырғыз | халықтың алдында төрге отырғыз | Naboth made ruler over the people, or seated on their heads

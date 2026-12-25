@@ -1,0 +1,1 @@
+- Moderate | Oba 1:3 | жартастың жарықтарында | жартастың қуыстарында | dwelling in the lights of the rock (жарық light/cleft)

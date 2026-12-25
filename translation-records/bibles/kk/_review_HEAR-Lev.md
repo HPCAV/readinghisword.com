@@ -1,0 +1,22 @@
+# Hearing Lev (reader K1)
+- Serious | Lev 4:2 | орындалмауға тиіс өсиеттерінің бірін бұзса | өсиеттері тыйым салған істердің бірін істесе | "broke one of the LORD's commandments that must NOT be carried out": God's commandments not to be obeyed
+- Serious | Lev 4:13 | орындалмауға тиіс өсиеттерінің бірін бұзып | өсиеттері тыйым салған істердің бірін істеп | "broke one of the LORD's commandments that must NOT be carried out": God's commandments not to be obeyed
+- Serious | Lev 4:22 | орындалмауға тиіс өсиеттерінің бірін білместіктен бұзып | өсиеттері тыйым салған істердің бірін білместіктен істеп | "broke one of the LORD's commandments that must NOT be carried out": God's commandments not to be obeyed
+- Serious | Lev 4:27 | орындалмауға тиіс өсиеттерінің бірін бұзып | өсиеттері тыйым салған істердің бірін істеп | "broke one of the LORD's commandments that must NOT be carried out": God's commandments not to be obeyed
+- Serious | Lev 5:17 | орындалмауға тиіс өсиеттерінің бірін бұзып | өсиеттері тыйым салған істердің бірін істеп | "broke one of the LORD's commandments that must NOT be carried out": God's commandments not to be obeyed
+- Moderate | Lev 15:8 | түкірсе, ол киімін жусын | түкірсе, сол таза адам киімін жусын | the one who spat must wash
+- Moderate | Lev 15:11 | қолын сумен шаймай тиген әркім киімін | қолын сумен шаймай біреуге тисе, сол басқа адам киімін | the one who touches without washing must wash, not the one touched
+- Moderate | Lev 19:3 | Әрқайсың анаңнан және әкеңнен қорқыңдар | Әрқайсың анаң мен әкеңді қастерле | "be afraid of your mother and father"
+- Moderate | Lev 19:30 | киелі орнымнан қорқыңдар | киелі орнымды қастерлеңдер | "be scared of My sanctuary"
+- Moderate | Lev 26:2 | киелі орнымнан қорқыңдар | киелі орнымды қастерлеңдер | same
+- Minor | Lev 19:13 | Жалдамалының ақысы | Жалдамалы жұмысшының ақысы | mercenary; жалдамалы жұмысшы as Deu 24:14
+- Minor | Lev 22:10 | жалдамалы да | жалдамалы жұмысшы да | same
+- Minor | Lev 25:6 | жалдамалың мен | жалдамалы жұмысшың мен | same
+- Minor | Lev 25:40 | жалдамалы сияқты | жалдамалы жұмысшы сияқты | same
+- Minor | Lev 25:50 | жалдамалының күндері | жалдамалы жұмысшының күндері | same
+- Moderate | Lev 19:16 | жақыныңның қанына қарсы тұрма | жақыныңның өміріне қастандық жасама | "do not resist your neighbour's blood": senseless, or the opposite
+- Minor | Lev 20:4 | сол адамнан көзін жұмып | сол адамға көз жұма қарап | not Kazakh; көзін жұму also means to die
+- Moderate | Lev 21:18 | мүшесі тым ұзын адам | қолы не аяғы тым ұзын адам | too long a male member: indecent
+- Minor | Lev 22:22 | мүшесі кесілген | кемтар | heard as castrated
+- Moderate | Lev 22:23 | Мүшесі тым ұзын | Аяғы тым ұзын | as 21:18, of an ox
+- Minor | Lev 22:11 | ақшасына жан сатып алса | ақшасына адам сатып алса | "buys a soul"
