@@ -299,7 +299,7 @@ Live 12:29 p.m. Eastern.
 
 
 ## Three wordings settled by Dick, December 25 (Kazakh, Kyrgyz, Tajik, Turkmen)
-"Yes to all three." Live 2:03 p.m. Eastern; 156 verses and seven lessons. Every old and new verse: translation-records/bibles/term-changes-dec25-evening.json.
+"Yes to all three." Live 2:03 p.m. Eastern; 156 verses and 8 lesson pages. Every old and new verse: translation-records/bibles/term-changes-dec25-evening.json.
 - **"Afflict your souls"** (Leviticus 16 and 23, Numbers 29 and 30, Psalm 35, Isaiah 58) is "humble yourselves": kk өздеріңді кішірейтіңдер, ky өзүңөрдү төмөндөткүлө, tg худро фурӯтан созед, tk özüňizi kiçeldiň. The literal words were heard as torturing oneself.
 - **"Jubilee"** is "year of liberty": kk азаттық жылы, ky эркиндик жылы, tg соли озодӣ, tk azatlyk ýyly. The borrowed word means an anniversary party.
 - **Turkmen names:** Cyrus is Kiros, and a Cushite is efiopiýaly (as in Acts 8), because the old spellings were heard as other words. The country stays Kuş.
