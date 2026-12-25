@@ -1,0 +1,116 @@
+{
+ "T": {
+  "study": "Étude biblique",
+  "all": "Sermons en français",
+  "sermon_no": "Sermon n° {0}",
+  "no": "N° {0}",
+  "vol": "tome {0}",
+  "study_verse": "Étudier le passage :",
+  "read_en": "Read in English",
+  "all_of": "{0} (tous)",
+  "intro": "Biographie",
+  "intro_of": "Biographie : {0} →",
+  "back_all": "← Tous les sermons en français",
+  "source": "Source :",
+  "en_local": "Texte anglais : <a href=\"{0}\" hreflang=\"en\">sur ce site, dans le texte de l’édition originale</a>",
+  "en_sc": "Texte anglais : <a href=\"{0}\" hreflang=\"en\">Spurgeon Center (spurgeon.org)</a>, conforme à l’édition originale",
+  "en_ccel": "Texte anglais : <a href=\"{0}\" hreflang=\"en\">Christian Classics Ethereal Library</a> (CCEL), d’après une édition de 1998 légèrement modernisée",
+  "en_other": "Texte anglais : <a href=\"{0}\" hreflang=\"en\">{1}</a>",
+  "en_other_default": "sur ce site, dans sa rédaction originale",
+  "ai": "Cette traduction française a été réalisée en décembre 2026 pour ReadingHisWord.com par Claude (une IA d’Anthropic). Vos corrections sont les bienvenues. La traduction est dans le domaine public (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>).",
+  "bible": "Citations bibliques : <cite>Bible Louis Segond (1910)</cite> (domaine public). Les cantiques ont été traduits pour ce site.",
+  "ai_short": "Traduction réalisée par Claude (une IA).",
+  "more": "D’autres sermons seront ajoutés.",
+  "none_yet": "Ces sermons sont en cours de traduction en français ; ils paraîtront ici dès qu’ils seront prêts.",
+  "idx_title": "Sermons en français",
+  "idx_desc": "Sermons de Spurgeon, Wesley, Whitefield, Augustin et d’autres grands prédicateurs, traduits en français ; citations bibliques de la Bible Louis Segond (1910).",
+  "idx_lede": "Des sermons des grands prédicateurs de l’histoire de l’Église, en français. Les citations bibliques sont tirées de la Bible Louis Segond (1910).",
+  "in_lang": "{0} en français",
+  "sermon_desc": "{0} : sermon sur {1}, traduit en français.",
+  "sp_desc": "Sermon n° {0} de C. H. Spurgeon sur {1}, traduit en français.",
+  "auth_desc": "{0} ({1}) : sermons traduits en français.",
+  "sp_src": "C. H. Spurgeon, <cite lang=\"en\">{0}</cite>, tome {1}, Londres : Passmore &amp; Alabaster.",
+  "pager_aria": "Sermons",
+  "lab_sermon": "Sermon n° {0}",
+  "lab_essay": "Essai n° {0}",
+  "lab_chapter": "Chapitre {0}"
+ },
+ "PR": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "short": "Spurgeon",
+   "dates": "1834–1892",
+   "list_title": "Sermons de Spurgeon",
+   "lede": "Sermons de Charles Haddon Spurgeon (1834–1892), en français.",
+   "pd": "Spurgeon est mort il y a plus d’un siècle ; ses sermons sont dans le domaine public."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "short": "Maclaren",
+   "dates": "1826–1910",
+   "list_title": "Sermons de Maclaren",
+   "lede": "Sermons de Alexander Maclaren (1826–1910), en français.",
+   "pd": "Maclaren est mort il y a plus d’un siècle ; ses sermons sont dans le domaine public."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "short": "Ryle",
+   "dates": "1816–1900",
+   "list_title": "Sermons de Ryle",
+   "lede": "Sermons de J. C. Ryle (1816–1900), en français.",
+   "pd": "Ryle est mort il y a plus d’un siècle ; ses sermons sont dans le domaine public."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "short": "M’Cheyne",
+   "dates": "1813–1843",
+   "list_title": "Sermons de M’Cheyne",
+   "lede": "Sermons de Robert Murray M’Cheyne (1813–1843), en français.",
+   "pd": "M’Cheyne est mort il y a plus d’un siècle ; ses sermons sont dans le domaine public."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "short": "Moody",
+   "dates": "1837–1899",
+   "list_title": "Sermons de Moody",
+   "lede": "Sermons de D. L. Moody (1837–1899), en français.",
+   "pd": "Moody est mort il y a plus d’un siècle ; ses sermons sont dans le domaine public."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "short": "Whitefield",
+   "dates": "1714–1770",
+   "list_title": "Sermons de Whitefield",
+   "lede": "Sermons de George Whitefield (1714–1770), en français.",
+   "pd": "Whitefield est mort il y a plus d’un siècle ; ses sermons sont dans le domaine public."
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "short": "Wesley",
+   "dates": "1703–1791",
+   "list_title": "Sermons de Wesley",
+   "lede": "Sermons de John Wesley (1703–1791), en français.",
+   "pd": "Wesley est mort il y a plus d’un siècle ; ses sermons sont dans le domaine public."
+  },
+  "chrysostom": {
+   "name": "Jean Chrysostome",
+   "short": "Chrysostome",
+   "dates": "v. 347–407",
+   "list_title": "Sermons de Chrysostome",
+   "lede": "Sermons de Jean Chrysostome (v. 347–407), en français.",
+   "pd": "La traduction anglaise utilisée est dans le domaine public.",
+   "en_text": "sur ce site, dans la traduction anglaise des <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "La version française a été faite à partir de cette traduction anglaise, et non de l’original grec."
+  },
+  "augustine": {
+   "name": "Augustin d’Hippone",
+   "short": "Augustin",
+   "dates": "354–430",
+   "list_title": "Sermons d’Augustin",
+   "lede": "Sermons d’Augustin d’Hippone (354–430), en français.",
+   "pd": "La traduction anglaise utilisée est dans le domaine public.",
+   "en_text": "sur ce site, dans la traduction anglaise des <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "La version française a été faite à partir de cette traduction anglaise, et non de l’original latin."
+  }
+ }
+}

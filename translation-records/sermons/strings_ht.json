@@ -1,0 +1,116 @@
+{
+ "T": {
+  "study": "Etid biblik",
+  "all": "Prèch an kreyòl",
+  "sermon_no": "Prèch nimewo {0}",
+  "no": "Nimewo {0}",
+  "vol": "volim {0}",
+  "study_verse": "Etidye pasaj la:",
+  "read_en": "Read in English",
+  "all_of": "{0} (tout)",
+  "intro": "Biyografi",
+  "intro_of": "Biyografi {0} →",
+  "back_all": "← Tout prèch an kreyòl yo",
+  "source": "Sous:",
+  "en_local": "tèks angle: <a href=\"{0}\" hreflang=\"en\">sou sit sa a, ak mo yo jan yo te ye nan premye edisyon an</a>",
+  "en_sc": "tèks angle: <a href=\"{0}\" hreflang=\"en\">Spurgeon Center (spurgeon.org)</a>, ak tèks premye edisyon an",
+  "en_ccel": "tèks angle: <a href=\"{0}\" hreflang=\"en\">Christian Classics Ethereal Library</a> (CCEL), ki pran tèks la nan yon edisyon 1998 kote yo te modènize lang lan yon ti kras",
+  "en_other": "Tèks angle: <a href=\"{0}\" hreflang=\"en\">{1}</a>",
+  "en_other_default": "sou sit sa a, ak mo orijinal yo",
+  "ai": "Se Claude (yon entèlijans atifisyèl Anthropic) ki te fè tradiksyon kreyòl sa a an desanm 2026 pou ReadingHisWord.com. Si w wè yon erè, n ap kontan resevwa koreksyon w. Tradiksyon an nan domèn piblik (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>).",
+  "bible": "Vèsè biblik yo: <cite>Bib La</cite> (1985; domèn piblik). Se sit sa a ki tradui kantik yo.",
+  "ai_short": "Se Claude (yon entèlijans atifisyèl) ki fè tradiksyon an.",
+  "more": "N ap ajoute lòt prèch.",
+  "none_yet": "N ap tradui prèch sa yo an kreyòl; y ap parèt isit la amezi yo pare.",
+  "idx_title": "Prèch an kreyòl",
+  "idx_desc": "Prèch Spurgeon, Wesley, Whitefield, Ogisten ak lòt gwo predikatè, tradui an kreyòl ayisyen; vèsè biblik yo soti nan Bib La.",
+  "idx_lede": "Prèch gwo predikatè nan istwa legliz la, an kreyòl ayisyen. Vèsè biblik yo soti nan Bib La.",
+  "in_lang": "{0} an kreyòl",
+  "sermon_desc": "Prèch {0} sou {1}, tradui an kreyòl ayisyen.",
+  "sp_desc": "Prèch nimewo {0} C. H. Spurgeon sou {1}, tradui an kreyòl ayisyen.",
+  "auth_desc": "Prèch {0} ({1}), tradui an kreyòl ayisyen.",
+  "sp_src": "C. H. Spurgeon, <cite lang=\"en\">{0}</cite>, volim {1}, Lond: Passmore &amp; Alabaster.",
+  "pager_aria": "Prèch",
+  "lab_sermon": "Prèch nimewo {0}",
+  "lab_essay": "Tèks nimewo {0}",
+  "lab_chapter": "Chapit {0}"
+ },
+ "PR": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "short": "Spurgeon",
+   "dates": "1834–1892",
+   "list_title": "Prèch Spurgeon",
+   "lede": "Prèch Charles Haddon Spurgeon (1834–1892), an kreyòl ayisyen.",
+   "pd": "Spurgeon mouri depi plis pase yon syèk; prèch li yo nan domèn piblik."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "short": "Maclaren",
+   "dates": "1826–1910",
+   "list_title": "Prèch Maclaren",
+   "lede": "Prèch Alexander Maclaren (1826–1910), an kreyòl ayisyen.",
+   "pd": "Maclaren mouri depi plis pase yon syèk; prèch li yo nan domèn piblik."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "short": "Ryle",
+   "dates": "1816–1900",
+   "list_title": "Prèch Ryle",
+   "lede": "Prèch J. C. Ryle (1816–1900), an kreyòl ayisyen.",
+   "pd": "Ryle mouri depi plis pase yon syèk; prèch li yo nan domèn piblik."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "short": "M’Cheyne",
+   "dates": "1813–1843",
+   "list_title": "Prèch M’Cheyne",
+   "lede": "Prèch Robert Murray M’Cheyne (1813–1843), an kreyòl ayisyen.",
+   "pd": "M’Cheyne mouri depi plis pase yon syèk; prèch li yo nan domèn piblik."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "short": "Moody",
+   "dates": "1837–1899",
+   "list_title": "Prèch Moody",
+   "lede": "Prèch D. L. Moody (1837–1899), an kreyòl ayisyen.",
+   "pd": "Moody mouri depi plis pase yon syèk; prèch li yo nan domèn piblik."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "short": "Whitefield",
+   "dates": "1714–1770",
+   "list_title": "Prèch Whitefield",
+   "lede": "Prèch George Whitefield (1714–1770), an kreyòl ayisyen.",
+   "pd": "Whitefield mouri depi plis pase yon syèk; prèch li yo nan domèn piblik."
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "short": "Wesley",
+   "dates": "1703–1791",
+   "list_title": "Prèch Wesley",
+   "lede": "Prèch John Wesley (1703–1791), an kreyòl ayisyen.",
+   "pd": "Wesley mouri depi plis pase yon syèk; prèch li yo nan domèn piblik."
+  },
+  "chrysostom": {
+   "name": "Jan Krizostòm",
+   "short": "Krizostòm",
+   "dates": "anviwon 347–407",
+   "list_title": "Prèch Krizostòm",
+   "lede": "Prèch Jan Krizostòm (anviwon 347–407), an kreyòl ayisyen.",
+   "pd": "Tradiksyon angle sa a nan domèn piblik.",
+   "en_text": "sou sit sa a, nan tradiksyon angle <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "Tradiksyon kreyòl la fèt apati tradiksyon angle sa a, li pa fèt dirèkteman sou orijinal grèk la."
+  },
+  "augustine": {
+   "name": "Ogisten nan Ipòn",
+   "short": "Ogisten",
+   "dates": "354–430",
+   "list_title": "Prèch Ogisten",
+   "lede": "Prèch Ogisten nan Ipòn (354–430), an kreyòl ayisyen.",
+   "pd": "Tradiksyon angle sa a nan domèn piblik.",
+   "en_text": "sou sit sa a, nan tradiksyon angle <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "Tradiksyon kreyòl la fèt apati tradiksyon angle sa a, li pa fèt dirèkteman sou orijinal laten an."
+  }
+ }
+}

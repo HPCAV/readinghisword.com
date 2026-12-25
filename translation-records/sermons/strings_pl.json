@@ -1,0 +1,116 @@
+{
+ "T": {
+  "study": "Studium Biblii",
+  "all": "Kazania po polsku",
+  "sermon_no": "Kazanie nr {0}",
+  "no": "Nr {0}",
+  "vol": "tom {0}",
+  "study_verse": "Studiuj fragment:",
+  "read_en": "Read in English",
+  "all_of": "{0} (wszystkie)",
+  "intro": "Życiorys",
+  "intro_of": "Życiorys: {0} →",
+  "back_all": "← Wszystkie kazania po polsku",
+  "source": "Źródło:",
+  "en_local": "tekst angielski: <a href=\"{0}\" hreflang=\"en\">na tej stronie, w brzmieniu pierwotnego wydania</a>",
+  "en_sc": "tekst angielski: <a href=\"{0}\" hreflang=\"en\">Spurgeon Center (spurgeon.org)</a>, według pierwotnego wydania",
+  "en_ccel": "tekst angielski: <a href=\"{0}\" hreflang=\"en\">Christian Classics Ethereal Library</a> (CCEL), według nieznacznie uwspółcześnionego wydania z 1998 roku",
+  "en_other": "Tekst angielski: <a href=\"{0}\" hreflang=\"en\">{1}</a>",
+  "en_other_default": "na tej stronie, w pierwotnym brzmieniu",
+  "ai": "Przekładu na język polski dokonał w grudniu 2026 roku dla ReadingHisWord.com Claude (sztuczna inteligencja firmy Anthropic). Chętnie przyjmiemy uwagi i poprawki. Przekład należy do domeny publicznej (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>).",
+  "bible": "Cytaty biblijne: <cite>Biblia Gdańska</cite> (1881; domena publiczna). Hymny w przekładzie własnym tej strony.",
+  "ai_short": "Przekład: Claude (sztuczna inteligencja).",
+  "more": "Kolejne kazania będą dodawane.",
+  "none_yet": "Te kazania są właśnie tłumaczone na język polski; będą się tu pojawiać w miarę ukończenia przekładu.",
+  "idx_title": "Kazania po polsku",
+  "idx_desc": "Kazania Spurgeona, Wesleya, Whitefielda, Augustyna i innych wielkich kaznodziejów w przekładzie na język polski; cytaty biblijne z Biblii Gdańskiej.",
+  "idx_lede": "Kazania wielkich kaznodziejów z dziejów Kościoła w języku polskim. Cytaty biblijne pochodzą z Biblii Gdańskiej.",
+  "in_lang": "{0} po polsku",
+  "sermon_desc": "{0}: kazanie na tekst {1}, w przekładzie na język polski.",
+  "sp_desc": "Kazanie nr {0} C. H. Spurgeona na tekst {1}, w przekładzie na język polski.",
+  "auth_desc": "{0} ({1}): kazania w przekładzie na język polski.",
+  "sp_src": "C. H. Spurgeon, <cite lang=\"en\">{0}</cite>, tom {1}, Londyn: Passmore &amp; Alabaster.",
+  "pager_aria": "Kazania",
+  "lab_sermon": "Kazanie nr {0}",
+  "lab_essay": "Rozprawa nr {0}",
+  "lab_chapter": "Rozdział {0}"
+ },
+ "PR": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "short": "Spurgeon",
+   "dates": "1834–1892",
+   "list_title": "Kazania Spurgeona",
+   "lede": "Kazania Charlesa Haddona Spurgeona (1834–1892) w języku polskim.",
+   "pd": "Spurgeon zmarł ponad sto lat temu; jego kazania należą do domeny publicznej."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "short": "Maclaren",
+   "dates": "1826–1910",
+   "list_title": "Kazania Maclarena",
+   "lede": "Kazania Alexandra Maclarena (1826–1910) w języku polskim.",
+   "pd": "Maclaren zmarł ponad sto lat temu; jego kazania należą do domeny publicznej."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "short": "Ryle",
+   "dates": "1816–1900",
+   "list_title": "Kazania Ryle’a",
+   "lede": "Kazania J. C. Ryle’a (1816–1900) w języku polskim.",
+   "pd": "Ryle zmarł ponad sto lat temu; jego kazania należą do domeny publicznej."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "short": "M’Cheyne",
+   "dates": "1813–1843",
+   "list_title": "Kazania M’Cheyne’a",
+   "lede": "Kazania Roberta Murraya M’Cheyne’a (1813–1843) w języku polskim.",
+   "pd": "M’Cheyne zmarł ponad sto lat temu; jego kazania należą do domeny publicznej."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "short": "Moody",
+   "dates": "1837–1899",
+   "list_title": "Kazania Moody’ego",
+   "lede": "Kazania D. L. Moody’ego (1837–1899) w języku polskim.",
+   "pd": "Moody zmarł ponad sto lat temu; jego kazania należą do domeny publicznej."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "short": "Whitefield",
+   "dates": "1714–1770",
+   "list_title": "Kazania Whitefielda",
+   "lede": "Kazania George’a Whitefielda (1714–1770) w języku polskim.",
+   "pd": "Whitefield zmarł ponad sto lat temu; jego kazania należą do domeny publicznej."
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "short": "Wesley",
+   "dates": "1703–1791",
+   "list_title": "Kazania Wesleya",
+   "lede": "Kazania Johna Wesleya (1703–1791) w języku polskim.",
+   "pd": "Wesley zmarł ponad sto lat temu; jego kazania należą do domeny publicznej."
+  },
+  "chrysostom": {
+   "name": "Jan Chryzostom",
+   "short": "Chryzostom",
+   "dates": "ok. 347–407",
+   "list_title": "Kazania Chryzostoma",
+   "lede": "Kazania Jana Chryzostoma (ok. 347–407) w języku polskim.",
+   "pd": "Ten przekład angielski należy do domeny publicznej.",
+   "en_text": "na tej stronie, w angielskim przekładzie z serii <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "Przekładu na język polski dokonano z tego przekładu angielskiego, a nie z greckiego oryginału."
+  },
+  "augustine": {
+   "name": "Augustyn z Hippony",
+   "short": "Augustyn",
+   "dates": "354–430",
+   "list_title": "Kazania Augustyna",
+   "lede": "Kazania Augustyna z Hippony (354–430) w języku polskim.",
+   "pd": "Ten przekład angielski należy do domeny publicznej.",
+   "en_text": "na tej stronie, w angielskim przekładzie z serii <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "Przekładu na język polski dokonano z tego przekładu angielskiego, a nie z łacińskiego oryginału."
+  }
+ }
+}

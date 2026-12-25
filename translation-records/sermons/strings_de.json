@@ -1,0 +1,116 @@
+{
+ "T": {
+  "study": "Bibelstudium",
+  "all": "Predigten auf Deutsch",
+  "sermon_no": "Predigt Nr. {0}",
+  "no": "Nr. {0}",
+  "vol": "Band {0}",
+  "study_verse": "Den Bibeltext studieren:",
+  "read_en": "Read in English",
+  "all_of": "{0} (alle)",
+  "intro": "Biografie",
+  "intro_of": "Biografie: {0} →",
+  "back_all": "← Alle Predigten auf Deutsch",
+  "source": "Quelle:",
+  "en_local": "Englischer Text: <a href=\"{0}\" hreflang=\"en\">auf dieser Website, im Wortlaut der Originalausgabe</a>",
+  "en_sc": "Englischer Text: <a href=\"{0}\" hreflang=\"en\">Spurgeon Center (spurgeon.org)</a>, im Wortlaut der Originalausgabe",
+  "en_ccel": "Englischer Text: <a href=\"{0}\" hreflang=\"en\">Christian Classics Ethereal Library</a> (CCEL), nach einer leicht modernisierten Ausgabe von 1998",
+  "en_other": "Englischer Text: <a href=\"{0}\" hreflang=\"en\">{1}</a>",
+  "en_other_default": "auf dieser Website, im ursprünglichen Wortlaut",
+  "ai": "Diese deutsche Übersetzung wurde im Dezember 2026 von Claude (einer KI von Anthropic) für ReadingHisWord.com angefertigt. Für Korrekturhinweise sind wir dankbar. Die Übersetzung ist gemeinfrei (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>).",
+  "bible": "Bibelzitate: <cite>Lutherbibel 1912</cite> (gemeinfrei). Die Liedstrophen wurden für diese Website übersetzt.",
+  "ai_short": "Übersetzt von Claude (einer KI).",
+  "more": "Weitere Predigten folgen nach und nach.",
+  "none_yet": "Diese Predigten werden zurzeit ins Deutsche übersetzt und erscheinen hier, sobald sie fertig sind.",
+  "idx_title": "Predigten auf Deutsch",
+  "idx_desc": "Predigten von Spurgeon, Wesley, Whitefield, Augustinus und anderen großen Predigern, ins Deutsche übersetzt; Bibelzitate nach der Lutherbibel 1912.",
+  "idx_lede": "Predigten der großen Prediger der Kirchengeschichte auf Deutsch. Die Bibelzitate folgen der Lutherbibel 1912.",
+  "in_lang": "{0} auf Deutsch",
+  "sermon_desc": "Predigt von {0} über {1}, ins Deutsche übersetzt.",
+  "sp_desc": "Predigt Nr. {0} von C. H. Spurgeon über {1}, ins Deutsche übersetzt.",
+  "auth_desc": "Predigten von {0} ({1}), ins Deutsche übersetzt.",
+  "sp_src": "C. H. Spurgeon, <cite lang=\"en\">{0}</cite>, Band {1}, London: Passmore &amp; Alabaster.",
+  "pager_aria": "Predigten",
+  "lab_sermon": "Predigt Nr. {0}",
+  "lab_essay": "Aufsatz Nr. {0}",
+  "lab_chapter": "Kapitel {0}"
+ },
+ "PR": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "short": "Spurgeon",
+   "dates": "1834–1892",
+   "list_title": "Predigten von Spurgeon",
+   "lede": "Predigten von Charles Haddon Spurgeon (1834–1892) auf Deutsch.",
+   "pd": "Spurgeon starb vor mehr als hundert Jahren; seine Predigten sind gemeinfrei."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "short": "Maclaren",
+   "dates": "1826–1910",
+   "list_title": "Predigten von Maclaren",
+   "lede": "Predigten von Alexander Maclaren (1826–1910) auf Deutsch.",
+   "pd": "Maclaren starb vor mehr als hundert Jahren; seine Predigten sind gemeinfrei."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "short": "Ryle",
+   "dates": "1816–1900",
+   "list_title": "Predigten von Ryle",
+   "lede": "Predigten von J. C. Ryle (1816–1900) auf Deutsch.",
+   "pd": "Ryle starb vor mehr als hundert Jahren; seine Predigten sind gemeinfrei."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "short": "M’Cheyne",
+   "dates": "1813–1843",
+   "list_title": "Predigten von M’Cheyne",
+   "lede": "Predigten von Robert Murray M’Cheyne (1813–1843) auf Deutsch.",
+   "pd": "M’Cheyne starb vor mehr als hundert Jahren; seine Predigten sind gemeinfrei."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "short": "Moody",
+   "dates": "1837–1899",
+   "list_title": "Predigten von Moody",
+   "lede": "Predigten von D. L. Moody (1837–1899) auf Deutsch.",
+   "pd": "Moody starb vor mehr als hundert Jahren; seine Predigten sind gemeinfrei."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "short": "Whitefield",
+   "dates": "1714–1770",
+   "list_title": "Predigten von Whitefield",
+   "lede": "Predigten von George Whitefield (1714–1770) auf Deutsch.",
+   "pd": "Whitefield starb vor mehr als hundert Jahren; seine Predigten sind gemeinfrei."
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "short": "Wesley",
+   "dates": "1703–1791",
+   "list_title": "Predigten von Wesley",
+   "lede": "Predigten von John Wesley (1703–1791) auf Deutsch.",
+   "pd": "Wesley starb vor mehr als hundert Jahren; seine Predigten sind gemeinfrei."
+  },
+  "chrysostom": {
+   "name": "Johannes Chrysostomus",
+   "short": "Chrysostomus",
+   "dates": "um 347–407",
+   "list_title": "Predigten von Chrysostomus",
+   "lede": "Predigten von Johannes Chrysostomus (um 347–407) auf Deutsch.",
+   "pd": "Die zugrunde liegende englische Übersetzung ist gemeinfrei.",
+   "en_text": "auf dieser Website, in der englischen Übersetzung der <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "Die deutsche Fassung wurde nach dieser englischen Übersetzung angefertigt, nicht nach dem griechischen Original."
+  },
+  "augustine": {
+   "name": "Augustinus von Hippo",
+   "short": "Augustinus",
+   "dates": "354–430",
+   "list_title": "Predigten von Augustinus",
+   "lede": "Predigten von Augustinus von Hippo (354–430) auf Deutsch.",
+   "pd": "Die zugrunde liegende englische Übersetzung ist gemeinfrei.",
+   "en_text": "auf dieser Website, in der englischen Übersetzung der <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "Die deutsche Fassung wurde nach dieser englischen Übersetzung angefertigt, nicht nach dem lateinischen Original."
+  }
+ }
+}

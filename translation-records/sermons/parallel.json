@@ -1,0 +1,100 @@
+{
+ "am": {
+  "show": "አሳይ፦",
+  "both": "ትርጉሙና እንግሊዝኛው",
+  "only": "ትርጉሙ ብቻ",
+  "h_tr": "አማርኛ (የእኛ ትርጉም)",
+  "h_en": "የእንግሊዝኛ ጽሑፍ"
+ },
+ "bn": {
+  "show": "দেখান:",
+  "both": "অনুবাদ ও ইংরেজি",
+  "only": "শুধু অনুবাদ",
+  "h_tr": "বাংলা (আমাদের অনুবাদ)",
+  "h_en": "ইংরেজি পাঠ"
+ },
+ "de": {
+  "show": "Anzeigen:",
+  "both": "Übersetzung und Englisch",
+  "only": "Nur Übersetzung",
+  "h_tr": "Deutsch (unsere Übersetzung)",
+  "h_en": "Englischer Text"
+ },
+ "fr": {
+  "show": "Afficher :",
+  "both": "Traduction et anglais",
+  "only": "Traduction seule",
+  "h_tr": "Français (notre traduction)",
+  "h_en": "Texte anglais"
+ },
+ "ha": {
+  "show": "Nuna:",
+  "both": "Fassara da Turanci",
+  "only": "Fassara kaɗai",
+  "h_tr": "Hausa (fassararmu)",
+  "h_en": "Rubutun Turanci"
+ },
+ "ht": {
+  "show": "Montre:",
+  "both": "Tradiksyon ak angle",
+  "only": "Tradiksyon sèlman",
+  "h_tr": "Kreyòl ayisyen (tradiksyon pa nou)",
+  "h_en": "Tèks angle"
+ },
+ "it": {
+  "show": "Mostra:",
+  "both": "Traduzione e inglese",
+  "only": "Solo traduzione",
+  "h_tr": "Italiano (nostra traduzione)",
+  "h_en": "Testo inglese"
+ },
+ "ln": {
+  "show": "Lakisa:",
+  "both": "Libongoli mpe Lingelesi",
+  "only": "Kaka libongoli",
+  "h_tr": "Lingala (libongoli na biso)",
+  "h_en": "Makomi ya Lingelesi"
+ },
+ "nl": {
+  "show": "Toon:",
+  "both": "Vertaling en Engels",
+  "only": "Alleen vertaling",
+  "h_tr": "Nederlands (onze vertaling)",
+  "h_en": "Engelse tekst"
+ },
+ "pl": {
+  "show": "Pokaż:",
+  "both": "Przekład i angielski",
+  "only": "Tylko przekład",
+  "h_tr": "Polski (nasz przekład)",
+  "h_en": "Tekst angielski"
+ },
+ "pt": {
+  "show": "Mostrar:",
+  "both": "Tradução e inglês",
+  "only": "Só a tradução",
+  "h_tr": "Português (nossa tradução)",
+  "h_en": "Texto em inglês"
+ },
+ "es": {
+  "show": "Mostrar:",
+  "both": "Traducción e inglés",
+  "only": "Solo la traducción",
+  "h_tr": "Español (nuestra traducción)",
+  "h_en": "Texto en inglés"
+ },
+ "ar": {
+  "show": "عرض:",
+  "both": "الترجمة والإنجليزية",
+  "only": "الترجمة فقط",
+  "h_tr": "العربية (ترجمتنا)",
+  "h_en": "النص الإنجليزي"
+ },
+ "ug": {
+  "show": "كۆرسىتىش:",
+  "both": "تەرجىمە ۋە ئىنگلىزچە",
+  "only": "پەقەت تەرجىمە",
+  "h_tr": "ئۇيغۇرچە (بىزنىڭ تەرجىمىمىز)",
+  "h_en": "ئىنگلىزچە تېكىست"
+ }
+}

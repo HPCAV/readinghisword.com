@@ -1,0 +1,116 @@
+{
+ "T": {
+  "study": "Boyekoli Biblia",
+  "all": "Masakoli na Lingala",
+  "sermon_no": "Lisakoli nimero {0}",
+  "no": "Nimero {0}",
+  "vol": "volume {0}",
+  "study_verse": "Yekola eteni:",
+  "read_en": "Read in English",
+  "all_of": "{0} (nyonso)",
+  "intro": "Lisolo ya bomoi na ye",
+  "intro_of": "Lisolo ya bomoi ya {0} →",
+  "back_all": "← Masakoli nyonso na Lingala",
+  "source": "Ewuti na:",
+  "en_local": "makomi ya Lingelesi: <a href=\"{0}\" hreflang=\"en\">na site oyo, na maloba ndenge ebimisamaki na ebandeli</a>",
+  "en_sc": "makomi ya Lingelesi: <a href=\"{0}\" hreflang=\"en\">Spurgeon Center (spurgeon.org)</a>, na maloba ndenge ebimisamaki na ebandeli",
+  "en_ccel": "makomi ya Lingelesi: <a href=\"{0}\" hreflang=\"en\">Christian Classics Ethereal Library</a> (CCEL), oyo ewuti na buku ebimisamaki na 1998, na Lingelesi oyo babongisaki mwa moke mpo na bato ya lelo",
+  "en_other": "Makomi ya Lingelesi: <a href=\"{0}\" hreflang=\"en\">{1}</a>",
+  "en_other_default": "na site oyo, na maloba na yango ya ebandeli",
+  "ai": "Claude (mayele ya masini, IA, ya Anthropic) nde abongolaki lisakoli oyo na Lingala na decembre 2026 mpo na ReadingHisWord.com. Soki omoni libunga, yebisa biso mpo tobongisa yango. Libongoli oyo epesami na bato nyonso (domaine public, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>).",
+  "bible": "Milongo ya Biblia: <cite>Mokanda na Bomoi</cite> (Biblica® Open Lingala Contemporary Bible © 2020 Biblica, Inc., CC BY-SA 4.0). Nzembo oyo bayembaka na Lingomba ebongolami na site oyo.",
+  "ai_short": "Claude (mayele ya masini, IA) nde abongolaki yango.",
+  "more": "Masakoli mosusu ekobakisama.",
+  "none_yet": "Masakoli oyo ezali kobongolama na Lingala; ekobima awa moko moko ntango ekosila.",
+  "idx_title": "Masakoli na Lingala",
+  "idx_desc": "Masakoli ya Spurgeon, Wesley, Whitefield, Augustine mpe bateyi minene mosusu, oyo ebongolami na Lingala; milongo ya Biblia ewuti na Mokanda na Bomoi.",
+  "idx_lede": "Masakoli ya bateyi minene ya lisolo ya Lingomba, na Lingala. Milongo ya Biblia ewuti na Mokanda na Bomoi.",
+  "in_lang": "{0} na Lingala",
+  "sermon_desc": "Lisakoli ya {0} likolo ya {1}, oyo ebongolami na Lingala.",
+  "sp_desc": "Lisakoli nimero {0} ya C. H. Spurgeon likolo ya {1}, oyo ebongolami na Lingala.",
+  "auth_desc": "Masakoli ya {0} ({1}), oyo ebongolami na Lingala.",
+  "sp_src": "C. H. Spurgeon, <cite lang=\"en\">{0}</cite>, volume {1}, Londres: Passmore &amp; Alabaster.",
+  "pager_aria": "Masakoli",
+  "lab_sermon": "Lisakoli nimero {0}",
+  "lab_essay": "Mokapo nimero {0}",
+  "lab_chapter": "Mokapo {0}"
+ },
+ "PR": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "short": "Spurgeon",
+   "dates": "1834–1892",
+   "list_title": "Masakoli ya Spurgeon",
+   "lede": "Masakoli ya Charles Haddon Spurgeon (1834–1892), na Lingala.",
+   "pd": "Spurgeon akufaki mibu koleka nkama moko eleki; masakoli na ye ezali ya bato nyonso (domaine public)."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "short": "Maclaren",
+   "dates": "1826–1910",
+   "list_title": "Masakoli ya Maclaren",
+   "lede": "Masakoli ya Alexander Maclaren (1826–1910), na Lingala.",
+   "pd": "Maclaren akufaki mibu koleka nkama moko eleki; masakoli na ye ezali ya bato nyonso (domaine public)."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "short": "Ryle",
+   "dates": "1816–1900",
+   "list_title": "Masakoli ya Ryle",
+   "lede": "Masakoli ya J. C. Ryle (1816–1900), na Lingala.",
+   "pd": "Ryle akufaki mibu koleka nkama moko eleki; masakoli na ye ezali ya bato nyonso (domaine public)."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "short": "M’Cheyne",
+   "dates": "1813–1843",
+   "list_title": "Masakoli ya M’Cheyne",
+   "lede": "Masakoli ya Robert Murray M’Cheyne (1813–1843), na Lingala.",
+   "pd": "M’Cheyne akufaki mibu koleka nkama moko eleki; masakoli na ye ezali ya bato nyonso (domaine public)."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "short": "Moody",
+   "dates": "1837–1899",
+   "list_title": "Masakoli ya Moody",
+   "lede": "Masakoli ya D. L. Moody (1837–1899), na Lingala.",
+   "pd": "Moody akufaki mibu koleka nkama moko eleki; masakoli na ye ezali ya bato nyonso (domaine public)."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "short": "Whitefield",
+   "dates": "1714–1770",
+   "list_title": "Masakoli ya Whitefield",
+   "lede": "Masakoli ya George Whitefield (1714–1770), na Lingala.",
+   "pd": "Whitefield akufaki mibu koleka nkama moko eleki; masakoli na ye ezali ya bato nyonso (domaine public)."
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "short": "Wesley",
+   "dates": "1703–1791",
+   "list_title": "Masakoli ya Wesley",
+   "lede": "Masakoli ya John Wesley (1703–1791), na Lingala.",
+   "pd": "Wesley akufaki mibu koleka nkama moko eleki; masakoli na ye ezali ya bato nyonso (domaine public)."
+  },
+  "chrysostom": {
+   "name": "John Chrysostom",
+   "short": "Chrysostom",
+   "dates": "c. 347–407",
+   "list_title": "Masakoli ya Chrysostom",
+   "lede": "Masakoli ya John Chrysostom (c. 347–407), na Lingala.",
+   "pd": "Libongoli oyo ya Lingelesi ezali ya bato nyonso (domaine public).",
+   "en_text": "na site oyo, na libongoli ya Lingelesi ya <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "Libongoli oyo ya Lingala esalemaki na nzela ya libongoli wana ya Lingelesi, kasi na makomi ya ebandeli ya Greki te."
+  },
+  "augustine": {
+   "name": "Augustine of Hippo",
+   "short": "Augustine",
+   "dates": "354–430",
+   "list_title": "Masakoli ya Augustine",
+   "lede": "Masakoli ya Augustine of Hippo (354–430), na Lingala.",
+   "pd": "Libongoli oyo ya Lingelesi ezali ya bato nyonso (domaine public).",
+   "en_text": "na site oyo, na libongoli ya Lingelesi ya <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "Libongoli oyo ya Lingala esalemaki na nzela ya libongoli wana ya Lingelesi, kasi na makomi ya ebandeli ya Latin te."
+  }
+ }
+}

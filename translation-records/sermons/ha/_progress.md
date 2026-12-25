@@ -1,0 +1,278 @@
+# Hausa sermons pack1: progress
+
+- Sermons done: 133 of 133 (complete)
+- tools/check.py on the whole folder: checked 133, with problems 0
+- Scripture copied by script from bible/hausa (HCB), so quotations keep the HCB's own spelling (’ya’ya, Ubangiji) and its few misprints.
+
+Ids: spurgeon-0001, spurgeon-0003, spurgeon-0004, spurgeon-0005, spurgeon-0007, spurgeon-0015, spurgeon-0018, spurgeon-0026, spurgeon-0030, spurgeon-0034, spurgeon-0039, spurgeon-0041, spurgeon-0044, spurgeon-0050, spurgeon-0052, spurgeon-0054, spurgeon-0060, spurgeon-0066, spurgeon-0073, spurgeon-0075, spurgeon-0077, spurgeon-0084, spurgeon-0095, spurgeon-0101, spurgeon-0106, spurgeon-0107, spurgeon-0126, spurgeon-0127, spurgeon-0130, spurgeon-0131, spurgeon-0132, spurgeon-0138, spurgeon-0139, spurgeon-0141, spurgeon-0173, spurgeon-0176, spurgeon-0178, spurgeon-0181, spurgeon-0182, spurgeon-0187, spurgeon-0207, spurgeon-0227, spurgeon-0228, spurgeon-0233, spurgeon-0241, spurgeon-0242, spurgeon-0251, spurgeon-0279, spurgeon-0303, spurgeon-0318, spurgeon-0328, spurgeon-0349, spurgeon-0350, spurgeon-0369, spurgeon-0373, spurgeon-0408, spurgeon-0411, spurgeon-0430, spurgeon-0442, spurgeon-0460, spurgeon-0501, spurgeon-0530, spurgeon-0531, spurgeon-0553, spurgeon-0582, spurgeon-0592, spurgeon-0619, spurgeon-0621, spurgeon-0651, spurgeon-0710, spurgeon-0844, spurgeon-0848, spurgeon-0897, spurgeon-0964, spurgeon-1006, spurgeon-1024, spurgeon-1060, spurgeon-1064, spurgeon-1162, spurgeon-1199, spurgeon-1234, spurgeon-1239, spurgeon-1435, spurgeon-1503, spurgeon-1682, spurgeon-1896, spurgeon-1910, spurgeon-2013, spurgeon-2033, spurgeon-2084, spurgeon-2208, spurgeon-2558, spurgeon-3278, augustine-0006, augustine-0019, augustine-0053, augustine-0067, augustine-0092, chrysostom-0050, chrysostom-1002, chrysostom-1027, chrysostom-2001, chrysostom-4015, maclaren-0867, maclaren-0914, maclaren-1097, maclaren-1144, maclaren-1236, mcheyne-0001, mcheyne-0005, mcheyne-0013, mcheyne-0104, mcheyne-0143, moody-0001, moody-0003, moody-0004, moody-0046, moody-0052, ryle-0401, ryle-0403, ryle-0411, ryle-0512, ryle-0705, wesley-0001, wesley-0002, wesley-0005, wesley-0043, wesley-0045, whitefield-0002, whitefield-0021, whitefield-0023, whitefield-0046, whitefield-0049
+
+## For whoever builds the pages
+- spurgeon-1064 and spurgeon-1199: the English source carries stray site markup such as [p class="sermon-meta"] at the start of some paragraphs; it is kept as it stands.
+- Many sources end with site text (source credit, "← No. … All sermons … →"); translated or kept so that the paragraph numbers match.
+- spurgeon-0460: page markers and advertising of the scanned website are paragraphs of the source.
+- spurgeon-1435 and spurgeon-2013: the English @title is only the number ("NO. 1,435", "2013"); a real title may be wanted.
+
+## Vocabulary choices the site owner may want a Hausa-speaking pastor to confirm
+- justification kuɓutarwa (HCB); Lord's Supper Cimar Ubangiji (HCB); Trinity Triniti; person of the Trinity Taliki; predestination ƙaddarawar Allah; Baptist stays Baptist; the LORD in the preacher's own words UBANGIJI, "Jehovah" said as a name Yahweh; Calvary Kalbari.
+
+## Passages of doubt
+- spurgeon-0001 ¶1: "vain man would be wise… wild ass’s colt" (Job 11:12) kept as the preacher's paraphrase; the HCB wording differs sharply.
+- spurgeon-0001 ¶28: "Edom shall be a prey", "Howl Ashdod" kept as his own loose wording; no single verse has it.
+- spurgeon-0003 ¶11, ¶13, ¶19, ¶21, ¶25: the source has only the numeral (headings lost); bare numerals kept.
+- spurgeon-0003 ¶29: "I will rejoice over them… betrothed thee" follows the HCB's "ke" (Zep 3:17, Hos 2:19); "everlasting lovingkindness" is his own addition to the HCB wording.
+- spurgeon-0004 ¶13: "It was not to make the Father's love towards his people" is broken in the source; read as "it was not to make the Father love his people".
+- spurgeon-0004 ¶18: "for—forever" stammer rendered “har—har aba—har abada”.
+- spurgeon-0005 title, ¶11-29: HCB has "Mai Taimako" (Helper); the preacher's "Comforter" is Mai Ta’azantarwa in his own sentences, joined to Mai Taimako in the title and ¶6.
+- spurgeon-0005 ¶28: the call-justify-sanctify-glorify chain is his own expansion of Romawa 8:30, so not in HCB wording.
+- spurgeon-0015 ¶9: the English breaks off at "be Bible"; completed as "ku zama masu binciken Littafi Mai Tsarki" (be Bible-searchers).
+- spurgeon-0015 ¶12: "three R's" rendered as three F words (Fāɗuwa, Fansa, Farkon sabuwar rayuwa) to keep the device.
+- spurgeon-0015 ¶25: "no place without a gleam of hope" is garbled in the English; read as "a place without a gleam of hope".
+- spurgeon-0015 ¶3-26: the HCB of Hosea 8:12 has "abubuwa masu yawa" (many things) where he argues from "great things"; the sentences around the quotation carry "manyan abubuwa".
+- spurgeon-0015 ¶32-43: old obscure verses rendered by sense.
+- spurgeon-0018 ¶8: the point about "our Lord" in the Syriac version is his own wording; the HCB has only "ya" (he) in Mat 28:6.
+- spurgeon-0018 ¶65: English scan "From Christ's tremendous curse" read as "from sin's tremendous curse" (Toplady's line).
+- spurgeon-0026 ¶13: "held up their imperfections to radicals" read as "to ridicule"; "he will not say, Depart" read as "will he not say".
+- spurgeon-0026 ¶15: "when the gospel was to thee—when" lacks words; supplied "a savour of life" from the context.
+- spurgeon-0026 ¶19: "I must , and suppose each of you" lacks a word; read as "I must perish too".
+- spurgeon-0026 ¶25: "sendest in the feet of the ox or the ass" (Isa 32:20) rendered loosely as sowing by every stream and letting ox and ass tread there.
+- spurgeon-0030 ¶4: he argues from "his Spirit" and "formed" (Job 26:13); the HCB has "numfashinsa" and "ya soke", kept in the quote, with "Ruhun Allah, numfashinsa" in his own sentence.
+- spurgeon-0030 ¶29: Psa 110:3 "willing in the day of my power" differs in the HCB (army willing on the day of battle); his sense is given in the clause after the quote.
+- spurgeon-0034 ¶5: Hos 13:9 "In me is thy help found" is not a clause in the HCB; quoted as "mai taimakonku" with his sense in prose.
+- spurgeon-0039 ¶46: HCB Isa 45:22 has "Ku juyo gare ni" (turn), not "look"; the minister's "Look, look, look" is carried by "Ka duba" in the prose after the verse.
+- spurgeon-0039 ¶50: "Look to the mountain" (Gen 19:17) follows the HCB "Ku gudu zuwa cikin duwatsu".
+- spurgeon-0041 ¶15: HCB Isa 45:10 reads "Me ka manta?" for "What hast thou begotten?" (apparently a misprint); that half is given as indirect speech in the preacher's own words, the second half quoted.
+- spurgeon-0041 ¶39: HCB Hos 13:9 lacks "in me is thy help" as a separate clause; the thought is carried by the sentence before the verse.
+- spurgeon-0041 ¶52: Spurgeon says "the four Syrians" (2Ki 7 has four lepers of Israel); rendered neutrally "mutanen nan huɗu".
+- spurgeon-0044 ¶5: HCB Act 26:28 has no "almost"; the verse is quoted and "saura kaɗan" is carried by the prose around it.
+- spurgeon-0044 ¶7: garbled source "the guilding which displays the paint which decorates" rendered as a gold wash that makes the outer paint shine.
+- spurgeon-0050 ¶17: HCB Jhn 16:13 reads "zuwa ga" (to), not "into"; the to/into contrast is carried by the preacher's own words around the quotation.
+- spurgeon-0050 ¶28: the emphasis "all truth" / "all truth" (unity, universality) is lost in the plain-text source; carried by "zamansa ɗaya" / "zamansa duka".
+- spurgeon-0052 ¶2-¶4, ¶11-¶12, ¶18-¶19: emphasised words split into their own paragraphs in the source; the split is kept.
+- spurgeon-0052 ¶39: the source ends abruptly at "IT IS SO."; translated as given.
+- spurgeon-0054 ¶9: "At 34 years of age" is the source's figure and is kept.
+- spurgeon-0060 ¶1, ¶21-¶27: HCB Isa 45:22 reads "Ku juyo gare ni" (turn to me), not "look"; the preacher's own "Look!" is rendered "Duba!" around the unchanged verse.
+- spurgeon-0060 ¶22: HCB Psa 25:11 reads "ko da yake mai girma ne" (although it is great), not "for"; the preacher's sentences around it carry the argument.
+- spurgeon-0060 ¶23: the source says Naaman came to Elijah (2 Kings 5 has Elisha); the preacher's name Iliya is kept.
+- spurgeon-0060 ¶23: "Four letters, and two of them alike" (look) cannot be said of "Duba"; rendered "four letters, and two of them vowels".
+- spurgeon-0066 ¶8: the source says "hoary Elijah stretched himself upon the dead child" (the seven sneezes are Elisha's, 2 Kings 4); the preacher's name Iliya is kept.
+- spurgeon-0066 ¶86: the source's "Meander" is read as the poet Menander.
+- spurgeon-0066 ¶90: HCB 1Co 15:53 is printed "mai ruɓa yă maye wa mai ruɓan nan" (apparently for "marar ruɓa"); copied as printed.
+- spurgeon-0073 ¶3: the preacher stresses the word "me" in "Thou God seest me"; the HCB has it as a suffix, so the stress is laid on "ganina".
+- spurgeon-0075 ¶4: the source prints "if they had had some doctrine to uphold"; the sense requires "had not had", and it is rendered so.
+- spurgeon-0075 ¶8: "It was the man of their right hand" is an obscure idiom; rendered "abokiyar shawara ta hannun damarsu".
+- spurgeon-0077 ¶1: the HCB reads "da kuɗina" (with my money) for "with mine own"; the quotation is kept and his own sentences say "da nasa".
+- spurgeon-0077 ¶22: of the preacher who is "all doctrine" the source says "God hath not given him the gift of doctrine"; rendered as it stands.
+- spurgeon-0084 ¶19-24: the HCB has “gaba ɗaya” for “to the uttermost”; the sense of an outer limit is carried by “har iyakar ƙarshe” in the preacher's own sentences.
+- spurgeon-0095 ¶20: his merged quotation (Heb 10:19 + 4:16) is given as HCB slices of both verses.
+- spurgeon-0095 ¶7: HCB Num 29:7 reads “Ba za ku ci abinci ba” for “ye shall afflict your souls”; kept as printed.
+- spurgeon-0101 ¶42: "running in the very track ... marked" and "reins" passage: the English is long and partly rhetorical; rendered as horses on the same circuit as if the Almighty still held the reins.
+- spurgeon-0106 ¶1: "endeavoured to prove ... that God will 'clear the guilty,' and will by no means 'punish iniquity'": his inversion of Exo 34:7, rendered as his own words with only the three nouns quoted.
+- spurgeon-0106 ¶1: Psa 9:17 HCB has "kabari" (grave) where he argues from "hell"; HCB text kept.
+- spurgeon-0106 ¶8: English scan has words missing ("but an away of that which is the cause of the defilement"); the evident sense supplied (uprooting the weed, not sweeping off one day's dirt but removing its cause).
+- spurgeon-0107 ¶18: Heb 11 roll-call is partly Spurgeon's paraphrase; Sarah, Moses, Red Sea and Rahab items are his wording, not quoted HCB.
+- spurgeon-0107 ¶27: "nautilus" described as a small shelled sea creature with sails; Cuffey's dialect rendered as plain simple Hausa.
+- spurgeon-0107 ¶34: "Faith is the father of holiness" rendered "uwar tsarki" (mother), since bangaskiya is feminine.
+- spurgeon-0126 ¶13: "I have taken away the handwriting of ordinances" is in Christ's mouth, first-person echo of HCB Col 2:14, not a quotation.
+- spurgeon-0126 ¶43: "maintruck" described as a round plate (faifai) at the top of the mast.
+- spurgeon-0127 @text/¶2: HCB Eph 2:1 has no "hath he quickened"; the thought is carried in the preacher's own sentence in ¶2.
+- spurgeon-0130 ¶8: the preacher gives Act 8:23 to Paul (it is Peter's word); kept "Bulus" as he said it.
+- spurgeon-0130 ¶8: the scan reads "what is consistent with the sound judgment ... can not be consistent with the Word of God"; read as "what is not consistent".
+- spurgeon-0130 ¶18: scan drops a word in "wilt thou dare the hand of?"; read as "the hand of God".
+- spurgeon-0131 ¶2: Gill's point about "one more letter" in the original word is given generally, with no Hebrew.
+- spurgeon-0131 ¶29: "the white feather" rendered "farin gashin nan na matsorata" (the white feather of cowards).
+- spurgeon-0132 ¶13: "camomile" kept as a name with "ganyen nan" (that herb); no common Hausa name known.
+- spurgeon-0138 ¶4: Spurgeon names Elijah's servant "Gehazi" (Elisha's servant); kept as he says it.
+- spurgeon-0138 ¶6: "Payne" of the source is read as Thomas Paine and spelled Paine.
+- spurgeon-0139 ¶9: he quotes Psa 9:17 for hell; the HCB has "kabari" (grave), so the sentence after it names jahannama.
+- spurgeon-0141 ¶19: he quotes a blend of Ezekiel 18:32 and 33:11; given as the HCB text of 33:11.
+- spurgeon-0141 ¶25: the closing quotation marks around Christ's speech (“Smite as sternly…”) are garbled in the scan; the speech is ended at “no sinner now”.
+- spurgeon-0173 ¶22: scan has “let this cross pass from me”; given as the HCB text of Matthew 26:39 (cup).
+- spurgeon-0173 ¶29: Owen's “Roman” and “Catholic” wordplay (Catholic = universal) is only faint in Hausa.
+- spurgeon-0176 ¶4: scan has “spending your life righteously”; read as “riotously”, as the contrast requires.
+- spurgeon-0176 ¶12: the speech opened in ¶7 has no closing mark in the scan; closed before “Well, poor soul”.
+- spurgeon-0176 ¶18: “Thy sins, which are many, are all forgiven” (Luke 7:47 altered to “thy”) is given as his own words, since the HCB verse speaks of “her”; likewise spurgeon-0178 ¶14.
+- spurgeon-0178 ¶8: “Bury the dead out of my sight” (Genesis 23:4) is given as his own words; the HCB has no “out of my sight”.
+- spurgeon-0181 ¶33: “Then went all Judea…” is given as the HCB text of Matthew 3:5-6, which has “people from … all Judea”, so his point about “all” is carried partly by the sentence around it.
+- spurgeon-0181 ¶33: 1 John 5:19 “wicked one” follows the HCB (“Mugun”).
+- spurgeon-0182 ¶14, ¶20: quotation marks are garbled in the scan; speeches are closed where the sense requires.
+- spurgeon-0182 ¶14: “draw me and I will run after thee” is given as the HCB text of Song of Songs 1:4 (“take me away, let us run”).
+- spurgeon-0187 ¶25: "Three per Cents" (government stock) described as money lent to the government at three in a hundred.
+- spurgeon-0207 ¶19: the oath "As I live…" mixes Ezk 33:11 and 18:32; given wholly from Ezekiyel 33:11 (HCB).
+- spurgeon-0207 ¶21: "as high as Huntingdon" kept with the source's spelling (probably William Huntington).
+- spurgeon-0207 ¶22: quotation marks misplaced in the scan ("Lord, I could not be saved anyhow…"); closed after "anyhow", reopened at "Ye knew your duty".
+- spurgeon-0227 ¶32: the publishers' bracketed note about the omitted anecdote belongs to the source and is translated with its brackets.
+- spurgeon-0228 ¶3: quotation marks in the Judson anecdote are broken in the scan; nested consistently.
+- spurgeon-0228 ¶10-11: the scan has no head "3."; numbering kept as printed (2., 4., 5.).
+- spurgeon-0228 ¶27: the martyr's "old version" of Rom 8:1 ("no damnation") is given in the HCB wording; "hukuncin hallaka" carries his point around it.
+- spurgeon-0233 ¶29: "Christ came to save such as you are" after "Go your way" (probably "came not"); translated as printed.
+- spurgeon-0241 ¶26: source says Galatians 5, 15th verse, but the words are verse 13; "goma sha biyar" kept, text of 5:13 quoted.
+- spurgeon-0241 ¶32: "Come let us at the sovereignty" lacks a verb; read as "let us wonder at".
+- spurgeon-0242 ¶4: "The painted harlotries of that which, Madam Bubble, the world can see" is garbled in the English; rendered as the painted harlotry of Madam Bubble, which is what the world can see.
+- spurgeon-0242 @text, ¶1, ¶10, ¶11: the HCB of 1 Peter 2:7 says "this stone is precious", not "he is precious"; the HCB is quoted, the prose says Christ is precious.
+- spurgeon-0251 ¶9: David's "all my salvation, and all my desire" (2 Samuel 23:5) is worded otherwise in the HCB; the HCB is quoted for the covenant and the phrase follows in the preacher's own words.
+- spurgeon-0279 ¶32: the pun on English "let" (allow / hinder) is carried by Hausa “bari”, which both permits and, shouted, stops someone; 2 Thessalonians 2:7 is quoted from the HCB (“he who hinders”).
+- spurgeon-0279 ¶4 and throughout: “whosoever will” is “duk mai bukata” in the HCB (desires/needs); the prose around it speaks of so and nufi (the will).
+- spurgeon-0303 ¶3, ¶10: the HCB of Deuteronomy 10:15 has “duk da haka” (yet) for the KJV “only”, and 10:16 has “restrain your hearts” for “circumcise”; the freeness argument is hung on “duk da haka”.
+- spurgeon-0303 ¶10: the digit “1” in “in myself 1 ne'er can find” is a scan error for “I” and was dropped.
+- spurgeon-0303 ¶18: “Now, my friends, you believe it” read as the preacher's words, “No, we don't” as the crowd's implied reply.
+- spurgeon-0303 ¶22: the sailor's offensive song name is given as a description (a show song imitating black people).
+- spurgeon-0318 @text and throughout: the HCB of 2 Corinthians 5:18 reads “all this is from God”; it is quoted at the text and ¶3, while the refrain “all things are of God” is in the preacher's own words.
+- spurgeon-0318 ¶30: the Welsh shout “Gogoniant” is rendered by its meaning, “Glory”.
+- spurgeon-0328 ¶5: “every day brings neither its need or its trouble” read as “either its need or its trouble”.
+- spurgeon-0328 ¶6: “coolly, and fervently” read as “coolly, and not fervently”.
+- spurgeon-0328 ¶9: “his poor hut. favoured creature-man” read as “his poor but favoured creature, man”.
+- spurgeon-0328 ¶11, ¶15: the digit “1” is a scan error for “I” and was dropped.
+- spurgeon-0328 ¶14: the HCB of Isaiah 45:11 is a rebuking question, not an invitation; the thought is given as indirect speech, not quoted. “lift up your ears silently” read as “heart”.
+- spurgeon-0328 ¶16: the HCB of Psalm 25:11 has “although it is great” for “for it is great”; the HCB is quoted.
+- spurgeon-0350 ¶1: the epitaph's "he made heaven debtor to mercy" is obscure; rendered literally (he made heaven owe a debt to mercy).
+- spurgeon-0350 ¶9: the KJV clause "or thrust through with a dart" (Heb 12:20) is not in the HCB; given as the preacher's own words after the quotation.
+- spurgeon-0373 ¶17: the source prints "10,00 talents" (for 10,000); digits kept as printed.
+- spurgeon-0373 ¶22: he argues 1Co 3:6 has no "but", yet the HCB (like the KJV) has "amma"; his own wording is translated, not quoted from the HCB.
+- spurgeon-0373 ¶9: scan junk characters after "safe to you" read as a dash.
+- spurgeon-0373 @text: the source gives no reference; "Romawa 3:25" (from ¶1) added.
+- spurgeon-0408 ¶12: "O wheel!" (Ezekiel 10:13) is given in the HCB wording, "the whirling wheels" (da’irorin guguwa).
+- spurgeon-0411 ¶2: "In Calvin's advice to Omit" is garbled in the scan; rendered as Calvin's explanation of the second commandment.
+- spurgeon-0411 ¶12: Ezekiel 16:21 in the HCB reads "delivered them to the idols" and does not name the fire; the fire and Molek stand in the sentence around it.
+- spurgeon-0442 ¶10: Daniel 4:35 is cut off in the HCB file (only “Dukan mutanen duniya”), so Nebuchadnezzar's words are given as reported speech, not as a quotation.
+- spurgeon-0442 ¶19: the English scan has "first of Thessalonians, fourteenth chapter"; rendered as chapter 4 (1Th 4:3). John is supplied for "the sixth chapter, and thirty-ninth verse", where the English names no book.
+- spurgeon-0442 ¶14: "You will say, I have not had a very long life" is unclear in the scan; read as the hearers' objection, answered by the preacher.
+- spurgeon-0460 ¶2, ¶4, ¶8, ¶14-18: page markers and advertising of the scanned website, not Spurgeon's words; kept as paragraphs in Hausa, the site may want to drop them.
+- spurgeon-0460 ¶5, ¶6, ¶9-13: website page markers ("SermonIndex.net | Page 3" etc.) stuck to the end of the paragraphs were left out.
+- spurgeon-0460 ¶11: "escape from your lives" read as "escape for your lives".
+- spurgeon-0460 ¶5: his remark on the two Greek words for repentance is rendered “canja tunani” and “damuwa ta bayan aikatawa”.
+- spurgeon-0501 ¶8-42: the argument rests on "freely"; the HCB of Hosea 14:4 has "a sake", used throughout and explained beside "kyauta".
+- spurgeon-0501 ¶20: "washed our roses" read as "robes"; ¶30: "the son of Hinnom" read as the Valley of Hinnom.
+- spurgeon-0501 ¶32: "beneath an Alp" given as a mountain high as the clouds.
+- spurgeon-0530 ¶20: "that Mary whom Jesus had forgiven" left as unspecified as in the English (Maryamun nan)
+- spurgeon-0531 ¶5: "To convince and to condemn is all the law can do" taken as a hymn line quoted in running prose
+- spurgeon-0553 ¶14: Spurgeon's own glosses stand inside his quotation of Deu 32:39; the HCB words are quoted and his glosses follow outside the quotation marks.
+- spurgeon-0582 ¶9-10, ¶43-44: the scan breaks a sentence between two paragraphs; the break is kept in the Hausa.
+- spurgeon-0582 ¶54, 57, 60: the HCB of Ezk 37:9 has "corners" and "breath", not "winds"; the sentences around the quotation follow it.
+- spurgeon-0592 ¶26: stray scan digit “1” (for “I”) dropped.
+- spurgeon-0592 ¶30-31: the HCB of Eph 1:13 has no “trusted”; his remark on the KJV's italic word is given as a remark on the English translators.
+- spurgeon-0619 ¶54: the English says “Elijah” multiplied the widow's oil (2 Kings 4 has Elisha); kept as Iliya.
+- spurgeon-0619 ¶67: the preacher's own bracketed [NOTE] is source text; translated as [SANARWA—…].
+- spurgeon-0621 ¶17: "blood of God" (Acts 20:28) kept as prose without quotation marks; the HCB reads "da jininsa".
+- spurgeon-0621 ¶58: he cites Hebrews 9:14 for words closer to Hebrews 13:12; kept as he says.
+- spurgeon-0651 ¶3, ¶62: the HCB of Job 8:13 has "waɗanda ba su da Allah", not "hypocrite"; the word munafuki is carried by the sentences around it.
+- spurgeon-0651 ¶29: the "modern goddess, Charity" rendered "Yarda da Kowa" (easy tolerance), not love.
+- spurgeon-0710 ¶16: he recites Daniel 4:35; the HCB file breaks off after "Dukan mutanen duniya", so the words are translated as his own prose.
+- spurgeon-0710 ¶42-43: one sentence runs across two paragraphs in the source; the split is kept.
+- spurgeon-0844 ¶4: "Accepted in the Beloved" (Ephesians 1:6) translated as his phrase; the HCB has no such wording.
+- spurgeon-0844 ¶12: the KJV reading of 2 Peter 1:1 is described in prose; the HCB already reads "Allahnmu da Mai Cetonmu".
+- spurgeon-0848 ¶27-28: the source runs the hymn on in single lines; kept so, with capitals marking the verse lines.
+- spurgeon-0848 ¶55: “Your sins, which are many, are forgiven you” given as his own words, since HCB Luk 7:47 speaks of “her”.
+- spurgeon-0897 ¶7: “The Son of Righteousness sets upon Calvary” read as “Sun of Righteousness”.
+- spurgeon-0897 ¶23: “no reason why you … should not subside into mere talkers” read as “no reason why you should”.
+- spurgeon-0964 ¶55: Psa 7:11 in the HCB lacks “with the wicked”; the Bible text is kept as it stands.
+- spurgeon-1006 ¶2-¶32: the English scan has lost line beginnings and many words; read from context (heads in ¶4, ¶12, ¶16, ¶21, ¶25; closing questions of ¶23). Page scraps “1, 06-7. 458” (¶2) dropped.
+- spurgeon-1006 ¶27-28: page heading “Christ is all. 465” in the middle of a sentence; rendered as it stands on its own ¶ lines, and ¶29 made a full sentence.
+- spurgeon-1006 ¶32: “heaven is spelt with the five letters that make up the word Jesus”;  since “Yesu” has four letters, the number is left out.
+- spurgeon-1006 ¶47: “iii., and iv. 1 —(5.” read as Colossians 3 and 4:1-6.
+- spurgeon-1006 ¶48: source breaks off at “received by C.”; completed as C. H. Spurgeon.
+- spurgeon-1024 ¶7: running page header "THE THRONE OF GRACE." inside the paragraph dropped.
+- spurgeon-1024 ¶49: the letter breaks off at "Brethren," in the scan; left broken off in the Hausa.
+- spurgeon-1060 ¶41: "callow principles" read as raw, unformed first principles (ɗanyun ƙa’idodi).
+- spurgeon-1064 ¶3: English garbled (“By grace are ye ii. 2:8.”); read as “By grace are ye saved.” — Ephesians 2:8.
+- spurgeon-1064 ¶5: “Try it! Venture on no ceremonies”: possibly a scan error for another phrase; rendered as printed, as an ironic challenge.
+- spurgeon-1064 ¶5: “Grace, grace unto it!” (Zec 4:7): the HCB reads “Allah yă yi masa albarka!”; kept as the preacher's own words because he argues from “grace”.
+- spurgeon-1162 ¶1, ¶4: the HCB has “ta warkar da kai” (healed) at Luke 18:42, not “saved”; the sentences around it carry his point.
+- spurgeon-1199 ¶3: garbled “He had there prayed, strength and” read as “there he had prayed, and found strength and comfort”.
+- spurgeon-1199 ¶27: “Matthew, 87th Terse” (scan) read as Matthew, verse 37.
+- spurgeon-1199 ¶7, ¶12: page-header junk (“THE AGONY IN 5^1”, “592”) dropped; other stray digits in this sermon are scan errors inside words.
+- spurgeon-1234 ¶4: garbled text line given as the whole of Matthew 25:32.
+- spurgeon-1234 ¶30: garbled last line of the poem read as “the earth and heaven before thee pass away”.
+- spurgeon-1234 ¶43, ¶51: page-header junk (“THE 285”, “SEPARATION. 287”) dropped.
+- spurgeon-1239 ¶33: scan junk after "the bud of perfection" (closing lines, hymn notice, book advert, a fragment of another sermon on Isa 44:23, then a second copy of the ending) dropped; the closing lines stand in ¶34-37.
+- spurgeon-1239 ¶6: "Let this us text in an apologetic manner" read as "Let us use this text…".
+- spurgeon-1435 @title: the source has only "NO. 1,435" as title; rendered "Lamba 1,435".
+- spurgeon-1435 ¶22: “pates,” or pater (garbled Greek) rendered once as “pater”.
+- spurgeon-1503 ¶6: end damaged in the scan ("Sound the [...] h day"); read as bell, holy food, the Lord's day.
+- spurgeon-1503 ¶7: opening lines cut off in the scan; words restored from the context.
+- spurgeon-1503 ¶12: stray "PULPIT." (page heading) dropped.
+- spurgeon-1503 ¶25: source has "Psalm 97 —112" (perhaps Psalm 119:97-112); kept as Zabura 97-112.
+- spurgeon-1503 ¶26: source is cut off after "119 (Song"; kept so.
+- spurgeon-1682 ¶24: pun on "every stop except the full one" rendered as an organ with no stop for silence.
+- spurgeon-1682 ¶46: HCB Hos 12:4 has "spoke with him", not "with us"; the sentence around it carries his point.
+- spurgeon-1896 ¶40: "He bore... Of all natural and spiritual comfort and his distress was utter" is damaged in the scan; read as "he was bereft of all comfort".
+- spurgeon-1896 ¶50: Ezk 21:27 "Overturn" is "Hallaka!" (destroy) in the HCB; the sentence after it carries "overturned" (kifar).
+- spurgeon-1910 ¶4: "A sacred tenderness the obstinate when" lacks its verb; read as "came over the obstinate".
+- spurgeon-1910 ¶27: "The sinless one was made to sin" read as "was made to be sin".
+- spurgeon-1910 ¶42: "never met with one man whom he has restored to yea and drunkards" is damaged; read as "never met one such man, but I have met men he restored, yea, drunkards".
+- spurgeon-1910 ¶47: "2 Vor. iv. and 5." read as 2 Corinthians 4 and 5.
+- spurgeon-2013 whole: the refrain rests on the KJV "mouth of the Lord" (Isa 1:20); the HCB has “Ni Ubangiji na faɗa”, quoted at the text and heads, the refrain in prose is "bakin Ubangiji ne ya faɗa".
+- spurgeon-2013 ¶5: "God we do not ask tolerance" is damaged; read as "For God we do not ask tolerance".
+- spurgeon-2033 ¶5-¶21: the sermon rests on "Stand in awe" (Psa 4:4); the HCB has “Cikin fushinku kada ku yi zunubi”, quoted once, the awe is carried in the preacher's own prose.
+- spurgeon-2033 ¶28-¶29: "personal benefit; but it will be wise to lay aside" lacks its object; read as "lay these aside".
+- spurgeon-2033 ¶70: the source breaks off at "upon the"; completed as "upon the earth" (Job 19:25).
+- spurgeon-2084 ¶16: "1 say not this" read as "I say not this" (hence the "digits missing 1" flag).
+- spurgeon-2084 ¶69: his play on "without controversy" (1Ti 3:16) rests on HCB "Ba shakka"; the sentence before it carries "shakka ko gardama".
+- spurgeon-2208 ¶51: page-header scrap "8 The Statute of David for the Sharing of the Spoil" in mid-sentence dropped (hence the "digits missing 8" flag).
+- spurgeon-2208 ¶26: the source's own bracket on the influenza postscript is kept and translated.
+- spurgeon-2558 ¶46: source "1 have been" read as "I have been".
+- spurgeon-3278 ¶13: source "there must me some doubt of cleansing" read as "there must be some fount of cleansing".
+- spurgeon-3278 ¶51-52: verse labels kept as in the source, although the numbering overlaps (12. 13. / 13.).
+- augustine-0006 ¶9-¶15: the scan scrambles words across ¶9-¶11 and ¶12-¶15; the reconstructed sense was rendered and divided at the same paragraph breaks; stray marks (“4”, footnote “10”, “OS.”) dropped.
+- augustine-0006 ¶15: “Shut up alms in the heart of a poor man…” is Sirach 29:12, not in the HCB; translated from the English.
+- augustine-0006 ¶3: HCB Psa 109:7 has no “be turned into sin”; the HCB is quoted and the next sentence carries the point.
+- augustine-0019 ¶4: the source breaks off at “Turning to; left unfinished in Hausa too (“Muna juyowa ga).
+- augustine-0053 ¶3: garbled Latin footnote scrap (“I for so John i. n…”) dropped; only the sense “not one work, but one is needful” kept.
+- augustine-0053 ¶6: Luk 12:37 HCB has no “pass by”; the prose carries it with ƙetare. “Kiss” read as “pass”, “ricilu-il” as “crucified”.
+- augustine-0067 ¶5, ¶8, ¶14, ¶18: scan scraps dropped (“Ps. xcv. Sept.… Joh”, “man.”, “Disfiarilitatem.”); “n.” in ¶14 read as section 11.
+- augustine-0067 ¶14: the two Wisdom quotations (Wis 7:25-26) are not in the HCB; translated directly.
+- augustine-0067 ¶16: “robbery” (Php 2:6) has no counterpart in the HCB; the argument is carried in his own sentence after the HCB text.
+- augustine-0092 ¶1: Psa 140:5 HCB has the snares “in my way”, so “by the way side” stands in his own words; Sir 9:13 is not in the HCB, translated directly.
+- augustine-0092 ¶3-¶4: footnote scrap dropped; the split sentence is completed in ¶3 and ¶4 begins with Jas 4:4.
+- augustine-0092 ¶9: garbled English read as “perhaps the envious man loves, and we are mistaken? God forbid…”.
+- augustine-0092 ¶10: opening words and section number 9 lost in the scan; rendered “Let any man have then what he will”.
+- augustine-0092 ¶11-¶12: scrambled Mat 19:21 put in order across the split.
+- augustine-0092 ¶15, chrysostom-0050 ¶54: source holds only a stray opening quote (“The” in chrysostom); a lone “ is kept.
+- chrysostom-1002 ¶31: scan “[n.]” read as section 11.
+- chrysostom-1002 ¶22: the point on the Greek article is carried by “kalma” against “Kalman nan sananne”.
+- chrysostom-1027 ¶2, ¶15, ¶16: scan scraps (“l”, “al.” clearly and openly.””, “veetly.””) dropped.
+- chrysostom-1027 ¶11: source cites Col. ii. 6 for the words of Col 2:15; written 2:15. “(Acts xxviii. 4)” kept as printed.
+- chrysostom-1027 ¶5-¶6: HCB Jhn 3:13 lacks “which is in heaven”; the point stands in his own sentence.
+- chrysostom-2001 ¶8: “in [His] Son”: HCB has “ta wurin” (through), so his wording “a cikin Ɗansa” is given in his own sentence beside the HCB text; stray “5” dropped.
+- chrysostom-2001 ¶20: HCB Heb 1:4 has no “being made”; the argument on “made” is in his own words.
+- chrysostom-2001 ¶29: Psa 49:7 LXX differs from the HCB; HCB text quoted, the question follows in prose.
+- chrysostom-4015 ¶1: the source begins in the middle of a sentence (scan fragment); rendered as a fragment.
+- chrysostom-4015 ¶3: the source splices the end of Homily XIV into the middle of a sentence of Homily XV; joined with "…".
+- chrysostom-4015 ¶11: garbled footnote scrap, read as a variant-reading note ("sins … nobility").
+- chrysostom-4015 ¶14: unreadable Greek in brackets dropped.
+- chrysostom-4015 ¶24: garbled reference read as Psalm 44:22.
+- maclaren-1236 ¶3: he contrasts living “in” with “by” faith; the HCB has “ta wurin bangaskiya”, kept, and the point carried by the sentence after it.
+- mcheyne-0005 ¶1: the English opens in mid-argument (the first heads are missing); translated as it stands.
+- mcheyne-0005 ¶23: “And believer, Christ is not offered…” read as a scan error for “And believe me”.
+- mcheyne-0104 ¶18: “not—without song” is a quotation of unknown source; rendered literally.
+- mcheyne-0143 ¶9: scan junk “306 SERMON XLIII.” dropped; the sentence runs on into ¶10.
+- mcheyne-0143 ¶5: head printed “8.” is read as 3.
+- mcheyne-0143 ¶14: garbled “A axiom, thirsty souls” read as “Awakened, thirsty souls”.
+- moody-0001 ¶24: “Lord, what wouldst Thou have me to do?” is not in HCB Act 9:6; translated from Moody's wording.
+- moody-0003 ¶14-15: the sentence “God would not have / the blood trampled upon” is split by a sidehead; kept split over the two paragraphs.
+- moody-0004 ¶18: Job 33:24-28 is quoted from HCB 33:24-26 and 28, whose wording differs from the KJV (the ransomed man himself speaks in v. 28).
+- moody-0004 ¶21: the source gives “(John x.)” for a saying in John 14:6; kept as Yohanna 10.
+- moody-0004 ¶45: “moonshine” (nonsense / moonlight) rendered “hasken wata ne kawai, abin banza”.
+- moody-0052 ¶31: HCB Mat 7:16 has “aikinsu” (works) where Moody argues from “fruits”; the Bible text is kept and his own sentence carries ƴaƴa.
+- moody-0052 ¶37: Moody recites 2Co 5:1 in the first person singular; the opening clause is adapted (nake … ina da), the rest is exact HCB.
+- ryle-0401 ¶14, ¶23, ¶31: scan junk (running heads, footnote) inside split sentences; kept as short paragraphs, sentences continue across them.
+- ryle-0403 ¶62: gap in the source at the 2 Corinthians 7:1 quotation; completed from the HCB with the reference Ibraniyawa 12:1.
+- ryle-0403 ¶14: heads “(c)” and “(, l)” read as (k) and (l).
+- ryle-0411 ¶16, ¶48: running heads (and page number 267) inside split sentences dropped; the sentences continue across the paragraphs.
+- ryle-0411 ¶54, ¶56: scraps of footnote quotations (Quesnel, Doddridge, Bishop Hall) are mixed into the text of the scan; translated as they stand.
+- ryle-0411 ¶91: gap in the source (“some […] and contrite sinner”) filled as “humble”.
+- ryle-0512 ¶14, ¶20: running heads with page numbers 324 and 326 inside split sentences dropped.
+- ryle-0705 ¶10, ¶19: running heads (page number 60) dropped.
+- wesley-0002 title, ¶1: the sermon rests on KJV “Almost”; the HCB has “a cikin ɗan ƙanƙanin lokaci”. The verse is kept as in the HCB, and the prose carries “almost” with “saura kaɗan”.
+- wesley-0002 ¶14, ¶16: Horace's Latin lines are given in Hausa.
+- wesley-0002 ¶8 and wesley-0005 ¶33, ¶35: the Greek words are kept in Greek, as in the source.
+- wesley-0043 ¶49: source paragraph is only a stray opening quotation mark; kept as “
+- wesley-0045 ¶3: the source breaks the line after “1.IF”; the line break is kept
+- whitefield-0002 title, ¶1, ¶10: the sermon rests on KJV “walked with God”; the HCB has “ya kasance cikin zumunci da Allah”. The verse is kept as in the HCB, and the prose carries “yin tafiya tare da Allah”.
+- whitefield-0002 ¶7: “Assyrians” (1Ki 22) given as mutanen Aram, as in the HCB; the Greek of the ninth Article is kept in Greek.
+- whitefield-0002 ¶8, ¶25, ¶26: transcriber's correction lines, translated as they stand.
+- whitefield-0002 ¶22: Ahasuerus is Zerzes, as in the HCB.
+- whitefield-0002 ¶27: Arndt's Latin exclamation is given in Hausa.
+- whitefield-0021 ¶1: “Son of Righteousness” read as Sun of Righteousness (Mal 4:2); “Nahab” read as Nadab.
+- whitefield-0046 ¶29: the English cites "Isaiah liii. 6" for the words of Isa 53:5; his number is kept (Ishaya 53:6) with the HCB text of 53:5.
+- whitefield-0046 ¶40: the closing verse has no reference in the English; none added.
+- whitefield-0049 ¶13, ¶31: transcriber's correction notes, not sermon text; translated literally to keep the ¶.

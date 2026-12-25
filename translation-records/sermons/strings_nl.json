@@ -1,0 +1,116 @@
+{
+ "T": {
+  "study": "Bijbelstudie",
+  "all": "Preken in het Nederlands",
+  "sermon_no": "Preek nr. {0}",
+  "no": "Nr. {0}",
+  "vol": "deel {0}",
+  "study_verse": "Bestudeer het gedeelte:",
+  "read_en": "Read in English",
+  "all_of": "{0} (alle)",
+  "intro": "Biografie",
+  "intro_of": "Biografie van {0} →",
+  "back_all": "← Alle preken in het Nederlands",
+  "source": "Bron:",
+  "en_local": "Engelse tekst: <a href=\"{0}\" hreflang=\"en\">op deze site, in de bewoording van de oorspronkelijke uitgave</a>",
+  "en_sc": "Engelse tekst: <a href=\"{0}\" hreflang=\"en\">Spurgeon Center (spurgeon.org)</a>, volgens de oorspronkelijke uitgave",
+  "en_ccel": "Engelse tekst: <a href=\"{0}\" hreflang=\"en\">Christian Classics Ethereal Library</a> (CCEL), naar een licht gemoderniseerde uitgave uit 1998",
+  "en_other": "Engelse tekst: <a href=\"{0}\" hreflang=\"en\">{1}</a>",
+  "en_other_default": "op deze site, in de oorspronkelijke bewoording",
+  "ai": "Deze Nederlandse vertaling is in december 2026 voor ReadingHisWord.com gemaakt door Claude (een AI van Anthropic). Correcties zijn welkom. De vertaling is publiek domein (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>).",
+  "bible": "Bijbelcitaten: <cite>Statenvertaling</cite> (1637, spelling 1917; publiek domein). De liederen zijn voor deze site vertaald.",
+  "ai_short": "Vertaald door Claude (een AI).",
+  "more": "Er worden nog meer preken toegevoegd.",
+  "none_yet": "Deze preken worden momenteel in het Nederlands vertaald; ze verschijnen hier zodra ze klaar zijn.",
+  "idx_title": "Preken in het Nederlands",
+  "idx_desc": "Preken van Spurgeon, Wesley, Whitefield, Augustinus en andere grote predikers, vertaald in het Nederlands; Bijbelcitaten uit de Statenvertaling.",
+  "idx_lede": "Preken van de grote predikers uit de kerkgeschiedenis, in het Nederlands. De Bijbelcitaten komen uit de Statenvertaling.",
+  "in_lang": "{0} in het Nederlands",
+  "sermon_desc": "Preek van {0} over {1}, vertaald in het Nederlands.",
+  "sp_desc": "Preek nr. {0} van C. H. Spurgeon over {1}, vertaald in het Nederlands.",
+  "auth_desc": "Preken van {0} ({1}), vertaald in het Nederlands.",
+  "sp_src": "C. H. Spurgeon, <cite lang=\"en\">{0}</cite>, deel {1}, Londen: Passmore &amp; Alabaster.",
+  "pager_aria": "Preken",
+  "lab_sermon": "Preek nr. {0}",
+  "lab_essay": "Essay nr. {0}",
+  "lab_chapter": "Hoofdstuk {0}"
+ },
+ "PR": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "short": "Spurgeon",
+   "dates": "1834–1892",
+   "list_title": "Preken van Spurgeon",
+   "lede": "Preken van Charles Haddon Spurgeon (1834–1892), in het Nederlands.",
+   "pd": "Spurgeon is meer dan een eeuw geleden overleden; zijn preken zijn publiek domein."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "short": "Maclaren",
+   "dates": "1826–1910",
+   "list_title": "Preken van Maclaren",
+   "lede": "Preken van Alexander Maclaren (1826–1910), in het Nederlands.",
+   "pd": "Maclaren is meer dan een eeuw geleden overleden; zijn preken zijn publiek domein."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "short": "Ryle",
+   "dates": "1816–1900",
+   "list_title": "Preken van Ryle",
+   "lede": "Preken van J. C. Ryle (1816–1900), in het Nederlands.",
+   "pd": "Ryle is meer dan een eeuw geleden overleden; zijn preken zijn publiek domein."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "short": "M’Cheyne",
+   "dates": "1813–1843",
+   "list_title": "Preken van M’Cheyne",
+   "lede": "Preken van Robert Murray M’Cheyne (1813–1843), in het Nederlands.",
+   "pd": "M’Cheyne is meer dan een eeuw geleden overleden; zijn preken zijn publiek domein."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "short": "Moody",
+   "dates": "1837–1899",
+   "list_title": "Preken van Moody",
+   "lede": "Preken van D. L. Moody (1837–1899), in het Nederlands.",
+   "pd": "Moody is meer dan een eeuw geleden overleden; zijn preken zijn publiek domein."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "short": "Whitefield",
+   "dates": "1714–1770",
+   "list_title": "Preken van Whitefield",
+   "lede": "Preken van George Whitefield (1714–1770), in het Nederlands.",
+   "pd": "Whitefield is meer dan een eeuw geleden overleden; zijn preken zijn publiek domein."
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "short": "Wesley",
+   "dates": "1703–1791",
+   "list_title": "Preken van Wesley",
+   "lede": "Preken van John Wesley (1703–1791), in het Nederlands.",
+   "pd": "Wesley is meer dan een eeuw geleden overleden; zijn preken zijn publiek domein."
+  },
+  "chrysostom": {
+   "name": "Johannes Chrysostomus",
+   "short": "Chrysostomus",
+   "dates": "ca. 347–407",
+   "list_title": "Preken van Chrysostomus",
+   "lede": "Preken van Johannes Chrysostomus (ca. 347–407), in het Nederlands.",
+   "pd": "De gebruikte Engelse vertaling is publiek domein.",
+   "en_text": "op deze site, in de Engelse vertaling van de <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "De Nederlandse tekst is naar deze Engelse vertaling gemaakt, niet naar het Griekse origineel."
+  },
+  "augustine": {
+   "name": "Augustinus van Hippo",
+   "short": "Augustinus",
+   "dates": "354–430",
+   "list_title": "Preken van Augustinus",
+   "lede": "Preken van Augustinus van Hippo (354–430), in het Nederlands.",
+   "pd": "De gebruikte Engelse vertaling is publiek domein.",
+   "en_text": "op deze site, in de Engelse vertaling van de <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "De Nederlandse tekst is naar deze Engelse vertaling gemaakt, niet naar het Latijnse origineel."
+  }
+ }
+}

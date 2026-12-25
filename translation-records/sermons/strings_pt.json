@@ -1,0 +1,116 @@
+{
+ "T": {
+  "study": "Estudo bíblico",
+  "all": "Sermões em português",
+  "sermon_no": "Sermão n.º {0}",
+  "no": "N.º {0}",
+  "vol": "vol. {0}",
+  "study_verse": "Estudar a passagem:",
+  "read_en": "Read in English",
+  "all_of": "{0} (todos)",
+  "intro": "Biografia",
+  "intro_of": "Biografia de {0} →",
+  "back_all": "← Todos os sermões em português",
+  "source": "Fonte:",
+  "en_local": "texto em inglês: <a href=\"{0}\" hreflang=\"en\">neste site, com a redação da edição original</a>",
+  "en_sc": "texto em inglês: <a href=\"{0}\" hreflang=\"en\">Spurgeon Center (spurgeon.org)</a>, com o texto da edição original",
+  "en_ccel": "texto em inglês: <a href=\"{0}\" hreflang=\"en\">Christian Classics Ethereal Library</a> (CCEL), cujo texto vem de uma edição de 1998 ligeiramente modernizada",
+  "en_other": "Texto em inglês: <a href=\"{0}\" hreflang=\"en\">{1}</a>",
+  "en_other_default": "neste site, com a redação original",
+  "ai": "Esta tradução para o português foi feita em dezembro de 2026 para o ReadingHisWord.com por Claude (uma IA da Anthropic). Correções são bem-vindas. A tradução está em domínio público (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>).",
+  "bible": "Citações bíblicas: <cite>Almeida 1911</cite> (domínio público). Os hinos foram traduzidos por este site.",
+  "ai_short": "Tradução feita por Claude (uma IA).",
+  "more": "Mais sermões serão acrescentados.",
+  "none_yet": "Estes sermões estão sendo traduzidos para o português e aparecerão aqui à medida que ficarem prontos.",
+  "idx_title": "Sermões em português",
+  "idx_desc": "Sermões de Spurgeon, Wesley, Whitefield, Agostinho e outros grandes pregadores, traduzidos para o português; citações bíblicas da Almeida de 1911.",
+  "idx_lede": "Sermões dos grandes pregadores da história da igreja, em português. As citações bíblicas são da Almeida de 1911.",
+  "in_lang": "{0} em português",
+  "sermon_desc": "Sermão de {0} sobre {1}, traduzido para o português.",
+  "sp_desc": "Sermão n.º {0} de C. H. Spurgeon sobre {1}, traduzido para o português.",
+  "auth_desc": "Sermões de {0} ({1}), traduzidos para o português.",
+  "sp_src": "C. H. Spurgeon, <cite lang=\"en\">{0}</cite>, vol. {1}, Londres: Passmore &amp; Alabaster.",
+  "pager_aria": "Sermões",
+  "lab_sermon": "Sermão n.º {0}",
+  "lab_essay": "Estudo n.º {0}",
+  "lab_chapter": "Capítulo {0}"
+ },
+ "PR": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "short": "Spurgeon",
+   "dates": "1834–1892",
+   "list_title": "Sermões de Spurgeon",
+   "lede": "Sermões de Charles Haddon Spurgeon (1834–1892), em português.",
+   "pd": "Spurgeon morreu há mais de um século; seus sermões estão em domínio público."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "short": "Maclaren",
+   "dates": "1826–1910",
+   "list_title": "Sermões de Maclaren",
+   "lede": "Sermões de Alexander Maclaren (1826–1910), em português.",
+   "pd": "Maclaren morreu há mais de um século; seus sermões estão em domínio público."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "short": "Ryle",
+   "dates": "1816–1900",
+   "list_title": "Sermões de Ryle",
+   "lede": "Sermões de J. C. Ryle (1816–1900), em português.",
+   "pd": "Ryle morreu há mais de um século; seus sermões estão em domínio público."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "short": "M’Cheyne",
+   "dates": "1813–1843",
+   "list_title": "Sermões de M’Cheyne",
+   "lede": "Sermões de Robert Murray M’Cheyne (1813–1843), em português.",
+   "pd": "M’Cheyne morreu há mais de um século; seus sermões estão em domínio público."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "short": "Moody",
+   "dates": "1837–1899",
+   "list_title": "Sermões de Moody",
+   "lede": "Sermões de D. L. Moody (1837–1899), em português.",
+   "pd": "Moody morreu há mais de um século; seus sermões estão em domínio público."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "short": "Whitefield",
+   "dates": "1714–1770",
+   "list_title": "Sermões de Whitefield",
+   "lede": "Sermões de George Whitefield (1714–1770), em português.",
+   "pd": "Whitefield morreu há mais de um século; seus sermões estão em domínio público."
+  },
+  "wesley": {
+   "name": "João Wesley",
+   "short": "Wesley",
+   "dates": "1703–1791",
+   "list_title": "Sermões de Wesley",
+   "lede": "Sermões de João Wesley (1703–1791), em português.",
+   "pd": "Wesley morreu há mais de um século; seus sermões estão em domínio público."
+  },
+  "chrysostom": {
+   "name": "João Crisóstomo",
+   "short": "Crisóstomo",
+   "dates": "c. 347–407",
+   "list_title": "Sermões de Crisóstomo",
+   "lede": "Sermões de João Crisóstomo (c. 347–407), em português.",
+   "pd": "Esta tradução inglesa está em domínio público.",
+   "en_text": "neste site, na tradução inglesa dos <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "Esta tradução para o português foi feita a partir dessa tradução inglesa, e não do original grego."
+  },
+  "augustine": {
+   "name": "Agostinho de Hipona",
+   "short": "Agostinho",
+   "dates": "354–430",
+   "list_title": "Sermões de Agostinho",
+   "lede": "Sermões de Agostinho de Hipona (354–430), em português.",
+   "pd": "Esta tradução inglesa está em domínio público.",
+   "en_text": "neste site, na tradução inglesa dos <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "Esta tradução para o português foi feita a partir dessa tradução inglesa, e não do original latino."
+  }
+ }
+}

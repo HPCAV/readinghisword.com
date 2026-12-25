@@ -1,0 +1,300 @@
+# Progress: Haitian Creole sermons pack1
+
+Done: 133 of 133 sermons. check.py: checked 133, with problems 0.
+
+Ids: spurgeon-0001, spurgeon-0003, spurgeon-0004, spurgeon-0005, spurgeon-0007, spurgeon-0015, spurgeon-0018, spurgeon-0026, spurgeon-0030, spurgeon-0034, spurgeon-0039, spurgeon-0041, spurgeon-0044, spurgeon-0050, spurgeon-0052, spurgeon-0054, spurgeon-0060, spurgeon-0066, spurgeon-0073, spurgeon-0075, spurgeon-0077, spurgeon-0084, spurgeon-0095, spurgeon-0101, spurgeon-0106, spurgeon-0107, spurgeon-0126, spurgeon-0127, spurgeon-0130, spurgeon-0131, spurgeon-0132, spurgeon-0138, spurgeon-0139, spurgeon-0141, spurgeon-0173, spurgeon-0176, spurgeon-0178, spurgeon-0181, spurgeon-0182, spurgeon-0187, spurgeon-0207, spurgeon-0227, spurgeon-0228, spurgeon-0233, spurgeon-0241, spurgeon-0242, spurgeon-0251, spurgeon-0279, spurgeon-0303, spurgeon-0318, spurgeon-0328, spurgeon-0349, spurgeon-0350, spurgeon-0369, spurgeon-0373, spurgeon-0408, spurgeon-0411, spurgeon-0430, spurgeon-0442, spurgeon-0460, spurgeon-0501, spurgeon-0530, spurgeon-0531, spurgeon-0553, spurgeon-0582, spurgeon-0592, spurgeon-0619, spurgeon-0621, spurgeon-0651, spurgeon-0710, spurgeon-0844, spurgeon-0848, spurgeon-0897, spurgeon-0964, spurgeon-1006, spurgeon-1024, spurgeon-1060, spurgeon-1064, spurgeon-1162, spurgeon-1199, spurgeon-1234, spurgeon-1239, spurgeon-1435, spurgeon-1503, spurgeon-1682, spurgeon-1896, spurgeon-1910, spurgeon-2013, spurgeon-2033, spurgeon-2084, spurgeon-2208, spurgeon-2558, spurgeon-3278, augustine-0006, augustine-0019, augustine-0053, augustine-0067, augustine-0092, chrysostom-0050, chrysostom-1002, chrysostom-1027, chrysostom-2001, chrysostom-4015, maclaren-0867, maclaren-0914, maclaren-1097, maclaren-1144, maclaren-1236, mcheyne-0001, mcheyne-0005, mcheyne-0013, mcheyne-0104, mcheyne-0143, moody-0001, moody-0003, moody-0004, moody-0046, moody-0052, ryle-0401, ryle-0403, ryle-0411, ryle-0512, ryle-0705, wesley-0001, wesley-0002, wesley-0005, wesley-0043, wesley-0045, whitefield-0002, whitefield-0021, whitefield-0023, whitefield-0046, whitefield-0049
+
+## Choices to confirm (the translator's own, used throughout)
+- The Creole outside quotations is written without elision apostrophes (m ap, pa t); Bib La quotations keep theirs (m’ap, pa t’).
+- The congregation is "nou", one person singled out is "ou". Book names follow the site's lesson outlines (Mak, 1 Korint, Efèz).
+- Lord's Supper = Lasentsèn; the cross = kwa a; Jehovah = Jewova where the preacher says the name itself, otherwise Seyè a.
+- Bib La often words a verse very differently from the King James (for example "Bondye fè nou gras" where it has "justified"). The quotation keeps Bib La and the preacher's own sentence carries his point.
+
+## Passages and sources worth a look
+- spurgeon-0001 ¶1: “vain man would be wise… wild ass’s colt” (Job 11:12) kept as his paraphrase; Bib La says something else there.
+- spurgeon-0001 ¶27: “immutability” as a written word is kept as the learned “imitabilite” with a short gloss in his own sentence (“sa ki pa ka chanje a”).
+- spurgeon-0003 ¶11, ¶13, ¶19, ¶21, ¶25: the source has only the numeral; the headings are lost in the scan.
+- spurgeon-0003 ¶29: “I will rejoice over them…” is a blend of verses; the first half is his own words, the second is from Hos 2:19 in Bib La.
+- spurgeon-0004 ¶13: "It was not to make the Father’s love towards his people" is damaged in the English; read as "He did not die to make the Father love his people".
+- spurgeon-0004 ¶18: "an Armenian" read as "an Arminian" (aminyen).
+- spurgeon-0005 ¶29: "Whosoever believeth on the name of Jesus Christ shall be saved" is no single verse; Travay 10:43 is used.
+- spurgeon-0007 ¶34-37, ¶14-25: Newton and Cowper verses rendered by sense with loose rhyme.
+- spurgeon-0007 ¶44: “loved thee with an everlasting love” (Jer 31:3) kept as his own words; Bib La says only “mwen p’ap janm sispann renmen nou”.
+- spurgeon-0015 ¶7: “damned” against the softened “condemned”: Bib La itself has “va kondannen”, so the softened form is “Va resevwa blam”; the 2 Peter 1:10 change is shown as “chwazi nou” against “sove nou”.
+- spurgeon-0015 ¶9: the English breaks off at “be Bible”; completed as “be Bible searchers” (moun ki fouye Bib la).
+- spurgeon-0015 ¶26: Hosea 8:12 speaks of “bagay ki pa pou yo” in Bib La; “bagay etranje” carries the point in his own sentences.
+- spurgeon-0015 ¶32-43: old obscure stanzas rendered by sense.
+- spurgeon-0018 ¶65: “From Christ’s tremendous curse and blame” read as “sin’s … curse and blame” (scan slip; the hymn’s sense).
+- spurgeon-0026 ¶13: “held up their imperfections to radicals” read as “to ridicule”; “he will not say, Depart” read as the question “will he not say”.
+- spurgeon-0026 ¶19: “I should conclude, at once that I must , and” has a word missing; read as “that I must perish”.
+- spurgeon-0026 ¶25: “sendest in the feet of the ox or the ass” (Isa 32:20) rendered as sending ox and ass into the field to sow.
+- spurgeon-0030 ¶4: he argues that the Spirit “formed” the crooked serpent (a constellation, Job 26:13); Bib La has God killing the serpent; verse kept, his own sentence carries “fòme”.
+- spurgeon-0030 ¶17: “The Holy One of Israel shall overshadow thee” is a misquotation of Luke 1:35; Bib La Luke 1:35 used.
+- spurgeon-0030 ¶23: “fat as grease” (Psa 119:70): Bib La has “lespri yo bouche”; the grease is in his next sentence.
+- spurgeon-0030 ¶30: he names Leviticus for the law of the maiden who cried out (it is Deuteronomy 22); left as he said it.
+- spurgeon-0034 ¶5: Hos 13:9 split in two clauses as in Bib La, which reads “M’ap detwi nou” for “thou hast destroyed thyself”.
+- spurgeon-0039 ¶41: Spurgeon gives “We have gone astray like lost sheep” to David; Psalm 119:176 (Bib La, first person singular) is quoted.
+- spurgeon-0039 ¶46: Isaiah 45:22 in Bib La says “Tounen vin jwenn mwen”, not “look”; the “look, look, look” story is carried by “vire gade l” in the prose.
+- spurgeon-0041 ¶9: “which I have just 3rd Article” is broken in the English (words lost, probably “just published”); rendered “I open this old book, and here is its 3rd Article”.
+- spurgeon-0041 ¶2, ¶17, ¶42: Bib La's 2Th 2:13 has “premye moun ki pou delivre” where KJV has “from the beginning”; the preacher's own sentences carry “depi nan kòmansman”.
+- spurgeon-0041 ¶39: Bib La's Hos 13:9 has God say “I will destroy you”; “thou hast destroyed thyself” is carried by the sentence after it.
+- spurgeon-0041 ¶52: he says “the four Syrians” (in 2 Kings 7 they are four lepers of Israel); his wording kept.
+- spurgeon-0044 ¶7: “the guilding which displays the paint which decorates” is garbled; rendered as a thin gilding that only makes the paint look fine.
+- spurgeon-0050 ¶29: the "aloe that taketh a hundred years to be dressed" is given as plant pit la (the century plant), since "lalwa" would sound like "the law".
+- spurgeon-0052 ¶2-¶4: the source cuts the sentence “Ye / WILL NOT / WILL NOT” into three paragraphs and drops its end; the split is kept.
+- spurgeon-0052 ¶11-¶12, ¶18-¶19: Rom 8:1 is cut off the same way (“There is therefore / NOW”); kept as given.
+- spurgeon-0052 ¶39: the source ends abruptly at “IT IS SO.”; translated as given.
+- spurgeon-0054 ¶9: “At 34 years of age was he sacrificed” kept as printed.
+- spurgeon-0060 ¶1: Bib La has “Tounen vin jwenn mwen” where the KJV has “Look unto me”; the quotation keeps Bib La, his own words around it carry “Gade m”.
+- spurgeon-0060 ¶23: “Four letters, and two of them alike!” (Look) does not work for “Gade”; rendered “Kat lèt, de ti silab!”.
+- spurgeon-0060 ¶23: source says “Naaman to Elijah”; taken as a slip for Elisha and rendered Elize.
+- spurgeon-0066 ¶8: source says “hoary Elijah” with the child that sneezed seven times (2 Ki 4:35); taken as a slip for Elisha and rendered Elize.
+- spurgeon-0066 ¶5: the second quotation (“The hour is coming when he will call the dead to judgment…”) is a loose paraphrase, not a verse; rendered as his own reported words.
+- spurgeon-0066 ¶82: he explains “baptized for the dead” as baptized in the face of death; Bib La has “batèm pou moun ki mouri deja yo”, kept in the quotation.
+- spurgeon-0073 ¶5: “when Gold told me” read as “God”; the opening quotation mark before “I have pulled you down” is missing in the scan, taken as God’s words.
+- spurgeon-0075 ¶4: “if they had had some doctrine to uphold” read as “if they had not had”, as the argument requires.
+- spurgeon-0075 ¶8: “the man of their right hand” is an obscure idiom; rendered “bra dwat yo”.
+- spurgeon-0075 ¶22: “where we can fight aught” read as “find aught”.
+- spurgeon-0077 ¶7: “be exalted ye sons of comeliness” read as “be not exalted”; “deep though verges on insanity” read as “deep thought”.
+- spurgeon-0077 ¶11: “a father to death with” read as “to deal with”; “a measure of grace to profit withal” kept in his own words (he says it is not Scripture).
+- spurgeon-0077 ¶22: “God hath not given him the gift of doctrine” is said of the man who is all doctrine; rendered “don sa a” (that gift).
+- spurgeon-0084 ¶19-¶24: Bib La has “pou tout tan” for “to the uttermost” (Heb 7:25); the preacher's word is carried as “jouk nan dènye bout”, partly inside quotation marks as his own refrain.
+- spurgeon-0095 ¶21: Bib La has “fè jèn” for “afflict your souls” (Lev 16:29); the refrain is given as “aflije nanm nou” in his own words.
+- spurgeon-0095 ¶20: the preacher joins Heb 10:19 and 4:16 into one quotation; given as two Bib La slices.
+- spurgeon-0095 ¶15: “That is what we have not to consider al all” is read as “at all”.
+- spurgeon-0101 @delivered: the source's editorial NOTE on the Music Hall disaster is translated as part of the line (NÒT: …).
+- spurgeon-0101 ¶10: “whenever I have yielded to the least joy when I have been prepared to feel acutely the arrows” is garbled in the English; read as “yielded to the least joy [in men's praises], then I have been prepared to feel…”.
+- spurgeon-0101 ¶16: Paul's words blend 2 Tim 4:8 and 1 Pet 5:4; the 2 Tim part is quoted, “a crown of glory which fadeth not away” stands in the preacher's sentence.
+- spurgeon-0106 title: “Turn or Burn” is “Chanje, osinon ou boule”, chosen to match Bib La Ps 7:12 (“Si yon moun pa chanje lavi li”); the English rhyme is lost.
+- spurgeon-0106 ¶15: “if it is so killed in thee that thou hatest as a corrupt…” read with “sin” as the subject and “hatest it”.
+- spurgeon-0106 ¶27: Bib La Rom 8:1 lacks “who walk not after the flesh…”; that clause stands outside the quotation in the preacher's words. Isa 45:22 has “Tounen vin jwenn mwen” for “Look unto me”; the young preacher's “look!” is given as “gade l!”.
+- spurgeon-0107 ¶20: the minister's answer to “What have I left out?” is damaged in the scan (words missing before “the key of heaven is at his girdle”); only what stands there is translated, as a question (“don't you know the key of heaven is at Christ's girdle…?”).
+- spurgeon-0107 ¶18: Noah, Sarah and Moses are his paraphrases of Heb 11; the Bib La opening is quoted for Noah and Moses, the rest is his own sentence. Bib La Heb 11:11 names Abraham, not Sarah, so Sarah's line is unquoted.
+- spurgeon-0107 ¶27: Cuffey's dialect is given as plain, dignified Creole, not imitated.
+- spurgeon-0126 ¶38: “a hundred miles” is given as “yon santèn kilomèt”, a round figure (“san mil” would be heard as 100,000).
+- spurgeon-0126 ¶43: “He that believeth shall be saved” stands unquoted, because Bib La Mrk 16:16 cannot be cut without the words on baptism.
+- spurgeon-0127 ¶19-20: “Give her meat” follows Mrk 5:43 in Bib La (“Bay ti fi a manje”); for young people in general the preacher’s own “Bay yo manje”.
+- spurgeon-0130 ¶8: the English gives Act 8:23 to Paul (it is Peter); kept “Pòl” as he said it.
+- spurgeon-0130 ¶9-10: his “born of the Spirit … cannot see the kingdom” blends Jhn 3:5 and 3:3; Bib La quoted only for the matching part, the rest in his own words.
+- spurgeon-0130 ¶18: English lacks a word (“dare the hand of?”); read as “the hand of God”.
+- spurgeon-0131 ¶2: Gill's point on the extra letter in the Hebrew word for salvation is given generally, no Hebrew named.
+- spurgeon-0131 ¶5: Isa 63:3 (winepress) is worded by hand, since Bib La has "crush the nations like grapes".
+- spurgeon-0131 ¶11: Bib La Deu 33:25 lacks "as thy days, so shall thy strength be"; that thought stands in the preacher's own words.
+- spurgeon-0132 ¶2: Bib La 1Co 1:24 names wisdom before power; the quotations keep that order, the sermon heads keep power first.
+- spurgeon-0138 ¶4: Spurgeon calls Elijah's servant Gehazi (he was Elisha's); kept as he says it (Gerazi).
+- spurgeon-0139 ¶9: Ps 9:17 in Bib La says the wicked “die”, not “hell”; the preacher's words on hell stand in the sentence before the quote.
+- spurgeon-0139 ¶16: “the bead of love that draw, the saint” read as “the band/cord of love that draws the saint”.
+- spurgeon-0141 ¶25: "turn king's evidence" has no exact Creole term; rendered "tounen temwen leta kont konplis li yo".
+- spurgeon-0173 ¶29: Owen's "Roman"/"Catholic" contradiction kept as "Women"/"Katolik"; it rests on Catholic = universal and may be faint.
+- spurgeon-0173 ¶35: "he shall justify many" quoted from Isa 53:11 in the Bib La wording "L'a fè Bondye fè yo gras", which has no "many" in that clause.
+- spurgeon-0176 ¶4: English has “spending your life righteously”; read as “riotously” (nan banbòch).
+- spurgeon-0178 ¶8: “he dies in the hand of God like clay in the hand of the potter”; kept “dies” (li mouri), though “lies” may be meant.
+- spurgeon-0181 ¶2, 6, 32: "gave his life a ransom for many" is Christ's own words in Bib La (mwen vin bay lavi m’...), so his sentence introduces it as speech.
+- spurgeon-0181 ¶33: Mat 3:5-6 and 1Jn 5:19 in Bib La do not use "lemonn"; the argument about "world / all" runs on "tout moun" and "tou sa ki sou latè".
+- spurgeon-0182 ¶3, 14: Bib La Jan 6:44 says "rele l’ vini" (call); his argument on "draw" is carried by "rale" in his own sentences.
+- spurgeon-0182 ¶6: first head printed "I." in the scan, given as "1." because 2., 3., 4. follow.
+- spurgeon-0182 ¶26: Bib La Jer 31:3 lacks "drawn"; the next sentence carries it.
+- spurgeon-0207 ¶9: “that ever the Lord should have chosen thee” read as “chosen me” (the sentence goes on “I cannot make it out; my only answer…”).
+- spurgeon-0207 ¶9: “a chosen vessel…” is spoken to Saul here but to Ananias in Acts 9:15, so it is given in the preacher's own words, not as a Bib La quotation.
+- spurgeon-0207 ¶21: “as high as Huntingdon” (William Huntington) keeps the printed spelling.
+- spurgeon-0227 ¶32: the publishers' bracketed note stands in the source; translated with its brackets.
+- spurgeon-0228 ¶11: heads jump from 2. to 4. in the source (3. is missing); numbers kept as printed.
+- spurgeon-0228 ¶26: he argues from KJV “whereby we must be saved”; Bib La has “ki kapab delivre nou”, so “fòk” is carried by his own sentence.
+- spurgeon-0228 ¶27: the martyr's old version of Ròm 8:1 says “no damnation”; Bib La text (kondannasyon) kept, “danasyon” explained in the sentence before it.
+- spurgeon-0233 ¶29: the English prints "Christ came to save such as you are" after "Go your way"; read as "came not to save" (the irony requires it).
+- spurgeon-0241 ¶26: the English says Galatians 5, "fifteenth verse", but quotes 5:13; "fifteenth" kept in words, text of 5:13 quoted.
+- spurgeon-0242 ¶4: English scan garbled at “Madam Bubble”; rendered “the painted beauty of Madam Bubble, that harlot, the world can see”.
+- spurgeon-0251 ¶33: the English quotation has no closing mark; closed after “we will soon get over it”.
+- spurgeon-0279 ¶32: the argument plays on the two senses of old English “let” (allow / hinder); rendered by saying that the English word behind “kite” once also meant “bare”.
+- spurgeon-0303 ¶18: “Now, my friends, you believe it,” they seemed to say. “No, we don’t.” read as Spurgeon’s line, then the crowd’s implied reply.
+- spurgeon-0303 ¶22: “nigger song” rendered descriptively as a song that imitates Black people to make people laugh, without the slur.
+- spurgeon-0318 ¶32-41: “Arminian” kept as aminyen; ¶29 “Neological” rendered as running after new ideas (theological modernism).
+- spurgeon-0328 ¶14: Isa 45:11 “command ye me” is used as an invitation, but Bib La prints it as a rebuking question; given in the preacher’s own indirect words, not quoted.
+- spurgeon-0349 ¶10: scan "clear of is blood" read as "clear of his blood"
+- spurgeon-0350 ¶23: scan "a very thunderbold" read as "a very thunderbolt"
+- spurgeon-0369 ¶29: bracketed gloss on "damper" folded into the sentence, no brackets.
+- spurgeon-0373 ¶17: source "10,00 talents" read as 10,000.
+- spurgeon-0373 ¶9: Greek word printed "ilasthrion" written by sound as ilastèryon.
+- spurgeon-0408 ¶34: the source runs a poem into prose (“power supreme, O everlasting King…”); kept as prose.
+- spurgeon-0411 ¶2: “In Calvin’s advice to Omit” is garbled in the scan; rendered “in the advice he gave, Calvin explains the second commandment”.
+- spurgeon-0411 ¶5: “the barbarian is quite right in driving the parent…” may be a scan slip for a clergy title; rendered literally as “sovaj la”.
+- spurgeon-0430 ¶20: hymn lines run together as prose in the source; kept on one line.
+- spurgeon-0430 ¶52: "the ashes of the Prince" (Prince Albert's funeral, December 1861) kept as “rès kò Prens lan”, not named.
+- spurgeon-0442 ¶14: “You will say, ‘I have not had a very long life…’”: quotation mark never closes; taken as the hearers' remark that he grants.
+- spurgeon-0442 ¶19: he says 1 Thessalonians "fourteenth chapter" (really 4:3) and gives John 6:39 without the book name; both kept as spoken.
+- spurgeon-0460 ¶5,6,7,9,10,11,12,13: page markers “SermonIndex.net | Page N” stuck at the end of these paragraphs (scraped, not Spurgeon) dropped; ¶2,4,8,14-18 consist only of such site text and are kept, translated.
+- spurgeon-0460 ¶6: “repentance / faith” argued from the KJV wording; Bib La Mak 1:15 has “Tounen vin jwenn Bondye. Asepte Bon Nouvèl la”, his own sentences carry repanti / kwè.
+- spurgeon-0460 ¶9-10, ¶10-11: the scan splits a sentence between two paragraphs; split kept.
+- spurgeon-0501 ¶8 and throughout: Bib La Oze 14:4 has “ak tout kè m’” for “freely”; his sentences carry “gratis”.
+- spurgeon-0501 ¶18: Ps 119:96 “exceeding broad” is not in Bib La's wording; given in his own words.
+- spurgeon-0501 ¶27: Bib La Jer 3:14 lacks “I am married unto you”; the sentence after the quote carries it.
+- spurgeon-0530 ¶20: “that Mary whom Jesus had forgiven” left as he says it, without settling which Mary.
+- spurgeon-0530 ¶49-50: the scan splits a sentence between two paragraphs; split kept.
+- spurgeon-0531 ¶5: Bib La Ròm 11:6 lacks the second half (“if it be of works…”); his own “Si se gras, se pa zèv” leads into the quote.
+- spurgeon-0531 ¶5: “one ounce of gospel to a pound of law” given as one ounce to sixteen ounces, because “liv” would be heard as “book”.
+- spurgeon-0531 ¶19: Bib La Ebre 7:25 has “pou tout tan” where he quotes “unto the uttermost”.
+- spurgeon-0531 ¶27: Huntingdon's sentence is translated as his own words, not as a Bib La quotation.
+- spurgeon-0553 ¶14: his mixed quotation of Deu 32:39 (with his own gloss inside the quotation marks) is given as the Bib La verse, his glosses outside it.
+- spurgeon-0582 ¶9-10, ¶43-44: one sentence is split over two paragraphs in the source; the split is kept.
+- spurgeon-0592 ¶25: the English lost its opening words (“that you knew it!”); read as “O that you knew it!”.
+- spurgeon-0592 ¶67: Bib La gives Job 13:15 without “yet will I trust in him”; that half is in the preacher’s own words.
+- spurgeon-0619 ¶54: the English says Elijah for the widow’s oil (2 Kings 4); written Elize, as the quoted passage has it.
+- spurgeon-0619 ¶55: he argues that Eph 3:20 does not say “can ask”, but Bib La prints “nou ka mande”; only “li kapab fè pi plis” is quoted, the rest is in his own words.
+- spurgeon-0619 ¶67: the bracketed NOTE is Spurgeon’s own and was translated as text.
+- spurgeon-0619 ¶27: the English says a less pressing duty “should have first place for a season”; the argument needs the opposite, so it is read as “should have to wait”.
+- spurgeon-0621 ¶4: Bib La has “gwo ofrann san Kris la”, not “precious blood”; the preacher's own refrain is “san presye Kris la”, the quotation keeps Bib La.
+- spurgeon-0621 ¶15: Bib La Psa 116:15 speaks of the LORD's grief at the death of his servants, not of its preciousness; the sentence before it carries his point.
+- spurgeon-0621 ¶36: “makes the blackamoor white as snow” (Jer 13:23) rendered with “moun Letiopi a”.
+- spurgeon-0621 ¶58: he cites the ninth chapter and fourteenth verse; the words are closer to Heb 13:12; left as he says it.
+- spurgeon-0651 ¶32: Bib La Job 27:10 is a statement, not a question; his question is given in his own words.
+- spurgeon-0651 ¶64: Bib La 2Ki 8:13 reads the “dog” differently; the dog question stands in the preacher's own words after the quotation.
+- spurgeon-0651 ¶69: “Tekel” given by Bib La's word “Peze”.
+- spurgeon-0710 ¶42-43: the English cuts one sentence between two paragraphs; the cut is kept.
+- spurgeon-0710 ¶44: “1 have borne” is a scan slip for “I have”; no digit in the Creole.
+- spurgeon-0844 ¶3: “Hiddekel” (Dan 10:4) follows Bib La, which prints Lefrat.
+- spurgeon-0844 ¶12: 2Pe 1:1: Bib La already has the reading Spurgeon calls correct, so the English wording is described in his sentence.
+- spurgeon-0848 ¶69: English has “Henry the Sixth, of France” (the saying belongs to Henry IV); kept as written.
+- spurgeon-0848 ¶14, ¶20, ¶27-28, ¶41-42: hymns run together on one line in the English; given verse line breaks.
+- spurgeon-0897 ¶11: “how sure you are to spend with God” read as “to speed with God”.
+- spurgeon-0897 ¶12: “he could not see nothing until” read as “could see nothing until”.
+- spurgeon-0897 ¶23: “no reason why you … should not subside into mere talkers” has a stray “not”; read as “should subside”.
+- spurgeon-0964 ¶7, ¶13-14: the "on / in" (epi / eis) argument is carried by kwè sou li / kwè nan li; Bib La itself says "mete konfyans yo nan".
+- spurgeon-1006 ¶2-32: scan badly damaged at line starts; lost words restored from the sense.
+- spurgeon-1006 ¶23: several lines garbled in the scan; reconstructed ("then I cannot perish until God’s word be broken…").
+- spurgeon-1006 ¶27-28: page header "Christ is all. 465" fallen between "Christ" and "is the pledge"; rendered as "Kris la / SE TOUT. 465 Se li".
+- spurgeon-1006 ¶32: "the five letters that make up the word Jesus" → "ti kèk lèt ki fè non Jezi yo" (Jezi has four letters).
+- spurgeon-1006 ¶47: "iv. 1—(5" read as 4:1-6; ¶48 breaks off at "received by C.", completed as C. H. Spurgeon.
+- spurgeon-1006 ¶50: "(KJV)" dropped, since the verse is given from Bib La.
+- spurgeon-1024 ¶7: page header “THE THRONE OF GRACE.” inside the sentence dropped.
+- spurgeon-1024 ¶29: Hos 14:2 quoted from Bib La; “love us freely” is not in its wording.
+- spurgeon-1024 ¶35: garbled line (“would come and receive Isay…”) read as “would come and receive it! I say…”.
+- spurgeon-1024 ¶49: the letter breaks off at “Brethren,” in the source; left open the same way.
+- spurgeon-1060 ¶29: stray page number 44 before the Zec 13:7 quotation dropped.
+- spurgeon-1060 ¶30: he quotes Isa 55:4 with “covenant” for “witness”; the Bib La verse stands.
+- spurgeon-1060 ¶41: “callow principles” read as first principles still unfledged.
+- spurgeon-1064 ¶2–6: bracket tags such as [p class="sermon-meta"] are kept word for word; the builder may need to handle them.
+- spurgeon-1064 ¶3: the English is garbled (“By grace are ye ii. 2:8.”); rendered as the opening of Eph 2:8 with its reference. ¶5: scan scraps “60” (= so) and “44” (= a quotation mark) dropped.
+- spurgeon-1064 ¶5: “I will forgive them freely” is not the wording of Hos 14:4 (I will love them freely); kept as his own words.
+- spurgeon-1162 @text, ¶1, 4, 33: Bib La has “geri ou” at Luke 18:42 where he reads “saved thee”; the Luke 7:50 wording is used for both places so that his argument stands.
+- spurgeon-1162 ¶31: he sets “whom I have believed” against “in whom”; Bib La 2 Tim 1:12 itself says “nan ki moun mwen mete konfyans mwen”; his remark is translated as it stands.
+- spurgeon-1199 ¶3: garbled “He had there prayed, strength and” read as “he prayed there and received strength”.
+- spurgeon-1199 ¶27: “87th Terse” (scan) read as verse 37 (Mat 26:37).
+- spurgeon-1199 ¶32: Greek word garbled in the scan, given as “perilupos”.
+- spurgeon-1199 ¶7, ¶12: page-header scraps (“THE AGONY IN 5^1”, “592”) dropped.
+- spurgeon-1234 ¶4: garbled sermon-text line given as the full verse Mat 25:32.
+- spurgeon-1234 ¶10, ¶30, ¶34: scan-damaged verse; ¶30 “The earn and before belsie them pass” read as “earth and heaven before them pass away”.
+- spurgeon-1234 ¶43, ¶51: page-header scraps (“THE 285”, “SEPARATION. 287”) dropped.
+- spurgeon-1239 ¶33: the scan inserts a second copy of the ending, a book advert and the opening of another sermon (Isa 44:23); only this sermon's own text is translated, so the length ratio is low.
+- spurgeon-1239 ¶6: “Let this us text” read as “Let us use this text”.
+- spurgeon-1239 ¶33: “There is no balm in Gilead” (first copy) followed against “There is balm in Gilead” (damaged second copy).
+- spurgeon-1435 title: the source gives only “NO. 1,435”; kept as “Nimewo 1,435”.
+- spurgeon-1503 ¶6-7: line ends and beginnings lost in the scan (“Sound the … and call”, “the h day”); restored from the context.
+- spurgeon-1503 ¶14-17: verse “Could a hair divide…” is split over the numbered paragraphs; kept so.
+- spurgeon-1503 ¶25: “Psalm 97—112” kept as printed (probably Psalm 119:97-112).
+- spurgeon-1503 ¶26: hymn list is cut off after “119 (Song”; left cut off.
+- spurgeon-1682 ¶26: James 4:5 differs in Bib La (God is jealous for the spirit); only the introductory words are quoted, “lusts to envy” stands in the preacher's words.
+- spurgeon-1682 ¶46: “There He spoke with us” (Hosea 12:4) is “Bondye pale avè l’” in Bib La; the point “with us” is carried by the sentence before it.
+- spurgeon-1682 ¶51: his remark that Eph 3:20 is misquoted (“can ask”) rests on the KJV wording; given without quoting Bib La, which itself has “ka mande”.
+- spurgeon-1896 ¶16: "his own blood … the blood of God": Bib La has "san Pitit li a"; the quotation stops at "pwòp san" and the preacher's exclamation "san Bondye!" follows.
+- spurgeon-1896 ¶40: English garbled ("Of all natural and spiritual comfort and his distress was utter"); rendered "all natural and spiritual comfort was taken from him, and his distress was utter".
+- spurgeon-1910 ¶4: English garbled ("A sacred tenderness the obstinate when…"); rendered "a sacred tenderness comes down on the obstinate".
+- spurgeon-1910 ¶22: English garbled ("the account of the guilty are treated as righteous"); rendered "to the account of the guilty, and the guilty are treated as righteous".
+- spurgeon-1910 ¶42: English garbled ("whom he has restored to yea and drunkards"); rendered "I have met with men he has restored, yea, and drunkards…".
+- spurgeon-1910 ¶47: "2 Vor. iv. and 5." read as 2 Corinthians 4 and 5.
+- spurgeon-2013 refrain: Bib La has Isa 1:20 in the first person; after the text itself the refrain uses the same saying in the third person from Isa 40:5.
+- spurgeon-2013 ¶5: “God we do not ask tolerance” is damaged in the English; read as “For God we do not ask tolerance”.
+- spurgeon-2033 ¶7–8, ¶22–23, ¶28–29: the source breaks sentences between paragraphs; the breaks were kept.
+- spurgeon-2033 ¶29: “eternal woo” is damaged; read as “eternal woe”.
+- spurgeon-2033 ¶43–47: “Put your trust in the Lord”, said to one person, is quoted from Psa 37:3 (same words, singular); Bib La Psa 4:5 has “nan li”.
+- spurgeon-2033 ¶70: the source breaks off at “upon the”; completed from Job 19:25 (“sou latè”); the rest of the ending is lost.
+- spurgeon-2084 ¶16: source “1 say not” read as “I say not”; no digit kept.
+- spurgeon-2084 ¶10: Bib La Jòb 23:12 has nothing about “necessary food”; given as the preacher's paraphrase, naming Job.
+- spurgeon-2208 ¶26: source's own bracket on influenza kept as a translated bracket.
+- spurgeon-2208 ¶51: page header “8 The Statute of David…” in mid-sentence dropped.
+- spurgeon-2558 @text: Bib La Job 35:10 has no "songs in the night"; the verse is quoted as printed, and the phrase Spurgeon preaches on is given in his own words.
+- spurgeon-2558 ¶17: "the years of the right hand of the Most High" (Psa 77:10) differs wholly in Bib La; Psa 77:5 quoted instead.
+- spurgeon-2558 ¶46: the English "1 have been" is a scan slip for "I have been"; no digit in the Creole.
+- spurgeon-3278 @text and passim: Bib La Psa 51:7 says "koton", not snow; the quotations keep it, his own sentences say "nèj".
+- spurgeon-3278 ¶13: "there must me some doubt of cleansing" read as "there must be some fount of cleansing".
+- augustine-0006 ¶9-¶15: the scan scrambles sentence ends across ¶9/¶10/¶11 and ¶12-¶15; the sense was put back in order and split at the nearest points.
+- augustine-0006 ¶4-¶5, ¶15: stray scan marks (“one”, “4”, “10”) dropped.
+- augustine-0006 ¶15: “Shut up alms in the heart of a poor man…” is Sirach 29:12, not in Bib La; translated from the English.
+- augustine-0019 ¶4: the source breaks off at “Turning to”; closed as “Ann vire bò kote Seyè a” (Augustine’s usual closing).
+- augustine-0053 ¶3: garbled footnote residue before “unum opus est” dropped.
+- augustine-0053 ¶6: “pass by” (Luk 12:37 KJV) is not in Bib La; the prose carries “li pase, epi li sèvi”.
+- augustine-0067 ¶9: “Catholic” means the universal Church; rendered “Legliz tout kote a”, not “katolik”.
+- augustine-0067 ¶14: the Wisdom of Solomon 7:26 quotations are not in Bib La; own rendering.
+- augustine-0067 ¶16: “thought it not robbery” (Php 2:6) is not Bib La’s wording; the argument on robbery stands in the sentence after the quotation.
+- augustine-0067 ¶19: “This were a nun” read as “a ruin”.
+- augustine-0067 ¶5, ¶8, ¶18: scan scraps dropped (footnote debris; “man.”; “Disfiarilitatem.”).
+- augustine-0092 ¶1: “Remember that thou walkest in the midst of snares” (Sir 9:13) is not in Bib La; own rendering.
+- augustine-0092 ¶3: footnote debris dropped and the split sentence completed here.
+- augustine-0092 ¶5: “Kill their faces with shame” read as “Fill” (Psa 83:16).
+- augustine-0092 ¶5: “A spirit that goeth and returneth not” (Psa 78:39) rendered as his own words; Bib La lacks “returneth not”.
+- augustine-0092 ¶9: garbled “And mayhap one who loves … God is envious, forbid” read as “perhaps the envious man has love and we are mistaken? God forbid”.
+- augustine-0092 ¶11-12: Mat 19:21 scrambled across the split; the whole quotation stands in ¶12.
+- chrysostom-0050 ¶54: only a stray opening quote “The; kept as a lone quotation mark.
+- chrysostom-1002 ¶4: the bracketed passage stands in the source and is kept in brackets.
+- chrysostom-1002 ¶24: Bib La has “Anvan Bondye te kreye anyen”, not “In the beginning”; the argument on “beginning” and “was” is carried by his own sentences (“konmansman”, “te la”).
+- chrysostom-1002 ¶31: section mark “[n.]” read as [11.].
+- chrysostom-1027 ¶2, ¶15, ¶16: scan scraps dropped (“to l”; “al.” clearly and openly.””; “veetly.””).
+- chrysostom-1027 ¶11: source prints “Col. ii. 6” for the words of Col 2:15; reference given as Kolòs 2:15.
+- chrysostom-1027 ¶11: reference “Acts xxviii. 4” after “must be lifted up” kept as printed.
+- chrysostom-2001 ¶8: stray footnote “5” dropped; Bib La has “nan non li”, so the in/through point is made in the sentence after the quotation.
+- chrysostom-2001 ¶24: “refrain thy tongue from evil” is freer in Bib La (Psa 34:13); the command stands in his own sentence before the quotation.
+- chrysostom-2001 ¶29: Psa 49:7 is quoted in its Septuagint form; the question “shall a man redeem?” is rendered in prose.
+- chrysostom-4015 ¶1: English is a scan fragment of the previous homily; rendered as a fragment with “…”.
+- chrysostom-4015 ¶3: the scan breaks off at “was after-” and splices in the end of Homily XIV; “li vin kontan” completes the broken word group, joined with “… …”; ¶4 resumes the broken sentence.
+- chrysostom-4015 ¶11: garbled textual footnote, rendered as a variant note (“peche” / “noblès”).
+- chrysostom-4015 ¶14: unreadable Greek in brackets dropped.
+- chrysostom-4015 ¶24: garbled reference read as Sòm 44:22; the stray digits “7223” dropped.
+- maclaren-0914 ¶8: his point (singular “sin”) kept in his own sentence; Bib La's verse has “peche moun sou tout latè”.
+- maclaren-1097 ¶22: Bib La's Travay 16:31 has only “Seyè Jezi”; his exposition of the third name “Kris la” stands in his own words.
+- maclaren-1236 ¶3-23: page numbers in brackets [92]-[100] in the middle of sentences dropped.
+- maclaren-1236 ¶3: “in (not by) the faith”: Bib La has “nan konfyans”, so his point stands in the sentence after the quotation.
+- maclaren-1236 ¶16: source “Paul’s world” read as “Paul’s words”.
+- mcheyne-0005 ¶1: the source begins in mid-sermon (heads 1. and 2. are lost); translated as it stands.
+- mcheyne-0005 ¶8: “1 call” is a scan slip for “I call”.
+- mcheyne-0005 ¶23: “And believer, Christ is not offered…” rendered as an address to the believer.
+- mcheyne-0013 ¶17: Sng 7:9 in Bib La lacks “causing lips to speak”; that half is in his own words outside the quotation.
+- mcheyne-0104 ¶4, ¶5, ¶10, ¶11: “double for all our sins” (KJV Isa 40:2) is not in Bib La; kept as the preacher's own words, “doub”.
+- mcheyne-0104 ¶3: “OP all” read as “Of all”; ¶8 head “J.” read as 1.; ¶18 “not—without song” (unknown quotation) rendered “epi se pa ‘san chante’”.
+- mcheyne-0143 ¶5: head “8.” read as 3.; ¶9: scan page header “306 SERMON XLIII.” dropped mid-sentence.
+- mcheyne-0143 ¶14: “A axiom, thirsty souls” read as “Awakened, thirsty souls”.
+- moody-0001 ¶24: “Lord, what wouldst Thou have me to do?” is not in Bib La Act 9:6; translated as Moody's words.
+- moody-0003 ¶49: source cites Acts 2:22-26 for words that are Acts 2:23; the reference is kept, the text given is 2:23.
+- moody-0004 ¶21: source cites “(John x.)” for John 14:6; kept as Jan 10.
+- moody-0004 ¶18: Job 33:24-28 in Bib La lacks the words “I have found a ransom”; the ¶19 sentence carries them.
+- moody-0046 ¶42: Sng 2:4 in Bib La has no “banner”; the image is carried by the preacher's own sentence after the quotation.
+- moody-0052 ¶59: Job 13:15 in Bib La lacks “yet will I trust in him”; only the first clause is quoted, the trust stands in the preacher's own words.
+- moody-0052 ¶67: Isa 22:24 in Bib La calls the family “a load too heavy” for him, against his point; that clause is not quoted but given in short in the preacher's own words.
+- ryle-0401 ¶14, ¶31: running heads of the scan (“HOLINESS”) inside a sentence; kept only as their own ¶ line.
+- ryle-0401 ¶16: Psa 9:17 in Bib La has no “hell”; that word stands in the preacher's own sentence before the quotation.
+- ryle-0401 ¶36: stray “1” of the scan (“is 1 one of the signs”) dropped.
+- ryle-0403 ¶13: Job 40:4 in Bib La has no “I am vile”; the thought stands in the sentence before the quotation.
+- ryle-0403 ¶14: heads “(c)” and “(, l)” of the scan written (k) and (l).
+- ryle-0403 ¶62: gap “[…]” of the scan completed from 2Co 7:1 and the reference Heb 12:1.
+- ryle-0411 ¶54: English scan runs the body text (“Then mark…”) into the end of a Quesnel footnote; translated as it stands.
+- ryle-0411 ¶56: Bishop Hall footnote runs into the body sentence “the question I put to you this day”; translated as the end of that sentence.
+- ryle-0411 ¶16, ¶48: running heads and page number 267 dropped.
+- ryle-0411 ¶91: gap “[…]” in the English before “and contrite sinner”; rendered “ki desann tèt li” (humble) without a gap mark.
+- ryle-0512 ¶14, ¶20: running head “OLD PATHS” and page numbers 324, 326 dropped; stray digits in ¶34, ¶58, ¶60, ¶62 are misread letters.
+- ryle-0705 ¶10, ¶19: running head “SAVING FAITH” and page number 60 dropped.
+- wesley-0002 ¶8: the Greek word (eutrapelia) is given by its meaning, “ti pawòl plezant”, not in Greek letters.
+- wesley-0002 ¶14, ¶16: Horace's Latin lines are rendered in Creole, not kept in Latin.
+- wesley-0005 ¶33, ¶35: the Greek words (en agape; elenchos) are given by their meaning only.
+- wesley-0005 ¶27: “him that worketh not” kept as moun ki pa travay (Wesley: does no good before he is justified).
+- wesley-0043 ¶49: the source paragraph is only a stray opening quotation mark; kept as “
+- wesley-0043 ¶18, ¶30: the Greek phrases are kept as in the source, with their sense in Creole beside them
+- wesley-0045 ¶17: the Latin line “Nemo malus felix:” is kept; ¶18 gives its sense
+- wesley-0045 ¶30: “(KJV)” dropped, since ¶29 is the Bib La text
+- whitefield-0002 ¶7: the source says "Assyrians" for the Syrians of 1 Kings 22; written moun Siri yo.
+- whitefield-0002 ¶8, ¶25, ¶26: transcriber's correction scraps kept as their own ¶ lines.
+- whitefield-0002 ¶17: Pro 23:26 in Bib La lacks "give me thy heart"; put in the preacher's own words.
+- whitefield-0002 ¶27: Arndt's Latin exclamation rendered straight in Creole.
+- whitefield-0023 ¶1: “without any bands in their death” (Psa 73:4): Bib La lacks the image; rendered as his own words, without quotation marks.
+- whitefield-0046 ¶29: the source cites Isaiah 53:6 but recites 53:5; quoted Bib La 53:5, his reference kept as Ezayi 53:6.
+- whitefield-0046 ¶10: “justified” in Bib La is “fè gras”; “jistifye” added in the preacher's own sentence beside the quotations.
+- whitefield-0049 ¶13: paragraph is only a transcriber's correction scrap; rendered literally to keep the number.
+- whitefield-0049 ¶31: same (“decreee” replaced with “decree”).
+- whitefield-0049 ¶54: “To whom, &c.” kept short as “Se pou li, elatriye.”

@@ -1,0 +1,314 @@
+# Lingala sermons pack 1: progress
+
+Done: 133 of 133 sermons. Nothing is left over.
+
+check.py: checked 133, with problems 0.
+
+Bible text: Mokanda na Bomoi (OLCB), copied from the files in the kit. No native Lingala speaker has read the sermons yet.
+
+## Sermons done
+augustine-0006, augustine-0019, augustine-0053, augustine-0067, augustine-0092, chrysostom-0050, chrysostom-1002, chrysostom-1027, chrysostom-2001, chrysostom-4015, maclaren-0867, maclaren-0914, maclaren-1097, maclaren-1144, maclaren-1236, mcheyne-0001, mcheyne-0005, mcheyne-0013, mcheyne-0104, mcheyne-0143, moody-0001, moody-0003, moody-0004, moody-0046, moody-0052, ryle-0401, ryle-0403, ryle-0411, ryle-0512, ryle-0705, spurgeon-0001, spurgeon-0003, spurgeon-0004, spurgeon-0005, spurgeon-0007, spurgeon-0015, spurgeon-0018, spurgeon-0026, spurgeon-0030, spurgeon-0034, spurgeon-0039, spurgeon-0041, spurgeon-0044, spurgeon-0050, spurgeon-0052, spurgeon-0054, spurgeon-0060, spurgeon-0066, spurgeon-0073, spurgeon-0075, spurgeon-0077, spurgeon-0084, spurgeon-0095, spurgeon-0101, spurgeon-0106, spurgeon-0107, spurgeon-0126, spurgeon-0127, spurgeon-0130, spurgeon-0131, spurgeon-0132, spurgeon-0138, spurgeon-0139, spurgeon-0141, spurgeon-0173, spurgeon-0176, spurgeon-0178, spurgeon-0181, spurgeon-0182, spurgeon-0187, spurgeon-0207, spurgeon-0227, spurgeon-0228, spurgeon-0233, spurgeon-0241, spurgeon-0242, spurgeon-0251, spurgeon-0279, spurgeon-0303, spurgeon-0318, spurgeon-0328, spurgeon-0349, spurgeon-0350, spurgeon-0369, spurgeon-0373, spurgeon-0408, spurgeon-0411, spurgeon-0430, spurgeon-0442, spurgeon-0460, spurgeon-0501, spurgeon-0530, spurgeon-0531, spurgeon-0553, spurgeon-0582, spurgeon-0592, spurgeon-0619, spurgeon-0621, spurgeon-0651, spurgeon-0710, spurgeon-0844, spurgeon-0848, spurgeon-0897, spurgeon-0964, spurgeon-1006, spurgeon-1024, spurgeon-1060, spurgeon-1064, spurgeon-1162, spurgeon-1199, spurgeon-1234, spurgeon-1239, spurgeon-1435, spurgeon-1503, spurgeon-1682, spurgeon-1896, spurgeon-1910, spurgeon-2013, spurgeon-2033, spurgeon-2084, spurgeon-2208, spurgeon-2558, spurgeon-3278, wesley-0001, wesley-0002, wesley-0005, wesley-0043, wesley-0045, whitefield-0002, whitefield-0021, whitefield-0023, whitefield-0046, whitefield-0049
+
+## Passages for the site owner
+Damaged places in the English source, how each was read, and places where the OLCB words a verse differently from the KJV the preacher argues from.
+
+- spurgeon-0001 ¶1: "vain man would be wise… wild ass's colt" (Job 11:12) kept as the preacher's paraphrase; the OLCB says something different.
+- spurgeon-0001 ¶4, ¶39: Mal 3:6 in the OLCB reads "bozali kaka" (you still are), not "are not consumed"; the sentences around it carry "bosilisami te".
+- spurgeon-0001 ¶28: "Howl Ashdod…" and "Edom shall be a prey…" are free paraphrases, translated as his own words.
+- spurgeon-0003 ¶11, ¶13, ¶19, ¶21, ¶25: the source has only the numeral (heading lost); bare numerals kept.
+- spurgeon-0003 ¶29: "I will rejoice over them… betrothed thee" is a composite; the first half is translated as his words, the second is Hos 2:19 OLCB (second person).
+- spurgeon-0004 ¶9: Eph 2:1 in the OLCB has no "quickened"; Eph 2:5 is quoted instead ("we", not "you").
+- spurgeon-0004 ¶18: the KJV "forever" (Jhn 14:16) is "tango nyonso" in the OLCB; the stammered word is given as "libela".
+- spurgeon-0005 ¶6: "Comforter" is argued as Mobondisi, while the OLCB itself reads Molobeli (advocate).
+- spurgeon-0005 ¶29: "Whosoever believeth on the name of Jesus Christ shall be saved" is a composite, translated as his own words.
+- spurgeon-0007 ¶13: Isaiah 55:11 follows the OLCB wording ("does not return empty unless it has done my will"), less direct than the KJV he quotes.
+- spurgeon-0015 ¶7: he contrasts "damned" with the softened "condemned"; rendered as the Bible's akozwa etumbu against a softer akopamelama.
+- spurgeon-0015 ¶9: the source breaks off at "be Bible"; closed as "bozala bato ya Bible".
+- spurgeon-0015 ¶28: Psalm 9:17 in the OLCB has mboka ya bakufi where he quotes "hell".
+- spurgeon-0015 ¶2: his "great things of my law" is makambo ebele in the OLCB quotation; his own sentences say makambo minene.
+- spurgeon-0018 ¶8: the Syriac "our Lord" argument has no support in the OLCB wording of Mat 28:6 (nzoto na Ye); the Syriac reading is given as his own quotation.
+- spurgeon-0018 ¶75: Bunyan's names (Ready-to-halt, Fearing, Mrs. Despondency, Much-afraid) are rendered by sense.
+- spurgeon-0026 ¶13: "he will not say, Depart" is a slip for "will he not say"; rendered as "he will rather say".
+- spurgeon-0026 ¶19: "I should conclude at once that I must" (word missing) read as "that I might perish too".
+- spurgeon-0026 ¶19: "There purchased one see how" read as "There, purchased one! See how".
+- spurgeon-0026 ¶26: "the living" (church benefice) rendered as the post of ministry being his own property.
+- spurgeon-0030 ¶17: he quotes "The Holy One of Israel shall overshadow thee" and "Son of the Highest"; given in the OLCB wording of Luka 1:35.
+- spurgeon-0030 ¶20: "he breathed life into Enticus" read as Eutychus (Etikisi) and put in the passive, since it was Polo, not Petelo, who raised him.
+- spurgeon-0030 ¶23: "hearts as fat as grease" (Nzembo 119:70): OLCB has "mabanga"; the fat is carried by the next sentence.
+- spurgeon-0030 ¶29: "I will make them willing" (Nzembo 110:3): OLCB differs; the willingness is carried by the sentence after the quotation.
+- spurgeon-0034 ¶7: "if men are to be bayed" read as "saved".
+- spurgeon-0034 ¶13: "the shield of the mighty … might to his people" blends Nzembo 47:9 and 68:35; only the second is quoted.
+- spurgeon-0039 ¶46: the hearer story turns on "Look"; the OLCB has "Bozonga epai na Ngai" (Isa 45:22), so the "look" is carried by the preacher's own « Tala Ye, tala, tala ! »
+- spurgeon-0039 ¶36-41: "children of the kingdom" is « bato oyo basengelaki kokitana na bokonzi » in OLCB quotations, « bana ya Bokonzi » in his own prose; ¶36 links the two
+- spurgeon-0039 ¶16: "shall / will" rendered « ekosalema » / « nakosala »
+- spurgeon-0041 ¶9: "which I have just 3rd Article" (words lost in the source) read as "I open this old book and find the 3rd Article".
+- spurgeon-0041 ¶13: 1 Petelo 5:13 in the OLCB lacks "elected together with you"; that is carried by the sentence after the quotation.
+- spurgeon-0041 ¶39: Oze 13:9 in the OLCB says "you are destroyed"; "destroyed thyself" is carried by the sentence after it.
+- spurgeon-0041 ¶52: "the four Syrians" (in 2 Bakonzi 7 they were lepers at the gate of Samaria) kept as he says it.
+- spurgeon-0044 ¶5: Misala 26:28 in the OLCB has no "almost"; his play on "almost" is carried by "pene" in his own sentences.
+- spurgeon-0044 ¶7: "the guilding which displays the paint which decorates" (garbled) read as gilding that only makes the outer colour shine.
+- spurgeon-0044 ¶12: "He that believeth shall be saved" is given in the OLCB wording of Misala 16:31.
+- spurgeon-0044 ¶21: Jeremi 31:3 in the OLCB is plural (bino), so the dialogue after it is kept in the plural.
+- spurgeon-0050 ¶6: "The natural man separateth himself…" (Pro 18:1 KJV) given as his own words; the OLCB verse means something else.
+- spurgeon-0050 ¶25: "burrows none" read as "borrows none".
+- spurgeon-0052 ¶2-¶4, ¶11-¶12, ¶18-¶19: the source splits emphasised words of a verse into their own ¶; split kept.
+- spurgeon-0052 ¶23: he argues from KJV "to the uttermost"; the OLCB has "libela", so "kino na suka nyonso" stands in his own sentences.
+- spurgeon-0052 ¶39: the source ends abruptly at "IT IS SO."; translated as given.
+- spurgeon-0060 ¶1: OLCB Isa 45:22 has "Bozonga epai na Ngai" (return), not "look"; the Bible text stands in the header, ¶1, ¶10, ¶21 and ¶27, and the preacher's repeated "Look unto me" is his own words, "Tala epai na Ngai".
+- spurgeon-0060 ¶22: David's "for mine iniquity is great" is OLCB "atako ezali minene" (although); kept.
+- spurgeon-0060 ¶23: the source says "Naaman to Elijah"; written Elize, as in 2 Kings 5.
+- spurgeon-0066 ¶8: the source says Lazarus was dead three days and has Elijah's child sneeze seven times (Elisha in 2 Kings 4); kept as preached.
+- spurgeon-0066 ¶85: the source quotation is left open at the end of the paragraph; the mark is left open here too.
+- spurgeon-0066 ¶86: "Meander" read as Menander (Menandre).
+- spurgeon-0073 ¶13: the OLCB has "Nasengeli kolala na ndako na yo" for "I must abide at thy house"; his stress on "must" rests on "Nasengeli".
+- spurgeon-0075 ¶4: the source prints "if they had had some doctrine to uphold"; the sense requires "had not had", and it is rendered so.
+- spurgeon-0075 ¶8: "the man of their right hand" is an obscure idiom; rendered literally (moto ya loboko na bango ya mobali).
+- spurgeon-0075 ¶11: the OLCB has "soki bakweyi na masumu" for "if they shall fall away"; his falling / falling away distinction is carried by kokweya / kokweya mobimba in his own words.
+- spurgeon-0077 ¶1: the OLCB has "mbongo na ngai" (my money) for "mine own"; his own sentences say "biloko na Ye".
+- spurgeon-0077 ¶8: "through the merits of Jesus Christ" rendered with bosembo ya Yesu-Klisto.
+- spurgeon-0084 ¶19-23: "to the uttermost" is spatial in his argument; OLCB has "libela" (for ever). Quotes keep the OLCB, his own sentences carry "kino na suka penza".
+- spurgeon-0095 ¶8, ¶10, ¶15: the OLCB has "mpo na Azazeli" where the KJV has "scapegoat"; his prose says "ntaba oyo ememaki masumu na esobe".
+- spurgeon-0095 ¶6: English "Eliezer" (son of Aaron) read as Eleazar.
+- spurgeon-0101 @delivered: the source's "NOTE" about the Music Hall disaster is translated as a plain sentence of the delivery line, without the label.
+- spurgeon-0101 ¶9: Eph 5:30 in the OLCB lacks "of his flesh and of his bones"; those words are given as his own.
+- spurgeon-0101 ¶16: Paul's "crown of glory which fadeth not away" blends 2Ti 4:8 and 1Pe 5:4; both OLCB texts are quoted.
+- spurgeon-0101 ¶23: Pro 14:10 "a stranger intermeddleth not" differs in the OLCB; carried in his own words.
+- spurgeon-0106 @text and refrain: Psa 7:12 in the OLCB reads "if He does not relent from His anger", not "if he (the sinner) turn not"; the condition is given in his own words, only the sword clause is quoted.
+- spurgeon-0106 ¶1: Psa 9:17 in the OLCB has mboka ya bakufi where he quotes "hell".
+- spurgeon-0106 ¶27: Isa 45:22 in the OLCB reads "Bozonga epai na Ngai"; the preacher's repeated "Look!" is kept as Tala.
+- spurgeon-0106 ¶27: Rom 8:1 in the OLCB lacks "who walk not after the flesh"; the clause is taken from Rom 8:4.
+- spurgeon-0107 ¶6: "some hundred years ago the world was covered with bigotry" kept as he says it.
+- spurgeon-0107 ¶18: "Sarah bare Isaac", "Moses gave up the wealth of Egypt" and the Red Sea "dried up" are his paraphrases; the nearest OLCB slice is quoted and the rest is in his own words.
+- spurgeon-0107 ¶27: Cuffey's dialect is rendered as plain, simple Lingala, not broken grammar; "Lollards' toward" read as "Lollards' tower".
+- spurgeon-0126 ¶13: "I have taken away the handwriting…" (Bakolose 2:14, Ezayi 44:22, in Christ's mouth) translated as his own words.
+- spurgeon-0126 ¶37: Mitango 23:21 in the OLCB lacks "iniquity in Israel"; that half is in his own words.
+- spurgeon-0126 ¶43: "He that believeth shall be saved" is his shortening of Malako 16:16 and is given shortened, not in the full OLCB text.
+- spurgeon-0127 ¶19: "Feed my lambs" is quoted from Jhn 21:15; the OLCB has "Batela bampate na Ngai" (watch over my sheep), so "feed" is carried by the sentence that follows.
+- spurgeon-0130 ¶8: the English gives Act 8:23 to Paul (it is Peter); kept as the preacher said it.
+- spurgeon-0130 ¶9-10: "Except a man be born of the Spirit he cannot see the kingdom" mixes Jhn 3:3 and 3:5; only the 3:3 part is quoted from the OLCB, "of the Spirit" is in the preacher's own words.
+- spurgeon-0130 ¶18: the English breaks off at "wilt thou dare the hand of?"; read as "the hand of God".
+- spurgeon-0131 ¶2: Gill's "one more letter" is rendered generally (nkoma moko koleka); no Hebrew is given.
+- spurgeon-0131 ¶29: "white feather" (cowardice) is rendered plainly as "their fear".
+- spurgeon-0131 ¶31: the English head has "observe"; read as "obverse" (the other side of the truth).
+- spurgeon-0132 ¶1: the KJV "sign" is likamwisi (miracle) in the OLCB; the sermon's argument uses likamwisi with elembo.
+- spurgeon-0132 ¶22: "On him I lean; on my beloved I stay myself" is a loose recital (cf. Sng 8:5), so it is in the preacher's own words.
+- spurgeon-0138 ¶4: Spurgeon calls Elijah's servant "Gehazi" (Elisha's servant); kept as Geazi.
+- spurgeon-0138 ¶10: "he seeks at prayer when he is well" read as a scan slip for "kicks/sneers at prayer" (atiolaka losambo).
+- spurgeon-0139 ¶1: his argument on the Greek "crisis" (Jhn 12:31); the OLCB has "kosambisama", his sentence carries "ngonga oyo likambo ekatami".
+- spurgeon-0139 ¶17: "Vicars of Bray" and "Augean stable" given a few explanatory words inside the sentence.
+- spurgeon-0141 ¶19: he quotes "I have no pleasure in the death of him that dieth" (Ezk 18:32 / 33:11 mixed); Ezk 33:11 used.
+- spurgeon-0141 ¶20: "for fire to drown or for water to burn" rendered as fire cannot drown (anyone) and water cannot burn (anything).
+- spurgeon-0173 ¶2: the "original" reading "It pleased Jehovah to bruise him" is told in his own words, since the OLCB has "ezalaki mokano na Yawe".
+- spurgeon-0173 ¶29: Owen's "Roman" and "Catholic" rendered « ya Rome » mpe « ya mokili mobimba », so the wordplay on the church's name is only implied.
+- spurgeon-0176 ¶4: "spending your life righteously" read as "riotously" (misprint).
+- spurgeon-0178 ¶8: "he dies in the hand of God like clay" read as "he lies" (misprint).
+- spurgeon-0181 ¶33: he argues from "Then went all Judea, and were baptized of him in Jordan"; told with pieces of Mat 3:5-6, since the OLCB words it differently.
+- spurgeon-0182 ¶9: "good conscience toward God" (1Pe 3:21) kept as his own words, because the OLCB has no "conscience" there.
+- spurgeon-0182 ¶14: "draw me and I will run after thee" (Sng 1:4): the OLCB has "Tokende na yo elongo, tokima mbangu"; the drawing is carried by the next sentence.
+- spurgeon-0187 ¶28: "brother-in-law" rendered bokilo ya mobali, the general word for a male in-law.
+- spurgeon-0207 ¶9: the English scan reads "ever the Lord should have chosen thee"; rendered as "chosen even me", which the sentence seems to require.
+- spurgeon-0207 ¶19: "As I live" stands in the OLCB (Ezk 33:11) as « Na Kombo na Ngai »; his remark "that is a great oath" is kept beside it.
+- spurgeon-0227 ¶5: "Unto you is the word of salvation sent" (Act 13:26): OLCB has "epai na biso" (to us); "epai na bino" stands in the preacher's sentence, only the rest is quoted.
+- spurgeon-0227 ¶27: "He is given unto idols, let him alone" (Hos 4:17): OLCB "tika ye akoba bongo" (let him go on so).
+- spurgeon-0227 ¶32: publishers' bracketed note about the omitted anecdote, translated with its brackets.
+- spurgeon-0228 ¶3: Judson anecdote has uneven quotation marks in the English; the outer pair is dropped, the dialogue keeps « ».
+- spurgeon-0228 ¶10: the third point has no number in the English (2, then 4); left as it is.
+- spurgeon-0228 ¶27: the martyr's old version of Rom 8:1 ("no damnation"): OLCB text (etumbu ezali lisusu te) kept, "etumbu ya seko" in the sentences around it.
+- spurgeon-0233 ¶29: the source prints "Christ came to save such as you are"; the context needs "came not", so it is translated with the negation.
+- spurgeon-0241 ¶26: the source gives Galatians 5, verse fifteen, but the words quoted are 5:13; "fifteen" kept, text of 5:13 quoted.
+- spurgeon-0242 ¶1, ¶10-11, @text: the OLCB of 1Pe 2:7 says "lokumu" and not "He is precious"; the preacher's own sentences carry "motuya".
+- spurgeon-0242 ¶4: "painted harlotries of … Madam Bubble" is garbled in the scan; rendered as Madam Bubble, the painted harlot, whose false beauty the world sees.
+- spurgeon-0242 ¶22: Psa 41:3 is in the third person in the OLCB; introduced as His promise.
+- spurgeon-0279 ¶32: the play on the English word "let" (hinder / allow) is carried by « tika », with 2 Thessalonians 2:7 quoted as the hindering sense.
+- spurgeon-0303 ¶10: he argues from the KJV word "only" (Deu 10:15), which the OLCB lacks; the sentence around it carries « kaka ».
+- spurgeon-0303 ¶10: stray digit "1 ne'er" is an OCR slip for "I ne'er"; no digit kept.
+- spurgeon-0303 ¶22: the racist song name is rendered descriptively (a foolish song mocking black people).
+- spurgeon-0328 ¶14: Isa 45:11 "command ye me" is a rebuking question in the OLCB; given as indirect speech with only the slice « mitindo mpo na mosala ».
+- spurgeon-0328 ¶16: Psa 25:11 "for it is great" is "atako ezali minene" (though) in the OLCB; the next sentence carries the plea.
+- spurgeon-0328 ¶12: "The lips moved, but the heart did not ask" is doubled in the scan; kept as printed.
+- spurgeon-0328 ¶13: "call him blessed" read as said of God.
+- spurgeon-0350 ¶7: "not so great a grumbler" (of the wolf beside the bear) translated literally as moyimiyimi; may be a scan slip.
+- spurgeon-0350 ¶16: he argues from "ye say we see, therefore your sin remaineth"; the OLCB wording (bozali penza na ngambo) is kept.
+- spurgeon-0349 ¶13: "bubbles" → fulufulu ya sabuni; word not in the OLCB.
+- spurgeon-0369 ¶29: "damper" (Australian camp bread) given as a short description, then as "gato".
+- spurgeon-0373 ¶17: source "10,00 talents" is a scan slip; written 10,000 (Mat 18:24).
+- spurgeon-0373 ¶22: he argues that the text has no "but" before "God gives the increase"; the OLCB of 1Co 3:6 does have "kasi", so his wording is reported in his own words, not quoted.
+- spurgeon-0373 ¶26-27: one sentence is split over two paragraphs in the source; the split is kept.
+- spurgeon-0408 ¶34: the source prints verse lines as prose, with garbled syntax ("power supreme, O everlasting King"); rendered as a prose prayer.
+- spurgeon-0411 ¶2: "In Calvin's advice to Omit" is garbled in the source; rendered as Calvin's instruction on the commandments.
+- spurgeon-0411 ¶14 "Many a father's heirs have been brought with sorrow to the grave": read as "hairs" (gray hairs, Gen 42:38).
+- spurgeon-0411 ¶30 "to fight and will": read as "fight and win".
+- spurgeon-0430 ¶52: hymn lines are run into the prose in the source; the source's own line breaks are kept.
+- spurgeon-0430 ¶52: "the ashes of the Prince" (Prince Albert's funeral) rendered as the burial of the king's son's body, without a name.
+- spurgeon-0430 ¶48: "Anathema Maranatha" kept as Anatema, Maranata after the OLCB verse, which paraphrases both words.
+- spurgeon-0442 ¶10: Dan 4:35 in the Bible file has only its first line; the rest is rendered as the preacher's own words.
+- spurgeon-0442 ¶14: the voicing of "You will say, 'I have not had a very long life'" is unclear; rendered as the hearers' objection, answered by the preacher.
+- spurgeon-0442 ¶19: "first of Thessalonians, fourteenth chapter" is a misprint for 1Th 4:3; rendered as chapter four.
+- spurgeon-0442 ¶19: "the sixth chapter, and thirty-ninth verse" names no book; "of John" supplied.
+- spurgeon-0460 ¶2,4,8,15,18: scraped lines "SermonIndex.net | Page N" kept as paragraphs (Lokasa N); ¶14, ¶17 URLs copied; ¶16 website advertising translated.
+- spurgeon-0460 ¶5,6,9,10,11,12,13: the same page marker at the end of the paragraph (pages 3, 4, 6-10) dropped; sentences broken across ¶9/10 and ¶10/11 are kept broken at the same place.
+- spurgeon-0501 ¶7-28: the argument rests on KJV "freely"; the OLCB of Oze 14:4 has "na motema moko", so the quotation keeps it and the prose says "na ofele".
+- spurgeon-0501 ¶34: "Limit not the Holy One of Israel" (Psa 78:41) follows the KJV sense in his own words; the OLCB reads otherwise.
+- spurgeon-0530 ¶45: English sentence on Bunyan ("who knew more about the county jail and more about the Celestial City…") lacks its main verb; read as "came to know … better than most men of his times".
+- spurgeon-0530 ¶49-50: the source breaks one sentence across two paragraphs; the break is kept.
+- spurgeon-0531 ¶26: Ezk 16:6 quoted only as "Okozala na bomoi" (the "lay in your blood" part stands in the preacher's own sentence).
+- spurgeon-0553 ¶14: Spurgeon mixes his own gloss into Deu 32:39; the Bible halves are quoted, his gloss stands outside the quotation marks.
+- spurgeon-0582 @delivered: empty in the source and left empty; date and place stand in ¶2-3.
+- spurgeon-0582 ¶9-10, ¶43-44: the source breaks one sentence over two paragraphs; the break is kept.
+- spurgeon-0582 ¶20: "Beulah" is given as the OLCB's « Mwasi ya libala ».
+- spurgeon-0592 @delivered: empty in the source and left empty; date and place stand in ¶2.
+- spurgeon-0592 ¶26: "1 beg you" is an OCR slip for "I beg you"; no digit in the Lingala.
+- spurgeon-0592 ¶9, ¶53, ¶62: "after that you believed, you were sealed" is quoted in the OLCB wording (« abetaki bino kashe »); the "in whom" he argues from stands in his own sentences (« kati na Ye »).
+- spurgeon-0619 @delivered: empty in the source and left empty; date and place stand in ¶2-3.
+- spurgeon-0619 ¶32: Herbert's stanza is one unbroken line in the source and is kept on one line.
+- spurgeon-0619 ¶40-41: the quotation (Tupper) runs over two paragraphs, so the closing mark stands only in ¶41.
+- spurgeon-0619 ¶60: "your own aim" read as "your own arm".
+- spurgeon-0619 ¶67: Spurgeon's own bracketed note is source text and is translated.
+- spurgeon-0621 ¶58: he cites "the ninth chapter and the fourteenth verse" (Heb 9:14) for words that stand in Heb 13:12; reference kept as he gives it.
+- spurgeon-0651 ¶3, ¶31, ¶62: Job 8:13 in the OLCB has "bato mabe" where he argues from "hypocrite"; Bible text kept, his own prose says moto ya bilongi mibale.
+- spurgeon-0651 ¶23: Hos 10:2 OLCB has no "divided heart"; Bible text kept, point carried by the sentences around it.
+- spurgeon-0710 ¶42-43: the source splits one sentence (the second head) over two paragraphs; the split is kept.
+- spurgeon-0710 ¶16: a mosaic of Psalm, Job and Daniel echoes; rendered as his own words (the kit's Dan 4:35 is cut short).
+- spurgeon-0844 ¶12: the KJV order of 2Pe 1:1 is given in prose after a partial OLCB quote, since the OLCB already has the "correct translation" he argues for.
+- spurgeon-0848 ¶33: "a vial of oil" vs "a horn of oil" (1Sa 10:1; 16:13) follows the OLCB words molangi / liseke.
+- spurgeon-0848 ¶66: "certain despisers of the ministry" kept as sharp as the English.
+- spurgeon-0897 ¶11: "how sure you are to spend with God" read as "speed" (succeed).
+- spurgeon-0897 ¶12: "he could not see nothing until" read as "could see nothing until".
+- spurgeon-0897 ¶23: "no reason why you Christian people should not subside" read by sense: no reason for them to subside into mere talkers.
+- spurgeon-0964 ¶13-15: he argues from Greek eis / epi; rendered as kondima kati na Ye / likolo na Ye, while the OLCB has simply « andimi Ye ».
+- spurgeon-0964 ¶38, ¶43: he argues from "the name", which the OLCB lacks in Yoane 3:18; "Kombo" stands in his own sentences only.
+- spurgeon-0964 ¶55: OLCB Nzembo 7:12 speaks of God not relenting, not of the sinner not turning; the Bible text is kept.
+- spurgeon-1006 ¶2-32: the scan has lost line beginnings; damaged words were restored from the context, stray scan digits dropped.
+- spurgeon-1006 ¶27-28: remains of a page heading ("Christ is All. 465"), kept as short lines.
+- spurgeon-1006 ¶32: "the five letters" of the name Jesus: Yesu has four, so the number is left out.
+- spurgeon-1006 ¶47: the scan reads "iv. 1 —(5."; taken as 4:1-6.
+- spurgeon-1006 ¶48: the source breaks off at "received by C."; completed as C. H. Spurgeon.
+- spurgeon-1024 ¶7: running page heading inside the sentence dropped; ¶37 stray "4" and ¶47 stray "1" of the scan dropped.
+- spurgeon-1024 ¶29: Hos 14:4 "love us freely" stands in the preacher's own words; the OLCB has « na motema moko ».
+- spurgeon-1024 ¶49: the source breaks off after "Brethren,"; kept so.
+- spurgeon-1060 ¶30: he argues from "set forth" (Rom 3:25); the OLCB has « akabaki Klisto lokola mbeka », so the sentences around it carry his point.
+- spurgeon-1060 ¶41: "callow principles" read as first principles not yet grown.
+- spurgeon-1060 ¶26, ¶29, ¶35: stray scan digits dropped.
+- spurgeon-1064 ¶2-6: the scan's markup tags ([p class="sermon-meta"] etc.) are kept verbatim at the head of each paragraph.
+- spurgeon-1064 ¶3: source garbled ("By grace are ye ii. 2:8."); rendered as the opening of Eph 2:8 with its reference.
+- spurgeon-1064 ¶5: stray scan digits dropped ("quite 60 bad" = so bad; "Say:44" = opening quotation mark).
+- spurgeon-1064 ¶5: "Grace, grace unto it" (Zec 4:7) kept as his own cry; the OLCB has "Tika ete Nzambe apambola yango".
+- spurgeon-1162 ¶1: the OLCB has the same words for "saved thee" and "made thee whole"; the second is given in his own words so that his distinction stands.
+- spurgeon-1162 ¶13: scan junk "<>" dropped.
+- spurgeon-1199 ¶3: garbled "He had there prayed, strength and" read as "there he prayed and there he received strength"
+- spurgeon-1199 ¶34: "agony" kept as the OLCB phrase of Luka 22:44 (koyoka somo makasi), then explained by him as etumba
+- spurgeon-1234 ¶4: text line garbled in the scan; Matayo 25:32 given in full
+- spurgeon-1234 ¶10, ¶30, ¶34: verses damaged and run on in the scan; sense restored
+- spurgeon-1239 ¶33: scan junk inside the paragraph (book advert, piece of another sermon on Isa 44:23, doubled ending) dropped; the sermon's own text is kept to its end, and the garbled closing prayer and hymn lines ("Happy if, with our latest breath") are restored by sense
+- spurgeon-1239 ¶14: "The deception of Christ" read as "The reception of Christ"; ¶17 "hardened with the body" as "burdened"
+- spurgeon-1435 ¶20, ¶22: OLCB has only « Tata » in Mrk 14:36 and Rom 8:15; « Aba, Tata » is given in the preacher's own sentence around the quotation
+- spurgeon-1435 ¶6, ¶13: "sons / schoolmaster" argued from KJV; OLCB mokengeli kept
+- spurgeon-1503 ¶6-7: English scan damaged (end of ¶6, opening lines of ¶7); sense restored from the context.
+- spurgeon-1503 ¶26: source breaks off after "119 (Song"; bracket simply closed.
+- spurgeon-1682 ¶26: the OLCB of James 4:5 has another sense ("God is jealous"); only its opening words are quoted, the rest is in Spurgeon's own words.
+- spurgeon-1682 ¶46: the OLCB of Hosea 12:4 has "with him", not "with us"; his point is carried by the sentence around it.
+- spurgeon-1682 ¶47: the OLCB of 2 Peter 1:20 does not carry "private interpretation"; rendered as his own words.
+- spurgeon-1682 ¶51: Spurgeon corrects a misquotation of Eph 3:20 ("all that we can ask"), but the OLCB itself says "can ask"; rendered as "often repeated without being well understood".
+- spurgeon-1896 ¶10: Matthew's "all the land" and Luke's "all the earth" are the same words in the OLCB (mokili mobimba), so the contrast is weak.
+- spurgeon-1896 ¶50: the OLCB of Ezekiel 21:27 has "Libebi" (ruin) for "Overturn"; the sentence after it carries the overturning.
+- spurgeon-1910 ¶4: English garbled ("A sacred tenderness the obstinate when…"); rendered as tenderness coming down upon the obstinate.
+- spurgeon-1910 ¶42: English garbled ("whom he has restored to yea and drunkards…"); rendered as "I have met men whom Jesus restored, yes, even drunkards…".
+- spurgeon-1910 ¶6: head "1." of the scan read as "I." (the second head is "II.").
+- spurgeon-1910 ¶46: "be reconciled" against "reconcile yourselves": the OLCB verse has the active form, so his point is carried by his own words.
+- spurgeon-2013 ¶5: the English is garbled by the scan ("God we do not ask tolerance"); rendered "for God's sake we do not ask men to bear with us".
+- spurgeon-2033 ¶5-¶21: he argues from the KJV "Stand in awe"; the OLCB of Psa 4:4 has "Soki bosiliki", so the awe is carried in his own words and only "bosalaka masumu te" is quoted.
+- spurgeon-2033 ¶70: the source breaks off ("...in the latter day upon the"); closed with the evident "likolo ya mabele" (Job 19:25).
+- spurgeon-2084 ¶16: source "1 say" is an OCR slip for "I say"; the digit is not kept.
+- spurgeon-2084 ¶74: "the Lord reigns from the Tree" (old Latin Psa 96:10) rendered as the preacher's prose: wuta na Nzete ya ekulusu.
+- spurgeon-2208 ¶26: the source's own bracket "[influenza—see postscript of Sermon #2207]" is translated in brackets.
+- spurgeon-2208 ¶51: page-header scrap "8 The Statute of David for the Sharing of the Spoil" in mid-sentence dropped.
+- spurgeon-2558 ¶27: "My lot cannot be so bad but it might have been worse" rendered freely as "however bad my state is, it could still be worse".
+- spurgeon-2558 ¶46: source "1 have been" read as "I have been" (no digit kept).
+- spurgeon-2558 ¶17: Psa 77:10 "years of the right hand of the Most High": the OLCB reads otherwise, so Psa 77:11 is quoted.
+- spurgeon-3278 ¶13: source "there must me some doubt of cleansing" read as "there must be some fount of cleansing".
+- augustine-0006 ¶9-¶15: the scan scrambles the lines across ¶9-¶11 and ¶12-¶15; sense restored, split at the nearest matching points; ¶12 "ii." read as section 11.
+- augustine-0006 ¶5, ¶15: stray figures 4 and 10 (footnote marks of the scan) dropped.
+- augustine-0006 ¶15: "Shut up alms in the heart of a poor man…" is Sirach 29:12, not in the OLCB; translated from the English.
+- augustine-0006 ¶12-¶18: the OLCB has "mabe" where Augustine argues from "debts"; the verse is kept, his own sentences say niongo.
+- augustine-0019 @text: scan has "Matt. xix. 28"; written as Matayo 11:28.
+- augustine-0019 ¶4: the source breaks off at "Turning to"; closed with "Turning to the Lord" (the usual Augustinian ending).
+- augustine-0053 ¶3: garbled footnote residue before "unum opus est" dropped; the sense "one thing, not one work" given.
+- augustine-0053 ¶6: Augustine argues from "will pass by and serve them" (Luk 12:37); the OLCB lacks "pass by"; his own sentence carries it. "Kiss" read as "pass", "ricilu-il" as "crucified".
+- augustine-0067 ¶5, ¶8, ¶18: footnote scraps in the scan ("Ps. xcv. Sept. … Joh", "man.", "Disfiarilitatem") dropped; ¶4 ends before the split sentence, which stands whole in ¶5.
+- augustine-0067 ¶14: quotations from the book of Wisdom (not in the OLCB) rendered by the translator.
+- augustine-0067 ¶16: he argues from KJV "robbery"; the OLCB has "eloko ya kowelela" and the sentence carries the point.
+- augustine-0092 ¶1: "in the midst of snares" (Sirach) is not in the OLCB; own rendering. Psa 140:5 in the OLCB has the snares "na nzela", so only the first clause is quoted.
+- augustine-0092 ¶3: footnote scrap dropped; the sentence split across ¶3-¶4 is completed in ¶3.
+- augustine-0092 ¶9: garbled "And mayhap one who loves … God is envious" read as "perhaps the envious man loves … God forbid".
+- augustine-0092 ¶10: opening of the paragraph (number 9) lost in the scan; rendered from "any man have then what he will".
+- augustine-0092 ¶11-12: scrambled quotation of Mat 19:21 put in order.
+- augustine-0092 ¶15, chrysostom-0050 ¶54: the source is only a stray opening quotation mark (with "The" in ¶54); kept as «.
+- chrysostom-1002 ¶31: section mark "[n.]" in the scan read as [11.]; ¶27 "v. 1 1" read as 5:11.
+- chrysostom-1002 ¶22: the Greek article ("not simply Word, but with the article") carried as « Liloba yango », Ye oyo azali Liloba.
+- chrysostom-1027 ¶2, ¶15, ¶16: stray footnote scraps in mid-sentence dropped.
+- chrysostom-1027 ¶11: reference printed "Col. ii. 6" is a scan error for the quoted Col 2:15; written 2:15.
+- chrysostom-2001 ¶7: "Rom. xiii. u" read as 13:11; ¶8 stray footnote "5" dropped; ¶13 mark "‘3.]" read as [3.].
+- chrysostom-2001 ¶8: his "in / through" point carried as « kati na » / « na nzela ya » (the OLCB already has "na nzela ya").
+- chrysostom-2001 ¶29: Psa 49:7 after the LXX; first half from the OLCB, second half ("shall a man redeem?") in his own words.
+- chrysostom-4015 ¶1, ¶3, ¶4: the scan begins and joins in mid-sentence (end of Homily XIV spliced in); rendered as fragments with "…".
+- chrysostom-4015 ¶11: only a footnote scrap on variant readings; rendered as a fragment, "Mar." kept.
+- chrysostom-4015 ¶14: unreadable Greek in brackets dropped; ¶24 garbled reference read as Nzembo 44:22.
+- chrysostom-4015 ¶4: his "purpose" of those called is carried in his own words (mokano); the OLCB has "mabongisi na Ye", God's purpose.
+- maclaren-0867 ¶1: the whole sermon stands in one ¶ in the source; line breaks kept.
+- maclaren-1097 ¶22: the OLCB of Act 16:31 has only "Nkolo Yesu"; his exposition of the three names is given as his own words.
+- maclaren-1236 ¶3, 7, 8, 10, 13, 15, 16, 19, 23: page numbers [92]–[100] of the scan dropped.
+- maclaren-1236 ¶3: he argues for 'in', not 'by', the faith; the OLCB has « na nzela ya kondima », so his next sentence carries the point.
+- mcheyne-0005 ¶1: the source opens in the middle of the sermon (head 3 without 1 and 2); translated as it stands.
+- mcheyne-0005 ¶23: "And believer, Christ is not offered" read as "And believe me".
+- mcheyne-0013 ¶4: "Matt, xxvii. 40, 42" etc. given as Matayo 27:40, 42 and so on.
+- mcheyne-0013 ¶5: "the wrath of my people is finished" rendered as the wrath his people deserved.
+- mcheyne-0013 ¶17: "causing lips to speak" (Sng 7:9) is not in the OLCB; put in his own words outside the quotation.
+- mcheyne-0104 ¶3, ¶6: the KJV word "constraineth" is « ekangi » (holds, binds) in the OLCB; the preacher's own "constrain / impel" is rendered kotindika.
+- mcheyne-0104 ¶18: "not—without song" is a quotation of unknown source, rendered literally.
+- mcheyne-0143 ¶5: the scan numbers this head "8."; rendered 3.
+- mcheyne-0143 ¶9: page header "306 SERMON XLIII." in mid-sentence dropped; the sentence runs on into ¶10.
+- mcheyne-0143 ¶14: garbled "A axiom, thirsty souls" read as "Awakened, thirsty souls".
+- moody-0001 ¶6, 9, 11, 13 etc.: the source's "## " heading marks are kept; some headings are parts of a running sentence.
+- moody-0003 ¶14-15, 18-19, 27-28, 57-58: a sidehead cuts a sentence in the source; the Lingala sentence runs on across the paragraph break as in the English.
+- moody-0003 ¶102: "cannot reach the brake" given as a description (the thing that stops the coach); no settled Lingala word for brake.
+- moody-0004 ¶21: the source gives "(John x.)" for "I am the way" (it is Yoane 14:6); reference kept as printed (Yoane 10).
+- moody-0004 ¶96: "three hundred miles" given as nearly five hundred kilometres.
+- moody-0052 ¶1, ¶16: the OLCB (1 Yoane 5:13) lacks the last clause of the KJV verse ("and that ye may believe on the name…"); left as the OLCB has it.
+- moody-0052 ¶37: Moody puts 2Co 5:1 in the first person singular; the OLCB plural is kept, introduced as each one's own word.
+- moody-0052 ¶42: OLCB 2Ti 1:12 has "elikya" where the KJV has "persuaded"; Moody's « Nandimisami » is given in his own words after it.
+- moody-0052 ¶17: "twelve hundred miles" given as about two thousand kilometres.
+- ryle-0401 ¶14, ¶31: scan running heads kept as their own paragraphs (BOSANTU / EZALI BOSANTU); the sentences around them stay split as in the source.
+- ryle-0401 ¶36: stray page figure "1" in mid-sentence dropped.
+- ryle-0401 ¶16: OLCB Psalm 9:17 has "mboka ya bakufi" where the KJV has "hell"; Bible text kept.
+- ryle-0401 ¶2: "2 Cor. 4:6": Ryle's "by the work of the Holy Ghost" stands outside the quotation.
+- ryle-0403 ¶14: scan heads "(c)" and "(, l)" read as (k) and (l).
+- ryle-0403 ¶13: the name lost before "I am chief of sinners" supplied as Polo (1 Timote 1:15).
+- ryle-0403 ¶14: OLCB Psalm 119:57 reads "libula na ngai ezali: kotosa liloba na Yo" for "Thou art my portion"; Bible text kept.
+- ryle-0403 ¶62: the gap in 2 Corinthians 7:1 and its reference completed (Ba-Ebre 12:1; 2 Bakolinto 7:1).
+- ryle-0411 ¶54: scan merged a Quesnel footnote scrap into the body; the scrap is given as an unfinished quotation after « Boye tala malamu », and the broken sentence ("mark … the question I put to you this day") is completed at the end of ¶56.
+- ryle-0411 ¶48: running head and page number (267) dropped; ¶47–48 stay one sentence split over two paragraphs.
+- ryle-0512 ¶14–15, ¶20–21: page numbers 324 / 326 dropped; the sentence runs on into the next paragraph as in the source.
+- ryle-0512 (whole): "conversion" is rendered kozongela Nzambe (as in Misala 3:19), so that it stays distinct from repentance (bobongoli motema).
+- ryle-0705 ¶19: Ezayi 7:9 in the OLCB speaks of standing against enemies, less close to the KJV "ye shall not be established".
+- wesley-0001 ¶28, wesley-0005 ¶21 ¶35 ¶39: the bare asterisk after the paragraph number in the 1771 edition was dropped as a printer's mark
+- wesley-0001 ¶3 ¶15 ¶30: Eph 2:8 quoted only as far as "na nzela ya kondima"
+- wesley-0002 ¶1: Act 26:28 in the OLCB says "in so short a time", not "almost"; "almost" is carried by the title and the sentences around it
+- wesley-0002 ¶14 ¶16: the two Latin quotations from Horace are translated into Lingala, not kept in Latin
+- wesley-0002 ¶8, wesley-0005 ¶33 ¶35: Greek words written in Latin letters and glossed by the sentence itself, as in the English
+- wesley-0005: "justification" is "kotangama moto ya sembo" here (not "kokoma"), because ¶18 denies that it means being made righteous
+- wesley-0043 ¶18 ¶30: the Greek words are written in Latin letters ("elenchos", "phronema sarkos") and glossed by the sentence itself
+- wesley-0043 ¶20: Eph 4:4-5 "one faith, one hope" is partly in the preacher's own words, because his order differs from the OLCB verse
+- wesley-0043 ¶49: the source paragraph is only a stray quote mark; written as «
+- wesley-0045 ¶17: the Latin line "Nemo malus felix" is kept in Latin; ¶18 translates it, as in the English
+- wesley-0045 ¶18: "general forces of sin" read as "sources", as the end of the sentence requires
+- wesley-0045 ¶30: "(KJV)" dropped, since ¶29 is the OLCB text
+- whitefield-0002 ¶7: "Assyrians" at Ahab's battle rendered « bato ya Siri » (1 Kings 22, OLCB).
+- whitefield-0002 ¶8, ¶25, ¶26: lists of printer's errors, translated as they stand with the misprints kept.
+- whitefield-0002 ¶9: "says Solomon" of Amos 3:3 kept as the preacher says it.
+- whitefield-0002 ¶27: Latin exclamation of Arndt kept, followed by its sense in Lingala.
+- whitefield-0021 ¶1: "Son of Righteousness" rendered Moyi ya Bosembo (Mal 4:2); "Nahab" rendered Nadabi.
+- whitefield-0021 ¶1: "methodically mad" (pun on Methodist) rendered « maboma na mayele ya Ba-Methodiste ».
+- whitefield-0023 ¶16: "my own mother's children are angry with me" (Sng 1:6) is his adaptation in the present; rendered in his own words.
+- whitefield-0046 ¶29: source cites "Isaiah liii. 6" for words of Isa 53:5; his reference 53:6 kept, OLCB text of 53:5 quoted.
+- whitefield-0049 ¶13, ¶31: transcriber's correction notes, not sermon text; rendered literally; the site owner may prefer to blank them.
+- whitefield-0049 ¶54: "To whom, &c." (abbreviated doxology) kept abbreviated: « Epai na Ye, mpe bongo na bongo. »

@@ -712,3 +712,7 @@ html:lang(my) .masthead .brand-text { line-height: 1.7; }   /* as on the main si
 .tr-scroll details > .tr-items { padding: 0 0 8px 20px; }
 [dir="rtl"] .tr-scroll details > .tr-items { padding: 0 20px 8px 0; }
 .tr-none { color: var(--muted); margin: 14px 0; }
+/* Sermons: translations of an English sermon, folded (Dec 25, 2026) */
+.ser-tr { display: inline; }
+.ser-tr summary { display: inline; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.ser-tr[open] summary { display: block; margin-top: 2px; }

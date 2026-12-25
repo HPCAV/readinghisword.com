@@ -146,10 +146,7 @@
   function findBook(num, words, books) {
     var ix = build(books);
     if (num) {
-      // The interface language's own numbered names win over the numbered stems of other languages (Russian «1 Цар» is
-      // 1 Samuel, Ukrainian «1 Цар» 1 Kings); a full name with its number that no stem builds comes next («3 Царств»).
-      var own = OWN[LANG] || {};
-      var id = (own[num + words] && ix.byId[own[num + words]] ? own[num + words] : null) || ix.numbered[num + words] || ix.plain[num + words];
+      var id = ix.numbered[num + words];
       if (id) return { book: ix.byId[id] };
       // prefix of a numbered full name: "1 thessal"
       var cands = books.filter(function (b) { return key(b.name).indexOf(num + words) === 0; });
@@ -198,13 +195,8 @@
       .replace(/[\u0966-\u096F]/g, function (d) { return String(d.charCodeAt(0) - 0x0966); })   // Devanagari digits
       .replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); })   // Arabic-Indic digits
       .replace(/[\u06F0-\u06F9]/g, function (d) { return String(d.charCodeAt(0) - 0x06F0); })
-      .replace(/\u060C/g, ",").replace(/\u061B/g, ";")   // Arabic comma, semicolon
-      .replace(/^(\D*?\p{L})\s*«\s*([1-5])\s*»/u, "$2 $1")   // Uyghur puts a book's number after its name: «سامۇئىل «1» 3:1» = 1 Samuel 3:1
-      .replace(/^([1-5])\s*-\s*(?=\p{L})/u, "$1 ");   // "1-سامۇئىل", "1-Samuel"
+      .replace(/\u060C/g, ",").replace(/\u061B/g, ";");   // Arabic comma, semicolon
     if (CJK_RE.test(raw)) { var cj = parseCJK(raw, books); if (cj) return cj; }
-    if (/[\uac00-\ud7a3]/.test(raw)) raw = raw   // Korean: 요한복음 3장 16절, 시편 23편, 롬 8:28~39, 요한1서
-      .replace(/(\d+)\s*장\s*(\d+)\s*절?/g, "$1:$2").replace(/(\d+)\s*[장편]/g, "$1").replace(/(\d+)\s*절/g, "$1")
-      .replace(/[~～]/g, "-").replace(/요한\s*([123])\s*서/, function (m, n) { return "요한" + "일이삼"[n - 1] + "서"; });
     raw = raw.replace(/^j[óò](?=[\s.\d]|$)/i, "Job");   // Portuguese "Jó" = Job; "Jo" = João (John)
     if (!raw) return { ok: false, msg: "Type a passage, like John 3:16." };
     var p = splitInput(raw);
@@ -288,15 +280,9 @@
     corinthians: [["前"], ["后", "後"]], thessalonians: [["前"], ["后", "後"]], timothy: [["前"], ["后", "後"]], peter: [["前"], ["后", "後"]],
     john: [["一", "壹"], ["二", "贰", "貳"], ["三", "叁", "參"]]
   };
-  var OWN = {}, LANG = "en";   // per language: its own names that start with a number ("3царств" → 1Ki)
-  function setLang(code) { LANG = code || "en"; }
-  function addAliases(aliases, numbered, code) {
-    if (code) {
-      var o = OWN[code] = OWN[code] || {};
-      Object.keys(aliases || {}).forEach(function (id) { aliases[id].forEach(function (a) { var k = key(a); if (/^\d/.test(k) && !o[k]) o[k] = id; }); });
-    }
+  function addAliases(aliases, numbered) {
     Object.keys(aliases || {}).forEach(function (id) {
-      if (!ALIASES[id]) ALIASES[id] = [];   // 1/2/3 books have no English list; Korean 삼상, 고전, 요일… need one
+      if (!ALIASES[id]) return;
       aliases[id].forEach(function (a) { if (CJK_RE.test(a)) CJK[a] = id; });
       aliases[id].forEach(function (a) { a = key(a) || String(a); if (a && ALIASES[id].indexOf(a) < 0) ALIASES[id].push(a); });
     });
@@ -312,7 +298,7 @@
     });
     index = null; indexFor = null;
   }
-  var api = { parse: parse, suggest: suggest, hash: hash, displayName: displayName, setPsalm: setPsalm, addAliases: addAliases, setLang: setLang };
+  var api = { parse: parse, suggest: suggest, hash: hash, displayName: displayName, setPsalm: setPsalm, addAliases: addAliases };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.RHWRef = api;
 })(this);

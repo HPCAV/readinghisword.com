@@ -1,0 +1,116 @@
+{
+ "T": {
+  "study": "Nazarin Littafi Mai Tsarki",
+  "all": "Wa’azozi da Hausa",
+  "sermon_no": "Wa’azi lamba {0}",
+  "no": "Lamba {0}",
+  "vol": "juzu’i na {0}",
+  "study_verse": "Yi nazarin nassin:",
+  "read_en": "Read in English",
+  "all_of": "{0} (duka)",
+  "intro": "Tarihin rayuwa",
+  "intro_of": "Tarihin rayuwar {0} →",
+  "back_all": "← Dukan wa’azozi da Hausa",
+  "source": "Tushe:",
+  "en_local": "rubutun Turanci: <a href=\"{0}\" hreflang=\"en\">a wannan shafi, a cikin kalmomin bugu na asali</a>",
+  "en_sc": "rubutun Turanci: <a href=\"{0}\" hreflang=\"en\">Spurgeon Center (spurgeon.org)</a>, a cikin kalmomin bugu na asali",
+  "en_ccel": "rubutun Turanci: <a href=\"{0}\" hreflang=\"en\">Christian Classics Ethereal Library</a> (CCEL), wanda aka ɗauko daga bugun 1998 da aka ɗan sabunta harshensa",
+  "en_other": "Rubutun Turanci: <a href=\"{0}\" hreflang=\"en\">{1}</a>",
+  "en_other_default": "a wannan shafi, a cikin kalmominsa na asali",
+  "ai": "Claude (AI na kamfanin Anthropic) ne ya fassara wannan wa’azi zuwa Hausa a watan Disamba na 2026 domin ReadingHisWord.com. Muna maraba da gyare-gyare. Fassarar mallakar jama’a ce (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>).",
+  "bible": "Ayoyin Littafi Mai Tsarki: <cite>Littafi Mai Tsarki, Sabon Rai Don Kowa</cite>, © 2009, 2020 Biblica, Inc. (CC BY-SA 4.0). Waƙoƙin yabo kuwa fassarar wannan shafi ce.",
+  "ai_short": "Claude (wani AI) ne ya yi fassarar.",
+  "more": "Za a ci gaba da ƙara wa’azozi.",
+  "none_yet": "Ana kan fassara waɗannan wa’azozi zuwa Hausa; za su bayyana a nan da zarar sun kammala.",
+  "idx_title": "Wa’azozi da Hausa",
+  "idx_desc": "Wa’azozin Spurgeon, Wesley, Whitefield, Augustine da wasu manyan masu wa’azi, an fassara su zuwa Hausa; ayoyin Littafi Mai Tsarki daga Sabon Rai Don Kowa ne.",
+  "idx_lede": "Wa’azozin manyan masu wa’azi na tarihin ikkilisiya, da Hausa. An ɗauko ayoyin Littafi Mai Tsarki daga Sabon Rai Don Kowa.",
+  "in_lang": "{0} da Hausa",
+  "sermon_desc": "Wa’azin {0} a kan {1}, an fassara shi zuwa Hausa.",
+  "sp_desc": "Wa’azin C. H. Spurgeon lamba {0} a kan {1}, an fassara shi zuwa Hausa.",
+  "auth_desc": "Wa’azozin {0} ({1}), an fassara su zuwa Hausa.",
+  "sp_src": "C. H. Spurgeon, <cite lang=\"en\">{0}</cite>, juzu’i na {1}, London: Passmore &amp; Alabaster.",
+  "pager_aria": "Wa’azozi",
+  "lab_sermon": "Wa’azi lamba {0}",
+  "lab_essay": "Maƙala lamba {0}",
+  "lab_chapter": "Babi na {0}"
+ },
+ "PR": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "short": "Spurgeon",
+   "dates": "1834–1892",
+   "list_title": "Wa’azozin Spurgeon",
+   "lede": "Wa’azozin Charles Haddon Spurgeon (1834–1892), da Hausa.",
+   "pd": "Spurgeon ya rasu fiye da shekaru ɗari da suka wuce; wa’azozinsa mallakar jama’a ne."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "short": "Maclaren",
+   "dates": "1826–1910",
+   "list_title": "Wa’azozin Maclaren",
+   "lede": "Wa’azozin Alexander Maclaren (1826–1910), da Hausa.",
+   "pd": "Maclaren ya rasu fiye da shekaru ɗari da suka wuce; wa’azozinsa mallakar jama’a ne."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "short": "Ryle",
+   "dates": "1816–1900",
+   "list_title": "Wa’azozin Ryle",
+   "lede": "Wa’azozin J. C. Ryle (1816–1900), da Hausa.",
+   "pd": "Ryle ya rasu fiye da shekaru ɗari da suka wuce; wa’azozinsa mallakar jama’a ne."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "short": "M’Cheyne",
+   "dates": "1813–1843",
+   "list_title": "Wa’azozin M’Cheyne",
+   "lede": "Wa’azozin Robert Murray M’Cheyne (1813–1843), da Hausa.",
+   "pd": "M’Cheyne ya rasu fiye da shekaru ɗari da suka wuce; wa’azozinsa mallakar jama’a ne."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "short": "Moody",
+   "dates": "1837–1899",
+   "list_title": "Wa’azozin Moody",
+   "lede": "Wa’azozin D. L. Moody (1837–1899), da Hausa.",
+   "pd": "Moody ya rasu fiye da shekaru ɗari da suka wuce; wa’azozinsa mallakar jama’a ne."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "short": "Whitefield",
+   "dates": "1714–1770",
+   "list_title": "Wa’azozin Whitefield",
+   "lede": "Wa’azozin George Whitefield (1714–1770), da Hausa.",
+   "pd": "Whitefield ya rasu fiye da shekaru ɗari da suka wuce; wa’azozinsa mallakar jama’a ne."
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "short": "Wesley",
+   "dates": "1703–1791",
+   "list_title": "Wa’azozin Wesley",
+   "lede": "Wa’azozin John Wesley (1703–1791), da Hausa.",
+   "pd": "Wesley ya rasu fiye da shekaru ɗari da suka wuce; wa’azozinsa mallakar jama’a ne."
+  },
+  "chrysostom": {
+   "name": "John Chrysostom",
+   "short": "Chrysostom",
+   "dates": "c. 347–407",
+   "list_title": "Wa’azozin Chrysostom",
+   "lede": "Wa’azozin John Chrysostom (c. 347–407), da Hausa.",
+   "pd": "Wannan fassarar Turanci mallakar jama’a ce.",
+   "en_text": "a wannan shafi, a cikin fassarar Turanci ta <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "An yi wannan fassarar Hausa ne daga waccan fassarar Turanci, ba daga ainihin rubutun Girkanci ba."
+  },
+  "augustine": {
+   "name": "Augustine of Hippo",
+   "short": "Augustine",
+   "dates": "354–430",
+   "list_title": "Wa’azozin Augustine",
+   "lede": "Wa’azozin Augustine of Hippo (354–430), da Hausa.",
+   "pd": "Wannan fassarar Turanci mallakar jama’a ce.",
+   "en_text": "a wannan shafi, a cikin fassarar Turanci ta <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "An yi wannan fassarar Hausa ne daga waccan fassarar Turanci, ba daga ainihin rubutun Latin ba."
+  }
+ }
+}

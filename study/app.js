@@ -1056,7 +1056,7 @@
   /* [/TRCOMM] */
 
   /* [GLOSS] translated interlinear glosses and parsing terms (Dec 21, 2026); data/gloss/<lang>/<book>.json keyed "Strong's\tEnglish gloss" */
-  var GL_LANGS = { uz: 1, kk: 1, ky: 1, tg: 1, tk: 1, ug: 1, ta: 1, te: 1, hi: 1, ar: 1, es: 1, ru: 1, ko: 1, zh: 1, "zh-TW": 1, nl: 1, bn: 1 }, GLM = null, GLMORPH = null, glKey = "";
+  var GL_LANGS = { uz: 1, kk: 1, ky: 1, tg: 1, tk: 1, ug: 1, ta: 1, te: 1, hi: 1, ar: 1, es: 1, ru: 1, ko: 1, zh: 1, "zh-TW": 1, nl: 1, bn: 1, my: 1, am: 1, de: 1, fr: 1, ha: 1, ht: 1, it: 1, ln: 1, pl: 1, pt: 1, sw: 1, tl: 1, uk: 1, vi: 1, yo: 1 }, GLM = null, GLMORPH = null, glKey = "";
   function glLang() { var l = String(I18N.lang || "en"); if (!GL_LANGS[l]) l = l.split("-")[0]; return GL_LANGS[l] ? l : ""; }
   function glLoad(slug) {
     var l = glLang(); if (!l) { GLM = GLMORPH = null; glKey = ""; return Promise.resolve(); }
@@ -1342,7 +1342,7 @@
     { id: "TEIRV", name: "ఇండియన్ రివైజ్డ్ వెర్షన్ (Telugu IRV)", live: true, lang: "te", notice: "Indian Revised Version (Telugu) © 2017, 2019 Bridge Connectivity Solutions, CC BY-SA 4.0 (an exception to this site’s CC0 dedication). The text here follows the IRV except in these verses, where this site corrected evident errors in the IRV text (a garbled word, stray verse numbers, a reversed name, and words placed under the wrong verse number): 2 Sam 3:7; 6:1–2; Matt 17:20–21; 18:5, 10–12; 23:13–14; Mark 7:15–16; 11:25–26; Luke 17:35–37; Acts 8:37–38; 15:33–34; 28:28–29; 1 Cor 3:6." },
     { id: "OTSA", name: "ఉచిత తెలుగు సమకాలీన అనువాదం (Open Telugu Contemporary Version)", live: true, lang: "te", notice: "Open Telugu Contemporary Version (ఉచిత తెలుగు సమకాలీన అనువాదం) © 1976, 1990, 2022, 2024 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: headings and footnotes omitted; psalm titles placed in verse 1; KJV verse numbering." },
     { id: "OAB", name: "የአማርኛ ULB (የተሻሻለ) — Amharic Unlocked Literal Bible, Revised", live: true, lang: "am", notice: "የአማርኛ ULB (የተሻሻለ) — Amharic Unlocked Literal Bible, Revised. Based on the Amharic Unlocked Literal Bible v7.2; original work available at https://door43.org/. License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), an exception to this site’s CC0 dedication. Revised by ReadingHisWord.com: Joshua, Isaiah, Jeremiah and Ezekiel (whole books) and Deuteronomy 2–4, 9–12 and 14 newly translated from the Hebrew; the divine name ያህዌ rendered እግዚአብሔር throughout (1,567 verses); Job 4, 8, 25, 31, Psalm 136, Matthew 1 and John 3 newly translated; a few evident errors corrected. Not endorsed by Door43." },
-    { id: "AMLV", name: "መጽሐፍ ቅዱስ፦ የRHW «ነጻነት» ትርጉም (RHW Amharic Liberty Version, 2026)", live: true, lang: "am", notice: "ከዕብራይስጥ፣ ከአራማይክና ከግሪክ በሰው ሠራሽ አስተውሎት (AI) እገዛ የተዘጋጀ አዲስ ትርጉም። አዲስ ኪዳን ተጠናቅቋል፤ ብሉይ ኪዳን በመዘጋጀት ላይ ነው። የሕዝብ ንብረት ነው (CC0)፤ በነጻ ያንብቡ፣ ይቅዱ፣ ያሰራጩ። · RHW Amharic Liberty Version: a new AI translation from the Hebrew, Aramaic and Greek, essentially literal, public domain (CC0). The New Testament is complete; the Old Testament is in preparation. How it was made: readinghisword.com/translations/" },
+    { id: "AMLV", name: "መጽሐፍ ቅዱስ፦ የRHW «ነጻነት» ትርጉም (RHW Amharic Liberty Version, 2026)", live: true, lang: "am", notice: "ከዕብራይስጥ፣ ከአራማይክና ከግሪክ በሰው ሠራሽ አስተውሎት (AI) እገዛ የተዘጋጀ አዲስ ትርጉም። የሕዝብ ንብረት ነው (CC0)፤ በነጻ ያንብቡ፣ ይቅዱ፣ ያሰራጩ። · RHW Amharic Liberty Version: a new AI translation from the Hebrew, Aramaic and Greek, essentially literal, public domain (CC0). How it was made: readinghisword.com/translations/" },
     { id: "OYCB", name: "Bíbélì Mímọ́ ní Èdè Yorùbá Òde-Òní (Yoruba Contemporary Bible)", live: true, lang: "yo", notice: "Biblica® Open Yoruba Contemporary Bible™ © 2009, 2017 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "ASD", name: "Ang Salita ng Diyos (Tagalog Contemporary Bible)", live: true, lang: "tl", notice: "Biblica® Open Ang Salita ng Diyos™ © 2009, 2011, 2014, 2025 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "ADB", name: "Ang Dating Biblia (1905)", live: true, lang: "tl" },
@@ -2090,13 +2090,24 @@
   // Korean translations added Dec 12, 2026: study/sermons/ko/, listed in data/sermons/ko.json
   // Tamil translations added Dec 16, 2026: study/sermons/ta/, listed in data/sermons/ta.json
   // Spanish and Arabic translations added Dec 20, 2026: study/sermons/es/ and ar/, listed in data/sermons/es.json and ar.json
-  var hiSerm = {}, teSerm = {}, koSerm = {}, taSerm = {}, esSerm = {}, arSerm = {}, ugSerm = {}, hiSermP = null;
+  // German, French, Italian, Dutch, Polish, Portuguese, Haitian Creole, Lingala, Hausa, Amharic and Bengali added Dec 25, 2026
+  var TR_SERM = { hi: "हिन्दी", te: "తెలుగు", ko: "한국어", ta: "தமிழ்", es: "Español", ar: "العربية", ug: "ئۇيغۇرچە", de: "Deutsch", fr: "Français", it: "Italiano", nl: "Nederlands", pl: "Polski", pt: "Português", ht: "Kreyòl ayisyen", ln: "Lingála", ha: "Hausa", am: "አማርኛ", bn: "বাংলা" };
+  var trSerm = {}, trSermP = {};
+  function trSermLoad(l) {
+    if (!TR_SERM[l]) return Promise.resolve();
+    if (!trSermP[l]) trSermP[l] = fetch("data/sermons/" + l + ".json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (a) { var o = trSerm[l] = {}; (a || []).forEach(function (id) { o[id] = 1; }); });
+    return trSermP[l];
+  }
+  // A reader in a translated language needs that list only; an English reader sees links to every translation.
   function hiSermLoad() {
-    if (!hiSermP) {
-      var ld = function (lang, into) { return fetch("data/sermons/" + lang + ".json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (a) { (a || []).forEach(function (id) { into[id] = 1; }); }); };
-      hiSermP = Promise.all([ld("hi", hiSerm), ld("te", teSerm), ld("ko", koSerm), ld("ta", taSerm), ld("es", esSerm), ld("ar", arSerm), ld("ug", ugSerm)]);
-    }
-    return hiSermP;
+    var rl = String(I18N.lang || "en").split("-")[0];
+    return rl === "en" ? Promise.all(Object.keys(TR_SERM).map(trSermLoad)) : trSermLoad(rl);
+  }
+  function serTr(id) {
+    var ls = Object.keys(TR_SERM).filter(function (l) { return trSerm[l] && trSerm[l][id]; });
+    if (!ls.length) return "";
+    var links = ls.map(function (l) { return '<a href="sermons/' + l + "/" + esc(id) + '.html" lang="' + l + '"' + (l === "ar" || l === "ug" ? ' dir="rtl"' : "") + ">" + TR_SERM[l] + "</a>"; }).join(" · ");
+    return ' <details class="ser-tr"><summary>In ' + ls.length + " other language" + (ls.length > 1 ? "s" : "") + "</summary>" + links + "</details>";
   }
   function renderSermons() {
     var card = $("sermonCard"), body = $("serBody");
@@ -2110,7 +2121,7 @@
       // Dick, Dec 17, 2026: only sermons available in the reader's language (chosen, or from the browser).
       // English readers: the English sermons; hi/te/ko/ta readers: the sermons translated into their language;
       // other languages: sermons written in that language (x.lang, e.g. "zh" for both Chinese scripts).
-      var rl = String(I18N.lang || "en").split("-")[0], trSet = { hi: hiSerm, te: teSerm, ko: koSerm, ta: taSerm, es: esSerm, ar: arSerm, ug: ugSerm }[rl];
+      var rl = String(I18N.lang || "en").split("-")[0], trSet = trSerm[rl];
       list = (list || []).filter(function (x) { return x.lang ? x.lang === rl : (rl === "en" || !!(trSet && trSet[x.id])); });
       if (!list.length) { card.hidden = true; body.innerHTML = ""; return; }
       var on = [], other = [];
@@ -2121,12 +2132,7 @@
         var ext = x.url && !(trSet && !x.lang);
         return '<li><a href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + (x.lang ? ' lang="' + esc(x.lang) + '"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(sermonRef(x, c)) +
           " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? "No. " : "") + esc(x.no) : "") + (ext ? " · CCEL" : "") +
-          (!trSet && hiSerm[x.id] ? ' · <a href="sermons/hi/' + esc(x.id) + '.html" lang="hi">हिन्दी</a>' : "") +
-          (!trSet && teSerm[x.id] ? ' · <a href="sermons/te/' + esc(x.id) + '.html" lang="te">తెలుగు</a>' : "") +
-          (!trSet && koSerm[x.id] ? ' · <a href="sermons/ko/' + esc(x.id) + '.html" lang="ko">한국어</a>' : "") +
-          (!trSet && taSerm[x.id] ? ' · <a href="sermons/ta/' + esc(x.id) + '.html" lang="ta">தமிழ்</a>' : "") +
-          (!trSet && esSerm[x.id] ? ' · <a href="sermons/es/' + esc(x.id) + '.html" lang="es">Español</a>' : "") +
-          (!trSet && arSerm[x.id] ? ' · <a href="sermons/ar/' + esc(x.id) + '.html" lang="ar" dir="rtl">العربية</a>' : "") + (!trSet && ugSerm[x.id] ? ' · <a href="sermons/ug/' + esc(x.id) + '.html" lang="ug" dir="rtl">ئۇيغۇرچە</a>' : "") + "</small></li>";
+          (!trSet && rl === "en" ? serTr(x.id) : "") + "</small></li>";
       };
       // Dick, Dec 9, 2026: a short list, so the commentary above stays beside the text; the rest open on request
       // Dick, Dec 17, 2026: church fathers' letters (x.kind === "letter") get their own list below the sermons.

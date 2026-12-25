@@ -1,0 +1,321 @@
+# Progress: Italian sermons pack 1
+
+- Done: 133/133 (all). check.py: 0 problems.
+- Ids: augustine-0006 augustine-0019 augustine-0053 augustine-0067 augustine-0092 chrysostom-0050 chrysostom-1002 chrysostom-1027 chrysostom-2001 chrysostom-4015 maclaren-0867 maclaren-0914 maclaren-1097 maclaren-1144 maclaren-1236 mcheyne-0001 mcheyne-0005 mcheyne-0013 mcheyne-0104 mcheyne-0143 moody-0001 moody-0003 moody-0004 moody-0046 moody-0052 ryle-0401 ryle-0403 ryle-0411 ryle-0512 ryle-0705 spurgeon-0001 spurgeon-0003 spurgeon-0004 spurgeon-0005 spurgeon-0007 spurgeon-0015 spurgeon-0018 spurgeon-0026 spurgeon-0030 spurgeon-0034 spurgeon-0039 spurgeon-0041 spurgeon-0044 spurgeon-0050 spurgeon-0052 spurgeon-0054 spurgeon-0060 spurgeon-0066 spurgeon-0073 spurgeon-0075 spurgeon-0077 spurgeon-0084 spurgeon-0095 spurgeon-0101 spurgeon-0106 spurgeon-0107 spurgeon-0126 spurgeon-0127 spurgeon-0130 spurgeon-0131 spurgeon-0132 spurgeon-0138 spurgeon-0139 spurgeon-0141 spurgeon-0173 spurgeon-0176 spurgeon-0178 spurgeon-0181 spurgeon-0182 spurgeon-0187 spurgeon-0207 spurgeon-0227 spurgeon-0228 spurgeon-0233 spurgeon-0241 spurgeon-0242 spurgeon-0251 spurgeon-0279 spurgeon-0303 spurgeon-0318 spurgeon-0328 spurgeon-0349 spurgeon-0350 spurgeon-0369 spurgeon-0373 spurgeon-0408 spurgeon-0411 spurgeon-0430 spurgeon-0442 spurgeon-0460 spurgeon-0501 spurgeon-0530 spurgeon-0531 spurgeon-0553 spurgeon-0582 spurgeon-0592 spurgeon-0619 spurgeon-0621 spurgeon-0651 spurgeon-0710 spurgeon-0844 spurgeon-0848 spurgeon-0897 spurgeon-0964 spurgeon-1006 spurgeon-1024 spurgeon-1060 spurgeon-1064 spurgeon-1162 spurgeon-1199 spurgeon-1234 spurgeon-1239 spurgeon-1435 spurgeon-1503 spurgeon-1682 spurgeon-1896 spurgeon-1910 spurgeon-2013 spurgeon-2033 spurgeon-2084 spurgeon-2208 spurgeon-2558 spurgeon-3278 wesley-0001 wesley-0002 wesley-0005 wesley-0043 wesley-0045 whitefield-0002 whitefield-0021 whitefield-0023 whitefield-0046 whitefield-0049
+
+## For the main AI (site)
+- Scripture is copied by script from bible/riv, never typed. Left out: psalm headings, "Sela"/"Higgaion", marks such as "(H24-1)". E’ is written È.
+- The Riveduta file in the kit (and so probably on the site) has misprints. They are mended inside the sermons; the site's own Bible text may need the same fixes:
+  - 1Co 15:31: si, fratelli -> sì, fratelli
+  - 1Co 9:11: e egli -> è egli
+  - 1Sa 21:9: Nessuna e pari -> Nessuna è pari
+  - 1Sa 25:10: E chi e il -> E chi è il
+  - 2Co 5:10: della cose -> delle cose
+  - 2Pe 1:10: vocazione ad elezione -> vocazione ed elezione
+  - Act 17:31: nei quale -> nel quale (not quoted here)
+  - Deu 32:47: anzi, e la vostra vita -> anzi, è la vostra vita
+  - Deu 32:47: questa non e una parola -> questa non è una parola
+  - Exo 12:23: passera -> passerà
+  - Exo 20:7: terra -> terrà
+  - Exo 3:5: e suolo sacro -> è suolo sacro
+  - Ezk 29:18: né egli e né -> né egli né (not mended)
+  - Ezr 7:15: la cui dimora e a Gerusalemme -> è a Gerusalemme
+  - Gen 15:16: non e giunta -> non è giunta
+  - Hos 12:10: ha proposto -> ho proposto
+  - Hos 12:10: hai profeti -> ai profeti
+  - Isa 1:18: come la neve -> come la neve;
+  - Isa 26:19: la terrà ridarà -> la terra ridarà
+  - Isa 49:16: delle mia mani -> delle mie mani
+  - Isa 49:16: le tua mura -> le tue mura
+  - Isa 63:3: calcara -> calcar
+  - Isa 63:3: nessuno uomo -> nessun uomo
+  - Jer 22:29: "O paese, o paese o paese" -> "O paese, o paese, o paese" (missing comma; used in spurgeon-0005 ¶29)
+  - Jhn 11:43: Lazzaro vieni fuori -> Lazzaro, vieni fuori (quoted in spurgeon-0241 ¶9)
+  - Jhn 19:19: GESU' -> GESÙ (quoted in spurgeon-0848 ¶11)
+  - Job 37:4: non e già -> non è già
+  - Job 9:2: ch’egli e così -> è così
+  - Jos 24:18: perch’egli e il nostro Dio -> è il nostro Dio
+  - Lev 10:18: non e stato -> non è stato
+  - Lev 13:35: egli e stato -> egli è stato
+  - Lev 16:21: sui capo -> sul capo
+  - Luk 10:28: fa, questo -> fa' questo
+  - Luk 5:32: a chiamare i de' giusti -> a chiamare de' giusti (not quoted)
+  - Psa 19:5: ed egli e simile -> ed egli è simile
+  - Psa 32:1: trasgressione e rimessa -> è rimessa
+  - Psa 83:18: il cui nome e l’Eterno -> è l’Eterno
+  - Sng 5:2: il mio capo e coperto -> il mio capo è coperto (quoted in spurgeon-0233 ¶26)
+- Some sources end with scraped page furniture (links to the next sermon, a "Your word is a lamp" line, the CC0 line, SermonIndex notes, bracketed markup in spurgeon-1064 and spurgeon-1199, a lone quotation mark). It was translated or kept, because every ¶ must be there. The site may want to drop those paragraphs in all languages: augustine-*, chrysostom-*, maclaren-*, mcheyne-*, moody-0003/0004, ryle-*, wesley-*, whitefield-*, spurgeon-0460.
+- spurgeon-1239 ¶33: the English contains a page of another sermon and an advertisement; only this sermon's own text was translated.
+- Titles that are only a number in the English: spurgeon-1435 ("N. 1.435"; usual title "Adoption—The Spirit and the Cry" = L’adozione: lo Spirito e il grido) and spurgeon-2013 ("N. 2013").
+- Choices of wording: voi to the congregation, tu to one hearer and to God; pronouns for God lower case; full stop after the closing »; modern forms in the prose, the Riveduta's own forms (Iddio, figliuolo) in quotations; Tabernacolo Metropolitano; Cena del Signore.
+
+## Passages to look at (<id> ¶n: note)
+- spurgeon-0001 ¶4: he corrects "the Lord" of the KJV to "Jehovah"; the Riveduta already reads l'Eterno, so the remark "so it should be translated" now applies to l'Eterno.
+- spurgeon-0003 ¶11, ¶13, ¶19, ¶21, ¶25: the source has only the numeral; the headings are missing there and were left as bare numerals.
+- spurgeon-0004 ¶18: the scan's "Armenian" was read as "Arminian" (arminiano), as the joke requires.
+- spurgeon-0005 ¶6: the scan's "Rhenish translation" was read as the Rhemish (Reims) Roman Catholic version.
+- spurgeon-0015 ¶7: "damned" / "condemned": Riveduta already has «sarà condannato», so the softened form he mocks is given as «sarà disapprovato».
+- spurgeon-0015 ¶9: source breaks off at "be Bible"; completed as "be Bible-searchers" (siate investigatori della Bibbia).
+- spurgeon-0015 ¶25: "there is no place without a gleam of hope" read as "there is a place without a gleam of hope".
+- spurgeon-0015 throughout: Hos 8:12 in the Riveduta is conditional («Scrivessi pur per lui…»); his point ("God has written the great things") is carried by his own sentences around it.
+- spurgeon-0018 ¶8: the Syriac reading "our Lord" is typed as his own rendering; the Riveduta («il luogo dove giaceva») has no "the Lord" in Matteo 28:6.
+- spurgeon-0026 ¶13: the scan's "he will not say, Depart" was read as "will he not say, Depart…?".
+- spurgeon-0026 ¶15: "if we were allowed this meaning" read as "this morning"; "when the gospel was to thee—" is broken off in the source and was completed as «fu questo per te».
+- spurgeon-0026 ¶19: "conclude at once that I must , and" lacks a word; read as "must perish".
+- spurgeon-0026 ¶25: "sendest in the feet of the ox or the ass" rendered as an allusion to Isaia 32:20.
+- spurgeon-0030 ¶4: Job 26:13 in the Riveduta has no 'crooked serpent formed by his hand'; the constellation is called «drago fuggente» and the preacher's sentences keep formation by God's hand.
+- spurgeon-0030 ¶17: Psa 139:16 in the Riveduta speaks of days, not members of the body; verse kept as is.
+- spurgeon-0034 ¶5: Hos 13:9 in the Riveduta lacks 'in me is thy help found'; its last words «il tuo aiuto» quoted for the second clause.
+- spurgeon-0034 ¶15: source 'PREACH THY GOSPEL' read as 'the gospel'.
+- spurgeon-0039 ¶41: Spurgeon gives "We have gone astray like lost sheep" to David; Psalm 119:176 is used (singular in the Riveduta).
+- spurgeon-0039 ¶46: Isaiah 45:22 has "Volgetevi a me", not "Guardate"; the "Look, look, look" story is carried by guarda / volgere lo sguardo in the prose.
+- spurgeon-0041 ¶9: garbled source ("which I have just 3rd Article"): words evidently lost; rendered "Apro questo vecchio libro e leggo al 3° articolo".
+- spurgeon-0041 ¶39: "In me is thy help" is not in the Riveduta of Hos 13:9; said in his own words before the Riveduta verse.
+- spurgeon-0041 ¶52: he says "the four Syrians" (2 Kings 7: four lepers); kept.
+- spurgeon-0044 ¶6: he places the dogs licking Ahab's blood in Naboth's vineyard (1 Kings 22:38: pool of Samaria); kept.
+- spurgeon-0044 ¶7: garbled source ("the guilding which displays the paint which decorates"); rendered as gilding that sets off the outer paint.
+- spurgeon-0050 ¶6: "separateth himself and intermeddleth with all knowledge" (Pro 18:1 KJV) translated as his own words; the Riveduta says something different there.
+- spurgeon-0050 ¶12: "invidiousness of error" read as "insidiousness" (insidia).
+- spurgeon-0050 ¶7: "scared conscience" read as "seared" (cauterizzata).
+- spurgeon-0050 ¶25: "burrows none" read as "borrows none".
+- spurgeon-0052 ¶2-¶4: the source breaks off after "Ye / WILL NOT / WILL NOT"; rendered «Non volete», «non volete»!
+- spurgeon-0052 ¶11-¶12: the source breaks off after "There is therefore / NOW"; ¶12 completes the clause from Romani 8:1 («ora alcuna condanna»).
+- spurgeon-0052 ¶39: the source ends abruptly at "IT IS SO."; translated as given.
+- spurgeon-0060 ¶23: source says "Naaman to Elijah"; read as Eliseo (2 Kings 5).
+- spurgeon-0060 ¶23: "Look! Four letters, and two of them alike" → «Guarda!» "Sei lettere, e due di esse uguali" (true of the Italian word); «Volgetevi» of the Riveduta does not have that shape.
+- spurgeon-0060 ¶13: "Thou wast once stone, thou madest thyself" is obscure; rendered "eri pietra, e di te stessa facesti una città".
+- spurgeon-0066 ¶5: Job 19:26 in the Riveduta reads "senza la mia carne", against the KJV "in my flesh" he argues from; Riveduta kept.
+- spurgeon-0066 ¶5: "The hour is coming when he will call the dead to judgment…" is no verse; given as his own words without quotation marks.
+- spurgeon-0066 ¶8: source has Elijah for the child who sneezed seven times (it was Elisha, 2 Kings 4:35); kept Elia as in the source.
+- spurgeon-0066 ¶86: "Meander" read as Menandro.
+- spurgeon-0073 ¶3: "Thou, God, seest me" (Gen 16:13): the Riveduta has no such wording and he stresses "me"; rendered «Tu, o Dio, vedi me».
+- spurgeon-0075 ¶4: "if they had had some doctrine to uphold" has evidently lost a "not"; translated "se non avessero avuto".
+- spurgeon-0075 ¶8: "It was the man of their right hand" is an obscure idiom (cf. Psalm 80:17); rendered literally.
+- spurgeon-0075 ¶11: the Riveduta has "se cadono" for "fall away"; his fall / fall away distinction is carried by cadere / decadere in his own words.
+- spurgeon-0075 ¶11: Jer 3:14 KJV "I am married unto you" is "io sono il vostro signore" in the Riveduta; Bible text kept.
+- spurgeon-0077 ¶7: "be exalted ye sons of comeliness" has evidently lost a "not"; translated "non vi esaltate".
+- spurgeon-0077 ¶22: "God hath not given him the gift of doctrine" does not fit the preacher who is "all doctrine"; rendered "that gift".
+- spurgeon-0095 ¶8, ¶15: the Riveduta has "Azazel" where the KJV has "scapegoat"; his prose keeps "capro espiatorio" and names Azazel only where he does.
+- spurgeon-0095 ¶6: source "Eliezer" (beside Phineas) read as Aaron's son Eleazar.
+- spurgeon-0095 ¶16: the Riveduta text of Lev 25:9 has no word "giubileo"; the sentence after it carries the point.
+- spurgeon-0095 ¶20: his merged quotation (Heb 10:19 + 4:16) given as two Riveduta slices.
+- spurgeon-0101 @delivered: the source line carries a "NOTE: This sermon was Spurgeon's first message following the disaster…"; translated as part of the line ("NOTA: …").
+- spurgeon-0101 ¶15: "their blame is censure, and their censure praise" read as "their praise is censure, and their censure praise".
+- spurgeon-0101 ¶16: Paul's words are a blend of 2 Timothy 4:8 and 1 Peter 5:4 in the source; both quoted from the Riveduta side by side.
+- spurgeon-0101 ¶42: "his unsuffering kingdom" (Cowper "unsuff'ring") rendered "il suo regno senza dolore".
+- spurgeon-0106 ¶8: "but an away of that which is the cause" (word lost in the scan) read as "a taking away of".
+- spurgeon-0106 ¶27: Riveduta Romans 8:1 lacks "who walk not after the flesh, but after the Spirit"; that clause stands outside the quotation marks as the preacher's words.
+- spurgeon-0107 ¶18: roll-call of Hebrews 11 is partly the preacher's paraphrase (Sarah, Moses, Red Sea, Rahab); those items are translated, the rest is quoted.
+- spurgeon-0107 ¶27: Cuffey's dialect rendered as plain, simple Italian, not as broken grammar.
+- spurgeon-0126 ¶13: Colossians 2:14 and Isaiah 44:22 put in Christ's mouth in the first person; rendered as the preacher's own words.
+- spurgeon-0126 ¶43: Mark 16:16 quoted without "and is baptized", as in the source: the two pieces of the Riveduta verse stand side by side.
+- spurgeon-0130 ¶8: the source puts Acts 8:23 in Paul's mouth (it is Peter's); kept «Paolo» as preached.
+- spurgeon-0130 ¶18: "wilt thou dare the hand of?" lacks a word in the scan; read as "the hand of God".
+- spurgeon-0127 ¶7: "the young man brought out of his grave" read as carried to his grave, as the context requires.
+- spurgeon-0131 ¶2: Gill's remark on the extra Hebrew letter in "salvation" rendered as he states it.
+- spurgeon-0131 ¶11: Deu 33:25 in the Riveduta has "quiete", not "strength"; his next clause speaks of "forza".
+- spurgeon-0138 ¶4: the preacher names Elijah's servant "Gehazi" (Elisha's servant); kept as Ghehazi.
+- spurgeon-0138 ¶6: "Payne" read as Thomas Paine; written Paine.
+- spurgeon-0138 ¶10: "he seeks at prayer when he is well" read as "scoffs at prayer".
+- spurgeon-0139 ¶18: "in the bond of holy permanence" (perhaps "peace") rendered as printed: "nel vincolo di una santa stabilità".
+- spurgeon-0139 ¶19: "reach its desired heaven" (perhaps "haven") rendered as printed: "cielo".
+- spurgeon-0173 ¶25: "as a substitute for sin" read as substitute for the sinner (sostituto del peccatore).
+- spurgeon-0173 ¶1: "the thousand years of history" kept as printed (i mille anni della storia).
+- spurgeon-0176 ¶4: "spending your life righteously" read as "riotously" (nella dissolutezza)
+- spurgeon-0176 ¶14: "should be solar league with God" read as "so in league"
+- spurgeon-0178 ¶8: "he dies in the hand of God like clay" read as "lies" (giace)
+- spurgeon-0178 ¶14: "take upon his heal" read as "head" (sul suo capo)
+- spurgeon-0181 ¶33: KJV "the whole world is gone after him", Riveduta «il mondo gli corre dietro»; "all Judea" quoted as Mat 3:5-6, his words condense both verses.
+- spurgeon-0182 ¶26: KJV Jer 31:3 "have I drawn thee", Riveduta «ti prolungo la mia bontà»; his argument on "drawn" is carried by the sentences around the quote.
+- spurgeon-0207 ¶6: "asked not after thee" read as "after me" (Rom 10:20), misprint in the English.
+- spurgeon-0207 ¶9: "the Lord should have chosen thee" read as "chosen me" (the following "Even so, Father" requires it).
+- spurgeon-0207 ¶22: the closing quotation mark after "saved anyhow" is misplaced in the English; the quotation ends there.
+- spurgeon-0227 ¶32: the paragraph is the publishers' bracketed note about an omitted anecdote; translated with its brackets, as part of the source.
+- spurgeon-0228 ¶27: the martyr quotes an old version of Rom 8:1 ("no damnation"); Riveduta text kept («alcuna condanna»), the prose around it uses condanna and dannazione.
+- spurgeon-0233 ¶29: source reads "Christ came to save such as you are" after "Go your way"; the irony requires "came not", translated "non è venuto a salvare gente come voi".
+- spurgeon-0233 ¶29: "sinners to repentance" quoted from Matteo 9:13, because Luca 5:32 is misprinted in the Riveduta file.
+- spurgeon-0241 ¶24: same, Matteo 9:13 in place of Luca 5:32.
+- spurgeon-0241 ¶26: source says Galatians 5, "fifteenth verse", but the words are Gal 5:13; "quindicesimo" kept, text of 5:13 quoted.
+- spurgeon-0242 ¶4: "The painted harlotries of that which, Madam Bubble, the world can see" is garbled; read as "of that witch, Madam Bubble" (Bunyan) and rendered «quella meretrice, madama Bolla di Sapone»
+- spurgeon-0242 all: Riveduta 1 Pietro 2:7 reads «ell'è preziosa» (the stone), not "he is precious"; verse left as is, the prose says Cristo è prezioso
+- spurgeon-0242 ¶20: "a desolate woman ... a husband": rendered donna desolata / sposo
+- spurgeon-0279 ¶32: his play on the two senses of English "let" is kept by naming the word «let» of the English Bible in the sentence.
+- spurgeon-0279 ¶49: "daughters of Hobab" kept as he said it (Exodus 2 names the father Reuel).
+- spurgeon-0303 ¶10: "1 ne'er can find" is a scan slip for "I"; no digit in the Italian.
+- spurgeon-0303 ¶18: "Now, my friends, you believe it," / "No, we don't" read as the preacher's line and the crowd's silent answer.
+- spurgeon-0303 ¶22: a racial slur in the English ("n… song", meaning a minstrel-show song) is rendered "canzone da menestrelli".
+- spurgeon-0328 ¶13: "the defenses of the tribe of Reuben" (Jdg 5:15-16; KJV "divisions") rendered "le contese della tribù di Ruben"; the Riveduta has «risoluzioni/deliberazioni del cuore».
+- spurgeon-0328 ¶14: Isa 45:11 is quoted as an invitation to command God; the Riveduta reads as an exclamation of reproach. Verse text kept, lead-in sentence carries his point.
+- spurgeon-0328 ¶14: "lift up you ears silently" read as a scan error for "your hearts" (alzate in silenzio il cuore).
+- spurgeon-0328 ¶6: "coolly, and fervently" read as "coolly, and not fervently".
+- spurgeon-0350 ¶9: Heb 12:20 in the Riveduta lacks "or thrust through with a dart"; the words are kept outside the quotation marks.
+- spurgeon-0369 ¶29: the source's own bracketed gloss on "damper" is worked into the sentence (focaccia azzima cotta nella cenere).
+- spurgeon-0373 ¶17: source "10,00 talents" read as 10,000 (10.000 talenti, Matteo 18:24); the QC digit remark is due to this.
+- spurgeon-0373 ¶22: he says 1 Cor 3:6 has no "but"; the Riveduta (like the KJV) has "ma", so his wording is translated as his own paraphrase, not quoted from the Bible.
+- spurgeon-0408 ¶34: the source prints verse lines as prose ("soon shall this hand be stretched…"); rendered as prose.
+- spurgeon-0411 ¶2: source "In Calvin’s advice to Omit" is garbled; rendered as "Calvino, nel suo commento".
+- spurgeon-0411 ¶22: source "Privileged by faith" is probably "by fate"; rendered neutrally as "avuta in grazia".
+- spurgeon-0430 ¶20: hymn stands on one line in the source; kept on one line.
+- spurgeon-0430 ¶52: hymn stanza run into prose in the source ("Bold shall I stand…"); same line breaks kept, verse rendered inside the line.
+- spurgeon-0442 ¶14: "You will say, I have not had a very long life…" taken as the hearers' objection, granted by the preacher.
+- spurgeon-0442 ¶19: source says 1 Thessalonians "fourteenth chapter" (the verse is 4:3); kept as spoken.
+- spurgeon-0442 ¶19: "sixth chapter, thirty-ninth verse" names no book (it is John 6:39); kept as spoken.
+- spurgeon-0460 ¶5: «an after-care» (metameleia) reso «una cura che viene dopo»; le note di pagina di SermonIndex in coda a ¶5-13 tolte, i paragrafi di sole note (¶2, 4, 8, 14-18) conservati
+- spurgeon-0501 ¶8: l'argomento poggia su «freely» (KJV), la Riveduta ha «di cuore»: la prosa intorno dice «liberamente, gratuitamente»
+- spurgeon-0501 ¶27: «I am married unto you» (Ger 3:14), la Riveduta ha «Io sono il vostro signore»: la frase aggiunge «come uno sposo alla sua sposa»
+- spurgeon-0530 ¶1: "since the days of our Lord Jesus Christ" kept as printed.
+- spurgeon-0530 ¶49: the sentence is cut by the paragraph break in the source and runs on into ¶50; same cut kept.
+- spurgeon-0531 ¶27: Huntingdon's quotation is a paraphrase of Heb 10:23 and 1Jn 3:23; translated as his own words, echoing the Riveduta.
+- spurgeon-0553 ¶14: Deu 32:39 is quoted with his own glosses inside the quotation marks; the glosses are placed outside the Bible quotation.
+- spurgeon-0553 ¶10: "Van Armin" (Arminius) kept as in the source.
+- spurgeon-0582 @text: only a reference in the source; the whole passage Ezk 37:1-10 is given, as in ¶4.
+- spurgeon-0582 ¶20: "Beulah" rendered with the Riveduta's «Maritata» (Isa 62:4).
+- spurgeon-0592 ¶30-31: he argues from the KJV italic "trusted" (borrowed from v. 12), absent in the Riveduta; only «In lui voi pure» is quoted and "avete confidato" stands outside the quotation.
+- spurgeon-0592 ¶67: Job 13:15 in the Riveduta says the opposite ("non spero più nulla"); his "Though He slay me" is given as his own paraphrase, without quotation marks.
+- spurgeon-0592 ¶25: the paragraph lost its opening word(s) in the scan ("that you knew it!"); read as "Oh, that you knew it!".
+- spurgeon-0592 ¶59: "smoke of the incense" (Gideon) kept as in the source, though Judges 6 speaks of an offering.
+- spurgeon-0619 ¶54: "Elijah" kept (Elia) as in the source; 2 Kings 4 has Elisha.
+- spurgeon-0619 ¶49: the two alternative renderings of Jer 33:3 are translated, since he quotes them as differing versions.
+- spurgeon-0651 ¶29: "that modern goddess, Charity" (broad-minded tolerance) kept literally as «la Carità»
+- spurgeon-0710 ¶22: "And some kings are little." looks cut short in the source; rendered as it stands ("E certi re sono poca cosa").
+- spurgeon-0710 ¶42-43: the source splits one sentence across two paragraphs; the split is kept.
+- spurgeon-0844 ¶12: the KJV wording of 2 Peter 1:1 is described in prose as the English version's; the "correct translation" is the Riveduta text itself.
+- spurgeon-0848 ¶69: the source says "Henry the Sixth, of France" (the speech is usually told of Henry IV); kept as Enrico VI.
+- spurgeon-0848 ¶70: "the ninth verse" introduces words from both verses 8 and 9; kept as it stands.
+- spurgeon-0897 ¶23: "it is no reason why you ... should not subside into mere talkers" has a stray "not"; translated by the evident sense (no reason to subside).
+- spurgeon-0897 ¶4: "which the pounding ... did not fetch from it" read as "did but fetch from it".
+- spurgeon-1006 ¶2: scan junk "1, 06-7. 458" (footnote and page number) dropped; other stray digits in ¶5-¶33 are misread letters.
+- spurgeon-1006 ¶4-¶7, ¶16-¶19, ¶22-¶26, ¶29-¶33: heavily damaged scan (lost line beginnings); missing words restored from the context.
+- spurgeon-1006 ¶27-¶28: only the page header "Christ is all. 465"; kept as "Cristo / è tutto. 465", and ¶29 begins with the restored "Cristo".
+- spurgeon-1006 ¶31: end of the sentence lost in the scan ("my solace and my ..."); restored as "il mio canto".
+- spurgeon-1006 ¶32: "the five letters that make up the word Jesus" rendered without the number, since Gesù has four.
+- spurgeon-1006 ¶47: verse range damaged ("iv. 1 —(5."), read as 4:1-5.
+- spurgeon-1006 ¶48: source breaks off at "received by C."; completed as C. H. Spurgeon.
+- spurgeon-1006 ¶50: "(KJV)" dropped, since the verse is the Riveduta's.
+- spurgeon-1024 ¶36: he quotes Ezekiel's "the terrible crystal"; the Riveduta has «cristallo d'ammirabile splendore», so the word "terrible" is carried by the sentence around it.
+- spurgeon-1024 ¶35: words lost in the scan after "would come and receive"; rendered as "venire a riceverla! Dico dunque".
+- spurgeon-1024 ¶37, ¶47: stray digits from the scan ("mercy-4seat", "sojourn 1 hope") dropped.
+- spurgeon-1024 ¶49: the source breaks off at "Brethren,"; left as it stands.
+- spurgeon-1060 ¶14-15: one sentence is split between two paragraphs in the source; the split is kept.
+- spurgeon-1060 ¶29: stray "44" from the scan dropped.
+- spurgeon-1060 ¶41: "callow principles" taken as "princìpi ancora informi".
+- spurgeon-1064 ¶2-6: bracketed markup scraps ([p class="sermon-meta"] etc.) kept verbatim as in the source; the site builder may want to strip them.
+- spurgeon-1064 ¶3: English garbled ("By grace are ye ii. 2:8."); given as the opening words of Eph 2:8 with the reference.
+- spurgeon-1064 ¶5: stray scan digits "60" (= so) and "44" (= opening quotation mark before the hymn) dropped.
+- spurgeon-1162 ¶1: he distinguishes "made thee whole" from "saved thee"; the Riveduta has "t'ha salvata/o" in both in Luke, so "guarita" (Mat 9:22) carries the distinction.
+- spurgeon-1162 ¶17: garbled quotation marks; "He will repel thee" taken as her own fear, the rest as the Pharisee's words.
+- spurgeon-1162 ¶31: he rejects "in whom I have believed", but the Riveduta of 2Ti 1:12 reads "so in chi ho creduto"; the misquotation is worded «Io conosco colui nel quale ho creduto» against "la persona alla quale credete".
+- spurgeon-1199 ¶2: he says David's people went "bare-headed", the Bible (2Sa 15:30) says head covered; his words kept (a capo scoperto).
+- spurgeon-1199 ¶3: garbled "He had there prayed, strength and"; read as "had prayed there and received strength and comfort".
+- spurgeon-1199 ¶7, ¶12: page-header junk ("THE AGONY IN 5^1", "592 •") dropped.
+- spurgeon-1199 ¶14: garbled "in suffering a heroism"; read as "in suffering and heroism".
+- spurgeon-1199 ¶27: "Matthew, 87th Terse" read as verse 37.
+- spurgeon-1234 ¶4: garbled opening of the text line; given as the whole of Mat 25:32.
+- spurgeon-1234 ¶30: garbled last hymn line; read as "earth and heaven before thee pass away".
+- spurgeon-1234 ¶43, ¶51: page-header junk ("THE 285", "SEPARATION. 287") dropped.
+- spurgeon-1234 ¶51: garbled "judges by the actions axe preyed upon evidence"; read as "actions proved upon evidence".
+- spurgeon-1234 ¶63: the Scripture reading breaks off in the source without a reference.
+- spurgeon-1239 ¶33: after "the bud of perfection" the scan runs into a repeated ending, hymn notice, book advert and part of another sermon (Isa 44:23); dropped, only this sermon's own text translated (its ending stands in ¶34-37).
+- spurgeon-1239 ¶6: "Let this us text in an apologetic manner" read as "Let us use this text".
+- spurgeon-1435 @title: the source title is only "NO. 1,435", rendered "N. 1.435"; the sermon's usual title is "Adoption—The Spirit and the Cry" (L'adozione: lo Spirito e il grido).
+- spurgeon-1435 ¶22: "“pates,” or pater" read as the one Greek word «pater».
+- spurgeon-1503 ¶6: scan damaged ("Sound the … upon the IS meat", "upon the h day"); read as "Sound the gong … holy meat … the holy day" (cibo santo; giorno del Signore).
+- spurgeon-1503 ¶7: first lines cut off at the margin; reconstructed from the context.
+- spurgeon-1503 ¶25: "Psalm 97 —112" read as Psalm 119:97-112 (the number 119 is missing in the scan).
+- spurgeon-1503 ¶26: source breaks off after "445, 119 (Song"; the scrap "(Song" was left out.
+- spurgeon-1682 ¶3: "a far hotter course" read as "a far better course".
+- spurgeon-1682 ¶26: the Riveduta of James 4:5 speaks of the Spirit's jealous longing, not of envy; the verse was kept as it stands.
+- spurgeon-1503 ¶24: "his book of 1&" (scan) read as "his book of love", as the same sentence goes on with "that other book of love".
+- spurgeon-1896 ¶1: the source paragraph carries the site labels [meta] and [text] at the start of two lines; kept as they stand.
+- spurgeon-1896 ¶10: he contrasts Matthew's "all the land" with Luke's "all the earth"; the Riveduta has "tutto il paese" in both, so the contrast stands only in his own words.
+- spurgeon-1896 ¶40: "Of all natural and spiritual comfort and his distress was utter and entire" has lost words; read as "he was stripped of all natural and spiritual comfort".
+- spurgeon-1896 ¶50: "Overturn, overturn, overturn" (Ezk 21:27) is "Ruina! ruina! ruina!" in the Riveduta; the sentence around it now speaks of ruin.
+- spurgeon-1910 ¶4: "A sacred tenderness the obstinate when" has lost a verb; read as "has come over the obstinate".
+- spurgeon-1910 ¶10: "the holy child Jesus" (Act 4:30) is "santo Servitore Gesù" in the Riveduta.
+- spurgeon-1910 ¶22: "placed to the account of the guilty are treated as righteous" has lost a word; read as "of the guilty, who are treated".
+- spurgeon-1910 ¶42: "whom he has restored to yea and drunkards" is garbled; read as "I have met men whom he has restored, yea, and drunkards".
+- spurgeon-1910 ¶45: "in Christ's stead" (2Co 5:20) is "nel nome di Cristo" in the Riveduta; his point (in his place) is carried by the sentences around it.
+- spurgeon-2013 @title: the source has only "NO. 2013" as title; rendered "N. 2013"
+- spurgeon-2013 ¶5: "God we do not ask tolerance" (words lost in the scan) rendered "Per il nostro Dio, noi non chiediamo tolleranza"
+- spurgeon-2033 ¶28-29: scan drops the object of "lay aside"; rendered "metter tutto questo da parte"
+- spurgeon-2033 ¶70: source breaks off at "in the latter day upon the"; closed with the evident Job 19:25 allusion ("sulla polvere")
+- spurgeon-2084 ¶10: Job 23:12 Riveduta lacks "more than my necessary food"; carried by his own words after the quote
+- spurgeon-2208 ¶26: source's own bracket about influenza (sermon #2207) kept and translated in brackets
+- spurgeon-2208 ¶51: page-header scrap "8 The Statute of David for the Sharing of the Spoil" dropped; the stray "I" ending ¶50 joined to ¶51
+- spurgeon-2558 ¶17: "I will remember the years of the right hand of the Most High" (Psa 77:10) reads otherwise in the Riveduta (la destra dell'Altissimo è mutata); the next verse, Psa 77:11, is quoted for the same thought.
+- spurgeon-2558 ¶34: Job 13:15 in the Riveduta says the opposite ("non spero più nulla"); "Though He slay me" is given as his own words, without quotation marks.
+- spurgeon-3278 ¶43: "crimson with grime" read as "crimson with crime" (rosso di delitto).
+- augustine-0006 ¶9-¶15: the scan scrambles words across these paragraphs; sense restored, each ¶ kept
+- augustine-0006 ¶12: section number read as 11 (scan "ii.")
+- augustine-0006 ¶15: "Shut up alms in the heart of a poor man" (Sirach 29:12) is not in the Riveduta; translated from the English
+- augustine-0019 @text: scan has "Matt. xix. 28"; given as Matteo 11:28
+- augustine-0019 ¶4: source breaks off at "Turning to"; given as «Rivolti al Signore…» (his usual close)
+- augustine-0053 ¶3: footnote scrap dropped before "unum opus est"
+- augustine-0053 ¶6: "Therefore did He Kiss" read as "pass"
+- augustine-0067 ¶6: the English breaks off at "by the Word was made"; read as "was made man" (fu fatto uomo).
+- augustine-0067 ¶4-¶5: a sentence is split by a footnote scrap; the whole sentence stands in ¶5.
+- augustine-0067 ¶14: Wisdom 7:26 is not in the Riveduta; own rendering.
+- augustine-0067 ¶16: "the Father is to the Son, such as the brightness is to the fire" read in the order the argument needs (Father = fire, Son = brightness).
+- augustine-0067 ¶19: "This were a nun" read as "a ruin".
+- augustine-0092 ¶1: Ecclesiasticus 9:13 is not in the Riveduta; own rendering.
+- augustine-0092 ¶9: garbled "And mayhap one who loves … God is envious, forbid" read as "And mayhap one who is envious loves, and we are mistaken? God forbid".
+- augustine-0092 ¶10: section number 9 is lost in the source; not supplied. Opening read as "Let any man have then what he will".
+- augustine-0092 ¶15: source is only an opening quotation mark; kept.
+- chrysostom-0050 ¶54: source is only the stray “The of ¶55's quotation; only the opening mark kept, the full verse is in ¶55.
+- chrysostom-1002 ¶31: section mark "[n.]" in the scan read as [11.].
+- chrysostom-1027 ¶11: "(Col. ii. 6.)" in the scan stands after a quotation of Colossians 2:15; written Colossesi 2:15.
+- chrysostom-1027 ¶11: "(Acts xxviii. 4)" (parallel for the word "hang") kept as Atti 28:4.
+- chrysostom-1027 ¶2, ¶15, ¶16: stray footnote scraps ("l", "al.” clearly and openly.”", "veetly.”") dropped.
+- chrysostom-2001 ¶8: argument "in the Son" = "through the Son"; the Riveduta already has «mediante», the point is carried in the sentence after the quote; stray "5" dropped.
+- chrysostom-2001 ¶29: Psalm 49:7 quoted from the Riveduta; the LXX second half ("shall a man redeem?") carried by the preacher's own sentence, and "LXX." left out of the reference.
+- chrysostom-4015 ¶1: the source is a scan fragment ("ness it is in the last stage of it…"); rendered as a fragment, reading "madness it is".
+- chrysostom-4015 ¶3-¶4: the scan splices the end of Homily XIV into Homily XV ("was after-has no name to suit it … etc. 28. suited"); kept in place, with "…" at the joins; "suited" read as "persecuted".
+- chrysostom-4015 ¶4: his argument takes "purpose" (Rom 8:28) as that of the called; the Riveduta has «il suo proponimento», the point is carried in his own sentences.
+- chrysostom-4015 ¶11: only a garbled footnote scrap on variant readings; rendered as such.
+- chrysostom-4015 ¶14: unreadable Greek in brackets dropped; ¶24: scan junk "-xltvs7223" read as Psalm 44:22.
+- chrysostom-4015 ¶33: source is only a stray opening quotation mark; kept.
+- maclaren-1097 ¶1, ¶19-¶23: the Riveduta of Acts 16:31 has «Signor Gesù» without "Christ"; quotes kept so, his exposition of Lord / Jesus / Christ given in his own words.
+- maclaren-1236 ¶3, 7, 8, 10, 13, 15, 16, 19, 23: page numbers [92]–[100] inside the sentences dropped.
+- maclaren-1236 ¶16: "translated it into Paul's world" read as "Paul's word".
+- mcheyne-0005 ¶1: the source begins in mid-argument (heads 1 and 2 are missing); translated as it stands.
+- mcheyne-0005 ¶3 etc.: Riveduta Pro 8:4 reads "o uomini principali … ai figli del popolo"; the full verse is quoted as printed, the refrain keeps only its words "Chiamo voi, o uomini".
+- mcheyne-0005 ¶23: "And believer, Christ is not offered to you because you repent" read as "And, believe me".
+- mcheyne-0013 ¶17: Riveduta Sng 7:9 lacks "causing lips to speak"; that phrase stands outside the quotation marks as his own words.
+- mcheyne-0104 ¶8: head printed "J." in the scan; rendered as 1. (the next head is 2.).
+- mcheyne-0104 ¶18: "not—without song" is a quotation of unnamed source (Milton?); translated literally «non senza canto».
+- mcheyne-0143 ¶5: head printed "8." in the scan; rendered as 3.
+- mcheyne-0143 ¶9: page header "306 SERMON XLIII." in mid-sentence dropped; the sentence runs on into ¶10.
+- mcheyne-0143 ¶14: "A axiom, thirsty souls" read as "Anxious, thirsty souls" (anime ansiose e assetate).
+- moody-0003 ¶67-68: Moody argues from "washed us" (Rev 1:5 KJV); the Riveduta has «ci ha liberati»; the washing is carried only by his own sentences in ¶68.
+- moody-0004 ¶21: the source cites "I am the way…" as "(John x.)", though it is Jhn 14:6; kept as written (Giovanni 10).
+- moody-0004 ¶63: the judge's name is a dash in the source ("Judge—-,"); rendered «Il giudice…».
+- moody-0046 ¶30: Rev 1:5 in the Riveduta reads "ci ha liberati", not "washed us"; "lavati" is kept only in Moody's own words
+- moody-0052 ¶16: the Riveduta 1Jn 5:13 lacks the KJV's last clause ("that ye may believe…"); quoted without it
+- moody-0052 ¶37: 2Co 5:1 turned into the first person singular, as Moody does; its first half is therefore typed, not filled
+- moody-0052 ¶59: Job 13:15 in the Riveduta lacks "yet will I trust in him"; "non spero più nulla" left out with an ellipsis because it contradicts his point
+- ryle-0401 ¶14, ¶31: running page heads only, kept as "La santità."; the sentence broken across ¶13-15, ¶22-24 and ¶30-32 stays broken there.
+- ryle-0401 ¶21: trailing footnote asterisk dropped (its footnote is ¶23).
+- ryle-0401 ¶36: stray digit "1" from the scan dropped.
+- ryle-0403 throughout: the Riveduta has "santificazione" (not "santità") in Hebrews 12:14; kept in the quotes, "santità" in his prose.
+- ryle-0403 ¶13: English has lost the name before "I am chief of sinners"; supplied "Paolo" (1 Timothy 1:15).
+- ryle-0403 ¶14: heads "(c)" and "(, l)" read as (k) and (l).
+- ryle-0403 ¶62: gap "[…]" in the scan; completed from 2 Corinthians 7:1 and the reference Hebrews 12:1.
+- ryle-0411 ¶16, ¶48: running heads and page number scrap ("2G7") inside the sentence dropped
+- ryle-0411 ¶54, ¶56: footnotes (Quesnel, Bishop Hall) merged into the body by the scan; kept in place, the broken sentence "mark … the question I put to you" closed at the end of ¶56
+- ryle-0411 ¶91: a word is missing in the source ("some […] and contrite sinner"); read as "humble-hearted and contrite"
+- ryle-0512 ¶14, ¶20: running head with page number (324, 326) inside the sentence dropped
+- ryle-0705 ¶10, ¶19: running head "60 SAVING FAITH" / "SAVING FAITH" inside the sentence dropped
+- wesley-0001 ¶28 ¶29, wesley-0005 ¶21 ¶35 ¶39 ¶44: the stray "*" (footnote/emphasis mark of the old edition) dropped
+- wesley-0002 ¶14 ¶16: Horace's Latin kept as in the source; quotation marks « » added (check.py flags the bare identical lines as untranslated)
+- wesley-0043 ¶7: "Ye are saved … may be rendered Ye have been saved": the Riveduta already has "siete stati salvati", so his sentence names both renderings
+- wesley-0043 ¶49: the source paragraph is only a stray opening quotation mark; rendered as «
+- wesley-0045 ¶14: "renewed in the image of our mind" translated as printed (probably meant "in the spirit of our mind", Eph 4:23)
+- wesley-0045 ¶18: "general forces of sin" read as "sources of sin" (OCR/print slip; the sentence plays on "general sources of misery")
+- whitefield-0002 ¶7: "Assyrians" (1 Kings 22) rendered Siri, the people the passage names
+- whitefield-0002 ¶9: "says Solomon" kept as printed, though the verse quoted is Amos 3:3
+- whitefield-0002 ¶25-26: transcriber's notes on English misprints: the English words are kept («prilege» / «privilege»)
+- whitefield-0021 ¶1: "Son of Righteousness" read as Sun of Righteousness (Mal 4:2); "Nahab" read as Nadab
+- whitefield-0021 ¶1: "goes to the clergyman again" in the anxious soul's round of duties: ministro, as earlier in the sentence
+- whitefield-0046 ¶29: the source gives "Isaiah liii. 6" for the wording of Isaiah 53:5; reference kept as printed (Isaia 53:6), text from 53:5.
+- whitefield-0049 ¶13, ¶31: transcriber's notes on English misprints, not Whitefield's text: translated literally, the English words kept («a», «decreee» / «decree»)
+- whitefield-0049 ¶42: "and our moral actions, proceed from a principle" read as "and if our moral actions do not proceed", as the sense requires

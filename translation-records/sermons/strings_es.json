@@ -1,0 +1,116 @@
+{
+ "T": {
+  "study": "Estudio bíblico",
+  "all": "Sermones en español",
+  "sermon_no": "Sermón n.º {0}",
+  "no": "N.º {0}",
+  "vol": "tomo {0}",
+  "study_verse": "Estudiar el pasaje:",
+  "read_en": "Read in English",
+  "all_of": "{0} (todos)",
+  "intro": "Biografía",
+  "intro_of": "Biografía de {0} →",
+  "back_all": "← Todos los sermones en español",
+  "source": "Fuente:",
+  "en_local": "texto inglés: <a href=\"{0}\" hreflang=\"en\">en este sitio, con la redacción de la edición original</a>",
+  "en_sc": "texto inglés: <a href=\"{0}\" hreflang=\"en\">Spurgeon Center (spurgeon.org)</a>, con el texto de la edición original",
+  "en_ccel": "texto inglés: <a href=\"{0}\" hreflang=\"en\">Christian Classics Ethereal Library</a> (CCEL), cuyo texto procede de una edición de 1998 ligeramente modernizada",
+  "en_other": "Texto inglés: <a href=\"{0}\" hreflang=\"en\">{1}</a>",
+  "en_other_default": "en este sitio, con la redacción original",
+  "ai": "Esta traducción al español fue hecha en diciembre de 2026 para ReadingHisWord.com por Claude (una IA de Anthropic). Agradecemos las correcciones. La traducción es de dominio público (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>).",
+  "bible": "Citas bíblicas: <cite>Reina-Valera 1909</cite> (dominio público). Los himnos son traducción de este sitio.",
+  "ai_short": "Traducción hecha por Claude (una IA).",
+  "more": "Se irán añadiendo más sermones.",
+  "none_yet": "Estos sermones se están traduciendo al español; aparecerán aquí a medida que estén listos.",
+  "idx_title": "Sermones en español",
+  "idx_desc": "Sermones de Spurgeon, Wesley, Whitefield, Agustín y otros grandes predicadores, traducidos al español; citas bíblicas de la Reina-Valera 1909.",
+  "idx_lede": "Sermones de los grandes predicadores de la historia de la iglesia, en español. Las citas bíblicas son de la Reina-Valera 1909.",
+  "in_lang": "{0} en español",
+  "sermon_desc": "Sermón de {0} sobre {1}, traducido al español.",
+  "sp_desc": "Sermón n.º {0} de C. H. Spurgeon sobre {1}, traducido al español.",
+  "auth_desc": "Sermones de {0} ({1}), traducidos al español.",
+  "sp_src": "C. H. Spurgeon, <cite lang=\"en\">{0}</cite>, tomo {1}, Londres: Passmore &amp; Alabaster.",
+  "pager_aria": "Sermones",
+  "lab_sermon": "Sermón n.º {0}",
+  "lab_essay": "Ensayo n.º {0}",
+  "lab_chapter": "Capítulo {0}"
+ },
+ "PR": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "short": "Spurgeon",
+   "dates": "1834–1892",
+   "list_title": "Sermones de Spurgeon",
+   "lede": "Sermones de Charles Haddon Spurgeon (1834–1892), en español.",
+   "pd": "Spurgeon murió hace más de un siglo; sus sermones son de dominio público."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "short": "Maclaren",
+   "dates": "1826–1910",
+   "list_title": "Sermones de Maclaren",
+   "lede": "Sermones de Alexander Maclaren (1826–1910), en español.",
+   "pd": "Maclaren murió hace más de un siglo; sus sermones son de dominio público."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "short": "Ryle",
+   "dates": "1816–1900",
+   "list_title": "Sermones de Ryle",
+   "lede": "Sermones de J. C. Ryle (1816–1900), en español.",
+   "pd": "Ryle murió hace más de un siglo; sus sermones son de dominio público."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "short": "M’Cheyne",
+   "dates": "1813–1843",
+   "list_title": "Sermones de M’Cheyne",
+   "lede": "Sermones de Robert Murray M’Cheyne (1813–1843), en español.",
+   "pd": "M’Cheyne murió hace más de un siglo; sus sermones son de dominio público."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "short": "Moody",
+   "dates": "1837–1899",
+   "list_title": "Sermones de Moody",
+   "lede": "Sermones de D. L. Moody (1837–1899), en español.",
+   "pd": "Moody murió hace más de un siglo; sus sermones son de dominio público."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "short": "Whitefield",
+   "dates": "1714–1770",
+   "list_title": "Sermones de Whitefield",
+   "lede": "Sermones de George Whitefield (1714–1770), en español.",
+   "pd": "Whitefield murió hace más de un siglo; sus sermones son de dominio público."
+  },
+  "wesley": {
+   "name": "Juan Wesley",
+   "short": "Wesley",
+   "dates": "1703–1791",
+   "list_title": "Sermones de Wesley",
+   "lede": "Sermones de Juan Wesley (1703–1791), en español.",
+   "pd": "Wesley murió hace más de un siglo; sus sermones son de dominio público."
+  },
+  "chrysostom": {
+   "name": "Juan Crisóstomo",
+   "short": "Crisóstomo",
+   "dates": "c. 347–407",
+   "list_title": "Sermones de Crisóstomo",
+   "lede": "Sermones de Juan Crisóstomo (c. 347–407), en español.",
+   "pd": "Esta traducción inglesa es de dominio público.",
+   "en_text": "en este sitio, en la traducción inglesa de los <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "Esta traducción al español se hizo a partir de esa traducción inglesa, no del original griego."
+  },
+  "augustine": {
+   "name": "Agustín de Hipona",
+   "short": "Agustín",
+   "dates": "354–430",
+   "list_title": "Sermones de Agustín",
+   "lede": "Sermones de Agustín de Hipona (354–430), en español.",
+   "pd": "Esta traducción inglesa es de dominio público.",
+   "en_text": "en este sitio, en la traducción inglesa de los <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "Esta traducción al español se hizo a partir de esa traducción inglesa, no del original latino."
+  }
+ }
+}

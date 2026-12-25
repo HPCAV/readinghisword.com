@@ -1,0 +1,116 @@
+{
+ "T": {
+  "study": "Studio biblico",
+  "all": "Sermoni in italiano",
+  "sermon_no": "Sermone n. {0}",
+  "no": "N. {0}",
+  "vol": "volume {0}",
+  "study_verse": "Studia il passo:",
+  "read_en": "Read in English",
+  "all_of": "{0} (tutti)",
+  "intro": "Biografia",
+  "intro_of": "Biografia di {0} →",
+  "back_all": "← Tutti i sermoni in italiano",
+  "source": "Fonte:",
+  "en_local": "Testo inglese: <a href=\"{0}\" hreflang=\"en\">su questo sito, nel testo dell’edizione originale</a>",
+  "en_sc": "Testo inglese: <a href=\"{0}\" hreflang=\"en\">Spurgeon Center (spurgeon.org)</a>, secondo l’edizione originale",
+  "en_ccel": "Testo inglese: <a href=\"{0}\" hreflang=\"en\">Christian Classics Ethereal Library</a> (CCEL), da un’edizione del 1998 leggermente modernizzata",
+  "en_other": "Testo inglese: <a href=\"{0}\" hreflang=\"en\">{1}</a>",
+  "en_other_default": "su questo sito, nella stesura originale",
+  "ai": "Questa traduzione italiana è stata realizzata nel dicembre 2026 per ReadingHisWord.com da Claude (un’IA di Anthropic). Le correzioni sono benvenute. La traduzione è di pubblico dominio (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>).",
+  "bible": "Citazioni bibliche: <cite>Bibbia Riveduta (Luzzi, 1927)</cite> (pubblico dominio). Gli inni sono stati tradotti per questo sito.",
+  "ai_short": "Traduzione realizzata da Claude (un’IA).",
+  "more": "Altri sermoni saranno aggiunti.",
+  "none_yet": "Questi sermoni sono in corso di traduzione in italiano; appariranno qui man mano che saranno pronti.",
+  "idx_title": "Sermoni in italiano",
+  "idx_desc": "Sermoni di Spurgeon, Wesley, Whitefield, Agostino e altri grandi predicatori, tradotti in italiano; citazioni bibliche dalla Riveduta (1927).",
+  "idx_lede": "Sermoni dei grandi predicatori della storia della chiesa, in italiano. Le citazioni bibliche sono tratte dalla Riveduta (1927).",
+  "in_lang": "{0} in italiano",
+  "sermon_desc": "Sermone di {0} su {1}, tradotto in italiano.",
+  "sp_desc": "Sermone n. {0} di C. H. Spurgeon su {1}, tradotto in italiano.",
+  "auth_desc": "Sermoni di {0} ({1}), tradotti in italiano.",
+  "sp_src": "C. H. Spurgeon, <cite lang=\"en\">{0}</cite>, volume {1}, Londra: Passmore &amp; Alabaster.",
+  "pager_aria": "Sermoni",
+  "lab_sermon": "Sermone n. {0}",
+  "lab_essay": "Saggio n. {0}",
+  "lab_chapter": "Capitolo {0}"
+ },
+ "PR": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "short": "Spurgeon",
+   "dates": "1834–1892",
+   "list_title": "Sermoni di Spurgeon",
+   "lede": "Sermoni di Charles Haddon Spurgeon (1834–1892), in italiano.",
+   "pd": "Spurgeon morì più di un secolo fa; i suoi sermoni sono di pubblico dominio."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "short": "Maclaren",
+   "dates": "1826–1910",
+   "list_title": "Sermoni di Maclaren",
+   "lede": "Sermoni di Alexander Maclaren (1826–1910), in italiano.",
+   "pd": "Maclaren morì più di un secolo fa; i suoi sermoni sono di pubblico dominio."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "short": "Ryle",
+   "dates": "1816–1900",
+   "list_title": "Sermoni di Ryle",
+   "lede": "Sermoni di J. C. Ryle (1816–1900), in italiano.",
+   "pd": "Ryle morì più di un secolo fa; i suoi sermoni sono di pubblico dominio."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "short": "M’Cheyne",
+   "dates": "1813–1843",
+   "list_title": "Sermoni di M’Cheyne",
+   "lede": "Sermoni di Robert Murray M’Cheyne (1813–1843), in italiano.",
+   "pd": "M’Cheyne morì più di un secolo fa; i suoi sermoni sono di pubblico dominio."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "short": "Moody",
+   "dates": "1837–1899",
+   "list_title": "Sermoni di Moody",
+   "lede": "Sermoni di D. L. Moody (1837–1899), in italiano.",
+   "pd": "Moody morì più di un secolo fa; i suoi sermoni sono di pubblico dominio."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "short": "Whitefield",
+   "dates": "1714–1770",
+   "list_title": "Sermoni di Whitefield",
+   "lede": "Sermoni di George Whitefield (1714–1770), in italiano.",
+   "pd": "Whitefield morì più di un secolo fa; i suoi sermoni sono di pubblico dominio."
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "short": "Wesley",
+   "dates": "1703–1791",
+   "list_title": "Sermoni di Wesley",
+   "lede": "Sermoni di John Wesley (1703–1791), in italiano.",
+   "pd": "Wesley morì più di un secolo fa; i suoi sermoni sono di pubblico dominio."
+  },
+  "chrysostom": {
+   "name": "Giovanni Crisostomo",
+   "short": "Crisostomo",
+   "dates": "ca. 347–407",
+   "list_title": "Sermoni di Crisostomo",
+   "lede": "Sermoni di Giovanni Crisostomo (ca. 347–407), in italiano.",
+   "pd": "La traduzione inglese utilizzata è di pubblico dominio.",
+   "en_text": "su questo sito, nella traduzione inglese dei <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "La versione italiana è stata condotta su questa traduzione inglese, non sull’originale greco."
+  },
+  "augustine": {
+   "name": "Agostino d’Ippona",
+   "short": "Agostino",
+   "dates": "354–430",
+   "list_title": "Sermoni di Agostino",
+   "lede": "Sermoni di Agostino d’Ippona (354–430), in italiano.",
+   "pd": "La traduzione inglese utilizzata è di pubblico dominio.",
+   "en_text": "su questo sito, nella traduzione inglese dei <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite>",
+   "via": "La versione italiana è stata condotta su questa traduzione inglese, non sull’originale latino."
+  }
+ }
+}

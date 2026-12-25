@@ -1,0 +1,278 @@
+# Progress: Dutch sermons pack1 (nl)
+
+- Done: 133 of 133 sermons. The pack is complete.
+- check.py: checked 133, with problems 0.
+- Bible quotations were inserted by script from bible/sv (Statenvertaling), not typed.
+
+## Choices to confirm (made by the translator)
+- The congregation and a single hearer are both addressed with u/uw. Bible quotations keep the Statenvertaling's old forms (gij, den, ulieden); the preacher's own words are modern Dutch.
+- Pronouns for God have a capital (Hij, Hem, Zijn). The LORD = de HEERE; Lord = de Heere.
+- Biblical names have no trema, as in the site's Statenvertaling (Israel, Kanaan, Syrie), except words in -eeër/-eeën (Farizeeën, Hebreeën).
+- London chapels and streets keep their English names (Metropolitan Tabernacle, Exeter Hall).
+- Several sources carry website residue (page markers, archive credits, previous/next links, [p class=...] tags). It is kept where it has its own paragraph number; the site may want to drop it.
+
+## Sermon ids done
+spurgeon-0001 spurgeon-0003 spurgeon-0004 spurgeon-0005 spurgeon-0007 spurgeon-0015 spurgeon-0018 spurgeon-0026 spurgeon-0030 spurgeon-0034 spurgeon-0039 spurgeon-0041 spurgeon-0044 spurgeon-0050 spurgeon-0052 spurgeon-0054 spurgeon-0060 spurgeon-0066 spurgeon-0073 spurgeon-0075 spurgeon-0077 spurgeon-0084 spurgeon-0095 spurgeon-0101 spurgeon-0106 spurgeon-0107 spurgeon-0126 spurgeon-0127 spurgeon-0130 spurgeon-0131 spurgeon-0132 spurgeon-0138 spurgeon-0139 spurgeon-0141 spurgeon-0173 spurgeon-0176 spurgeon-0178 spurgeon-0181 spurgeon-0182 spurgeon-0187 spurgeon-0207 spurgeon-0227 spurgeon-0228 spurgeon-0233 spurgeon-0241 spurgeon-0242 spurgeon-0251 spurgeon-0279 spurgeon-0303 spurgeon-0318 spurgeon-0328 spurgeon-0349 spurgeon-0350 spurgeon-0369 spurgeon-0373 spurgeon-0408 spurgeon-0411 spurgeon-0430 spurgeon-0442 spurgeon-0460 spurgeon-0501 spurgeon-0530 spurgeon-0531 spurgeon-0553 spurgeon-0582 spurgeon-0592 spurgeon-0619 spurgeon-0621 spurgeon-0651 spurgeon-0710 spurgeon-0844 spurgeon-0848 spurgeon-0897 spurgeon-0964 spurgeon-1006 spurgeon-1024 spurgeon-1060 spurgeon-1064 spurgeon-1162 spurgeon-1199 spurgeon-1234 spurgeon-1239 spurgeon-1435 spurgeon-1503 spurgeon-1682 spurgeon-1896 spurgeon-1910 spurgeon-2013 spurgeon-2033 spurgeon-2084 spurgeon-2208 spurgeon-2558 spurgeon-3278 augustine-0006 augustine-0019 augustine-0053 augustine-0067 augustine-0092 chrysostom-0050 chrysostom-1002 chrysostom-1027 chrysostom-2001 chrysostom-4015 maclaren-0867 maclaren-0914 maclaren-1097 maclaren-1144 maclaren-1236 mcheyne-0001 mcheyne-0005 mcheyne-0013 mcheyne-0104 mcheyne-0143 moody-0001 moody-0003 moody-0004 moody-0046 moody-0052 ryle-0401 ryle-0403 ryle-0411 ryle-0512 ryle-0705 wesley-0001 wesley-0002 wesley-0005 wesley-0043 wesley-0045 whitefield-0002 whitefield-0021 whitefield-0023 whitefield-0046 whitefield-0049
+
+## Passages the translator was unsure of
+- spurgeon-0001 ¶14: "a Negro … Massa" rendered "een zwarte man … meester".
+- spurgeon-0003 ¶11, ¶13, ¶19, ¶21, ¶25: the English source has only the numeral; the heading sentences are missing there, so the Dutch has only the numeral too.
+- spurgeon-0003 ¶24: the passage on the Jews as wanderers because of unbelief is translated unsoftened; the owner may want to know it is there.
+- spurgeon-0003 ¶29: "I will rejoice over them… betrothed thee" blends several verses; only the first clause is exact Statenvertaling (Jeremia 32:41), the rest is his paraphrase.
+- spurgeon-0004 ¶13: "It was not to make the Father's love towards his people" is defective in the scan; read as: Christ did not die to create the Father's love.
+- spurgeon-0004 ¶18: the English has "Armenian"; read as Arminian (arminiaan).
+- spurgeon-0005 ¶6: the English has "Rhenish translation"; read as the Rheims version (vertaling van Reims).
+- spurgeon-0005 ¶29: "Whosoever believeth on the name of Jesus Christ shall be saved" is no exact verse; rendered as his own words.
+- spurgeon-0015 ¶9: the English scan breaks off at "be Bible"; completed as "wees bijbelonderzoekers" (Bible-searchers).
+- spurgeon-0015 ¶25: English "there is no place without a gleam of hope" read as "there is a place without a gleam of hope".
+- spurgeon-0015 ¶12, ¶27: letter plays (three R's; "P.", "T. and P.") recreated with Dutch initials (drie V’s; "K.", "B. en B.").
+- spurgeon-0015 ¶32-43: obscure verses rendered by sense.
+- spurgeon-0015 ¶26: "I did not wonder that there could be found persons" kept as printed, though "I did wonder" would fit the context.
+- spurgeon-0018 ¶75: Dutch forms of four minor names from The Pilgrim's Progress (Hinkende, Vreesachtige, Mismoedig, Zeer-bevreesd) are descriptive; adjust if the site prefers an established Dutch Bunyan.
+- spurgeon-0026 ¶13: English scan has "he will not say, Depart" and "held up their imperfections to radicals"; read as "will he not say" and "to ridicule".
+- spurgeon-0026 ¶15: words missing after "when the gospel was to thee"; read as "a savour of life to thee".
+- spurgeon-0026 ¶19: "There purchased one see how I can rob" read as Satan addressing the purchased one.
+- spurgeon-0030 ¶20: Spurgeon credits Peter with reviving "Enticus"; read as Eutychus, the attribution to Peter kept as printed.
+- spurgeon-0030 ¶30: he cites Leviticus for the maiden who cried out (it is Deuteronomium 22); kept as he says it.
+- spurgeon-0030 ¶23: "my bowels will move for sin" adapts Hooglied 5:4; rendered as his own words.
+- spurgeon-0030 ¶41: the scan has "where each lay shall be grass"; the Statenvertaling text of Jesaja 35:7 is quoted.
+- spurgeon-0034 ¶6: "taken away my Lord" is Johannes 20:13; Johannes 20:2 is quoted because its wording stands as a full sentence.
+- spurgeon-0034 ¶10: the closing quotation mark is missing in the scan; the nervous preacher's words are ended after "take the conceit out of you all".
+- spurgeon-0039 ¶41: Spurgeon attributes "We have gone astray like lost sheep" to David; Psalm 119:176 (singular) used.
+- spurgeon-0039 ¶46: Isa 45:22 has "Wendt U naar Mij toe" for "Look unto me"; the "Look, look, look" story is carried by "Zie op Hem" in the prose.
+- spurgeon-0041 ¶9: garbled source "which I have just 3rd Article" (words missing) read as "I turn to this old book and find as 3rd Article".
+- spurgeon-0041 ¶39: Hos 13:9 reads "Het heeft u bedorven, o Israel!" in the Statenvertaling, not "thou hast destroyed thyself"; Bible text kept.
+- spurgeon-0041 ¶52: "the four Syrians" (in 2 Kings 7 four lepers of Israel) kept as the preacher says it.
+- spurgeon-0044 ¶6: source "thy prosperity" is a slip for "posterity"; the Statenvertaling text (nakomelingen) is used.
+- spurgeon-0044 ¶7: garbled "the guilding which displays the paint which decorates" rendered as gilding that makes the decorative paint shine.
+- spurgeon-0050 ¶6: "The natural man separateth himself and intermeddleth with all knowledge" (Pro 18:1 KJV) rendered as his own words; the Statenvertaling reads differently.
+- spurgeon-0050 ¶7: "scared conscience" read as "seared conscience".
+- spurgeon-0050 ¶12: "invidiousness of error" read as "insidiousness".
+- spurgeon-0050 ¶25: "burrows none" read as "borrows none".
+- spurgeon-0052 ¶2-¶4, ¶11-¶12, ¶18-¶19: the scan splits emphasized words into paragraphs of their own; the split is kept.
+- spurgeon-0052 ¶39: the source breaks off at "IT IS SO."; the end of the sermon seems to be missing.
+- spurgeon-0054 ¶14: English garbled ("worship him in the Lamb in the midst thereof"); read as worshipping Him, the Lamb in the midst of it.
+- spurgeon-0060 ¶23: "Look … four letters, and two of them alike" is kept with the Dutch word "Kijk" (4 letters, two k's), while Isaiah 45:22 itself reads "Wendt U naar Mij toe".
+- spurgeon-0060 ¶23: Spurgeon says Naaman came to Elijah (2 Kings 5 has Elisha); his name Elia is kept.
+- spurgeon-0066 ¶15: Watts's "all his followers must" (rise) rendered "schudt heel Zijn volk het af" (shakes off the dust of the grave) for the rhyme.
+- spurgeon-0066 ¶86: the source's "Meander" read as the Greek poet Menander.
+- spurgeon-0073 ¶3: his text "Thou, God, seest me" with stress on "me": the Statenvertaling's first half ("Gij, God des aanziens") has no "mij", so the second half of Genesis 16:13 is quoted.
+- spurgeon-0073 ¶13: "Samaria should like in the route" read as "lie"; "So that we have you any way" rendered "Wij hebben u dus in elk geval vast".
+- spurgeon-0075 ¶4: "would not have said this if they had had some doctrine to uphold" read as "if they had not had" (the sense requires it).
+- spurgeon-0075 ¶8: "the man of their right hand" kept as "de man van hun rechterhand" (echo of Psalm 80); the idiom is obscure.
+- spurgeon-0077 ¶7: "be exalted ye sons of comeliness" read as "be not exalted"; "deep though" as "deep thought".
+- spurgeon-0077 ¶22: "God hath not given him the gift of doctrine" said of the man who is all doctrine; rendered "die gave".
+- spurgeon-0084 ¶1: “just, and yet the justifier of the ungodly” blends Romans 3:26 and 4:5; given in Spurgeon's own wording, not as Statenvertaling text.
+- spurgeon-0084 ¶19-24: his play on "uttermost" is carried by "tot het uiterste" beside the Statenvertaling's "volkomenlijk".
+- spurgeon-0095 ¶6: the English has "Eliezer"; read as Aaron's son Eleazar.
+- spurgeon-0095 ¶14: he cites the end of verse 15, but the quotation runs on through verse 16; "en verder" (and onward) covers this.
+- spurgeon-0095 ¶20: his merged quotation is given as Hebrews 10:19 and 4:16 together.
+- spurgeon-0101 ¶10: "whenever I have yielded to the least joy when I have been prepared to feel acutely the arrows" is garbled; read as: yielding to joy in praise made him vulnerable to the arrows.
+- spurgeon-0101 ¶15: "their blame is censure, and their censure praise" read as: their praise is blame, and their blame is praise.
+- spurgeon-0101 ¶16: Paul quotation blends 2 Tim 4:8 and 1 Peter 5:4; both verses quoted side by side.
+- spurgeon-0106 ¶15: "if it is so killed in thee that thou hatest" read as: if sin is so killed in you that you hate it.
+- spurgeon-0107 ¶18: the Hebrews 11 roll-call mixes quotation and paraphrase; the Statenvertaling is quoted where it matches, his own wording is translated without quotation marks.
+- spurgeon-0107 ¶20: the source is garbled at "the key of heaven is at his girdle; he openeth"; read as Christ holding the key (Openbaring 3:7).
+- spurgeon-0107 ¶27: Cuffey's dialect is rendered as plain, simple Dutch, not as broken speech.
+- spurgeon-0126 ¶43: he quotes Markus 16:16 without "and is baptized"; the Statenvertaling words are given with the same omission.
+- spurgeon-0130 ¶8: the source ascribes Acts 8:23 to Paul (it was Peter); "Paulus" kept as the preacher said it.
+- spurgeon-0130 ¶9, ¶10: he blends John 3:3 and 3:5 ("born of the Spirit … can not see"); given as his own words without quotation marks, since no verse reads so.
+- spurgeon-0130 ¶18: "wilt thou dare the hand of?" has lost its last word in the scan; read as "the hand of God".
+- spurgeon-0131 ¶2: Dr. Gill's remark on the "one more letter" in the Hebrew word is kept generally, as in the source.
+- spurgeon-0131 ¶29: "the white feather" (cowardice) has no Dutch counterpart; given as "bleke vrees" beside the white cravats.
+- spurgeon-0132 ¶1: the source's quotation marks around the apostle's imagined answer to the Greek are muddled; the speech to the Greek is given as the preacher's own words.
+- spurgeon-0132 ¶22: "If you want not this power of Christ" read as "do not need".
+- spurgeon-0138 ¶4: the preacher calls Elijah's servant Gehazi (he was Elisha's); kept as he said it.
+- spurgeon-0138 ¶10: "he seeks at prayer when he is well" read as "scoffs at prayer".
+- spurgeon-0139 ¶12: "this would not suit his reference" read as "his reverence".
+- spurgeon-0139 ¶19: pillars of gold and bottom of silver (Song 3:10 has them the other way round); kept as he said it.
+- spurgeon-0141 ¶30: "God is reconciled to thee" rendered literally (“God is met u verzoend”), though 2 Korinthe 5 speaks of the sinner being reconciled.
+- spurgeon-0173 ¶22: verse numbers of Psalm 22 (1, 2, 6) kept in KJV numbering, as in the site's Bible.
+- spurgeon-0176 ¶4: source "spending your life righteously" read as "riotously" (in overdaad).
+- spurgeon-0176 ¶12: the seeker's speech opened in ¶7 has no closing mark in the source; closed before "Welnu, arme ziel".
+- spurgeon-0178 ¶14: "I deserve to be lost for ever, and I am" rendered "en dat ik verloren ben".
+- spurgeon-0181 ¶24: Job 7:15 in the Statenvertaling reads “meer dan mijn beenderen” where the KJV has "rather than my life"; Bible text kept.
+- spurgeon-0181 ¶33: Mattheus 3:5-6 is given as two slices, because the preacher's short form ("all Judea … baptized of him") joins the two verses.
+- spurgeon-0182 ¶6: the scan prints "I. First" for the first sub-head; rendered "1.", since 2., 3., 4. follow.
+- spurgeon-0207 ¶9: Acts 9:15 is turned into direct address in the English ("I have made thee"); the Bible text ("Deze is Mij een uitverkoren vat") is kept in the quotation.
+- spurgeon-0207 ¶21: "Huntingdon" read as William Huntington, the high-Calvinist preacher.
+- spurgeon-0227 ¶32: the publishers' bracketed note about the omitted anecdote is part of the source and is translated with its brackets.
+- spurgeon-0228 ¶10: this is his third point, but the English has no "3." there (1, 2, 4, 5); left as in the source.
+- spurgeon-0228 ¶27: the martyr quotes an older English version (“them that believe in Christ Jesus”); the Statenvertaling text of Romans 8:1 stands in its place.
+- spurgeon-0233 ¶29: the English reads “Christ came to save such as you are” right after “Go your way”; read as “came not”, as the context demands.
+- spurgeon-0241 ¶26: the source says Galatians 5, “fifteenth verse”, but the words quoted are Galatians 5:13; “vijftiende” kept as written.
+- spurgeon-0241 ¶32: the English lacks a verb (“Come let us … at the sovereignty”); read as “let us wonder at”.
+- spurgeon-0242 ¶4: "The painted harlotries of that which, Madam Bubble, the world can see" is garbled in the scan; read as "the painted harlotries of Madam Bubble the world can see".
+- spurgeon-0242 ¶22: "make all thy bed in thy sickness" (Psa 41:3) and "all things work together" given as indirect speech, because the Statenvertaling verses do not address the hearer.
+- spurgeon-0279 ¶32: the point rests on the double sense of English “let”; the Dutch names the English word and links it with “beletten”.
+- spurgeon-0279 ¶29: “willing to enter?” has no object in the source; rendered as entering heaven.
+- spurgeon-0303 ¶18: “Now, my friends, you believe it,” they seemed to say. “No, we don’t.” read as Spurgeon's line and the crowd's unspoken reply.
+- spurgeon-0303 ¶22: “a nigger song” rendered as a song from the minstrel show, without the slur.
+- spurgeon-0303 ¶10: digit “1” in “myself 1 ne’er can find” is a scan error for “I”.
+- spurgeon-0328 ¶3: he argues from KJV "believe that ye receive" (not "shall"); the Statenvertaling has "ontvangen zult", so his own sentence carries the point.
+- spurgeon-0328 ¶11: his misquoted "where two or three are met together…" is deliberately not given in the Statenvertaling wording.
+- spurgeon-0328 ¶14: Isa 45:11 "command ye me" is a rebuking question in the Statenvertaling; rendered as his paraphrase, without quotation marks.
+- spurgeon-0328 ¶14: "lift up you ears silently" in the scan; read as "lift up your heart silently".
+- spurgeon-0350 ¶1: the epitaph's “made heaven debtor to mercy” is rendered literally (de hemel tot schuldenaar van de barmhartigheid); its sense in the original is odd.
+- spurgeon-0369 ¶29: bracketed gloss on "damper" in the source folded into the sentence, no brackets.
+- spurgeon-0373 ¶16: "if ever a promise is applied to me" read as "if never" (the sense requires it).
+- spurgeon-0373 ¶17: source "10,00 talents" (slip for 10,000) written as 10.000.
+- spurgeon-0373 ¶22: Spurgeon argues 1 Cor 3:6 has no "but"; the Statenvertaling does have "maar"; his wording is translated as his own, no Bible placeholder.
+- spurgeon-0408 ¶12: "a fiery shallow pool" read as "a very shallow pool" (een heel ondiepe poel).
+- spurgeon-0408 ¶14: "any were grounded or hurt" read as "wounded".
+- spurgeon-0408 ¶34: a poem run into prose in the source; rendered as prose.
+- spurgeon-0411 ¶2: "In Calvin's advice to Omit" is garbled; read as his advice to Knox.
+- spurgeon-0411 ¶22: "Privileged by faith" read as "by fate" (rhymes with "weight"): door ’t lot.
+- spurgeon-0442 ¶19: the English says "first of Thessalonians, fourteenth chapter"; the verse is 1 Thess. 4:3, rendered "het vierde hoofdstuk".
+- spurgeon-0442 ¶19: "the sixth chapter, and thirty-ninth verse" names no book (it is John 6:39); left without a book name, as in the English.
+- spurgeon-0442 ¶14: "You will say, 'I have not had a very long life'" read as the hearers' remark about the preacher's own youth.
+- spurgeon-0442 ¶5: "md", "the unit of man" read as "and", "the will of man".
+- spurgeon-0460 ¶2,4,8,14-18: SermonIndex page markers, source link and website advertisement, kept as paragraphs because they have ¶ numbers; the site may want to drop them.
+- spurgeon-0460 ¶5-7,9-13: page markers at the end of or inside the paragraph ("SermonIndex.net | Page 3, 4, 6-10") left out as scan junk.
+- spurgeon-0460 ¶9/10 and ¶10/11: one sentence runs across the paragraph break in the source; kept so.
+- spurgeon-0501 ¶20: source "washed our roses" read as "robes" (Openbaring 7:14).
+- spurgeon-0530 ¶49: the source breaks off mid-sentence and continues in ¶50; the split is kept.
+- spurgeon-0531 ¶25: "He laid down his life for our sins" is no exact verse; given with 1 Korinthe 15:3 because his point rests on "for our sins".
+- spurgeon-0553 ¶1: "creatures in the pure mass" rendered "in de zuivere klomp" (the unfallen mass, echo of Rom 9:21).
+- spurgeon-0553 ¶8: "I will venture to view with him" read as "vie with him" (wedijveren).
+- spurgeon-0582 @text: source gives only the reference; the ten verses were written out as the README asks.
+- spurgeon-0582 ¶24: source hymn is a modernized text; "Isrels" is used for the metre.
+- spurgeon-0592 ¶30-31: Spurgeon argues from the KJV's italic "trusted" in Eph 1:13; the Statenvertaling reads "In Welken ook gij zijt", so "vertrouwd hebt" stands outside the quotation and ¶31 says "De Engelse vertalers".
+- spurgeon-0592 ¶55: "a subject or command" read as "a subject of command".
+- spurgeon-0619 ¶42: "great and mighty things" is "grote en vaste dingen" in the Statenvertaling; the variant "great and fortified things" in ¶49 therefore stands very near the main text.
+- spurgeon-0619 ¶52: scrambled punctuation in the scan ("as He is, so are we! In this world, if you …") read as 1 John 4:17, "as He is, so are we in this world".
+- spurgeon-0619 ¶54: Spurgeon says Elijah where 2 Kings 4 has Elisha; kept as "Elia".
+- spurgeon-0621 ¶17: “blood of God” (Acts 20:28) left as his own words (het bloed van God Zelf); the Statenvertaling reads “Zijn eigen bloed”.
+- spurgeon-0651 ¶23: Hosea 10:2 “found wanting” reads “verwoest worden” in the Statenvertaling; the quotation follows the Bible text.
+- spurgeon-0651 ¶64: Hazael's answer (2 Kings 8:13) reads “uw knecht, die een hond is” in the Statenvertaling; his reply “U bent geen hond” kept as he says it.
+- spurgeon-0710 ¶42-43: the source splits one sentence over two paragraphs; the split is kept.
+- spurgeon-0710 ¶44: "1 have borne" read as "I have borne"; the digit is a scan error and is dropped.
+- spurgeon-0844 ¶12: he contrasts the King James wording of 2 Pe 1:1 with the "correct translation"; the English reading is paraphrased in prose, the Statenvertaling already has the correct one.
+- spurgeon-0848 ¶69: “Henry the Sixth, of France” kept as Hendrik de Zesde (the anecdote is usually told of Henry IV).
+- spurgeon-0897 ¶11: “how sure you are to spend with God” read as “to speed” (succeed).
+- spurgeon-0897 ¶12: “he could not see nothing” read as “could see nothing”.
+- spurgeon-0897 ¶23: “no reason why you … should not subside into mere talkers” read as “should subside”, as the argument requires.
+- spurgeon-0964 ¶13: "Our translators" made "Onze Engelse vertalers", since the remark is about the King James "on" and the Statenvertaling already has "in Hem".
+- spurgeon-1006 ¶2: page-number junk ("1, 06-7. 458") inside a sentence dropped.
+- spurgeon-1006 ¶4-¶33: many words lost or garbled in the scan (line beginnings missing); restored from the context, most freely in ¶23, ¶24, ¶30 and ¶32.
+- spurgeon-1006 ¶27-¶29: a running page header ("Christ [is] all. 465") cuts the sentence; kept as "Christus" / "IS ALLES. 465 Christus".
+- spurgeon-1006 ¶33: scan has "ffT and excellence of Christ"; read as "the greatness and excellence".
+- spurgeon-1006 ¶47: "iv. 1 —(5." read as 4:1-6.
+- spurgeon-1006 ¶48: source breaks off at "received by C."; completed as C. H. Spurgeon.
+- spurgeon-1024 ¶7: running page header inside the sentence dropped.
+- spurgeon-1024 ¶35: words lost in the scan ("come and receive Isay then", "delights to don penitents"); read as "come and receive it. I say, then" and "to pardon penitents".
+- spurgeon-1024 ¶47: garbled words read from the context ("innumerable nets" as acts, "Vied friends" as kind friends).
+- spurgeon-1024 ¶49: the source breaks off at "Brethren,"; left open.
+- spurgeon-1060 ¶15 and ¶31: sentences broken over two paragraphs or by a page break; the division of ¶14/¶15 kept as in the source.
+- spurgeon-1060 ¶30: "a covenant to the people" (Isa 42:6) is mixed into Isa 55:4 by the preacher; the Statenvertaling text of 55:4 is given.
+- spurgeon-1060 ¶41: "callow principles" read as the first, unformed beginnings of things.
+- spurgeon-1064 ¶3: the scan's text line is garbled ("By grace are ye ii. 2:8"); rendered as the opening words of Efeze 2:8 with the reference.
+- spurgeon-1064 ¶2-6: bracket tags such as [p class="sermon-meta"] kept verbatim; the builder may want to strip them.
+- spurgeon-1064 ¶5: scan junk "44" (a misread quotation mark before the hymn) and "60 bad" (= so bad) dropped/read as meant.
+- spurgeon-1064 ¶5: "Try it! Venture on no ceremonies" read as "Try it not".
+- spurgeon-1162 ¶1: the Statenvertaling has "behouden" for both "saved" and "made whole"; "Uw geloof heeft u gezond gemaakt" is own wording, to keep his distinction.
+- spurgeon-1199 ¶3: scan garbled ("He had there prayed, strength and"); rendered as "had prayed there and received strength and comfort".
+- spurgeon-1199 ¶7, ¶12: page headings in mid-sentence ("THE AGONY IN 5^1", "592 •") dropped.
+- spurgeon-1199 ¶29: the closing quotation mark of Thomas Goodwin's words is misplaced in the scan; quotation closed after "flauwte overkomt".
+- spurgeon-1199 ¶47: "ray once guilty son!" read as "my once guilty soul".
+- spurgeon-1234 ¶4: text line garbled at the start; the whole of Mattheus 25:32 is given.
+- spurgeon-1234 ¶30, ¶34: hymns damaged in the scan and printed on one line; reconstructed and kept on one line.
+- spurgeon-1234 ¶43, ¶51: page headings in mid-sentence ("THE 285", "SEPARATION. 287") dropped.
+- spurgeon-1234 ¶51: "judges by the actions axe preyed upon evidence" read as "actions proved upon evidence".
+- spurgeon-1234 ¶63: the line breaks off in the source ("Portion of Scripture read before"); completed as "before the sermon", no passage named.
+- spurgeon-1239 ¶33: everything after “the bud of perfection” is scan junk (repeated ending, book advert, part of a sermon on Isaiah 44:23) and was dropped; the real ending is in ¶34-37.
+- spurgeon-1239 ¶14: “THE DECEPTION of Christ” read as “the reception of Christ”.
+- spurgeon-1435 @title: the source title is only the number “NO. 1,435”; rendered as “Nr. 1.435”.
+- spurgeon-1435 ¶25: the KJV states our fellowship as a fact (1 John 1:3), the Statenvertaling as a wish (“zij”); Bible text kept.
+- spurgeon-1503 ¶6: scan garbled ("Sound the … the IS meat … upon the h day"); read as gong, holy meat, the Lord's day.
+- spurgeon-1503 ¶7: line starts cut off in the scan; lost words supplied from the context.
+- spurgeon-1503 ¶24: "book of 1&" is illegible; read as "book of love", because of "that other book of love".
+- spurgeon-1503 ¶25: "Psalm 97 —112" kept as Psalm 97-112; the original may well have been Psalm 119:97-112.
+- spurgeon-1503 ¶26: the line breaks off after "119 (Song"; the scrap "(Song" was dropped.
+- spurgeon-1896 ¶40: English garbled ("Of all natural and spiritual comfort and his distress was utter"); read as "Of all natural and spiritual comfort he was deprived, and his distress was utter".
+- spurgeon-1896 ¶10: Luke's "all the earth" is set against Matthew's "all the land", but the Statenvertaling has "gehele aarde" in both; the contrast is carried by his own words only.
+- spurgeon-1910 ¶4: English garbled ("A sacred tenderness the obstinate when"); read as "has come over the obstinate".
+- spurgeon-1910 ¶6: head printed "1." in the scan, rendered as "I." to match "II." in ¶40.
+- spurgeon-1910 ¶42: English garbled ("whom he has restored to yea and drunkards"); read as "but I have met men whom he has restored, yea, drunkards".
+- spurgeon-1910 ¶47: "2 Vor. iv. and 5." read as 2 Corinthians 4 and 5.
+- spurgeon-2013 ¶5: source is damaged ("…to lower his country. God we do not ask tolerance"); rendered as "Voor God vragen wij niemand om verdraagzaamheid".
+- spurgeon-2033 ¶6: KJV "Stand in awe" is "Zijt beroerd" in the Statenvertaling; the quotation keeps that, his own sentences speak of ontzag and beven.
+- spurgeon-2033 ¶29: source garbled ("it will be wise to lay aside"); rendered as laying that aside.
+- spurgeon-2033 ¶70: source breaks off ("…in the latter day upon the"); completed after Job 19:25.
+- spurgeon-2084 ¶27: "David said truly, 'Your word is Truth'" is really John 17:17; since he names David, Psalm 119:160 is quoted.
+- spurgeon-2084 ¶11: "every word that proceeds" is quoted in the form of Matthew 4:4, because Deuteronomy 8:3 in the Statenvertaling lacks "woord".
+- spurgeon-2084 ¶16: "1 say" in the scan read as "I say" (no digit in the Dutch).
+- spurgeon-2084 ¶74: "the Lord reigns from the Tree" (old Latin Psalm 96:10) rendered as his own words.
+- spurgeon-2208 @text: reference says 21-26, the words he quotes end at verse 25; quoted 21-25, reference kept.
+- spurgeon-2208 ¶26: the source's bracket on influenza kept in brackets.
+- spurgeon-2208 ¶51: page header "8 The Statute of David for the Sharing of the Spoil" in mid-sentence dropped.
+- spurgeon-3278 ¶13: "there must me some doubt of cleansing" is read as "some source of cleansing" (een bron van reiniging).
+- spurgeon-3278 ¶24: "translated them into such bright souls" is rendered as "in zulke stralende heiligen veranderd".
+- augustine-0006 ¶9-¶15: the scan scrambles words across these paragraph breaks; the plain sense was restored and split at the same places.
+- augustine-0006 ¶18: Augustine quotes "Forgive, that ye may be forgiven" (Luke 6:37); the Statenvertaling there has "laat los", so Mattheus 6:14 was used.
+- augustine-0006 ¶19: "delivered from evil": the Statenvertaling reads "van den boze"; the preacher's own words say "van het boze".
+- augustine-0019 ¶4: the source breaks off at "Turning to"; completed as the customary closing "Laten wij ons keren tot de Heere."
+- augustine-0053 ¶3: stray footnote scrap ("so John i. n, n.") before "unum opus est" dropped.
+- augustine-0053 ¶6: the argument rests on "pass by" (Luke 12:37), where the Statenvertaling has "bijkomende"; the sentence around it carries the point.
+- augustine-0067 ¶4-5: the scan splits "What-|ever price"; the whole sentence stands in ¶5, footnote scraps dropped.
+- augustine-0067 ¶6: Lukas 2:14 is argued from as "men of good will"; the Statenvertaling reads "in de mensen een welbehagen", so his sense follows in his own words.
+- augustine-0067 ¶14: the scan's "n." is read as section 11; the Wisdom of Solomon quotations (7:25-26) are not in the supplied Bible and are translated from the English.
+- augustine-0067 ¶18-19: the source goes from section 15 to 17; no section 16 is marked.
+- augustine-0092 ¶1: "Remember that thou walkest in the midst of snares" (Sirach 9) is not in the supplied Bible and is translated from the English.
+- augustine-0092 ¶3-4: a footnote scrap splits "by healing | recover"; the sentence is completed in ¶3.
+- augustine-0092 ¶9: garbled "And mayhap one who loves … God is envious, forbid" read as "perhaps the envious man loves, and we are mistaken? God forbid".
+- augustine-0092 ¶10: the scan lost the section number 9 and the first word; read as "Let any man have".
+- augustine-0092 ¶12: scrambled word order of the Mattheus 19:21 quotation restored.
+- augustine-0092 ¶15: the source has only an opening quotation mark; kept as such.
+- chrysostom-0050 ¶54-55: ¶54 is only a stray “The from the quotation in ¶55; rendered “De, with the full quotation in ¶55.
+- chrysostom-1027 ¶11: the source prints "(Col. ii. 6.)" for the words of Colossians 2:15; the reference is given as Kolossenzen 2:15.
+- chrysostom-1027 ¶15: footnote scraps in mid-sentence ("al.” clearly and openly.”") dropped; likewise ¶2 and ¶16.
+- chrysostom-2001 ¶8: his "in" / "through" point rests on the Greek; the Statenvertaling already has "door den Zoon", so the sentence around it says that he really writes "in [de] Zoon".
+- chrysostom-2001 ¶29: Psalm 49:7 is cited from the LXX; first half from the Statenvertaling, second half ("shall a man redeem?") translated from his words.
+- chrysostom-4015 ¶1: scan fragment ("ness it is in the last stage of it…"), rendered as a fragment opening with "…".
+- chrysostom-4015 ¶3-4: the source splices the end of Homily XIV into Homily XV mid-sentence ("was after-has no name to suit it"; "28. suited, and having…"); joins marked with "…".
+- chrysostom-4015 ¶11: footnote debris ("yA este sins, but Mar. and Mss. evy. nobility") kept as a fragment.
+- chrysostom-4015 ¶14, ¶24: unreadable Greek "(uel irepBorjc)" dropped; garbled reference "sCPs. -xltvs7223" read as Psalm 44:22.
+- chrysostom-4015 ¶33: only a stray quotation mark in the source, kept.
+- maclaren-1097 ¶10: he says "We have all sinned"; the Statenvertaling has "zij hebben allen gezondigd", quoted as said of us all.
+- maclaren-1236 ¶3: scan page numbers [92]-[100] inside ¶3, 7, 8, 10, 13, 15, 16, 19, 23 dropped.
+- maclaren-1236 ¶3: his point "in, not by, the faith" rests on the RV wording; the Statenvertaling has "door", so the sentence after the quotation carries it.
+- maclaren-1236 ¶16: "Paul's world" read as a misprint for "Paul's word".
+- mcheyne-0005 ¶1: the source begins mid-argument ("3." in ¶2 has no 1. or 2.); translated as it stands.
+- mcheyne-0005 ¶23: "And believer, Christ is not offered" read as "And believe me".
+- mcheyne-0104 ¶18: source of the quoted words “not without song” unknown; translated literally.
+- mcheyne-0143 ¶14: “A axiom, thirsty souls” is a scan error; read as “Awakened, thirsty souls”.
+- mcheyne-0143 ¶9: page header “306 SERMON XLIII.” in mid-sentence dropped.
+- mcheyne-0143 ¶5: head number “8.” is a scan error for 3.; written as 3.
+- moody-0001 ¶24: “one who loves you as I do” read as Christ's own words to the persecutor.
+- moody-0004 ¶21: source cites “I am the way…” as “(John x.)”, though it is John 14:6; the reference is kept as printed (Johannes 10).
+- moody-0004 ¶45: “all moonshine” (nonsense/moonlight) rendered “maar maneschijn” to keep the reflected-light point.
+- moody-0046 ¶22: "height of the depth" read as "height or the depth".
+- moody-0046 ¶31: "He wanted you to sit down" read as "wants", as in the sentences that follow.
+- moody-0052 ¶45: "judgment (the new translation has it so)": Statenvertaling has "verdoemenis"; that clause given in Moody's own words as "het oordeel".
+- moody-0052 ¶52: Isa 26:3 in the Statenvertaling reads quite differently from the KJV ("perfect peace whose mind is stayed on Thee").
+- ryle-0401 ¶14, ¶31: running heads of the scan, rendered only as “Heiligheid”; the sentences around them stay split over ¶13/15 and ¶30/32 as in the source (likewise ¶22–24 around a footnote).
+- ryle-0401 ¶16: Job 4:18 (KJV “charged his angels with folly”) reads differently in the Statenvertaling; its text is kept.
+- ryle-0403 ¶13: “and when he says, I am chief of sinners” lacks a name in the scan; rendered as Paul.
+- ryle-0403 ¶14: heads “(c)” and “(, l)” in the scan rendered as (k) and (l), continuing the series.
+- ryle-0403 ¶62: gap in the scan at 2 Cor. 7:1 filled from the verse; reference read as Hebrews 12:1.
+- ryle-0411 ¶16, ¶48: running heads of the scan inside a sentence dropped (with the page number 267 in ¶48); the sentences stay split over ¶15/16 and ¶47/48.
+- ryle-0411 ¶54, ¶56: the scan mixes Ryle's text with footnotes (Quesnel, Doddridge, Bishop Hall); the scrap in ¶54 is rendered as it stands, and the closing question in ¶56 is made a full sentence.
+- ryle-0411 ¶75: “we reply” in the scan rendered as “was the answer”.
+- ryle-0411 ¶91: gap in the scan (“some […] and contrite sinner”) rendered as “ootmoedige en verslagen”.
+- ryle-0512 ¶14, ¶20: running heads with page numbers 324 and 326 dropped; the sentences stay split over ¶14/15 and ¶20/21.
+- ryle-0705 ¶10, ¶19: running head “SAVING FAITH” (with page number 60 in ¶10) dropped from the sentence.
+- wesley-0001 ¶28, ¶29; wesley-0005 ¶21, ¶35, ¶39, ¶44: the asterisk before a sentence is kept as in the source (Wesley's own mark for weighty passages, not a footnote)
+- wesley-0002 ¶14, ¶16: the Latin lines of Horace are given in Dutch, not kept in Latin
+- wesley-0002 ¶35: the source's "(KJV)" is dropped, since the verse is from the Statenvertaling
+- wesley-0045 ¶14: "renewed in the image of our mind" read as "renewed in the image of God, in our mind"
+- wesley-0045 ¶18: "general forces of sin" read as "general sources of sin" (the same sentence has "general sources of misery")
+- whitefield-0002 ¶7: Whitefield's "Assyrians" (1 Kings 22) are the Syrians; rendered Syriërs.
+- whitefield-0002 ¶9: the source gives Amos 3:3 as a saying of Solomon; "zegt Salomo" kept as he says it.
+- whitefield-0002 ¶25-26: transcriber's correction notes about English words; the English words are left as they are.
+- whitefield-0021 ¶1: "Son of Righteousness" read as Sun (Zon der gerechtigheid, Mal 4:2); "Nahab" read as Nadab.
+- whitefield-0046 ¶29: the source prints "Isaiah liii. 6" for the words of Isaiah 53:5; his reference was kept, the quoted text is 53:5.
+- whitefield-0046 ¶32-33: one sentence broken over two paragraphs in the source; kept that way.
+- whitefield-0049 ¶13, ¶31: transcriber's correction notes, translated literally as in whitefield-0002.
+- whitefield-0049 ¶26: Job 4:18 "his angels he chargeth with folly" is not in the Statenvertaling's wording (it has "klaarheid"); rendered as his own words, without quotation marks.
+- whitefield-0049 ¶42: the English lacks a "not" ("and our moral actions, proceed from a principle of a new nature"); read as "do not proceed".
