@@ -1,0 +1,185 @@
+- moderate | Job 2:10 | ýamanlygy kabul etmeli | betbagtlygy kabul etmeli | wickedness received from God (disaster, ruling)
+- moderate | Job 7:18 | Her ertir ondan habar alýarsyň | Her ertir onuň ýanyna gelýärsiň | every morning You ask him for news (visit)
+- serious | Job 9:13 | Rahabyň | Rahawyň | the sea monster heard as Rahab of Jericho
+- serious | Job 26:12 | Rahaby | Rahawy | the sea monster heard as Rahab of Jericho
+- moderate | Job 16:7 | Emma indi Ol meni ýadatdy | Emma indi Hudaý meni ýadatdy | the pain (v. 6) or the friend wearied me; God not heard
+- moderate | Job 17:6 | Ol meni halklara nakyl etdi | Hudaý meni halklara nakyl etdi | the man who sells his friends (v. 5) made Job a byword
+- moderate | Job 18:17 | Onuň ýatlamasy ýerden ýitýär | Onuň hakdaky ýatlama ýerden ýitýär | his own remembering is lost
+- moderate | Job 19:26 | öz tenimden Hudaýy görerin | öz tenimde Hudaýy görerin | "I shall see God out of my body"; the hope of seeing Him in the flesh lost
+- serious | Job 24:9 | Ýetimi emjekden gopulyp alýarlar | Zalymlar ýetimi emjekden goparyp alýarlar | the poor of v. 4-8 snatch the orphan from the breast; also a passive participle
+- moderate | Job 24:10 | Olar eşiksiz ýalaňaç gezýärler | Garyplar eşiksiz ýalaňaç gezýärler | the robbers of v. 9 go naked and hungry
+- minor | Job 24:11 | Olar öz diwarlarynyň arasynda | Olar şolaryň diwarlarynyň arasynda | the poor press oil within walls of their own
+- moderate | Job 24:21 | Ol önelgesiz, dogurmaýan | Erbet adam önelgesiz, dogurmaýan | the worm or injustice (v. 20) wrongs the barren woman
+- moderate | Job 25:2 | Agalyk we elhençlik Ondadyr | Agalyk we haýbat Hudaýdadyr | horror is with "Him", nobody named
+- moderate | Job 25:6 | soguljan bolan ynsan ogly | soguljan bolan adam ogly | the Son of Man a worm
+- minor | Job 27:22 | Ol ony aýamazdan üstüne okdurylýar | Ol aýamazdan onuň üstüne okdurylýar | broken: "attacks him onto"
+- moderate | Job 27:23 | Oňa el çarpýarlar | Ony ýaňsylap el çarpýarlar | they applaud him
+- minor | Job 30:12 | ol bidereler galýarlar | ol biderekler turýarlar | non-word; "remain" for rise
+- moderate | Job 30:19 | Ol meni palçyga taşlady | Hudaý meni palçyga taşlady | the garment of v. 18 threw him into the mud
+- minor | Job 30:26 | erbetlik geldi | betbagtlyk geldi | wickedness came, for trouble
+- moderate | Job 31:15 | Ikimizi hem ejemiz göwresinde şol Bir şekil bermedimi | Ikimize hem göwrede şol bir Hudaý şekil bermedimi | ungrammatical; who formed us not heard
+- minor | Job 31:29 | onuň üstüne erbetlik gelende | onuň üstüne betbagtlyk gelende | wickedness for disaster
+- minor | Job 31:33 | ýazygymy goýnumda ýaşyran | ýazygymy bagrymda ýaşyran | hid my iniquity in my sheep
+- moderate | Job 32:2 | Ram urugyndan bolan buzly Barakeliň ogly | Ram urugyndan, Buz taýpasyndan bolan Barakeliň ogly | Barakel the icy
+- moderate | Job 32:6 | Buzly Barakeliň ogly | Buz taýpasyndan Barakeliň ogly | icy Barakel
+- serious | Job 32:9 | Diňe köp ýaşanlar paýhasly däldir, diňe garrylar adalata düşünýän däldir | Paýhasly bolýanlar diňe köp ýaşanlar däldir, adalata düşünýänler diňe garrylar däldir | only the old are not wise, only the old do not understand justice
+- moderate | Job 34:15 | ähli ten bile heläk bolardy | ähli janly bile heläk bolardy | the whole body would perish
+- moderate | Job 35:8 | dogruçyllygyň ynsan ogluna | dogruçyllygyň adam ogluna | your righteousness is for the Son of Man
+- minor | Job 36:14 | buthana jelepleriniň | buthana azgynlarynyň | coarse word (term)
+- moderate | Job 37:22 | gorkunç beýiklik | haýbatly beýiklik | frightful majesty round God
+- minor | Job 39:18 | ata we atla gülýär | bedewe we onuň atlysyna gülýär | ata = father
+- moderate | Job 39:19 | Ata güýji sen berýärsiňmi | Bedewe güýji sen berýärsiňmi | do you give strength to the father
+- serious | Job 42:7 | çünki siz Meniň hakymda gulum Eýýup ýaly dogry geplemediňiz | çünki siz Meniň hakymda dogry geplemediňiz, gulum Eýýup bolsa dogry gepledi | you, like Job, did not speak rightly of Me
+- serious | Job 42:8 | Çünki siz Meniň hakymda gulum Eýýup ýaly dogry geplemediňiz | Çünki siz Meniň hakymda dogry geplemediňiz, gulum Eýýup bolsa dogry gepledi | as 42:7
+- minor | Job 42:17 | Eýýup garrap, günlerden doýup öldi | Eýýup garrap, doly ömür sürüp öldi | Job died tired of life
+- serious | Psa 2:7 | Men şu gün Saňa Ata boldum | Men şu gün Seni dünýä inderdim | today I became Your Father: before that He was not; the begetting lost (ruling)
+- minor | Psa 2:10 | terbiýe alyň | öwüt alyň | get an education, where God warns
+- moderate | Psa 7:1 | halas et we gutar, | halas et we azat et, | save me and finish me
+- moderate | Psa 7:9 | ýürekleri we böwrekleri synaýan | ýürekleri we iň içki pikirleri synaýan | the bodily kidneys
+- minor | Psa 9:6 | olaryň ýatlamasy hem ýitdi | olar hakdaky ýatlama hem ýitdi | their own remembering
+- minor | Psa 10:6 | maňa ýamanlyk gelmez | maňa betbagtlyk gelmez | wickedness for adversity
+- moderate | Psa 15:4 | gözünde ret edilen adam | gözünde bozuk adam | the righteous man despises outcasts, rejected people
+- moderate | Psa 16:9 | şöhratym begendi | kalbym begendi | my fame rejoiced
+- minor | Psa 17:15 | Seniň keşbiňden doýaryn | Seniň keşbiň bilen kanagatlanaryn | I shall have had enough of Your likeness
+- moderate | Psa 22:8 | Goý, ony gutarsyn | Goý, ony azat etsin | let Him finish him off
+- moderate | Psa 26:2 | böwreklerimi we ýüregimi | iň içki pikirlerimi we ýüregimi | melt my kidneys
+- minor | Psa 26:3 | Seniň hakykatyňda ýöreýärin | Seniň wepalylygyňda ýöreýärin | emet beside steadfast love
+- minor | Psa 26:12 | düz ýerde dur, | düz ýerde durýar, | command: my foot, stand
+- moderate | Psa 30:12 | goý, şöhratym Seni | goý, kalbym Seni | let my fame sing
+- moderate | Psa 34:16 | Ol olaryň ýatlamasyny | Ol olar hakdaky ýatlamany | wipes out their own memories
+- moderate | Psa 38:7 | Çünki bilim ýanyp dur | Çünki bil-bagrym ýanyp dur | bilim = knowledge: my knowledge is burning
+- serious | Psa 39:10 | Seniň eliňiň urgusyndan men gutardym | Seniň eliňiň urgusyndan men heläk bolýaryn | I was saved from the stroke of Your hand
+- minor | Psa 40:10 | Wepaly söýgiňi we hakykatyňy | Wepaly söýgiňi we wepalylygyňy | emet beside steadfast love
+- minor | Psa 40:11 | wepaly söýgiň we hakykatyň | wepaly söýgiň we wepalylygyň | emet beside steadfast love
+- minor | Psa 40:15 | öz utanjyndan haýran galsynlar | öz utanjyndan aňk bolsunlar | let them marvel, admire
+- moderate | Psa 44:2 | halklara azap berdiň, olary bolsa ýaýratdyň | halklara azap berdiň, ata-babalarymyzy bolsa ýaýratdyň | God spread the nations He had afflicted
+- moderate | Psa 45:4 | gorkunç işleri | haýbatly işleri | frightful deeds
+- minor | Psa 46:6 | Milletler gozgalaň tapdy | Milletler tolgundy | the nations rose in rebellion
+- minor | Psa 48:13 | köşklerine göz aýlaň, goý, geljek nesle gürrüň berersiňiz | köşklerine göz aýlaň, geljek nesle gürrüň berer ýaly | goý with a second person
+- moderate | Psa 57:8 | Oýan, eý, şöhratym | Oýan, eý, kalbym | awake, my fame
+- moderate | Psa 58:8 | aýalyň düşen çagasy | aýalyň düşük çagasy | a woman's child that fell down
+- moderate | Psa 64:1 | duşmanyň gorkusyndan gora | duşmandan bolan gorkudan gora | from the enemy's own fear
+- moderate | Psa 65:2 | ähli ten Seniň ýanyňa | ähli ynsan Seniň ýanyňa | every body
+- moderate | Psa 65:5 | gorkunç işler | haýbatly işler | God answers with frightful deeds
+- minor | Psa 65:7 | halklaryň gozgalaňyny | halklaryň galmagalyny | rebellion for tumult
+- moderate | Psa 65:9 | Sen ýerden habar alyp, ony | Sen ýeri ýatlap, ony | asks news of the earth
+- moderate | Psa 66:3 | nähili gorkunç | nähili haýbatly | how frightful are Your works
+- moderate | Psa 66:5 | edýän işi gorkunçdyr | edýän işi haýbatlydyr | His work is frightful
+- minor | Psa 68:4 | münüp barýany | münüp Barýany | small letter for God
+- minor | Psa 68:33 | münüp barýany | münüp Barýany | small letter for God
+- serious | Psa 68:35 | Öz mukaddes ýeriňde gorkunçsyň | Öz mukaddes ýeriňde haýbatlysyň | God, You are frightful
+- moderate | Psa 71:2 | meni halas edip gutar | meni halas edip, azat et | finish saving me / finish me
+- moderate | Psa 73:21 | Ýüregim ajyganda, böwreklerim sanjylanda | Ýüregim ajy çekende, içim paralananda | when my heart was hungry, my kidneys pricked
+- minor | Psa 74:11 | Ony goýnuňdan çykaryp | Ony goltugyňdan çykaryp | take Your hand out of Your sheep
+- serious | Psa 76:7 | Sen gorkunçsyň | Sen haýbatlysyň | You are frightful
+- serious | Psa 76:12 | ýeriň patyşalaryna elhençdir | ýeriň patyşalaryna haýbatlydyr | God is horrible to the kings
+- minor | Psa 80:1 | süri ýaly ýöredýän! Eý, kerublaryň üstünde oturan | süri ýaly Ýöredýän! Eý, kerublaryň üstünde Oturan | small letters for God
+- moderate | Psa 80:14 | bu üzüm agajyndan habar al | bu üzüm agajyny ýatlap, oňa ýardam et | ask this vine for news
+- minor | Psa 80:17 | ynsan ogluňyň | ynsan oglunyň | your son of man
+- moderate | Psa 81:15 | olaryň wagty ebedi bolardy | olaryň bu ykbaly ebedi dowam ederdi | the haters of the LORD would live for ever
+- serious | Psa 81:16 | Ol bolsa olary iň gowy | Ol bolsa Ysraýyly iň gowy | God would feed those who hate Him (v. 15) with the finest wheat
+- moderate | Psa 83:10 | ýere ders boldular | ýere mal dersi boldular | became a lesson to the earth (from _repeats)
+- serious | Psa 87:4 | Rahaby | Rahawy | the sea monster (Egypt) heard as Rahab of Jericho
+- moderate | Psa 89:3 | «Men saýlananym bilen | Sen şeýle diýdiň: «Men saýlananym bilen | Ethan, speaking in v. 2, seems to make the covenant with David
+- serious | Psa 89:7 | Hudaý örän gorkunçdyr, daşyndakylaryň | Hudaýdan örän gorkulýar, Ol daşyndakylaryň | God is very frightful
+- serious | Psa 89:10 | Rahaby | Rahawy | God crushed Rahab of Jericho
+- serious | Psa 90:7 | Seniň gazabyňdan gutarýarys | Seniň gazabyňdan ýok bolýarys | we are saved from Your wrath
+- minor | Psa 94:9 | Gulagy oturdan eşitmezmi? Gözi ýasan görmezmi | Gulagy Oturdan eşitmezmi? Gözi Ýasan görmezmi | small letters for God
+- minor | Psa 94:10 | Milletleri terbiýeleýän käýemezmi, adama bilim öwredýän käýemezmi | Milletleri Terbiýeleýän käýemezmi, adama bilim Öwredýän käýemezmi | small letters for God
+- serious | Psa 94:23 | Ol olaryň ýazygyny öz başyna gaýtarar | Ol olaryň ýazygyny olaryň öz başyna gaýtarar | the LORD brings it on His own head (from _repeats)
+- moderate | Psa 102:12 | Seniň ýatlamaň nesilden-nesle durýar | Sen nesilden-nesle ýatlanýarsyň | what You remember
+- moderate | Psa 106:4 | gutulyşyň bilen menden habar al | gutulyşyň bilen maňa ýardam et | ask me for news
+- moderate | Psa 106:22 | gorkunç işlerini | haýbatly işlerini | frightful deeds
+- moderate | Psa 106:23 | Musa gazabyny yzyna gaýtaryp | Musa Hudaýyň gazabyny yzyna gaýtaryp | Moses turned back his own anger
+- moderate | Psa 106:34 | Olar Rebbiň özlerine aýdan halklaryny ýok etmediler | Reb özlerine buýran-da bolsa, olar halklary ýok etmediler | the peoples the LORD had told them of; no command heard
+- moderate | Psa 108:1 | aýdym aýdaryn we saz çalaryn, şöhratym hem! | aýdym aýdaryn we bütin kalbym bilen saz çalaryn! | my fame too
+- moderate | Psa 109:15 | olaryň ýatlamasyny | olar hakdaky ýatlamany | their own memories
+- serious | Psa 109:16 | Çünki ol wepaly söýgi | Çünki bu adam wepaly söýgi | the LORD (v. 15, last named) did not remember to show steadfast love and hounded the poor to death
+- moderate | Psa 118:13 | Sen meni ýykmak üçin güýçli itdiň | Meni ýykmak üçin güýçli itdiler | God pushed me to make me fall (ESV and BSB "I was pushed")
+- moderate | Psa 119:48 | Söýýän buýruklaryňa ellerimi | Söýýän buýruklaryňa tarap ellerimi | I raise my hand against Your commandments
+- moderate | Psa 119:86 | Olar meni nähak yzarlaýarlar | Adamlar meni nähak yzarlaýarlar | the commandments persecute me
+- moderate | Psa 119:98 | çünki olar hemişe meniň bilendir | çünki bu buýruklar hemişe meniň bilendir | my enemies are always with me
+- moderate | Psa 119:136 | çünki kanunyňy tutmaýarlar | çünki adamlar kanunyňy tutmaýarlar | my eyes do not keep the law
+- moderate | Psa 135:13 | Seniň ýatlamaň nesilden-nesledir | Sen nesilden-nesle ýatlanýarsyň | what You remember
+- moderate | Psa 139:13 | Çünki böwreklerimi Sen | Çünki iç agzalarymy Sen | only the kidneys made by God
+- moderate | Psa 144:7 | meni gutar, köp suwlardan | meni azat et, köp suwlardan | finish me off
+- minor | Psa 144:10 | erbet gylyçdan gutarýar | erbet gylyçdan halas edýär | as 144:7
+- moderate | Psa 144:11 | Meni gutar, keseki | Meni azat et, keseki | finish me off
+- moderate | Psa 145:6 | gorkunç işleriňiň | haýbatly işleriňiň | frightful deeds
+- moderate | Psa 145:21 | goý, ähli ten Onuň | goý, ähli ynsan Onuň | the whole body
+- minor | Pro 1:33 | erbetligiň gorkusyndan | betbagtlyk gorkusyndan | fear of wickedness for disaster
+- moderate | Pro 4:4 | Ol meni öwredip | Atam meni öwredip | the mother (last named) taught him
+- moderate | Pro 4:24 | Egri agzy özüňden | Egri sözleri özüňden | a crooked mouth (deformity)
+- moderate | Pro 6:12 | egri agzy bilen gezýär | egri sözler bilen gezýär | walks about with a deformed mouth
+- minor | Pro 6:26 | jelep aýalyň | azgyn aýalyň | coarse word (term)
+- moderate | Pro 6:27 | Adam goýnuna ot salyp | Adam gujagyna ot salyp | sets fire to his sheep
+- minor | Pro 7:10 | jelep eşigini geýen | azgyn aýalyň eşigini geýen | coarse word (term)
+- moderate | Pro 8:13 | ters agzy ýigrenýärin | ters sözleri ýigrenýärin | hatred of a deformed mouth
+- moderate | Pro 9:18 | Ol bolsa ölüleriň ruhlarynyň şol ýerdedigini, onuň myhmanlarynyň | Akly kem bolsa ölüleriň ruhlarynyň şol ýerdedigini, ol aýalyň myhmanlarynyň | the woman who has just spoken does not know
+- minor | Pro 12:21 | erbetlikden dolar | betbagtlykdan dolar | filled with wickedness for trouble
+- serious | Pro 14:14 | öz ýollaryndan, ýagşy adam hem öz işlerinden doýar | öz ýollarynyň miwesinden, ýagşy adam hem öz işleriniň miwesinden doýar | the backslider is tired of his ways, and the good man of his good deeds
+- moderate | Pro 15:16 | alada-gozgalaňdan | alada-biynjalyklykdan | rebellion for turmoil (from _repeats)
+- moderate | Pro 17:12 | çagalary alnan aýa duşany | çagalary alnan aýy bilen duşuşany | to meet the moon (from _repeats)
+- moderate | Pro 17:23 | goýundan para alýar | goltukdan berlen parany alýar | takes a bribe from a sheep
+- moderate | Pro 21:14 | goýna salnan para | goltuga salnan para | a bribe put into a sheep
+- moderate | Pro 21:28 | diňleýän adam bolsa ebedi geplär | diňleýän adamyň sözi bolsa ebedi durar | the man who listens never stops talking
+- minor | Pro 23:27 | Çünki jelep çuň | Çünki azgyn aýal çuň | coarse word (term)
+- moderate | Pro 28:17 | goý, hiç kim ony saklamasyn | goý, hiç kim oňa kömek etmesin | let no one stop or arrest him (opposite)
+- minor | Pro 29:3 | jeleplere ýoldaş | azgyn aýallara ýoldaş | coarse word (term)
+- moderate | Ecc 1:1 | Iýerusalimde patyşa bolan Dawut ogly Wagyzçynyň | Dawudyň ogly, Iýerusalimde patyşa bolan Wagyzçynyň | "king in Jerusalem" fell on David (as Pro 1:1)
+- moderate | Ecc 5:14 | ýaman iş sebäpli | şowsuz iş sebäpli | wealth lost through a wicked deed
+- moderate | Ecc 9:5 | olaryň ýatlamasy unudylandyr | olar hakdaky ýatlama ýitendir | their own memories are forgotten
+- minor | Ecc 11:10 | ýamanlygy teniňden aýyr | agyryny teniňden aýyr | wickedness for pain
+- minor | Sng 6:9 | özüni doguranyň söýgülisidir | özüni doguranyň ezizidir | her mother's sweetheart
+- minor | Ecc 9:5 | olar hakdaky ýatlama ýitendir | olar hakdaky ýatlama unudylandyr | literal "forgotten" restored
+- minor | Job 31:15 | Meni göwrede ýaradan ony | Meni göwrede Ýaradan ony | small letter for God
+- minor | Psa 26:2 | ýüregimi eredip gör | ýüregimi derňäp gör | melt my thoughts
+- minor | Psa 136:4 | görkezýäne, Onuň | Görkezýäne, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:5 | ýaradana, Onuň | Ýaradana, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:6 | ýaýana, Onuň | Ýaýana, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:7 | ýaradana, Onuň | Ýaradana, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:8 | ýaradana, Onuň | Ýaradana, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:9 | ýaradana, Onuň | Ýaradana, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:10 | öldürene, Onuň | Öldürene, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:11 | çykarana, Onuň | Çykarana, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:12 | çykarana, Onuň | Çykarana, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:13 | bölene, Onuň | Bölene, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:14 | geçirene, Onuň | Geçirene, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:15 | taşlana, Onuň | Taşlana, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:16 | ýöredene, Onuň | Ýöredene, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:17 | urana, Onuň | Urana, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:18 | öldürene, Onuň | Öldürene, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:19 | öldürene, Onuň | Öldürene, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:20 | öldürene, Onuň | Öldürene, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:21 | berene, Onuň | Berene, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:22 | berene, Onuň | Berene, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:23 | salana, Onuň | Salana, Onuň | small letter for God (the One who ...)
+- minor | Psa 136:24 | edene, Onuň | Edene, Onuň | small letter for God (the One who ...)
+- moderate | Psa 136:25 | Ähli tene çörek berýäne | Ähli janly-jandara çörek Berýäne | bread to the whole body; small letter for God
+- minor | Psa 9:12 | jogap soraýan olary | jogap Soraýan olary | small letter for God (the One who ...)
+- minor | Psa 9:13 | derwezelerinden galdyrýan, | derwezelerinden Galdyrýan, | small letter for God (the One who ...)
+- minor | Psa 17:7 | halas edýän! | halas Edýän! | small letter for God (the One who ...)
+- minor | Psa 65:2 | dogany eşidýän, | dogany Eşidýän, | small letter for God (the One who ...)
+- minor | Psa 33:15 | şekil berýän, olaryň ähli işlerine düşünýän Oldur | şekil Berýän, olaryň ähli işlerine Düşünýän Oldur | small letter for God (the One who ...)
+- minor | Psa 42:11 | Hudaýym bolana | Hudaýym Bolana | small letter for God (the One who ...)
+- minor | Psa 43:5 | Hudaýym bolana | Hudaýym Bolana | small letter for God (the One who ...)
+- moderate | Job 24:24 | başlaryň depesi ýaly kesilýärler | däne başlary ýaly kesilýärler | cut off like the tops of heads (ears of grain; as Lev 2:14 in _repeats)
+- moderate | Job 34:18 | Ol patyşa: "Biderek" | Ol patyşalara: "Biderek" | patyşa as dative heard as subject: "He is a king" (from _repeats)
+- minor | Job 36:33 | Onuň gürrüldisi Ol hakda | Onuň gürrüldisi Onuň hakda | Ol hakda = about that (from _repeats)
+- minor | Psa 83:2 | duşmanlaryň gozgalaň edýärler | duşmanlaryň galmagal edýärler | rebellion for uproar
+- minor | Psa 103:7 | Ol Öz ýollaryny Musa, işlerini | Ol Öz ýollaryny Musanyň özüne, işlerini | dative of Musa heard as subject (from _repeats)
+- minor | Psa 106:16 | Olar düşelgede Musa, Rebbiň mukaddesi Haruna | Olar düşelgede Musanyň özüne, Rebbiň mukaddesi Haruna | dative of Musa heard as subject (from _repeats)
+- minor | Psa 144:3 | Sen ol hakda oýlanýarsyň | Sen onuň hakda oýlanýarsyň | ol hakda = about that (from _repeats)
+- minor | Ecc 10:20 | Pikiriňde-de patyşa nälet okama, ýatýan otagyňda-da baýa nälet okama | Pikiriňde-de patyşany näletleme, ýatýan otagyňda-da baýy näletleme | patyşa as dative heard as subject (from _repeats)
+- minor | Sng 3:11 | Süleýman patyşa, onuň toý gününde | Süleýman patyşany görüň, onuň toý gününde | patyşa as dative heard as subject (from _repeats)
+- serious | Job 9:13 | Rahawyň kömekçileri | deňiz mahlugy Rahabyň kömekçileri | Rahab of Jericho; wording agreed with OT3
+- serious | Job 26:12 | Rahawy kül-peýekun | deňiz mahlugy Rahaby kül-peýekun | Rahab of Jericho; wording agreed with OT3
+- serious | Psa 87:4 | Men Rahawy we | Men deňiz mahlugy Rahaby we | Rahab of Jericho; wording agreed with OT3
+- serious | Psa 89:10 | Sen Rahawy öldürilen | Sen deňiz mahlugy Rahaby öldürilen | Rahab of Jericho; wording agreed with OT3
+- minor | Psa 35:9 | Onuň gutulyşyna | Onuň berýän gutulyşyna | God being saved, not God saving (NT pattern)
+- moderate | Psa 50:23 | Hudaýyň gutulyşyny | Hudaýyň berýän gutulyşyny | God being saved, not God saving (NT pattern)
+- minor | Psa 78:22 | Onuň gutulyşyna | Onuň berýän gutulyşyna | God being saved, not God saving (NT pattern)
+- minor | Psa 85:9 | Onuň gutulyşy | Onuň berýän gutulyşy | God being saved, not God saving (NT pattern)
+- minor | Psa 96:2 | gutulyşyny günsaýyn | Onuň berýän gutulyşyny günsaýyn | God being saved, not God saving (NT pattern)
+- moderate | Psa 98:2 | Öz gutulyşyny | Öz berýän gutulyşyny | God being saved, not God saving (NT pattern)
+- moderate | Psa 98:3 | Hudaýymyzyň gutulyşyny | Hudaýymyzyň berýän gutulyşyny | God being saved, not God saving (NT pattern)

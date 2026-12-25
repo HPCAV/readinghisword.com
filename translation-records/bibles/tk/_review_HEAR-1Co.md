@@ -1,0 +1,25 @@
+# Hearing 1Co (K14)
+- moderate | 1Co 1:4 | Mesih Isada size berlen Hudaýyň merhemeti üçin | Hudaýyň Mesih Isada size berlen merhemeti üçin | God, not the grace, heard as given to you
+- minor | 1Co 1:7 | mahrum däl. | mahrum dälsiňiz. | person ending missing
+- moderate | 1Co 1:28 | Bar zatlary ýok etmek üçin | Bar bolan zatlary hiçe çykarmak üçin | "to destroy everything"
+- minor | 1Co 1:28 | ýok zatlary saýlady | ýok bolan zatlary saýlady | matches the pair
+- serious | 1Co 3:3 | Adam ýaly ýöremeýärsiňizmi? | Ynsan ýoluna görä ýöremeýärsiňizmi? | idiom: "are you not behaving properly?" - opposite of the rebuke
+- serious | 1Co 3:19 | öz mekirliginde tutýar | olaryň öz mekirliginde tutýar | God catching them by His own cunning
+- minor | 1Co 6:2 | mynasyp dälmi? | mynasyp dälmisiňiz? | person ending missing
+- moderate | 1Co 6:12 | hiç zada boýun bolmaryn | hiç zadyň erkine düşmerin | "I will own up to nothing"
+- moderate | 1Co 7:39 | uka gitse | ölüm ukusyna gitse | a wife free to remarry if her husband falls asleep
+- minor | 1Co 8:3 | tanaýandyr | tanaýar | "God probably knows him"
+- moderate | 1Co 9:8 | diňe adam ýaly aýdýarynmy | diňe ynsan pikirine görä aýdýarynmy | idiom: "do I say it properly?"
+- moderate | 1Co 9:21 | Kanunsyzlary gazanmak üçin | Kanuny bolmadyklary gazanmak üçin | outlaws
+- moderate | 1Co 9:21 | kanunsyzlara kanunsyz ýaly | Kanuny bolmadyklara Kanuny bolmadyk ýaly | Paul acting as an outlaw among outlaws
+- serious | 1Co 10:2 | Musa çümdürildi | Musanyň adyna suwa çümdürildi | "Moses was dipped in the cloud and the sea"
+- moderate | 1Co 11:23 | Reb Isa tabşyrylan gijesi çörek alyp | Özüne dönüklik edilen gije Reb Isa çörek alyp | the night Jesus was assigned/entrusted; betrayal lost
+- moderate | 1Co 11:30 | hem uka gitdiler | hem ölüm ukusyna gitdiler | some fell asleep
+- minor | 1Co 13:7 | ähli zada iman edýär | ähli zada ynanýar | religious faith in everything
+- moderate | 1Co 15:6 | uka gitdi | ölüm ukusyna gitdi | some fell asleep
+- minor | 1Co 15:10 | meniň bilen bolan Hudaýyň merhemeti | Hudaýyň meniň bilen bolan merhemeti | phrase hung on God
+- minor | 1Co 15:18 | uka gidenler | ölüm ukusyna gidenler | bare sleep
+- minor | 1Co 15:20 | uka gidenleriň | ölüm ukusyna gidenleriň | bare sleep
+- moderate | 1Co 15:32 | adam ýaly ýyrtyjy haýwanlar bilen | ynsan pikirine görä ýyrtyjy haýwanlar bilen | idiom "properly/like a man"
+- serious | 1Co 15:51 | hemmämiz uka gitmeris, emma | hemmämiz däl, käbirimiz ölüm ukusyna gideris, emma | "none of us will fall asleep"
+- moderate | 1Co 15:52 | direldiler | direldilerler | heard as past: the dead rose

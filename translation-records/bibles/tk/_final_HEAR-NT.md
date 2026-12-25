@@ -1,0 +1,260 @@
+- serious | Mat 1:23 | «Ine, gyz göwreli | «Ine, päk gyz göwreli | gyz alone is only "a girl": the virgin birth not heard (ruling)
+- moderate | Mat 1:18 | nikalanypdy | adaglanypdy | "had been wedded" for betrothed
+- moderate | Luk 1:27 | adama nikalanan gyza iberildi. Gyzyň ady | adama adaglanan päk gyza iberildi. Gyzyň ady | a wedded girl: betrothal and virginity not heard (ruling)
+- serious | Luk 1:34 | men erkek tanamaýaryn ahyryn | men päk gyz ahyryn | "I don't recognise men": her virginity not heard (ruling)
+- moderate | Luk 2:5 | özüne nikalanan | özüne adaglanan | wedded for betrothed
+- moderate | Mat 4:3 | Synaýjy Onuň | Azdyryjy Onuň | "the tester": the tempter not heard
+- serious | 1Th 3:5 | synaýjy sizi synandyr | azdyryjy sizi azdyrandyr | "the tester tested you": in 2:4 it is God who tests hearts
+- serious | Jas 1:13 | Hiç kim synalanda: «Meni Hudaý synaýar» diýmesin. Çünki Hudaýy erbetlik bilen synap bolmaýar, Özi hem hiç kimi synamaýar. | Hiç kim azdyrylanda: «Meni Hudaý azdyrýar» diýmesin. Çünki Hudaýy erbetlik bilen azdyryp bolmaýar, Özi hem hiç kimi azdyrmaýar. | "God tests no one", against 1:2-3, 1:12 and Heb 11:17 (ruling)
+- moderate | Jas 1:14 | aldanyp synalýar | aldanyp azdyrylýar | each is tested by his own desire
+- moderate | Mat 5:37 | erbet olandandyr | Erbet Bolandandyr | olan is no Turkmen form; the evil one not heard
+- moderate | Mat 6:13 | erbet olandan | Erbet Bolandan | as Mat 5:37, in the Lord's Prayer
+- moderate | Mat 13:19 | erbet olan gelip | Erbet Bolan gelip | as Mat 5:37
+- moderate | Mat 13:38 | erbet olanyň | Erbet Bolanyň | as Mat 5:37
+- moderate | Mat 19:17 | Gowy olan diňe birdir | Gowy Bolan diňe birdir | olan is no Turkmen form; God meant
+- moderate | Luk 11:4 | erbet olandan | Erbet Bolandan | as Mat 5:37
+- moderate | Jhn 17:15 | erbet olandan | Erbet Bolandan | as Mat 5:37
+- moderate | Eph 6:16 | erbet olanyň | Erbet Bolanyň | as Mat 5:37
+- moderate | 2Th 3:3 | erbet olandan | Erbet Bolandan | as Mat 5:37
+- moderate | 1Jn 2:13 | erbet olany | Erbet Bolany | as Mat 5:37
+- moderate | 1Jn 2:14 | erbet olany | Erbet Bolany | as Mat 5:37
+- moderate | 1Jn 3:12 | Erbet olandan | Erbet Bolandan | as Mat 5:37
+- moderate | 1Jn 5:18 | erbet olan oňa | Erbet Bolan oňa | as Mat 5:37
+- moderate | 1Jn 5:19 | erbet olanyň | Erbet Bolanyň | as Mat 5:37
+- moderate | Mat 11:3 | «Geljek Sen dälmi, ýa-da | «Gelmeli Bolan Senmi, ýa-da | "are You not the future?" (geljek); as Rom 5:14
+- moderate | Luk 7:19 | «Geljek Sen dälmi, ýa-da | «Gelmeli Bolan Senmi, ýa-da | as Mat 11:3
+- moderate | Luk 7:20 | "Geljek Sen dälmi, ýa-da | "Gelmeli Bolan Senmi, ýa-da | as Mat 11:3
+- moderate | Mat 11:4 | zatlaryňyzy Ýahýa habar beriň | zatlaryňyzy Ýahýanyň özüne habar beriň | dative Ýahýa = nominative (as Luk 7:22)
+- minor | Mat 11:27 | Ogluň Ony açmak isleýän | Ogluň Ony aýan etmek isleýän | "to open Him" (as Luk 10:22)
+- moderate | Mat 12:1 | olar başlary ýolup | olar däne başlaryny ýolup | tearing off heads (repeats)
+- serious | Mat 12:14 | çykyp, Ony nädip | çykyp, Isany nädip | after 12:13 they plotted to destroy the man just healed
+- moderate | Mat 14:12 | Soňra gidip, Isa habar berdiler | Soňra gidip, Isanyň Özüne habar berdiler | dative Isa = nominative
+- minor | Mat 9:1 | öz şäherine | Öz şäherine | small letter for Jesus
+- minor | Mat 14:13 | ýeke özi çöl | ýeke Özi çöl | small letter for Jesus
+- minor | Mat 14:23 | ýeke özi daga | ýeke Özi daga | small letter for Jesus
+- moderate | Mat 17:4 | Petrus Isa: « | Petrus Oňa: « | "Peter, Jesus:" who speaks to whom (as Mrk 9:5)
+- moderate | Mat 19:5 | enesini taşlap | enesini goýup | abandons, forsakes his parents
+- moderate | Mrk 10:7 | enesini taşlap | enesini goýup | as Mat 19:5
+- moderate | Eph 5:31 | enesini taşlap | enesini goýup | as Mat 19:5
+- minor | Mat 19:12 | doglan aktalar bar, adamlar tarapyndan akta edilenler bar, Gögüň Patyşalygy üçin özüni akta edenler | doglan agtalar bar, adamlar tarapyndan agta edilenler bar, Gögüň Patyşalygy üçin özüni agta edenler | akta is not the Turkmen form
+- minor | Act 8:27 | bir akta | bir agta | as Mat 19:12
+- minor | Act 8:34 | Akta Filipe | Agta Filipe | as Mat 19:12
+- minor | Act 8:36 | Akta: « | Agta: « | as Mat 19:12
+- minor | Act 8:38 | aktanyň | agtanyň | as Mat 19:12
+- minor | Act 8:39 | Akta ony | Agta ony | as Mat 19:12
+- moderate | Mat 20:15 | seniň gözüň erbetmi? | göripçilik edýärsiňmi? | a bad, sick eye or the evil eye, for envy
+- moderate | Mat 21:27 | olar Isa jogap berip | olar Oňa jogap berip | Jesus heard as the one answering (as Mrk 11:33)
+- moderate | Mat 21:13 | garakçylaryň hüjresine | garakçylaryň sürenine | a student's cell of robbers
+- moderate | Mrk 11:17 | garakçylaryň hüjresine | garakçylaryň sürenine | as Mat 21:13
+- moderate | Luk 19:46 | garakçylaryň hüjresine | garakçylaryň sürenine | as Mat 21:13
+- moderate | Mat 22:35 | Kanuny bilermen, Ony | Kanun bilermeni, Ony | ungrammatical accusative
+- moderate | Luk 7:30 | Kanuny bilermenler | Kanun bilermenleri | as Mat 22:35
+- moderate | Luk 10:25 | Kanuny bilermenleriň biri | Kanun bilermenleriniň biri | as Mat 22:35
+- moderate | Luk 11:45 | Kanuny bilermenleriň biri | Kanun bilermenleriniň biri | as Mat 22:35
+- moderate | Luk 11:46 | Kanuny bilermenler | Kanun bilermenleri | as Mat 22:35
+- moderate | Luk 11:52 | Kanuny bilermenler | Kanun bilermenleri | as Mat 22:35
+- moderate | Luk 14:3 | Kanuny bilermenlere | Kanun bilermenlerine | as Mat 22:35
+- moderate | Tit 3:13 | Kanuny bilermen Zenany | Kanun bilermeni Zenany | as Mat 22:35
+- moderate | Mat 26:50 | Isanyň üstüne ellerini goýdular we Ony tutdular | Oňa el urup, Ony tutdular | laid hands on Him as in blessing (repeats)
+- moderate | Mat 26:63 | «Seni diri Hudaýdan ant içdirýärin | «Saňa diri Hudaýyň adyndan ant içdirýärin | "I make you drink an oath from God", wrong case (as Mrk 5:7)
+- moderate | Mat 27:52 | uka giden köp | ölüm ukusyna giden köp | sleeping saints
+- serious | Mat 27:34 | Oňa içmäge öt | Isanyň Özüne içmäge öt | the drink fell on Simon of Cyrene, the last man named
+- moderate | Mat 27:55 | Olar Isa hyzmat etmek | Olar Isanyň Özüne hyzmat etmek | dative Isa = nominative: Jesus following to serve
+- moderate | Mat 9:2 | ýüregiňi gysma | gaýduwsyz bol | "don't be bored, homesick" for take courage
+- moderate | Mat 9:22 | ýüregiňi gysma | gaýduwsyz bol | as Mat 9:2
+- moderate | Mat 14:27 | «Ýüregiňizi gysmaň | «Gaýduwsyz boluň | as Mat 9:2
+- moderate | Mrk 6:50 | «Ýüregiňizi gysmaň | «Gaýduwsyz boluň | as Mat 9:2
+- moderate | Mrk 10:49 | «Ýüregiňi gysma | «Gaýduwsyz bol | as Mat 9:2
+- moderate | Jhn 16:33 | ýüregiňizi gysmaň | gaýduwsyz boluň | as Mat 9:2
+- moderate | Act 23:11 | «Ýüregiňi gysma! | «Gaýduwsyz bol! | as Mat 9:2
+- moderate | Act 27:22 | sizi ýüregiňizi gysmazlyga ündeýärin | sizi gaýduwsyz bolmaga ündeýärin | as Mat 9:2
+- moderate | Act 27:25 | ýüregiňizi gysmaň! | gaýduwsyz boluň! | as Mat 9:2
+- moderate | Mat 8:28 | Onuň garşysyna geldi | Onuň öňünden çykdy | came against, to fight Him (as Mrk 5:2)
+- moderate | Jhn 4:51 | onuň garşysyna çykyp | onuň öňünden çykyp | went out against him
+- moderate | Jhn 11:20 | Onuň garşysyna çykdy | Onuň öňünden çykdy | Martha went out against Jesus
+- moderate | Jhn 11:30 | Oňa garşy çykan | Onuň öňünden çykan | the place where Martha opposed Him
+- moderate | Jhn 12:13 | Onuň garşysyna çykdylar | Ony garşylamaga çykdylar | the crowd went out against Him
+- moderate | Jhn 12:18 | Onuň garşysyna çykdy | Ony garşylamaga çykdy | as Jhn 12:13
+- serious | Mrk 1:32 | uranlary Onuň ýanyna | uranlary Isanyň ýanyna | all the sick were brought to Simon's mother-in-law
+- minor | Mrk 2:26 | Ol baş ruhany Abiýataryň döwründe Hudaýyň | Baş ruhany Abiýataryň döwründe ol Hudaýyň | "that high priest Abiathar", or he, went in
+- moderate | Mrk 8:7 | Isa olara ak pata berip, olary hem | Isa balyklara ak pata berip, olary hem | He blessed the people and had them set out
+- moderate | Mrk 13:9 | Sizi maslahatlara tabşyrarlar | Sizi kazyýetlere tabşyrarlar | handed over to advice (repeats)
+- minor | Mat 20:15 | göripçilik edýärsiňmi | göriplik edýärsiňmi | the same word for envy as elsewhere
+- minor | Mat 10:28 | heläk edip bilýänden | heläk edip Bilýänden | small letter for God (as Luk 12:5)
+- moderate | Luk 1:68 | Çünki Ol Öz halkyndan habar alyp, ony | Çünki Ol Öz halkynyň ýanyna gelip, ony | God "got news from" His people
+- moderate | Luk 1:78 | bizden habar alar | biziň ýanymyza geler | "will get news from us"
+- moderate | Luk 7:16 | Öz halkyndan habar aldy | Öz halkynyň ýanyna geldi | as Luk 1:68
+- moderate | Luk 19:44 | Hudaýyň senden habar alan wagtyny | Hudaýyň seniň ýanyňa gelen wagtyny | as Luk 1:68
+- moderate | Act 15:14 | başga milletlerden nähili habar alyp, olardan | başga milletleriň ýanyna nähili gelip, olardan | as Luk 1:68
+- moderate | 1Pe 2:12 | Hudaýyň habar aljak gününde | Hudaýyň geljek gününde | the day God will get news
+- serious | Luk 2:30 | Seniň gutulyşyňy | Seniň berýän gutulyşyňy | "my eyes have seen You being saved"
+- serious | Luk 3:6 | Ähli ten Hudaýyň gutulyşyny | Ähli ynsan Hudaýyň berýän gutulyşyny | "the whole body will see God being saved"
+- serious | Act 28:28 | Hudaýyň bu gutulyşy | Hudaýyň berýän bu gutulyşy | God's being saved was sent to the Gentiles
+- moderate | Rev 12:10 | Hudaýymyzyň gutulyşy, gudraty | Hudaýymyzyň berýän gutulyşy, gudraty | as Luk 2:30
+- serious | Jhn 17:2 | ähli teniň üstünden | ähli ynsanyň üstünden | power over the whole body
+- serious | Act 2:17 | ähli teniň üstüne | ähli ynsanyň üstüne | poured over the whole body (as Jol 2:28)
+- moderate | 1Pe 1:24 | «Ähli ten ot ýalydyr | «Ähli ynsan ot ýalydyr | "the whole body is grass" (as Isa 40:6)
+- moderate | Luk 2:34 | ýykylmagy we galmagy üçin | ýykylmagy we aýaga galmagy üçin | "falling and staying behind" for falling and rising
+- moderate | Luk 3:38 | ol Adamyň ogly, ol | ol Adam atanyň ogly, ol | "son of a man", beside the title Son of Man
+- moderate | Luk 6:11 | Isa näme edip | Isanyň Özüne näme edip | dative Isa = nominative: what Jesus could do
+- moderate | Luk 6:14 | Petrus diýip at beren Simuny | Petrus diýip at dakan Simuny | "gave him a horse"
+- moderate | Luk 7:31 | «Onda bu nesliň | Reb ýene şeýle diýdi: «Onda bu nesliň | after the narrator's verses nobody is heard speaking; the clause is in the KJV and ORIG
+- moderate | Luk 9:33 | Olar Isadan aýrylyp | Musa bilen Ilýas Isadan aýrylyp | Peter and his companions, last named, were leaving Jesus
+- serious | Luk 9:45 | Ol olaryň aňlamazlygy üçin olardan gizlenipdi | Bu söz olaryň aňlamazlygy üçin olardan gizlin saklanypdy | Jesus hid Himself from them; it was the saying that was hidden
+- serious | Luk 13:8 | gazyp, ders bereýin | gazyp, mal dersini bereýin | "I will dig round it and teach it a lesson"
+- moderate | Luk 14:35 | ders üýşmegine | mal dersiniň üýşmegine | "for the heap of lessons"
+- serious | Luk 23:32 | üçin başga iki jenaýatçyny hem alyp | üçin ýene iki adamy, jenaýatçylary, hem alyp | "two other criminals": Jesus counted a criminal by the narrator
+- minor | Jhn 1:29 | Ine, Hudaýyň dünýäniň günäsini aýyrýan Guzusy! | Ine, Hudaýyň Guzusy, dünýäniň günäsini aýyrýan Guzy! | own reading of the hearer's cure: "the sin of God's world"; order of the Greek
+- minor | Jhn 3:31 | Ýokardan gelýän hemmelerden | Ýokardan Gelýän hemmelerden | small letter for Christ
+- minor | Jhn 3:31 | Gökden gelýän hemmelerden | Gökden Gelýän hemmelerden | small letter for Christ
+- minor | Jhn 6:42 | Biz onuň atasyny | Biz Onuň atasyny | small letter for Jesus
+- minor | Jhn 8:50 | Gözleýän we höküm çykarýan bardyr | Gözleýän we höküm Çykarýan bardyr | small letter for God
+- moderate | Jhn 13:18 | Men siziň hemmäňiz hakda aýtmaýaryn, Men | Men muny siziň hemmäňiz hakda aýdýan däldirin, Men | "I speak about none of you": none for not all
+- serious | Act 1:4 | Atanyň Menden eşiden wadasyna | Atanyň beren, siziň bolsa Menden eşiden wadasyna | the promise that the Father heard from Jesus
+- moderate | Act 1:14 | Olaryň hemmesi aýallar, Isanyň ejesi Merýem we Isanyň doganlary bilen | Olaryň hemmesi aýallar bilen, Isanyň ejesi Merýem we Isanyň doganlary bilen | "all of them were women"
+- minor | Act 2:25 | Dawut Ol hakda | Dawut Onuň hakda | "about that" (repeats)
+- minor | Act 10:22 | milleti ol hakda | milleti onuň hakda | "about that"
+- minor | Act 10:43 | pygamberler Ol hakda | pygamberler Onuň hakda | "about that" (repeats)
+- minor | Act 13:22 | Ol hakda şaýatlyk | Onuň hakda şaýatlyk | "about that" (repeats)
+- minor | Act 13:29 | Ol hakda ýazylan | Onuň hakda ýazylan | "about that" (repeats)
+- minor | Act 16:2 | doganlar ol hakda | doganlar onuň hakda | "about that"
+- minor | Act 25:26 | Ol hakda hökümdara | Onuň hakda hökümdara | "about that"
+- minor | Rom 15:21 | «Ol hakda habar | «Onuň hakda habar | "about that"
+- minor | Col 4:10 | Markus – ol hakda | Markus – onuň hakda | "about that"
+- serious | Act 4:12 | biziň onuň arkaly halas bolmagymyz gerek bolan başga at ýokdur | biziň ol arkaly halas bolmagymyz gerek bolan başga hiç kimiň ady ýokdur | "no other horse given by which we must be saved"
+- moderate | Act 4:17 | bu at hakda indi hiç kime geplemegi | bu Adamyň adyndan indi hiç kime geplemegi | "to speak about this horse"
+- moderate | Act 5:28 | size bu at bilen öwretmezligi | size bu Adamyň adyndan öwretmezligi | "to teach with this horse"
+- moderate | Act 5:41 | bu At üçin | Onuň ady üçin | "for this horse"
+- moderate | Act 7:60 | aýdyp, uka gitdi | aýdyp, ölüm ukusyna gitdi | Stephen simply went to sleep
+- moderate | Act 13:36 | hyzmat edip, uka gitdi | hyzmat edip, ölüm ukusyna gitdi | David simply went to sleep
+- moderate | Act 10:38 | Hudaý nasyraly Isa Mukaddes | Hudaý nasyraly Isanyň Özüne Mukaddes | dative Isa = nominative: "God, Jesus of Nazareth"
+- moderate | Act 12:18 | uly gozgalaň turdy | uly howsala turdy | a rebellion among the soldiers
+- moderate | Act 19:23 | uly gozgalaň turdy | uly biynjalyklyk turdy | a rebellion because of the Way
+- moderate | Act 21:30 | Bütin şäher gozgalaňa düşdi | Bütin şäher tolgundy | the city rose in revolt (as Mat 21:10)
+- moderate | Act 13:25 | ýaryşyny tamamlap | ýoluny tamamlap | John finishing his sports contest
+- moderate | Act 20:24 | bilen ýaryşymy we | bilen ýolumy we | as Act 13:25
+- serious | Act 13:33 | Men şu gün Saňa Ata boldum | Men şu gün Seni dünýä inderdim | "today I became Your Father", as if He was not before (ruling; as Psa 2:7)
+- serious | Heb 1:5 | Men şu gün Saňa Ata boldum | Men şu gün Seni dünýä inderdim | as Act 13:33
+- serious | Heb 5:5 | Men şu gün Saňa Ata boldum | Men şu gün Seni dünýä inderdim | as Act 13:33
+- moderate | Act 14:6 | olar muny bilip | resullar muny bilip | the attackers, last named, heard as fleeing
+- moderate | Act 16:29 | Ol çyra sorap | Garawul çyra sorap | fell on Paul, who had just spoken
+- moderate | Act 18:15 | bu söz, atlar we öz | bu söz, adam atlary we öz | "words, horses"
+- moderate | Luk 2:21 | Bu at Ol göwrä düşmezinden öň perişde tarapyndan goýlupdy | Bu ady Ol göwrä düşmezinden öň perişde goýupdy | "this horse was set by the angel"
+- serious | Rom 4:8 | Rebbiň günäsini hasaplamajak adamy bagtlydyr» | Reb tarapyndan günäsi hasaplanmajak adam bagtlydyr» | "the man who will not count the LORD'S sin" (repeats; as Psa 32:2)
+- moderate | Rom 2:27 | adam ýazgyň we sünnetiň | adam ýazylan harpyň we sünnetiň | Scripture for the letter
+- moderate | Rom 2:29 | ýazgyda däl-de | ýazylan harpda däl-de | as Rom 2:27
+- moderate | Rom 7:6 | biz ýazgynyň köneliginde | biz ýazylan harpyň köneliginde | "the oldness of the Scripture"
+- moderate | Rom 3:24 | Mesih Isada bolan azat ediliş | Mesih Isada bolan satyn alnyp azat ediliş | a bare "release" for redemption
+- moderate | 1Co 1:30 | we azat ediliş boldy | we satyn alnyp azat ediliş boldy | as Rom 3:24
+- moderate | Eph 1:7 | biziň azat edilişimiz | biziň satyn alnyp azat edilişimiz | as Rom 3:24
+- moderate | Col 1:14 | biziň azat edilişimiz | biziň satyn alnyp azat edilişimiz | as Rom 3:24
+- moderate | Heb 9:12 | ebedi azat edilişi gazandy | ebedi azat edilişi satyn alyp gazandy | as Rom 3:24
+- moderate | Rom 9:7 | hemmesi çagalar däldir, eýsem | hemmesiniň çaga boldugy däldir, eýsem | none of Abraham's descendants are children: none for not all
+- moderate | Rom 9:12 | oňa: «Ulusy | Rebekanyň özüne: «Ulusy | told to the Caller, last named
+- moderate | Rom 10:5 | şolar bilen ýaşar | şolar arkaly ýaşar | "lives together with them"
+- moderate | Gal 3:12 | şolar bilen ýaşar | şolar arkaly ýaşar | as Rom 10:5
+- moderate | Rom 14:11 | «Men diri bolşum ýaly, diýýär Reb | «Diridigime ant içýärin, diýýär Reb | "just as I am alive": a comparison, not an oath
+- serious | Rom 14:15 | Mesihiň ugrunda ölen adamyny öz iýmitiň bilen heläk etme. | Öz iýmitiň bilen ol adamy heläk etme, Mesih onuň ugrunda öldi. | "the man who died for Christ"
+- serious | 1Co 8:11 | ejiz adam, Mesihiň ugrunda ölen dogany heläk bolýar. | ejiz adam, seniň doganyň heläk bolýar, Mesih bolsa onuň ugrunda ölüpdi. | "the brother who died for Christ"
+- serious | Rom 16:19 | gowulykda paýhasly, erbetlikde sap bolmagyňyzy | gowulykda paýhasly, erbetlikden sap bolmagyňyzy | "pure in doing evil"
+- moderate | Rom 1:7 | Hudaýyň söýgülileriniň, mukaddes | Hudaýyň söýýänleriniň, mukaddes | "God's sweethearts"
+- moderate | Rom 9:25 | söýgülim diýerin | söýýänim diýerin | "my sweetheart"
+- moderate | Rom 11:28 | söýgülilerdir | söýülýänlerdir | "they are lovers"
+- moderate | Rom 12:19 | Söýgülilerim | Ezizlerim | "my sweethearts"
+- moderate | 1Co 10:14 | söýgülilerim | ezizlerim | as Rom 12:19
+- moderate | 2Co 7:1 | Söýgülilerim | Ezizlerim | as Rom 12:19
+- moderate | 2Co 12:19 | Söýgülilerim | Ezizlerim | as Rom 12:19
+- moderate | Php 2:12 | söýgülilerim | ezizlerim | as Rom 12:19
+- moderate | Heb 6:9 | söýgülilerim | ezizlerim | as Rom 12:19
+- moderate | 1Pe 2:11 | Söýgülilerim | Ezizlerim | as Rom 12:19
+- moderate | 1Pe 4:12 | Söýgülilerim | Ezizlerim | as Rom 12:19
+- moderate | 2Pe 3:1 | Söýgülilerim | Ezizlerim | as Rom 12:19
+- moderate | 2Pe 3:8 | söýgülilerim | ezizlerim | as Rom 12:19
+- moderate | 2Pe 3:14 | söýgülilerim | ezizlerim | as Rom 12:19
+- moderate | 2Pe 3:17 | söýgülilerim | ezizlerim | as Rom 12:19
+- moderate | 1Jn 2:7 | Söýgülilerim | Ezizlerim | as Rom 12:19
+- moderate | 1Jn 3:2 | Söýgülilerim | Ezizlerim | as Rom 12:19
+- moderate | 1Jn 3:21 | Söýgülilerim | Ezizlerim | as Rom 12:19
+- moderate | 1Jn 4:1 | Söýgülilerim | Ezizlerim | as Rom 12:19
+- moderate | 1Jn 4:7 | Söýgülilerim | Ezizlerim | as Rom 12:19
+- moderate | 1Jn 4:11 | Söýgülilerim | Ezizlerim | as Rom 12:19
+- moderate | 3Jn 1:2 | Söýgülim | Ezizim | as Rom 12:19
+- moderate | 3Jn 1:5 | Söýgülim | Ezizim | as Rom 12:19
+- moderate | 3Jn 1:11 | Söýgülim | Ezizim | as Rom 12:19
+- moderate | Jud 1:3 | Söýgülilerim | Ezizlerim | as Rom 12:19
+- moderate | Jud 1:17 | söýgülilerim | ezizlerim | as Rom 12:19
+- moderate | Jud 1:20 | söýgülilerim, özüňizi örän mukaddes imanyňyzda gurup | ezizlerim, özüňizi örän mukaddes imanyňyzda berkidip | "my sweethearts", and people built like houses
+- moderate | Mat 12:18 | razy bolan Söýgülim | razy bolan Söýýänim | "My sweetheart"
+- moderate | Eph 1:6 | Öz Söýgülisinde | Öz Söýýäninde | "in His sweetheart"
+- moderate | Act 15:25 | söýgülilerimiz Barnaba | ezizlerimiz Barnaba | "our sweethearts"
+- moderate | 1Th 1:4 | Hudaýyň söýgüli doganlary | Hudaýyň söýýän doganlarym | God's own brothers
+- moderate | 2Th 2:13 | Rebbiň söýgüli doganlary | Rebbiň söýýän doganlarym | the Lord's brothers
+- moderate | 1Th 2:8 | siz bize söýgüli bolduňyz | siz bize eziz bolduňyz | "you became our lover"
+- moderate | 1Ti 6:2 | iman edýänler we söýgülilerdir | iman edýänler we söýülýänlerdir | "believers and lovers"
+- moderate | Phm 1:1 | Söýgülimiz we işdeşimiz | Ezizimiz we işdeşimiz | "our sweetheart"
+- moderate | Phm 1:16 | maňa söýgülidir, saňa bolsa tende-de, Rebde-de has-da söýgülidir | maňa ezizdir, saňa bolsa tende-de, Rebde-de has-da ezizdir | as Phm 1:1
+- moderate | 1Co 3:13 | Ony gün görkezer, çünki ol ot | Ony şol Gün görkezer, çünki ol Gün ot | "the sun will show it"
+- moderate | 1Co 3:17 | Hudaý hem ony ýok eder | Hudaý hem ol adamy ýok eder | God destroys the temple
+- minor | 1Co 3:10 | nähili gurýandygyndan seresap bolsun | nähili gurýandygyna seresap bolsun | "beware of how he builds"
+- moderate | 1Co 6:12 | emma ähli zat peýdaly däldir | emma her zat hem peýdaly däldir | nothing is helpful: none for not all
+- moderate | 1Co 10:23 | emma ähli zat peýdaly däldir. Ähli zat rugsat edilýär, emma ähli zat berkitmeýär | emma her zat hem peýdaly däldir. Ähli zat rugsat edilýär, emma her zat hem berkitmeýär | as 1Co 6:12
+- moderate | 1Co 8:7 | bu bilim hemmelerde ýok. | bu bilim hemmelerde bar däldir. | nobody has this knowledge: none for not all
+- minor | 1Co 6:15 | jelebiň agzalary | azgyn aýalyň agzalary | coarse word read aloud; agreed wording
+- minor | 1Co 6:16 | jelebe birigýäniň | azgyn aýala birigýäniň | as 1Co 6:15
+- minor | Heb 11:31 | jelep Rahap | azgyn aýal Rahap | as 1Co 6:15
+- minor | Jas 2:25 | jelep Rahap | azgyn aýal Rahap | as 1Co 6:15
+- minor | Rev 17:1 | uly jelebiň | uly azgyn aýalyň | as 1Co 6:15
+- minor | Rev 17:15 | Jelebiň oturan | Azgyn aýalyň oturan | as 1Co 6:15
+- minor | Rev 17:16 | jelebi ýigrenerler. Olar ony weýran edip, ýalaňaçlarlar, tenini iýerler we özüni | azgyn aýaly ýigrenerler. Olar ony weýran edip, ýalaňaçlarlar, tenini iýerler we onuň özüni | as 1Co 6:15
+- minor | Rev 19:2 | uly jelebe | uly azgyn aýala | as 1Co 6:15
+- moderate | Rev 17:5 | syrly at ýazylgydy: «Beýik Babyl, jelepleriň | syrly ady ýazylgydy: «Beýik Babyl, azgyn aýallaryň | "a mysterious horse was written"
+- minor | 1Co 15:24 | Hudaýa, Ata tabşyrar | Ata Hudaýa tabşyrar | two persons, God and a father
+- minor | 2Co 4:6 | Öziniň | Özüniň | misspelling
+- minor | 2Co 9:9 | Onuň dogruçyllygy | onuň dogruçyllygy | capital given to the righteous man of Psa 112:9
+- moderate | 2Co 3:3 | ten bolan ýürek | etden bolan ýürek | "tablets of a body heart" (as Ezk 36:26)
+- moderate | 2Co 8:23 | ýygnaklaryň resullary | ýygnaklaryň iberen adamlary | apostles of the churches (repeats)
+- moderate | Eph 1:21 | tutulýan her bir atdan has ýokarda oturtdy | tutulýan her bir adyň has ýokarsynda oturtdy | above every horse
+- moderate | Php 2:9 | her bir atdan ýokary bolan ady | her bir adyň ýokarsynda bolan ady | above every horse
+- moderate | Eph 3:14 | Şonuň üçin men Rebbimiz Isa Mesihiň, gökdäki we ýerdäki her bir maşgalanyň at alýan | Şonuň üçin men Rebbimiz Isa Mesihiň Atasynyň öňünde dyzyma çökýärin, | "every family that takes a horse"; the order of the Greek
+- minor | Php 3:21 | biziň pes bedenimizi | biziň pespäl bedenimizi | our low, lower body
+- moderate | 1Th 2:16 | Olar halas bolmaklary üçin başga milletlere geplemegimize päsgel berýärler | Olar başga milletler halas bolsun diýip, olara geplemegimize päsgel berýärler | the Jews hinder, so that they themselves be saved
+- moderate | 1Ti 1:18 | sen şolar bilen gowy söweşi alyp bar | sen şolara daýanyp, gowy söweşi alyp bar | fight against the prophecies
+- moderate | 1Ti 3:13 | Isa Mesihe bolan imanda | Mesih Isadaky imanda | agreed wording (as Eph 1:15)
+- moderate | 1Ti 6:15 | Muny öz wagtynda | Onuň görünmegini öz wagtynda | "He will show it", the commandment, not the appearing
+- moderate | Tit 1:12 | Olaryň öz pygamberleriniň biri: « | Kritlileriň biri, olaryň öz pygamberi: « | one of the circumcised, just named: a Jewish prophet
+- moderate | Heb 3:6 | Ogul hökmünde Hudaýyň öýüniň üstünde wepalydyr | Hudaýyň öýüniň üstünden goýlan Ogul hökmünde wepalydyr | faithful on top of the house (as Heb 10:21)
+- serious | Heb 3:17 | Ol kyrk ýyllap | Hudaý kyrk ýyllap | Moses, last named, was angry forty years and swore
+- serious | Heb 7:21 | Isa bolsa Özüne: «Reb ant içdi we pikirinden dänmez: Sen Melkisedegiň tertibi boýunça ebedi ruhanysyň» Diýeniň anty bilen ruhany boldy. | Isa bolsa ant bilen ruhany boldy, çünki Hudaý Oňa: «Reb ant içdi we pikirinden dänmez: Sen Melkisedegiň tertibi boýunça ebedi ruhanysyň» diýdi. | Jesus spoke the oath to Himself and made Himself priest
+- moderate | Heb 8:3 | şonuň üçin Bunuň hem berere | şonuň üçin biziň Baş ruhanymyzyň hem berere | fell on every high priest just named, not on Christ
+- moderate | Heb 11:5 | iman bilen göçürildi. Ol tapylmady, çünki Hudaý ony göçüripdi. Göçürilmezinden öň | iman bilen göge alyndy. Ol tapylmady, çünki Hudaý ony alypdy. Alynmazyndan öň | Enoch was moved to another house (as Gen 5:24)
+- minor | Heb 11:27 | ol görünmeýäni görýän | ol Görünmeýäni görýän | he saw invisible things; God with a small letter
+- moderate | Heb 12:13 | agsak bolan çykmasyn, gaýtam | agsagyň aýagy çykmasyn, gaýtam | "let the lame man not go out"
+- moderate | Jas 2:1 | bolan imanyňyzy adam saýgarmak bilen saklamaň | bolan imanyňyzda adamlaryň arasynda tapawut goýmaň | "do not keep your faith by telling people apart" (repeats)
+- moderate | Jas 2:9 | Emma adam saýgarýan bolsaňyz | Emma adamlaryň arasynda tapawut goýýan bolsaňyz | as Jas 2:1
+- moderate | Jas 3:17 | adam saýgarmaýandyr | adamlaryň arasynda tapawut goýmaýandyr | as Jas 2:1
+- moderate | 1Pe 1:17 | Adam saýgarman, her kimiň işine görä höküm çykarýany | Adamlaryň arasynda tapawut goýman, her kimiň işine görä höküm Çykarýany | as Jas 2:1; small letter for God
+- serious | 1Jn 5:12 | Kimde Ogul bar bolsa | Kimde şol Ogul bar bolsa | "whoever has a son has life"
+- minor | 1Jn 5:1 | Ony Dograny söýýän | Ony Dogurany söýýän | "the One who chopped him" (dogran), misspelt
+- moderate | 3Jn 1:14 | Dostlara atma-at salam aýt | Dostlaryň her birine adyny tutup salam aýt | "greet the friends horse by horse"
+- minor | Rev 2:1 | saklaýan, ýedi altyn çyradanyň arasynda ýöreýän şeýle | Saklaýan, ýedi altyn çyradanyň arasynda Ýöreýän şeýle | small letters for Christ
+- minor | Rev 2:8 | ölen we direlen şeýle | Ölen we Direlen şeýle | as Rev 2:1
+- minor | Rev 2:12 | gylyjy bolan şeýle | gylyjy Bolan şeýle | as Rev 2:1
+- minor | Rev 3:1 | ýyldyzy bolan şeýle | ýyldyzy Bolan şeýle | as Rev 2:1
+- minor | Rev 3:7 | açaryna eýe bolan | açaryna eýe Bolan | as Rev 2:1
+- moderate | Rev 2:17 | daşda täze at ýazylandyr, ony alandan başga hiç kim bilmeýär | daşa ýazylan täze ady alandan başga hiç kim bilmeýär | "a new horse is written"
+- moderate | Rev 2:23 | böwrekleri we ýürekleri derňeýäniň Mendigini | iň içki pikirleri we ýürekleri Derňeýäniň Mendigini | He examines kidneys, like a doctor; small letter
+- moderate | Rev 13:1 | küpür atlar bardy | Hudaýa küpürlik edýän lakamlar bardy | "blasphemous horses on the heads"
+- moderate | Rev 17:3 | Men küpür atlardan doly | Men Hudaýa küpürlik edýän lakamlardan doly | "full of blasphemous horses"
+- moderate | Rev 19:16 | Rebbi» diýen at ýazylandyr | Rebbi» diýen ady ýazylandyr | "a horse is written"
+- moderate | Rev 19:17 | Men günüň içinde duran | Men güneşiň içinde duran | own trim: günüň içinde is "during the day"
+- moderate | Eph 3:15 | Atasynyň öňünde dyzyma çökýärin: | gökdäki we ýerdäki her bir maşgala öz adyny Ondan alýar. | as Eph 3:14
+- moderate | Jhn 13:26 | ogly Ýahuda berdi | ogly Ýahudanyň özüne berdi | dative Ýahuda = nominative: Judas gave the morsel
+- minor | Mat 13:54 | Ol öz watanyna | Ol Öz watanyna | small letter for Jesus
+- minor | Mat 21:5 | gelýär, ol ýumşak | gelýär, Ol ýumşak | small letter for Christ
+- moderate | Act 7:8 | ol ony sekizinji gün | Ybraýym ony sekizinji gün | Isaac, last named, circumcised him
+- minor | Eph 3:15 | öz adyny Ondan alýar. | öz adyny Ondan alýar: | the prayer of verse 16 follows
+- moderate | Gal 2:20 | meni söýen we meniň üçin Özüni beren Hudaýyň Ogluna | Hudaýyň meni söýen we meniň üçin Özüni beren Ogluna | "the Son of the God who gave Himself": the participle hung on God, not on the Son
+- moderate | Rev 2:18 | "Gözleri ýalynlap duran ot ýaly, aýaklary ýalpyldawuk bürünje meňzeş bolan Hudaýyň Ogly şeýle | "Hudaýyň Ogly – gözleri ýalynlap duran ot ýaly, aýaklary ýalpyldawuk bürünje meňzeş Bolan şeýle | the eyes and feet fell on God, not on the Son
+- moderate | Rom 3:21 | Kanunyň we Pygamberleriň şaýatlyk edýän Hudaýyň dogruçyllygy aýan edildi | Hudaýyň dogruçyllygy aýan edildi, oňa Kanun we Pygamberler şaýatlyk edýär | "the God to whom the Law testifies"; the order of the Greek
+- moderate | Rom 3:22 | Bu Isa Mesihe iman etmek arkaly iman edýänleriň hemmesine berilýän Hudaýyň dogruçyllygydyr | Bu Hudaýyň Isa Mesihe iman etmek arkaly iman edýänleriň hemmesine berilýän dogruçyllygydyr | "the God who is given to all"
+- moderate | Rom 8:39 | Rebbimiz Mesih Isada bolan Hudaýyň söýgüsinden | Hudaýyň Rebbimiz Mesih Isada bolan söýgüsinden | "the love of the God who is in Christ"

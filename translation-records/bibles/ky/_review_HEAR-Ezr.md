@@ -1,0 +1,3 @@
+- Serious | 5:12 | Ал бул үйдү кыйратып | Ал падыша бул үйдү кыйратып | God, subject of the sentence before, destroyed the house and exiled the people (it was Nebuchadnezzar)
+- Moderate | 6:2 | «Эстелик. | «Эске салуу үчүн жазуу. | "a monument", not a memorandum
+- Moderate | 7:25 | сотторду жана казыларды кой | сотторду жана өкүм чыгаруучуларды кой | Muslim kadis; the same word is horse sausage

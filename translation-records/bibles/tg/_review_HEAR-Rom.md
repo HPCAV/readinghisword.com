@@ -1,0 +1,10 @@
+- minor | Rom 2:24 | шумо номи Худо дар миёни халқҳо куфр | шумо дар миёни халқҳо ба номи Худо куфр | "God's name is called blasphemy": who or what is blasphemed unmarked
+- minor | Rom 3:25 | Худо Ӯро кафорат дар хуни Ӯ ба воситаи имон пеш | Худо Ӯро чун кафорат дар хуни Ӯ, ба воситаи имон, пеш | stumbles: two objects side by side
+- minor | Rom 5:14 | намунаи он касест, ки бояд меомад | намунаи Он Касест, ки бояд меомад | Christ with small letters: some person who had to come
+- minor | Rom 8:9 | вай аз они ӯ нест | вай аз они Ӯ нест | "he is not his": Christ with a small letter
+- minor | Rom 8:37 | ба воситаи он ки моро дӯст дошт | ба воситаи Он ки моро дӯст дошт | Christ with a small letter, heard as "by the fact that he loved us"
+- moderate | Rom 9:5 | ки болотар аз ҳама Худо, то абад муборак аст | ки болотар аз ҳама, Худои то абад муборак аст | "above every god": that Christ is God was lost
+- minor | Rom 11:35 | кӣ аввал ба ӯ чизе | кӣ аввал ба Ӯ чизе | God with a small letter: gave to some man
+- serious | Rom 12:19 | балки ба ғазаб ҷой диҳед | балки ба ғазаби Худо ҷой диҳед | "do not take revenge, but make room for anger": told to give way to anger
+- moderate | Rom 13:14 | ва барои ҷисм ғамхорӣ накунед, то ҳавасҳои онро ба ҷо оваред | ва барои ба ҷо овардани ҳавасҳои ҷисм ғамхорӣ накунед | "take no care of the flesh, so that you may carry out its desires"
+- moderate | Rom 14:4 | бар хизматгори бегона доварӣ | бар хизматгори каси дигар доварӣ | "a foreign servant"

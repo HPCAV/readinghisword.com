@@ -1,0 +1,4 @@
+- serious | Col 1:4 | Çünki siziň Mesih Isa bolan imanyňyzy we ähli mukaddeslere bolan söýgiňizi eşitdik. | Çünki siziň Mesih Isadaky imanyňyzy we ähli mukaddeslere bolan söýgiňizi eşitdik. | "your faith, which is Christ Jesus" (bolan = being)
+- moderate | Col 3:25 | Adalatsyzlyk edýän bolsa eden adalatsyzlygynyň öwezini alar, adamlary saýgarmak ýokdur. | Adalatsyzlyk edýän bolsa eden adalatsyzlygynyň öwezini alar, adamlaryň arasynda tapawut goýmak ýokdur. | "there is no discerning of people"
+- minor | Col 3:21 | Eý, atalar, çagalaryňyzy ruhdan düşmez ýaly gaharlandyrmaň. | Eý, atalar, ruhdan düşmez ýaly, çagalaryňyzy gaharlandyrmaň. | "do not anger them in a way that keeps them from losing heart"
+- minor | Col 3:21 | Eý, atalar, ruhdan düşmez ýaly, çagalaryňyzy gaharlandyrmaň. | Eý, atalar, çagalaryňyzy gaharlandyrmaň, goý, olar ruhdan düşmesinler. | reheard after the first correction: fathers heard as losing heart

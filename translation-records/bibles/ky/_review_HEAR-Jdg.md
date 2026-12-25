@@ -1,0 +1,22 @@
+- Moderate | Jdg 1:14 | Ал келгенде, ал аны атасынан | Ахса келгенде, Отниелди атасынан | who persuaded whom was lost (he, he, him, he)
+- Serious | Jdg 1:19 | болду, ал тоолуу жерди ээлеп алды. Бирок өрөөндүн | болду, Иуда тоолуу жерди ээлеп алды. Бирок ал өрөөндүн | the LORD took the hills, but the LORD could not drive out the valley people
+- Minor | Jdg 2:22 | сактап, анын жолу | сактап, Анын жолу | small letter for the LORD
+- Moderate | Jdg 4:22 | Ал ага кирди | Ал анын чатырына кирди | Barak "went in to" Jael, the phrase used of going in to a prostitute in 16:1
+- Moderate | Jdg 5:13 | эли мага күчтүүлөргө | эли мен үчүн күчтүүлөргө | the LORD's people came down against me
+- Moderate | Jdg 6:11 | Анын уулу Гидеон | Жоаштын уулу Гидеон | the angel's son Gideon
+- Minor | Jdg 6:22 | Гидеон анын ТЕҢИРдин | Гидеон Анын ТЕҢИРдин | small letter, against Ага in verses 13-19
+- Minor | Jdg 6:24 | Ал ушул күнгө | Ал жай ушул күнгө | Gideon stands there to this day
+- Moderate | Jdg 9:4 | Абимелех аларга түкөйсүз жана жоопкерсиз кишилерди | Абимелех ал күмүшкө түккө турбаган, бейбаш кишилерди | hired for them; two words that do not exist in this sense
+- Moderate | Jdg 9:43 | Ал элди алып | Ал өз элин алып | Abimelech seized the townspeople and divided them
+- Moderate | Jdg 11:3 | түкөйсүз | түккө турбаган | no such word
+- Moderate | Jdg 11:34 | даптар менен, бийлер менен чыкты | дап кагып, бийлеп чыкты | came out with chiefs (biys)
+- Moderate | Jdg 11:39 | ал ага берген убадасын аткарды. Ал эркекти | атасы ага карата берген убадасын аткарды. Кыз эркекти | he kept the promise he had made to her
+- Moderate | Jdg 13:19 | турганда, ал кереметтүү | турганда, ТЕҢИР кереметтүү | Manoah did a wonder
+- Moderate | Jdg 14:10 | Атасы ал аялга түштү | Атасы ал аялдыкына түшүп барды | his father came down on the woman
+- Moderate | Jdg 15:1 | Бирок анын атасы | Бирок аялынын атасы | Samson's own father stopped him
+- Serious | Jdg 15:6 | чыгып, аны жана анын атасын | чыгып, ал аялды жана анын атасын | Samson and his father were burned
+- Serious | Jdg 19:26 | мырзасы болгон кишинин үйүнүн | мырзасы түнөгөн кишинин үйүнүн | she fell at the Levite's own house
+- Moderate | Jdg 20:34 | Бирок алар өздөрүнө | Бирок бенжаминдиктер өздөрүнө | the ten thousand Israelites did not know ruin was near them
+- Minor | Jdg 21:11 | эркек менен жатканын билген | эркек менен жаткан | women who know that they lay with a man
+- Serious | Jdg 21:12 | эркек менен жатып, аны билбеген | эркекти билбеген, эркек менен жатпаган | girls who had lain with a man without knowing it
+- Minor | Jdg 21:14 | бирок алар аларга жеткен жок | бирок аялдар алардын баарына жеткен жок | they did not reach them

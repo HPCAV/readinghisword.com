@@ -1,0 +1,8 @@
+# Final test: whole chapters, heard blind (Tajik)
+Your chapters are in tools/listentest/sample<n>.txt, drawn at random. Whole chapters, because single verses hide the commonest fault: a "he" that falls on the wrong person.
+Read HEAR.md (how to hear, its questions, the severity scale), README.md, out/tg/_glossary*.md, tools/hearfinal/_patterns.md. Open NO log (_review*, _final*, _blind*, _listen_*, tools/listen, the logs in tools/hearfinal) and don't look at before_*/. Never open a Tajik Bible.
+1. Hear every verse of your chapters in Tajik only, in batches of 3 chapters; write suspicions to tools/listentest/j<n>.tsv after each batch, before printing the next. No faster.
+2. Then compare EVERY verse, not only the suspected ones, with ORIG and the BSB: omission, addition, wrong sense, wrong term, name or number. A choice bound in the glossary or terms file is no fault.
+3. Before changing anything write out/tg/_listentest-<n>.md: every fault with reference, severity, now, should be, why. Serious only where a hearer would truly believe something false or opposite in doctrine, fact or event. Moderate = meaning blurred or partly wrong, wrong term, or a grammar fault that stumbles. Minor = the rest. Neither soften nor pad. State the totals of verses by severity.
+4. Then fix them (load fresh, change one verse, save at once; hear the new sentence with its neighbours) and search the whole Bible for repeats, fixing those too; log both. notes.json quotations must still match. tools/check.py on changed books, at the end.
+No agents, git or website. Final reply under 120 words: verses heard, serious/moderate/minor, serious references with what was heard, clusters, repeats fixed, anything not done as told.

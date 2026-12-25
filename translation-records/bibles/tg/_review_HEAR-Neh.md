@@ -1,0 +1,15 @@
+- minor | Neh 2:8 | қалъаи назди хона ва | қалъаи назди хонаи Худо ва | which house? the temple not heard
+- moderate | Neh 5:5 | гӯшти мо мисли гӯшти бародарони | ҷисми мо мисли ҷисми бародарони | our meat is like our brothers' meat
+- moderate | Neh 5:7 | бо бузургон ва ҳокимон ҷанҷол кардам | бузургон ва ҳокимонро сарзаниш кардам | Nehemiah made a noisy brawl with the nobles
+- moderate | Neh 9:9 | Ва ҷабри падарони моро дар Миср дидӣ | Ва ҷабреро, ки падарони мо дар Миср мекашиданд, дидӣ | the tyranny our fathers did, not suffered
+- minor | Neh 9:25 | замини фарбеҳро | замини серҳосилро | stout land
+- minor | Neh 9:35 | васеъ ва фарбеҳе ки | васеъ ва серҳосиле ки | stout land
+- minor | Neh 12:22 | то подшоҳии Дороии форсӣ | то ҳукмронии подшоҳ Дороии форсӣ | the reign of Persian wealth (дороӣ)
+- moderate | Neh 13:11 | Ва бо ҳокимон ҷанҷол карда | Ва ҳокимонро сарзаниш карда | made a brawl with the officials
+- moderate | Neh 13:17 | Ва бо бузургони Яҳудо ҷанҷол карда | Ва бузургони Яҳудоро сарзаниш карда | made a brawl with the nobles
+- serious | Neh 13:18 | ҳамаи ин бадиро бар мо | ҳамаи ин балоро бар мо | our God brought all this wickedness on us
+- moderate | Neh 13:25 | Ва бо онҳо ҷанҷол кардам ва | Ва онҳоро сарзаниш кардам ва | brawled with them
+- moderate | Neh 13:16 | Ва суриён, ки | Ва мардуми Сур, ки | Syrians, not men of Tyre (from _repeats; not heard by me)
+- minor | Neh 10:28 | ба шариати Худо гаштаанд | ба шариати Худо рӯй овардаанд | "have become the law of God"
+- moderate | Neh 12:38 | ба муқобили онҳо рафт | ба тарафи муқобил рафт | the second choir went against the first
+- moderate | Neh 13:15 | чархуштҳоро поймол мекарданд | дар чархуштҳо ангур мефишурданд | they trampled the winepresses underfoot (wrecked them)

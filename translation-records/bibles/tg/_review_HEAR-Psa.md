@@ -1,0 +1,85 @@
+- minor | Psa 5:7 | дар тарси Ту ба сӯи | бо тарс аз Ту ба сӯи | "in Your being afraid"
+- moderate | Psa 6:4 | ҷони маро раҳо кун | ҷони маро халос кун | let my soul go, leave it
+- moderate | Psa 7:2 | мисли шер бидаррад, пора-пора кунад | мисли шер бидарранд, пора-пора кунанд | "lest he tear my soul": one unnamed, God just addressed
+- moderate | Psa 7:12 | шамшери Худро тез мекунад | Худо шамшери Худро тез мекунад | the man who does not repent sharpens his sword
+- serious | Psa 7:14 | Инак, ӯ ба шарорат | Инак, бадкор ба шарорат | God (subject of 7:11-13) is pregnant with evil and gives birth to lies
+- minor | Psa 9:12 | интиқомгирандаи хун | Интиқомгирандаи хун | small letter where God is meant
+- minor | Psa 9:18 | мӯҳтоҷ то абад фаромӯш намешавад | мӯҳтоҷ на ҳамеша фаромӯш мемонад | never at all forgotten, for "not always"
+- moderate | Psa 10:4 | бо баландбинии худ намеҷӯяд | бо баландбинии худ Ӯро намеҷӯяд | does not seek what? unfinished
+- moderate | Psa 10:10 | Ӯ пахш мешавад, хам мегардад, ва бечорагон бо қуввати вай меафтанд | Бечорагон пахш мешаванд, хам мегарданд ва зери қуввати вай меафтанд | the wicked man is crushed
+- minor | Psa 12:2 | дили дугона | дили дурӯя | a girlfriend's heart
+- moderate | Psa 14:7 | асирии қавми Худро | асирони қавми Худро | the LORD brings the captivity of His people back
+- serious | Psa 15:4 | онро дигар намекунад | аз он барнамегардад | the righteous man swears, and then no longer does it
+- moderate | Psa 17:12 | Ӯ мисли шерест | Ҳар яке мисли шерест | "He" after God is addressed: God is like a lion wanting to tear
+- moderate | Psa 17:15 | аз сурати Ту сер мегардам | бо сурати Ту қонеъ мегардам | I shall be fed up with Your face
+- minor | Psa 18:13 | овози худро | овози Худро | small letter where God is meant
+- moderate | Psa 18:19 | маро раҳо кард | маро халос кард | He let me go, because He was pleased with me
+- moderate | Psa 20:7 | Инҳо ба аробаҳо, ва онҳо ба аспон, аммо мо | Инҳо ба аробаҳо ва онҳо ба аспон таваккал мекунанд, аммо мо | no verb: these to chariots, those to horses
+- minor | Psa 21:6 | ӯро то абад баракатҳо мегардонӣ | ба ӯ то абад баракатҳо медиҳӣ | You turn him into blessings
+- serious | Psa 22:4 | онҳоро раҳо кардӣ | онҳоро халос кардӣ | our fathers trusted, and You left them
+- moderate | Psa 22:8 | бигзор Ӯ вайро раҳо кунад | бигзор Ӯ вайро наҷот диҳад | let Him leave him
+- minor | Psa 22:27 | дар ҳузури ту саҷда | дар ҳузури Ту саҷда | small letter where God is meant
+- minor | Psa 27:5 | дар рӯзи бадӣ | дар рӯзи мусибат | in the day of wickedness
+- moderate | Psa 27:8 | Дили ман дар бораи Ту гуфт: «Рӯи Маро биҷӯед». Рӯи Туро, эй Парвардигор, меҷӯям. | Ту гуфтаӣ: «Рӯи Маро биҷӯед». Дили ман ба Ту гуфт: «Рӯи Туро, эй Парвардигор, меҷӯям». | my heart said, seek MY face: who speaks?
+- moderate | Psa 31:1 | дар адолати Худ маро раҳо кун | дар адолати Худ маро наҷот деҳ | let me go
+- moderate | Psa 32:4 | тарии ман гӯё | қуввати ман гӯё | my wetness dried up
+- minor | Psa 33:17 | раҳо намекунад | халос намекунад | the horse does not let go
+- moderate | Psa 34:7 | онҳоро раҳо мекунад | онҳоро халос мекунад | the angel camps round them and then lets them go
+- serious | Psa 34:17 | Фарёд мекунанд, ва | Одилон фарёд мекунанд, ва | the evildoers of 34:16 cry, and the LORD saves them
+- moderate | Psa 35:4 | онҳое ки бадии маро андеша мекунанд | онҳое ки бар зидди ман бадӣ меандешанд | those who consider my wickedness
+- moderate | Psa 35:26 | аз бадии ман шодӣ мекунанд | аз мусибати ман шодӣ мекунанд | those who rejoice at my wickedness
+- moderate | Psa 36:1 | Сухани таҷовуз ба бадкор дар даруни дили ман аст | Дар даруни дили ман сухане дар бораи таҷовузи бадкор ҳаст | the word of transgression is in MY heart
+- moderate | Psa 38:12 | бадии маро меҷӯянд | зарари маро меҷӯянд | look for my wickedness
+- moderate | Psa 40:14 | онҳое ки бадии маро мехоҳанд | онҳое ки ба ман бадӣ мехоҳанд | those who want my wickedness
+- moderate | Psa 40:17 | раҳокунандаи ман | халоскунандаи ман | the one who lets go of me
+- serious | Psa 41:1 | дар рӯзи бадӣ Парвардигор ӯро раҳо мекунад | дар рӯзи мусибат Парвардигор ӯро халос мекунад | in the evil day the LORD leaves him
+- moderate | Psa 41:3 | дар беморияш тамоми хобгоҳи ӯро дигар мекунӣ | дар беморияш ӯро пурра сиҳат мегардонӣ | You change his bedding
+- minor | Psa 41:6 | берун баромада, мегӯяд | берун баромада, онро мегӯяд | unfinished
+- moderate | Psa 41:7 | бар зидди ман бадии маро меандешанд | барои ман бадӣ меандешанд | they think about my wickedness
+- moderate | Psa 44:2 | ва онҳоро шинондӣ; қавмҳоро азоб додӣ ва онҳоро паҳн кардӣ | ва падарони моро шинондӣ; қавмҳоро азоб додӣ ва падарони моро паҳн кардӣ | God planted and spread the nations He had just afflicted
+- moderate | Psa 50:3 | оташ мехӯрад | оташи хӯранда аст | before Him someone eats fire
+- serious | Psa 50:15 | туро раҳо мекунам | туро халос мекунам | call on Me in trouble, and I will leave you
+- moderate | Psa 53:6 | асирии қавми Худро | асирони қавми Худро | God brings the captivity of His people back
+- minor | Psa 55:1 | ва худро аз илтиҷои | ва Худро аз илтиҷои | small letter where God is meant
+- moderate | Psa 55:19 | онҳо дигар намешаванд | онҳо тағйир намеёбанд | "they no longer become"
+- serious | Psa 55:20 | Вай дастҳои худро | Рафиқи ман дастҳои худро | right after God (55:19): God attacks His friends and breaks His covenant
+- moderate | Psa 58:7 | вақте ки ӯ камонро мекашад, тирҳояш гӯё | вақте ки онҳо камонро мекашанд, тирҳояшон гӯё | "he" after the LORD (58:6): God's arrows are broken
+- moderate | Psa 58:8 | мисли бачаи афтодаи зан, ки офтобро надидааст | мисли бачае ки аз зан мурда ба дунё омадааст ва офтобро надидааст | a woman's child that fell down
+- moderate | Psa 58:9 | онро бо тундбод мебарад | Худо онҳоро бо тундбод мебарад | who carries what away?
+- minor | Psa 68:4 | онеро, ки бар абрҳо | Онеро, ки бар абрҳо | small letter where God is meant
+- moderate | Psa 69:18 | маро фидия деҳ | маро фидия дода озод кун | give me away as a ransom
+- moderate | Psa 70:2 | онҳое ки бадии маро мехоҳанд | онҳое ки ба ман бадӣ мехоҳанд | those who want my wickedness
+- moderate | Psa 70:5 | раҳокунандаи ман | халоскунандаи ман | the one who lets go of me
+- moderate | Psa 71:13 | бадии маро меҷӯянд | зарари маро меҷӯянд | look for my wickedness
+- moderate | Psa 71:20 | тангиҳо ва бадиҳои бисёрро | тангиҳо ва мусибатҳои бисёрро | God showed me much wickedness
+- moderate | Psa 71:24 | бадии маро меҷӯянд | зарари маро меҷӯянд | look for my wickedness
+- minor | Psa 72:5 | Аз ту битарсанд | Аз Ту битарсанд | small letter where God is meant
+- moderate | Psa 73:10 | қавми ӯ | қавми онҳо | whose people? "his" after the plural wicked
+- moderate | Psa 74:11 | баровар ва нест кун | баровар ва онҳоро нест кун | take out Your hand and destroy it
+- moderate | Psa 78:49 | фариштагони бадӣ | фариштагони балоовар | wicked angels, demons
+- moderate | Psa 79:9 | моро раҳо кун | моро халос кун | leave us, let us go
+- serious | Psa 81:7 | туро раҳо кардам | туро халос кардам | you called in trouble, and I left you
+- minor | Psa 81:15 | дар пеши ӯ хам | дар пеши Ӯ хам | small letter where God is meant
+- moderate | Psa 85:1 | асирии Яъқубро | асирони Яъқубро | You brought back Jacob's captivity
+- moderate | Psa 88:3 | аз бадиҳо сер | аз мусибатҳо сер | my soul is full of wickedness
+- moderate | Psa 89:3 | «Бо баргузидаи Худ | Ту гуфтӣ: «Бо баргузидаи Худ | the psalmist himself made the covenant with David
+- serious | Psa 89:34 | дигар намекунам | тағйир намедиҳам | God: what I promised I no longer do
+- minor | Psa 90:9 | рӯзҳои Мо | рӯзҳои мо | capital where men are meant
+- serious | Psa 91:14 | ӯро раҳо мекунам | ӯро халос мекунам | because he loves Me, I leave him
+- minor | Psa 91:16 | Ӯро аз дарозии рӯзҳо сер мекунам | Ӯро бо дарозии рӯзҳо қонеъ мегардонам | I will make him weary of long life
+- minor | Psa 94:13 | рӯзҳои бадӣ | рӯзҳои мусибат | days of wickedness
+- moderate | Psa 103:9 | То абад даъво намекунад ва хашми Худро ҳамеша нигоҳ намедорад | Ӯ на ҳамеша даъво мекунад ва на то абад хашми Худро нигоҳ медорад | never at all contends
+- serious | Psa 106:29 | ӯро ба хашм оварданд | Парвардигорро ба хашм оварданд | they provoked Baal, just named (small letter)
+- serious | Psa 106:32 | ӯро ба хашм оварданд | Парвардигорро ба хашм оварданд | they provoked Phinehas (106:30-31; small letter)
+- moderate | Psa 116:4 | ҷони маро раҳо кун | ҷони маро халос кун | let my soul go, let me die
+- moderate | Psa 118:13 | Маро сахт тела додӣ | Маро сахт тела доданд | "You" (God?) pushed me to make me fall
+- moderate | Psa 119:136 | чунки шариати Туро | чунки мардум шариати Туро | my eyes do not keep Your law
+- moderate | Psa 126:1 | асирии Сионро | асирони Сионро | brought Zion's captivity back
+- moderate | Psa 126:4 | асирии моро | асирони моро | give us our captivity back
+- moderate | Psa 144:2 | раҳокунандаи ман | халоскунандаи ман | the one who lets go of me
+- moderate | Psa 144:7 | Дастҳои худро аз баландӣ дароз кун; маро раҳо кун | Дастҳои Худро аз баландӣ дароз кун; маро наҷот деҳ | let me go; small letter where God is meant
+- minor | Psa 144:10 | ба ту, ки | ба Ту, ки | small letter where God is meant
+- moderate | Psa 144:11 | Маро раҳо кун | Маро наҷот деҳ | let me go
+- moderate | Psa 145:3 | наёфтанӣ аст | дарнаёфтанӣ аст | His greatness cannot be found
+- minor | Psa 145:12 | тавонои ӯро ва шукӯҳи ҷалоли подшоҳии ӯро | тавонои Ӯро ва шукӯҳи ҷалоли подшоҳии Ӯро | small letters where God is meant
+- minor | Psa 10:11 | Дар дили худ мегӯяд | Бадкор дар дили худ мегӯяд | the helpless of 10:10 say God has forgotten (follows from the cure in 10:10)

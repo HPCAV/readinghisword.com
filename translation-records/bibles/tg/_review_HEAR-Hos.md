@@ -1,0 +1,9 @@
+- moderate | Hos 1:6 | Ва ба ӯ гуфт: «Номи ӯро Лӯ-Руҳомо | Ва Парвардигор ба Ҳушаъ гуфт: «Номи ӯро Лӯ-Руҳомо | Gomer, who had just given birth, speaks the word
+- moderate | Hos 1:9 | Ва гуфт: «Номи ӯро Лӯ-Аммӣ | Ва Парвардигор гуфт: «Номи ӯро Лӯ-Аммӣ | Gomer says "you are not my people"
+- moderate | Hos 2:6 | роҳи туро бо хорҳо мебандам ва девори ӯро месозам, то | роҳи ӯро бо хорҳо мебандам ва дар пеши ӯ девор месозам, то | God repairs her wall for her; "your road" and "her wall" as two women
+- moderate | Hos 2:9 | ғаллаи Худро дар вақташ ва шароби нави Худро дар замонаш бармегардонам ва мегирам, ва пашм | ғаллаи Худро дар вақташ ва шароби нави Худро дар замонаш пас мегирам, ва пашм | God gives the grain back, then takes it
+- moderate | Hos 2:10 | шармгоҳии ӯро | беҳаёии ӯро | her genitals shown: indecent; lewdness is meant
+- moderate | Hos 4:7 | ҷалоли худро ба нанг иваз намуданд | ҷалоли онҳоро ба нанг мубаддал мекунам | they themselves swapped their glory; the Hebrew (KJV, ESV) has God's sentence, "I will change"
+- moderate | Hos 6:5 | довариҳои ту мисли нур | довариҳои Ман мисли нур | God praises "your judgments" in the middle of killing them; ESV, BSB "my"
+- moderate | Hos 9:12 | онҳоро аз онҳо маҳрум мекунам, то касе намонад | онҳоро бефарзанд мегардонам, то касе намонад | "I deprive them of them": who of whom
+- moderate | Hos 10:2 | ; ӯ қурбонгоҳҳои онҳоро мешиканад | ; Парвардигор қурбонгоҳҳои онҳоро мешиканад | an unnamed "he", small letter: Israel breaks the altars

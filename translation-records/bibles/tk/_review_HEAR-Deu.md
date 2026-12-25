@@ -1,0 +1,24 @@
+# Deu: heard in Turkmen alone, then checked against ORIG (listener K3)
+
+- moderate | Deu 1:36 | Aýagy basan ýurdumy oňa | Aýagynyň basan ýurduny oňa | broken relative: "his foot, my trodden land"; whose foot trod it was not clear
+- moderate | Deu 1:39 | Olja bolarlar, diýen kiçi çagalaryňyz | Siziň: Olja bolarlar, diýen kiçi çagalaryňyz | the children themselves said "they will be plunder"
+- moderate | Deu 2:31 | seniň öňüňde berip başladym | seniň ygtyýaryňa berip başladym | "began to give Sihon in front of you" - to whom not said
+- moderate | Deu 2:33 | biziň öňümizde berdi | biziň ygtyýarymyza berdi | gave him in our presence
+- moderate | Deu 2:36 | biziň öňümizde berdi | biziň ygtyýarymyza berdi | gave them in our presence
+- moderate | Deu 5:9 | Meni ýigrenýänleriň atalarynyň ýazygy üçin çagalaryny | Atalaryň ýazygy üçin Meni ýigrenýänleriň çagalaryny | the sin of "the fathers of those who hate Me" (repeat, as Exo 20:5)
+- serious | Deu 5:26 | biziň ýaly diri Hudaýyň oduň arasyndan gepleýän sesini eşidip | diri Hudaýyň oduň arasyndan gepleýän sesini biziň ýaly eşidip | "the living God who is like us" for "heard, as we have, the living God"
+- moderate | Deu 7:2 | olary seniň öňüňde berip | olary seniň ygtyýaryňa berip | gave them in your presence
+- minor | Deu 7:14 | Araňda-da, mallaryňyň arasynda-da önelgesiz erkek ýa-da urkaçy bolmaz | Araňda önelgesiz erkek ýa-da aýal bolmaz, mallaryňyň arasynda-da önelgesizi bolmaz | urkaçy (female animal) said of women
+- moderate | Deu 7:23 | olary seniň öňüňde berer | olary seniň ygtyýaryňa berer | will give them in your presence
+- moderate | Deu 15:3 | emma doganyňda bolan zadyňy eliň geçsin | emma doganyňda bolan zadyňdan el çek | "let your hand pass your thing": the release of the debt was not heard
+- moderate | Deu 23:14 | duşmanlaryňy seniň öňüňde bermek | duşmanlaryňy seniň ygtyýaryňa bermek | to give your enemies in front of you
+- moderate | Deu 24:11 | karz berýän adamyň girewini saňa daşaryk çykarsyn | karz alýan adam girewini saňa daşaryk çykarsyn | the pledge of the lender; no subject for "bring out"
+- minor | Deu 25:18 | Ol ýolda saňa gabat gelip | Olar ýolda saňa gabat gelip … gyrdylar, Hudaýdan gorkmadylar | "ol ýolda" = on that road; number did not fit "amalekler"
+- moderate | Deu 28:57 | çykan ýoldaşyny | çykan çaga ýoldaşyny | ýoldaş alone = companion, husband; the afterbirth was not heard
+- moderate | Deu 31:5 | olary siziň öňüňizde berer | olary siziň ygtyýaryňyza berer | will give them in your presence
+- moderate | Deu 32:35 | olaryň aýagy taýar | olaryň aýagy taýyp gider | taýar = ready: "their foot is ready" for "their foot will slip"
+- minor | Deu 32:41 | elim hökümi eline alanda | elim hökümi tutanda | "my hand takes judgment into its hand"
+- serious | Deu 33:5 | Ol Ýeşurunda patyşa boldy | Reb Ýeşurunda patyşa boldy | after "Musa bize kanuny buýurdy": Moses became king
+- moderate | Deu 33:12 | Rebbiň söýgülisi Onuň | Rebbiň söýýäni Onuň | söýgülisi = his sweetheart: "the LORD's lover"
+- moderate | Deu 33:24 | doganlarynyň söýgülisi bolsun | doganlarynyň söýýäni bolsun | his brothers' sweetheart
+- moderate | Deu 34:6 | Ol ony Moab ýurdunda | Reb ony Moab ýurdunda | after "Musa öldi": the dead Moses buried someone

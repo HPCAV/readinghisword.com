@@ -1,0 +1,550 @@
+- moderate | Isa 1:4 | аз ноадолатӣ, насли | аз гуноҳкорӣ, насли | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 1:31 | Ва зӯровар хасу | Ва пурзӯр хасу | mighty зӯровар: bully, man of violence
+- moderate | Isa 2:10 | Ба сахра даро | Ба харсанг даро | rock сахра: heard as саҳро, desert
+- moderate | Isa 2:19 | мағораҳои сахраҳо ва | мағораҳои харсангҳо ва | rock сахра: heard as саҳро, desert
+- moderate | Isa 2:21 | шикофҳои сахраҳо ва | шикофҳои харсангҳо ва ¦ тарқишҳои харсангҳо дарояд, => тарқишҳои шахҳо дарояд, | rock сахра: heard as саҳро, desert
+- moderate | Isa 3:5 | кас ёри худро; | кас ҳамсояи худро; | neighbour ёр: sweetheart, lover, friend
+- moderate | Isa 3:9 | худ бадӣ оварданд! | худ бало оварданд! | disaster from God бадӣ: wickedness
+- moderate | Isa 5:18 | ки ноадолатиро бо | ки гуноҳкориро бо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 5:22 | сахт зӯроваранд, | сахт далеранд, | mighty зӯровар: bully, man of violence
+- moderate | Isa 5:29 | ва раҳокунандае нест. | ва халоскунандае нест. | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Isa 6:7 | ва ноадолатии ту | ва гуноҳкории ту | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 7:19 | дараҳои харсанг ва | дараҳои нишеб ва ¦ шикофҳои сахраҳо ва => шикофҳои харсангҳо ва | rock сахра: heard as саҳро, desert
+- moderate | Isa 8:14 | ва сахраи лағзиш, | ва харсанги лағзиш, | rock сахра: heard as саҳро, desert
+- minor | Isa 9:13 | сӯи занандаи худ | сӯи Занандаи худ | capital for God: a man
+- serious | Isa 10:16 | фарбеҳони ӯ лоғарӣ | фарбеҳони Ашшур лоғарӣ | who?: the Lord sends wasting on His own men and a fire under His own glory
+- moderate | Isa 10:26 | дар сахраи Ӯреб; | дар харсанги Ӯреб; | rock сахра: heard as саҳро, desert
+- minor | Isa 12:4 | Ӯро бихонед, | Ӯро ба ёрӣ бихонед, | call on the name: read or say the name
+- moderate | Isa 13:5 | ва олатҳои ғазаби | ва силоҳҳои ғазаби | weapon олат: coarse sense, the male organ
+- moderate | Isa 13:7 | инсон об | инсон аз тарс об | heart melts: longing or pity
+- moderate | Isa 13:8 | ба ёри худ бо | ба дигаре бо | neighbour ёр: sweetheart, lover, friend
+- moderate | Isa 13:11 | барои ноадолатии онҳо | барои гуноҳкории онҳо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- minor | Isa 13:16 | ва ба занонашон | ва занонашон ¦ занонашон таҷовуз карда => занонашон беномус карда ¦ карда мешавад. => карда мешаванд. | transgress таҷовуз beside rape: the word for sin against God used of raping women
+- minor | Isa 13:21 | Балки ҳайвонҳои | Аммо ҳайвонҳои | "but" at the head: perhaps
+- moderate | Isa 14:8 | ва арзҳои Лубнон | ва дарахтони арзи Лубнон | cedar арз: land, or a petition
+- moderate | Isa 14:21 | сабаби ноадолатии падаронашон | сабаби гуноҳкории падаронашон | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 16:5 | бо ростӣ доваре | бо садоқат доваре | truth beside steadfast love: truth in the sense of not lying
+- moderate | Isa 19:2 | ва ёр бо | ва ҳамсоя бо ¦ бо ёри худ, => бо ҳамсояи худ, | neighbour ёр: sweetheart, lover, friend
+- moderate | Isa 20:6 | Ашшур раҳо шавем! Пас | Ашшур наҷот ёбем! Пас | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Isa 22:14 | ин ноадолатӣ барои | ин гуноҳкорӣ барои | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 22:15 | хона аст, рав | хона гузошта шудааст, рав | over the house: he was on the roof
+- moderate | Isa 22:16 | дар сахра барои | дар харсанг барои | rock сахра: heard as саҳро, desert
+- moderate | Isa 23:17 | Парвардигор ба | Парвардигор Сурро ба ¦ ба Сур боздид мекунад, ва => ба ёд меоварад, ва | visit (paqad): God pays a visit
+- moderate | Isa 25:1 | Туро баланд мехонам, номи | Туро ситоиш мекунам, номи | exalt: read or sing aloud
+- moderate | Isa 26:16 | ки тарбияи Ту | ки ҷазои Ту | discipline as judgment: God educates, brings up, where He punishes
+- moderate | Isa 26:21 | барои ноадолатии онҳо | барои гуноҳкории онҳо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 27:9 | ин ноадолатии Яъқуб | ин гуноҳкории Яъқуб | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 28:28 | онро то абад намекӯбанд; чархи | онро на ҳамеша мекӯбанд; чархи | for ever with a negative: bread grain is never threshed
+- moderate | Isa 29:6 | Аз ҷониби Парвардигори | Парвардигори ¦ лашкарҳо ба ту => лашкарҳо назди ту ¦ ту боздид карда мешавад бо => ту меояд бо | visit (paqad): God pays a visit
+- moderate | Isa 30:13 | ин ноадолатӣ барои | ин гуноҳкорӣ барои | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 30:20 | оби ҷабр медиҳад, | оби азоб медиҳад, | afflict ҷабр with God as doer: God wrongs, tyrannises
+- minor | Isa 30:20 | аммо муаллими ту | аммо Муаллими ту ¦ ту муаллими туро => ту Муаллими туро | capital for God: a man
+- moderate | Isa 32:2 | сояи сахраи бузург | сояи харсанги бузург | rock сахра: heard as саҳро, desert
+- moderate | Isa 32:7 | Ва олатҳои фиребгар | Ва воситаҳои фиребгар | weapon олат: coarse sense, the male organ
+- moderate | Isa 33:16 | қалъаҳои сахраҳост; нонаш | қалъаҳои харсангҳост; нонаш | rock сахра: heard as саҳро, desert
+- minor | Isa 33:17 | ту подшоҳро дар | ту Подшоҳро дар | capital for God: a man
+- minor | Isa 33:21 | Балки дар | Аммо дар | "but" at the head: perhaps
+- minor | Isa 33:21 | он киштии белдор намеравад | он киштие ки бо бел ронда мешавад, намеравад | row: a ship with spades
+- moderate | Isa 33:24 | беморам»; ноадолатии қавме | беморам»; гуноҳкории қавме | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 36:3 | хона буд, | хона гузошта шуда буд, ¦ ва Йӯаҳ писари => ва Йӯаҳи вақоеънигор, писари ¦ писари Ософи вақоеънигор назди => писари Ософ, назди | over the house; recorder: he was on the roof; Asaph is the recorder
+- moderate | Isa 36:18 | Ашшур раҳо кардаанд? | Ашшур халос кардаанд? | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Isa 36:19 | ман раҳо карданд? | ман халос карданд? | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Isa 36:20 | ман раҳо кардааст, | ман халос кардааст, ¦ ман раҳо кунад?» => ман халос кунад?» | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Isa 36:22 | хона буд, | хона гузошта шуда буд, ¦ ва Йӯаҳ писари => ва Йӯаҳи вақоеънигор, писари ¦ писари Ософи вақоеънигор бо => писари Ософ, бо | over the house; recorder: he was on the roof; Asaph is the recorder
+- moderate | Isa 37:2 | хона буд, | хона гузошта шуда буд, | over the house: he was on the roof
+- moderate | Isa 37:11 | ту раҳо мешавӣ? | ту халос мешавӣ? | deliver раҳо кардан: let go, abandon, not saved
+- minor | Isa 37:19 | онҳо Худо набуданд, | онҳо худо набуданд, | capital for God: a man
+- moderate | Isa 37:24 | ва арзҳои баланди | ва дарахтони арзи баланди | cedar арз: land, or a petition
+- moderate | Isa 38:6 | Ашшур раҳо мекунам | Ашшур халос мекунам | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Isa 39:7 | Бобил ахта мешаванд». | Бобил хоҷасаро мешаванд». | eunuch ахта: a gelded animal
+- moderate | Isa 40:2 | ки ноадолатии он | ки гуноҳкории он | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 40:5 | ҳар ҷисм якҷоя | ҳар башар якҷоя | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Isa 40:6 | «Ҳар ҷисм алаф | «Ҳар башар алаф | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Isa 41:6 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: sweetheart, lover, friend
+- minor | Isa 41:25 | Маро мехонад; | Маро ба ёрӣ мехонад; | call on the name: read or say the name
+- moderate | Isa 42:22 | ва раҳокунандае нест; | ва халоскунандае нест; | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Isa 42:25 | аммо ба дил нагирифт. | аммо инро дар дили худ ҷой надод. | lay to heart ба дил гирифтан: take offence, bear a grudge
+- moderate | Isa 43:13 | Ман раҳо кунад; | Ман халос кунад; | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Isa 43:24 | бо ноадолатиҳои худ | бо гуноҳкориҳои худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 47:14 | аланга раҳо намекунанд; | аланга халос намекунанд; | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Isa 48:10 | кӯраи ҷабр озмудаам. | кӯраи азоб озмудаам. | afflict ҷабр with God as doer: God wrongs, tyrannises
+- moderate | Isa 48:21 | аз сахра об | аз харсанг об ¦ кард, сахраро шикофт, => кард, харсангро шикофт, | rock сахра: heard as саҳро, desert
+- moderate | Isa 49:18 | меоянд. Зинда ҳастам Ман, — | меоянд. Ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Isa 49:24 | золим раҳо меёбанд? | золим халос мешаванд? | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Isa 49:25 | золим раҳо меёбад; ва | золим халос мешавад; ва | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Isa 49:26 | ҳар ҷисм медонад, | ҳар башар медонад, | all flesh ҳар ҷисм: every body, every physical object
+- minor | Isa 49:26 | онҳо мисли аз | онҳо гӯё аз | мисли before a preposition: "like in", "like from", not a Tajik sentence
+- moderate | Isa 50:1 | барои ноадолатиҳои худ | барои гуноҳкориҳои худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 50:1 | ӯро ҷавоб додам? | ӯро талоқ додам? ¦ шумо ҷавоб дода => шумо талоқ дода | divorce: by which I answered her; your mother was answered
+- moderate | Isa 51:1 | Ба сахрае ки | Ба харсанге ки | rock сахра: heard as саҳро, desert
+- moderate | Isa 51:10 | то фидиядодашудагон бигзаранд? | то озодшудагон бигзаранд? | redeem, of the exodus: God paid Pharaoh a ransom
+- moderate | Isa 53:4 | ва ҷабрдида ҳисоб | ва азобдида ҳисоб | afflict ҷабр with God as doer: God wrongs, tyrannises
+- moderate | Isa 53:5 | барои ноадолатиҳои мо | барои гуноҳкориҳои мо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 53:6 | Парвардигор ноадолатии ҳамаи | Парвардигор гуноҳкории ҳамаи | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 53:11 | ва ноадолатиҳои онҳоро | ва бори гуноҳкориҳои онҳоро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 53:12 | бо зӯроварон тақсим | бо тавоноён тақсим | mighty зӯровар: bully, man of violence
+- minor | Isa 53:12 | Ӯ гуноҳи | Ӯ бори гуноҳи | bear sin: He lifted or took up a sin; the burden borne is not heard
+- moderate | Isa 54:16 | ва олатеро барои | ва силоҳеро барои | weapon олат: coarse sense, the male organ
+- moderate | Isa 54:17 | Ҳар олате ки | Ҳар силоҳе ки | weapon олат: coarse sense, the male organ
+- moderate | Isa 56:3 | бигзор ахта нагӯяд: | бигзор хоҷасаро нагӯяд: | eunuch ахта: a gelded animal
+- moderate | Isa 56:4 | ба ахтаҳое ки | ба хоҷасароёне ки | eunuch ахта: a gelded animal
+- moderate | Isa 57:1 | пеши бадӣ гирифта | пеши бало гирифта | disaster from God бадӣ: wickedness
+- moderate | Isa 57:1 | инро ба дил намегирад; ва | инро дар дили худ ҷой намедиҳад; ва | lay to heart ба дил гирифтан: take offence, bear a grudge
+- serious | Isa 57:4 | фарзандони таҷовуз, насли | фарзандони исён, насли | transgress таҷовуз: children of rape
+- moderate | Isa 57:5 | шикофҳои сахраҳо мекушед? | шикофҳои харсангҳо мекушед? | rock сахра: heard as саҳро, desert
+- moderate | Isa 57:11 | наовардӣ, ба дили | наовардӣ, дар дили ¦ худ нагирифтӣ? Оё => худ ҷой надодӣ? Оё | ба дил гирифтан: take offence
+- moderate | Isa 57:17 | Барои ноадолатии тамаъкории ӯ | Барои гуноҳкории тамаъкоронаи ӯ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 58:7 | аз ҷисми худ | аз ҳамхуни худ | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Isa 59:2 | Балки ноадолатиҳои шумо | Балки гуноҳкориҳои шумо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- minor | Isa 59:2 | Балки гуноҳкориҳои | Аммо гуноҳкориҳои | "but" at the head: perhaps
+- moderate | Isa 59:3 | бо ноадолатӣ; лабҳои | бо гуноҳкорӣ; лабҳои | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 59:12 | ва ноадолатиҳои худро | ва гуноҳкориҳои худро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- minor | Isa 62:7 | замин ҳамд гардонад. | замин ситоиш гардонад. | praise of men and cities: the praise that belongs to God alone
+- moderate | Isa 63:9 | онҳоро фидия дода озод | онҳоро озод | redeem, of the exodus: God paid Pharaoh a ransom
+- moderate | Isa 64:6 | ва ноадолатиҳои мо | ва гуноҳкориҳои мо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 64:7 | дасти ноадолатиҳои мо | дасти гуноҳкориҳои мо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- minor | Isa 64:7 | Туро хонад, | Туро ба ёрӣ хонад, | call on the name: read or say the name
+- moderate | Isa 64:9 | абад ноадолатиро ба | абад гуноҳкориро ба | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Isa 64:12 | беандоза ҷабр медиҳӣ? | беандоза азоб медиҳӣ? | afflict ҷабр with God as doer: God wrongs, tyrannises
+- minor | Isa 65:1 | Маро намехонд, | Маро ба ёрӣ намехонд, | call on the name: read or say the name
+- moderate | Isa 65:7 | барои ноадолатиҳои шумо | барои гуноҳкориҳои шумо ¦ ва ноадолатиҳои падарони => ва гуноҳкориҳои падарони | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- serious | Isa 66:7 | ки дард | ки Сион дард | who?: the LORD, last named, gives birth before He is in pain
+- moderate | Isa 66:16 | ҳар ҷисм доварӣ | ҳар башар доварӣ | all flesh ҳар ҷисм: every body, every physical object
+- minor | Isa 66:19 | Таршиш, Пул ва | Таршиш, Фул ва | name: Pul: money
+- moderate | Isa 66:23 | ҳар ҷисм меояд, | ҳар башар меояд, | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Isa 66:24 | ҳар ҷисм нафратангез | ҳар башар нафратангез | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Jer 1:8 | туро раҳо кунам», | туро халос кунам», | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Jer 1:19 | туро раҳо кунам». | туро халос кунам». | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Jer 2:22 | доғи ноадолатии ту | доғи гуноҳкории ту | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- minor | Jer 3:12 | — то | — на то ¦ хашмгин намемонам. => хашмгин мемонам. | for ever with a negative: will never be / keep, not "not for ever"
+- moderate | Jer 3:13 | Фақат ноадолатии худро | Фақат гуноҳкории худро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 4:2 | хӯрӣ: «Парвардигор зинда аст», халқҳо | хӯрӣ: «Ба ҳаёти Парвардигор қасам», халқҳо | oath "as the LORD lives": "the LORD is alive", no oath heard
+- moderate | Jer 4:29 | ба сахраҳо мебароянд; | ба харсангҳо мебароянд; | rock сахра: heard as саҳро, desert
+- moderate | Jer 5:2 | мегӯянд: «Парвардигор зинда аст», ба | мегӯянд: «Ба ҳаёти Парвардигор қасам», ба | oath "as the LORD lives": "the LORD is alive", no oath heard
+- moderate | Jer 5:3 | аз сахра сахттар | аз харсанг сахттар | rock сахра: heard as саҳро, desert
+- moderate | Jer 5:8 | зани ёри худ | зани ҳамсояи худ | neighbour ёр: sweetheart, lover, friend
+- moderate | Jer 5:25 | Ноадолатиҳои шумо | Гуноҳкориҳои шумо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- minor | Jer 6:10 | онҳо таъна | онҳо мавриди таъна | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Jer 6:10 | онҳо мавриди таъна | онҳо мояи таъна | reproach таъна: one wording with the Psalms
+- moderate | Jer 7:5 | ва ёри ӯ | ва ҳамсояи ӯ | neighbour ёр: sweetheart, lover, friend
+- moderate | Jer 7:10 | мегӯед: «Раҳо шудем», | мегӯед: «Халос шудем», | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Jer 9:4 | аз ёри худ | аз ҳамсояи худ ¦ ҳар ёр чун => ҳар ҳамсоя чун | neighbour ёр: sweetheart, lover, friend
+- moderate | Jer 9:5 | кас ёри худро | кас ҳамсояи худро | neighbour ёр: sweetheart, lover, friend
+- minor | Jer 9:5 | шудан ноадолатӣ мекунанд. | шудан каҷрафторӣ мекунанд. | committed iniquity: injustice
+- moderate | Jer 9:8 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: sweetheart, lover, friend
+- moderate | Jer 10:24 | маро тарбия кун, аммо | маро ҷазо деҳ, аммо | discipline as judgment: God educates, brings up, where He punishes
+- minor | Jer 10:25 | Туро намехонанд, | Туро ба ёрӣ намехонанд, | call on the name: read or say the name
+- moderate | Jer 11:10 | ба ноадолатиҳои падарони | ба гуноҳкориҳои падарони | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 11:20 | ки гурдаҳо ва | ки ботин ва | kidneys for the inner self: the organ, comic or medical
+- moderate | Jer 12:2 | аз гурдаҳои онҳо | аз ботини онҳо | kidneys for the inner self: the organ, comic or medical
+- moderate | Jer 12:11 | инро ба дил намегирад. | инро дар дили худ ҷой намедиҳад. | lay to heart ба дил гирифтан: take offence, bear a grudge
+- moderate | Jer 12:12 | ҳеҷ ҷисм сулҳ | ҳеҷ башар сулҳ | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Jer 12:16 | хӯранд: «Парвардигор зинда аст», чунон | хӯранд: «Ба ҳаёти Парвардигор қасам», чунон | oath "as the LORD lives": "the LORD is alive", no oath heard
+- moderate | Jer 13:4 | шикофи сахра пинҳон | шикофи харсанг пинҳон | rock сахра: heard as саҳро, desert
+- moderate | Jer 13:22 | бисёрии ноадолатии ту | бисёрии гуноҳкории ту | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 14:7 | Ҳарчанд ноадолатиҳои мо | Ҳарчанд гуноҳкориҳои мо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 14:10 | акнун ноадолатии онҳоро | акнун гуноҳкории онҳоро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 14:20 | худ, ноадолатии падарони | худ, гуноҳкории падарони | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 15:11 | некӣ раҳо мекунам; | некӣ халос мекунам; | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Jer 15:15 | ман боздид кун | ман ғамхорӣ кун | visit (paqad): God pays a visit
+- moderate | Jer 15:20 | ва раҳо кунам, | ва халос кунам, | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Jer 15:21 | бадкорон раҳо мекунам | бадкорон халос мекунам | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Jer 16:10 | гуфтааст? Ноадолатии мо | гуфтааст? Гуноҳкории мо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 16:14 | намегӯянд: «Парвардигор зинда аст, ки | намегӯянд: «Ба ҳаёти Парвардигор қасам, ки | oath "as the LORD lives": "the LORD is alive", no oath heard
+- moderate | Jer 16:15 | балки: «Парвардигор зинда аст, ки | балки: «Ба ҳаёти Парвардигор қасам, ки | oath "as the LORD lives": "the LORD is alive", no oath heard
+- moderate | Jer 16:16 | шикофҳои сахраҳо шикор | шикофҳои харсангҳо шикор | rock сахра: heard as саҳро, desert
+- moderate | Jer 16:17 | ва ноадолатии онҳо | ва гуноҳкории онҳо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 16:18 | барои ноадолатӣ ва | барои гуноҳкорӣ ва | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- minor | Jer 16:20 | онҳо Худо нестанд? | онҳо худо нестанд? | capital for God: a man
+- moderate | Jer 17:10 | месанҷам, гурдаҳоро меозмоям, | месанҷам, ботинро меозмоям, | kidneys for the inner self: the organ, comic or medical
+- minor | Jer 18:9 | онро бино кунам | онро обод кунам | building people: people built like houses
+- moderate | Jer 18:14 | Лубнон сахраи саҳроро | Лубнон харсанги саҳроро | rock сахра: heard as саҳро, desert
+- moderate | Jer 18:23 | медонӣ; ноадолатии онҳоро | медонӣ; гуноҳкории онҳоро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 19:9 | гӯшти ёри худро | гӯшти ҳамсояи худро | neighbour ёр: sweetheart, lover, friend
+- moderate | Jer 20:12 | ки гурдаҳо ва | ки ботин ва | kidneys for the inner self: the organ, comic or medical
+- moderate | Jer 20:13 | бадкирдорон раҳо кардааст! | бадкирдорон халос кардааст! | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Jer 21:4 | Инак, олатҳои ҷангеро, | Инак, силоҳҳои ҷангеро, | weapon олат: coarse sense, the male organ
+- moderate | Jer 21:5 | дасти дарозшуда ва | дасти афрошта ва | outstretched arm: an arm that has grown long, comic
+- moderate | Jer 21:12 | ситамгар раҳо кунед, | ситамгар халос кунед, | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Jer 21:13 | водӣ, сахраи ҳамворӣ, | водӣ, харсанги ҳамворӣ, | rock сахра: heard as саҳро, desert
+- moderate | Jer 22:3 | ситамгар раҳо кунед; | ситамгар халос кунед; | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Jer 22:7 | бо олатҳои худ, | бо силоҳҳои худ, | weapon олат: coarse sense, the male organ
+- moderate | Jer 22:8 | ба ёри худ мегӯяд: | ба дигаре мегӯяд: | neighbour ёр: sweetheart, lover, friend
+- moderate | Jer 22:13 | месозад, ёри худро | месозад, ҳамсояи худро | neighbour ёр: sweetheart, lover, friend
+- moderate | Jer 22:24 | Зинда ҳастам Ман, — | Ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Jer 23:2 | онҳо боздид накардед; | онҳо ғамхорӣ накардед; | visit (paqad): God pays a visit
+- moderate | Jer 23:7 | намегӯянд: «Парвардигор зинда аст, ки | намегӯянд: «Ба ҳаёти Парвардигор қасам, ки | oath "as the LORD lives": "the LORD is alive", no oath heard
+- moderate | Jer 23:8 | балки: «Парвардигор зинда аст, ки | балки: «Ба ҳаёти Парвардигор қасам, ки | oath "as the LORD lives": "the LORD is alive", no oath heard
+- moderate | Jer 23:27 | ба ёри худ нақл | ба дигаре нақл | neighbour ёр: sweetheart, lover, friend
+- moderate | Jer 23:29 | ки сахраро майда | ки харсангро майда | rock сахра: heard as саҳро, desert
+- moderate | Jer 23:35 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: sweetheart, lover, friend
+- minor | Jer 24:6 | онҳоро бино мекунам | онҳоро обод мекунам | building people: people built like houses
+- minor | Jer 24:9 | меронам, таъна | меронам, мавриди таъна | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Jer 24:9 | меронам, мавриди таъна | меронам, мояи таъна | reproach таъна: one wording with the Psalms
+- moderate | Jer 25:6 | шумо бадӣ намекунам”. | шумо бало намерасонам”. | disaster from God бадӣ: wickedness
+- moderate | Jer 25:12 | барои ноадолатии онҳо, | барои гуноҳкории онҳо, | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 25:31 | ҳар ҷисм доварӣ | ҳар башар доварӣ | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Jer 27:5 | бозуи дарозшудаи Худ | бозуи афроштаи Худ | outstretched arm: an arm that has grown long, comic
+- moderate | Jer 27:22 | ки ба | ки онҳоро ба ¦ ба онҳо боздид кунам, — => ба ёд оварам, — | visit (paqad): God pays a visit
+- moderate | Jer 29:2 | ва ахтаҳо, мирони | ва хоҷасароён, мирони | eunuch ахта: a gelded animal
+- moderate | Jer 29:10 | шавад, ба | шавад, шуморо ба ¦ ба шумо боздид мекунам ва => ба ёд меоварам ва | visit (paqad): God pays a visit
+- minor | Jer 29:18 | ва таъна | ва мавриди таъна | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Jer 29:18 | ва мавриди таъна | ва мояи таъна | reproach таъна: one wording with the Psalms
+- moderate | Jer 29:23 | занони ёрони худ | занони ҳамсоягони худ | neighbour ёр: sweetheart, lover, friend
+- moderate | Jer 30:11 | инсоф тарбия мекунам ва | инсоф ҷазо медиҳам ва | discipline as judgment: God educates, brings up, where He punishes
+- moderate | Jer 30:14 | бисёрии ноадолатии ту, | бисёрии гуноҳкории ту, | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 30:15 | бисёрии ноадолатии ту, | бисёрии гуноҳкории ту, | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- minor | Jer 31:4 | боз бино мекунам, | боз обод мекунам, ¦ ва бино мешавӣ, => ва обод мешавӣ, | building people: people built like houses
+- moderate | Jer 31:27 | бо тухми одам | бо насли одам ¦ ва тухми ҳайвон => ва насли ҳайвон | seed тухм of men: coarse: egg, semen
+- moderate | Jer 31:30 | барои ноадолатии худ | барои гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 31:34 | ки ноадолатии онҳоро | ки гуноҳкории онҳоро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 31:34 | кас ёри худро | кас ҳамсояи худро | neighbour ёр: sweetheart, lover, friend
+- moderate | Jer 32:5 | ки ба | ки ӯро ба ¦ ба ӯ боздид кунам, — => ба ёд оварам, — | visit (paqad): God pays a visit
+- moderate | Jer 32:17 | бозуи дарозшудаи Худ | бозуи афроштаи Худ | outstretched arm: an arm that has grown long, comic
+- moderate | Jer 32:18 | ва ноадолатии падаронро | ва гуноҳкории падаронро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 32:21 | бозуи дарозшуда ва | бозуи афрошта ва | outstretched arm: an arm that has grown long, comic
+- moderate | Jer 32:27 | ҳар ҷисм ҳастам; | ҳар башар ҳастам; | all flesh ҳар ҷисм: every body, every physical object
+- minor | Jer 33:7 | аввал бино мекунам. | аввал обод мекунам. | building people: people built like houses
+- moderate | Jer 33:8 | тамоми ноадолатии онҳо, | тамоми гуноҳкории онҳо, ¦ ҳамаи ноадолатиҳои онҳоро, => ҳамаи гуноҳкориҳои онҳоро, | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 34:15 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: sweetheart, lover, friend
+- moderate | Jer 34:17 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: sweetheart, lover, friend
+- moderate | Jer 34:19 | Ерусалим, ахтаҳо ва | Ерусалим, хоҷасароён ва | eunuch ахта: a gelded animal
+- moderate | Jer 36:3 | ва ноадолатӣ ва | ва гуноҳкорӣ ва | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 36:31 | барои ноадолатии онҳо | барои гуноҳкории онҳо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 37:10 | меҷанганд, мезадед, ва | меҷанганд, шикаст медодед, ва | strike (armies, lands): a slap, a beating
+- moderate | Jer 38:7 | кушӣ, ахтае ки | кушӣ, хоҷасарое ки | eunuch ахта: a gelded animal
+- moderate | Jer 38:16 | гуфт: «Парвардигор зинда аст, ки | гуфт: «Ба ҳаёти Парвардигор қасам, ки | oath "as the LORD lives": "the LORD is alive", no oath heard
+- moderate | Jer 39:3 | сардори ахтаҳо, Нерҷал-Шарэсер, | сардори хоҷасароён, Нерҷал-Шарэсер, | eunuch ахта: a gelded animal
+- moderate | Jer 39:13 | сардори ахтаҳо, ва | сардори хоҷасароён, ва | eunuch ахта: a gelded animal
+- moderate | Jer 39:17 | рӯз раҳо мекунам, | рӯз халос мекунам, | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Jer 41:16 | ва ахтаҳоро, ки | ва хоҷасароёнро, ки | eunuch ахта: a gelded animal
+- minor | Jer 42:10 | шуморо бино мекунам | шуморо обод мекунам | building people: people built like houses
+- moderate | Jer 42:11 | ӯ раҳо кунам. | ӯ халос кунам. | deliver раҳо кардан: let go, abandon, not saved
+- minor | Jer 42:18 | ва таъна | ва мавриди таъна | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Jer 42:18 | ва мавриди таъна | ва мояи таъна | reproach таъна: one wording with the Psalms
+- moderate | Jer 43:11 | Мисрро мезанад: ҳар | Мисрро шикаст медиҳад: ҳар | strike (armies, lands): a slap, a beating
+- minor | Jer 44:8 | ва таъна | ва мавриди таъна | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Jer 44:8 | ва мавриди таъна | ва мояи таъна | reproach таъна: one wording with the Psalms
+- minor | Jer 44:12 | ва таъна | ва мавриди таъна | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Jer 44:12 | ва мавриди таъна | ва мояи таъна | reproach таъна: one wording with the Psalms
+- moderate | Jer 44:26 | гӯяд: “Худованд Парвардигор | гӯяд: “Ба ҳаёти Худованд Парвардигор ¦ Парвардигор зинда аст”. => Парвардигор қасам”. | oath "as the LORD lives": "the LORD is alive", no oath heard
+- moderate | Jer 45:5 | ҳар ҷисм бало | ҳар башар бало | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Jer 46:2 | Яҳудо, зад: | Яҳудо, шикаст дод: | strike (armies, lands): a slap, a beating
+- moderate | Jer 46:15 | Чаро зӯроварони ту | Чаро далерони ту | mighty зӯровар: bully, man of violence
+- moderate | Jer 46:18 | Зинда ҳастам Ман, — | Ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Jer 46:28 | инсоф тарбия мекунам ва | инсоф ҷазо медиҳам ва | discipline as judgment: God educates, brings up, where He punishes
+- moderate | Jer 47:1 | Ғаззаро зад. | Ғаззаро шикаст дод. | strike (armies, lands): a slap, a beating
+- minor | Jer 48:2 | Мӯоб ҳамд нест; | Мӯоб ситоиш нест; | praise of men and cities: the praise that belongs to God alone
+- moderate | Jer 48:28 | дар сахраҳо сокин | дар харсангҳо сокин | rock сахра: heard as саҳро, desert
+- minor | Jer 49:13 | ваҳм, таъна, | ваҳм, мавриди таъна, | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Jer 49:13 | ваҳм, мавриди таъна, | ваҳм, мояи таъна, | reproach таъна: one wording with the Psalms
+- moderate | Jer 49:16 | шикофҳои сахра сокинӣ, | шикофҳои харсанг сокинӣ, | rock сахра: heard as саҳро, desert
+- moderate | Jer 49:19 | Инак, ӯ мисли | Инак, касе мисли | who?: the LORD, or Edom, comes up like a lion
+- minor | Jer 49:25 | шаҳри ҳамд, шаҳри | шаҳри ситоиш, шаҳри | praise of men and cities: the praise that belongs to God alone
+- moderate | Jer 49:28 | онҳоро зад. Парвардигор | онҳоро шикаст дод. Парвардигор | strike (armies, lands): a slap, a beating
+- moderate | Jer 50:20 | — ноадолатии Исроилро | — гуноҳкории Исроилро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 50:25 | ва олатҳои ғазаби | ва силоҳҳои ғазаби | weapon олат: coarse sense, the male organ
+- moderate | Jer 50:44 | Инак, ӯ мисли | Инак, касе мисли | who?: the LORD, or Edom, comes up like a lion
+- moderate | Jer 51:6 | Дар ноадолатии он | Дар гуноҳкории он | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jer 51:25 | аз сахраҳо меғелонам | аз харсангҳо меғелонам | rock сахра: heard as саҳро, desert
+- minor | Jer 51:41 | ва ҳамди тамоми | ва ситоиши тамоми | praise of men and cities: the praise that belongs to God alone
+- moderate | Lam 1:3 | аст, оромгоҳ намеёбад; | аст, ҷои оромӣ намеёбад; | resting place оромгоҳ: tomb, mausoleum
+- serious | Lam 1:10 | ки ӯ дид, | ки Ерусалим дид, ¦ макони муқаддасаш даромаданд, => макони муқаддаси вай даромаданд, | who?: the enemy, last named, saw nations enter his own sanctuary
+- minor | Lam 1:15 | Яҳудоро, мисли дар | Яҳудоро, гӯё дар | мисли before a preposition: "like in", "like from", not a Tajik sentence
+- minor | Lam 2:7 | Парвардигор мисли дар | Парвардигор чунон ки дар | мисли before a preposition: "like in", "like from", not a Tajik sentence
+- moderate | Lam 2:14 | ва ноадолатии туро | ва гуноҳкории туро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Lam 2:15 | ту каф | ту кафро ба каф | clap the hands in scorn: they applaud Jerusalem
+- serious | Lam 2:18 | Дили онҳо ба | Дили қавм ба | who?: the enemies and rivals of verse 17 cried to the Lord
+- moderate | Lam 3:1 | Ӯ ҷабр дидааст. | Ӯ азоб дидааст. | afflict ҷабр with God as doer: God wrongs, tyrannises
+- moderate | Lam 3:33 | одамро ҷабр намедиҳад | одамро азоб намедиҳад | afflict ҷабр with God as doer: God wrongs, tyrannises
+- moderate | Lam 4:6 | Ва ноадолатии духтари | Ва гуноҳкории духтари | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Lam 4:13 | ва ноадолатиҳои коҳинони | ва гуноҳкориҳои коҳинони | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Lam 4:22 | Ҷазои ноадолатии ту | Ҷазои гуноҳкории ту ¦ намекунад. Ноадолатии туро, => намекунад. Гуноҳкории туро, | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Lam 5:7 | мо ноадолатиҳои онҳоро | мо бори гуноҳкориҳои онҳоро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Lam 5:8 | онҳо раҳо кунад. | онҳо халос кунад. | deliver раҳо кардан: let go, abandon, not saved
+- minor | Lam 5:11 | Ба занон дар | Занонро дар ¦ Сион таҷовуз карданд, => Сион беномус карданд, ¦ карданд, ба бокираҳо дар => карданд, бокираҳоро дар | transgress таҷовуз beside rape: the word for sin against God used of raping women
+- moderate | Ezk 3:10 | мегӯям, ба дили | мегӯям, дар дили ¦ худ бигир ва => худ ҷой деҳ ва | ба дил гирифтан: take offence
+- moderate | Ezk 3:18 | дар ноадолатии худ | дар гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 3:19 | дар ноадолатии худ | дар гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 4:4 | мехобӣ, ноадолатии онҳоро | мехобӣ, бори гуноҳкории онҳоро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 4:4 | ва ноадолатии хонадони | ва гуноҳкории хонадони | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 4:5 | ва ноадолатии хонадони | ва бори гуноҳкории хонадони | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 4:5 | солҳои ноадолатии онҳоро | солҳои гуноҳкории онҳоро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 4:6 | ва ноадолатии хонадони | ва бори гуноҳкории хонадони | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 4:17 | дар ноадолатии худ | дар гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 5:11 | ин, зинда ҳастам Ман, — | ин, ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- minor | Ezk 5:14 | ва таъна | ва мавриди таъна | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Ezk 5:14 | ва мавриди таъна | ва мояи таъна | reproach таъна: one wording with the Psalms
+- minor | Ezk 5:15 | туянд, таъна | туянд, мавриди таъна | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Ezk 5:15 | туянд, мавриди таъна | туянд, мояи таъна | reproach таъна: one wording with the Psalms
+- moderate | Ezk 7:13 | дар ноадолатии худ | дар гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 7:16 | барои ноадолатии худ. | барои гуноҳкории худ. | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 7:19 | пешпои ноадолатии онҳо | пешпои гуноҳкории онҳо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 8:14 | барои Таммуз | барои бути Таммуз | idol: women weep for the month of July
+- moderate | Ezk 9:9 | гуфт: «Ноадолатии хонадони | гуфт: «Гуноҳкории хонадони | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 12:14 | ҳастанд, ёрони ӯ | ҳастанд, ёварони ӯ | neighbour ёр: sweetheart, lover, friend
+- moderate | Ezk 13:21 | шумо раҳо мекунам, | шумо халос мекунам, | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Ezk 13:23 | шумо раҳо мекунам; | шумо халос мекунам; | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Ezk 14:3 | пешпои ноадолатии худро | пешпои гуноҳкории худро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 14:4 | пешпои ноадолатии худро | пешпои гуноҳкории худро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 14:7 | пешпои ноадолатии худро | пешпои гуноҳкории худро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 14:10 | ҷазои ноадолатии худро | ҷазои гуноҳкории худро ¦ мебардоранд: ноадолатии пурсанда => мебардоранд: гуноҳкории пурсанда ¦ мисли ноадолатии пайғамбар => мисли гуноҳкории пайғамбар | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 14:16 | бошанд, зинда ҳастам Ман, — | бошанд, ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 14:18 | бошанд, зинда ҳастам Ман, — | бошанд, ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 14:20 | бошанд, зинда ҳастам Ман, — | бошанд, ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 16:48 | Зинда ҳастам Ман, — | Ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 16:49 | Инак, ноадолатии хоҳарат | Инак, гуноҳкории хоҳарат | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 16:53 | бармегардонам, асирии Садӯм | бармегардонам, асирони Садӯм ¦ ва асирии Сомария => ва асирони Сомария ¦ ва асирии асирони => ва асирони | who?: God brings back the captivity of Sodom, not the captives
+- moderate | Ezk 17:3 | нӯги арзро | нӯги дарахти арзро | cedar арз: land, or a petition
+- moderate | Ezk 17:16 | Зинда ҳастам Ман, — | Ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 17:19 | мегӯяд: Зинда ҳастам Ман, ки | мегӯяд: Ба ҳаёти Худ қасам, ки | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 17:22 | нӯги арзи | нӯги дарахти арзи | cedar арз: land, or a petition
+- moderate | Ezk 17:23 | ва арзи | ва дарахти арзи | cedar арз: land, or a petition
+- moderate | Ezk 18:3 | Зинда ҳастам Ман, — | Ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 18:6 | зани ёри худро | зани ҳамсояи худро | neighbour ёр: sweetheart, lover, friend
+- moderate | Ezk 18:11 | зани ёри худро | зани ҳамсояи худро | neighbour ёр: sweetheart, lover, friend
+- moderate | Ezk 18:15 | зани ёри худро | зани ҳамсояи худро | neighbour ёр: sweetheart, lover, friend
+- moderate | Ezk 18:17 | барои ноадолатии падараш | барои гуноҳкории падараш | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 18:18 | барои ноадолатии худ | барои гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 18:19 | писар ноадолатии падарро | писар бори гуноҳкории падарро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 18:20 | писар ноадолатии падарро | писар бори гуноҳкории падарро ¦ падар ноадолатии писарро => падар бори гуноҳкории писарро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 18:30 | то ноадолатӣ барои | то гуноҳкорӣ барои | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 20:3 | омадаед? Зинда ҳастам Ман, ки | омадаед? Ба ҳаёти Худ қасам, ки | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 20:31 | Исроил? Зинда ҳастам Ман, — | Исроил? Ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 20:33 | Зинда ҳастам Ман, — | Ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 20:33 | бозуи дарозшуда ва | бозуи афрошта ва | outstretched arm: an arm that has grown long, comic
+- moderate | Ezk 20:34 | бозуи дарозшуда ва | бозуи афрошта ва | outstretched arm: an arm that has grown long, comic
+- moderate | Ezk 20:40 | ҷо эҳсонҳои шумо | ҷо ҳадияҳои бардоштании шумо | contribution эҳсон: alms, a memorial feast
+- moderate | Ezk 20:48 | ҳар ҷисм мебинад, | ҳар башар мебинад, | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Ezk 21:4 | ҳар ҷисм аз | ҳар башар аз | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Ezk 21:5 | ҳар ҷисм медонад, | ҳар башар медонад, | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Ezk 21:14 | ояд, шамшери кушташудагон; ин | ояд, шамшер барои куштан; ин | whose sword?: the sword that belonged to the slain
+- moderate | Ezk 21:23 | ӯ ноадолатиро ба | ӯ гуноҳкориро ба | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 21:24 | Чунки ноадолатии худро | Чунки гуноҳкории худро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- minor | Ezk 21:27 | ки соҳиби доварӣ | ки Он ки доварӣ ¦ доварӣ биёяд, => доварӣ аз они Ӯст, биёяд, | who?: an owner of the court
+- minor | Ezk 22:4 | халқҳо таъна | халқҳо мавриди таъна ¦ заминҳо масхара => заминҳо мавриди масхара | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Ezk 22:4 | халқҳо мавриди таъна | халқҳо мояи таъна ¦ заминҳо мавриди масхара => заминҳо мояи масхара | reproach таъна: one wording with the Psalms
+- moderate | Ezk 22:11 | зани ёри худ | зани ҳамсояи худ | neighbour ёр: sweetheart, lover, friend
+- moderate | Ezk 22:12 | аз ёри худ | аз ҳамсояи худ | neighbour ёр: sweetheart, lover, friend
+- moderate | Ezk 24:23 | аз ноадолатиҳои худ | аз гуноҳкориҳои худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 27:5 | сохтанд; арзро | сохтанд; дарахти арзро | cedar арз: land, or a petition
+- minor | Ezk 27:7 | ва арғувон аз | ва бунафш аз | purple / scarlet: scarlet for purple
+- minor | Ezk 27:16 | фирӯза, арғувон, гулдӯзӣ, | фирӯза, матои бунафш, гулдӯзӣ, | purple / scarlet: scarlet for purple
+- moderate | Ezk 27:29 | ки бел мезананд, | ки бели киштӣ мезананд, | row: all who dig with spades
+- moderate | Ezk 28:18 | бисёрии ноадолатиҳои худ, | бисёрии гуноҳкориҳои худ, | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 29:16 | ки ноадолатиро ба | ки гуноҳкориро ба | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 31:3 | Ашшур арзе | Ашшур дарахти арзе | cedar арз: land, or a petition
+- moderate | Ezk 32:12 | шамшерҳои зӯроварон меафтонам; | шамшерҳои далерон меафтонам; | mighty зӯровар: bully, man of violence
+- moderate | Ezk 32:21 | Пурзӯртарини зӯроварон аз | Пурзӯртарини далерон аз | mighty зӯровар: bully, man of violence
+- moderate | Ezk 32:27 | ва ноадолатиҳои онҳо | ва гуноҳкориҳои онҳо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 32:27 | бо зӯровароне ки | бо далероне ки ¦ даҳшати зӯроварон дар => даҳшати далерон дар | mighty зӯровар: bully
+- moderate | Ezk 33:6 | барои ноадолатии худ | барои гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 33:8 | барои ноадолатии худ | барои гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 33:9 | барои ноадолатии худ | барои гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 33:11 | бигӯ: Зинда ҳастам Ман, — | бигӯ: Ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 33:21 | «Шаҳр зада шуд!» | «Шаҳр шикаст хӯрд!» | strike (armies, lands): a slap, a beating
+- moderate | Ezk 33:26 | зани ёри худро | зани ҳамсояи худро | neighbour ёр: sweetheart, lover, friend
+- moderate | Ezk 33:27 | мегӯяд: Зинда ҳастам Ман, ки | мегӯяд: Ба ҳаёти Худ қасам, ки | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 34:8 | Зинда ҳастам Ман, — | Ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 34:10 | онҳо раҳо мекунам, | онҳо халос мекунам, | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Ezk 34:12 | шудаанд, раҳо мекунам. | шудаанд, халос мекунам. | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Ezk 34:16 | ва зӯроварро нобуд | ва пурзӯрро нобуд | mighty зӯровар: bully, man of violence
+- moderate | Ezk 34:27 | буданд, раҳо кунам. | буданд, халос кунам. | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Ezk 35:6 | ин, зинда ҳастам Ман, — | ин, ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 35:11 | ин, зинда ҳастам Ман, — | ин, ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- moderate | Ezk 36:31 | барои ноадолатиҳои худ | барои гуноҳкориҳои худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 36:33 | ҳамаи ноадолатиҳои шумо | ҳамаи гуноҳкориҳои шумо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 39:18 | Гӯшти зӯроваронро мехӯред | Гӯшти далеронро мехӯред | mighty зӯровар: bully, man of violence
+- moderate | Ezk 39:20 | аз зӯроварон ва | аз далерон ва | mighty зӯровар: bully, man of violence
+- moderate | Ezk 39:23 | барои ноадолатии худ | барои гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 39:25 | Худ рашк мебарам. | Худ ғайрат мекунам. | zealous / jealous for: God envies
+- moderate | Ezk 40:1 | шаҳр зада шуд, маҳз | шаҳр шикаст хӯрд, маҳз | strike (armies, lands): a slap, a beating
+- serious | Ezk 43:7 | Ва ба | Ва Парвардигор ба | who speaks?: the guide standing beside Ezekiel calls the temple his own throne
+- moderate | Ezk 43:10 | аз ноадолатиҳои худ | аз гуноҳкориҳои худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 44:10 | ҷазои ноадолатии худро | ҷазои гуноҳкории худро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 44:12 | пешпои ноадолатӣ шуданд, | пешпои гуноҳкорӣ шуданд, ¦ ҷазои ноадолатии худро => ҷазои гуноҳкории худро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Ezk 44:30 | ҳар эҳсони ҳар | ҳар ҳадияи ҳар ¦ ҳамаи эҳсонҳои шумо => ҳамаи ҳадияҳои шумо | contribution эҳсон: alms, a memorial feast
+- moderate | Ezk 45:1 | Парвардигор эҳсон, ҳиссаи | Парвардигор ҳадия, ҳиссаи | contribution эҳсон: alms, a memorial feast
+- moderate | Ezk 45:6 | паҳлӯи эҳсони муқаддас, | паҳлӯи ҳадияи муқаддас, | contribution эҳсон: alms, a memorial feast
+- moderate | Ezk 45:7 | тарафи эҳсони муқаддас | тарафи ҳадияи муқаддас ¦ рӯи эҳсони муқаддас => рӯи ҳадияи муқаддас | contribution эҳсон: alms, a memorial feast
+- moderate | Ezk 45:13 | аст эҳсоне ки | аст ҳадияе ки | contribution эҳсон: alms, a memorial feast
+- moderate | Ezk 45:16 | ин эҳсонро ба | ин ҳадияро ба | contribution эҳсон: alms, a memorial feast
+- moderate | Ezk 48:8 | ғарб, эҳсоне мебошад, | ғарб, ҳадияе мебошад, | contribution эҳсон: alms, a memorial feast
+- moderate | Ezk 48:10 | ин эҳсони муқаддас | ин ҳадияи муқаддас | contribution эҳсон: alms, a memorial feast
+- moderate | Ezk 48:12 | онҳо эҳсон аз | онҳо ҳадия аз ¦ аз эҳсони замин, => аз ҳадияи замин, | contribution эҳсон: alms, a memorial feast
+- moderate | Ezk 48:18 | баробари эҳсони муқаддас | баробари ҳадияи муқаддас ¦ баробари эҳсони муқаддас => баробари ҳадияи муқаддас | contribution эҳсон: alms, a memorial feast
+- moderate | Ezk 48:20 | Тамоми эҳсон бисту | Тамоми ҳадия бисту ¦ мебошад; эҳсони муқаддасро => мебошад; ҳадияи муқаддасро | contribution эҳсон: alms, a memorial feast
+- moderate | Ezk 48:21 | тарафи эҳсони муқаддас | тарафи ҳадияи муқаддас ¦ зирои эҳсон то => зирои ҳадия то ¦ ва эҳсони муқаддас => ва ҳадияи муқаддас | contribution эҳсон: alms, a memorial feast
+- serious | Dan 1:2 | дасти ӯ супорид; | дасти Набукаднесар супорид; | who?: the Lord Himself carried them to Shinar, to the house of his god
+- moderate | Dan 1:3 | сардори ахтаҳои худ, | сардори хоҷасароёни худ, | eunuch ахта: a gelded animal
+- moderate | Dan 1:7 | сардори ахтаҳо ба | сардори хоҷасароён ба | eunuch ахта: a gelded animal
+- moderate | Dan 1:8 | сардори ахтаҳо хоҳиш | сардори хоҷасароён хоҳиш | eunuch ахта: a gelded animal
+- moderate | Dan 1:9 | сардори ахтаҳо меҳр | сардори хоҷасароён меҳр | eunuch ахта: a gelded animal
+- moderate | Dan 1:10 | сардори ахтаҳо ба | сардори хоҷасароён ба | eunuch ахта: a gelded animal
+- moderate | Dan 1:11 | сардори ахтаҳо бар | сардори хоҷасароён бар | eunuch ахта: a gelded animal
+- moderate | Dan 1:18 | сардори ахтаҳо онҳоро | сардори хоҷасароён онҳоро | eunuch ахта: a gelded animal
+- moderate | Dan 2:14 | Арюх, сардори | Арюх, ки сардори ¦ посбонони подшоҳ, ки барои => посбонони подшоҳ буд ва барои | who?: the king himself had gone out to kill the wise men
+- moderate | Dan 3:15 | ман раҳо кунад?» | ман халос кунад?» | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Dan 3:17 | сӯзон раҳо кунад, | сӯзон халос кунад, ¦ подшоҳ, раҳо мекунад. => подшоҳ, халос мекунад. | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Dan 3:20 | мардони зӯровари лашкари | мардони далери лашкари | mighty зӯровар: bully, man of violence
+- moderate | Dan 3:28 | карданд, раҳо кард; | карданд, халос кард; | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Dan 3:29 | чунин раҳо карда | чунин халос карда | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Dan 4:12 | ҳар ҷисм аз | ҳар ҷондор аз | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Dan 4:27 | ва ноадолатиҳои худро | ва гуноҳкориҳои худро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- minor | Dan 4:37 | ҳамд мегӯям | ҳамд ва ситоиш мегӯям ¦ мегӯям ва баланд ва => мегӯям ва | exalt: broken sentence
+- minor | Dan 5:7 | либоси арғувонӣ мепӯшад, | либоси бунафш мепӯшад, | purple / scarlet: scarlet for purple
+- minor | Dan 5:16 | либоси арғувонӣ мепӯшӣ, | либоси бунафш мепӯшӣ, | purple / scarlet: scarlet for purple
+- minor | Dan 5:23 | Балки худро | Аммо худро | "but" at the head: perhaps
+- minor | Dan 5:29 | либоси арғувонӣ пӯшонданд | либоси бунафш пӯшонданд | purple / scarlet: scarlet for purple
+- moderate | Dan 5:31 | Ва Дороӣи модӣ, | Ва Доро, марди модӣ, | Darius Дороӣ: wealth, property
+- moderate | Dan 6:1 | Ба Дороӣ писанд | Ба Доро писанд | Darius Дороӣ: wealth, property: "the second year of wealth"
+- moderate | Dan 6:6 | подшоҳ Дороӣ, то | подшоҳ Доро, то | Darius Дороӣ: wealth, property: "the second year of wealth"
+- moderate | Dan 6:9 | подшоҳ Дороӣ навишта | подшоҳ Доро навишта | Darius Дороӣ: wealth, property: "the second year of wealth"
+- moderate | Dan 6:14 | ба раҳо кардани | ба халос кардани | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Dan 6:16 | туро раҳо кунад!» | туро халос кунад!» | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Dan 6:20 | шерон раҳо карда | шерон халос карда | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Dan 6:25 | гоҳ Дороӣи подшоҳ | гоҳ подшоҳ ¦ подшоҳ ба => подшоҳ Доро ба | Darius Дороӣ: wealth, property: "the second year of wealth"
+- moderate | Dan 6:27 | Ӯ раҳо мекунад ва | Ӯ наҷот медиҳад ва ¦ халос менамояд ва => халос мекунад ва | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Dan 6:27 | шерон раҳо кардааст». | шерон халос кардааст». | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Dan 6:28 | подшоҳии Дороӣ ва | подшоҳии Доро ва | Darius Дороӣ: wealth, property: "the second year of wealth"
+- moderate | Dan 8:4 | он раҳо кунад; | он халос кунад; | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Dan 8:7 | он раҳо кунад. | он халос кунад. | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Dan 8:24 | ва зӯроварон ва | ва тавоноён ва | mighty зӯровар: bully, man of violence
+- moderate | Dan 9:1 | якуми Дороӣ писари | якуми Доро, писари | Darius Дороӣ: wealth, property
+- moderate | Dan 9:5 | ва ноадолатӣ кардем | ва каҷрафторӣ кардем | committed iniquity: we were unjust to men
+- moderate | Dan 9:13 | аз ноадолатиҳои худ | аз гуноҳкориҳои худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Dan 9:16 | ва ноадолатиҳои падарони | ва гуноҳкориҳои падарони | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- minor | Dan 9:16 | мо таъна | мо мавриди таъна | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Dan 9:16 | мо мавриди таъна | мо мояи таъна | reproach таъна: one wording with the Psalms
+- moderate | Dan 9:24 | барои ноадолатӣ кафорат | барои гуноҳкорӣ кафорат | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Dan 9:27 | маъбад нафрати харобкунанда | маъбад чизи нафратангези харобкунанда | abomination of desolation: a destroying hatred, not a thing
+- moderate | Dan 11:1 | якуми Дороӣи модӣ истодам, | якуми Доро, марди модӣ, истодам, | Darius Дороӣ: wealth, property
+- moderate | Dan 11:3 | подшоҳи зӯроваре бармехезад | подшоҳи тавоное бармехезад | mighty зӯровар: bully, man of violence
+- moderate | Dan 11:31 | ва нафрати харобкунандаро | ва чизи нафратангези харобкунандаро | abomination of desolation: a destroying hatred, not a thing
+- minor | Dan 11:35 | онҳо гудохта | онҳо чун нуқра гудохта | refine: people melted down
+- minor | Dan 12:10 | ва гудохта | ва чун нуқра гудохта | refine: people melted down
+- moderate | Dan 12:11 | ва нафрати харобкунанда | ва чизи нафратангези харобкунанда | abomination of desolation: a destroying hatred, not a thing
+- moderate | Hos 2:10 | Ман раҳо намекунад. | Ман халос намекунад. | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Hos 4:1 | на ростӣ ҳаст | на садоқат ҳаст | truth beside steadfast love: truth in the sense of not lying
+- moderate | Hos 4:8 | ба ноадолатии онҳо | ба гуноҳкории онҳо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Hos 4:15 | нахӯред: «Парвардигор зинда аст!» | нахӯред: «Ба ҳаёти Парвардигор қасам!» | oath "as the LORD lives": "the LORD is alive", no oath heard
+- moderate | Hos 5:2 | онҳоро тарбия мекунам. | онҳоро ҷазо медиҳам. | discipline as judgment: God educates, brings up, where He punishes
+- moderate | Hos 5:5 | аз ноадолатии худ | аз гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Hos 5:14 | ва раҳокунандае намебошад. | ва халоскунандае намебошад. | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Hos 7:1 | диҳам, ноадолатии Эфроим | диҳам, гуноҳкории Эфроим | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Hos 7:12 | онҳоро тарбия мекунам. | онҳоро ҷазо медиҳам. | discipline as judgment: God educates, brings up, where He punishes
+- moderate | Hos 7:13 | ки аз Ман | ки бар зидди Ман ¦ Ман таҷовуз карданд! => Ман исён карданд! | transgress таҷовуз beside rape: rape: women are "transgressed against" with the word used for sin against God
+- moderate | Hos 8:13 | акнун ноадолатии онҳоро | акнун гуноҳкории онҳоро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Hos 9:2 | онҳоро фиреб медиҳад. | онҳоро ноумед мекунад. | sense: the new wine tricks them
+- moderate | Hos 9:7 | бисёрии ноадолатии ту | бисёрии гуноҳкории ту | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Hos 9:9 | Ӯ ноадолатии онҳоро | Ӯ гуноҳкории онҳоро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Hos 10:5 | ки он аз | ки ҷалол аз ¦ он ба => он дур шуда, ба | who?: five times "it": nothing told apart
+- moderate | Hos 10:9 | бар писарони | бар зидди писарони | against whom?: the war upon the sons of injustice did not reach "them"
+- moderate | Hos 10:10 | ду ноадолатии худ | ду гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Hos 10:10 | онҳоро тарбия мекунам; ва | онҳоро ҷазо медиҳам; ва | discipline as judgment: God educates, brings up, where He punishes
+- moderate | Hos 10:13 | бисёрии зӯроварони худ | бисёрии далерони худ | mighty зӯровар: bully, man of violence
+- moderate | Hos 11:4 | сӯи ӯ хам | сӯи онҳо хам ¦ шуда, ӯро хӯрондам. => шуда, онҳоро хӯрондам. | who?: He fed the one who lifts the yoke
+- moderate | Hos 13:12 | Ноадолатии Эфроим | Гуноҳкории Эфроим | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Hos 14:1 | аз ноадолатии худ | аз гуноҳкории худ | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Hos 14:2 | «Тамоми ноадолатиро бардор | «Тамоми гуноҳкориро бардор | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Jol 2:7 | Мисли зӯроварон медаванд, | Мисли далерон медаванд, | mighty зӯровар: bully, man of violence
+- minor | Jol 2:17 | Худро таъна | Худро мавриди таъна | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Jol 2:17 | Худро мавриди таъна | Худро мояи таъна | reproach таъна: one wording with the Psalms
+- moderate | Jol 2:18 | Худ рашк бурд ва | Худ ғайрат кард ва | zealous / jealous for: God envies
+- minor | Jol 2:19 | халқҳо таъна | халқҳо мавриди таъна | reproach таъна: "you become an insult", a word and not an object of reproach
+- minor | Jol 2:19 | халқҳо мавриди таъна | халқҳо мояи таъна | reproach таъна: one wording with the Psalms
+- moderate | Jol 2:28 | ҳар ҷисм мерезам; | ҳар башар мерезам; | all flesh ҳар ҷисм: every body, every physical object
+- minor | Jol 2:32 | Парвардигорро бихонад, | Парвардигорро ба ёрӣ бихонад, | call on the name: read or say the name
+- moderate | Jol 3:9 | гардонед, зӯроваронро барангезед! | гардонед, далеронро барангезед! | mighty зӯровар: bully, man of violence
+- moderate | Jol 3:9 | кунед: Ҷангро муқаддас гардонед, далеронро | кунед: Ба ҷанг омода шавед, далеронро | sanctify war: make war holy
+- moderate | Jol 3:10 | «Ман зӯровар ҳастам». | «Ман тавоно ҳастам». | mighty зӯровар: bully, man of violence
+- moderate | Jol 3:11 | шавед! Зӯроварони Худро, | шавед! Далерони Худро, | mighty зӯровар: bully, man of violence
+- serious | Amo 1:3 | ҷазоро барнамегардонам, чунки | ҷазоро бекор намекунам, чунки | "I will not turn back the punishment": God will not repay, will leave unpunished: the opposite
+- moderate | Amo 1:5 | дорандаи асоро аз | дорандаи асои подшоҳиро аз | sceptre: a man holding a walking-stick, not a ruler
+- serious | Amo 1:6 | ҷазоро барнамегардонам, чунки | ҷазоро бекор намекунам, чунки | "I will not turn back the punishment": God will not repay, will leave unpunished: the opposite
+- moderate | Amo 1:8 | дорандаи асоро аз | дорандаи асои подшоҳиро аз | sceptre: a man holding a walking-stick, not a ruler
+- serious | Amo 1:9 | ҷазоро барнамегардонам, чунки | ҷазоро бекор намекунам, чунки | "I will not turn back the punishment": God will not repay, will leave unpunished: the opposite
+- serious | Amo 1:11 | ҷазоро барнамегардонам, чунки | ҷазоро бекор намекунам, чунки | "I will not turn back the punishment": God will not repay, will leave unpunished: the opposite
+- serious | Amo 1:13 | ҷазоро барнамегардонам, чунки | ҷазоро бекор намекунам, чунки | "I will not turn back the punishment": God will not repay, will leave unpunished: the opposite
+- serious | Amo 2:1 | ҷазоро барнамегардонам, чунки | ҷазоро бекор намекунам, чунки | "I will not turn back the punishment": God will not repay, will leave unpunished: the opposite
+- serious | Amo 2:4 | ҷазоро барнамегардонам, чунки | ҷазоро бекор намекунам, чунки | "I will not turn back the punishment": God will not repay, will leave unpunished: the opposite
+- serious | Amo 2:6 | ҷазоро барнамегардонам, чунки | ҷазоро бекор намекунам, чунки | "I will not turn back the punishment": God will not repay, will leave unpunished: the opposite
+- moderate | Amo 2:9 | баландии арзҳо буд | баландии дарахтони арз буд | cedar арз: land, or a petition
+- moderate | Amo 2:14 | ва зӯровар ҷони | ва далер ҷони | mighty зӯровар: bully, man of violence
+- moderate | Amo 2:16 | ва далертарини зӯроварон дар | ва ҷасуртарини далерон дар | mighty зӯровар: bully, man of violence
+- moderate | Amo 3:2 | ҳамаи ноадолатиҳои шумо | ҳамаи гуноҳкориҳои шумо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Amo 5:9 | бар зӯровар меоварад, | бар пурзӯр меоварад, | mighty зӯровар: bully, man of violence
+- moderate | Amo 6:12 | бар сахра медаванд? | бар харсанг медаванд? | rock сахра: heard as саҳро, desert
+- moderate | Amo 8:14 | мегӯянд: «худои ту | мегӯянд: «Ба ҳаёти худои ту ¦ ту зинда аст, эй => ту қасам, эй ¦ ва: «Роҳи Беэр-Шебаъ => ва: «Ба роҳи Беэр-Шебаъ ¦ Беэр-Шебаъ зинда аст!» — => Беэр-Шебаъ қасам!» — | oath "as the LORD lives": "the LORD is alive", no oath heard
+- moderate | Amo 9:5 | замин мерасад, ва | замин даст мерасонад, ва | touch: who arrives at the earth
+- moderate | Oba 1:3 | шикофҳои сахра сокинӣ, | шикофҳои харсанг сокинӣ, | rock сахра: heard as саҳро, desert
+- moderate | Oba 1:9 | Ва зӯроварони ту, | Ва далерони ту, | mighty зӯровар: bully, man of violence
+- moderate | Jon 1:13 | мардон сахт | мардон киштиро сахт ¦ сахт бел => сахт бо бел ¦ бел мезаданд, то => бел меронданд, то | row: they were digging hard with spades
+- moderate | Jon 4:6 | нороҳатиаш раҳо кунад; | нороҳатиаш халос кунад; | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Mic 3:5 | намегузорад, ҷангро муқаддас мегардонанд, чунин | намегузорад, ба ҷанг омода мешаванд, чунин | sanctify war: make war holy
+- moderate | Mic 4:10 | ҷо раҳо мешавӣ; | ҷо халос мешавӣ; | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Mic 5:6 | Ашшур раҳо мекунад, | Ашшур халос мекунад, | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Mic 5:8 | ва раҳокунандае нест. | ва халоскунандае нест. | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Mic 6:4 | ғуломӣ фидия дода озод | ғуломӣ озод | redeem, of the exodus: God paid Pharaoh a ransom
+- moderate | Mic 7:5 | Ба ёр бовар | Ба ҳамсоя бовар | neighbour ёр: sweetheart, lover, friend
+- moderate | Mic 7:18 | ки ноадолатиро мебахшад | ки гуноҳкориро мебахшад | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- minor | Mic 7:18 | Худро то | Худро на то ¦ нигоҳ намедорад, зеро => нигоҳ медорад, зеро | for ever with a negative: will never be / keep, not "not for ever"
+- moderate | Mic 7:19 | мекунад; ноадолатиҳои моро | мекунад; гуноҳкориҳои моро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Mic 7:20 | Яъқуб ростӣ, ба | Яъқуб садоқат, ба | truth beside steadfast love: truth in the sense of not lying
+- moderate | Nam 1:2 | Худои рашкбаранда ва | Худои рашкин ва | zealous / jealous for: God envies
+- moderate | Nam 1:6 | ва сахраҳо аз | ва харсангҳо аз | rock сахра: heard as саҳро, desert
+- serious | Nam 1:14 | бораи ту амр | бораи ту, эй Наинаво, амр | to whom?: Judah, comforted in 1:12-13, is told that her name will end and her grave is dug
+- serious | Nam 2:1 | зидди ту баромадааст; | зидди ту, эй Наинаво, баромадааст; | to whom?: the scatterer comes against Judah, just promised peace
+- moderate | Nam 2:3 | Сипари зӯроварони ӯ | Сипари далерони ӯ ¦ мардони далер либоси => мардони ҷасур либоси | mighty зӯровар: bully, man of violence
+- moderate | Hab 1:15 | Ҳамаи онҳоро | Душман ҳамаи онҳоро ¦ бо шаст мебарорад, => бо қармоқ мебарорад, | who?: no doer; шаст is heard as sixty
+- moderate | Hab 2:15 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: sweetheart, lover, friend
+- moderate | Hab 3:9 | шуд; тирҳоро бо қасамҳо хондӣ. Селоҳ. | шуд; тирҳои бисёрро талаб кардӣ. Селоҳ. | sense: You called the arrows with oaths: no sense
+- moderate | Hab 3:14 | сари зӯроварони ӯро | сари ҷанговарони ӯро | mighty зӯровар: bully, man of violence
+- moderate | Zep 1:14 | Парвардигор! Зӯровар он | Парвардигор! Далер он | mighty зӯровар: bully, man of violence
+- moderate | Zep 1:18 | Парвардигор раҳо карда | Парвардигор халос карда | deliver раҳо кардан: let go, abandon, not saved
+- moderate | Zep 2:9 | ин, зинда ҳастам Ман, — | ин, ба ҳаёти Худ қасам, — | oath of God "as I live": "I am alive", a bare statement, the oath not heard
+- minor | Zep 3:9 | Парвардигорро бихонанд | Парвардигорро ба ёрӣ бихонанд | call on the name: read or say the name
+- moderate | Zep 3:11 | онҳо аз Ман | онҳо бар зидди Ман ¦ Ман таҷовуз кардӣ, => Ман исён кардӣ, | transgress таҷовуз beside rape: rape: women are "transgressed against" with the word used for sin against God
+- moderate | Zep 3:15 | аз бадӣ наметарсӣ. | аз бало наметарсӣ. | disaster from God бадӣ: wickedness
+- moderate | Zep 3:17 | туст, зӯроваре ки | туст, Тавоное ки | mighty зӯровар: bully, man of violence
+- minor | Zep 3:19 | шармандагиашон ҳамд ва | шармандагиашон ситоиш ва | praise of men and cities: the praise that belongs to God alone
+- minor | Zep 3:20 | ва ҳамд мегардонам, | ва ситоиш мегардонам, | praise of men and cities: the praise that belongs to God alone
+- moderate | Hag 1:1 | дуюми Дороӣи подшоҳ, дар | дуюми подшоҳ Доро, дар | Darius Дороӣ: wealth, property: "the second year of wealth"
+- moderate | Hag 1:1 | ба Зерубобил | ба ҳокими Яҳудо Зерубобил ¦ писари Шеалтиил, ҳокими Яҳудо, ва => писари Шеалтиил ва ¦ ба Еҳӯшуаъ => ба саркоҳин Еҳӯшуаъ ¦ писари Еҳӯсодоқ, саркоҳин, омада, => писари Еҳӯсодоқ омада, | title after a father's name: Shealtiel the governor, Jehozadak the high priest
+- moderate | Hag 1:12 | ва Еҳӯшуаъ | ва саркоҳин Еҳӯшуаъ ¦ писари Еҳӯсодоқ, саркоҳин, ва => писари Еҳӯсодоқ ва | title after a father's name: Shealtiel the governor, Jehozadak the high priest
+- moderate | Hag 1:14 | рӯҳи Зерубобил | рӯҳи ҳокими Яҳудо Зерубобил ¦ писари Шеалтиил, ҳокими Яҳудо, ва => писари Шеалтиил ва ¦ рӯҳи Еҳӯшуаъ => рӯҳи саркоҳин Еҳӯшуаъ ¦ писари Еҳӯсодоқ, саркоҳин, ва => писари Еҳӯсодоқ ва | title after a father's name: Shealtiel the governor, Jehozadak the high priest
+- moderate | Hag 1:15 | дуюми Дороӣи подшоҳ. | дуюми подшоҳ Доро. | Darius Дороӣ: wealth, property: "the second year of wealth"
+- moderate | Hag 2:2 | Ба Зерубобил | Ба ҳокими Яҳудо Зерубобил ¦ писари Шеалтиил, ҳокими Яҳудо, ва => писари Шеалтиил ва ¦ ба Еҳӯшуаъ => ба саркоҳин Еҳӯшуаъ ¦ писари Еҳӯсодоқ, саркоҳин, ва => писари Еҳӯсодоқ ва | title after a father's name: Shealtiel the governor, Jehozadak the high priest
+- moderate | Hag 2:4 | эй Еҳӯшуаъ | эй саркоҳин Еҳӯшуаъ ¦ Еҳӯсодоқ, саркоҳин, ва => Еҳӯсодоқ, ва | title after a father's name: Shealtiel the governor, Jehozadak the high priest
+- moderate | Hag 2:10 | дуюми Дороӣ, каломи | дуюми Доро, каломи | Darius Дороӣ: wealth, property: "the second year of wealth"
+- moderate | Zec 1:1 | дуюми Дороӣ, каломи | дуюми Доро, каломи | Darius Дороӣ: wealth, property: "the second year of wealth"
+- moderate | Zec 1:7 | дуюми Дороӣ, каломи | дуюми Доро, каломи | Darius Дороӣ: wealth, property: "the second year of wealth"
+- moderate | Zec 1:14 | бо рашки бузург | бо ғайрати бузург ¦ бузург рашк мебарам. => бузург ғайрат мекунам. | zealous / jealous for: God envies
+- moderate | Zec 1:15 | ба бадӣ ёрӣ | ба бало ёрӣ | disaster from God бадӣ: wickedness
+- moderate | Zec 2:13 | эй ҳар ҷисм, зеро | эй тамоми инсоният, зеро | all flesh ҳар ҷисм: every body, every physical object
+- moderate | Zec 3:4 | «Бубин, ноадолатии туро | «Бубин, гуноҳкории туро | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Zec 3:9 | ва ноадолатии он | ва гуноҳкории он | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Zec 3:10 | яке ёри худро | яке ҳамсояи худро | neighbour ёр: sweetheart, lover, friend
+- moderate | Zec 5:6 | аст ноадолатии онҳо | аст гуноҳкории онҳо | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Zec 6:11 | сари Еҳӯшуаъ | сари саркоҳин Еҳӯшуаъ ¦ писари Еҳӯсодоқ, саркоҳин, бигзор. => писари Еҳӯсодоқ бигзор. | title after a father's name: Shealtiel the governor, Jehozadak the high priest
+- moderate | Zec 7:1 | чоруми Дороӣи подшоҳ, дар | чоруми подшоҳ Доро, дар | Darius Дороӣ: wealth, property: "the second year of wealth"
+- moderate | Zec 8:2 | бо рашки бузург | бо ғайрати бузург ¦ бузург рашк мебарам ва => бузург ғайрат мекунам ва ¦ он рашк мебарам. => он ғайрат мекунам. | zealous / jealous for: God envies
+- moderate | Zec 8:10 | зидди ёраш, мегузоштам. | зидди ҳамсояаш, мегузоштам. | neighbour ёр: sweetheart, lover, friend
+- moderate | Zec 8:16 | бо ёри худ | бо ҳамсояи худ | neighbour ёр: sweetheart, lover, friend
+- moderate | Zec 8:17 | зидди ёри худ | зидди ҳамсояи худ | neighbour ёр: sweetheart, lover, friend
+- moderate | Zec 9:1 | Димишқ оромгоҳи он | Димишқ ҷои оромии он | resting place оромгоҳ: tomb, mausoleum
+- moderate | Zec 9:11 | аҳди ту | аҳди Ман бо ту | covenant: Zion's own covenant, not God's
+- moderate | Zec 9:13 | шамшери зӯровар мегардонам. | шамшери паҳлавон мегардонам. | mighty зӯровар: bully, man of violence
+- moderate | Zec 9:13 | писарони ту, эй Юнон, бармеангезам | писарони Юнон бармеангезам | to whom?: Greece, last addressed, is made the warrior's sword
+- minor | Zec 9:15 | ва мисли аз | ва гӯё аз | мисли before a preposition: "like in", "like from", not a Tajik sentence
+- moderate | Zec 10:5 | мисли зӯроварон мешаванд, | мисли далерон мешаванд, | mighty зӯровар: bully, man of violence
+- moderate | Zec 10:7 | мисли зӯровар мешавад, | мисли паҳлавон мешавад, | mighty зӯровар: bully, man of violence
+- minor | Zec 10:7 | онҳо мисли аз | онҳо гӯё аз | мисли before a preposition: "like in", "like from", not a Tajik sentence
+- moderate | Zec 11:1 | оташ арзҳои туро | оташ дарахтони арзи туро | cedar арз: land, or a petition
+- moderate | Zec 11:2 | ки арз | ки дарахти арз | cedar арз: land, or a petition
+- moderate | Zec 11:6 | дасти ёраш ва | дасти ҳамсояаш ва | neighbour ёр: sweetheart, lover, friend
+- moderate | Zec 11:6 | онҳо раҳо намекунам. | онҳо халос намекунам. | deliver раҳо кардан: let go, abandon, not saved
+- minor | Zec 13:9 | Маро мехонанд, | Маро ба ёрӣ мехонанд, | call on the name: read or say the name
+- moderate | Zec 14:13 | дасти ёри худро мегирад, | дасти дигареро мегирад, ¦ дасти ёраш бардошта => дасти вай бардошта | neighbour ёр: sweetheart, lover, friend
+- moderate | Mal 2:6 | аз ноадолатӣ баргардонд. | аз гуноҳкорӣ баргардонд. | iniquity (avon) before God: injustice between men, unfairness; the guilt before God is not heard
+- moderate | Mal 3:8 | ва эҳсонҳо. | ва ҳадияҳо. | contribution эҳсон: alms, a memorial feast

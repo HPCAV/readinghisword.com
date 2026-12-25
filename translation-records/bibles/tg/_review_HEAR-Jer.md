@@ -1,0 +1,54 @@
+- moderate | Jer 3:1 | зани худро ҷавоб диҳад | зани худро талоқ диҳад | "answers his wife"; divorce not heard
+- moderate | Jer 3:8 | ӯро ҷавоб дода будам | ӯро талоқ дода будам | God "had answered her", not sent her away
+- moderate | Jer 5:26 | одамонро медоранд | одамонро сайд мекунанд | the wicked keep or hold people, not catch them
+- moderate | Jer 5:28 | мунаввар гаштаанд | аз фарбеҳӣ медурахшанд | the wicked "have been enlightened": praise
+- minor | Jer 5:31 | ба дасти онҳо ҳукмронӣ | зери дасти онҳо ҳукмронӣ | "rule to their hand": not understood
+- moderate | Jer 6:4 | Бар зидди он ҷангро муқаддас кунед! | Бар зидди он ба ҷанг омода шавед! | "make the war holy": a call to holy war
+- moderate | Jer 6:26 | Мисли барои писари ягона мотам гир, навҳаи талх кун | Чунон мотам гир, ки барои писари ягона мегиранд, навҳаи талх кун | ungrammatical: "like for an only son"
+- moderate | Jer 8:16 | хурроси аспони ӯ | хурроси аспони душман | "his horses" = the LORD's, named just before
+- moderate | Jer 8:18 | Эй тасаллии ман дар ғам! Дили | Шодии ман рафт, ғам бар ман аст; дили | a call to some comforter, left unfinished; the sorrow lost
+- serious | Jer 9:5 | аз ноадолатӣ кардан хаста шудаанд | то хаста шудан ноадолатӣ мекунанд | "they are tired of doing wrong": opposite
+- moderate | Jer 10:18 | ин бор сокинони заминро мисли аз фалахмон мепартоям | ин дафъа сокинони заминро гӯё аз фалахмон мепартоям | after "gather your load" (v17) ин бор is "this load"
+- minor | Jer 13:21 | вақте ки онҳоеро, ки худат | вақте ки Ӯ онҳоеро, ки худат | no doer for "appoints"
+- moderate | Jer 14:3 | хурдони худро барои об | хизматгорони худро барои об | the nobles send their little children
+- moderate | Jer 15:1 | ҷони Ман ба сӯи ин қавм намешавад | ҷони Ман ба ин қавм моил намешавад | "My soul does not become toward": not Tajik
+- moderate | Jer 15:15 | маро нагир | маро аз миён набар | "do not seize me", not "do not take me away"
+- moderate | Jer 17:16 | аз чӯпон будан аз паси Ту шитоб накардам | аз чӯпонӣ дар пайи Ту нагурехтам | word salad: "from being shepherd from after You I did not hurry"
+- minor | Jer 18:21 | аз марг кушта шаванд | ба марг гирифтор шаванд | "be killed by death"
+- moderate | Jer 21:1 | подшоҳ Сидқиё Фашҳур писари Малкиё ва Сафаниёи коҳин писари Маъасиёро назди ӯ фиристода | подшоҳ Сидқиё назди ӯ Фашҳур писари Малкиё ва Сафаниёи коҳин писари Маъасиёро фиристода | "King Zedekiah Pashhur son of Malchiah": one man
+- serious | Jer 21:2 | то ӯ аз мо дур шавад | то он подшоҳ аз мо дур шавад | they hope that the LORD, last named, will go away from them
+- moderate | Jer 21:10 | барои бадӣ гардондаам | барои бало гардондаам | God set on wickedness
+- minor | Jer 22:7 | муқаддас мекунам | омода мекунам | God makes the destroyers holy
+- minor | Jer 22:7 | беҳтарин арзҳои туро | беҳтарин дарахтони арзи туро | арз = earth, petition; no tree heard
+- moderate | Jer 22:14 | бо арз рӯйпӯш | бо чӯби арз рӯйпӯш | covers it with earth, or a petition
+- moderate | Jer 22:15 | бо арз мусобиқа | бо чӯби арз мусобиқа | "compete with earth, or petitions"
+- minor | Jer 22:23 | дар арзҳо лона | дар дарахтони арз лона | nest in lands, not cedars
+- minor | Jer 23:9 | аз Парвардигор ва аз суханони муқаддаси Ӯ | ба сабаби Парвардигор ва ба сабаби суханони муқаддаси Ӯ | "wine from the LORD", dangling
+- moderate | Jer 23:27 | қавми Маро аз номи Ман фаромӯш мекунонанд | номи Маро аз ёди қавми Ман мебароранд | "make My people forgotten from My name"
+- moderate | Jer 23:31 | забони худро гирифта | забони худро ба кор андохта | "holding their tongue", that is, silent
+- serious | Jer 25:29 | бадӣ карданро сар мекунам | бало оварданро сар мекунам | God: "I begin to do evil"
+- moderate | Jer 29:22 | аз онҳо лаънат гирифта, мегӯянд | номи онҳоро дар лаънат ба кор бурда, мегӯянд | the exiles were cursed by the two men
+- minor | Jer 31:7 | барои сари халқҳо | барои сарвари халқҳо | shout "for the head (body part) of the nations"
+- moderate | Jer 31:28 | бадӣ расонам | бало оварам | God does evil
+- minor | Jer 32:30 | банӣ-Исроил фақат Маро бо кори дастҳои худ ба хашм меоварданд | кори банӣ-Исроил фақат ин буд, ки Маро бо кори дастҳои худ ба хашм оваранд | provoked Me and nobody else
+- moderate | Jer 33:5 | аммо онҳоро аз ҷасадҳои | аммо он хонаҳоро аз ҷасадҳои | the Chaldeans are filled with corpses
+- minor | Jer 36:23 | се ё чор сутунро мехонд | се ё чор сутуни навиштаро мехонд | reads three or four pillars
+- moderate | Jer 37:3 | Сидқиё Еҳухал писари Шелемё ва Сафаниёи коҳин писари Маъасиёро назди Ирмиёи пайғамбар фиристода | Сидқиё назди Ирмиёи пайғамбар Еҳухал писари Шелемё ва Сафаниёи коҳин писари Маъасиёро фиристода | "King Zedekiah Jehucal son of Shelemiah": one man
+- minor | Jer 38:27 | онҳо аз ӯ хомӯш шуданд | онҳо дигар ба ӯ чизе нагуфтанд | "fell silent from him": not Tajik
+- moderate | Jer 39:16 | барои бадӣ меоварам | барои бало меоварам | God brings His words for wickedness
+- moderate | Jer 44:11 | барои бадӣ мегардонам | барои бало мегардонам | God set on wickedness
+- moderate | Jer 44:27 | барои бадӣ бедорам | барои бало бедорам | God awake for wickedness
+- moderate | Jer 44:29 | барои бадӣ ҳатман | барои бало ҳатман | God's words stand for wickedness
+- minor | Jer 46:18 | ӯ меояд | касе меояд | who comes? the King who swears was last named
+- moderate | Jer 47:3 | аспони пурзӯри ӯ | аспони пурзӯри душман | "his horses": the LORD's or Pharaoh's
+- minor | Jer 48:15 | ки номи ӯ Парвардигори | ки номи Ӯ Парвардигори | small letter for God
+- minor | Jer 48:40 | Инак, ӯ мисли уқоб | Инак, касе мисли уқоб | "he" without a person; the LORD last named
+- moderate | Jer 49:18 | ва писари одам дар он манзил намекунад | ва ҳеҷ одамизод дар он манзил намекунад | Jesus' title: the Son of Man does not stay there
+- minor | Jer 49:22 | Инак, ӯ мисли уқоб | Инак, касе мисли уқоб | "he" without a person
+- moderate | Jer 49:33 | ва писари одам дар он манзил намекунад | ва ҳеҷ одамизод дар он манзил намекунад | as 49:18
+- moderate | Jer 50:40 | ва писари одам дар он манзил намекунад | ва ҳеҷ одамизод дар он манзил намекунад | as 49:18
+- minor | Jer 51:11 | сипарҳоро пур кунед | сипарҳоро бардоред | "fill the shields"
+- minor | Jer 51:27 | халқҳоро муқаддас кунед | халқҳоро ба ҷанг омода кунед | "make the nations holy"
+- minor | Jer 51:28 | халқҳоро муқаддас кунед | халқҳоро ба ҷанг омода кунед | "make the nations holy"
+- moderate | Jer 51:43 | ва писари одам аз он намегузарад | ва ҳеҷ одамизод аз он намегузарад | as 49:18
+- minor | Jer 51:57 | ки номи ӯ Парвардигори | ки номи Ӯ Парвардигори | small letter for God

@@ -1,0 +1,1 @@
+- serious | Hab 3:14 | onuň başyny öz naýzalary bilen deşdiň | erbediň başyny onuň öz naýzalary bilen deşdiň | God pierced the poor man's head (nearest "his")

@@ -1,0 +1,796 @@
+- moderate | Gen 4:1 | Одам зани … худ Ҳавворо шинохт; ва | Одам бо зани … худ Ҳавво наздикӣ кард; ва | knew (husband and wife): he recognised her
+- moderate | Gen 4:17 | Қобил зани … зани худро шинохт, ва | Қобил бо зани … зани худ наздикӣ кард, ва | knew (husband and wife): he recognised her
+- moderate | Gen 4:25 | боз зани … зани худро шинохт, ва | боз бо зани … зани худ наздикӣ кард, ва | knew (husband and wife): he recognised her
+- moderate | Gen 4:26 | ба хондани … номи Парвардигор оғоз | ба ёрӣ хондани … номи Парвардигорро оғоз | call on the name (номро хондан): read the name
+- moderate | Gen 6:4 | Онҳо зӯровароне буданд, | Онҳо далероне буданд, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Gen 6:12 | ҳар ҷисм роҳи | ҳар ҷондор роҳи | all flesh (ҳар ҷисм): every body, every object
+- moderate | Gen 6:13 | ҳар ҷисм ба | ҳар ҷондор ба | all flesh (ҳар ҷисм): every body, every object
+- moderate | Gen 6:17 | ҳар ҷисмеро, ки | ҳар ҷондореро, ки | all flesh (ҳар ҷисм): every body, every object
+- moderate | Gen 6:19 | ҳар ҷондор, аз … ҳар ҷисм, аз | ҳар мавҷуди зинда, аз … ҳар ҷондор, аз | all flesh (ҳар ҷисм): every body, every object
+- moderate | Gen 7:15 | ҳар ҷисме ки | ҳар ҷондоре ки | all flesh (ҳар ҷисм): every body, every object
+- moderate | Gen 7:16 | ҳар ҷисм даромаданд, | ҳар ҷондор даромаданд, | all flesh (ҳар ҷисм): every body, every object
+- moderate | Gen 7:21 | ҳар ҷисме ки | ҳар ҷондоре ки | all flesh (ҳар ҷисм): every body, every object
+- moderate | Gen 8:17 | Ҳар ҷондореро, ки … ҳар ҷисм, паррандагон | Ҳар мавҷуди зиндаеро, ки … ҳар ҷондор, паррандагон | all flesh (ҳар ҷисм): every body, every object
+- moderate | Gen 9:11 | ҳар ҷисм бо | ҳар ҷондор бо | all flesh (ҳар ҷисм): every body, every object
+- moderate | Gen 9:15 | ҷони зиндаи ҳар … ҳар ҷисм аст, … ҳар ҷисмро нобуд | ҷони зинда аз ҳар … ҳар ҷондор аст, … ҳар ҷондорро нобуд | all flesh (ҳар ҷисм): every body, every object
+- moderate | Gen 9:16 | ҷони зиндаи ҳар … ҳар ҷисме ки | ҷони зинда аз ҳар … ҳар ҷондоре ки | all flesh (ҳар ҷисм): every body, every object
+- moderate | Gen 9:17 | ҳар ҷисме ки | ҳар ҷондоре ки | all flesh (ҳар ҷисм): every body, every object
+- moderate | Gen 10:8 | аввалин зӯровар бар | аввалин марди тавоно бар | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Gen 10:9 | шикорчии зӯровар буд; … шикорчии зӯровар дар | шикорчии тавоно буд; … шикорчии тавоно дар | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Gen 12:8 | Парвардигорро хонд. | Парвардигорро ба ёрӣ хонд. | call on the name (номро хондан): read the name
+- moderate | Gen 13:4 | Парвардигорро хонд. | Парвардигорро ба ёрӣ хонд. | call on the name (номро хондан): read the name
+- moderate | Gen 15:16 | зеро ноадолатии амӯриён | зеро гуноҳкории амӯриён | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- serious | Gen 17:19 | гуфт: «Балки зани | гуфт: «Не, балки зани | Балки at the head: Perhaps your wife Sarah will bear you a son
+- moderate | Gen 18:19 | ӯро шинохтаам, то | ӯро баргузидаам, то | knew = chose: I recognised him, so that ...
+- moderate | Gen 19:8 | ки мардеро нашинохтаанд; бигзор | ки бо марде наздикӣ накардаанд; бигзор | knew (husband and wife): he recognised her
+- moderate | Gen 19:15 | дар ноадолатии шаҳр | дар гуноҳкории шаҳр | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- minor | Gen 19:19 | мабодо бадӣ ба | мабодо бало ба | disaster бадӣ: wickedness
+- moderate | Gen 21:1 | Сороро боздид кард, ва | Сороро ба ёд овард, ва | visit in favour (боздид): God pays a social visit
+- moderate | Gen 21:33 | Худои Абадиро хонд. | Худои Абадиро, ба ёрӣ хонд. | call on the name (номро хондан): read the name
+- moderate | Gen 24:16 | мард ӯро нашинохта буд; | мард бо ӯ наздикӣ накарда буд; | knew (husband and wife): he recognised her
+- minor | Gen 24:27 | ва ростии Худро | ва садоқати Худро | faithfulness beside steadfast love: straightness, truth
+- minor | Gen 24:49 | ва ростӣ нишон | ва садоқат нишон | faithfulness beside steadfast love: truth/straightness
+- moderate | Gen 25:8 | ва сер аз умр, мурд | ва умри дароз дида, мурд | full of days: tired of living
+- moderate | Gen 26:25 | Парвардигорро хонд | Парвардигорро ба ёрӣ хонд | call on the name (номро хондан): read the name
+- moderate | Gen 29:30 | ба ӯ хизмат | ба Лобон хизмат | doer / reference: served Rachel
+- moderate | Gen 30:8 | гӯштингириҳои Худо бо | гӯштингириҳои бузург бо | Hebrew superlative: wrestled with wrestlings of God: not understood
+- minor | Gen 32:10 | тамоми ростие ки | тамоми садоқате ки | faithfulness beside steadfast love: straightness, truth
+- moderate | Gen 34:30 | маро хоҳанд … хоҳанд зад, ва | маро шикаст хоҳанд … хоҳанд дод, ва | strike an army (bare задан): slapped, hit them
+- moderate | Gen 35:29 | ва сер аз рӯзҳо; ва | ва умри дароз дида; ва | full of days: tired of living
+- moderate | Gen 37:25 | корвони исмоилиён аз | корвони авлоди Исмоил аз | Ishmaelites: the living Ismaili Muslim community
+- moderate | Gen 37:27 | ба исмоилиён фурӯшем, | ба авлоди Исмоил фурӯшем, | Ishmaelites: the living Ismaili Muslim community
+- moderate | Gen 37:28 | ба исмоилиён ба | ба авлоди Исмоил ба | Ishmaelites: the living Ismaili Muslim community
+- moderate | Gen 38:26 | дигар вайро нашинохт. | дигар бо вай наздикӣ накард. | knew (husband and wife): he recognised her
+- moderate | Gen 39:1 | дасти исмоилиёне ки | дасти он авлоди Исмоил, ки | Ishmaelites: the living Ismaili Muslim community
+- moderate | Gen 44:16 | Худо ноадолатии бандагони | Худо гуноҳкории бандагони | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- minor | Gen 44:34 | Мабодо бадиеро, ки | Мабодо балоеро, ки | disaster бадӣ: wickedness
+- minor | Gen 47:29 | ва ростӣ нишон | ва садоқат нишон | faithfulness beside steadfast love: truth/straightness
+- moderate | Gen 47:30 | балки бо падарони | балки назди падарони | slept with his fathers: 
+- moderate | Gen 48:16 | бадӣ фидия дода озод | бадӣ озод | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | Gen 49:8 | бародаронат ҳамд хоҳанд … хоҳанд гуфт; дасти | бародаронат ситоиш хоҳанд … хоҳанд кард; дасти | praise of men: praise given to God alone
+- moderate | Gen 50:24 | шуморо боздид хоҳад … хоҳад кард ва | шуморо ба ёд хоҳад … хоҳад овард ва | visit in favour (боздид): God pays a social visit
+- moderate | Gen 50:25 | шуморо боздид хоҳад … хоҳад кард, ва | шуморо ба ёд хоҳад … хоҳад овард, ва | visit in favour (боздид): God pays a social visit
+- moderate | Exo 2:13 | «Чаро ёри худро | «Чаро рафиқи худро | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 2:15 | аз рӯи Фиръавн | аз пеши Фиръавн | from before: according to Pharaoh
+- moderate | Exo 3:16 | мешавад, боздид кардам, | мешавад, ба ёд овардаам, | visit in favour (боздид): God pays a social visit
+- moderate | Exo 3:22 | мекунад, асбобҳои нуқра … ва асбобҳои тилло | мекунад, зеварҳои нуқра … ва зеварҳои тилло | jewels: silver tools
+- moderate | Exo 4:31 | банӣ-Исроилро боздид кардааст ва | банӣ-Исроилро ба ёд овардааст ва | visit in favour (боздид): God pays a social visit
+- minor | Exo 5:19 | дар бадӣ афтодаанд, | дар бало афтодаанд, | disaster бадӣ: that they had fallen into wickedness
+- moderate | Exo 6:6 | бозуи дарозшуда ва … бузург фидия дода озод | бозуи афрошта ва … бузург озод | outstretched arm: an arm that has grown long, comic; redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- serious | Exo 9:12 | ва ба | ва Фиръавн ба | doer / reference: the LORD did not listen to them
+- serious | Exo 10:20 | ва банӣ-Исроилро | ва Фиръавн банӣ-Исроилро | doer / reference: the LORD would not let Israel go
+- serious | Exo 10:27 | ва нахост | ва Фиръавн нахост | doer / reference: the LORD was not willing to let them go
+- moderate | Exo 11:2 | аз ёри худ … аз дугонаи худ … худ асбобҳои нуқра … ва асбобҳои тилло | аз ҳамсояи худ … аз зани ҳамсояи худ … худ зеварҳои нуқра … ва зеварҳои тилло | neighbour ёр: ёр: sweetheart, friend
+- serious | Exo 11:10 | ва банӣ-Исроилро | ва Фиръавн банӣ-Исроилро | doer / reference: the LORD would not let Israel go
+- moderate | Exo 12:35 | мисриён асбобҳои нуқра … ва асбобҳои тилло | мисриён зеварҳои нуқра … ва зеварҳои тилло | jewels: silver tools
+- moderate | Exo 13:19 | шуморо боздид хоҳад … хоҳад кард, ва | шуморо ба ёд хоҳад … хоҳад овард, ва | visit in favour (боздид): God pays a social visit
+- moderate | Exo 15:2 | Ӯро баланд мехонам. | Ӯро ситоиш мекунам. | exalt: read or sing aloud
+- moderate | Exo 15:13 | ки фидия дода озод | ки озод | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | Exo 15:15 | ларза зӯроварони Мӯобро | ларза далерони Мӯобро | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- serious | Exo 17:6 | бар сахра дар … бар сахра бизан, | бар харсанг дар … бар харсанг бизан, | rock (sela) сахра: саҳро, desert: "the LORD is my desert"
+- moderate | Exo 18:16 | ва ёри ӯ | ва ҳамсояи ӯ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 20:5 | ки ноадолатии падаронро | ки гуноҳкории падаронро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Exo 20:10 | дар дарвозаҳои … дарвозаҳои туст. | дар даруни дарвозаҳои … дарвозаҳои шаҳрҳои туст. | gates = towns: people living in the gateways
+- moderate | Exo 20:16 | зидди ёри худ | зидди ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 20:17 | Хонаи ёри худро … зани ёри худро … они ёри туст». | Хонаи ҳамсояи худро … зани ҳамсояи худро … они ҳамсояи туст». | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 21:14 | зидди ёри худ | зидди ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 21:35 | барзагови ёри ӯро | барзагови ҳамсояи ӯро | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 22:7 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 22:8 | мулки ёри худ | мулки ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 22:9 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 22:10 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 22:11 | мулки ёри худ | мулки ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 22:14 | аз ёри худ | аз ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 22:26 | ҷомаи ёри худро | ҷомаи ҳамсояи худро | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 25:2 | Ман эҳсон биёранд; … водорад, эҳсони Маро | Ман ҳадия биёранд; … водорад, ҳадияи Маро | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Exo 25:3 | аст эҳсоне ки | аст ҳадияе ки | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Exo 28:38 | Ҳорун ноадолатии чизҳои | Ҳорун бори гуноҳи чизҳои | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Exo 28:41 | ва дасти онҳоро … онҳоро пур кун | ва онҳоро … онҳоро ба коҳинӣ таъин кун | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | Exo 28:43 | то ноадолатиро бар | то бори гуноҳро бар | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Exo 29:9 | ва дасти Ҳорун … ва дасти писарони … ӯро пур кун. | ва Ҳорун … ва писарони … ӯро ба коҳинӣ таъин кун. | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | Exo 29:27 | рони эҳсонро, ки | рони ҳадияи бардоштаниро, ки | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Exo 29:28 | зеро эҳсон аст; … он эҳсоне аз … бошад, эҳсони онҳо | зеро ҳадияи бардоштанӣ аст; … он ҳадияи бардоштанӣ аз … бошад, ҳадияи бардоштании онҳо | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Exo 29:29 | онҳо дасти онҳо пур карда … карда шавад. | онҳо ба коҳинӣ таъин карда … карда шаванд. | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | Exo 29:33 | то дасти онҳо … онҳо пур карда шавад ва … ва онҳо муқаддас | то онҳо … онҳо ба коҳинӣ таъин ва … ва муқаддас | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | Exo 29:35 | рӯз дасти онҳоро … онҳоро пур кун. | рӯз онҳоро … онҳоро ба коҳинӣ таъин кун. | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | Exo 30:13 | сиқл эҳсон барои | сиқл ҳадия барои | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Exo 30:14 | болотар, эҳсони Парвардигорро | болотар, ҳадияи Парвардигорро | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Exo 30:15 | ки эҳсони Парвардигорро | ки ҳадияи Парвардигорро | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Exo 32:27 | кас ёри худ | кас дӯсти худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Exo 32:29 | «Имрӯз дасти худро … худро барои Парвардигор … Парвардигор пур кунед, зеро | «Имрӯз худро … худро ба Парвардигор … Парвардигор бахшидед, зеро | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | Exo 32:34 | дар рӯзи боздиди Худ онҳоро | дар рӯзе ки ҷазо медиҳам, онҳоро | visit in favour (боздид): God pays a social visit
+- moderate | Exo 33:11 | бо ёри худ | бо дӯсти худ | neighbour ёр: ёр: sweetheart, friend
+- serious | Exo 33:21 | бар сахра биист. | бар харсанг биист. | rock (sela) сахра: саҳро, desert: "the LORD is my desert"
+- serious | Exo 33:22 | рахнаи сахра мегузорам | рахнаи харсанг мегузорам | rock (sela) сахра: саҳро, desert: "the LORD is my desert"
+- minor | Exo 34:6 | ва ростӣ, | ва садоқат, | faithfulness beside steadfast love: truth/straightness
+- moderate | Exo 34:7 | медорад, ноадолатӣ ва … ва ноадолатии падаронро | медорад, гуноҳкорӣ ва … ва гуноҳкории падаронро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Exo 34:9 | ва ноадолатии мо | ва гуноҳкории мо | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Exo 34:13 | Балки қурбонгоҳҳои | Аммо қурбонгоҳҳои | Балки at the head: "perhaps"
+- moderate | Exo 35:5 | Парвардигор эҳсон бигиред; … онро, эҳсони Парвардигорро, | Парвардигор ҳадия бигиред; … онро, ҳадияи Парвардигорро, | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Exo 35:21 | омада, эҳсони Парвардигорро | омада, ҳадияи Парвардигорро | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Exo 35:24 | кӣ эҳсони нуқра … чун эҳсони Парвардигор | кӣ ҳадияи нуқра … чун ҳадияи Парвардигор | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Exo 36:3 | тамоми эҳсонеро, ки | тамоми ҳадияеро, ки | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Exo 36:6 | барои эҳсони макони | барои ҳадияи макони | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Lev 5:1 | надиҳад, ноадолатии худро | надиҳад, бори гуноҳи худро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 5:17 | ва ноадолатии худро | ва бори гуноҳи худро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 6:2 | ба ёри худ … ба ёри худ | ба ҳамсояи худ … ба ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Lev 7:14 | чун эҳсон ба | чун ҳадияи бардоштанӣ ба | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Lev 7:18 | бихӯрад, ноадолатии худро | бихӯрад, бори гуноҳи худро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 7:32 | чун эҳсон ба | чун ҳадияи бардоштанӣ ба | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Lev 7:34 | рони эҳсонро аз | рони ҳадияи бардоштаниро аз | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Lev 8:33 | рӯз дасти шумо … шумо пур карда … карда мешавад. | рӯз шумо … шумо ба коҳинӣ таъин карда … карда мешавед. | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | Lev 10:14 | рони эҳсонро дар | рони ҳадияи бардоштаниро дар | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Lev 10:15 | Рони эҳсон ва | Рони ҳадияи бардоштанӣ ва | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Lev 10:17 | то ноадолатии ҷамоатро | то бори гуноҳи ҷамоатро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 12:7 | аз ҷараёни хуни худ | аз хунравии худ | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:2 | марде аз ҷисми худ ҷараён дошта … сабаби ҷараёни худ | марде резиши бадан дошта … сабаби резиши худ | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:3 | дар ҷараёнаш: хоҳ … ӯ ҷараёни худро … аз ҷараёнаш баста | дар резишаш: хоҳ … ӯ резиши худро … аз резишаш баста | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:4 | соҳиби ҷараён бар | соҳиби резиш бар | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:6 | соҳиби ҷараён бар | соҳиби резиш бар | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:7 | соҳиби ҷараён даст | соҳиби резиш даст | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:8 | соҳиби ҷараён бар … кунад, ӯ либосҳои | соҳиби резиш бар … кунад, он касе ки пок буд, либосҳои | bodily discharge ҷараён: current, course of events; doer / reference: the one who spat must wash
+- moderate | Lev 15:9 | соҳиби ҷараён бар | соҳиби резиш бар | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:11 | соҳиби ҷараён дастҳои | соҳиби резиш дастҳои | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:12 | соҳиби ҷараён ба | соҳиби резиш ба | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:13 | соҳиби ҷараён аз … аз ҷараёни худ | соҳиби резиш аз … аз резиши худ | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:15 | барои ҷараёнаш кафорат | барои резишаш кафорат | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:19 | зане ҷараён дошта … ки ҷараёни ҷисми вай | зане резиши бадан дошта … ки резиши вай | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:25 | зане ҷараёни хунро рӯзҳои … худ ҷараён дошта … рӯзҳои ҷараёни палидии | зане хунравӣ рӯзҳои … худ резиш дошта … рӯзҳои резиши палидии | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:26 | рӯзҳои ҷараёни худ | рӯзҳои резиши худ | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:28 | аз ҷараёни худ | аз резиши худ | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:30 | барои ҷараёни палидии | барои резиши палидии | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:32 | соҳиби ҷараён, ва | соҳиби резиш, ва | bodily discharge ҷараён: current, course of events
+- moderate | Lev 15:33 | кӣ ҷараён дорад, | кӣ резиш дорад, | bodily discharge ҷараён: current, course of events
+- moderate | Lev 16:21 | ҳамаи ноадолатиҳои банӣ-Исроил | ҳамаи гуноҳкориҳои банӣ-Исроил | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 16:22 | ҳамаи ноадолатиҳои онҳоро | ҳамаи гуноҳкориҳои онҳоро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 16:32 | ва дасташ пур карда | ва таъин карда | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | Lev 17:14 | ҳар ҷисм хуни … ҳеҷ ҷисмро нахӯред, … ҳар ҷисм хуни | ҳар ҷондор хуни … ҳеҷ ҷондорро нахӯред, … ҳар ҷондор хуни | all flesh (ҳар ҷисм): every body, every object
+- moderate | Lev 17:16 | нашӯяд, ноадолатии худро | нашӯяд, бори гуноҳи худро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 18:20 | зани ёри худ | зани ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Lev 18:25 | ва ноадолатии онро … онро бар он боздид кардам, ва | ва барои гуноҳкориаш онро … онро ҷазо додам, ва | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 19:3 | кас аз модари … ва аз падари … падари худ тарсад, ва | кас модари … ва падари … падари худро эҳтиром кунад, ва | fear = revere: be afraid of your mother and father
+- moderate | Lev 19:8 | бихӯрад, ноадолатии худро | бихӯрад, бори гуноҳи худро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 19:13 | Ба ёри худ | Ба ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Lev 19:15 | накун; ёри худро | накун; ҳамсояи худро | neighbour ёр: ёр: sweetheart, friend
+- moderate | Lev 19:16 | зидди хуни ёри худ … худ наист. Ман | зидди ҷони ҳамсояи худ … худ нахез. Ман | neighbour ёр: ёр: sweetheart, friend; Hebrew idiom: do not oppose your neighbour's blood: no sense
+- moderate | Lev 19:17 | бош; ёри худро | бош; ҳамсояи худро | neighbour ёр: ёр: sweetheart, friend
+- moderate | Lev 19:18 | ёри худро | ёри наздики худро | neighbour ёр: ёр: sweetheart, friend
+- moderate | Lev 19:30 | ва аз макони … муқаддаси Ман битарсед. Ман | ва макони … муқаддаси Маро эҳтиром кунед. Ман | fear = revere: be scared of My sanctuary
+- moderate | Lev 20:10 | зани ёри худ | зани ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Lev 20:17 | кардааст, ноадолатии худро | кардааст, бори гуноҳи худро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 20:19 | онҳо ноадолатии худро | онҳо бори гуноҳи худро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 21:10 | ва дасташ пур карда | ва ба коҳинӣ таъин карда | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | Lev 22:4 | ё ҷараён дошта | ё резиши бадан дошта | bodily discharge ҷараён: current, course of events
+- moderate | Lev 22:12 | аз эҳсони чизҳои | аз ҳадияи бардоштании чизҳои | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Lev 22:16 | онҳо ноадолатии гунаҳкорӣ наоваранд, | онҳо бори гуноҳ ва айбро наоваранд, | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- minor | Lev 22:30 | субҳ намонед. Ман | субҳ нагузоред. Ман | leave till morning: nothing of it may stay
+- moderate | Lev 24:19 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Lev 25:14 | ба ёри худ … дасти ёри худ | ба ҳамсояи худ … дасти ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Lev 25:15 | аз ёри худ | аз ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Lev 26:2 | ва аз макони … муқаддаси Ман битарсед. Ман | ва макони … муқаддаси Маро эҳтиром кунед. Ман | fear = revere: be scared of My sanctuary
+- moderate | Lev 26:18 | карат тарбия хоҳам … хоҳам кард. | карат ҷазо хоҳам … хоҳам дод. | discipline in threats (тарбия): I will educate you seven times; no threat
+- moderate | Lev 26:23 | низ тарбияи Маро қабул накунед, балки | низ ба сӯи Ман ислоҳ нашавед, балки | discipline in threats (тарбия): I will educate you seven times; no threat
+- moderate | Lev 26:28 | карат тарбия хоҳам … хоҳам кард. | карат ҷазо хоҳам … хоҳам дод. | discipline in threats (тарбия): I will educate you seven times; no threat
+- moderate | Lev 26:39 | дар ноадолатии худ … дар ноадолатиҳои падаронашон | дар гуноҳкории худ … дар гуноҳкориҳои падаронашон | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 26:40 | агар ноадолатии худ … ва ноадолатии падарони | агар гуноҳкории худ … ва гуноҳкории падарони | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 26:41 | ҷазои ноадолатии худро | ҷазои гуноҳкории худро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 26:43 | ҷазои ноадолатии худро | ҷазои гуноҳкории худро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Lev 26:45 | Балки барои | Аммо барои | Балки at the head: "perhaps"
+- minor | Num 1:16 | сарони ҳазорҳои Исроил | сарони авлодҳои Исроил | thousands = clans: the number thousand
+- moderate | Num 1:50 | Балки левиёнро | Аммо левиёнро | Балки at the head: "perhaps"
+- moderate | Num 3:3 | ки дасти онҳо пур карда … карда шуд, то коҳинӣ кунанд. | ки ба коҳинӣ таъин карда … карда шуданд. | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | Num 4:19 | Балки ба | Аммо ба | Балки at the head: "perhaps"
+- moderate | Num 5:2 | ки ҷараён дорад, | ки резиши бадан дорад, | bodily discharge ҷараён: current, course of events
+- moderate | Num 5:9 | ҳар эҳсони ҳамаи | ҳар ҳадияи бардоштании ҳамаи | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 5:15 | ки ноадолатиро ба | ки гуноҳкориро ба | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Num 5:31 | аз ноадолатӣ озод … зан ноадолатии худро | аз гуноҳкорӣ озод … зан бори гуноҳи худро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Num 6:20 | рони эҳсон; ва | рони ҳадияи бардоштанӣ; ва | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- minor | Num 10:4 | сарони ҳазорҳои Исроил, | сарони авлодҳои Исроил, | thousands = clans: the number thousand
+- moderate | Num 10:35 | аз рӯи Ту | аз пеши Ту | from before: according to You
+- minor | Num 11:29 | ту барои ман | ту ба хотири ман | jealous for: are you jealous of me
+- moderate | Num 13:28 | аст, зӯровар аст, | аст, пурзӯр аст, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Num 14:18 | аст, ноадолатӣ ва … ва ноадолатии падаронро | аст, гуноҳкорӣ ва … ва гуноҳкории падаронро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Num 14:19 | Илтимос, ноадолатии ин | Илтимос, гуноҳкории ин | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Num 14:34 | ҷазои ноадолатиҳои худро | ҷазои гуноҳкориҳои худро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Num 15:19 | Парвардигор эҳсон бардоред. | Парвардигор ҳадия бардоред. | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 15:20 | чун эҳсон бардоред; … чун эҳсони хирмангоҳ | чун ҳадия бардоред; … чун ҳадияи хирмангоҳ | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 15:21 | Парвардигор эҳсон бидиҳед. | Парвардигор ҳадия бидиҳед. | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 15:31 | шавад; ноадолатияш бар | шавад; бори гуноҳаш бар | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Num 16:22 | ҳар ҷисм, оё | ҳар башар, оё | all flesh (ҳар ҷисм): every body, every object
+- moderate | Num 18:1 | ту ноадолатиро дар … ту ноадолатиро дар | ту бори гуноҳро дар … ту бори гуноҳро дар | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Num 18:8 | супориши эҳсонҳои Худро | супориши ҳадияҳои бардоштании Худро | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 18:11 | туст: эҳсони ҳадияҳои | туст: ҳадияи бардоштании ҳадияҳои | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 18:15 | ҳар ҷисмро кушояд, | ҳар ҷондорро кушояд, | all flesh (ҳар ҷисм): every body, every object
+- moderate | Num 18:19 | Ҳамаи эҳсонҳои муқаддасро, | Ҳамаи ҳадияҳои муқаддасро, | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 18:23 | онҳо ноадолатии худро | онҳо бори гуноҳи худро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Num 18:24 | чун эҳсон мебардоранд, | чун ҳадия мебардоранд, | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 18:26 | он эҳсони Парвардигорро | он ҳадияи Парвардигорро | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 18:27 | Ва эҳсони шумо | Ва ҳадияи шумо | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 18:28 | мегиред, эҳсони Парвардигорро … он эҳсони Парвардигорро | мегиред, ҳадияи Парвардигорро … он ҳадияи Парвардигорро | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 18:29 | тамоми эҳсони Парвардигорро | тамоми ҳадияи Парвардигорро | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 21:32 | буданд, аз мерос маҳрум карданд. | буданд, ронда бароварданд. | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Num 21:35 | ӯро заданд, то | ӯро шикаст доданд, то | strike an army (bare задан): slapped, hit them
+- moderate | Num 22:6 | онро зада, аз | онро шикаст дода, аз | strike an army (bare задан): slapped, hit them
+- moderate | Num 23:12 | мегузорад, бо эҳтиёт бигӯям?» | мегузорад, бодиққат бигӯям?» | be careful to do (эҳтиёт): beware of doing
+- moderate | Num 24:6 | мисли арзҳои назди | мисли дарахтони арзи назди | cedar арз: land, or a petition
+- moderate | Num 25:11 | бо рашки Ман … Ман рашк бурд, то | бо ғайрати Ман … Ман ғайрат кард, то | zealous: envious, jealous as a husband
+- moderate | Num 25:13 | худ рашк бурд ва | худ ғайрат кард ва | zealous: envious, jealous as a husband
+- moderate | Num 25:17 | онҳоро бизанед, | онҳоро шикаст диҳед, | strike an army (bare задан): slapped, hit them
+- moderate | Num 27:16 | ҳар ҷисм, бар | ҳар башар, бар | all flesh (ҳар ҷисм): every body, every object
+- moderate | Num 28:2 | Маро, эҳтиёт кунед, ки | Маро, бодиққат бошед, ки | be careful to do (эҳтиёт): beware of doing
+- moderate | Num 30:15 | кунад, ноадолатии вайро | кунад, бори гуноҳи вайро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Num 31:17 | ки мардро шинохта, бо … мард хобидааст, бикушед. | ки бо … мард хобида, наздикӣ кардааст, бикушед. | knew (husband and wife): he recognised her
+- moderate | Num 31:29 | чун эҳсон барои | чун ҳадия барои | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 31:41 | андозро, эҳсони Парвардигорро, | андозро, ҳадияи Парвардигорро, | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- minor | Num 31:50 | ёфтааст, асбобҳои тиллоӣ, | ёфтааст, зеварҳои тиллоӣ, | jewels: silver tools
+- moderate | Num 31:52 | тиллои эҳсон, ки | тиллои ҳадия, ки | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Num 32:39 | буданд, аз мерос маҳрум карданд. | буданд, ронда бароварданд. | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Num 35:23 | набуда, бадии ӯро | набуда, зарари ӯро | seek his hurt: he looks for his wickedness, not his hurt
+- moderate | Deu 1:4 | буд, зад. | буд, шикаст дод. | strike an army (bare задан): slapped, hit them
+- moderate | Deu 1:28 | моро об | моро аз тарс об | heart melts: longing or pity, not terror
+- moderate | Deu 2:12 | онҳоро аз мерос маҳрум карданд ва | онҳоро ронда бароварданд ва | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Deu 2:21 | онҳоро аз мерос маҳрум карда, ба | онҳоро ронда бароварда, ба | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Deu 2:22 | онҳоро аз мерос маҳрум карда, то | онҳоро ронда бароварда, то | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Deu 2:33 | ӯро задем. | ӯро шикаст додем. | strike an army (bare задан): slapped, hit them
+- moderate | Deu 3:3 | ӯро задем, то | ӯро шикаст додем, то | strike an army (bare задан): slapped, hit them
+- moderate | Deu 4:34 | бозуи дарозшуда ва | бозуи афрошта ва | outstretched arm: an arm that has grown long, comic
+- moderate | Deu 4:42 | ки ёри худро | ки ҳамсояи худро | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 4:46 | ӯро заданд. | ӯро шикаст доданд. | strike an army (bare задан): slapped, hit them
+- moderate | Deu 5:1 | ва эҳтиёт карда, ба | ва бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 5:9 | ки ноадолатии падаронро | ки гуноҳкории падаронро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Deu 5:14 | дар дарвозаҳои … дарвозаҳои туст, | дар даруни дарвозаҳои … дарвозаҳои шаҳрҳои туст, | gates = towns: people living in the gateways
+- moderate | Deu 5:15 | бозуи дарозшуда аз | бозуи афрошта аз | outstretched arm: an arm that has grown long, comic
+- moderate | Deu 5:20 | зидди ёри худ | зидди ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 5:21 | зани ёри худро … хонаи ёри худро … они ёри туст”. | зани ҳамсояи худро … хонаи ҳамсояи худро … они ҳамсояи туст”. | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 5:26 | аз ҳамаи ҷисмҳо, ки | аз тамоми инсоният, ки | all flesh (ҳар ҷисм): every body, every object
+- moderate | Deu 5:32 | Пас эҳтиёт карда, чунон | Пас бодиққат чунон | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 6:3 | ва эҳтиёт карда, ба | ва бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 6:25 | агар эҳтиёт карда, тамоми | агар бодиққат тамоми | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 7:2 | онҳоро бизанӣ, онҳоро | онҳоро шикаст диҳӣ, онҳоро | strike an army (bare задан): slapped, hit them
+- moderate | Deu 7:5 | Балки бо | Аммо бо | Балки at the head: "perhaps"
+- moderate | Deu 7:8 | Миср, фидия дода озод | Миср, озод | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | Deu 7:17 | онҳоро аз мерос маҳрум кунам?”, | онҳоро ронда барорам?”, | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Deu 7:19 | бозуи дарозшударо, ки | бозуи афроштаро, ки | outstretched arm: an arm that has grown long, comic
+- moderate | Deu 8:1 | мефармоям, эҳтиёт карда, ба | мефармоям, бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 8:18 | Балки Парвардигор, | Аммо Парвардигор, | Балки at the head: "perhaps"
+- moderate | Deu 9:3 | онҳоро аз мерос маҳрум карда, зуд | онҳоро ронда бароварда, зуд | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Deu 9:26 | Худ фидия дода озод | Худ озод | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | Deu 9:29 | бозуи дарозшудаи Худ | бозуи афроштаи Худ | outstretched arm: an arm that has grown long, comic
+- moderate | Deu 11:2 | бозуи дарозшудаи Ӯро, | бозуи афроштаи Ӯро, | outstretched arm: an arm that has grown long, comic
+- moderate | Deu 11:11 | Балки замине | Аммо замине | Балки at the head: "perhaps"
+- moderate | Deu 11:14 | Ӯ борони … охирро, медиҳад, то | Ман борони … охирро, медиҳам, то | God's own words breaking in: ruling: first person with the Hebrew
+- moderate | Deu 11:15 | Ва Ӯ дар … алаф медиҳад, ва | Ва Ман дар … алаф медиҳам, ва | God's own words breaking in: ruling: first person with the Hebrew
+- moderate | Deu 11:23 | зӯртарро аз мерос маҳрум мекунед. | зӯртарро ронда мебароред. | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Deu 11:32 | Пас эҳтиёт карда, ҳамаи | Пас бодиққат ҳамаи | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 12:1 | додааст, эҳтиёт карда, ба | додааст, бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 12:2 | онҳоро аз мерос маҳрум мекунед, дар | онҳоро ронда мебароред, дар | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Deu 12:5 | Балки он | Аммо он | Балки at the head: "perhaps"
+- moderate | Deu 12:6 | ва эҳсони дасти | ва ҳадияи дасти | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Deu 12:11 | ва эҳсони дасти | ва ҳадияи дасти | contribution (terumah) эҳсон: alms, a memorial feast for the dead
+- moderate | Deu 12:12 | дар дарвозаҳои шумост, | дар шаҳрҳои шумост, | gates = towns: people living in the gateways
+- moderate | Deu 12:15 | ҳамаи дарвозаҳои худ | ҳамаи шаҳрҳои худ | gates = towns: people living in the gateways
+- moderate | Deu 12:17 | Дар дарвозаҳои худ … ва эҳсони дасти | Дар шаҳрҳои худ … ва ҳадияи дасти | contribution (terumah) эҳсон: alms, a memorial feast for the dead; gates = towns: people living in the gateways
+- moderate | Deu 12:18 | Балки онҳоро … дар дарвозаҳои туст; | Аммо онҳоро … дар шаҳрҳои туст; | gates = towns: people living in the gateways; Балки at the head: "perhaps"
+- moderate | Deu 12:21 | дар дарвозаҳои худ, | дар шаҳрҳои худ, | gates = towns: people living in the gateways
+- moderate | Deu 12:29 | барои аз мерос маҳрум карданашон ба … онҳоро аз мерос маҳрум карда, дар | барои ронда баровардани онҳо ба … онҳоро ронда бароварда, дар | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Deu 12:32 | мефармоям, эҳтиёт карда, ба | мефармоям, бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 13:5 | ғуломӣ фидия дода озод | ғуломӣ озод | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | Deu 14:21 | дар дарвозаҳои туст, | дар шаҳрҳои туст, | gates = towns: people living in the gateways
+- moderate | Deu 14:27 | дар дарвозаҳои туст, | дар шаҳрҳои туст, | gates = towns: people living in the gateways
+- moderate | Deu 14:28 | дар дарвозаҳои худ | дар шаҳрҳои худ | gates = towns: people living in the gateways
+- moderate | Deu 14:29 | дар дарвозаҳои туанд, | дар шаҳрҳои туанд, | gates = towns: people living in the gateways
+- moderate | Deu 15:2 | ба ёри худ … аз ёри худ | ба ҳамсояи худ … аз ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 15:5 | мефармоям, эҳтиёт карда, ба | мефармоям, бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 15:7 | аз дарвозаҳои ту, | аз шаҳрҳои ту, | gates = towns: people living in the gateways
+- moderate | Deu 15:15 | туро фидия дода озод | туро озод | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | Deu 15:22 | дар дарвозаҳои худ | дар шаҳрҳои худ | gates = towns: people living in the gateways
+- moderate | Deu 16:5 | аз дарвозаҳои худ, | аз шаҳрҳои худ, | gates = towns: people living in the gateways
+- moderate | Deu 16:11 | дар дарвозаҳои туст, | дар шаҳрҳои туст, | gates = towns: people living in the gateways
+- moderate | Deu 16:14 | дар дарвозаҳои туанд. | дар шаҳрҳои туанд. | gates = towns: people living in the gateways
+- moderate | Deu 16:18 | ҳамаи дарвозаҳои худ, | ҳамаи шаҳрҳои худ, | gates = towns: people living in the gateways
+- serious | Deu 16:21 | паҳлӯи қурбонгоҳи Парвардигор, … худ, ки барои худ месозӣ, | паҳлӯи қурбонгоҳе ки барои Парвардигор, … худ, месозӣ, | doer / reference: the LORD your God whom you make for yourself
+- moderate | Deu 17:2 | аз дарвозаҳои ту, | аз шаҳрҳои ту, | gates = towns: people living in the gateways
+- moderate | Deu 17:5 | дарвозаҳои худ | дарвозаҳои шаҳри худ | gates = towns: people living in the gateways
+- moderate | Deu 17:8 | дар дарвозаҳои ту, | дар шаҳрҳои ту, | gates = towns: people living in the gateways
+- moderate | Deu 17:10 | ва эҳтиёт карда, мувофиқи | ва бодиққат мувофиқи | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 18:6 | аз дарвозаҳои ту, | аз шаҳрҳои ту, | gates = towns: people living in the gateways
+- moderate | Deu 18:14 | онҳоро аз мерос маҳрум мекунӣ, ба | онҳоро ронда мебарорӣ, ба | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Deu 19:1 | онҳоро аз мерос маҳрум карда, дар | онҳоро ронда бароварда, дар | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Deu 19:4 | ки ёри худро | ки ҳамсояи худро | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 19:5 | бо ёри худ … ба ёраш бирасад | бо ҳамсояи худ … ба ҳамсояаш бирасад | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 19:11 | аз ёри худ | аз ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 19:14 | сарҳади ёри худро, | сарҳади ҳамсояи худро, | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 19:15 | ягон ноадолатӣ ё | ягон гуноҳкорӣ ё | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Deu 20:8 | худаш об | худаш аз тарс об | heart melts: longing or pity, not terror
+- moderate | Deu 21:8 | ки фидия дода озод | ки озод | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | Deu 22:24 | зани ёри худро | зани ҳамсояи худро | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 22:26 | зидди ёри худ | зидди ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 23:2 | Ҳаромзода ба | Фарзанди берун аз никоҳ ба | coarse word: a street swearword
+- moderate | Deu 23:16 | аз дарвозаҳои ту | аз шаҳрҳои ту | gates = towns: people living in the gateways
+- moderate | Deu 23:24 | токзори ёри худ | токзори ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 23:25 | ғаллазори ёри худ … ғаллаи ёри худ | ғаллазори ҳамсояи худ … ғаллаи ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 24:8 | махав эҳтиёт шав, ки … фармудам, эҳтиёт карда, бикунед. | махав бодиққат бош, ки … фармудам, бодиққат бикунед. | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 24:10 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 24:12 | бошад, бо гарави … ӯ нахоб. | бошад, дар ҳоле ки гарави … ӯ назди туст, нахоб. | Hebrew idiom: do not lie with his pledge
+- moderate | Deu 24:14 | дар дарвозаҳои ту | дар шаҳрҳои ту | gates = towns: people living in the gateways
+- moderate | Deu 24:18 | ҷо фидия дода озод | ҷо озод | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | Deu 26:5 | бузург, зӯровар ва | бузург, пурзӯр ва | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Deu 26:8 | бозуи дарозшуда ва | бозуи афрошта ва | outstretched arm: an arm that has grown long, comic
+- moderate | Deu 26:12 | дар дарвозаҳои ту | дар шаҳрҳои ту | gates = towns: people living in the gateways
+- moderate | Deu 27:17 | сарҳади ёри худро | сарҳади ҳамсояи худро | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 27:24 | ки ёри худро | ки ҳамсояи худро | neighbour ёр: ёр: sweetheart, friend
+- moderate | Deu 28:1 | мефармоям, эҳтиёт карда, ба | мефармоям, бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 28:13 | онҳоро эҳтиёт карда, ба | онҳоро бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 28:15 | мефармоям, эҳтиёт карда, ба | мефармоям, бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 28:52 | ҳамаи дарвозаҳоят муҳосира … ҳамаи дарвозаҳоят дар | ҳамаи шаҳрҳоят муҳосира … ҳамаи шаҳрҳоят дар | gates = towns: people living in the gateways
+- moderate | Deu 28:55 | ҳамаи дарвозаҳоят ба | ҳамаи шаҳрҳоят ба | gates = towns: people living in the gateways
+- moderate | Deu 28:57 | дар дарвозаҳоят ба | дар шаҳрҳоят ба | gates = towns: people living in the gateways
+- moderate | Deu 28:58 | шудаанд, эҳтиёт карда, ба | шудаанд, бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 29:7 | онҳоро задем. | онҳоро шикаст додем. | strike an army (bare задан): slapped, hit them
+- moderate | Deu 30:14 | Балки калом | Аммо калом | Балки at the head: "perhaps"
+- moderate | Deu 31:3 | онҳоро аз мерос маҳрум мекунӣ. Еҳӯшуаъ | онҳоро ронда мебарорӣ. Еҳӯшуаъ | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Deu 31:12 | дар дарвозаҳои туст, … шариатро эҳтиёт карда, ба | дар шаҳрҳои туст, … шариатро бодиққат ба | gates = towns: people living in the gateways; be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 31:16 | ту бо падарони | ту назди падарони | slept with his fathers: 
+- moderate | Deu 31:17 | ва бадӣ ва … ин бадиҳо ба | ва бало ва … ин балоҳо ба | disaster бадӣ: wickedness from God; disaster бадӣ: wickedness
+- moderate | Deu 31:21 | ки бадӣ ва | ки бало ва | disaster бадӣ: wickedness from God
+- moderate | Deu 31:29 | охир бадӣ ба | охир бало ба | disaster бадӣ: wickedness from God
+- moderate | Deu 32:40 | мегӯям: Чунон ки … ки Ман то … абад зиндаам, | мегӯям: Ба ҳаёти Худ, ки … ки то … абад аст, қасам, | as I live: as I am alive for ever: no oath heard, unfinished
+- moderate | Deu 32:46 | шариатро эҳтиёт карда, ба | шариатро бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | Deu 33:20 | бод он ки … мекунад! Ӯ мисли | бод Он ки … мекунад! Ҷод мисли | doer / reference: God, who enlarges Gad, lies like a lion; capitals: God who enlarges Gad written as a man
+- moderate | Deu 33:23 | ки аз файз … файз сер ва | ки бо файз … файз қонеъ ва | satisfied: weary of favour
+- moderate | Jos 1:7 | фармуд, эҳтиёт карда, амал | фармуд, бодиққат амал | be careful to do (эҳтиёт): beware of doing
+- moderate | Jos 1:8 | то эҳтиёт карда, мувофиқи | то бодиққат мувофиқи | be careful to do (эҳтиёт): beware of doing
+- moderate | Jos 1:14 | ҳамаи зӯроварони ҷасур, | ҳамаи мардони тавоно ва ҷасур, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Jos 2:11 | мо об | мо аз тарс об | heart melts: longing or pity, not terror
+- minor | Jos 2:14 | ва ростӣ мекунем». | ва садоқат мекунем». | faithfulness beside steadfast love: truth/straightness
+- moderate | Jos 5:1 | онҳо об | онҳо аз тарс об | heart melts: longing or pity, not terror
+- moderate | Jos 6:2 | ва зӯроварони ҷасурро | ва мардони тавоно ва ҷасурро | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Jos 7:3 | Айро бизананд; тамоми | Айро шикаст диҳанд; тамоми | strike an army (bare задан): slapped, hit them
+- moderate | Jos 7:5 | нишебӣ заданд. Ва … қавм гудохта, | нишебӣ шикаст доданд. Ва … қавм аз тарс гудохта, | heart melts: longing or pity, not terror; strike an army (bare задан): slapped, hit them
+- moderate | Jos 8:3 | марди зӯровари ҷасурро | марди тавоно ва ҷасурро | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Jos 8:21 | Айро заданд. | Айро шикаст доданд. | strike an army (bare задан): slapped, hit them
+- moderate | Jos 8:22 | онҳоро заданд, то | онҳоро шикаст доданд, то | strike an army (bare задан): slapped, hit them
+- moderate | Jos 10:2 | он зӯровар буданд. | он далер буданд. | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Jos 10:4 | Ҷибъӯнро бизанем, зеро | Ҷибъӯнро шикаст диҳем, зеро | strike an army (bare задан): slapped, hit them
+- moderate | Jos 10:7 | ҳамаи зӯроварони ҷасур | ҳамаи мардони тавоно ва ҷасур | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Jos 10:10 | ва ӯ онҳоро | ва Исроил онҳоро | doer / reference: the LORD Himself struck and chased them
+- serious | Jos 10:30 | ва ӯ онро | ва Исроил онро | doer / reference: the LORD Himself put them to the sword
+- serious | Jos 10:32 | ва ӯ онро | ва Исроил онро | doer / reference: the LORD Himself put them to the sword
+- moderate | Jos 10:33 | ӯро зад, то | ӯро шикаст дод, то | strike an army (bare задан): slapped, hit them
+- moderate | Jos 10:40 | онҳоро зад; касеро | онҳоро шикаст дод; касеро | strike an army (bare задан): slapped, hit them
+- moderate | Jos 10:41 | Ҷибъӯн зад. | Ҷибъӯн шикаст дод. | strike an army (bare задан): slapped, hit them
+- moderate | Jos 11:20 | то онҳоро ба … маҳкум кунад ва … ва онҳо марҳамат … балки онҳоро нест … нест кунад, чунон | то онҳо ба … маҳкум шаванд ва … ва марҳамат … балки нест … нест карда шаванд, чунон | doer / reference: the LORD Himself (or nobody) puts them to the ban; knotted
+- moderate | Jos 12:1 | онҳоро заданд ва | онҳоро шикаст доданд ва | strike an army (bare задан): slapped, hit them
+- moderate | Jos 12:6 | онҳоро заданд, ва | онҳоро шикаст доданд, ва | strike an army (bare задан): slapped, hit them
+- moderate | Jos 12:7 | мебарояд, заданд; ва | мебарояд, шикаст доданд; ва | strike an army (bare задан): slapped, hit them
+- moderate | Jos 13:12 | онҳоро зада, аз мерос маҳрум карда буд. | онҳоро шикаст дода, ронда бароварда буд. | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites; strike an army (bare задан): slapped, hit them
+- moderate | Jos 13:13 | маахотиёнро аз мерос маҳрум накарданд, ва | маахотиёнро ронда набароварданд, ва | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jos 13:21 | замин, зад. | замин, шикаст дод. | strike an army (bare задан): slapped, hit them
+- moderate | Jos 14:8 | қавмро об | қавмро аз тарс об | heart melts: longing or pity, not terror
+- moderate | Jos 14:12 | онҳоро аз мерос маҳрум мекунам, чунон | онҳоро ронда мебарорам, чунон | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jos 15:63 | Яҳудо аз мерос маҳрум карда натавонистанд; | Яҳудо ронда бароварда натавонистанд; | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jos 16:10 | буданд, аз мерос маҳрум накарданд; ва | буданд, ронда набароварданд; ва | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jos 17:13 | тамоман аз мерос маҳрум накарданд. | тамоман ронда набароварданд. | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jos 17:17 | ту як … қуръа нахоҳад буд, | ту на танҳо як … қуръа хоҳад буд, | none / not only one: not a single lot for you
+- moderate | Jos 17:18 | канъониёнро аз мерос маҳрум мекунӣ, агарчи | канъониёнро ронда мебарорӣ, агарчи | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jos 20:5 | ӯ ёри худро | ӯ ҳамсояи худро | neighbour ёр: ёр: sweetheart, friend
+- moderate | Jos 22:5 | бисёр эҳтиёт шавед, ки | бисёр бодиққат бошед, ки | be careful to do (эҳтиёт): beware of doing
+- minor | Jos 22:14 | миёни ҳазорҳои Исроил | миёни авлодҳои Исроил | thousands = clans: the number thousand
+- moderate | Jos 22:17 | Оё ноадолатии Пеӯр | Оё гуноҳкории Пеӯр | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Jos 22:20 | барои ноадолатии худ | барои гуноҳкории худ | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- minor | Jos 22:21 | сарони ҳазорҳои Исроил | сарони авлодҳои Исроил | thousands = clans: the number thousand
+- moderate | Jos 22:24 | Балки мо | Не, балки мо | Балки at the head: "perhaps"
+- serious | Jos 22:28 | мегӯем: “Шакли қурбонгоҳи Парвардигорро бубинед, … мо сохтаанд, | мегӯем: “Ин шакли қурбонгоҳро бубинед, … мо аз рӯи қурбонгоҳи Парвардигор сохтаанд, | doer / reference: the LORD whom our fathers made
+- minor | Jos 22:30 | сарони ҳазорҳои Исроил, | сарони авлодҳои Исроил, | thousands = clans: the number thousand
+- moderate | Jos 23:11 | бисёр эҳтиёт шавед, ки | бисёр бодиққат бошед, ки | be careful to do (эҳтиёт): beware of doing
+- moderate | Jos 24:11 | ва соҳибони Ериҳӯ, | ва сокинони Ериҳӯ, | lords of a city: the owners of Shechem
+- moderate | Jdg 1:4 | мардро заданд. | мардро шикаст доданд. | strike an army (bare задан): slapped, hit them
+- moderate | Jdg 1:5 | феризиёнро заданд. | феризиёнро шикаст доданд. | strike an army (bare задан): slapped, hit them
+- moderate | Jdg 1:10 | Талмайро заданд. | Талмайро шикаст доданд. | strike an army (bare задан): slapped, hit them
+- moderate | Jdg 1:17 | буданд, заданд ва | буданд, шикаст доданд ва | strike an army (bare задан): slapped, hit them
+- serious | Jdg 1:19 | ва ӯ кӯҳистонро … водиро аз мерос маҳрум карда натавонист, | ва Яҳудо кӯҳистонро … водиро ронда бароварда натавонист, | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites; doer / reference: the LORD took the hills but could not drive out the valley people
+- moderate | Jdg 1:21 | Бинёмин аз мерос маҳрум накарданд; ва | Бинёмин ронда набароварданд; ва | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jdg 1:27 | онро аз мерос маҳрум накард; ва | онро ронда набаровард; ва | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jdg 1:28 | тамоман аз мерос маҳрум накард. | тамоман ронда набаровард. | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jdg 1:29 | буданд, аз мерос маҳрум накард; ва | буданд, ронда набаровард; ва | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jdg 1:30 | Наҳалолро аз мерос маҳрум накард; ва | Наҳалолро ронда набаровард; ва | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jdg 1:31 | Реҳӯбро аз мерос маҳрум накард. | Реҳӯбро ронда набаровард. | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jdg 1:32 | онҳоро аз мерос маҳрум накарданд. | онҳоро ронда набароварданд. | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jdg 1:33 | Байт-Анотро аз мерос маҳрум накард, балки | Байт-Анотро ронда набаровард, балки | drive out (horish): disinherited, cut out of a will; Israel "could not disinherit" the Canaanites
+- moderate | Jdg 3:13 | Исроилро зад, ва | Исроилро шикаст дод, ва | strike an army (bare задан): slapped, hit them
+- moderate | Jdg 3:20 | Ва ӯ аз | Ва подшоҳ аз | doer / reference: Ehud rose from his throne
+- moderate | Jdg 3:29 | мардро заданд, ки | мардро куштанд, ки | strike an army (bare задан): slapped a thousand men
+- moderate | Jdg 3:31 | говронӣ зад; ва | говронӣ кушт; ва | strike an army (bare задан): slapped a thousand men
+- moderate | Jdg 5:13 | зидди зӯроварон фуромад. | зидди тавоноён фуромад. | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Jdg 5:20 | худ бо Сисеро | худ бар зидди Сисеро | with / against: the stars fought together with Sisera
+- moderate | Jdg 5:22 | аспони зӯровараш кӯфтанд. | аспони пурзӯраш кӯфтанд. | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Jdg 5:23 | зидди зӯроварон”. | зидди тавоноён”. | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Jdg 5:25 | Ӯ об | Сисеро об | doer / reference: Jael asked for water
+- serious | Jdg 6:11 | ва писараш Ҷидъӯн гандумро | ва Ҷидъӯн, писари Йӯош, гандумро | doer / reference: the angel's son Gideon
+- moderate | Jdg 6:12 | эй зӯровари ҷасур!» | эй марди тавоно ва ҷасур!» | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Jdg 6:16 | мард хоҳӣ … хоҳӣ зад». | мард шикаст хоҳӣ … хоҳӣ дод». | strike an army (bare задан): slapped, hit them
+- moderate | Jdg 7:13 | ба ёри худ | ба дӯсти худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Jdg 7:14 | Ва ёри ӯ | Ва дӯсти ӯ | neighbour ёр: ёр: sweetheart, friend
+- moderate | Jdg 7:22 | зидди ёри худаш гузошт; | зидди дигаре гузошт; | neighbour ёр: ёр: sweetheart, friend
+- moderate | Jdg 8:11 | урдугоҳро зад, дар | урдугоҳро шикаст дод, дар | strike an army (bare задан): slapped, hit them
+- moderate | Jdg 8:24 | чунки исмоилӣ буданд. | чунки авлоди Исмоил буданд. | Ishmaelites: the living Ismaili Muslim community
+- moderate | Jdg 9:2 | ҳамаи соҳибони Шахем | ҳамаи сокинони Шахем | lords of a city: the owners of Shechem
+- moderate | Jdg 9:3 | ҳамаи соҳибони Шахем | ҳамаи сокинони Шахем | lords of a city: the owners of Shechem
+- moderate | Jdg 9:6 | ҳамаи соҳибони Шахем | ҳамаи сокинони Шахем | lords of a city: the owners of Shechem
+- moderate | Jdg 9:7 | эй соҳибони Шахем, | эй сокинони Шахем, | lords of a city: the owners of Shechem
+- moderate | Jdg 9:15 | баромада, арзҳои Лубнонро | баромада, дарахтони арзи Лубнонро | cedar арз: land, or a petition
+- moderate | Jdg 9:18 | бар соҳибони Шахем | бар сокинони Шахем | lords of a city: the owners of Shechem
+- moderate | Jdg 9:20 | баромада, соҳибони Шахем … аз соҳибони Шахем | баромада, сокинони Шахем … аз сокинони Шахем | lords of a city: the owners of Shechem
+- moderate | Jdg 9:23 | ва соҳибони Шахем … ва соҳибони Шахем | ва сокинони Шахем … ва сокинони Шахем | lords of a city: the owners of Shechem
+- moderate | Jdg 9:24 | бар соҳибони Шахем, | бар сокинони Шахем, | lords of a city: the owners of Shechem
+- moderate | Jdg 9:25 | Ва соҳибони Шахем | Ва сокинони Шахем | lords of a city: the owners of Shechem
+- moderate | Jdg 9:26 | ва соҳибони Шахем | ва сокинони Шахем | lords of a city: the owners of Shechem
+- moderate | Jdg 9:39 | пешопеши соҳибони Шахем | пешопеши сокинони Шахем | lords of a city: the owners of Shechem
+- moderate | Jdg 9:43 | онҳоро зад. | онҳоро кушт. | strike an army (bare задан): slapped a thousand men
+- moderate | Jdg 9:44 | онҳоро заданд. | онҳоро куштанд. | strike an army (bare задан): slapped a thousand men
+- moderate | Jdg 9:46 | ҳамаи соҳибони бурҷи | ҳамаи сокинони бурҷи | lords of a city: the owners of Shechem
+- moderate | Jdg 9:47 | ҳамаи соҳибони бурҷи | ҳамаи сокинони бурҷи | lords of a city: the owners of Shechem
+- moderate | Jdg 9:51 | ҳамаи соҳибони шаҳр | ҳамаи сокинони шаҳр | lords of a city: the owners of Shechem
+- moderate | Jdg 11:1 | ҷилъодӣ зӯровари ҷасур | ҷилъодӣ марди тавоно ва ҷасур | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Jdg 11:21 | онҳоро заданд; ва | онҳоро шикаст доданд; ва | strike an army (bare задан): slapped, hit them
+- moderate | Jdg 11:39 | вай мардро нашинохта буд. | вай бо мард наздикӣ накарда буд. | knew (husband and wife): he recognised her
+- moderate | Jdg 12:4 | Эфроимро заданд, зеро | Эфроимро шикаст доданд, зеро | strike an army (bare задан): slapped, hit them
+- moderate | Jdg 14:14 | аз зӯровар ширинӣ | аз пурзӯр ширинӣ | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Jdg 14:19 | мардро зад ва | мардро кушт ва | strike an army (bare задан): slapped a thousand men
+- moderate | Jdg 15:15 | мардро зад. | мардро кушт. | strike an army (bare задан): slapped a thousand men
+- moderate | Jdg 15:16 | мардро задам». | мардро куштам». | strike an army (bare задан): slapped a thousand men
+- moderate | Jdg 17:5 | ва дасти яке … худро пур кард, | ва яке … худро ба коҳинӣ таъин кард, | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | Jdg 17:12 | Михо дасти левиро … левиро пур кард, | Михо левиро … левиро ба коҳинӣ таъин кард, | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | Jdg 19:25 | онҳо вайро шинохтанд ва | онҳо бо вай наздикӣ карданд ва | knew (husband and wife): he recognised her
+- moderate | Jdg 20:5 | Ва соҳибони Ҷибъо | Ва сокинони Ҷибъо | lords of a city: the owners of Shechem
+- moderate | Jdg 20:35 | Исроил зад, ва | Исроил шикаст дод, ва | strike an army (bare задан): slapped, hit them
+- moderate | Jdg 20:45 | ва дар … мардро хӯшачинӣ карданд ва … мардро заданд. | ва исроилиён дар … мардро аз по афтонданд ва … мардро куштанд. | strike an army (bare задан): slapped a thousand men; doer / reference: the fugitives killed; gleaned men
+- moderate | Jdg 21:12 | ки мардро нашинохта ва бо … нахобида буданд, | ки бо … нахобида ва наздикӣ накарда буданд, | knew (husband and wife): he recognised her
+- moderate | Rut 1:6 | Худро боздид карда, ба | Худро ба ёд оварда, ба | visit in favour (боздид): God pays a social visit
+- moderate | Rut 2:20 | гуфт: «Аз ҷониби … ҷониби Парвардигор муборак бод ӯ, ки … меҳру вафои худро аз … дареғ надоштааст!» Ва | гуфт: «Муборак бод ӯ аз ҷониби … ҷониби Парвардигор, ки … меҳру вафояш аз … дареғ нашудааст!» Ва | capitals / reference: Boaz's kindness only; ESV leaves it open to the LORD
+- moderate | Rut 3:7 | Ва вай оҳиста | Ва Рут оҳиста | doer / reference: Boaz came softly and uncovered
+- moderate | Rut 3:14 | Ва ӯ гуфт: | Ва Бӯаз гуфт: | doer / reference: Ruth, who has just risen, says it
+- moderate | Rut 4:7 | ба ёри худ медод; | ба дигаре медод; | neighbour ёр: ёр: sweetheart, friend
+- moderate | 1Sa 1:10 | Ва вай дар | Ва Ҳанно дар | doer / reference: Eli, last named, wept
+- moderate | 1Sa 1:19 | Элқоно зани … худ Ҳанноро шинохт, ва | Элқоно бо зани … худ Ҳанно наздикӣ кард, ва | knew (husband and wife): he recognised her
+- moderate | 1Sa 2:4 | Камонҳои зӯроварон шикастаанд, | Камонҳои далерон шикастаанд, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Sa 2:21 | Ҳанноро боздид кард, ва | Ҳанноро ба ёд овард, ва | visit in favour (боздид): God pays a social visit
+- moderate | 1Sa 3:13 | барои ноадолатие ки | барои гуноҳкорие ки | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | 1Sa 3:14 | ки ноадолатии хонаи | ки гуноҳкории хонаи | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- serious | 1Sa 6:9 | Ӯ ба … ба мо … мо ин бадии бузургро кардааст; ва | Ӯ ин балои бузургро ба … ба сари мо … мо овардааст; ва | disaster бадӣ: God did this great wickedness to us
+- moderate | 1Sa 8:12 | ва олоти ҷанги … ва олоти аробаҳои | ва силоҳи ҷанги … ва асбобҳои аробаҳои | weapon: tool / coarse sense
+- moderate | 1Sa 9:1 | марди зӯровар. | марди тавоно. | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- minor | 1Sa 10:19 | ва ҳазорҳои худ | ва авлодҳои худ | thousands = clans: the number thousand
+- moderate | 1Sa 10:26 | ва зӯроварон, ки | ва мардони далер, ки | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Sa 13:3 | буд, зад, ва | буд, шикаст дод, ва | strike an army (bare задан): slapped, hit them
+- moderate | 1Sa 13:4 | фалиштиёнро задааст, ва | фалиштиёнро шикаст додааст, ва | strike an army (bare задан): slapped, hit them
+- serious | 1Sa 13:6 | ва сахраҳо ва | ва харсангҳо ва | rock (sela) сахра: саҳро, desert: "the LORD is my desert"
+- serious | 1Sa 14:4 | тараф сахраи тез … тараф сахраи тез | тараф харсанги тез … тараф харсанги тез | rock (sela) сахра: саҳро, desert: "the LORD is my desert"
+- serious | 1Sa 14:5 | Як сахра аз | Як харсанг аз | rock (sela) сахра: саҳро, desert: "the LORD is my desert"
+- moderate | 1Sa 14:20 | зидди ёри худ буд, | зидди дигаре буд, | neighbour ёр: ёр: sweetheart, friend
+- moderate | 1Sa 14:31 | Айёлӯн заданд. Ва | Айёлӯн шикаст доданд. Ва | strike an army (bare задан): slapped, hit them
+- moderate | 1Sa 14:41 | ин ноадолатӣ дар … ин ноадолатӣ дар | ин гуноҳкорӣ дар … ин гуноҳкорӣ дар | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | 1Sa 14:48 | Амолеқро зад ва | Амолеқро шикаст дод ва | strike an army (bare задан): slapped, hit them
+- moderate | 1Sa 14:52 | марди зӯровар ва | марди тавоно ва | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Sa 15:3 | Амолеқро бизан ва | Амолеқро шикаст деҳ ва | strike an army (bare задан): slapped, hit them
+- moderate | 1Sa 15:7 | аст, зад. | аст, шикаст дод. | strike an army (bare задан): slapped, hit them
+- moderate | 1Sa 15:28 | ба ёри ту, | ба ҳамсояи ту, | neighbour ёр: ёр: sweetheart, friend
+- moderate | 1Sa 16:18 | марди зӯровар ва | марди тавоно ва | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Sa 16:21 | ва ӯ вайро | ва Шоул вайро | doer / reference: who loved whom
+- moderate | 1Sa 19:14 | аммо вай гуфт: | аммо Михал гуфт: | doer / reference: Saul or David says it
+- moderate | 1Sa 20:1 | кардаам? Ноадолатии ман | кардаам? Гуноҳкории ман | iniquity (avon) ноадолатӣ: injustice
+- moderate | 1Sa 20:8 | ман ноадолатӣ бошад, | ман гуноҳкорӣ бошад, | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | 1Sa 20:38 | писарбачаи Йӯнотон | писарбачаи хизматгори Йӯнотон | doer / reference: Jonathan's own little boy
+- moderate | 1Sa 23:2 | фалиштиёнро бизанам?» Ва … фалиштиёнро бизан ва | фалиштиёнро шикаст диҳам?» Ва … фалиштиёнро шикаст деҳ ва | strike an army (bare задан): slapped, hit them
+- moderate | 1Sa 23:11 | Оё соҳибони Қеъило | Оё сокинони Қеъило | lords of a city: the owners of Shechem
+- moderate | 1Sa 23:12 | «Оё соҳибони Қеъило | «Оё сокинони Қеъило | lords of a city: the owners of Shechem
+- minor | 1Sa 23:23 | ҳамаи ҳазорҳои Яҳудо | ҳамаи авлодҳои Яҳудо | thousands = clans: the number thousand
+- serious | 1Sa 23:25 | ба сахра фуромада, | ба харсанг фуромада, | rock (sela) сахра: саҳро, desert: "the LORD is my desert"
+- moderate | 1Sa 24:9 | Довуд бадии туро | Довуд зарари туро | seek his hurt: he looks for his wickedness, not his hurt
+- moderate | 1Sa 25:24 | оғоям, ин … ин ноадолатӣ бар | оғоям, бори ин … ин гуноҳ бар | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | 1Sa 25:26 | ки бадии оғоямро | ки зарари оғоямро | seek his hurt: he looks for his wickedness, not his hurt
+- moderate | 1Sa 28:17 | ба ёри ту, | ба ҳамсояи ту, | neighbour ёр: ёр: sweetheart, friend
+- moderate | 1Sa 31:9 | фалиштиён, фиристоданд, | фалиштиён, қосидон фиристоданд, | doer / reference: sent the head and armour round
+- moderate | 2Sa 1:1 | аз задани Амолеқ | аз шикаст додани Амолеқ | strike an army (bare задан): slapped, hit them
+- moderate | 2Sa 1:19 | гуна зӯроварон афтодаанд! | гуна далерон афтодаанд! | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 1:21 | сипари зӯроварон палид | сипари далерон палид | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 1:22 | чарбуи зӯроварон камони | чарбуи далерон камони | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 1:25 | гуна зӯроварон дар | гуна далерон дар | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 1:27 | гуна зӯроварон афтодаанд, … ва олоти ҷанг | гуна далерон афтодаанд, … ва силоҳи ҷанг | mighty man (gibbor) зӯровар: a bully, one who uses violence; weapon: tool / coarse sense
+- minor | 2Sa 2:6 | ва ростӣ намояд; | ва садоқат намояд; | faithfulness beside steadfast love: truth/straightness
+- moderate | 2Sa 3:8 | барои ноадолатие бо | барои гуноҳе бо | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | 2Sa 3:29 | ки аз ҷисмаш ҷараён дошта | ки резиши бадан дошта | bodily discharge ҷараён: current, course of events
+- moderate | 2Sa 4:9 | тангӣ фидия додааст, қасам, | тангӣ халос кардааст, қасам, | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | 2Sa 5:8 | ябусиёнро мезанад, бигзор | ябусиёнро шикаст медиҳад, бигзор | strike an army (bare задан): slapped, hit them
+- moderate | 2Sa 5:20 | ҷо зад ва | ҷо шикаст дод ва | strike an army (bare задан): slapped, hit them
+- moderate | 2Sa 5:24 | фалиштиёнро бизанад». | фалиштиёнро шикаст диҳад». | strike an army (bare задан): slapped, hit them
+- moderate | 2Sa 5:25 | Ҷезер зад. | Ҷезер шикаст дод. | strike an army (bare задан): slapped, hit them
+- moderate | 2Sa 7:2 | хонаи арз | хонаи чӯби арз | cedar арз: land, or a petition
+- moderate | 2Sa 7:7 | хонаи арз | хонаи чӯби арз | cedar арз: land, or a petition
+- moderate | 2Sa 7:12 | ва бо падаронат | ва назди падаронат | slept with his fathers: 
+- moderate | 2Sa 7:14 | ӯ ноадолатӣ кунад, | ӯ гуноҳкорӣ кунад, | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | 2Sa 7:23 | онро фидия дода, қавми … Миср фидия додӣ, берун | онро озод карда, қавми … Миср озод кардӣ, берун | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | 2Sa 10:7 | лашкари зӯроваронро фиристод. | лашкари далеронро фиристод. | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 12:11 | ба ёри ту | ба ҳамсояи ту | neighbour ёр: ёр: sweetheart, friend
+- moderate | 2Sa 13:12 | бародарам, ба ман таҷовуз накун, | бародарам, маро беномус накун, | rape таҷовуз: the same word as sin before God
+- moderate | 2Sa 13:14 | буда, ба вай таҷовуз кард | буда, вайро беномус кард | rape таҷовуз: the same word as sin before God
+- moderate | 2Sa 13:22 | ки ба хоҳараш … хоҳараш Томор таҷовуз карда | ки хоҳараш … хоҳараш Томорро беномус карда | rape таҷовуз: the same word as sin before God
+- moderate | 2Sa 13:32 | ӯ ба хоҳараш … хоҳараш Томор таҷовуз кард, | ӯ хоҳараш … хоҳараш Томорро беномус кард, | rape таҷовуз: the same word as sin before God
+- moderate | 2Sa 14:9 | бигзор ин … ин ноадолатӣ бар | бигзор бори ин … ин гуноҳ бар | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | 2Sa 14:32 | ман ноадолатӣ бошад, | ман гуноҳкорӣ бошад, | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- minor | 2Sa 15:20 | ва ростӣ бо | ва садоқат бо | faithfulness beside steadfast love: truth/straightness
+- moderate | 2Sa 16:6 | ҳамаи зӯроварон аз | ҳамаи далерон аз | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 17:8 | онҳо зӯроваранд ва | онҳо далеранд ва | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 17:10 | падарат зӯровар аст, | падарат марди тавоно аст, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 17:11 | Балки маслиҳати | Аммо маслиҳати | Балки at the head: "perhaps"
+- moderate | 2Sa 17:25 | Амосоро бар лашкар … лашкар гузошт. Ва … марде буд, … номаш Йитрои исмоилӣ буд | Амосоро сардори лашкар … лашкар таъин кард. Ва … марде аз авлоди Исмоил буд, … номаш Йитро буд | Ishmaelites: the living Ismaili Muslim community; Ishmaelites: ; in charge of: he put Amasa ON the army
+- serious | 2Sa 18:9 | сари ӯ дар | сари Абшолӯм дар | doer / reference: the mule's head caught, the mule hung
+- minor | 2Sa 19:7 | ҳамаи бадиҳое ки | ҳамаи балоҳое ки | disaster бадӣ: wickedness
+- moderate | 2Sa 19:9 | фалиштиён раҳо кард; ва | фалиштиён раҳонид; ва | deliver раҳо кардан: let go
+- moderate | 2Sa 19:19 | оғоям ноадолатии маро | оғоям гуноҳкории маро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | 2Sa 20:7 | ҳамаи зӯроварон аз | ҳамаи далерон аз | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- serious | 2Sa 21:10 | бар сахра паҳн | бар харсанг паҳн | rock (sela) сахра: саҳро, desert: "the LORD is my desert"
+- moderate | 2Sa 21:12 | аз соҳибони Ёбеш-Ҷилъод … Ҷилбӯаъ заданд, он | аз сокинони Ёбеш-Ҷилъод … Ҷилбӯаъ куштанд, он | lords of a city: the owners of Shechem; strike an army (bare задан): slapped a thousand men
+- serious | 2Sa 22:2 | «Парвардигор сахраи ман | «Парвардигор харсанги ман | rock (sela) сахра: саҳро, desert: "the LORD is my desert"
+- minor | 2Sa 22:14 | овози худро баланд | овози Худро баланд | capitals: small letter for the Most High
+- moderate | 2Sa 22:24 | аз ноадолатии худ | аз гуноҳкории худ | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- serious | 2Sa 22:44 | қавмам раҳо кардӣ, | қавмам халос кардӣ, | deliver раҳо кардан: the LORD lets us go, abandons us
+- moderate | 2Sa 23:8 | номҳои зӯровароне ки | номҳои далероне ки | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 23:9 | се зӯроваре ки | се далере ки | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 23:12 | фалиштиёнро зад; ва | фалиштиёнро шикаст дод; ва | strike an army (bare задан): slapped, hit them
+- moderate | 2Sa 23:16 | се зӯровар урдугоҳи | се далер урдугоҳи | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 23:17 | се зӯровар карданд. | се далер карданд. | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 23:22 | се зӯровар ном | се далер ном | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Sa 24:10 | илтимос, ноадолатии бандаи | илтимос, гуноҳкории бандаи | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | 1Ki 1:4 | подшоҳ вайро нашинохт. | подшоҳ бо вай наздикӣ накард. | knew (husband and wife): he recognised her
+- moderate | 1Ki 1:8 | ва зӯровароне ки | ва далероне ки | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ki 1:10 | ва зӯроварон ва | ва далерон ва | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ki 1:21 | подшоҳ бо падарони | подшоҳ назди падарони | slept with his fathers: 
+- moderate | 1Ki 1:29 | тангӣ фидия додааст, қасам, | тангӣ халос кардааст, қасам, | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | 1Ki 2:10 | Довуд бо падарони | Довуд назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- serious | 1Ki 2:34 | ва ӯ дар | ва Юоб дар | doer / reference: Benaiah was buried
+- moderate | 1Ki 4:6 | хона буд; | хона гузошта шуда буд; | over the house: he was on the roof
+- moderate | 1Ki 4:33 | аз арзе | аз дарахти арзе | cedar арз: land, or a petition
+- moderate | 1Ki 5:3 | Парвардигор онҳоро зери | Парвардигор душманони ӯро зери | doer / reference: the LORD put the wars under his feet
+- moderate | 1Ki 6:18 | аз арз | аз чӯби арз | cedar арз: land, or a petition
+- moderate | 1Ki 6:20 | қурбонгоҳи арзро | қурбонгоҳи чӯби арзро | cedar арз: land, or a petition
+- moderate | 1Ki 7:3 | бо арз | бо чӯби арз | cedar арз: land, or a petition
+- moderate | 1Ki 7:7 | бо арз | бо чӯби арз | cedar арз: land, or a petition
+- moderate | 1Ki 8:31 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | 1Ki 8:35 | онҳоро ҷабр медиҳӣ, | онҳоро азоб медиҳӣ, | afflict, God the doer (ҷабр): God wrongs or tyrannises His people
+- moderate | 1Ki 8:37 | дар замини дарвозаҳояшон онҳоро | дар замин, назди дарвозаҳояшон, онҳоро | Hebrew idiom: land of their gates: no sense
+- moderate | 1Ki 8:42 | бозуи дарозшудаи Ту | бозуи афроштаи Ту | outstretched arm: an arm that has grown long, comic
+- moderate | 1Ki 10:5 | дид, дигар | дид, аз ҳайрат дигар | Hebrew idiom: no spirit left in her: she died
+- moderate | 1Ki 10:27 | ва арзро | ва чӯби арзро | cedar арз: land, or a petition
+- serious | 1Ki 11:6 | ва Парвардигорро, чунон … падараш Довуд, пурра пайравӣ накард. | ва Парвардигорро пурра пайравӣ накард, чунон … падараш Довуд карда буд. | like David, not: like his father David he did not follow the LORD fully (David failed too)
+- moderate | 1Ki 11:21 | Довуд бо падарони | Довуд назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 1Ki 11:28 | марди зӯровари ҷасур | марди тавоно ва ҷасур | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- serious | 1Ki 11:33 | ҳукмҳои Маро, чунон … ки падараш Довуд, … Довуд, ба … ҷо оваранд. | ҳукмҳои Маро ба ҷо оваранд, чунон … ки Довуд, … Довуд, падари Сулаймон, ба … ҷо меовард. | like David, not: like David, they did not keep God's statutes; David heard as Jeroboam's father
+- moderate | 1Ki 11:39 | ин ҷабр хоҳам | ин азоб хоҳам | afflict, God the doer (ҷабр): God wrongs or tyrannises His people
+- moderate | 1Ki 11:43 | Сулаймон бо падарони | Сулаймон назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 1Ki 14:16 | Ва Исроилро … андохт, хоҳад … хоҳад супурд». | Ва Ӯ Исроилро … андохт, таслим хоҳад … хоҳад кард». | doer / reference: gives Israel to whom? unfinished
+- moderate | 1Ki 14:20 | ӯ бо падарони | ӯ назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 1Ki 14:31 | Раҳабъом бо падарони | Раҳабъом назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 1Ki 15:8 | Абиём бо падарони | Абиём назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 1Ki 15:23 | тамоми зӯроварии ӯ | тамоми тавоноии ӯ | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ki 15:24 | Осо бо падарони | Осо назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 1Ki 15:29 | Еробъомро зад; аз | Еробъомро кушт; аз | strike: slapped the house
+- moderate | 1Ki 16:5 | ва зӯроварии ӯ, | ва тавоноии ӯ, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ki 16:6 | Баъшо бо падарони | Баъшо назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 1Ki 16:7 | воситаи Еҳу писари … писари Ҳанонии пайғамбар каломи | воситаи Еҳуи пайғамбар, писари … писари Ҳанонӣ, каломи | title on the father: Hanani the prophet
+- moderate | 1Ki 16:9 | хона буд, | хона гузошта шуда буд, | over the house: he was on the roof
+- moderate | 1Ki 16:27 | ва зӯроварие ки | ва тавоноие ки | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ki 16:28 | Омрӣ бо падарони | Омрӣ назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 1Ki 17:18 | то ноадолатии маро | то гуноҳкории маро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | 1Ki 18:3 | хона буд, | хона гузошта шуда буд, | over the house: he was on the roof
+- moderate | 1Ki 18:24 | худро бихонед, … Парвардигорро мехонам; | худро ба ёрӣ бихонед, … Парвардигорро ба ёрӣ мехонам; | call on the name (номро хондан): read the name
+- moderate | 1Ki 18:25 | худро бихонед, | худро ба ёрӣ бихонед, | call on the name (номро хондан): read the name
+- moderate | 1Ki 18:26 | Баалро хонда, | Баалро ба ёрӣ хонда, | call on the name (номро хондан): read the name
+- serious | 1Ki 19:11 | ва сахраҳоро мешикаст; | ва харсангҳоро мешикаст; | rock (sela) сахра: саҳро, desert: "the LORD is my desert"
+- moderate | 1Ki 20:35 | аз писарони пайғамбарон … ба ёри худ | аз гурӯҳи пайғамбарон … ба рафиқи худ | neighbour ёр: ёр: sweetheart, friend; sons of the prophets: the prophets' children
+- moderate | 1Ki 22:11 | аромиёнро хоҳӣ … хоҳӣ зад, то | аромиёнро шикаст хоҳӣ … хоҳӣ дод, то | strike an army (bare задан): slapped, hit them
+- moderate | 1Ki 22:40 | Аҳъоб бо падарони | Аҳъоб назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 1Ki 22:45 | ва зӯроварие ки | ва тавоноие ки | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ki 22:50 | Еҳӯшофот бо падарони | Еҳӯшофот назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ki 1:17 | надошт, Еҳӯром ба | надошт, Йӯром ба | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ki 2:3 | Ва писарони пайғамбароне | Ва гурӯҳи пайғамбароне | sons of the prophets: the prophets' children
+- moderate | 2Ki 2:5 | Ва писарони пайғамбароне | Ва гурӯҳи пайғамбароне | sons of the prophets: the prophets' children
+- moderate | 2Ki 2:7 | аз писарони пайғамбарон | аз гурӯҳи пайғамбарон | sons of the prophets: the prophets' children
+- moderate | 2Ki 2:15 | Ва писарони пайғамбароне | Ва гурӯҳи пайғамбароне | sons of the prophets: the prophets' children
+- moderate | 2Ki 3:1 | Ва Еҳӯром писари | Ва Йӯром писари | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ki 3:6 | подшоҳ Еҳӯром аз | подшоҳ Йӯром аз | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ki 3:15 | бар ӯ омад. | бар Элишо омад. | doer / reference: the hand of the LORD came on the minstrel
+- moderate | 2Ki 3:23 | кас ёри худро куштааст. | кас дигареро куштааст. | neighbour ёр: ёр: sweetheart, friend
+- moderate | 2Ki 3:24 | мӯобиёнро заданд, ва | мӯобиёнро шикаст доданд, ва | strike an army (bare задан): slapped, hit them
+- moderate | 2Ki 4:1 | занони писарони пайғамбарон | занони гурӯҳи пайғамбарон | sons of the prophets: the prophets' children
+- moderate | 2Ki 4:38 | Ва писарони пайғамбарон … барои писарони пайғамбарон | Ва гурӯҳи пайғамбарон … барои гурӯҳи пайғамбарон | sons of the prophets: the prophets' children
+- moderate | 2Ki 5:1 | мард зӯровари ҷасур, | мард тавоно ва ҷасур, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Ki 5:11 | худро мехонад | худро ба ёрӣ мехонад | call on the name (номро хондан): read the name
+- moderate | 2Ki 5:22 | аз писарони пайғамбарон | аз гурӯҳи пайғамбарон | sons of the prophets: the prophets' children
+- moderate | 2Ki 6:1 | Ва писарони пайғамбарон | Ва гурӯҳи пайғамбарон | sons of the prophets: the prophets' children
+- moderate | 2Ki 8:21 | Ва Йӯром бо … буданд, зад; аммо | Ва Еҳӯром бо … буданд, шикаст дод; аммо | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused; strike an army (bare задан): slapped, hit them
+- moderate | 2Ki 8:23 | корҳои Йӯром ва | корҳои Еҳӯром ва | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ki 8:24 | Ва Йӯром бо падарони | Ва Еҳӯром назди падарони | slept with his fathers: lay in bed with his fathers, indecent; Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ki 9:1 | аз писарони пайғамбаронро | аз гурӯҳи пайғамбаронро | sons of the prophets: the prophets' children
+- moderate | 2Ki 9:15 | подшоҳ Еҳӯром баргашта | подшоҳ Йӯром баргашта | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ki 9:17 | Ва Еҳӯром гуфт: | Ва Йӯром гуфт: | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ki 9:21 | Ва Еҳӯром гуфт: … Ва Еҳӯром, подшоҳи | Ва Йӯром гуфт: … Ва Йӯром, подшоҳи | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ki 9:22 | чун Еҳӯром Еҳуро | чун Йӯром Еҳуро | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ki 9:23 | Ва Еҳӯром дасти | Ва Йӯром дасти | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ki 9:24 | кашида, Еҳӯромро дар | кашида, Йӯромро дар | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ki 10:5 | хона буд, … шаҳр буд, | хона гузошта шуда буд, … шаҳр гузошта шуда буд, | over the house: he was on the roof
+- minor | 2Ki 10:17 | ки ӯро | ки хонадони ӯро | doer / reference: who was destroyed? he
+- moderate | 2Ki 10:31 | Еҳу эҳтиёт накард, | Еҳу диққат накард, | be careful to do (эҳтиёт): beware of doing
+- moderate | 2Ki 10:34 | тамоми зӯроварии ӯ, | тамоми тавоноии ӯ, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Ki 10:35 | Еҳу бо падарони | Еҳу назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ki 11:2 | подшоҳ Йӯром, хоҳари | подшоҳ Еҳӯром, хоҳари | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ki 11:12 | ва шаҳодатро … шаҳодатро дод; | ва китоби шаҳодатро … шаҳодатро ба ӯ дод; | testimony: he bore witness / died a martyr; testimony: to whom?
+- moderate | 2Ki 13:8 | ва зӯроварии ӯ, | ва тавоноии ӯ, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Ki 13:9 | Еҳӯоҳоз бо падарони | Еҳӯоҳоз назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ki 13:12 | ва зӯроварии ӯ, | ва тавоноии ӯ, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Ki 13:13 | Йӯош бо падарони | Йӯош назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ki 13:17 | Афеқ хоҳӣ … хоҳӣ зад, то | Афеқ шикаст хоҳӣ … хоҳӣ дод, то | strike an army (bare задан): slapped, hit them
+- moderate | 2Ki 13:19 | аромиёнро хоҳӣ … хоҳӣ зад». | аромиёнро шикаст хоҳӣ … хоҳӣ дод». | strike an army (bare задан): slapped, hit them
+- moderate | 2Ki 13:25 | бор зад ва | бор шикаст дод ва | strike an army (bare задан): slapped, hit them
+- moderate | 2Ki 14:9 | назди арзе | назди дарахти арзе | cedar арз: land, or a petition
+- moderate | 2Ki 14:10 | Адӯмро задаӣ, ва | Адӯмро шикаст додаӣ, ва | strike an army (bare задан): slapped, hit them
+- moderate | 2Ki 14:15 | ва зӯроварии ӯ, | ва тавоноии ӯ, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Ki 14:16 | Еҳӯош бо падарони | Еҳӯош назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ki 14:22 | подшоҳ бо падарони | подшоҳ назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ki 14:25 | Худ Юнус писари … писари Амиттайи пайғамбар, ки | Худ Юнуси пайғамбар, писари … писари Амиттай, ки | title on the father: Amittai the prophet
+- moderate | 2Ki 14:28 | ва зӯроварии ӯ, | ва тавоноии ӯ, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Ki 15:5 | хона буд | хона гузошта шуда буд | over the house: he was on the roof
+- moderate | 2Ki 15:7 | Азарё бо падарони | Азарё назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ki 15:22 | Менаҳем бо падарони | Менаҳем назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ki 15:38 | Еҳӯсом бо падарони | Еҳӯсом назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- serious | 2Ki 16:2 | аст, мисли бобояш … Довуд накард, | аст, накард, чунон ки бобояш … Довуд мекард, | like David, not: like David he did not do right
+- moderate | 2Ki 16:20 | Оҳоз бо падарони | Оҳоз назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ki 17:20 | онҳоро ҷабр дод | онҳоро азоб дод | afflict, God the doer (ҷабр): God wrongs or tyrannises His people
+- moderate | 2Ki 17:36 | бозуи дарозшуда аз | бозуи афрошта аз | outstretched arm: an arm that has grown long, comic
+- moderate | 2Ki 17:37 | ҳамеша эҳтиёт карда, ба | ҳамеша бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | 2Ki 18:5 | Ӯ ба | Ҳизқиё ба | doer / reference: Nehushtan trusted in the LORD
+- moderate | 2Ki 18:18 | хона буд, … ва Йӯаҳ писари … писари Ософи вақоеънигор назди | хона гузошта шуда буд, … ва Йӯаҳи вақоеънигор, писари … писари Ософ, назди | title on the father: Asaph was the recorder; over the house: he was on the roof
+- serious | 2Ki 18:29 | ман раҳо карда | ман халос карда | deliver раҳо кардан: the LORD lets us go, abandons us
+- serious | 2Ki 18:30 | моро раҳо мекунад, | моро халос мекунад, | deliver раҳо кардан: the LORD lets us go, abandons us
+- serious | 2Ki 18:32 | моро раҳо мекунад”. | моро халос мекунад”. | deliver раҳо кардан: the LORD lets us go, abandons us
+- serious | 2Ki 18:33 | Ашшур раҳо кардаанд? | Ашшур халос кардаанд? | deliver раҳо кардан: the LORD lets us go, abandons us
+- serious | 2Ki 18:34 | ман раҳо карданд? | ман халос карданд? | deliver раҳо кардан: the LORD lets us go, abandons us
+- serious | 2Ki 18:35 | ман раҳо кардааст, … ман раҳо кунад?» | ман халос кардааст, … ман халос кунад?» | deliver раҳо кардан: the LORD lets us go, abandons us
+- moderate | 2Ki 18:37 | хона буд, … ва Йӯаҳ писари … писари Ософи вақоеънигор бо | хона гузошта шуда буд, … ва Йӯаҳи вақоеънигор, писари … писари Ософ, бо | title on the father: Asaph was the recorder; over the house: he was on the roof
+- moderate | 2Ki 19:2 | хона буд, | хона гузошта шуда буд, | over the house: he was on the roof
+- minor | 2Ki 19:11 | ту раҳо мешавӣ? | ту раҳоӣ меёбӣ? | deliver: 
+- serious | 2Ki 19:12 | онҳоро раҳо карданд, | онҳоро халос карданд, | deliver раҳо кардан: the LORD lets us go, abandons us
+- moderate | 2Ki 19:23 | ва арзҳои баланди | ва дарахтони арзи баланди | cedar арз: land, or a petition
+- serious | 2Ki 20:6 | Ашшур раҳо мекунам | Ашшур халос мекунам | deliver раҳо кардан: the LORD lets us go, abandons us
+- moderate | 2Ki 20:20 | тамоми зӯроварии ӯ, | тамоми тавоноии ӯ, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Ki 20:21 | Ҳизқиё бо падарони | Ҳизқиё назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ki 21:8 | танҳо эҳтиёт карда, мувофиқи | танҳо бодиққат мувофиқи | be careful to do (эҳтиёт): beware of doing
+- serious | 2Ki 21:13 | Ерусалимро пок мекунам, чунон | Ерусалимро мерӯбам, чунон | sense of пок кардан: I will purify Jerusalem: a promise for a threat
+- moderate | 2Ki 21:18 | Менашше бо падарони | Менашше назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ki 22:3 | Ва дар … ҳаждаҳуми подшоҳ Йӯшиё подшоҳ Шофон писари … писари Асалиё писари … писари Мешулломи котибро ба | Ва Йӯшиёи подшоҳ дар … ҳаждаҳуми подшоҳии худ Шофони котиб, писари … писари Асалиё, писари … писари Мешулломро, ба | title on the father: king Shaphan; the king himself not heard; Meshullam the scribe; doer / reference: the king not heard as doer
+- moderate | 2Ki 24:6 | Еҳӯёқим бо падарони | Еҳӯёқим назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ki 24:14 | ҳамаи зӯроваронро, даҳ | ҳамаи далеронро, даҳ | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Ki 24:16 | ҳама зӯроварони ҷангӣ | ҳама далерони ҷангӣ | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 1:10 | аввалин зӯровар бар | аввалин марди тавоно бар | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 2:4 | келини ӯ, барои | келини Яҳудо, барои | doer / reference: Er's (or the LORD's) daughter-in-law
+- moderate | 1Ch 2:17 | Амосо Етери исмоилӣ буд. | Амосо Етер аз авлоди Исмоил буд. | Ishmaelites: the living Ismaili Muslim community
+- moderate | 1Ch 3:11 | Йӯром писари | Еҳӯром писари | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 1Ch 4:43 | Амолеқро зада, то | Амолеқро шикаст дода, то | strike an army (bare задан): slapped, hit them
+- moderate | 1Ch 5:2 | худ зӯровар шуд, | худ тавоно шуд, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 5:6 | кард; ӯ сарвари | кард; Беэро сарвари | doer / reference: the king of Assyria was the Reubenites' leader
+- moderate | 1Ch 5:24 | мардони зӯровар ва | мардони тавоно ва | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 6:39 | бародари ӯ Ософ, | бародари Ҳемон Ософ, | doer / reference: brother of Israel or Levi
+- moderate | 1Ch 10:7 | ки онҳо гурехтаанд | ки исроилиён гурехтаанд | doer / reference: who had fled?
+- moderate | 1Ch 10:9 | фалиштиён, фиристоданд, | фалиштиён, қосидон фиристоданд, | doer / reference: sent the head and armour round
+- moderate | 1Ch 11:10 | сарони зӯровароне ҳастанд, | сарони далероне ҳастанд, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 11:11 | шумораи зӯровароне ки | шумораи далероне ки | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 11:12 | се зӯровар буд. | се далер буд. | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 11:14 | Аммо онҳо дар … фалиштиёнро заданд; ва | Аммо Элъозор ва Довуд дар … фалиштиёнро шикаст доданд; ва | strike an army (bare задан): slapped, hit them; doer / reference: the people who had just fled stood their ground
+- serious | 1Ch 11:15 | сӯи сахра назди | сӯи харсанг назди | rock (sela) сахра: саҳро, desert: "the LORD is my desert"
+- moderate | 1Ch 11:19 | се зӯровар карданд. | се далер карданд. | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 11:24 | се зӯровар ном | се далер ном | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 11:26 | Ва зӯроварони лашкарҳо: | Ва далерони лашкарҳо: | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 12:1 | миёни зӯроварон, мададгорони | миёни далерон, мададгорони | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 12:4 | ҷибъӯнӣ, зӯроваре дар | ҷибъӯнӣ, далере дар | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 12:8 | ҷодиён зӯровароне ба | ҷодиён далероне ба | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 12:28 | ҷавони зӯровар ва | ҷавони тавоно ва | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 14:11 | ҷо зад; ва | ҷо шикаст дод; ва | strike an army (bare задан): slapped, hit them
+- moderate | 1Ch 14:15 | фалиштиёнро бизанад». | фалиштиёнро шикаст диҳад». | strike an army (bare задан): slapped, hit them
+- moderate | 1Ch 14:16 | Ҷезер заданд. | Ҷезер шикаст доданд. | strike an army (bare задан): slapped, hit them
+- moderate | 1Ch 16:8 | Ӯро бихонед, | Ӯро ба ёрӣ бихонед, | call on the name (номро хондан): read the name
+- moderate | 1Ch 16:35 | халқҳо раҳо кун, | халқҳо халос кун, | deliver раҳо кардан: let us go from the nations
+- moderate | 1Ch 17:1 | хонаи арз | хонаи чӯби арз | cedar арз: land, or a petition
+- moderate | 1Ch 17:6 | хонаи арз | хонаи чӯби арз | cedar арз: land, or a petition
+- moderate | 1Ch 17:21 | онро фидия дода, қавми … Миср фидия додӣ, берун | онро озод карда, қавми … Миср озод кардӣ, берун | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | 1Ch 19:8 | лашкари зӯроваронро фиристод. | лашкари далеронро фиристод. | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 21:8 | илтимос, ноадолатии бандаи | илтимос, гуноҳкории бандаи | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | 1Ch 22:13 | фармудааст, бо эҳтиёт ба | фармудааст, бодиққат ба | be careful to do (эҳтиёт): beware of doing
+- moderate | 1Ch 23:1 | пир ва … ва аз умр сер шуд, ва | пир шуд ва … ва умри дароз дид, ва | full of days: tired of living
+- moderate | 1Ch 26:5 | Худо ӯро баракат | Худо Ӯбид-Адӯмро баракат | doer / reference: God had blessed Peullethai
+- moderate | 1Ch 27:6 | Баноё зӯровари он … ва бар он | Баноё далер дар миёни он … ва сардори он | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 27:30 | шутурон Ӯбили исмоилӣ; ва | шутурон Ӯбил аз авлоди Исмоил; ва | Ishmaelites: the living Ismaili Muslim community
+- moderate | 1Ch 28:1 | ва зӯроварон ва | ва тавоноён ва | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 29:5 | ихтиёран дасти худро … худро барои Парвардигор … Парвардигор пур кунад?» | ихтиёран худро … худро ба Парвардигор … Парвардигор бахшад?» | ordain (fill the hand): money or goods put in the hand, a bribe
+- moderate | 1Ch 29:24 | ва зӯроварон ва | ва далерон ва | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 1Ch 29:28 | нек, сер аз умр ва сарват … ва ҷалол, мурд; | нек, умри дароз дида, дар сарват … ва ҷалол мурд; | full of days: tired of living
+- minor | 2Ch 2:7 | матои арғувонӣ ва | матои бунафш ва | purple / scarlet: scarlet for purple (бунафш everywhere else)
+- minor | 2Ch 2:14 | матои арғувонӣ, кабуд, | матои бунафш, кабуд, | purple / scarlet: scarlet for purple (бунафш everywhere else)
+- minor | 2Ch 3:14 | ва арғувонӣ ва | ва бунафш ва | purple / scarlet: scarlet for purple (бунафш everywhere else)
+- moderate | 2Ch 6:22 | ба ёри худ | ба ҳамсояи худ | neighbour ёр: ёр: sweetheart, friend
+- moderate | 2Ch 6:26 | онҳоро ҷабр медиҳӣ, | онҳоро азоб медиҳӣ, | afflict, God the doer (ҷабр): God wrongs or tyrannises His people
+- moderate | 2Ch 6:28 | дар замини дарвозаҳояшон муҳосира | дар замин, назди дарвозаҳояшон, муҳосира | Hebrew idiom: land of their gates: no sense
+- moderate | 2Ch 6:32 | бозуи дарозшудаи Ту | бозуи афроштаи Ту | outstretched arm: an arm that has grown long, comic
+- moderate | 2Ch 9:4 | дид, дигар | дид, аз ҳайрат дигар | Hebrew idiom: no spirit left in her: she died
+- moderate | 2Ch 9:31 | Сулаймон бо падарони | Сулаймон назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ch 12:16 | Раҳабъом бо падарони | Раҳабъом назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ch 13:3 | лашкари зӯроварони ҷангӣ, … баргузида, зӯровари далер, | лашкари далерони ҷангӣ, … баргузида, мардони тавоно ва далер, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Ch 13:9 | қӯчқор барои пур кардани дасти худ меояд, … меояд, коҳини | қӯчқор меояд, … меояд, то ба коҳинӣ таъин шавад, коҳини | ordain (fill the hand): comes to fill his hand, to enrich himself
+- moderate | 2Ch 14:1 | Абиё бо падарони | Абиё назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ch 14:11 | баробари зӯровар мадад | баробари тавоно мадад | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | 2Ch 14:13 | Ва ғанимати | Ва мардони Яҳудо ғанимати | doer / reference: the crushed Cushites took the spoil
+- moderate | 2Ch 16:6 | тамоми Яҳудоро … Яҳудоро гирифт, | тамоми мардуми Яҳудоро … Яҳудоро бо худ гирифт, | doer / reference: Asa captured all Judah
+- moderate | 2Ch 16:13 | Осо бо падарони | Осо назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ch 18:10 | аромиёнро хоҳӣ … хоҳӣ зад, то | аромиёнро шикаст хоҳӣ … хоҳӣ дод, то | strike an army (bare задан): slapped, hit them
+- minor | 2Ch 19:7 | на рӯйбинӣ ва | на рӯбинӣ ва | one spelling: рӯбинӣ everywhere else
+- moderate | 2Ch 21:1 | Еҳӯшофот бо падарони | Еҳӯшофот назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ch 21:9 | буданд, зад. | буданд, шикаст дод. | strike an army (bare задан): slapped, hit them
+- moderate | 2Ch 21:10 | ки ӯ Парвардигор, | ки Еҳӯром Парвардигор, | doer / reference: Libnah had forsaken the LORD
+- moderate | 2Ch 22:5 | бо Еҳӯром писари | бо Йӯром писари | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ch 22:6 | дидани Еҳӯром писари | дидани Йӯром писари | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ch 22:7 | бо Еҳӯром ба | бо Йӯром ба | Joram of Israel Йӯром, Jehoram of Judah Еҳӯром: the two kings confused
+- moderate | 2Ch 22:12 | Ва ӯ бо | Ва Йӯош бо | doer / reference: who was hidden?
+- moderate | 2Ch 24:15 | пир ва … ва аз умр сер шуда, мурд; | пир шуда ва … ва умри дароз дида, мурд; | full of days: tired of living
+- moderate | 2Ch 25:8 | Балки ту | Аммо ту | Балки at the head: "perhaps"
+- serious | 2Ch 25:12 | сари сахра оварда, … сари сахра партофтанд, | сари харсанг оварда, … сари харсанг партофтанд, | rock (sela) сахра: саҳро, desert: "the LORD is my desert"
+- serious | 2Ch 25:15 | ту раҳо карда | ту халос карда | deliver раҳо кардан: the LORD lets us go, abandons us
+- moderate | 2Ch 25:19 | Адӯмро задам”, ва | Адӯмро шикаст додам”, ва | strike an army (bare задан): slapped, hit them
+- moderate | 2Ch 26:2 | подшоҳ бо падарони | подшоҳ назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ch 26:21 | подшоҳ буд | подшоҳ гузошта шуда буд | over the house: he was on the roof
+- moderate | 2Ch 26:23 | Уззиё бо падарони | Уззиё назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ch 27:9 | Еҳӯсом бо падарони | Еҳӯсом назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- serious | 2Ch 28:1 | аст, мисли бобояш … Довуд накард, | аст, накард, чунон ки бобояш … Довуд мекард, | like David, not: like David he did not do right
+- moderate | 2Ch 28:17 | Яҳудоро заданд ва | Яҳудоро шикаст доданд ва | strike an army (bare задан): slapped, hit them
+- moderate | 2Ch 28:27 | Оҳоз бо падарони | Оҳоз назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- minor | 2Ch 30:6 | Ашшур раҳо ёфтаед, | Ашшур наҷот ёфтаед, | deliver: 
+- moderate | 2Ch 32:3 | ва зӯроварони худ | ва далерони худ | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- serious | 2Ch 32:11 | Ашшур раҳо мекунад”? | Ашшур халос мекунад”? | deliver раҳо кардан: the LORD lets us go, abandons us
+- serious | 2Ch 32:13 | ман раҳо карда | ман халос карда | deliver раҳо кардан: the LORD lets us go, abandons us
+- serious | 2Ch 32:14 | ман раҳо кунад, … ман раҳо карда | ман халос кунад, … ман халос карда | deliver раҳо кардан: the LORD lets us go, abandons us
+- serious | 2Ch 32:15 | ман раҳо кунад; … ман раҳо мекунад!» | ман халос кунад; … ман халос мекунад!» | deliver раҳо кардан: the LORD lets us go, abandons us
+- serious | 2Ch 32:17 | ман раҳо накарданд, … ман раҳо намекунад». | ман халос накарданд, … ман халос намекунад». | deliver раҳо кардан: the LORD lets us go, abandons us
+- serious | 2Ch 32:21 | ва ӯ бо | ва Санҳериб бо | doer / reference: the angel went home in shame and was killed
+- moderate | 2Ch 32:33 | Ҳизқиё бо падарони | Ҳизқиё назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ch 33:8 | танҳо эҳтиёт карда, мувофиқи | танҳо бодиққат мувофиқи | be careful to do (эҳтиёт): beware of doing
+- moderate | 2Ch 33:20 | Менашше бо падарони | Менашше назди падарони | slept with his fathers: lay in bed with his fathers, indecent
+- moderate | 2Ch 34:8 | ва Йӯаҳ писари … писари Йӯоҳози вақоеънигорро фиристод, | ва Йӯаҳи вақоеънигор, писари … писари Йӯоҳозро фиристод, | title on the father: Joahaz was the recorder
+- moderate | 2Ch 36:14 | ки дар | ки Ӯ дар | doer / reference: who had hallowed the house?
+- moderate | Ezr 4:5 | подшоҳии Дороӣ, подшоҳи | подшоҳии Доро, подшоҳи | Darius Дороӣ: wealth, property
+- moderate | Ezr 4:20 | подшоҳони зӯровар буданд, | подшоҳони тавоно буданд, | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- moderate | Ezr 4:24 | подшоҳии Дороӣ, подшоҳи | подшоҳии Доро, подшоҳи | Darius Дороӣ: wealth, property
+- moderate | Ezr 5:5 | ба Дороӣ бирасад | ба Доро бирасад | Darius Дороӣ: wealth, property
+- moderate | Ezr 5:6 | подшоҳ Дороӣ фиристоданд. | подшоҳ Доро фиристоданд. | Darius Дороӣ: wealth, property
+- moderate | Ezr 5:7 | подшоҳ Дороӣ сулҳи | подшоҳ Доро сулҳи | Darius Дороӣ: wealth, property
+- moderate | Ezr 6:1 | подшоҳ Дороӣ фармон | подшоҳ Доро фармон | Darius Дороӣ: wealth, property
+- moderate | Ezr 6:12 | Ман, Дороӣ, фармон | Ман, Доро, фармон | Darius Дороӣ: wealth, property
+- moderate | Ezr 6:13 | подшоҳ Дороӣ фиристода | подшоҳ Доро фиристода | Darius Дороӣ: wealth, property
+- moderate | Ezr 6:14 | ва Дороӣ ва | ва Доро ва | Darius Дороӣ: wealth, property
+- moderate | Ezr 6:15 | подшоҳ Дороӣ буд, | подшоҳ Доро буд, | Darius Дороӣ: wealth, property
+- moderate | Ezr 7:28 | сардорони зӯровари подшоҳ | сардорони тавонои подшоҳ | mighty man (gibbor) зӯровар: a bully, one who uses violence
+- serious | Ezr 8:31 | камингирифтагон раҳо кард. | камингирифтагон халос кард. | deliver раҳо кардан: the LORD lets us go, abandons us
+- moderate | Ezr 9:6 | ки ноадолатиҳои мо | ки гуноҳкориҳои мо | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Ezr 9:7 | сабаби ноадолатиҳои мо | сабаби гуноҳкориҳои мо | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Ezr 9:13 | аз ноадолатиҳои мо | аз гуноҳкориҳои мо | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Neh 1:10 | Худ фидия додаӣ. | Худ озод кардаӣ. | redeem, of the exodus (фидия): God paid Pharaoh a ransom
+- moderate | Neh 4:5 | Ва ноадолатии онҳоро | Ва гуноҳкории онҳоро | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- moderate | Neh 9:2 | ва ноадолатиҳои падарони | ва гуноҳкориҳои падарони | iniquity (avon) ноадолатӣ: injustice between men, not guilt before God
+- serious | Neh 9:15 | аз сахра об … Худро бардошта будӣ, | аз харсанг об … Худро бардошта, қасам хӯрда будӣ, | rock (sela) сахра: саҳро, desert: "the LORD is my desert"; lift the hand = swear: the oath is not heard
+- moderate | Neh 9:22 | ва онҳоро то ҳар … ҳар гӯша тақсим | ва ҳар … ҳар гӯшаро ба онҳо тақсим | doer / reference: You divided THEM into every corner
+- serious | Neh 9:28 | онҳоро раҳо мекардӣ. | онҳоро халос мекардӣ. | deliver раҳо кардан: the LORD lets us go, abandons us
+- moderate | Neh 12:22 | ҳукмронии подшоҳ Дороии форсӣ навишта | ҳукмронии Доро, подшоҳи форсӣ, навишта | Darius Дороӣ: wealth, property; Darius Дороӣ: 
+- moderate | Neh 13:3 | ҳамаи омехтагонро аз | ҳамаи онҳоеро, ки аз насли бегона буданд, аз | idiom: all the mixed ones: not understood
+- minor | Est 1:6 | ва арғувонӣ ба | ва бунафш ба | purple / scarlet: scarlet for purple (бунафш everywhere else)
+- moderate | Est 2:15 | Мордахай, ки вайро ба духтарӣ гирифта буд, расид, … дарояд, вай | Мордахай, расид, … дарояд, — вайро Мордахай ба духтарӣ гирифта буд, — вай | doer / reference: Abihail had taken her as daughter
+- minor | Est 8:2 | Ҳомон гузошт. | Ҳомон таъин кард. | in charge of: she placed Mordecai ON the house
+- minor | Est 8:6 | ба бадие ки | ба балое ки | disaster бадӣ: wickedness
+- minor | Est 8:15 | ва арғувонӣ баромад; | ва бунафш баромад; | purple / scarlet: scarlet for purple (бунафш everywhere else)
+- moderate | Est 9:2 | ки бадии онҳоро | ки зарари онҳоро | seek his hurt: he looks for his wickedness, not his hurt

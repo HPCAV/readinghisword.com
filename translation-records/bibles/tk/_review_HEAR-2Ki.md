@@ -1,0 +1,8 @@
+- moderate | 2Ki 1:17 | Rebbiň Ilýasa aýdan sözüne görä, ol öldi | Rebbiň Ilýasyň agzy bilen aýdan sözüne görä, patyşa öldi | Elijah, named last, died
+- moderate | 2Ki 3:14 | Öňünde durýan Hökmürowan Rebbimiň diridigine | Men Hökmürowan Rebbiň öňünde durýaryn. Onuň diridigine | as 1Ki 17:1
+- moderate | 2Ki 4:42 | haltasynda täze başlary | haltasynda täze däne başlary | fresh heads in his sack
+- moderate | 2Ki 5:16 | Öňünde durýan Rebbimiň diridigine | Men Rebbiň öňünde durýaryn. Onuň diridigine | as 1Ki 17:1
+- moderate | 2Ki 6:11 | patyşasynyň ýüregi galkyndy | patyşasynyň ýüregi gahardan gaýnady | his heart was uplifted, not enraged
+- moderate | 2Ki 18:22 | Hizkiýanyň beýik ýerlerini we gurbanlyk sypalaryny aýryp, Ýahuda we Iýerusalime: Siz Iýerusalimde şu gurbanlyk sypasynyň öňünde sežde ediň, diýeni Şol dälmi? | Hizkiýa Şol Hudaýyň beýik ýerlerini we gurbanlyk sypalaryny aýryp, Ýahuda we Iýerusalime: Siz Iýerusalimde şu gurbanlyk sypasynyň öňünde sežde ediň, diýmedimi? | Hezekiah's own high places, and the LORD as the one who removed them
+- minor | 2Ki 21:4 | Rebbiň: «Adymy Iýerusalimde goýaryn» diýen Rebbiň öýünde | Ol Rebbiň: «Adymy Iýerusalimde goýaryn» diýen öýünde | the LORD twice; stumbles
+- minor | 2Ki 25:1 | Ol onuň garşysynda düşläp | Olar onuň garşysynda düşläp | he ... they built

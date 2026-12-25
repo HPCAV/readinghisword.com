@@ -1,0 +1,23 @@
+- minor | Rev 2:15 | чизе ки ман аз | чизе ки Ман аз | small letter for Christ
+- moderate | Rev 2:22 | ӯро ба бистар меандозам | ӯро ба бистари беморӣ меандозам | I throw her into bed
+- minor | Rev 2:24 | чуқуриҳои Шайтон | умқи Шайтон | Satan's pits
+- minor | Rev 3:7 | мегӯяд он ки | мегӯяд Он ки | small letter for Christ
+- moderate | Rev 3:16 | шиоргарм | ширгарм | no such word ("slogan-warm")
+- minor | Rev 5:1 | дасти рости он ки | дасти рости Он ки | small letter for God
+- minor | Rev 5:13 | «Ба он ки | «Ба Он ки | small letter for God
+- minor | Rev 5:14 | ва ба он ки | ва ба Он ки | small letter for God
+- moderate | Rev 6:15 | дар сахраҳои кӯҳҳо | дар харсангҳои кӯҳҳо | in the deserts of the mountains
+- moderate | Rev 6:16 | ба кӯҳҳо ва сахраҳо | ба кӯҳҳо ва харсангҳо | they ask the deserts to fall on them
+- minor | Rev 6:16 | аз рӯи он ки | аз рӯи Он ки | small letter for God
+- minor | Rev 10:6 | ва ба он ки | ва ба Он ки | small letter for God
+- minor | Rev 11:3 | шоҳиди худ | шоҳиди Худ | small letter for God speaking
+- minor | Rev 19:11 | ва он ки бар он | ва Он ки бар он | small letter for Christ
+- minor | Rev 19:21 | даҳони он ки | даҳони Он ки | small letter for Christ
+- minor | Rev 20:11 | ва онеро, ки | ва Онеро, ки | small letter for God
+- minor | Rev 21:5 | Ва он ки | Ва Он ки | small letter for God
+Second hearing (K15)
+- moderate | Rev 6:4 | аз замин бигирад ва якдигарро бикушанд | аз замин бигирад, то одамон якдигарро бикушанд | the one rider and nobody named: who are to kill each other?
+- minor | Rev 16:10 | ва аз дард забонҳои | ва одамон аз дард забонҳои | no one named who gnaws his tongue
+- moderate | Rev 18:20 | Худо доварии шуморо аз вай гирифт | Худо доди шуморо аз вай гирифт | God took your judgment away from her, let her off (now as Luk 18:7-8)
+- moderate | Rev 2:23 | ки гурдаҳо ва дилҳоро меозмояд | ки ботинҳо ва дилҳоро меозмояд | He examines kidneys, like a doctor (now as Psa 7:9)
+- moderate | Rev 19:9 | Ва ба ман гуфт: «Навис | Ва фаришта ба ман гуфт: «Навис | no speaker named: the voice from the throne (v. 5) would be the one who refuses worship in v. 10

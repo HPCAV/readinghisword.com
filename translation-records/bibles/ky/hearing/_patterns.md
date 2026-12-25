@@ -1,0 +1,63 @@
+# Agreed wordings, Kyrgyz (first judge to write a line decides; add your initials)
+## OT1
+- Idol: **буркан, буркандар**; idolater **бурканга сыйынуучу**, idolatry **бурканга сыйынуу**; carved image **оюлган буркан**; cast image куйма сөлөкөт stays; beside each other ("carved image of the idol") буркандын оюлган сөлөкөтү.
+- As the LORD lives: **ТЕҢИР тирүү!** (a sentence of its own, the oath follows with a capital); with a man's life: **ТЕҢИР тирүү, сенин жаның да тирүү!**; a man alone: **Сенин жаның тирүү!**; God speaking: **Мен тирүүмүн, – дейт ТЕҢИР, – ...** / **Мен тирүүмүн!** Never "тирүү болгондой".
+- Swear by God: **ТЕҢИРдин / Кудайдын аты менен ант берүү**; God by Himself: **Өзүмдүн атым менен ант берем**.
+- Aram: **арамейлердин падышасы / аскери / кудайлары**; the land **Арамей жери(не, нде, нен)**; Арам only the man, and the compound names Паддан-Арам, Арам-Нахараим, Арам-Мааха.
+- Kenites **кенилер**. Nazirite **назорей**. The man Adam **Адам Ата**. Foreskin **сүннөт териси**. Running water **агын суу**.
+- All flesh: mankind **бардык адамзат**; with the animals **бардык жандыктар**; negative **эч бир адам**. One flesh **бир дене**. "He is flesh", "arm of flesh": **пенде** (a mortal man).
+- Anoint a king, priest or prophet: **майлап дайындоо** (passive майланып дайындалган); the LORD's anointed: **ТЕҢИРдин майлап дайындаганы**. Things: майлоо stays; the body, the sick, the captives: **май сыйпоо / май сыйпануу**. Anointing oil майлоочу май stays. (Psa 2:2 Машаяк stays.)
+- Went in to a woman: **жанына кирди**. Cleave to a wife: **кошулуу**.
+- Gates for towns in the laws: **шаарларыңда(гы)**; in the Ten Commandments **шаарларыңдын дарбазаларынын ичиндеги**. Real gates stay.
+- Sons of the prophets: **пайгамбарлар тобунун кишилери**; one of them: **пайгамбарлар тобунун бири**.
+- Over the household: **сарай башкаруучусу**; a private house: үйүн башкарган.
+- Zealous for (a man for God): **кулшунуу** (ТЕҢИР үчүн кулшунуу); God's own jealousy кызганыч stays.
+- Partiality: **адамдын жүзүнө карап бөлүү** (адамдарды жүзүнө карап бөлбөйт).
+- Disaster sent by God: **кырсык** (алаат where кырсык stands beside it); never жамандык.
+- Name, bare: **ысым**; make a name = fame: **атак**; with its owner ат stays. "The Name" alone: **Ысым**.
+- Eunuch (saris): in the OT сарай төрөсү stays where an official is meant; the gelding sense (Isa 56, Mat 19) and Act 8 for OT2/NT to fix here.
+- Hold fast, cleave to God: **Аны бекем кармануу** (Кудай-ТЕҢИРиңерди бекем кармангыла); to other gods, sins: карманып; a soul to a loved one: **байлануу**.
+## NT
+- Flesh, Paul's sarx (NT): **эт-дене** (эт-дененин каалоолору, эт-денеге ылайык, эт-денелик адамдар), so that it isn't meat and still differs from дене (soma). One flesh бир дене; "in the flesh" of the body only (Rom 2:28, Eph 2:11, 2Co 7:5) дене; earthly masters жердеги кожоюндар. Kept эт: "flesh and blood" эт менен кан, "flesh and bones", eating (Jhn 6:51-56), "thorn in my flesh", 1Co 15:39, 2Co 3:3 (heart of flesh, Ezk 36:26).
+- All flesh as OT1: Luk 3:6 = Isa 40:5 **бардык адамзат Кудайдын куткаруусун көрөт**; 1Pe 1:24 = Isa 40:6 **Бардык адамзат – чөптөй**; Act 2:17 = Jol 2:28 **бардык адамзаттын үстүнө**. My flesh dwells in hope, Act 2:26 = Psa 16:9 **денем да**.
+- Roof: чатыр is heard as a tent: **үйдүн төбөсү**.
+- Revelation, reveal (NT): noun **аян**; God reveals to a person ачып берүү; Christ, wrath, glory, righteousness, the Lord's arm, salvation **аян болуу** (Jhn 12:38 = Isa 53:1 **Теңирдин колу кимге аян болду?**); the lawless man ачыкка чыгуу. Beside аян, vision is көрүнүш.
+- In charge of ("over"): bare "X-дин үстүнөн эле / болду / койду" is not Kyrgyz: **X-дин үстүнөн башчы эле / болду / кылып койду**, or X-дин башчысы.
+## OT2
+- Zeal of the LORD (Isa 9:7, 37:32 = 2Ki 19:31, and Isa 26:11, 42:13, 59:17, 63:15): **кулшунуусу** (as OT1 below); "jealous for" Zion / His land stays кызгануу. Zeal for Your house (Psa 69:9 = Jhn 2:17) stays ынталуулук.
+- Kidneys of the inner self: **ич дүйнө**. Simple in Proverbs: **аңкоо, аңкоолук**; Psa 19:7, 119:130 **тажрыйбасыз**; Psa 116:6 stays жөнөкөй.
+- Rahab the sea monster: **Рахав** (the woman Рахап).
+- To be revealed (glory, arm, salvation, righteousness, God Himself): **аян болуу**, to reveal **аян кылуу**; a secret may be ачылуу. Isa 53:1 = Jhn 12:38 «ТЕҢИРдин колу кимге **аян болду**?»; Isa 65:1 = Rom 10:20 «Мен Өзүмдү сурабагандарга **аян болдум**».
+- Partiality to a named person: **жүзүнө карап, тарабын алуу** (Job 13:8, Psa 82:2, Pro 18:5); in general as OT1.
+- "Seek the life": see below if changed. Eunuch in the body (Isa 56:3-4; NT: Mat 19:12): **эркектигинен ажыратылган киши**.
+- Anointed: as OT1 (**майлап дайындаганы**); Isa 61:1 = Luk 4:18 «ТЕҢИР Мени **майлап дайындаган**». Pour oil on the head / oneself: май сыйпоо. Psa 45:7 = Heb 1:9 stays.
+- Heart lifted up (pride): **жүрөгү текебер болду**, never жүрөгү көтөрүлдү (nausea, cheer).
+- The zeal of the LORD (2Ki 19:31 = Isa 37:32; 9:7): **кулшунуусу**.
+- Seek someone's life: **жанын алмакчы болуу** («жанымды алмакчы болгондор»); жанын издөө = to look for his soul.
+- The evil one (NT): **Кара ниеттүү** (Кара ниеттүүдөн куткар), capital K, a person and not an attitude; evil spirit кара ниет рух stays.
+- Tempted, of Jesus (NT): **азгырык менен сыналды** (Heb too). Of others азгырылуу stays.
+- Laying on hands (NT): **үстүнө колдорун коюу** (кол коюу = to sign).
+- God is one (NT): Кудай **бир**, never бирөө. Apart from the law / works: **Мыйзамга байланышсыз, иштерсиз**; never тышкары (= besides) or мыйзамсыз (= illegal).
+- Eunuch: Mat 19:12 эркектигинен ажыратылгандар; Act 8 **сарай төрөсү**, as OT1.
+- "You / we ... that you may": never "силер ... -сын деп" (persons clash): **-ышыңар үчүн, -ышыбыз үчүн**.
+- Fell asleep = died (NT): **көз жумуу**.
+- Despise not (NT): never "теңсинбей койбо" (double negative): **четке какпа / кемсинтпесин**; Pro 3:11 = Heb 12:5 **Теңирдин тарбиясын четке какпа, Ал сени жемелегенде, үмүтүңдү үзбө**.
+- Take heed / beware lest (hishamer): "көз сал" is cast the eye upon: **сак бол** (унутуп калуудан сак бол).
+- Build people up (NT): **бекемдөө** (Жыйынды, бири-бириңерди); куруу only where the building itself is in view (1Co 3, Eph 2, 4:12, 4:16, 1Pe 2) or against кыйратуу (2Co 10:8, 13:10; Jer 1:10 etc.). Purple кызгылт көк, scarlet кыпкызыл.
+- Joram / Jehoram: the king of Israel, son of Ahab, always **Жорам**; the king of Judah, son of Jehoshaphat, always **Жехорам** (Mat 1:8 too).
+- "My glory" for the self (Psa 16:9, 30:12, 57:8, 108:1): **жан дүйнөм**. Act 2:26 has the Greek (тилим).
+- God builds up a people: **бутуна тургузуу** (Jer 24:6, 31:4, 42:10), never курам.
+- God afflicts: **азапка салуу / азап берүү**, never кыйноо (torture). Dread of the LORD: **ТЕҢИРдин айбаты**, never ТЕҢИРдин коркунучу (danger).
+- Roof: **үйдүн төбөсү**, never чатыр. Bel the god: **Бел кудай**. Crack, breach: **жарака**, never жарык.
+- "Not for ever" with a verb of continuing: **түбөлүккө ... бербейм** (Isa 57:16), not түбөлүк ... -байм.
+- Amos 1-2 "I will not revoke it": **Мен жаза жөнүндөгү өкүмүмдү кайтарып албайм**.
+- Lift hands to (prayer): **колдорду ... карай жаюу/сунуу**, not бирөөгө кол көтөрүү (attack).
+- The man Adam in Genesis: Адам Ата from 3:17 on, where the ESV has the name (3:17, 3:21, 4:1, 4:25, 5:1, 5:3-5; 1Ch 1:1); "the man" before that адам. God was revealed: **аян болду**; the revealed things: аян кылынган.
+- Judge as ruler: элди соттоо is to put the people on trial: **элге сот жүргүзүү / элге сот болуу**.
+- Ar in Moab: Ар шаары. On in Egypt: Он шаары.
+- His heart struck him: **жүрөгү өзүн айыптады**. The LORD uncovered his ear: **аян кылды / аян берди**.
+- "Tynchtyk!" as a cry or answer (shalom, all is well): **Баары жакшы**. "Тынчтык болсун" as a greeting stays.
+- "Jeroboam son of Nebat, who made Israel sin": **Небаттын уулу, Ысрайылга күнөө кылдырган Жаробам** (the title next to the man it belongs to).
+- "Became a reproach (object of scorn) to": **мазак болуу** («коңшуларыма мазак болуп калдым»); кордук / кордоо болуу = to be an insult to them. Reproach borne or spoken stays кордук, кордоо.
+- In Him at the head of a sentence (NT): **Анын Өзүндө** (Анда alone = "then"). Ransomed: **куну төлөнүп бошотулуу**, never кундан бошотулуу (= freed from paying). Took and sowed / mixed: аны бир адам / аял алып (аял алуу = to marry). "I speak in a human way": адамдардын сөзү менен (адамча = decently). Judgment brought on oneself: өкүм, not сот (= law court). Sickle: орокту шилтөө.
+- Lay hands on (OT1): "ага кол кой" is to sign: **үстүнө кол(ун) коюу**.

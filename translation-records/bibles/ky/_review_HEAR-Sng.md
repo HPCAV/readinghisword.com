@@ -1,0 +1,3 @@
+- minor | Sng 2:16 | ал отор лилиялардын арасында багат | ал лилиялардын арасында отор багат | "he, the herd, among the lilies pastures": stumbling order
+- minor | Sng 6:3 | ал отор лилиялардын арасында багат | ал лилиялардын арасында отор багат | as 2:16
+- minor | Sng 5:6 | жаным чыгып кетти | жаным чыга жаздады | "my soul went out" = she died

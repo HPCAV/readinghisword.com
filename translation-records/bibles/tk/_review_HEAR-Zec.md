@@ -1,0 +1,9 @@
+- moderate | Zec 9:1 | Damask onuň dynç alýan ýeridir | ol Damaskda karar tapar | "Damascus is its holiday place"
+- minor | Zec 9:11 | Saňa gelsek, seniň bilen | Sen barada bolsa, seniň bilen | "if we come to you"
+- minor | Zec 12:10 | öz sançan adamyna bakarlar | öz sançan Adamyna bakarlar | small letter for Him who was pierced
+- minor | Zec 13:7 | Maňa ýakyn bolan adama garşy | Maňa ýakyn bolan Adama garşy | small letter beside "My Shepherd"
+- serious | Zec 14:16 | ýylsaýyn galarlar | her ýyl Iýerusalime bararlar | the survivors "will remain every year" instead of going up to worship
+- moderate | Zec 14:17 | sežde etmäge Iýerusalime galmasa | sežde etmäge Iýerusalime barmasa | "does not remain" for "does not go up"
+- moderate | Zec 14:18 | Müsür halky galmasa, gelmese | Müsür halky ýola çykmasa, barmasa | "if Egypt does not remain"
+- moderate | Zec 14:18 | bellemäge galmaýan milletleri | bellemäge barmaýan milletleri | "nations that do not remain"
+- moderate | Zec 14:19 | bellemäge galmaýan ähli | bellemäge barmaýan ähli | "nations that do not remain"

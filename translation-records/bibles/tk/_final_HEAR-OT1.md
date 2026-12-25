@@ -1,0 +1,436 @@
+# Genesis to Esther: judge OT1 after the hearing (severity | reference | before | after | what was heard)
+
+- moderate | 2Ki 9:32 | akta | agta | akta: not the usual word / gelding
+- moderate | 2Ki 20:18 | akta | agta | akta: not the usual word / gelding
+- moderate | 2Ki 25:19 | aktany, | agta | akta: not the usual word / gelding
+- moderate | Est 1:10 | akta | agta | akta: not the usual word / gelding
+- moderate | Est 1:12 | aktalaryň | agta | akta: not the usual word / gelding
+- moderate | Est 2:3 | aktasy, | agta | akta: not the usual word / gelding
+- moderate | Est 2:14 | aktasy, | agta | akta: not the usual word / gelding
+- moderate | Est 2:15 | aktasy, | agta | akta: not the usual word / gelding
+- moderate | Est 2:21 | aktasy | agta | akta: not the usual word / gelding
+- moderate | Est 4:4 | aktalary | agta | akta: not the usual word / gelding
+- moderate | Est 4:5 | aktalaryndan | agta | akta: not the usual word / gelding
+- moderate | Est 6:2 | aktasy | agta | akta: not the usual word / gelding
+- moderate | Est 6:14 | aktalary | agta | akta: not the usual word / gelding
+- moderate | Est 7:9 | aktalardan | agta | akta: not the usual word / gelding
+- moderate | Gen 6:4 | at gazanan | at-abraý gazan | at = horse: won himself a horse
+- moderate | Gen 11:4 | at gazanalyň» | at-abraý gazan | at = horse: won himself a horse
+- moderate | 2Sa 7:23 | at gazanmaga, | at-abraý gazan | at = horse: won himself a horse
+- moderate | 2Sa 8:13 | at gazandy. | at-abraý gazan | at = horse: won himself a horse
+- moderate | 2Sa 23:18 | at gazandy. | at-abraý gazan | at = horse: won himself a horse
+- moderate | 2Sa 23:22 | at gazandy. | at-abraý gazan | at = horse: won himself a horse
+- moderate | 1Ch 11:20 | at gazandy. | at-abraý gazan | at = horse: won himself a horse
+- moderate | 1Ch 11:24 | at gazandy. | at-abraý gazan | at = horse: won himself a horse
+- moderate | 1Ch 17:21 | at gazanyp, | at-abraý gazan | at = horse: won himself a horse
+- moderate | Neh 9:10 | at gazandyň. | at-abraý gazan | at = horse: won himself a horse
+- moderate | Gen 34:31 | jelep ýaly | azgyn aýal ýaly | coarse street word in church
+- moderate | Gen 38:15 | jelep hasaplady | azgyn aýal hasaplady | coarse word
+- moderate | Gen 38:21 | «Enaýimde, ýoluň gyrasynda oturan buthana jelebi nirede?» | «Enaýimde, ýoluň gyrasynda oturan buthananyň azgyn aýaly nirede?» | coarse word
+- moderate | Gen 38:21 | «Bu ýerde buthana jelebi | «Bu ýerde buthananyň azgyn aýaly | coarse word
+- moderate | Gen 38:22 | buthana jelebi | buthananyň azgyn aýaly | coarse word
+- moderate | Gen 38:24 | jelepçilik etdi, ine, jelepçilikden | azgynlyk etdi, ine, azgynlykdan | coarse word
+- moderate | Lev 19:29 | Gyzyňy jelep edip | Gyzyňy azgyn aýal edip | coarse word
+- moderate | Lev 21:7 | Olar jelebi, | Olar azgyn aýaly, | coarse word
+- moderate | Lev 21:14 | ýa-da jelebi – | ýa-da azgyn aýaly – | coarse word
+- moderate | Deu 22:21 | jelepçilik edip | azgynlyk edip | coarse word
+- moderate | Deu 23:17 | gyzlarynyň arasynda buthana jelebi bolmasyn, Ysraýylyň ogullarynyň arasynda hem buthana jelebi bolmasyn | gyzlarynyň arasynda buthananyň azgyn aýaly bolmasyn, Ysraýylyň ogullarynyň arasynda hem buthananyň azgyn erkegi bolmasyn | coarse word; the men had a woman's word
+- moderate | Deu 23:18 | Jelebiň hakyny | Azgyn aýalyň hakyny | coarse word
+- moderate | Jos 2:1 | bir jelep aýalyň | bir azgyn aýalyň | coarse word
+- moderate | Jos 6:17 | jelep Rahap | azgyn aýal Rahap | coarse word
+- moderate | Jos 6:22 | Jelep aýalyň | Azgyn aýalyň | coarse word
+- moderate | Jos 6:25 | jelep Rahaby | azgyn aýal Rahaby | coarse word
+- moderate | Jdg 11:1 | bir jelebiň | bir azgyn aýalyň | coarse word
+- moderate | Jdg 16:1 | bir jelebi | bir azgyn aýaly | coarse word
+- moderate | 1Ki 3:16 | iki jelep aýal | iki azgyn aýal | coarse word
+- moderate | 1Ki 14:24 | buthana jelepleri bolan erkekler | buthananyň azgyn erkekleri | coarse word
+- moderate | 1Ki 15:12 | buthana jelepleri bolan erkekleri | buthananyň azgyn erkeklerini | coarse word
+- moderate | 1Ki 22:38 | jelepler ol | azgyn aýallar ol | coarse word
+- moderate | 1Ki 22:46 | buthana jelepleriniň | buthananyň azgyn erkekleriniň | coarse word
+- moderate | 2Ki 23:7 | buthana jelepleri bolan erkekleriň | buthananyň azgyn erkekleriniň | coarse word
+- moderate | Lev 21:20 | ýumurtgasy ýenjilen | haýasy ýenjilen | his eggs crushed
+- moderate | Lev 22:24 | Ýumurtgasy ýenjilen | Haýasy ýenjilen | its eggs crushed
+- moderate | Deu 23:1 | Ýumurtgalary ýenjilen | Haýasy ýenjilen | his eggs crushed
+- moderate | Gen 21:1 | Reb aýdyşy ýaly Saradan habar aldy, Reb | Reb aýdyşy ýaly Sarany ýatlap, oňa ýardam etdi, Reb | "got news from Sarah"
+- moderate | Gen 50:24 | sizden hökman habar alar we sizi | sizi hökman ýatlap, size ýardam eder we sizi | "will get news from you"
+- moderate | Gen 50:25 | sizden hökman habar alar, şonda | sizi hökman ýatlap, size ýardam eder, şonda | as 50:24
+- moderate | Exo 13:19 | sizden hökman habar alar, şonda | sizi hökman ýatlap, size ýardam eder, şonda | as Gen 50:25, the oath quoted
+- moderate | Exo 3:16 | Men sizden we Müsürde size edilýän zatlardan habar aldym | Men sizi ýatladym we Müsürde size edilýän zatlary gördüm | "I got news from you": God had to be told
+- moderate | Exo 4:31 | Rebbiň Ysraýyl ogullaryndan habar alandygyny | Rebbiň Ysraýyl ogullaryny ýatlandygyny | the LORD got news from Israel
+- moderate | Rut 1:6 | Rebbiň Öz halkyndan habar alyp, olara | Rebbiň Öz halkyny ýatlap, olara | the LORD got news from His people
+- moderate | 1Sa 2:21 | Reb Hannadan habar aldy, ol | Reb Hannany ýatlap, oňa ýardam etdi, ol | the LORD got news from Hannah
+- minor | Num 1:20 | atlarynyň sanyna görä, | atma-at sanalyp | "by the number of their horses" (at = name and horse)
+- minor | Num 1:22 | atlarynyň sanyna görä, | atma-at sanalyp | "by the number of their horses" (at = name and horse)
+- minor | Num 1:24 | atlarynyň sanyna görä, | atma-at sanalyp | "by the number of their horses" (at = name and horse)
+- minor | Num 1:26 | atlarynyň sanyna görä, | atma-at sanalyp | "by the number of their horses" (at = name and horse)
+- minor | Num 1:28 | atlarynyň sanyna görä, | atma-at sanalyp | "by the number of their horses" (at = name and horse)
+- minor | Num 1:30 | atlarynyň sanyna görä, | atma-at sanalyp | "by the number of their horses" (at = name and horse)
+- minor | Num 1:32 | atlarynyň sanyna görä, | atma-at sanalyp | "by the number of their horses" (at = name and horse)
+- minor | Num 1:34 | atlarynyň sanyna görä, | atma-at sanalyp | "by the number of their horses" (at = name and horse)
+- minor | Num 1:36 | atlarynyň sanyna görä, | atma-at sanalyp | "by the number of their horses" (at = name and horse)
+- minor | Num 1:38 | atlarynyň sanyna görä, | atma-at sanalyp | "by the number of their horses" (at = name and horse)
+- minor | Num 1:40 | atlarynyň sanyna görä, | atma-at sanalyp | "by the number of their horses" (at = name and horse)
+- minor | Num 1:42 | atlarynyň sanyna görä, | atma-at sanalyp | "by the number of their horses" (at = name and horse)
+- minor | Num 1:2 | atlarynyň sanyna görä, her bir erkegi | atma-at, her bir erkegi | number of their horses
+- minor | Num 1:18 | ondan ulularyň atlarynyň sanyna görä, adam başyna nesil ýazuwyna ýazyldylar | ondan ulular atma-at, adam başyna nesil ýazuwyna ýazyldylar | number of their horses
+- minor | Num 3:40 | olaryň atlarynyň sanyny al | olary atma-at sana | the number of their horses
+- minor | Num 3:43 | Atlarynyň sanyna görä, bir aýlyk | Atma-at sanalanda, bir aýlyk | the number of their horses
+- minor | Num 26:53 | atlaryň sanyna görä şulara | atma-at ýazylanlaryň sanyna görä şulara | the number of horses
+- moderate | Exo 15:11 | öwgülerde gorkunç | öwgülerde haýbatly | frightful, ghastly of God
+- moderate | Gen 28:17 | nähili gorkunç! | nähili haýbatly! | the house of God a ghastly place
+- moderate | Deu 4:34 | uly gorkunç işler | uly haýbatly işler | ghastly deeds of God
+- moderate | Deu 6:22 | beýik we gorkunç alamatlar | beýik we haýbatly alamatlar | ghastly signs
+- moderate | Deu 26:8 | uly gorkunç işler | uly haýbatly işler | ghastly deeds of God
+- moderate | Deu 34:12 | ähli beýik gorkunç işleri | ähli beýik haýbatly işleri | ghastly deeds
+- moderate | 1Ch 16:25 | Ol ähli hudaýlardan elhençdir | Ondan ähli hudaýlardan beter gorkulmalydyr | more horrible than all gods
+- moderate | Gen 6:12 | ähli ten ýer ýüzünde | ähli janly ýer ýüzünde | "the whole body"
+- moderate | Gen 6:17 | bolan ähli teni ýok | bolan ähli janlyny ýok | the whole body
+- moderate | Gen 6:19 | ähli janly-jandarlardan, ähli tenden her | ähli ýaşaýanlardan, ähli janlydan her | the whole body
+- moderate | Gen 7:15 | bolan ähli tenden | bolan ähli janlydan | the whole body
+- moderate | Gen 7:16 | ähli tenden | ähli janlydan | the whole body
+- moderate | Gen 7:21 | hereket edýän ähli ten: | hereket edýän ähli janly: | the whole body
+- moderate | Gen 8:17 | bolan ähli tenden her | bolan ähli janlydan her | the whole body
+- moderate | Gen 9:11 | ähli ten tupan | ähli janly tupan | the whole body
+- moderate | Gen 9:15 | ähli tenden bolan | ähli janlydan bolan | the whole body
+- moderate | Gen 9:16 | ähli tenden bolan | ähli janlydan bolan | the whole body
+- moderate | Gen 9:17 | ähli ten bilen | ähli janly bilen | the whole body
+- moderate | Num 16:22 | her bir teniň ruhlarynyň | ähli ynsan ruhlarynyň | "the spirits of each body"
+- moderate | Num 27:16 | her bir teniň ruhlarynyň | ähli ynsan ruhlarynyň | as 16:22
+- moderate | Deu 5:26 | diri galan janly-jandar barmy | diri galan ynsan barmy | "is there an animal that heard God's voice and lived"
+- moderate | Gen 35:5 | üstüne Hudaýyň gorkusy düşdi | üstüne Hudaýdan bolan gorky düşdi | God's own fear
+- moderate | 1Sa 11:7 | üstüne Rebbiň gorkusy indi | üstüne Rebden bolan gorky indi | the LORD's own fear
+- moderate | 1Ch 14:17 | Reb onuň gorkusyny ähli milletleriň üstüne saldy | Reb ondan bolan gorkyny ähli milletleriň üstüne saldy | David's own fear cast on the nations
+- moderate | 2Ch 14:14 | üstüne Rebbiň gorkusy inipdi | üstüne Rebden bolan gorky inipdi | the LORD's own fear
+- moderate | 2Ch 17:10 | üstüne Rebbiň gorkusy indi | üstüne Rebden bolan gorky indi | the LORD's own fear
+- moderate | 2Ch 19:7 | Indi Rebbiň gorkusy siziň üstüňizde bolsun | Indi Rebden gorky siziň üstüňizde bolsun | the LORD's own fear
+- moderate | 2Ch 20:29 | üstüne Hudaýyň gorkusy indi | üstüne Hudaýdan bolan gorky indi | God's own fear
+- moderate | 2Ki 17:37 | berjaý etmäge seresap boluň | berjaý etmäge yhlas ediň | "beware of keeping" the statutes
+- moderate | 2Ki 21:8 | berjaý etmäge seresap bolsalar | berjaý etmäge yhlas etseler | beware of keeping the law
+- moderate | 2Ki 10:31 | ýöremäge seresap bolmady | ýöremäge yhlas etmedi | beware of walking
+- moderate | 2Ch 33:8 | berjaý etmäge seresap bolsalar | berjaý etmäge yhlas etseler | beware of keeping
+- minor | 2Sa 2:6 | wepaly söýgi we hakykat görkezsin | wepaly söýgi we wepalylyk görkezsin | "truth" beside steadfast love
+- minor | 2Sa 15:20 | wepaly söýgi we hakykat seniň | wepaly söýgi we wepalylyk seniň | "truth" beside steadfast love
+- moderate | 1Ki 2:4 | Meniň öňümde hakykatda ýörese | Meniň öňümde wepalylyk bilen ýörese | "if they really walk"
+- moderate | 1Ki 3:6 | hakykatda, dogruçyllykda we ýürek dogrulygynda ýöredi | wepalylyk, dogruçyllyk we ýürek dogrulygy bilen ýöredi | "really walked in righteousness"
+- moderate | 1Sa 1:5 | Hanna atly aýalyna bolsa | Hanna üçin bolsa | Hannah introduced as a stranger (added words trimmed)
+- moderate | Gen 3:19 | ýüzüňiň deri bilen çörek | maňlaýyňdan der döküp çörek | "with the skin of your face" (deri = skin, leather)
+- moderate | 2Sa 1:23 | söýgüli we ýakymlydylar | söýülýän we ýakymlydylar | söýgüli = sweetheart
+- moderate | 2Ch 15:3 | öwredýän ruhanysyz we kanunsyz boldy | öwredýän ruhanysyz boldy, kanuny hem ýokdy | lived lawlessly
+- moderate | 2Ki 7:12 | biziň açdygymyzy bilip | biziň aç oturandygymyzy bilip | "that we opened"
+- moderate | 2Sa 8:16 | goşunyň üstünden, Ahiludyň | goşunyň üstünden goýlandy, Ahiludyň | no verb for Joab: unfinished
+- moderate | Lev 19:15 | beýigiň hem ýüzüne garama | beýige hem tarap çykma | "do not look at the great man's face"
+- moderate | Deu 1:17 | Hökümde adamyň ýüzüne garamaň | Hökümde adamlaryň arasynda tapawut goýmaň | "do not look at a man's face"
+- moderate | Deu 10:17 | Ol adamyň ýüzüne garamaýar we para | Ol adamlaryň arasynda tapawut goýmaýar we para | God does not look at man's face
+- moderate | Deu 16:19 | adamyň ýüzüne garama we para | adamlaryň arasynda tapawut goýma we para | do not look at a man's face
+- moderate | 2Ch 19:7 | adamyň ýüzüne garamak we para | adamlaryň arasynda tapawut goýmak we para | looking at a man's face
+- moderate | Gen 2:24 | enesini taşlap | enesini goýup | abandons his parents
+- moderate | Gen 6:13 | Ähli teniň ahyry | Ähli janlynyň ahyry | the end of the whole body
+- moderate | Gen 9:15 | ähli teni ýok | ähli janlyny ýok | the whole body
+- minor | Gen 24:17 | onuň garşysyna ylgap | onuň öňünden ylgap çykyp | ran against her
+- minor | Gen 24:65 | biziň garşymyza gelýän | bize tarap gelýän | coming against us
+- minor | Gen 27:20 | garşyma çykardy | öňümden çykardy | set it against me
+- minor | Gen 29:13 | onuň garşysyna ylgap çykdy | onuň öňünden ylgap çykdy | ran out against him
+- moderate | Gen 30:16 | Leýa onuň garşysyna çykyp | Leýa onuň öňünden çykyp | went out to oppose him
+- moderate | Gen 32:1 | perişdeleri onuň garşysyna çykdy | perişdeleri onuň öňünden çykdy | the angels of God came out against Jacob
+- moderate | Gen 32:6 | bilen seniň garşyňa gelýär | bilen seni garşylamaga gelýär | the messengers already say Esau comes to fight
+- moderate | Gen 33:4 | Esaw onuň garşysyna ylgap | Esaw onuň öňünden ylgap çykyp | ran against him
+- minor | Exo 19:17 | Musa halky Hudaýyň garşysyna düşelgeden çykardy | Musa halky Hudaý bilen duşuşmaga düşelgeden çykardy | led the people out against God
+- moderate | 1Sa 9:14 | olaryň garşysyna çykdy | olaryň öňünden çykdy | came out against them
+- moderate | 1Sa 13:10 | salamlaşmaga garşysyna çykdy | salamlaşmaga öňünden çykdy | came out against him
+- moderate | 1Sa 16:4 | titräp, onuň garşysyna çykyp | titräp, onuň öňünden çykyp | opposed him
+- moderate | 1Sa 21:1 | Dawudyň garşysyna çykdy | Dawudyň öňünden çykdy | opposed David
+- moderate | 1Sa 25:20 | adamlary onuň garşysyna inip gelýärdiler | adamlary onuň öňünden inip gelýärdiler | came down against her
+- moderate | 1Sa 25:32 | meniň garşyma iberen | meni garşylamaga iberen | sent against me
+- moderate | 1Sa 25:34 | meniň garşyma çykmadyk | meniň öňümden çykmadyk | had not opposed me
+- moderate | 1Sa 30:21 | halkyň garşysyna çykdylar | halkyň öňünden çykdylar | went out against David
+- moderate | 2Sa 6:20 | Dawudyň garşysyna çykyp | Dawudyň öňünden çykyp | went out to oppose David
+- moderate | 2Sa 10:5 | Ol olaryň garşysyna adam iberdi | Ol olary garşylamaga adam iberdi | sent men against them
+- moderate | 2Sa 15:32 | onuň garşysyna çykdy | onuň öňünden çykdy | came out against David
+- moderate | 2Sa 16:1 | onuň garşysyna çykdy | onuň öňünden çykdy | came out against David
+- moderate | 1Ki 18:16 | Ahap Ilýasyň garşysyna gitdi | Ahap Ilýasy garşylamaga gitdi | went against Elijah
+- moderate | 2Ki 1:3 | çaparlarynyň garşysyna çyk we | çaparlarynyň öňünden çyk we | go out against
+- minor | 2Ki 1:6 | biziň garşymyza çykyp | biziň öňümizden çykyp | opposed us
+- moderate | 2Ki 2:15 | Olar onuň garşysyna çykyp | Olar onuň öňünden çykyp | opposed him, then bowed
+- minor | 2Ki 4:26 | onuň garşysyna ylga-da | onuň öňünden ylgap çyk-da | run against her
+- minor | 2Ki 4:31 | Elişanyň garşysyna baryp | Elişanyň öňünden çykyp | went against Elisha
+- minor | 2Ki 5:21 | onuň garşysyna arabasyndan düşdi | ony garşylamaga arabasyndan düşdi | against him
+- minor | 2Ki 5:26 | seniň garşyňa dolananda | seni garşylamaga dolananda | turned against you
+- moderate | 2Ki 8:8 | adamynyň garşysyna bar we | adamyny garşylamaga git we | go against the man of God
+- moderate | 2Ki 8:9 | onuň garşysyna gitdi | ony garşylamaga gitdi | went against him
+- minor | 2Ki 9:17 | garşylaryna iber | olary garşylamaga iber | send against them
+- minor | 2Ki 9:18 | Atly onuň garşysyna gidip | Atly ony garşylamaga gidip | against him
+- minor | 2Ki 9:21 | Olar Ýehuwyň garşysyna çykyp | Olar Ýehuwyň öňünden çykyp | against Jehu
+- minor | 2Ki 10:15 | garşysyna gelýän | öňünden gelýän | coming against him
+- minor | 1Ch 12:17 | Dawut olaryň garşysyna çykyp | Dawut olaryň öňünden çykyp | went out to oppose them
+- moderate | 2Ki 1:17 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 3:1 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 3:6 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 3:8 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 8:16 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 8:25 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 8:28 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 8:29 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 9:14 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 9:15 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 9:16 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 9:17 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 9:21 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 9:22 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 9:23 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 9:24 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ki 9:29 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ch 22:5 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ch 22:6 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ch 22:7 | Ýoram | Ýehoram | Joram of Israel and Joram of Judah heard as one king
+- moderate | 2Ch 22:6 | Ol Aram patyşasy Hazaýel bilen | Ýehoram Aram patyşasy Hazaýel bilen | Ahaziah wounded and healed
+- moderate | 2Ch 22:7 | Ýehoram bilen Nimşiniň ogly Ýehuwyň garşysyna çykdy | Ýehoram bilen bile Nimşiniň ogly Ýehuwyň garşysyna çykdy | Ahaziah went out against Joram and Jehu
+- moderate | Lev 17:11 | Çünki etiň jany gandadyr | Çünki teniň jany gandadyr | the soul of the meat
+- moderate | Lev 17:14 | Çünki her bir etiň jany onuň | Çünki ähli janlynyň jany onuň | the soul of every piece of meat
+- moderate | Lev 17:14 | Hiç bir etiň ganyny | Hiç bir janlynyň ganyny | as above
+- moderate | Lev 17:14 | çünki her bir etiň jany onuň | çünki ähli janlynyň jany onuň | as above
+- moderate | Deu 5:14 | derwezeleriň içinde | şäher derwezeleriňiň | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 12:12 | derwezeleriňiziň içindäki | şäherleriňizdäki | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 12:15 | derwezeleriň içinde | şäherleriňde | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 12:17 | derwezeleriň içinde | şäherleriňde | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 12:18 | derwezeleriň içindäki | şäherleriňdäki | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 12:21 | derwezeleriň içinde | şäherleriňde | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 14:21 | derwezeleriň içindäki | şäherleriňdäki | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 14:28 | derwezeleriň içinde | şäherleriňde | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 14:29 | derwezeleriň içindäki | şäherleriňdäki | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 15:7 | derwezeleriň birinde | şäherleriňiň | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 15:22 | derwezeleriň içinde | şäherleriňde | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 16:11 | derwezeleriň içindäki | şäherleriňdäki | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 16:14 | derwezeleriň içindäki | şäherleriňdäki | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 16:18 | derwezeleriňde | şäherleriňde | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 17:5 | derwezeleriňe | şäher derwezeleriňe | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 17:8 | derwezeleriň içinde | şäherleriňde | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 18:6 | derwezeleriňiň birinden | şäherleriňiň | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 23:16 | derwezeleriňiň birinde | şäherleriňiň | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 24:14 | derwezeleriň içinde | şäherleriňde | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 26:12 | derwezeleriň içinde | şäherleriňde | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 28:52 | derwezeleriňde … derwezeleriňde | şäherleriňde … şäherleriňde | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 28:55 | derwezeleriňde | şäherleriňde | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 28:57 | derwezeleriňde | şäherleriňde | "inside your gates/doorways" for "in your towns"
+- moderate | Deu 31:12 | derwezeleriň içindäki | şäherleriňdäki | "inside your gates/doorways" for "in your towns"
+- moderate | Exo 20:10 | malyň-da, derwezeleriň içinde | malyň-da, şäher derwezeleriňiň içinde | inside your (house) gates
+- minor | 1Ki 8:37 | ýurdundaky derwezelerinde | ýurdundaky şäherlerinde | in his gates
+- minor | 2Ch 6:28 | ýurdundaky derwezelerinde | ýurdundaky şäherlerinde | in their gates
+- moderate | Jdg 9:2 | Şekemiň ähli eýeleri | Şekemiň ähli ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:3 | Şekemiň ähli eýeleri | Şekemiň ähli ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:6 | Şekemiň ähli eýeleri | Şekemiň ähli ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:7 | Şekemiň eýeleri | Şekemiň ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:18 | Şekemiň eýeleri | Şekemiň ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:20 | Şekemiň eýeleri | Şekemiň ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:23 | Şekemiň eýeleri | Şekemiň ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:24 | Şekemiň eýeleri | Şekemiň ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:25 | Şekemiň eýeleri | Şekemiň ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:26 | Şekemiň eýeleri | Şekemiň ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:39 | Şekemiň eýeleri | Şekemiň ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:46 | Şekem diňiniň ähli eýeleri | Şekem diňiniň ähli ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:47 | Şekem diňiniň ähli eýeleri | Şekem diňiniň ähli ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 9:51 | şäheriň ähli eýeleri | şäheriň ähli ýaşaýjylary | the owners (proprietors) of the town
+- moderate | Jdg 20:5 | Gibganyň eýeleri | Gibganyň ýaşaýjylary | the owners (proprietors) of the town
+- moderate | 1Sa 23:11 | Kegilanyň eýeleri | Kegilanyň ýaşaýjylary | the owners (proprietors) of the town
+- moderate | 1Sa 23:12 | Kegilanyň eýeleri | Kegilanyň ýaşaýjylary | the owners (proprietors) of the town
+- moderate | 2Sa 21:12 | Ýabeş-Gilgadyň eýeleri | Ýabeş-Gilgadyň ýaşaýjylary | the owners (proprietors) of the town
+- serious | Gen 3:15 | goýaryn. Ol seniň başyňy | goýaryn. Ol nesil seniň başyňy | the woman herself crushes the serpent's head
+- serious | Gen 15:6 | Ol hem muny oňa dogruçyllyk hasaplady | Reb hem muny oňa dogruçyllyk hasaplady | Abram counted it to the LORD
+- moderate | Gen 25:8 | ömürden doýup | doly ömür sürüp | tired of living
+- minor | Gen 25:21 | çünki ol önelgesizdi | çünki Rebeka önelgesizdi | Isaac was barren
+- serious | Gen 26:18 | Ol olara atasynyň beren atlaryny berdi | Ol guýulary atasynyň dakan atlary bilen atlandyrdy | "gave them the horses his father had given"
+- moderate | Gen 30:8 | Hudaýyň göreşlerinde göreşdim | uly göreş göreşdim | "wrestled in God's wrestlings", not understood
+- moderate | Gen 35:29 | günlerden doýup | doly ömür sürüp | tired of the days
+- moderate | Gen 36:35 | onuň ýerine Moab meýdanynda Midýany ýeňen Bedadyň ogly Hadat patyşa boldy, onuň | onuň ýerine Bedadyň ogly Hadat patyşa boldy. Ol Moab meýdanynda Midýany ýeňdi, onuň | Bedad, not Hadad, defeated Midian
+- minor | Gen 39:9 | menden uly adam | menden ýokary adam | nobody older than I
+- minor | Gen 39:13 | Onuň eşigini elinde goýup | Ýusubyň eşigini onuň elinde goýup | in whose hand
+- serious | Gen 40:22 | Baş çörekçini bolsa Ýusubyň | Baş çörekçini bolsa faraon Ýusubyň | the cupbearer (or Joseph) hanged the baker
+- moderate | Gen 41:45 | On şäheriniň ruhanysy | On atly şäheriň ruhanysy | the priest of ten cities
+- moderate | Gen 41:45 | ýurdunyň üstünden çykdy | ýurduna aýlanmaga çykdy | "went out from over Egypt"
+- moderate | Gen 41:50 | On şäheriniň ruhanysy | On atly şäheriň ruhanysy | the priest of ten cities
+- moderate | Gen 46:20 | On şäheriniň ruhanysy | On atly şäheriň ruhanysy | the priest of ten cities
+- serious | Exo 9:12 | aýdyşy ýaly, ol olara gulak asmady | aýdyşy ýaly, faraon olara gulak asmady | the LORD did not listen to them
+- moderate | Exo 9:35 | Faraonyň ýüregi doňdy, Rebbiň Musanyň üsti bilen aýdyşy ýaly, ol Ysraýyl | Rebbiň Musanyň üsti bilen aýdyşy ýaly, faraonyň ýüregi doňdy, ol Ysraýyl | the LORD (or Moses) did not let Israel go
+- serious | Exo 10:20 | doňdurdy, ol Ysraýyl | doňdurdy, faraon Ysraýyl | the LORD would not let Israel go
+- serious | Exo 10:27 | doňdurdy, ol olary | doňdurdy, faraon olary | the LORD was not willing to let them go
+- serious | Exo 11:10 | doňdurdy, ol Ysraýyl | doňdurdy, faraon Ysraýyl | the LORD would not let Israel go
+- moderate | Exo 14:8 | doňdurdy, ol Ysraýyl | doňdurdy, faraon Ysraýyl | the LORD chased Israel
+- serious | Exo 21:22 | onuň çagasy çyksa, emma başga zyýan bolmasa | onuň çagasy dogulsa, emma zyýan bolmasa | the child lost, and "no other harm"
+- moderate | Lev 15:11 | kime degse, ol eşiklerini | kime degse, şol adam eşiklerini | the one with the discharge washes, not the one touched
+- moderate | Lev 16:2 | öňüne her wagt girmesin | öňüne islän wagty girmesin | never enter at any time
+- moderate | Lev 25:53 | Ol seniň gözüňiň öňünde onuň üstünden | Satyn alan adam seniň gözüňiň öňünde onuň üstünden | the servant ruling harshly over his buyer
+- moderate | Num 5:7 | garşysyna günä eden adamyna bersin | zyýan ýeten adama bersin | paid to the man who sinned
+- moderate | Num 14:21 | Emma Men diridirin, bütin | Emma Öz diridigime ant içýärin, bütin | no oath heard: "but I am alive"
+- moderate | Num 14:28 | "Men diridirin, diýýär Reb, | "Öz diridigime ant içýärin, diýýär Reb, | no oath heard
+- moderate | Num 16:45 | Olar ýüzin ýykyldylar | Musa bilen Harun ýüzin ýykyldylar | the congregation fell on their faces
+- moderate | Deu 7:4 | Maňa eýermekden sowar, olar başga hudaýlara gulluk ederler | Maňa eýermekden sowup, başga hudaýlara gulluk etdirerler | the daughters, not the son, will serve other gods
+- moderate | Deu 14:27 | Derwezeleriň içindäki | Şäherleriňdäki | inside your gates
+- serious | Deu 19:5 | ýakynyna degse we ol ölse, ol şol şäherleriň | ýakynyna degse we ýakyny ölse, öldüren adam şol şäherleriň | the dead man flees to the city and lives
+- minor | Deu 28:50 | garrynyň ýüzüne garamaýan | garra hormat goýmaýan | does not look at the old man's face
+- serious | Deu 28:58 | we şu şöhratly hem haýbatly atdan – Hudaýyň bolan Rebden gorkmasaň | we Hudaýyň bolan Rebbiň şu şöhratly hem haýbatly adyndan gorkmasaň | "fear this glorious and terrible horse" (at)
+- moderate | Deu 32:40 | Men ebedi diridirin | Öz ebedi diridigime ant içýärin | no oath heard
+- minor | Deu 33:16 | gyrymsy agaçda ýaşanyň merhemeti | gyrymsy agaçda Ýaşanyň merhemeti | God written as a man
+- minor | Deu 33:20 | Gadyň ýerini giňeldene | Gadyň ýerini Giňeldene | God written as a man
+- serious | Jos 10:30 | eline berdi. Ol ony we ondaky | eline berdi. Ýeşuwa ony we ondaky | the LORD Himself put them to the sword
+- serious | Jos 10:32 | eline berdi. Ol ony ikinji gün | eline berdi. Ýeşuwa ony ikinji gün | the LORD Himself took it and put them to the sword
+- moderate | Jos 13:22 | palçy Beor ogly Balamy | Beor ogly palçy Balamy | Beor, the father, was the diviner
+- moderate | Jos 17:13 | olary bütinleý kowmadylar | olary doly kowup çykarmadylar | did not drive them out at all
+- moderate | Jos 19:50 | oňa soran şäherini | oňa özüniň soran şäherini | the city the LORD asked for
+- moderate | Jos 23:15 | ähli erbet sözleri-de başyňyza | ähli betbagtlyklary-da başyňyza | the LORD brings bad words (abuse) on them
+- moderate | Jos 24:20 | size erbetlik eder we | size betbagtlyk getirer we | God does wickedness
+- minor | Jdg 2:16 | çykardy, olar olary | çykardy, bu kazylar olary | they ... them: who saves whom
+- minor | Jdg 3:20 | Ol özüniň salkyn | Patyşa özüniň salkyn | Ehud's own chamber
+- moderate | Jdg 3:20 | diýdi, ol tagtyndan turdy | diýdi, patyşa tagtyndan turdy | Ehud rose from his throne
+- minor | Jdg 4:22 | Ol onuň ýanyna girdi | Ol onuň çadyryna girdi | the phrase used of going in to a woman
+- moderate | Jdg 5:25 | Ol suw diledi, bu süýt berdi | Sisera suw diledi, ol süýt berdi | Jael, last named, asked for water
+- serious | Jdg 9:56 | Şeýdip, Hudaý Abymelegiň ýetmiş doganyny öldürip, atasyna eden erbetliginiň öwezini oňa berdi | Şeýdip, Abymelegiň ýetmiş doganyny öldürip, atasyna eden erbetliginiň öwezini Hudaý oňa berdi | God killed the seventy brothers
+- moderate | Jdg 11:17 | Moab patyşasyna hem iberdi | Ysraýyl Moab patyşasyna-da iberdi | the king of Edom sent to the king of Moab
+- serious | Jdg 15:6 | çünki ol onuň aýalyny | çünki gaýyn atasy onuň aýalyny | Samson took the Timnite's wife and gave her away
+- moderate | Jdg 15:19 | Ol içdi, ruhy | Şimşon içdi, ruhy | God, last subject, drank and revived
+- serious | Jdg 21:12 | erkek bilen ýatyp, erkek tanamadyk | erkek bilen ýatmadyk, erkek tanamadyk | girls who had lain with a man
+- serious | Rut 2:12 | Sen ganatlarynyň astynda penalanmaga gelen Ysraýylyň Hudaýy Rebden doly sylag alarsyň! | Sen Ysraýylyň Hudaýy Rebden doly sylag alarsyň, çünki Onuň ganatlarynyň astyna penalanmaga geldiň! | the God of Israel who came to take shelter
+- serious | Rut 4:14 | Goý, onuň ady | Goý, bu çaganyň ady | the LORD's name, and v15 the daughter-in-law bore the LORD
+- moderate | Num 1:16 | müňlükleriniň başlary | uruglarynyň başlary | heads of the thousands (army units, banknotes)
+- moderate | Num 10:4 | müňlükleriniň başlary | uruglarynyň başlary | as 1:16
+- moderate | Jos 22:14 | müňlükleriniň arasynda | uruglarynyň arasynda | as Num 1:16
+- moderate | Jos 22:21 | müňlükleriniň başlaryna | uruglarynyň başlaryna | as Num 1:16
+- moderate | Jos 22:30 | müňlükleriniň başlary | uruglarynyň başlary | as Num 1:16
+- moderate | 1Sa 10:19 | müňlükleriňiz boýunça | uruglaryňyz boýunça | as Num 1:16
+- moderate | 1Sa 23:23 | müňlükleriniň arasyndan | uruglarynyň arasyndan | as Num 1:16
+- serious | 1Sa 4:2 | ýeňildi, olar söweş meýdanynda dört müňe golaý adamy öldürdiler | ýeňildi, söweş meýdanynda ysraýyllylardan dört müňe golaý adam öldürildi | beaten Israel killed four thousand
+- moderate | 1Sa 16:23 | Hudaýdan bolan ruh Şawulyň | Hudaýdan bolan erbet ruh Şawulyň | God's good Spirit came on Saul
+- moderate | 1Sa 18:13 | Ol halkyň öňünden | Dawut halkyň öňünden | Saul went out and came in
+- moderate | 1Sa 20:38 | Ýonatanyň oglany oklary | Oglan oklary | Jonathan's own son
+- moderate | 1Sa 24:5 | Dawudyň ýüregi ony urdy | Dawudyň ýüregi özüni ýazgardy | his heart pounded, a bodily complaint
+- moderate | 1Sa 31:9 | ähli ýerine iberdiler | ähli ýerine çaparlar iberdiler | sent the head and armour round
+- moderate | 1Sa 20:1 | ol meniň janymy gözleýär? | ol meniň janyma kast edýär? | he is looking for my soul
+- moderate | 1Sa 22:23 | meniň janymy gözleýän seniň janyňy hem gözleýär | meniň janyma kast edýän seniň janyňa hem kast edýär | looking for my soul
+- moderate | 1Sa 23:15 | özüniň janyny gözlemäge | özüniň janyna kast etmäge | looking for his soul
+- moderate | 1Sa 25:29 | janyňy gözlemäge tursa | janyňa kast etmäge tursa | looking for your soul
+- moderate | 2Sa 4:8 | janyňy gözlän duşmanyň | janyňa kast eden duşmanyň | looked for your soul
+- moderate | 2Sa 16:11 | içimden çykan oglum janymy gözleýär, bu benýaminli bolsa has-da beter gözlemezmi? | içimden çykan oglum janyma kast edýär, bu benýaminli bolsa has-da beter kast etmezmi? | looking for my soul
+- moderate | 1Sa 31:4 | Şawul gylyjyny alyp | Şawul öz gylyjyny alyp | the armour-bearer's sword
+- moderate | 1Sa 31:5 | Ýaragyny göterýän Şawulyň ölendigini | Onuň ýaragyny göterýän adam Şawulyň ölendigini | Saul who carries his weapon
+- moderate | 2Sa 7:10 | bellärin, ony ekerin, ol | bellärin, halkymy şol ýerde ekerin, ol | God will sow the land
+- minor | 2Sa 7:10 | oňa öňküleri ýaly | oňa öňki ýaly | like the former ones
+- minor | 2Sa 7:23 | azat etmäge, Özüne at-abraý gazanmaga, olar üçin beýik we haýbatly işler etmäge bardy. Özüň üçin | azat etmäge bardy. Sen Özüňe at-abraý gazanyp, olar üçin beýik we haýbatly işler etdiň. Özüň üçin | for Himself ... for Yourself: who is spoken to
+- serious | 2Sa 18:9 | Onuň kellesi dub | Abşalomyň kellesi dub | the mule's head caught
+- moderate | 2Sa 18:23 | Ol: «Näme bolsa-da bolsun, ylgaýyn» diýdi. Ýowap oňa: «Ylga» diýdi. Ahymagas düzlük | Ahymagas: «Näme bolsa-da bolsun, ylgaýyn» diýdi. Ýowap oňa: «Ylga» diýdi. Ol düzlük | Joab says that he will run
+- moderate | 2Sa 18:28 | «Parahatlyk!» diýdi | «Hemme zat gowy!» diýdi | "Peace!" as a mere greeting
+- moderate | 2Sa 23:21 | ony öz naýzasy bilen | ony onuň öz naýzasy bilen | killed him with Benaiah's own spear
+- moderate | 2Sa 24:10 | Dawudyň ýüregi ony urdy | Dawudyň ýüregi özüni ýazgardy | his heart pounded
+- minor | 1Ki 2:25 | ol Adoniýany urdy, ol öldi | ol Adoniýany urup öldürdi | he ... he: who died
+- moderate | 1Ki 2:29 | Süleýman patyşa: «Ýowap Rebbiň çadyryna gaçdy, ine, ol gurbanlyk sypasynyň ýanynda» diýip habar berdiler. | Olar Süleýman patyşa şeýle habar berdiler: «Ýowap Rebbiň çadyryna gaçdy, ine, ol gurbanlyk sypasynyň ýanynda». | Solomon heard as the speaker
+- serious | 1Ki 2:34 | Ol çölde, öz öýünde jaýlandy | Ýowap çölde, öz öýünde jaýlandy | Benaiah was buried
+- minor | 1Ki 2:46 | Şimgini urdy, ol öldi | Şimgini urup öldürdi | who died
+- moderate | 1Ki 8:35 | Sen olary horlaňda | Sen olary kynçylyga salanyňda | God torments His people
+- moderate | 2Ch 6:26 | Sen olary horlaňda | Sen olary kynçylyga salanyňda | God torments His people
+- moderate | 1Ki 11:39 | Dawudyň neslini horlaryn | Dawudyň neslini kynçylyga salaryn | God torments David's line
+- moderate | 2Ki 17:20 | olary horlady we | olary kynçylyga saldy we | God torments them
+- serious | 1Ki 11:4 | Onuň ýüregi atasy Dawudyň ýüregi ýaly Hudaýy | Onuň ýüregi atasy Dawudyň ýüregi ýaly bolman, Hudaýy | David's heart too was not wholly the LORD's
+- serious | 1Ki 11:6 | etdi, atasy Dawut ýaly Rebbiň | etdi, atasy Dawut ýaly bolman, Rebbiň | like David he did not follow the LORD fully
+- serious | 1Ki 11:33 | etmedi, parzlarymy we hökümlerimi atasy Dawut ýaly berjaý etmedi | etmedi, atasy Dawut ýaly bolman, parzlarymy we hökümlerimi berjaý etmedi | like David he did not keep the statutes
+- serious | 1Ki 15:3 | ýüregi atasy Dawudyň ýüregi ýaly Hudaýy | ýüregi atasy Dawudyň ýüregi ýaly bolman, Hudaýy | David's heart too was not wholly the LORD's
+- serious | 2Ki 16:2 | Ol atasy Dawut ýaly Hudaýy | Ol atasy Dawut ýaly bolman, Hudaýy | like David he did not do right
+- serious | 2Ch 28:1 | Ol atasy Dawut ýaly Rebbiň | Ol atasy Dawut ýaly bolman, Rebbiň | like David he did not do right
+- serious | 1Ki 13:24 | Ol gitdi, ýolda | Hudaýyň adamy gitdi, ýolda | the lion killed the old prophet
+- moderate | 1Ki 14:10 | Dersi soňuna | Mal dersini soňuna | ders = lesson
+- moderate | 2Ki 9:37 | ýüzündäki ders ýaly | ýüzündäki mal dersi ýaly | became a lesson on the ground
+- minor | 1Ki 15:6 | Rehabgam bilen Ýerobgamyň arasynda onuň ömrüniň ähli günlerinde | Rehabgam bilen Ýerobgamyň arasynda Rehabgamyň ömrüniň ähli günlerinde | in David's lifetime
+- moderate | 1Ki 21:9 | Naboty halkyň başynda oturdyň | Naboty halkyň öň hatarynda oturdyň | Naboth made ruler over the people
+- moderate | 1Ki 21:12 | Naboty halkyň başynda oturtdylar | Naboty halkyň öň hatarynda oturtdylar | as 21:9
+- serious | 1Ki 22:52 | Ysraýyly günä etdiren Nebatyň ogly Ýerobgamyň | Nebatyň ogly, Ysraýyly günä etdiren Ýerobgamyň | Nebat made Israel sin
+- serious | 2Ki 23:15 | Ysraýyly günä etdiren Nebatyň ogly Ýerobgamyň | Nebatyň ogly, Ysraýyly günä etdiren Ýerobgamyň | Nebat made Israel sin
+- moderate | 2Ki 3:11 | «Bu ýerde Ilýasyň eline suw guýan Şafatyň ogly Elişa bar» | «Bu ýerde Şafatyň ogly Elişa bar, ol Ilýasyň eline suw guýardy» | Shaphat poured water on Elijah's hands
+- serious | 2Ki 7:17 | Halk ony derwezede depeledi | Halk serkerdäni derwezede depeledi | the king was trampled to death
+- moderate | 2Ki 11:16 | Olar oňa ýol açdylar. Ol At | Olar Atalýany tutdular. Ol At | they let her go (Hebrew: laid hands on her; as 2Ch 23:15)
+- moderate | 2Ki 14:25 | sözüne görä, ol Lebo-Hamatdan | sözüne görä, Ýerobgam Lebo-Hamatdan | Jonah restored the border
+- moderate | 2Ki 18:5 | Ol Ysraýylyň Hudaýy Rebbe | Hizkiýa Ysraýylyň Hudaýy Rebbe | Nehushtan trusted in the LORD
+- moderate | 2Ki 18:18 | köşge seredýän Hilkiýanyň ogly Elýakim, kätip Şebna we ýazuwçy Asafyň ogly Ýoah | Hilkiýanyň ogly, köşge seredýän Elýakim, kätip Şebna we Asafyň ogly, ýazuwçy Ýoah | Hilkiah over the house, Asaph the recorder
+- moderate | 2Ki 18:37 | Köşge seredýän Hilkiýanyň ogly Elýakim, kätip Şebna we ýazuwçy Asafyň ogly Ýoah | Hilkiýanyň ogly, köşge seredýän Elýakim, kätip Şebna we Asafyň ogly, ýazuwçy Ýoah | as 18:18
+- moderate | 2Ki 21:8 | Ol: «Eger olar | Reb: «Eger olar | Manasseh speaks
+- moderate | 2Ki 23:33 | Faraon Neko Iýerusalimde patyşalyk sürmez ýaly, ony Hamat | Faraon Neko ony Iýerusalimde patyşalyk sürmez ýaly Hamat | so that Neco should not reign
+- serious | 2Ki 24:17 | Babylyň patyşasy onuň ýerine atasynyň dogany | Babylyň patyşasy Ýehoýakiniň ýerine onuň atasynyň dogany | the king of Babylon's own uncle made king of Judah
+- minor | 1Ch 2:21 | Ony alanda, ol altmyş ýaşyndady. Ol oňa Seguby | Hesron ony alanda, altmyş ýaşyndady. Aýal oňa Seguby | Hezron bore Segub
+- moderate | 1Ch 5:6 | Ol rubenlileriň baştutanydy | Beera rubenlileriň baştutanydy | the king of Assyria their leader
+- moderate | 1Ch 5:10 | ýykyldy. Gilgadyň bütin | ýykyldy. Rubenliler Gilgadyň bütin | the beaten Hagrites lived in the tents
+- serious | 1Ch 5:20 | Çünki olar söweşde | Çünki Ysraýyl taýpalary söweşde | the Hagrites cried to God and were heard
+- moderate | 1Ch 10:7 | olaryň gaçandygyny | goşunyň gaçandygyny | who had fled
+- moderate | 1Ch 10:9 | ähli ýerine iberdiler | ähli ýerine çaparlar iberdiler | sent head and armour round
+- moderate | 1Ch 11:14 | Emma olar meýdanyň | Emma bu ikisi meýdanyň | the people who had fled stood
+- moderate | 1Ch 11:23 | ony öz naýzasy bilen | ony onuň öz naýzasy bilen | Benaiah's own spear
+- moderate | 1Ch 14:12 | buýrugy bilen olar otda | buýrugy bilen bu hudaýlar otda | the Philistines were burned
+- moderate | 1Ch 18:10 | Ol altyn, kümüş | Togu altyn, kümüş | Hadadezer sent the gifts
+- serious | 1Ch 21:15 | Ol heläk edip durka, Reb gördi | Perişde heläk edip durka, Reb gördi | God destroying, and the LORD another
+- moderate | 1Ch 26:5 | Çünki Hudaý ony ýalkapdy | Çünki Hudaý Obed-Edomy ýalkapdy | God had blessed Peullethai
+- moderate | 1Ch 29:28 | günlerden, baýlykdan we hormatdan doýup öldi | doly ömür sürüp, baýlykdan we hormatdan doýup öldi | fed up with days
+- moderate | 2Ch 16:6 | bütin Ýahudany aldy, olar | bütin Ýahudany ýygnady, olar | Asa captured Judah
+- moderate | 2Ch 22:12 | Ol olaryň ýanynda | Ýowaş olaryň ýanynda | Athaliah lived in hiding
+- serious | 2Ch 32:17 | Ol Ysraýylyň Hudaýy Rebbi masgaralap | Sanherib Ysraýylyň Hudaýy Rebbi masgaralap | Hezekiah wrote letters to revile the LORD
+- minor | 2Ch 33:4 | Rebbiň: «Meniň adym baky Iýerusalimde bolar» diýen Rebbiň öýünde | Ol Rebbiň: «Meniň adym baky Iýerusalimde bolar» diýen öýünde | the LORD twice; stumbles
+- minor | 2Ch 36:8 | we onda tapylan zatlar | we oňa garşy tapylan zatlar | what was found there
+- moderate | Ezr 10:19 | ugratmaga el berişdiler | ugratmaga söz berdiler | shook hands to send them away
+- moderate | Neh 5:5 | Biziň etimiz doganlarymyzyň eti ýaly | Biziň tenimiz doganlarymyzyň teni ýaly | our meat is like our brothers' meat
+- moderate | Neh 6:12 | Ol maňa garşy pygamberlik | Ol adam maňa garşy pygamberlik | God prophesied against Nehemiah
+- minor | Exo 4:6 | «Eliňi goýnuňa sok» diýdi. Ol elini goýnuna sokdy. | «Eliňi bagryňa sok» diýdi. Ol elini bagryna sokdy. | into your sheep (goýun)
+- minor | Exo 4:7 | Eliňi ýene goýnuňa sok | Eliňi ýene bagryňa sok | into your sheep
+- minor | Exo 4:7 | Ol elini ýene goýnuna sokdy. Goýnundan | Ol elini ýene bagryna sokdy. Bagryndan | into his sheep
+- minor | Num 11:12 | olary goýnuňda göterip | olary gujagyňda göterip | among your sheep
+- minor | Deu 13:6 | goýnuňdaky aýalyň | gujagyňdaky aýalyň | the wife among your sheep
+- minor | Deu 28:54 | goýnundaky aýalyna | gujagyndaky aýalyna | the wife among his sheep
+- minor | Deu 28:56 | goýnundaky ärine | gujagyndaky ärine | the husband among her sheep
+- moderate | 1Ch 16:23 | gutulyşyny günsaýyn | Onuň berýän gutulyşyny günsaýyn | God's (or the earth's) being saved
+- minor | 1Ch 16:35 | milletleriň arasyndan gutar | milletleriň arasyndan azat et | finish us off
+- minor | Ezr 6:14 | buýrugyna, Kiriň, Dariýiň | buýrugyna, Kir patyşanyň, Dariýiň | kir = dirt
+- moderate | Gen 2:19 | nähili at berjekdigini | nähili at dakjakdygyny | what horse he would give
+- moderate | Gen 2:19 | nähili at beren bolsa | nähili at dakan bolsa | whatever horse he gave
+- moderate | Gen 2:20 | her bir haýwanyna at berdi | her bir haýwanyna at dakdy | gave the beasts a horse
+- minor | Rut 4:17 | oňa at berdiler | oňa at goýdular | gave him a horse
+- moderate | Lev 18:5 | Olary eden adam şolar bilen ýaşar | Olary eden adam şolar arkaly ýaşar | lives together with them
+- moderate | 2Ki 19:35 | Irden turanlarynda, ine, olaryň hemmesi ölen jesetlerdi | Irden adamlar turanda, ine, urlanlaryň hemmesi ölen jesetlerdi | the slain rose early, all corpses
+- moderate | Gen 38:24 | Ýahuda: «Gelniň Tamar azgynlyk etdi, ine, azgynlykdan göwreli hem bolupdyr» diýip habar berildi. | Ýahuda şeýle habar berildi: «Gelniň Tamar azgynlyk etdi, ine, azgynlykdan göwreli hem bolupdyr». | Judah heard as the speaker
+- moderate | Jos 10:17 | Ýeşuwa: «Makkedadaky gowakda gizlenen bäş patyşa tapyldy» diýip habar berildi. | Ýeşuwa şeýle habar berildi: «Makkedadaky gowakda gizlenen bäş patyşa tapyldy». | Joshua heard as the speaker
+- moderate | 1Ki 1:23 | Patyşa: «Ine, Natan pygamber geldi» diýip habar berdiler. | Olar patyşa şeýle habar berdiler: «Ine, Natan pygamber geldi». | the king heard as the speaker
+- minor | 2Ki 22:15 | "Sizi Meniň ýanyma iberen | "Sizi meniň ýanyma iberen | Huldah speaks of herself: a capital given to her
+- minor | 2Ch 34:23 | "Sizi Meniň ýanyma iberen | "Sizi meniň ýanyma iberen | as 2Ki 22:15
+- minor | Ezr 2:28 | Beýteliň we Aýyň adamlary | Beýteliň we Aý şäheriniň adamlary | men of the moon
+- minor | Neh 7:32 | Beýteliň we Aýyň adamlary | Beýteliň we Aý şäheriniň adamlary | men of the moon
+- minor | Jos 8:1 | turup, Aýa çyk | turup, Aý şäherine çyk | go up to the moon
+- minor | Jos 9:3 | Ýeriho we Aýa näme | Ýeriho we Aý şäherine näme | to the moon
+- minor | Jos 12:9 | Beýteliň ýanyndaky Aýyň patyşasy | Beýteliň ýanyndaky Aý şäheriniň patyşasy | king of the moon
+- moderate | 1Ki 7:13 | Tirden Hiramy getirtdi | Tirden Hiram atly bir ussany getirtdi | Hiram king of Tyre fetched to work
+- moderate | 1Ki 7:40 | Hiram legenleri, pilleri we jamlary ýasady. Şeýdip, Hiram Rebbiň | Ussa Hiram legenleri, pilleri we jamlary ýasady. Şeýdip, ol Rebbiň | Hiram the king made the pots
+- minor | 1Ki 7:45 | Hiramyň Rebbiň öýi | Ussa Hiramyň Rebbiň öýi | as 7:40
+- minor | 1Ch 11:32 | arabaly Abyýel | beýt-arabaly Abyýel | who owns a cart (as 2Sa 23:31)
+- moderate | 1Ch 17:6 | halkymy bakmagy buýran | halkymy bakmagy Özüm buýran | the judges gave the command (as 2Sa 7:7)
+- moderate | Lev 2:14 | gowrulan täze başlary | gowrulan täze däne başlaryny | fresh heads
+- minor | Deu 23:25 | eliň bilen başlary ýolup | eliň bilen däne başlaryny ýolup | pluck off heads
+- minor | Rut 2:2 | yzyndan başlary çöpläýin | yzyndan däne başlaryny çöpläýin | gather heads
+- minor | Rut 2:3 | yzyndan başlary çöpledi | yzyndan däne başlaryny çöpledi | gather heads
+- minor | Rut 2:7 | arasyndan başlary çöpläp | arasyndan däne başlaryny çöpläp | gather heads
+- moderate | 2Ch 8:8 | Ysraýyl ogullary ýok etmän, olardan soň ýurtda galan nesillerini | olardan soň ýurtda galan, Ysraýyl ogullarynyň ýok etmedik nesillerini | descendants of Israel enslaved (as 1Ki 9:21)
+- moderate | Jdg 11:9 | olary meniň öňümde berse | olary meniň ygtyýaryma berse | gives them in my presence
+- minor | Deu 9:21 | akyp gelýän çaýa okladym | akyp gelýän derä okladym | into the tea
+- minor | 1Ki 17:3 | Kerit çaýynyň | Kerit deresiniň | tea
+- minor | 1Ki 17:5 | Kerit çaýynyň | Kerit deresiniň | tea
+- minor | 1Ki 17:6 | ol çaýdan suw | ol dereden suw | drank from that tea
+- minor | 1Ki 17:7 | soň çaý gurady | soň dere gurady | the tea dried up
+- minor | 1Ki 18:40 | Kişon çaýyna | Kişon deresine | tea
+- minor | 2Ch 32:4 | akýan çaýy ýapdylar | akýan dereni ýapdylar | tea
+- moderate | 1Sa 3:13 | ol bolsa olary saklamady | ol bolsa olaryň öňüni almady | did not keep (protect) them
+- minor | 1Sa 24:7 | adamlaryny saklady, | adamlaryny togtatdy, | kept his men
+- moderate | 2Sa 18:16 | Ýowap halky saklady | Ýowap halky togtatdy | Joab kept (spared) the people
+- moderate | 1Sa 19:11 | Dawudyň öýüni garawullap | Dawudyň öýüni aňtap | guarded David's house
+- minor | Jdg 16:16 | sözleri bilen ony gysyp | sözleri bilen ony ynjydyp | squeezed him
+- minor | Gen 44:31 | Gullaryň guluň, atamyzyň | Gullaryň seniň guluň bolan atamyzyň | we, your servant
+- minor | Gen 44:27 | Guluň, atam bize | Seniň guluň bolan atam bize | your servant (Judah) and my father
+- minor | Gen 43:28 | «Guluň, atamyz, sag-aman | «Seniň guluň bolan atamyz sag-aman | your servant and our father
+- minor | Gen 12:20 | Faraon ol hakda | Faraon onuň hakda | "about that"
+- minor | Jos 9:9 | Çünki biz Ol hakdaky | Çünki biz Onuň hakdaky | "about that"
+- minor | Jdg 9:3 | gulagyna ol hakda | gulagyna onuň hakda | "about that"
+- minor | 2Ki 19:21 | Rebbiň ol hakda | Rebbiň onuň hakda | "about that"
+- minor | 2Ch 24:27 | ogullary, ol hakda | ogullary, onuň hakda | "about that"
+- minor | Est 3:2 | patyşa ol hakda | patyşa onuň hakda | "about that"
+- moderate | Num 21:3 | Olar olary we şäherlerini | Ysraýyl olary we şäherlerini | they ... them: who destroyed whom
+- minor | Num 21:3 | bütinleý ýok etdiler. Ol ýere | bütinleý ýok etdi. Ol ýere | as above
+- minor | Deu 2:21 | Olar olary kowup çykaryp | Ammonlylar olary kowup çykaryp | they ... them
+- minor | Jdg 11:21 | olar olary ýeňdiler | Ysraýyl olary ýeňdi | they ... them

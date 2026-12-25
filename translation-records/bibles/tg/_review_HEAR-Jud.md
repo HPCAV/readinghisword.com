@@ -1,0 +1,2 @@
+- moderate | Jud 1:8 | хоҷагиро рад | ҳокимиятро рад | they reject the household or farm
+- moderate | Jud 1:12 | Инҳо сахраҳои пинҳонӣ дар | Инҳо харсангҳои пинҳони зериобӣ дар | hidden deserts

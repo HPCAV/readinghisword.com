@@ -1,0 +1,10 @@
+- moderate | Zec 2:6 | Вой, вой! Аз замини | Ҳой, ҳой! Аз замини | woe, in place of a call to flee
+- moderate | Zec 2:7 | Вой, эй Сион! | Ҳой, эй Сион! | woe to Zion, who is being rescued
+- moderate | Zec 3:4 | Ва ӯ ба онҳое ки | Ва фаришта ба онҳое ки | Joshua, last named, orders the clothes off and forgives
+- minor | Zec 4:7 | санги сарро | санги болоинро | the stone of the head, like a gravestone
+- moderate | Zec 8:14 | ба шумо бадӣ кунам | ба шумо бало расонам | God meant to do them wickedness
+- minor | Zec 9:9 | ; ӯ одил | ; Ӯ одил | small letter for Christ the King
+- minor | Zec 10:11 | Ва ӯ аз баҳри | Ва Ӯ аз баҳри | small letter for the LORD
+- moderate | Zec 11:4 | Рамаи куштории маро | Рамаи кушториро | "my flock", small letter: the prophet's own; not in the Hebrew
+- moderate | Zec 12:10 | ба Он ки найза заданд, менигаранд | ба Он ки Ӯро найза задаанд, менигаранд | the One who did the spearing: the pierced One not marked as object
+- moderate | Zec 13:6 | «Инҳоро дар хонаи дӯстонам захмӣ шудам» | «Инҳо захмҳое ҳастанд, ки дар хонаи дӯстонам бардоштам» | "these I was wounded": broken sentence

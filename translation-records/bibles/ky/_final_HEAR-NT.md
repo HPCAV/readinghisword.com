@@ -1,0 +1,458 @@
+- moderate | 1Co 5:10 | тоноочулары же бутка табынуучулары мен | тоноочулары же бурканга сыйынуучулары мен | bowing to a foot (бут = foot): idol
+- moderate | 1Co 5:11 | же ач көз, же бутка табынуучу, же тил | же ач көз, же бурканга сыйынуучу, же тил | bowing to a foot (бут = foot): idol
+- moderate | 1Co 6:9 | бузуктар да, бутка табынуучулар да,  | бузуктар да, бурканга сыйынуучулар да,  | bowing to a foot (бут = foot): idol
+- moderate | 1Co 10:7 | айрымдары сыяктуу бутка табынуучулар болб | айрымдары сыяктуу бурканга сыйынуучулар болб | bowing to a foot (бут = foot): idol
+- moderate | 1Co 10:14 | сүйүктүүлөрүм, бутка табынуудан качкыл | сүйүктүүлөрүм, бурканга сыйынуудан качкыл | bowing to a foot (бут = foot): idol
+- moderate | Gal 5:20 | бутка табынуу, сыйкырчы | бурканга сыйынуу, сыйкырчы | bowing to a foot (бут = foot): idol
+- moderate | Eph 5:5 | көз адам, ал бутка табынуучу, Машаяк | көз адам, ал бурканга сыйынуучу, Машаяк | bowing to a foot (бут = foot): idol
+- moderate | Col 3:5 | каалоону жана бутка табынуу болгон ач | каалоону жана бурканга сыйынуу болгон ач | bowing to a foot (бут = foot): idol
+- moderate | 1Pe 4:3 | жийиркеничтүү бутка табынууда жүргөнс | жийиркеничтүү бурканга сыйынууда жүргөнс | bowing to a foot (бут = foot): idol
+- moderate | Rev 21:8 | сыйкырчылардын, бутка табынуучулардын ж | сыйкырчылардын, бурканга сыйынуучулардын ж | bowing to a foot (бут = foot): idol
+- moderate | Rev 22:15 | өлтүргүчтөр, бутка табынуучулар, жал | өлтүргүчтөр, бурканга сыйынуучулар, жал | bowing to a foot (бут = foot): idol
+- serious | Act 7:41 | музоо жасап, ал бутка курмандык ча | музоо жасап, ал бурканга курмандык ча | idol heard as foot, feet (бут)
+- serious | Act 15:20 | бирок аларга буттар менен булга | бирок аларга буркандар менен булга | idol heard as foot, feet (бут)
+- serious | Act 15:29 | буттарга чалынган  | буркандарга чалынган  | idol heard as foot, feet (бут)
+- serious | Act 17:16 | турганда, шаардын буттарга толгонун  | турганда, шаардын буркандарга толгонун  | idol heard as foot, feet (бут)
+- serious | Act 21:25 | сактабасын, бир гана буттарга чалынган  | сактабасын, бир гана буркандарга чалынган  | idol heard as foot, feet (бут)
+- serious | Rom 2:22 | ойноштук кыласыңбы? Буттардан жийиркен | ойноштук кыласыңбы? Буркандардан жийиркен | idol heard as foot, feet (бут)
+- serious | 1Co 8:1 | Эми буттарга чалынган  | Эми буркандарга чалынган  | idol heard as foot, feet (бут)
+- serious | 1Co 8:4 | Ошентип, буттарга чалынган курмандыктарды жегенге келсек, дүйнөдө бут эч нерсе эмес | Ошентип, буркандарга чалынган курмандыктарды жегенге келсек, дүйнөдө буркан эч нерсе эмес | idol heard as foot, feet (бут)
+- serious | 1Co 8:7 | убакка чейин буттарга көнүп калгандыктан, муну бутка чалынган кур | убакка чейин буркандарга көнүп калгандыктан, муну бурканга чалынган кур | idol heard as foot, feet (бут)
+- serious | 1Co 8:10 | билими бар сенин буттун ибадатканасында дасторкондо отурганыңды бирөө көрсө, анын алсыз абийири буттарга чалынган  | билими бар сенин буркандын ибадатканасында дасторкондо отурганыңды бирөө көрсө, анын алсыз абийири буркандарга чалынган  | idol heard as foot, feet (бут)
+- serious | 1Co 10:19 | эмне деп жатам? Бутка чалынган курмандык бир нерсе же бут бир нерсе деп | эмне деп жатам? Бурканга чалынган курмандык бир нерсе же буркан бир нерсе деп | idol heard as foot, feet (бут)
+- serious | 1Co 12:2 | силерди дудук буттарга кандай ал | силерди дудук буркандарга кандай ал | idol heard as foot, feet (бут)
+- serious | 2Co 6:16 | ибадатканасы менен буттардын кандай к | ибадатканасы менен буркандардын кандай к | idol heard as foot, feet (бут)
+- serious | 1Th 1:9 | кызмат кылуу үчүн буттардан Кудайга  | кызмат кылуу үчүн буркандардан Кудайга  | idol heard as foot, feet (бут)
+- serious | 1Jn 5:21 | Балдар, өзүңөрдү буттарга табынууда | Балдар, өзүңөрдү буркандарга табынууда | idol heard as foot, feet (бут)
+- serious | Rev 2:14 | коюуну, алар бутка чалынган кур | коюуну, алар бурканга чалынган кур | idol heard as foot, feet (бут)
+- serious | Rev 2:20 | кылганга жана бутка чалынган кур | кылганга жана бурканга чалынган кур | idol heard as foot, feet (бут)
+- serious | Rev 9:20 | таш жана жыгач буттарга таазим кы | таш жана жыгач буркандарга таазим кы | idol heard as foot, feet (бут)
+- minor | 1Jn 5:21 | буркандарга табынуудан | буркандардан | restored to the Greek now that буркан is clear
+- moderate | Mat 19:5 | таштап, аялына жабышат, ошентип, экөө бир эт болушат“, – д | таштап, аялына кошулат, ошентип, экөө бир дене болушат“, – д | эт alone is meat: flesh, body
+- moderate | Mat 19:6 | эки эмес, бир эт. Ошондуктан К | эки эмес, бир дене. Ошондуктан К | эт alone is meat: flesh, body
+- moderate | Mrk 10:8 | ошентип, экөө бир эт болушат“. Ошентип, алар мындан ары эки эмес, бир эт. | ошентип, экөө бир дене болушат“. Ошентип, алар мындан ары эки эмес, бир дене. | эт alone is meat: flesh, body
+- moderate | 1Co 6:16 | Анткени: «Экөө бир эт болот», – деп | Анткени: «Экөө бир дене болот», – деп | эт alone is meat: flesh, body
+- moderate | Eph 5:31 | таштап, аялына жабышат, ошентип, экөө бир эт болушат». | таштап, аялына кошулат, ошентип, экөө бир дене болушат». | эт alone is meat: flesh, body
+- serious | Luk 3:6 | Ошондо бардык эт Кудайдын кут | Ошондо бардык адамзат Кудайдын кут | эт alone is meat: "all meat"
+- serious | Jhn 17:2 | Сен Ага бардык эттин үстүнөн бийл | Сен Ага бардык адамзаттын үстүнөн бийл | эт alone is meat: "all meat"
+- serious | Act 2:17 | Рухумду бардык эттин үстүнө төгөм | Рухумду бардык адамзаттын үстүнө төгөм | эт alone is meat: "all meat"
+- serious | 1Pe 1:24 | Анткени: «Бардык эт – чөптөй, ан | Анткени: «Бардык адамзат – чөптөй, ан | эт alone is meat: "all meat"
+- moderate | Act 2:26 | тилим шаттанды, этим да үмүттө жа | тилим шаттанды, денем да үмүттө жа | эт alone is meat: flesh, body
+- serious | Act 2:31 | калтырылган жок, Анын эти чирүүнү көрг | калтырылган жок, Анын денеси чирүүнү көрг | эт alone is meat: flesh, body
+- moderate | Rom 2:28 | эмес, сырттан, этте болгон сүннө | эмес, сырттан, денеде болгон сүннө | эт alone is meat: flesh, body
+- moderate | 2Co 7:5 | Македонияга келгенде да, этибиз эч тынчтык | Македонияга келгенде да, денебиз эч тынчтык | эт alone is meat: flesh, body
+- moderate | Gal 4:13 | Биринчи жолу силерге этимдин алсыздыгы | Биринчи жолу силерге денемдин алсыздыгы | эт alone is meat: flesh, body
+- moderate | Gal 4:14 | Этимдеги абал сил | Денемдеги абал сил | эт alone is meat: flesh, body
+- moderate | Eph 2:11 | силер мурда эт боюнча башка улуттар элеңер, этинде кол менен | силер мурда эт-дене боюнча башка улуттар элеңер, денесинде кол менен | эт alone is meat: flesh, body
+- moderate | Eph 6:5 | Кулдар, эт боюнча кожоюндарыңар | Кулдар, жердеги кожоюндарыңар | эт alone is meat: flesh, body
+- moderate | Col 3:22 | Кулдар, эт боюнча кожоюндарыңар | Кулдар, жердеги кожоюндарыңар | эт alone is meat: flesh, body
+- moderate | Col 1:22 | үчүн, Машаяктын эттик денесинде, өлү | үчүн, Машаяктын эт-денесинде, өлү | эт alone is meat: flesh, body
+- moderate | Col 2:11 | отургузулдуңар: эттин денеси чечилип ташта | отургузулдуңар: эт-дене чечилип ташта | эт alone is meat: flesh, body
+- moderate | Col 2:5 | Анткени мен этим менен алыста | Анткени мен денем менен алыста | эт alone is meat: flesh, body
+- moderate | 1Co 10:18 | Эти боюнча Ысрайыл болгондорду карагыла: кур | Эт-дене боюнча Ысрайылды карагыла: кур | эт alone is meat: flesh, body
+- moderate | Rom 11:14 | балким, эт боюнча тууган | балким, эт-дене боюнча тууган | эт alone is meat: flesh, body
+- moderate | Heb 5:7 | Этинин күндөрүндө Ис | Эт-денедеги күндөрүндө Ис | эт alone is meat: flesh, body
+- moderate | Heb 7:16 | Ал эттик осуяттын мыйз | Ал эт-денеге байланыштуу осуяттын мыйз | эт alone is meat: flesh, body
+- moderate | Mat 26:41 | дилгир, бирок эт алсыз». | дилгир, бирок эт-дене алсыз». | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Mrk 14:38 | дилгир, бирок эт алсыз». | дилгир, бирок эт-дене алсыз». | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Jhn 1:13 | Алар кандан да, эттин эркинен да, | Алар кандан да, эт-дененин эркинен да, | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Jhn 1:14 | Сөз эт болуп, биздин | Сөз эт-дене болуп, биздин | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Jhn 3:6 | Эттен төрөлгөн – эт, Рухтан төрөл | Эт-денеден төрөлгөн – эт-дене, Рухтан төрөл | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Jhn 6:63 | берген – Рух, эт эч пайда берб | берген – Рух, эт-дене эч пайда берб | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Jhn 8:15 | Силер этке жараша сотто | Силер эт-денеге жараша сотто | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Act 2:30 | анын тукумунан эт боюнча Машаяк | анын тукумунан эт-дене боюнча Машаяк | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 1:3 | жөнүндө, Ал эт боюнча Дөөттү | жөнүндө, Ал эт-дене боюнча Дөөттү | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 4:1 | Анда эт боюнча түпкү  | Анда эт-дене боюнча түпкү  | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 6:19 | Этиңердин алсызды | Эт-денеңердин алсызды | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 7:5 | Анткени биз этте болгонубузда | Анткени биз эт-денеде болгонубузда | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 7:14 | билебиз, мен болсо эттикмин, күнөөгө | билебиз, мен болсо эт-денеликмин, күнөөгө | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 7:18 | айтканда, менин этимде, жакшы эч  | айтканда, менин эт-денемде, жакшы эч  | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 7:25 | Мыйзамына, ал эми этим менен күнөөн | Мыйзамына, ал эми эт-денем менен күнөөн | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 8:1 | болгондорго, этке ылайык эмес, | болгондорго, эт-денеге ылайык эмес, | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 8:3 | Анткени Мыйзам эт аркылуу алсыз болгондуктан, кыла албаганын Кудай кылды: Ал Өз Уулун күнөөлүү эттин кейпинде жана күнөө үчүн жиберип, эттеги күнөөнү ай | Анткени Мыйзам эт-дене аркылуу алсыз болгондуктан, кыла албаганын Кудай кылды: Ал Өз Уулун күнөөлүү эт-дененин кейпинде жана күнөө үчүн жиберип, эт-денедеги күнөөнү ай | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 8:4 | адил талабы этке ылайык эмес, | адил талабы эт-денеге ылайык эмес, | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 8:5 | Анткени этке ылайык жашагандар эттин нерселерин  | Анткени эт-денеге ылайык жашагандар эт-дененин нерселерин  | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 8:6 | Анткени эттин ою – өлүм,  | Анткени эт-дененин ою – өлүм,  | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 8:7 | Анткени эттин ою Кудайга  | Анткени эт-дененин ою Кудайга  | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 8:8 | Этте болгондор Ку | Эт-денеде болгондор Ку | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 8:9 | жашаса, силер этте эмес, Рухтас | жашаса, силер эт-денеде эмес, Рухтас | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 8:12 | карыздарбыз, бирок этке эмес, этке ылайык жашоо | карыздарбыз, бирок эт-денеге эмес, эт-денеге ылайык жашоо | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 8:13 | Анткени эгер силер этке ылайык жашас | Анткени эгер силер эт-денеге ылайык жашас | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 9:3 | туугандарым үчүн, эт боюнча тууган | туугандарым үчүн, эт-дене боюнча тууган | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 9:5 | аталар алардыкы, эт боюнча Машаяк | аталар алардыкы, эт-дене боюнча Машаяк | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 9:8 | Башкача айтканда, эттин балдары Куд | Башкача айтканда, эт-дененин балдары Куд | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Rom 13:14 | каалоолор үчүн этке кам көрбөгүл | каалоолор үчүн эт-денеге кам көрбөгүл | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Co 1:26 | чакырылышыңарды карагыла: эт боюнча акылма | чакырылышыңарды карагыла: эт-дене боюнча акылма | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Co 3:1 | алган жокмун, эттик адамдардай, | алган жокмун, эт-денелик адамдардай, | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Co 3:3 | силер дагы эле эттиксиңер. Араңарда көрө албастык жана чыр болуп турса, силер эттик эмессиңерби | силер дагы эле эт-денеликсиңер. Араңарда көрө албастык жана чыр болуп турса, силер эт-денелик эмессиңерби | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Co 5:5 | мындай кишини этинин кыйрашы ү | мындай кишини эт-денесинин кыйрашы ү | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Co 7:28 | Бирок мындайлар этинде азап тарт | Бирок мындайлар эт-денесинде азап тарт | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 2Co 1:12 | силерге карата, эттик акылмандык  | силерге карата, эт-денелик акылмандык  | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 2Co 1:17 | ойлогонумду этке жараша ойлоп | ойлогонумду эт-денеге жараша ойлоп | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 2Co 4:11 | биздин өлө турган этибизде көрүнсүн | биздин өлө турган эт-денебизде көрүнсүн | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 2Co 5:16 | ары эч кимди эт боюнча тааныбайбыз. Мурда Машаякты эт боюнча тааныг | ары эч кимди эт-дене боюнча тааныбайбыз. Мурда Машаякты эт-дене боюнча тааныг | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 2Co 7:1 | аткарып, өзүбүздү эттин жана рухтун | аткарып, өзүбүздү эт-дененин жана рухтун | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 2Co 10:2 | барганда, бизди этке ылайык жүрөт | барганда, бизди эт-денеге ылайык жүрөт | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 2Co 10:3 | Анткени биз этте жүрсөк да, этке ылайык согуш | Анткени биз эт-денеде жүрсөк да, эт-денеге ылайык согуш | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 2Co 10:4 | согушубуздун куралдары эттик эмес, чепте | согушубуздун куралдары эт-денелик эмес, чепте | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 2Co 11:18 | Көптөр этке ылайык макта | Көптөр эт-денеге ылайык макта | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Gal 2:20 | жашайт. Азыр этте жашаган өмүр | жашайт. Азыр эт-денеде жашаган өмүр | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Gal 3:3 | баштап, эми эт менен бүтүрөс | баштап, эми эт-дене менен бүтүрөс | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Gal 4:23 | күңдөн болгону эт боюнча төрөлг | күңдөн болгону эт-дене боюнча төрөлг | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Gal 4:29 | Бирок ошондо эт боюнча төрөлг | Бирок ошондо эт-дене боюнча төрөлг | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Gal 5:13 | Бирок эркиндикти эт үчүн мүмкүнчү | Бирок эркиндикти эт-дене үчүн мүмкүнчү | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Gal 5:16 | жүргүлө, ошондо эттин каалоосун а | жүргүлө, ошондо эт-дененин каалоосун а | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Gal 5:17 | Анткени эт Рухка каршысын, Рух этке каршысын каа | Анткени эт-дене Рухка каршысын, Рух эт-денеге каршысын каа | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Gal 5:19 | Эттин иштери ачык | Эт-дененин иштери ачык | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Gal 5:24 | Машаяк Исаныкылар этти анын кумарла | Машаяк Исаныкылар эт-денени анын кумарла | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Gal 6:8 | Өз этине сепкен адам эттен чирүүнү оро | Өз эт-денесине сепкен адам эт-денеден чирүүнү оро | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Gal 6:12 | Этте жакшы көрүнг | Эт-денеде жакшы көрүнг | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Gal 6:13 | бирок силердин этиңер менен макт | бирок силердин эт-денеңер менен макт | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Eph 2:3 | алардын арасында этибиздин каалоолорунда жашап, эттин жана ойлорд | алардын арасында эт-денебиздин каалоолорунда жашап, эт-дененин жана ойлорд | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Eph 2:15 | үчүн, Ал Өз этинде токтомдор | үчүн, Ал Өз эт-денесинде токтомдор | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Eph 5:29 | эч качан өз этин жек көргөн  | эч качан өз эт-денесин жек көргөн  | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Php 1:22 | Ал эми этте жашай берсем | Ал эми эт-денеде жашай берсем | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Php 1:24 | силер үчүн менин этте калышым зары | силер үчүн менин эт-денеде калышым зары | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Php 3:2 | сак болгула, этти кескилегенде | сак болгула, эт-денени кескилегенде | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Php 3:3 | сыймыктанып, этке ишенбегендер | сыймыктанып, эт-денеге ишенбегендер | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Php 3:4 | Мен болсо этке да ишене алмакмын. Эгер башка бирөө этке ишенүүгө нег | Мен болсо эт-денеге да ишене алмакмын. Эгер башка бирөө эт-денеге ишенүүгө нег | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Col 1:24 | Жыйын, үчүн өз этимде толтурам. | Жыйын, үчүн өз эт-денемде толтурам. | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Col 2:1 | менин жүзүмдү этте көрбөгөндөрд | менин жүзүмдү эт-денеде көрбөгөндөрд | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Col 2:13 | кылмыштарыңарда жана этиңердин сүннөтс | кылмыштарыңарда жана эт-денеңердин сүннөтс | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Col 2:18 | көргөндөрүнө таянып, эттик акылы менен | көргөндөрүнө таянып, эт-денелик акылы менен | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Col 2:23 | көрүнөт, бирок эттин кумарларына | көрүнөт, бирок эт-дененин кумарларына | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Ti 3:16 | эле улуу: Ал этте көрүндү, Рух | эле улуу: Ал эт-денеде көрүндү, Рух | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Phm 1:16 | сен үчүн болсо этте да, Теңирде  | сен үчүн болсо эт-денеде да, Теңирде  | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Heb 2:14 | Балдар канга жана этке ээ болгондук | Балдар канга жана эт-денеге ээ болгондук | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Heb 10:20 | айтканда, Өз эти аркылуу жаңы | айтканда, Өз эт-денеси аркылуу жаңы | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Pe 2:11 | каршы согушкан эттин каалоолорун | каршы согушкан эт-дененин каалоолорун | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Pe 3:18 | азап тартты. Ал эт жагынан өлтүр | азап тартты. Ал эт-дене жагынан өлтүр | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Pe 4:1 | Ошентип, Машаяк эт жагынан азап тарткандыктан, силер да ошол эле ой менен куралдангыла. Анткени эт жагынан азап  | Ошентип, Машаяк эт-дене жагынан азап тарткандыктан, силер да ошол эле ой менен куралдангыла. Анткени эт-дене жагынан азап  | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Pe 4:2 | Ошондуктан ал эттеги калган уба | Ошондуктан ал эт-денедеги калган уба | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Pe 4:6 | алар адамдардай эт жагынан сотто | алар адамдардай эт-дене жагынан сотто | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 2Pe 2:10 | каалоо менен эттин артынан жүр | каалоо менен эт-дененин артынан жүр | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 2Pe 2:18 | жаткандарды эттин каалоолору  | жаткандарды эт-дененин каалоолору  | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Jn 2:16 | дүйнөдөгүнүн баары: эттин каалоосу, к | дүйнөдөгүнүн баары: эт-дененин каалоосу, к | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Jn 4:2 | Иса Машаякты этте келген деп т | Иса Машаякты эт-денеде келген деп т | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 1Jn 4:3 | Иса Машаякты этте келген деп т | Иса Машаякты эт-денеде келген деп т | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | 2Jn 1:7 | Иса Машаяктын этте келгенин таа | Иса Машаяктын эт-денеде келгенин таа | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Jud 1:7 | кылып, башка эттин артынан түш | кылып, башка эт-дененин артынан түш | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Jud 1:8 | ошондой эле өз этин булгашат, б | ошондой эле өз эт-денесин булгашат, б | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Jud 1:23 | башкаларына эт булгаган кийи | башкаларына эт-дене булгаган кийи | эт alone is meat: flesh (one word for Paul's sarx)
+- moderate | Luk 2:32 | улуттарга ачылуу үчүн | улуттарга аян болуу үчүн | "a light for the Gentiles to open": revelation
+- moderate | Luk 17:30 | Адам Уулу ачыла турган | Адам Уулу аян боло турган | the Son of Man "opens"
+- moderate | Jhn 12:38 | колу кимге ачылды | колу кимге аян болду | "to whom was His hand opened" (generous hand); = Isa 53:1
+- moderate | Rom 1:17 | ишенимден ишенимге ачылат | ишенимден ишенимге аян болот | righteousness "opens"
+- moderate | Rom 1:18 | асмандан ачылат | асмандан аян болот | wrath "opens"
+- moderate | Rom 2:5 | сотунун ачыла турган | сотунун аян боло турган | the day the court opens
+- moderate | Rom 8:18 | бизге ачыла турган | бизге аян боло турган | glory "to be opened"
+- moderate | Rom 8:19 | ачылышын | аян болушун | "the opening of the sons of God"
+- minor | 1Co 1:7 | ачылып көрүнүшүн | аян болушун | agreed word for revelation
+- minor | 1Co 3:13 | от менен ачылат | от менен аян болот | the Day "opens with fire"
+- moderate | 1Co 14:6 | ачылыш же билим | аян же билим | "an opening / discovery"
+- moderate | 1Co 14:26 | ачылышыңар | аяныңар | "your opening / discovery"
+- moderate | 1Co 14:30 | бирөөгө ачылыш болсо | бирөөгө аян берилсе | "if an opening happens to another"
+- moderate | 2Co 12:1 | Теңирдин аяндарына жана ачылыштарына | Теңир берген көрүнүштөргө жана аяндарга | "the Lord's visions and openings"
+- moderate | 2Co 12:7 | Ачылыштардын | Аяндардын | "greatness of the discoveries"
+- moderate | Gal 1:12 | Иса Машаяктын мага ачылышы аркылуу | Иса Машаяктын аяны аркылуу | "Jesus' opening to me"
+- serious | Gal 1:16 | Аны менде ачууну | Аны менде аян кылууну | ачуу = anger, or "to open Him in me": revealing not heard
+- moderate | Gal 2:2 | берилген ачылыш боюнча | берилген аян боюнча | "an opening given to me"
+- moderate | Gal 3:23 | ачыла турган ишенимге | аян боло турган ишенимге | faith "to be opened"
+- moderate | Eph 1:17 | жана ачылыштын рухун | жана аяндын рухун | "spirit of opening / discovery"
+- moderate | Eph 3:3 | мага ачылыш аркылуу | мага аян аркылуу | "through an opening / discovery"
+- minor | Eph 3:5 | Рух аркылуу ачылгандай | Рух аркылуу аян кылынгандай | agreed word
+- minor | Php 3:15 | да силерге ачат | да силерге ачып берет | "God opens it for you"
+- moderate | 2Th 1:7 | асмандан ачылганда | асмандан аян болгондо | Jesus "opens from heaven"
+- moderate | 2Th 2:3 | кыйроо уулу, ачылмайынча | кыйроо уулу, ачыкка чыкмайынча | the man "is opened"
+- moderate | 2Th 2:6 | өз убагында ачылышы үчүн | өз убагында ачыкка чыгышы үчүн | as 2:3
+- moderate | 2Th 2:8 | мыйзамсыз адам ачылат | мыйзамсыз адам ачыкка чыгат | as 2:3
+- moderate | 1Pe 1:5 | убакытта ачылууга даяр | убакытта аян болууга даяр | salvation "ready to open"
+- moderate | 1Pe 1:7 | Иса Машаяк ачылганда | Иса Машаяк аян болгондо | Christ "is opened"
+- minor | 1Pe 1:12 | жатканы ачылган | жатканы аян кылынган | agreed word
+- moderate | 1Pe 1:13 | Иса Машаяк ачылганда | Иса Машаяк аян болгондо | Christ "is opened"
+- moderate | 1Pe 4:13 | даңкы ачылганда | даңкы аян болгондо | glory "opens"
+- moderate | 1Pe 5:1 | жана ачыла турган | жана аян боло турган | glory "to be opened"
+- serious | Rev 1:1 | Иса Машаяктын ачылышы. | Иса Машаяктын аяны. | the title of the book: "the opening (inauguration) of Jesus Christ"
+- serious | Rom 3:21 | Мыйзамдан тышкары Кудайдын адилдиги ачылды | Кудайдын адилдиги Мыйзамга байланышсыз аян болду | "outside the law" = illegal: God's righteousness unlawful; and "opened"
+- moderate | Jhn 5:20 | Силер таң калсын деп, Ага | Силер таң калышыңар үчүн, Ага | "you, let him marvel": persons clash
+- moderate | Jhn 5:34 | силер куткарылсын деп ушуну | силер куткарылышыңар үчүн ушуну | "you, let him be saved": who is saved is blurred
+- moderate | Jhn 11:15 | силер үчүн, силер ишенсин деп кубанып жатам | силер үчүн кубанып жатам, бул силер ишенишиңер үчүн болду | "you, let him believe": persons clash
+- moderate | Jhn 13:15 | силер да кылсын деп бердим | силер да кылышыңар үчүн бердим | "you, let him do": persons clash
+- moderate | Jhn 13:19 | Мен экениме ишенсин деп, | Мен экениме ишенишиңер үчүн, | "you, let him believe": persons clash
+- moderate | Jhn 14:3 | силер да болсун деп алам | силер да болушуңар үчүн алам | "you, let him be there": persons clash
+- moderate | Jhn 14:29 | силер ишенсин деп, | силер ишенишиңер үчүн, | persons clash
+- moderate | Jhn 15:16 | жана барып, жемиш берсин, жемишиңер калсын деп дайындадым | жана барып, жемиш беришиңер үчүн, жемишиңер калышы үчүн дайындадым | "I appointed you, let him go and bear": who bears fruit?
+- moderate | Jhn 16:1 | Мүдүрүлбөсүн деп силерге ушуларды айттым | Силер мүдүрүлбөшүңөр үчүн ушуларды айттым | "lest he stumble": who?
+- moderate | Jhn 16:4 | айтканымды эстесин деп силерге ушуларды айттым | айтканымды эстешиңер үчүн силерге ушуларды айттым | after "their hour": that THEY may remember
+- moderate | Jhn 19:4 | таппаганымды билсин деп, Аны | таппаганымды билишиңер үчүн, Аны | "that he may know": who?
+- moderate | Jhn 19:35 | Силер да ишенсин деп, ал чындыкты айтып жатканын өзү билет. | Ал чындыкты айтып жатканын өзү билет, бул силер да ишенишиңер үчүн айтылды. | "he knows it in order that you believe"
+- moderate | Jhn 20:31 | экенине ишенсин жана ишенип, Анын атында өмүргө ээ болсун деп жазылды | экенине ишенишиңер үчүн жана ишенип, Анын атында өмүргө ээ болушуңар үчүн жазылды | "you, let him believe": persons clash in the key verse
+- moderate | 2Co 1:15 | силер экинчи жолу ырайым алсын деп, | силер экинчи жолу ырайым алышыңар үчүн, | persons clash
+- moderate | 2Co 11:7 | силер көтөрүлсүн деп | силер көтөрүлүшүңөр үчүн | persons clash
+- moderate | 2Co 13:7 | силер эч жамандык кылбасын деп сыйынабыз | силер эч жамандык кылбашыңар үчүн сыйынабыз | persons clash
+- moderate | 2Co 13:7 | силер жакшылык кылсын деп сыйынабыз | силер жакшылык кылышыңар үчүн сыйынабыз | persons clash
+- moderate | 2Th 3:9 | силер бизди туурасын деп, өзүбүздү силерге үлгү катары көрсөтүү үчүн ошенттик | силер бизди туурашыңар үчүн, өзүбүздү силерге үлгү катары көрсөтөлү деп ошенттик | persons clash
+- moderate | Heb 12:10 | ал эми Кудай биз Анын ыйыктыгына шерик болсун деп, биздин пайдабыз үчүн тарбиялайт | ал эми Кудай Анын ыйыктыгына шерик болушубуз үчүн, өз пайдабыз үчүн тарбиялайт | "we, let him share": persons clash
+- moderate | Jas 1:18 | Биз Анын жаратууларынын алгачкы жемишиндей болсун деп, Ал | Биз Анын жаратууларынын алгачкы жемишиндей болушубуз үчүн, Ал | persons clash
+- moderate | 1Jn 3:1 | деп аталсын деп, Ата бизге | деп аталышыбыз үчүн Ата бизге | "let him be called": who?
+- moderate | 1Jn 4:9 | жашасын деп, | жашашыбыз үчүн, | persons clash
+- serious | Rom 3:28 | Мыйзамдын иштеринен тышкары, ишеним | Мыйзамдын иштерисиз, ишеним | тышкары = besides: "justified by faith in addition to the works of the Law"
+- serious | Rom 4:6 | иштерден тышкары адилдикти | иштерсиз адилдикти | "righteousness besides works, in addition to works"
+- serious | Gal 3:20 | Ортомчу бир тараптуу болбойт, Кудай болсо бирөө. | Ортомчу бир эле тараптын ортомчусу болбойт, Кудай болсо бир. | "a mediator is not biased; God is somebody"
+- minor | Mat 19:17 | Жакшы бирөө гана бар | Жакшы Бирөө гана бар | small letter for God, "some good person"
+- moderate | Mat 4:1 | ибилис тарабынан азгырылуу үчүн | ибилис тарабынан азгырык менен сыналуу үчүн | "in order to be seduced by the devil"
+- serious | Mrk 1:13 | Шайтан тарабынан азгырылды | Шайтан тарабынан азгырык менен сыналды | "was seduced by Satan": as if he succeeded
+- serious | Luk 4:2 | ибилис тарабынан азгырылды | ибилис тарабынан азгырык менен сыналды | "was seduced by the devil": as if he succeeded
+- serious | Heb 2:18 | Анткени Ал азгырылып, Өзү азап тарткандыктан | Анткени Ал Өзү азгырык менен сыналып, азап тарткандыктан | "He was seduced"
+- serious | Heb 4:15 | баарында азгырылган, бирок | баарында азгырык менен сыналган, бирок | "seduced in everything"
+- minor | Mrk 16:18 | ооруларга колдорун коюшса | оорулуулардын үстүнө колдорун коюшса | hands on "the diseases"
+- minor | Luk 4:40 | ар бирине колдорун коюп | ар биринин үстүнө колдорун коюп | кол коюу = to sign
+- moderate | Act 6:6 | аларга колдорун коюшту | алардын үстүнө колдорун коюшту | "signed for them" (кол коюу = to sign)
+- moderate | Act 8:18 | элчилердин кол коюусу аркылуу | элчилер үстүнө колдорун койгондо | the Spirit given by the apostles' signature
+- moderate | Act 8:19 | мен кимге колумду койсом | мен кимдин үстүнө колдорумду койсом | "whomever I sign for"
+- moderate | Act 9:12 | кирип, анын көзү көрсүн деп, ага колдорун койгонун | кирип, көзү кайра көрсүн деп, анын үстүнө колдорун койгонун | "signed to him"; whose eyes
+- minor | Act 9:17 | кирип, ага колдорун коюп | кирип, анын үстүнө колдорун коюп | кол коюу = to sign
+- moderate | Act 13:3 | сыйынып, аларга колдорун коюп | сыйынып, алардын үстүнө колдорун коюп | "signed for them"
+- moderate | Act 19:6 | Паул аларга колдорун койгондо, алардын үстүнө Ыйык Рух келди | Паул алардын үстүнө колдорун койгондо, аларга Ыйык Рух келди | "signed to them"
+- minor | Act 28:8 | сыйынып, колдорун коюп | сыйынып, үстүнө колдорун коюп | кол коюу = to sign
+- moderate | 1Ti 4:14 | Аксакалдардын кол коюусу менен бирге | Аксакалдар үстүңө колдорун коюу менен бирге | "with the elders' signature"
+- serious | 1Ti 5:22 | Эч кимге шашып колуңду койбо | Эч кимдин үстүнө шашып колдоруңду койбо | "do not hastily sign for anyone"
+- moderate | 2Ti 1:6 | колдорумду коюуум аркылуу | үстүңө колдорумду койгонум аркылуу | "through my signing"
+- serious | Heb 6:2 | кол коюунун, | үстүнө колдорду коюунун, | a teaching about signing one's name
+- moderate | Act 8:17 | алар аларга колдорун коюшту, алар Ыйык | экөө алардын үстүнө колдорун коюшту, алар Ыйык | "they signed to them"
+- minor | 1Ti 4:14 | колдорун коюу менен бирге пайгамбарлык | колдорун койгондо, пайгамбарлык | own cure smoothed
+- moderate | Luk 3:38 | Шеттин, Адамдын, Кудайдын | Шеттин, Адам Атанын, Кудайдын | "son of a man", beside the title Son of Man
+- serious | Rom 5:14 | өлүм Адамдан Мусага чейин Адамдын мыйзам бузганындай | өлүм Адам Атадан Мусага чейин Адам Атанын мыйзам бузганындай | "from a man to Moses": Adam not heard
+- serious | Rom 5:14 | Адам – келе турган адамдын үлгүсү | Адам Ата – Келе Турган Адамдын үлгүсү | "man is the pattern of the man to come"
+- moderate | 1Co 15:22 | Анткени Адамда баары | Анткени Адам Атада баары | "in a man all die": Adam not heard
+- moderate | 1Co 15:45 | «Биринчи адам, Адам, тирүү | «Биринчи адам, Адам Ата, тирүү | "the first man, a man"
+- moderate | 1Ti 2:13 | адегенде Адам, анан | адегенде Адам Ата, анан | "first a human being, then Eve"
+- serious | 1Ti 2:14 | Адам алданган жок | Адам Ата алданган жок | "man was not deceived but the woman": as if she was no human being
+- moderate | Jud 1:14 | Адамдан баштап | Адам Атадан баштап | "the seventh from a person"
+- moderate | Luk 5:20 | «Адам, күнөөлөрүң | «Ай, киши, күнөөлөрүң | heard as a man named Adam
+- moderate | Luk 12:14 | «Адам, Мени | «Ай, киши, Мени | heard as a man named Adam
+- moderate | Luk 22:58 | «Адам, жок, | «Ай, киши, жок, | heard as a man named Adam
+- moderate | Luk 22:60 | «Адам, сенин | «Ай, киши, сенин | heard as a man named Adam
+- moderate | Mat 19:12 | ошондой төрөлгөн бычылгандар бар, адамдар тарабынан бычылгандар бар, ошондой эле Асман Падышачылыгы үчүн өздөрүн бычылгандай кылгандар бар | эркектиги жок болуп төрөлгөндөр бар, адамдар тарабынан эркектигинен ажыратылгандар бар, ошондой эле Асман Падышачылыгы үчүн эркектигинен өздөрү баш тарткандар бар | бычылган = gelded (livestock)
+- moderate | Act 8:27 | эфиопиялык бычылган киши | эфиопиялык сарай төрөсү | gelded man (said of livestock); as the OT saris
+- moderate | Act 8:34 | Бычылган киши | Сарай төрөсү | as 8:27
+- moderate | Act 8:36 | Бычылган киши | Сарай төрөсү | as 8:27
+- moderate | Act 8:38 | бычылган киши | сарай төрөсү | as 8:27
+- moderate | Act 8:39 | бычылган киши | сарай төрөсү | as 8:27
+- moderate | Luk 4:18 | Ал Мени майлаган | Ал Мени майлап дайындаган | "He greased Me"; = Isa 61:1
+- moderate | Act 4:27 | Сен майлаган | Сен майлап дайындаган | "whom You greased"
+- moderate | Act 10:38 | күч менен майлаган, | күч менен майлап дайындаган, | "greased with power"
+- moderate | 2Co 1:21 | бизди майлаган | бизди майлап дайындаган | "who greased us"
+- moderate | 1Co 6:16 | сойкуга жабышкан | сойкуга кошулган | "stuck to"; one word with Gen 2:24
+- moderate | 1Co 6:17 | Теңирге жабышкан | Теңирге кошулган | "stuck to the Lord"
+- minor | Rom 12:9 | жакшылыкка жабышкыла | жакшылыкты бекем кармангыла | "stick to the good", coarse
+- serious | Mat 5:37 | болсун. Мындан ашыгы кара ниеттен. | болсун. Мындан ашыгы Кара ниеттүүдөн. | the evil one heard as "malice, ill will", an attitude and not a person
+- serious | Mat 6:13 | киргизбе, бирок бизди кара ниеттен куткар. Антк | киргизбе, бирок бизди Кара ниеттүүдөн куткар. Антк | the evil one heard as "malice, ill will", an attitude and not a person
+- serious | Mat 13:19 | аны түшүнбөсө, кара ниет келип, анын ж | аны түшүнбөсө, Кара ниеттүү келип, анын ж | the evil one heard as "malice, ill will", an attitude and not a person
+- serious | Mat 13:38 | эми арам чөп – кара ниеттин уулдары. | эми арам чөп – Кара ниеттүүнүн уулдары. | the evil one heard as "malice, ill will", an attitude and not a person
+- serious | Luk 11:4 | киргизбе, бирок бизди кара ниеттен куткар“». | киргизбе, бирок бизди Кара ниеттүүдөн куткар“». | the evil one heard as "malice, ill will", an attitude and not a person
+- serious | Jhn 17:15 | суранбайм, бирок аларды кара ниеттен сакта деп су | суранбайм, бирок аларды Кара ниеттүүдөн сакта деп су | the evil one heard as "malice, ill will", an attitude and not a person
+- serious | Eph 6:16 | алгыла, аны менен кара ниеттин бардык жалын | алгыла, аны менен Кара ниеттүүнүн бардык жалын | the evil one heard as "malice, ill will", an attitude and not a person
+- serious | 2Th 3:3 | бекемдейт жана кара ниеттен сактайт. | бекемдейт жана Кара ниеттүүдөн сактайт. | the evil one heard as "malice, ill will", an attitude and not a person
+- serious | 1Jn 2:13 | жатам, анткени кара ниетти жеңдиңер. Бал | жатам, анткени Кара ниеттүүнү жеңдиңер. Бал | the evil one heard as "malice, ill will", an attitude and not a person
+- serious | 1Jn 2:14 | калат жана силер кара ниетти жеңдиңер. | калат жана силер Кара ниеттүүнү жеңдиңер. | the evil one heard as "malice, ill will", an attitude and not a person
+- serious | 1Jn 3:12 | Кара ниеттен болуп, бир т | Кара ниеттүүдөн болуп, бир т | the evil one heard as "malice, ill will", an attitude and not a person
+- serious | 1Jn 5:18 | Төрөлгөн аны сактайт, кара ниет ага тийбейт. | Төрөлгөн аны сактайт, Кара ниеттүү ага тийбейт. | the evil one heard as "malice, ill will", an attitude and not a person
+- serious | 1Jn 5:19 | жана бүт дүйнө кара ниеттин колунда экен | жана бүт дүйнө Кара ниеттүүнүн колунда экен | the evil one heard as "malice, ill will", an attitude and not a person
+- moderate | Mat 26:63 | «Тирүү Кудай менен Сага ант бердирем | «Тирүү Кудайдын аты менен Сага ант бердирем | "swear together with the living God"
+- moderate | Mrk 5:7 | Кудай менен Сага ант бердирем | Кудайдын аты менен Сага ант бердирем | "swear together with God"
+- moderate | Act 19:13 | жар салып жаткан Иса менен силерге ант бердирем | жар салып жаткан Исанын аты менен силерге ант бердирем | "together with Jesus I make you swear"
+- moderate | 1Th 5:27 | Теңир менен силерге ант бердирем | Теңирдин аты менен силерге ант бердирем | "together with the Lord"
+- moderate | Heb 6:13 | улуу эч ким менен ант бере албагандыктан, Өзү менен ант берип | улуу эч кимдин аты менен ант бере албагандыктан, Өз аты менен ант берип | "swore together with Himself"
+- moderate | Heb 6:16 | өздөрүнөн улуу менен ант беришет | өздөрүнөн улуунун аты менен ант беришет | "swear together with one greater"
+- moderate | Heb 7:21 | ал эми Иса Ага: «Теңир ант берди жана оюнан кайтпайт: Сен Мелкиседектин тартиби боюнча түбөлүккө ыйык кызматчысың», – деп айткан Кудай аркылуу, ант менен болду. | ал эми Иса ант менен болду. Кудай Ага: «Теңир ант берди жана оюнан кайтпайт: Сен Мелкиседектин тартиби боюнча түбөлүккө ыйык кызматчысың», – деп айткан. | "but Jesus to Him: The Lord has sworn ...": Jesus heard as the speaker
+- moderate | Act 10:34 | Кудай адамдын жүзүнө карабасын | Кудай адамдарды жүзүнө карап бөлбөсүн | "God does not look at a man's face": turns from him
+- moderate | Rom 2:11 | Кудай адамдын жүзүнө карабайт | Кудай адамдарды жүзүнө карап бөлбөйт | as Act 10:34
+- moderate | Gal 2:6 | Кудай адамдын жүзүнө карабайт | Кудай адамдарды жүзүнө карап бөлбөйт | as Act 10:34
+- moderate | Eph 6:9 | Ал адамдын жүзүнө карабасын | Ал адамдарды жүзүнө карап бөлбөсүн | as Act 10:34
+- moderate | Col 3:25 | адамдын жүзүнө кароо жок | Кудай адамдарды жүзүнө карап бөлбөйт | "there is no looking at a man's face"
+- moderate | Jas 2:1 | ишенимиңерди адамдын жүзүнө кароо менен кармабагыла | ишенимиңерди сактап, адамдарды жүзүнө карап бөлбөгүлө | "do not hold your faith by looking in a man's face"
+- moderate | Jas 2:9 | адамдын жүзүнө карасаңар | адамдарды жүзүнө карап бөлсөңөр | "if you look a man in the face you sin"
+- moderate | 1Pe 1:17 | адамдын жүзүнө карабай, ар кимди | адамдарды жүзүнө карап бөлбөй, ар кимди | as Act 10:34
+- minor | Mat 22:16 | адамдардын жүзүнө карабайсың | адамдарды жүзүнө карап бөлбөйсүң | agreed wording for partiality
+- minor | Mrk 12:14 | адамдардын жүзүнө карабай, | адамдарды жүзүнө карап бөлбөй, | agreed wording for partiality
+- minor | Luk 20:21 | Сен адамдын жүзүнө карабай, | Сен адамдарды жүзүнө карап бөлбөй, | agreed wording for partiality
+- moderate | Heb 12:5 | тарбиясын теңсинбей койбо | тарбиясын четке какпа | double negative, heard "be sure to despise"
+- moderate | 1Th 5:20 | Пайгамбарлыктарды теңсинбей койбогула | Пайгамбарлыктарды четке какпагыла | double negative, heard "be sure to despise"
+- moderate | 1Ti 4:12 | эч ким теңсинбей койбосун | эч ким кемсинтпесин | double negative: "let everyone despise"
+- moderate | 1Ti 6:2 | аларды теңсинбей койбосун | аларды кемсинтпесин | double negative
+- moderate | Tit 2:15 | эч ким теңсинбей койбосун | эч ким кемсинтпесин | double negative
+- moderate | Act 20:32 | жана силерди курууга жана | жана силерди бекемдөөгө жана | "to construct you", people built like houses (куруу also: to dry up)
+- moderate | Rom 14:19 | бири-бирибизди курууга | бири-бирибизди бекемдөөгө | "construct one another"
+- moderate | Rom 15:2 | аны куруу үчүн | аны бекемдөө үчүн | "to construct him"
+- moderate | 1Co 8:1 | ал эми сүйүү курат | ал эми сүйүү бекемдейт | "love constructs"
+- moderate | 1Co 10:23 | баары эле курбайт | баары эле бекемдебейт | "not everything constructs"
+- moderate | 1Co 14:3 | адамдарга куруу, үндөө жана жубатуу үчүн | адамдарды бекемдөө, үндөө жана жубатуу үчүн | "speaks to people for construction"
+- moderate | 1Co 14:4 | өзүн курат, ал эми пайгамбарлык кылган адам Жыйынды курат | өзүн бекемдейт, ал эми пайгамбарлык кылган адам Жыйынды бекемдейт | "constructs himself"
+- moderate | 1Co 14:5 | Жыйын курулсун деп | Жыйын бекемделсин деп | "let the meeting be constructed"
+- moderate | 1Co 14:12 | Жыйынды куруу үчүн | Жыйынды бекемдөө үчүн | as 14:5
+- moderate | 1Co 14:17 | башкасы курулбайт | башкасы бекемделбейт | "the other is not constructed"
+- moderate | 1Co 14:26 | Баары куруу үчүн болсун | Баары бекемдөө үчүн болсун | "let everything be for construction"
+- moderate | 2Co 12:19 | силерди куруу үчүн | силерди бекемдөө үчүн | "to construct you"
+- moderate | Eph 4:29 | жараша курууга жакшы | жараша бекемдөөгө жакшы | "good for construction"
+- moderate | 1Th 5:11 | бири-бириңерди куругула | бири-бириңерди бекемдегиле | "construct one another"; куругула also "wither!"
+- moderate | Jud 1:20 | өзүңөрдү куруп, | өзүңөрдү бекемдеп, | "constructing yourselves"
+- moderate | Heb 2:7 | иштеринин үстүнөн койдуң | иштеринин үстүнөн башчы кылып койдуң | "You put him from above the works": agreed "in charge of"
+- moderate | Heb 10:21 | үйүнүн үстүнөн турган улуу | үйүнүн башында турган улуу | "a priest standing on top of the house"
+- minor | Act 12:23 | периштеси аны чапты | периштеси аны урду | чабуу = slap, hack; agreed "strike" уруу
+- minor | Luk 16:19 | Ал кочкул кызыл кийим | Ал кызгылт көк кийим | purple, one word with OT and Rev
+- minor | Act 16:14 | кочкул кызыл кездеме | кызгылт көк кездеме | purple, one word with OT and Rev
+- minor | Mrk 15:17 | Ага кочкул кызыл чапан | Ага кызгылт көк чапан | purple, one word with OT and Rev
+- minor | Mrk 15:20 | кочкул кызыл чапанды | кызгылт көк чапанды | purple
+- minor | Jhn 19:2 | кочкул кызыл чапан | кызгылт көк чапан | purple
+- minor | Jhn 19:5 | кочкул кызыл чапан | кызгылт көк чапан | purple
+- minor | Mat 27:28 | кочкул кызыл чапан | кыпкызыл чапан | scarlet, one word with OT and Rev
+- minor | Heb 9:19 | кочкул кызыл жүн | кыпкызыл жүн | scarlet, as in Exodus and Leviticus
+- serious | Act 4:12 | башка ат жок | башка ысым жок | "there is no other horse given" (ат = horse) by which we must be saved
+- moderate | Act 4:17 | бул ат менен | бул ысым менен | "with this horse"
+- moderate | Act 5:28 | бул ат менен | бул ысым менен | "with this horse"
+- moderate | Act 6:3 | жакшы атка конгон | жакшы аты чыккан | "who mounted a good horse"
+- moderate | Act 9:21 | бул атты чакыргандарды | бул ысымды чакыргандарды | "who called this horse"
+- moderate | Act 18:15 | бул сөздөр, аттар жана | бул сөздөр, ысымдар жана | "words, horses"
+- minor | Luk 2:21 | Бул атты | Бул ысымды | bare ат = horse
+- moderate | Eph 3:15 | Андан ат алат | Андан ысым алат | "gets a horse from Him"
+- serious | Php 2:9 | бардык аттан жогору болгон атты | бардык ысымдан жогору болгон ысымды | "the horse that is above every horse"
+- serious | Heb 1:4 | канчалык улуу ат | канчалык улуу ысым | "inherited a great horse"
+- moderate | Jas 2:7 | жакшы атка акаарат | жакшы ысымга акаарат | "the good horse put on you"
+- moderate | 1Pe 4:16 | ушул ат менен | ушул ысым менен | "with this horse"
+- moderate | Rev 2:17 | жаңы ат жазылган | жаңы ысым жазылган | "a new horse is written"
+- moderate | Rev 3:1 | сен тирүү деген атың бар | сенин тирүү деген атагың бар | "you have a horse called Alive"
+- moderate | Rev 13:1 | акаарат аттар бар | акаарат келтирген ысымдар бар | "horses of insult on the heads"
+- moderate | Rev 17:3 | жырткыч акаарат аттарга толгон | жырткыч акаарат келтирген ысымдарга толгон | "full of insult horses"
+- moderate | Rev 17:5 | сырдуу ат жазылган | сырдуу ысым жазылган | "a mysterious horse is written"
+- serious | Rev 19:12 | билбеген ат жазылган | билбеген ысым жазылган | right after "a white horse": "a horse no one knows is written on Him"
+- moderate | Rev 19:16 | мындай ат жазылган | мындай ысым жазылган | horse
+- serious | Luk 23:32 | дагы экөөнү, кылмышкерлерди алып баратышты | эки кылмышкерди да алып баратышты | "two others, criminals": the narrator counting Jesus a criminal
+- minor | Mrk 1:7 | кудуреттүү бирөө келе | кудуреттүү Бирөө келе | small letter for Christ
+- minor | Luk 3:16 | кудуреттүү бирөө келе | кудуреттүү Бирөө келе | small letter for Christ
+- minor | Jhn 1:15 | кийин келе жаткан | кийин Келе Жаткан | small letter for Christ
+- minor | Mat 3:11 | кийин келе жаткан | кийин Келе Жаткан | small letter for Christ
+- minor | Jhn 1:26 | тааныбаган бирөө турат | тааныбаган Бирөө турат | small letter for Christ
+- minor | Jhn 1:33 | чөмүлдүрүүчү ошол | чөмүлдүрүүчү Ошол | small letter for Christ
+- minor | Jhn 9:37 | жаткан – ошол | жаткан – Ошол | small letter for Christ
+- minor | Jhn 5:32 | башка бирөө бар | башка Бирөө бар | small letter for the Father
+- minor | Luk 22:70 | Менин ошол экенимди | Менин Ошол экенимди | small letter for Christ
+- minor | 2Co 5:14 | бирөө баары үчүн | Бирөө баары үчүн | small letter for Christ, "somebody"
+- minor | Mat 11:3 | Келе турган | Келе Турган | as Heb 10:37
+- minor | Luk 7:19 | Келе турган | Келе Турган | as Heb 10:37
+- minor | Luk 7:20 | Келе турган | Келе Турган | as Heb 10:37
+- minor | Rev 1:13 | Уулундай бирөө | Уулундай Бирөө | small letter for Christ
+- minor | Rev 14:14 | Уулундай бирөө | Уулундай Бирөө | small letter for Christ
+- minor | Jhn 3:34 | жиберген адам Кудайдын | жиберген Адам Кудайдын | small letter for Christ
+- minor | Jhn 5:38 | жиберген адамга | жиберген Адамга | small letter for Christ
+- minor | Jhn 6:29 | жиберген адамга | жиберген Адамга | small letter for Christ
+- minor | Jhn 6:46 | Кудайдан келген гана | Кудайдан Келген гана | small letter for Christ
+- minor | Rom 7:4 | өлгөндөрдөн тирилгенге | өлгөндөрдөн Тирилгенге | small letter for Christ
+- minor | Rom 8:20 | аны баш ийдиргенден | аны баш Ийдиргенден | small letter for God
+- minor | Heb 3:2 | Өзүн дайындаганга | Өзүн Дайындаганга | small letter for God
+- minor | Heb 12:25 | Сүйлөп жаткандан баш | Сүйлөп Жаткандан баш | small letter for God
+- minor | 1Co 15:49 | асмандан болгондун | асмандан Болгондун | small letter for Christ
+- serious | Mat 13:31 | «Асман Падышачылыгы бир адам алып, өз талаасына сепкен горчица данына окшош. | «Асман Падышачылыгы горчица данына окшош: аны бир адам алып, өз талаасына септи. | "having taken a man, sowed"
+- serious | Mat 13:33 | «Асман Падышачылыгы бир аял алып, баары ачыганга чейин үч өлчөм унга аралаштырган ачыткыга окшош» | «Асман Падышачылыгы ачыткыга окшош: аны бир аял алып, баары ачыганга чейин үч өлчөм унга аралаштырды» | "having married a woman (аял алып), mixed it into flour"
+- serious | Luk 13:19 | Ал бир киши алып, өз бакчасына таштаган горчица данына окшош. Ал өсүп | Ал горчица данына окшош: аны бир киши алып, өз бакчасына таштады. Ал өсүп | "having taken a man, threw into his garden"
+- serious | Luk 13:21 | Ал бир аял алып, баары ачыганга чейин үч өлчөм унга аралаштырган ачыткыга окшош» | Ал ачыткыга окшош: аны бир аял алып, баары ачыганга чейин үч өлчөм унга аралаштырды» | "having married a woman"
+- moderate | Mat 17:2 | Ал алардын алдында кейпи өзгөрдү: Анын жүзү | Алардын алдында Анын кейпи өзгөрдү: жүзү | broken sentence, "He His form changed"
+- moderate | Mrk 9:2 | Ал алардын алдында кейпи өзгөрдү | Алардын алдында Анын кейпи өзгөрдү | broken sentence, as Mat 17:2
+- moderate | Mat 23:35 | ибадаткана менен курмандык чалынуучу жайдын ортосунда силер өлтүргөн Берекиянын уулу Закариянын канына чейин | Берекиянын уулу, ибадаткана менен курмандык чалынуучу жайдын ортосунда силер өлтүргөн Закариянын канына чейин | Berekiah, not Zechariah, heard as the one murdered
+- minor | Mat 24:15 | көргөнүңөрдө, окуган түшүнсүн | көргөнүңөрдө, муну окуган түшүнсүн | окуган alone = an educated man
+- minor | Mrk 13:14 | көргөнүңөрдө, окуган түшүнсүн | көргөнүңөрдө, муну окуган түшүнсүн | окуган alone = an educated man
+- moderate | Mrk 8:7 | Ал аларга бата берип, аларды да | Ал балыктарга бата берип, аларды да | He blessed the people and had them set before the crowd
+- moderate | Luk 9:1 | аларга бардык жиндерге күч жана бийлик, ооруларды айыктырууга күч берди | аларга бардык жиндердин үстүнөн күч жана бийлик, ооруларды айыктыруу күчүн берди | "gave them, to all the demons, power"
+- moderate | Luk 9:45 | Түшүнбөсүн деп, ал алардан жашырылган эле. Алар бул сөз жөнүндө | Түшүнүшпөсүн деп, бул сөз алардан жашырылган эле. Алар ал жөнүндө | "He was hidden from them", "lest he understand"
+- minor | Jhn 10:12 | болбогон жалданма карышкырдын | болбогон жалданма жумушчу карышкырдын | "the mercenary"
+- minor | Jhn 10:13 | анткени ал жалданма, койлорго | анткени ал жалданма жумушчу, койлорго | "a mercenary"
+- moderate | Jhn 21:2 | жана Анын шакирттеринин дагы экөө | жана Исанын дагы эки шакирти | "two more of Zebedee's disciples"
+- moderate | Act 1:4 | Менден уккан Атанын убадасын күткүлө | Атанын силер Менден уккан убадасын күткүлө | "the Father who heard it from Me"
+- serious | Act 2:6 | анткени ар ким алардын өз тилинде сүйлөп жатышканын укту | анткени алардын ар бири шакирттердин сүйлөгөнүн өзүнүн эне тилинде укту | each heard them speaking their (the disciples') own language: the miracle lost
+- serious | Act 4:2 | окутуп, Иса аркылуу өлгөндөрдөн тирилүүнү жарыялап | окутуп, өлгөндөрдөн тирилүүнү Иса аркылуу жарыялап | "the resurrection of those who died through Jesus"
+- moderate | Act 6:10 | Бирок ал сүйлөгөн акылмандыкка жана Рухка каршы тура алышкан жок | Бирок анын акылмандыгына жана аны сүйлөткөн Рухка каршы тура алышкан жок | "the Spirit that he uttered"
+- moderate | Act 7:16 | Аларды Шекемге алып барып, Ыбрайым Шекемде | Аларды Шекемге алып барышты да, Ыбрайым Шекемде | Abraham, long dead, heard as carrying them there
+- moderate | Act 14:6 | алар муну билип, Ликаониянын | элчилер муну билип, Ликаониянын | the attackers heard as fleeing
+- moderate | Act 15:26 | Булар Теңирибиз Иса Машаяктын аты үчүн өз жандарын тобокелге салган кишилер | Барнаба менен Паул – Теңирибиз Иса Машаяктын аты үчүн өз жандарын тобокелге салган кишилер | the delegates heard as those who risked their lives
+- moderate | Act 23:15 | Эми силер Жогорку кеңеш менен бирге миң башыга билдиргиле, анын ишин тагыраак карап чыккансып, аны силерге түшүрүп келсин. | Эми силер Жогорку кеңеш менен бирге анын ишин тагыраак карап чыгабыз деп, миң башыга билдиргиле, ал аны эртең силерге түшүрүп келсин. | who examines and who brings down is tangled; "tomorrow" (KJV) missing
+- serious | Act 28:28 | Кудайдын бул куткарылуусу башка | Кудайдын бул куткаруусу башка | "this being-saved of God": God saved
+- moderate | Rom 3:5 | Мен адамча айтып жатам | Мен адамдардын сөзү менен айтып жатам | адамча = decently: "I am speaking decently"
+- moderate | Rom 6:19 | мен адамча айтып жатам | мен адамдардын сөзү менен айтып жатам | "I am speaking decently"
+- moderate | Gal 3:15 | мен адамча айтып жатам | мен адамдардын турмушунан мисал айтып жатам | "I am speaking decently"
+- moderate | Rom 4:12 | Ал сүннөттөлгөндөрдүн да атасы, сүннөттөлгөндөрдүн гана эмес, атабыз Ыбрайымдын сүннөттөлгөнгө чейинки ишениминин изи менен жүргөндөрдүн да атасы. | Ал сүннөттөлгөндөрдүн да атасы, бирок сүннөттөлүп гана тим болбостон, атабыз Ыбрайымдын сүннөттөлгөнгө чейинки ишениминин изи менен да жүргөндөрдүн атасы. | circumcision alone makes one Abraham's child, believers being a second group
+- moderate | Rom 9:12 | болуп турсун деп, ага: | болуп турсун деп, Ребекага: | "the older will serve the younger" told to the caller
+- moderate | Rom 9:18 | каалаганын катуу кылат | каалаганынын жүрөгүн катуу кылат | "makes whom He will harsh"; as in Exodus
+- moderate | Rom 13:2 | өздөрүнө сот алып келишет | өздөрүнө өкүм алып келишет | they bring a law court to themselves
+- moderate | 1Co 11:29 | өзүнө сот жеп-ичет | өзүнө өкүм жеп-ичет | eats and drinks a law court
+- moderate | 1Co 11:34 | чогулушуңар сот үчүн болбосун | чогулушуңар өкүмгө алып келбесин | "let your meeting not be for a law court"
+- moderate | Gal 5:10 | ким болсо да, сотун көтөрөт | ким болсо да, өзүнө чыккан өкүмдү көтөрөт | "will raise his court"
+- moderate | 1Ti 3:6 | ибилистин сотуна түшпөсүн | ибилис тарткан өкүмгө кабылбасын | the devil's law court, the devil as judge
+- moderate | Rom 16:19 | жакшылыкка акылман, жамандыкка таза | жакшылыкта акылман, жамандыктан таза | "pure for doing evil"
+- moderate | Eph 1:6 | Сүйүктүүсүндө бизге | Сүйүктүү Уулунда бизге | "in His sweetheart"
+- moderate | Eph 1:21 | ар бир аттан алда канча | ар бир ысымдан алда канча | "far above every horse"
+- moderate | Php 2:22 | Анын сыналганын болсо билесиңер | Тимотейдин сыналганын болсо билесиңер | after "the things of Jesus Christ": Christ proved and serving with me
+- moderate | Col 1:23 | Болгону силер негизделген жана бекем болуп, ишенимде калып, силер уккан Жакшы Кабардын үмүтүнөн козголбошуңар керек. | Бул силер негизделген жана бекем бойдон ишенимде калсаңар, силер уккан Жакшы Кабардын үмүтүнөн козголбосоңор, ушундай болот. | the condition "if indeed you continue" lost
+- moderate | 1Ti 6:15 | Аны Өз убагында алкышка | Ал көрүнүүнү Өз убагында алкышка | "He will show it / him": the commandment, not the appearing
+- moderate | Heb 11:5 | Энох өлүмдү көрбөй көчүрүлгөн, аны | Энох өлүмдү көрбөй алып кетилген, аны | Enoch was moved house, evacuated
+- moderate | Rev 10:5 | Мен деңиздин жана жердин үстүндө турганын көргөн периште | Деңиздин жана жердин үстүндө турганын мен көргөн периште | John heard as standing on sea and land
+- moderate | Rev 11:10 | алар үчүн кубанып, шаттанышат | алардын өлгөнүнө кубанып, шаттанышат | glad for the prophets' sake
+- moderate | Rev 14:15 | «Орогуңду жиберип, оруп-жыйна | «Орогуңду шилтеп, оруп-жыйна | "drop your sickle"
+- moderate | Rev 14:16 | Өз орогун жерге жиберди | Өз орогун жер үстүндө шилтеди | let His sickle drop to the ground
+- moderate | Rev 14:19 | Периште орогун жерге жиберип | Периште орогун жер үстүндө шилтеп | let his sickle drop to the ground
+- minor | Rev 17:17 | жүрөгүнө Анын оюн аткарууну | жүрөгүнө Өз оюн аткарууну | whose purpose?
+- moderate | Luk 7:31 | «Бул муундун адамдарын | Теңир мындай деди: «Бул муундун адамдарын | after the narrator's words nobody is heard speaking; the KJV has "And the Lord said"
+- moderate | 1Co 9:8 | Мен муну адамча эле айтып | Мен муну адамдардын сөзү менен эле айтып | адамча = decently
+- moderate | 1Co 15:32 | мен адамча ой менен | мен адамдык ой менен | адамча = decently
+- moderate | Rev 14:18 | «Курч орогуңду жиберип, | «Курч орогуңду шилтеп, | "drop your sickle"
+- moderate | 2Co 11:2 | себеби мен силерди таза кыз катары Машаяктын алдына тургузуу үчүн, бир күйөөгө кудалаштым | себеби мен силерди бир Күйөөгө атастырып койдум, силерди таза кыз катары Машаяктын алдына тургузуу үчүн | "I became in-laws with / got betrothed to a husband": Paul the one betrothed
+- minor | 1Pe 2:17 | Баарын урматтагыла, бир | Бардык адамдарды урматтагыла, бир | "honour everything"
+- minor | 2Pe 3:16 | бурмалагандай, өздөрүн кыйратуу үчүн бурмалашат | бурмалагандай, бурмалап, өздөрүн кыйроого алып барышат | "twist them in order to destroy themselves"
+- moderate | Jud 1:15 | катаал сөздөрү үчүн айыбын далилдейт | катаал сөздөрү үчүн айыптуу экенин далилдейт | object left hanging: "the ungodly (acc.) ... proves his guilt"
+- moderate | 1Pe 2:8 | жана жыгылуучу аска | жана жыга турган аска | "a rock that falls down"; as Rom 9:33
+- minor | Mat 4:24 | кыйналган бардык ооруларды | кыйналган бардык оорулууларды | "brought all the diseases"
+- minor | Mat 8:16 | бардык ооруларды | бардык оорулууларды | "healed all diseases": people meant
+- minor | Mrk 6:55 | ооруларды төшөктөрү | оорулууларды төшөктөрү | "the diseases on their beds"
+- minor | Mrk 6:56 | ооруларды базар | оорулууларды базар | "laid the diseases"
+- minor | Luk 9:2 | ооруларды айыктырууга | оорулууларды айыктырууга | sick people meant
+- minor | Luk 10:9 | ооруларды айыктырып | оорулууларды айыктырып | sick people meant
+- minor | Act 5:15 | ооруларды көчөлөргө | оорулууларды көчөлөргө | "carried the diseases out"
+- moderate | Mrk 2:14 | салык жыйноочу жайда отурган Алфейдин уулу Левини көрүп, ага | Алфейдин уулу Левинин салык жыйноочу жайда отурганын көрүп, ага | Alphaeus heard as sitting at the tax booth
+- moderate | 2Pe 2:15 | таштап, адилетсиздиктин акысын сүйгөн Беордун уулу Балаамдын жолуна ээрчип, адашып кетишти. | таштап, Беордун уулу Балаамдын жолуна ээрчип, адашып кетишти. Балаам адилетсиздиктин акысын сүйгөн. | Beor, not Balaam, loved the wages of unrighteousness
+- moderate | Eph 1:7 | Анда биздин, Анын | Анын Өзүндө биздин, Анын | "Then we have ...": in Him not heard
+- moderate | Eph 1:11 | Анда биз да мураскор | Анын Өзүндө биз да мураскор | "Then we too became heirs": in Him not heard
+- moderate | Eph 1:13 | Анда силер да, чындыктын | Анын Өзүндө силер да, чындыктын | "Then you too": in Him not heard
+- moderate | Eph 2:21 | Анда бүт имарат | Анын Өзүндө бүт имарат | "Then the whole building"
+- moderate | Eph 2:22 | Анда силер да | Анын Өзүндө силер да | "Then you too"
+- moderate | Eph 3:12 | Анда биздин Ага | Анын Өзүндө биздин Ага | "Then our ..."
+- moderate | Col 1:14 | Анда биздин Анын каны | Анын Өзүндө биздин Анын каны | "Then our ...": in Him not heard
+- moderate | Col 2:3 | Анда акылмандыктын | Анын Өзүндө акылмандыктын | "Then all the treasures": in Him not heard
+- moderate | Col 2:7 | Анда тамырлап | Анын Өзүндө тамырлап | "Then taking root"
+- moderate | Col 2:11 | Анда силер кол менен | Анын Өзүндө силер кол менен | "Then you were circumcised"
+- minor | 1Pe 5:12 | Анда бекем тургула | Бул ырайымда бекем тургула | "Then stand firm"
+- minor | Act 4:27 | ыйык кулуң Исага | ыйык Кулуң Исага | capital, as Кызматчы for the Servant
+- minor | Act 4:30 | ыйык кулуң Исанын | ыйык Кулуң Исанын | capital
+- minor | Mrk 10:21 | Иса аны карап, аны сүйдү да, | Иса аны карап, аны жакшы көрүп калды да, | after a look: "kissed him"
+- minor | Act 7:44 | бар болчу. Ал Мусага Сүйлөгөн буйругандай, | бар болчу. Бул чатыр Мусага Сүйлөгөн буйругандай, | "He, to Moses ...": the tent not heard
+- moderate | Mat 10:27 | айтылганды үйлөрдүн чатырларынан жар салгыла. | айтылганды үйлөрдүн төбөлөрүнөн жар салгыла. | roof heard as a tent (чатыр)
+- moderate | Mat 24:17 | Үйдүн чатырында турган киши ү | Үйдүн төбөсүндө турган киши ү | roof heard as a tent (чатыр)
+- moderate | Mrk 2:4 | алышпай, Ал турган жердин чатырын ачышты да, т | алышпай, Ал турган үйдүн төбөсүн ачышты да, т | roof heard as a tent (чатыр)
+- moderate | Mrk 13:15 | Үйдүн чатырында турган киши ү | Үйдүн төбөсүндө турган киши ү | roof heard as a tent (чатыр)
+- moderate | Luk 5:19 | таппай, үйдүн чатырына чыгып, черепи | таппай, үйдүн төбөсүнө чыгып, черепи | roof heard as a tent (чатыр)
+- moderate | Luk 12:3 | шыбыраганыңар үйлөрдүн чатырларынан жар салынат. | шыбыраганыңар үйлөрдүн төбөлөрүнөн жар салынат. | roof heard as a tent (чатыр)
+- moderate | Luk 17:31 | Ошол күнү үйдүн чатырында турган киши,  | Ошол күнү үйдүн төбөсүндө турган киши,  | roof heard as a tent (чатыр)
+- moderate | Rev 2:7 | Кулагы бар адам Рух Жыйындарга эм | Кулагы бар адам Рухтун Жыйындарга эм | "the man who has an ear is the Spirit": two subjects side by side
+- moderate | Rev 2:11 | Кулагы бар адам Рух Жыйындарга эм | Кулагы бар адам Рухтун Жыйындарга эм | "the man who has an ear is the Spirit": two subjects side by side
+- moderate | Rev 2:17 | Кулагы бар адам Рух Жыйындарга эм | Кулагы бар адам Рухтун Жыйындарга эм | "the man who has an ear is the Spirit": two subjects side by side
+- moderate | Rev 2:29 | Кулагы бар адам Рух Жыйындарга эм | Кулагы бар адам Рухтун Жыйындарга эм | "the man who has an ear is the Spirit": two subjects side by side
+- moderate | Rev 3:6 | Кулагы бар адам Рух Жыйындарга эм | Кулагы бар адам Рухтун Жыйындарга эм | "the man who has an ear is the Spirit": two subjects side by side
+- moderate | Rev 3:13 | Кулагы бар адам Рух Жыйындарга эм | Кулагы бар адам Рухтун Жыйындарга эм | "the man who has an ear is the Spirit": two subjects side by side
+- moderate | Rev 3:22 | Кулагы бар адам Рух Жыйындарга эм | Кулагы бар адам Рухтун Жыйындарга эм | "the man who has an ear is the Spirit": two subjects side by side
+- moderate | 2Pe 1:13 | Мен ушул чатырда турганымда | Мен бул денемдин чатырында турганымда | Peter heard as camping in a tent
+- moderate | Rom 8:23 | денебиздин кундан бошотулушун | денебиздин куну төлөнүп бошотулушун | "freed from the ransom" (from owing it), not redeemed
+- moderate | Eph 1:14 | Кудайдын менчиги кундан бошотулганга чейин | Кудайдын менчигинин куну төлөнүп бошотулганга чейин | "freed from the ransom"
+- moderate | Eph 4:30 | силер кундан бошотулуу күнүнө | силер кунуңар төлөнүп бошотулуу күнүнө | "freed from the ransom"
+- minor | Heb 2:18 | азгырылгандарга жардам | азгырык менен сыналгандарга жардам | one word with the first half of the verse
+- minor | Rom 3:25 | Анын каны аркылуу каарды кайтаруучу, ишеним менен кабыл алынуучу курмандык кылып койду. | Анын каны аркылуу каарды кайтаруучу курмандык кылып койду, бул курмандык ишеним менен кабыл алынат. | the agreed term for propitiation had been split; kept whole
+- minor | Mat 1:8 | Жошапат Жорамдын атасы, Жорам Узиянын | Жошапат Жехорамдын атасы, Жехорам Узиянын | the king of Judah always Жехорам, as in Kings and Chronicles
+- moderate | Rom 10:20 | «Мени издебегендер тапты, Мени сурабагандарга Мен ачылдым» | «Мени издебегендер Мени тапты, Өзүмдү сурабагандарга Мен аян болдум» | "I opened to them"; = Isa 65:1
+- moderate | Mat 2:20 | Баланын жанын издегендер | Баланын жанын алууга аракет кылгандар | "those who looked for the Child's soul"

@@ -1,0 +1,16 @@
+- moderate | Pro 1:1 | Ysraýylyň patyşasy Dawut ogly Süleýmanyň | Dawudyň ogly, Ysraýylyň patyşasy Süleýmanyň | "king of Israel" fell on David, not Solomon
+- serious | Pro 1:11 | garawullaly | aňtaly | "let us guard the innocent" instead of lie in wait for him
+- serious | Pro 1:18 | garawullaýarlar | aňtaýarlar | the wicked "guard their own lives", the opposite of ambushing them
+- serious | Pro 3:4 | gowy at taparsyň | gowy ad-abraý taparsyň | "you will find a good horse" (at = name/horse)
+- minor | Pro 4:22 | bütin tenine | bütin tenlerine | "his body" after plural finders
+- moderate | Pro 7:8 | Ol onuň burçunyň ýanyndan, köçeden geçip, öýüne tarap | Ýigit keseki aýalyň burçunyň ýanyndan, köçeden geçip, onuň öýüne tarap | the youth was simply walking home; whose corner was not heard
+- moderate | Pro 10:7 | Dogruçylyň ýatlamasy | Dogruçylyň ýatlanmagy | the righteous man's own reminiscing, not his being remembered
+- moderate | Pro 10:20 | erbetleriň ýüregi bolsa azajyk gymmatlydyr | erbetleriň ýüreginiň gymmaty bolsa azdyr | "is a little bit valuable" instead of worth little
+- moderate | Pro 12:9 | pes bolup, hyzmatkäri bolmak gowudyr | äsgerilmese-de, öz hyzmatkäri bar bolan gowudyr | "to be base and be his servant" instead of having a servant
+- moderate | Pro 13:23 | Garyplaryň sürlen ýerinde | Garyplaryň ekin ýerinde | "in the place the poor were driven from"
+- moderate | Pro 13:24 | irden terbiýeleýär | yhlas bilen terbiýeleýär | "disciplines him in the morning"
+- serious | Pro 22:1 | Gowy at uly | Gowy ad-abraý uly | "a good horse is better than great riches"
+- serious | Pro 24:15 | garawullama | aňtama | "do not guard the righteous man's home"
+- moderate | Pro 29:18 | Görnüş ýok ýerinde | Pygamberlik görnüşi ýok ýerinde | "where there is no view/appearance"; prophetic vision not heard
+- minor | Pro 24:12 | ýürekleri çekip görýän muňa | ýürekleri çekip Görýän muňa | small letter for God
+- minor | Pro 24:12 | Janyňy goraýan muny | Janyňy Goraýan muny | small letter for God

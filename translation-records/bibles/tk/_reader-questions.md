@@ -12,7 +12,7 @@ December 2026. These are the words and verses the translators are least sure of.
 4. **2Sa 14:9** – now: *Hojaýynym patyşa*. Adon used to a king or superior ("my lord the king"). One word, hojaýyn, now serves for master, lord and (with a capital) Lord. Alternatives: Jenabym patyşa; Aga.
 5. **Act 4:24** – now: *Hökmürowan*. Sovereign Lord (despotes); LORD of hosts is also Hökmürowan Reb. Does it sound like "ruler of all"? Alternatives: Gudratly Hökümdar; Goşunlaryň Rebbi.
 6. **Jhn 14:16** – now: *Kömekçi*. The Helper (parakletos), the Holy Spirit as advocate, helper and comforter. Alternatives: Goraýjy; Teselli Beriji; Araçy.
-7. **Jhn 3:16** – now: *goý, Oňa iman edýän her kes*. "so that everyone who believes": purpose is often given with goý. Natural, or does it sound like a wish? Alternatives: …eýe bolar ýaly; …eýe bolsun diýip.
+7. **Jhn 3:16** – now: *…Ogluny berdi, Oňa iman edýän her kes heläk bolman, ebedi ýaşaýşa eýe bolsun diýip berdi*. "so that everyone who believes": is the purpose clear, and does the repeated berdi sound right? Alternatives: …eýe bolar ýaly; goý, …eýe bolsun.
 8. **Jhn 19:26** – now: *Eý, zenan*. Jesus addresses his mother as "Woman": respectful, not cold. Alternatives: Eje; Eý, aýal.
 
 ### Salvation words
@@ -29,7 +29,7 @@ December 2026. These are the words and verses the translators are least sure of.
 18. **Rom 4:15** – now: *Kanuny bozmak*. Transgression as breaking a known law. Elsewhere pesha is jenaýat, which may sound like a criminal offence. Alternatives: tabynsyzlyk; hetdi aşmak.
 19. **Gen 12:2** – now: *ak pata berip*. God blesses. Is ak pata right for God as well as for people, or is ýalkamak better? Alternatives: seni ýalkaryn.
 20. **Psa 13:5** – now: *wepaly söýgiňe*. Steadfast love (hesed): covenant love that does not fail. Alternatives: egsilmez söýgiňe; merhemetiňe.
-21. **Luk 1:68** – now: *habar alyp*. God visits his people, to help (elsewhere to judge). Habar almak can also mean "ask after". Alternatives: ýanyna gelip; gözläp gelip.
+21. **Luk 1:68** – now: *ýanyna gelip*. God visits his people, to help (elsewhere to judge). It was habar alyp, which also means "ask after". Alternatives: ýatlap, ýardam edip; gözläp gelip.
 
 ### God's relenting and wrath
 
@@ -45,11 +45,11 @@ December 2026. These are the words and verses the translators are least sure of.
 28. **Lev 16:29** – now: *janlaryňyzy kiçeldiň*. Afflict yourselves: humble yourselves, with fasting. Literal, perhaps obscure. Alternatives: özüňizi pes tutuň; oraza tutuň.
 29. **Lev 14:34** – now: *heň keselini*. Mildew or mould in walls and cloth. Alternatives: göger.
 30. **Lev 11:5** – now: *gaýa porsugy*. Rock badger (hyrax), a small animal of the rocks. Alternatives: daman; daş syçany.
-31. **Gen 38:21** – now: *buthana jelebi*. Cult prostitute, attached to a pagan temple. Fit for public reading? Alternatives: buthananyň azgyn aýaly.
+31. **Gen 38:21** – now: *buthananyň azgyn aýaly*. Cult prostitute, attached to a pagan temple. Clear, and fit for public reading? Alternatives: buthana jelebi.
 
 ### People and offices
 
-32. **Jdg 9:2** – now: *eýeleriniň*. The leading men, lords, of Shechem (Hebrew "owners"). Also Gibeah, Keilah, Jabesh. Alternatives: begleriniň; ýolbaşçylarynyň; ilatynyň.
+32. **Jdg 9:2** – now: *ýaşaýjylarynyň*. The leading men, lords, of Shechem (Hebrew "owners"). Also Gibeah, Keilah, Jabesh. Alternatives: begleriniň; ýolbaşçylarynyň; ilatynyň.
 33. **Jhn 2:1** – now: *ejesi*. Mother is now eje everywhere, and ene only in "father and mother" and fixed phrases. Right for the Scriptures? Alternatives: enesi.
 34. **Rut 3:9** – now: *hossarsyň*. Kinsman-redeemer: the relative with the duty to buy back and to marry the widow. Alternatives: satyn alyp gutarýan garyndaş.
 35. **Deu 25:5** – now: *gaýynlyk borjuny*. The duty of a dead man's brother to marry the widow. Alternatives: ölen doganynyň dul aýalyna öýlenmek borjuny.
@@ -92,7 +92,7 @@ Bu sözlere we aýatlara iň köp şübhelenýäris. Her biri barada: ol dogrumy
 4. **2Sa 14:9** – häzir: *Hojaýynym patyşa*. Patyşa ýa-da uly adama ýüzlenme. Hojaýyn sözi gul eýesi, jenap we (baş harp bilen) Hudaý üçin ulanylýar. Başga mümkinçilikler: Jenabym patyşa; Aga.
 5. **Act 4:24** – häzir: *Hökmürowan*. Hemme zadyň Hökümdary. «Goşunlaryň Rebbi» hem «Hökmürowan Reb» bolýar. Manysy duýulýarmy? Başga mümkinçilikler: Gudratly Hökümdar; Goşunlaryň Rebbi.
 6. **Jhn 14:16** – häzir: *Kömekçi*. Mukaddes Ruh: goraýan, kömek edýän, teselli berýän. Başga mümkinçilikler: Goraýjy; Teselli Beriji; Araçy.
-7. **Jhn 3:16** – häzir: *goý, Oňa iman edýän her kes*. Maksat manysy: «şunuň üçin». «Goý» sözi arzuw ýaly eşidilenokmy? Başga mümkinçilikler: …eýe bolar ýaly; …eýe bolsun diýip.
+7. **Jhn 3:16** – häzir: *…Ogluny berdi, Oňa iman edýän her kes heläk bolman, ebedi ýaşaýşa eýe bolsun diýip berdi*. Maksat manysy: «şunuň üçin». Maksat aýdyňmy, «berdi» sözüniň gaýtalanmagy gowy eşidilýärmi? Başga mümkinçilikler: …eýe bolar ýaly; goý, …eýe bolsun.
 8. **Jhn 19:26** – häzir: *Eý, zenan*. Isa ejesine hormat bilen ýüzlenýär, sowuk däl. Dogry duýulýarmy? Başga mümkinçilikler: Eje; Eý, aýal.
 
 ### Gutulyş sözleri
@@ -109,7 +109,7 @@ Bu sözlere we aýatlara iň köp şübhelenýäris. Her biri barada: ol dogrumy
 18. **Rom 4:15** – häzir: *Kanuny bozmak*. Belli kanuny bozmak. Başga ýerde «jenaýat» diýilýär – kazyýet sözi ýaly eşidilenokmy? Başga mümkinçilikler: tabynsyzlyk; hetdi aşmak.
 19. **Gen 12:2** – häzir: *ak pata berip*. Hudaýyň ýalkamagy. «Ak pata» Hudaý hakda dogry eşidilýärmi? Başga mümkinçilikler: seni ýalkaryn.
 20. **Psa 13:5** – häzir: *wepaly söýgiňe*. Äht esasyndaky, egsilmeýän söýgi. Başga mümkinçilikler: egsilmez söýgiňe; merhemetiňe.
-21. **Luk 1:68** – häzir: *habar alyp*. Hudaý halkyna kömege gelýär. «Hal-ahwal soramak» ýaly düşünilenokmy? Başga mümkinçilikler: ýanyna gelip; gözläp gelip.
+21. **Luk 1:68** – häzir: *ýanyna gelip*. Hudaý halkyna kömege gelýär. Öň «habar alyp» diýilýärdi, ol «hal-ahwal soramak» ýaly düşünilip bilnerdi. Başga mümkinçilikler: ýatlap, ýardam edip; gözläp gelip.
 
 ### Hudaýyň ökünmegi we gazaby
 
@@ -125,11 +125,11 @@ Bu sözlere we aýatlara iň köp şübhelenýäris. Her biri barada: ol dogrumy
 28. **Lev 16:29** – häzir: *janlaryňyzy kiçeldiň*. Özüňi pes tutmak, agyz beklemek. Düşnüklimi? Başga mümkinçilikler: özüňizi pes tutuň; oraza tutuň.
 29. **Lev 14:34** – häzir: *heň keselini*. Diwarda ýa matada döreýän kesel. Başga mümkinçilikler: göger.
 30. **Lev 11:5** – häzir: *gaýa porsugy*. Gaýalarda ýaşaýan kiçi haýwan. Türkmençe ady barmy? Başga mümkinçilikler: daman.
-31. **Gen 38:21** – häzir: *buthana jelebi*. Butparaz ybadathana degişli azgyn aýal. Köpçülikde okamaga laýykmy? Başga mümkinçilikler: buthananyň azgyn aýaly.
+31. **Gen 38:21** – häzir: *buthananyň azgyn aýaly*. Butparaz ybadathana degişli azgyn aýal. Düşnüklimi, köpçülikde okamaga laýykmy? Başga mümkinçilikler: buthana jelebi.
 
 ### Adamlar we wezipeler
 
-32. **Jdg 9:2** – häzir: *eýeleriniň*. Şäheriň sözi geçýän adamlary. «Eýesi» – mülk eýesi ýaly eşidilenokmy? Başga mümkinçilikler: begleriniň; ýolbaşçylarynyň.
+32. **Jdg 9:2** – häzir: *ýaşaýjylarynyň*. Ýewreýçe: şäheriň «eýeleri», sözi geçýän adamlary. Manysy duýulýarmy? Başga mümkinçilikler: begleriniň; ýolbaşçylarynyň.
 33. **Jhn 2:1** – häzir: *ejesi*. Indi hemme ýerde «eje», diňe «ata-ene» we durnukly sözlerde «ene». Ýazgy üçin laýykmy? Başga mümkinçilikler: enesi.
 34. **Rut 3:9** – häzir: *hossarsyň*. Mülki yzyna satyn almaga we dul aýala hossar çykmaga borçly garyndaş. Başga mümkinçilikler: satyn alyp gutarýan garyndaş.
 35. **Deu 25:5** – häzir: *gaýynlyk borjuny*. Ölen adamyň doganynyň dul gelnine öýlenmek borjy. Halk arasynda ady barmy? Başga mümkinçilikler: ölen doganynyň dul aýalyna öýlenmek borjuny.

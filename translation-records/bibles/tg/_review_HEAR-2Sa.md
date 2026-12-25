@@ -1,0 +1,10 @@
+- minor | 2Sa 2:1 | Ва ӯ гуфт: «Ба Ҳебрӯн» | Ва Ӯ гуфт: «Ба Ҳебрӯн» | small letter for the LORD
+- moderate | 2Sa 3:29 | ки ҷараён дошта бошад | ки аз ҷисмаш ҷараён дошта бошад | "who has a current": discharge not heard; now as Lev 15:2
+- moderate | 2Sa 5:23 | ва ӯ гуфт: «Рост | ва Ӯ гуфт: «Рост | small letter for the LORD
+- moderate | 2Sa 5:23 | дарахтони бало бар | дарахтони балзам бар | trees of disaster (from _repeats)
+- moderate | 2Sa 5:24 | дарахтони бало садои | дарахтони балзам садои | trees of disaster (from _repeats)
+- moderate | 2Sa 12:11 | бар ту бадӣ мебархезонам | бар ту бало мебархезонам | God stirs up wickedness against David
+- moderate | 2Sa 17:14 | бар Абшолӯм бадӣ биёрад | бар Абшолӯм бало биёрад | the LORD does evil to Absalom
+- moderate | 2Sa 18:23 | «Ҳар чӣ шавад, медавам». Ва ӯ ба вай гуфт | Ва ӯ гуфт: «Ҳар чӣ шавад, медавам». Ва Юоб ба ӯ гуфт | no speaker: Joab goes on speaking and says that he will run
+- serious | 2Sa 22:20 | маро раҳо кард, зеро | маро халос кард, зеро | the LORD abandoned me, because He was pleased with me (from _repeats)
+- serious | 2Sa 24:16 | аз он бадӣ пушаймон шуд | аз он бало пушаймон шуд | the LORD repented of wickedness He had done (also in _repeats)

@@ -1,0 +1,12 @@
+- serious | 1Th 2:16 | ва ҳамин тавр ҳамеша гуноҳҳои худро пур мекунанд | ва ҳамин тавр он яҳудиён ҳамеша гуноҳҳои худро пур мекунанд | the Gentiles, being saved, fill up their sins and wrath is on them
+- moderate | 1Th 4:4 | зарфи худро | зарфи бадани худро | keep his own dish in holiness
+- serious | 1Th 4:13 | дар бораи хобидагон бехабар | дар бораи онҳое ки ба хоби марг рафтаанд, бехабар | about people who are asleep
+- serious | 1Th 4:14 | Худо онҳоеро низ, ки ба воситаи Исо хобидаанд, бо Ӯ хоҳад овард | Худо ба воситаи Исо онҳоеро низ, ки ба хоби марг рафтаанд, бо Ӯ хоҳад овард | those whom Jesus put to sleep
+- moderate | 1Th 4:15 | аз хобидагон ҳаргиз | аз онҳое ки ба хоби марг рафтаанд, ҳаргиз | we shall not get ahead of the sleepers
+- minor | 1Th 5:24 | Амин аст он ки | Амин аст Он ки | small letter for God
+Second hearing (K15)
+- moderate | 1Th 1:10 | ки Ӯро аз мурдагон эҳё кард | ки Худо Ӯро аз мурдагон эҳё кард | the Son raised Him (God) from the dead
+- minor | 1Th 2:12 | ва шаҳодат медодем, ки | ва таъкид мекардем, ки | we testified that you walk; the charge is lost
+- serious | 1Th 3:5 | озмоишкунанда шуморо озмуда бошад | васвасакунанда шуморо васваса карда бошад | the tester tested you: in 2:4 it is God who tests hearts, so God would have made the labour vain; the tempter is not heard
+- minor | 1Th 4:1 | боз ҳам бештар афзун гардед | ҳамин тавр боз ҳам бештар кунед | multiply in number even more
+- minor | 1Th 4:10 | ки боз ҳам бештар афзун гардед | ки инро боз ҳам бештар кунед | multiply in number even more

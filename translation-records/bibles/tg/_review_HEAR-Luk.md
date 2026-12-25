@@ -1,0 +1,77 @@
+- minor | 1:17 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 1:58 | худро | Худро | small letter where Jesus/God is meant
+- minor | 4:37 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 4:43 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 7:24 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 7:37 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 8:31 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 8:54 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 8:56 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 9:1 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 9:12 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 9:21 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 9:30 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 9:37 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 9:55 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 11:17 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 11:29 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 11:38 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 13:1 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 13:10 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 13:18 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 14:4 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 15:1 | ӯ, ӯро | Ӯ, Ӯро | small letter where Jesus/God is meant
+- minor | 15:3 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 17:37 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 18:31 | худ | Худ | small letter where Jesus/God is meant
+- minor | 18:35 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 19:1 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 20:17 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 20:21 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 20:23 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 20:25 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 20:41 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 21:5 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 21:7 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 22:2 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 22:4 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 22:6 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 22:8 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 22:9 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 22:25 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 22:66 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 23:1 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 23:23 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 23:32 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 24:25 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 24:35 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 24:38 | ӯ | Ӯ | small letter where Jesus/God is meant
+- moderate | 5:1 | мардум ба Ӯ ҳуҷум меоварданд, то | мардум Ӯро аз ҳар тараф танг мекарданд, то | the crowd was attacking Him
+- minor | 20:23 | Чаро маро | Чаро Маро | small letter for Jesus
+- moderate | 2:34 | «Инак, ин барои афтодан | «Инак, Ӯ барои афтодан | "this thing", not the child, is appointed
+- minor | 1:62 | ки чӣ мехоҳад ӯро ном гузорад | ки мехоҳад ӯро чӣ ном гузорад | word order stumbles: "that what he wants to name him"
+- moderate | 8:23 | Ва ҳангоме ки шино мекарданд, Ӯ | Ва ҳангоме ки бо қаиқ мерафтанд, Ӯ | they were swimming when He fell asleep
+- moderate | 8:26 | рӯ ба рӯи Ҷалил аст, шино карда расиданд | рӯ ба рӯи Ҷалил аст, бо қаиқ расиданд | they reached the shore by swimming
+- moderate | 10:11 | барои шумо меафшонем | бар зидди шумо меафшонем | the dust is shaken off for their benefit
+- minor | 5:18 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 6:8 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 7:15 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 8:29 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 8:52 | мегирифтанд. Аммо ӯ гуфт | мегирифтанд. Аммо Ӯ гуфт | small letter for Jesus
+- moderate | 1:48 | маро хушо хоҳанд гуфт | маро хушбахт хоҳанд хонд | not a Tajik sentence: "will say 'how good!' me"
+- moderate | 6:32 | чӣ миннате бар шумост? | шумо сазовори чӣ сипосед? | what obligation (favour to be repaid) lies on you?
+- moderate | 6:33 | чӣ миннате бар шумост? | шумо сазовори чӣ сипосед? | what obligation (favour to be repaid) lies on you?
+- moderate | 6:34 | чӣ миннате бар шумост? | шумо сазовори чӣ сипосед? | what obligation (favour to be repaid) lies on you?
+- moderate | 7:19 | Оё Ту он Оянда ҳастӣ, ё | Оё Ту Он ҳастӣ, ки бояд биёяд, ё | are You "the Future"?
+- moderate | 7:20 | Оё Ту он Оянда ҳастӣ, ё | Оё Ту Он ҳастӣ, ки бояд биёяд, ё | are You "the Future"?
+- moderate | 19:44 | вақти аёдати худро нашинохтӣ | вақтеро, ки Худо ба ту назар афканд, нашинохтӣ | the time of your visit to a sick person
+- minor | 5:29 | дар хонаи худ барои ӯ | дар хонаи худ барои Ӯ | small letter for Jesus
+- moderate | 13:17 | аз ҳамаи корҳои ҷалоле ки Ӯ мекард | аз ҳамаи корҳои пурҷалоле ки Ӯ мекард | "works of a glory which He did": noun for adjective
+- moderate | 13:29 | Ва аз шарқ ва ғарб ва аз шимол ва ҷануб омада | Ва одамон аз шарқ ва ғарб ва аз шимол ва ҷануб омада | no subject: the prophets just named seemed to come from east and west
+- moderate | 14:4 | Ва Ӯ вайро гирифта, шифо дод ва рухсат дод. | Ва Ӯ вайро гирифта, шифо дод ва ҷавоб дод, ки биравад. | "gave permission": the sending away not heard
+- moderate | 14:7 | чӣ гуна ҷойҳои пешинро интихоб мекунанд | чӣ гуна ҷойҳои болоро интихоб мекунанд | пешин = former, or the noon prayer: "former places", not places of honour
+- moderate | 14:8 | дар ҷои пешин нанишин | дар ҷои боло нанишин | as 14:7
+- moderate | 14:9 | ва даъваткунандаи ту ва ӯ омада, ба ту гӯяд | ва он ки туро ва ӯро даъват кардааст, омада, ба ту гӯяд | "your inviter and he come": two people came
+- minor | 17:28 | мешинонданд, бино | ниҳол мешинонданд, бино | "they were seating (people)"
+- minor | 16:6 | Хатти худро | Қарзномаи худро | "take your letter/handwriting", not the bill
+- minor | 16:7 | Хатти худро | Қарзномаи худро | as 16:6

@@ -1,0 +1,834 @@
+- serious | Jdg 8:19 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | Rut 3:13 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Sa 14:39 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Sa 14:45 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Sa 17:55 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Sa 19:6 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Sa 20:3 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Sa 20:21 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Sa 25:26 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Sa 25:34 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Sa 26:10 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Sa 26:16 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Sa 28:10 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Sa 29:6 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Sa 2:27 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Sa 4:9 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Sa 12:5 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Sa 14:11 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Sa 14:19 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Sa 15:21 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Ki 1:29 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Ki 2:24 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Ki 17:1 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Ki 17:12 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Ki 18:10 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Ki 18:15 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 1Ki 22:14 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Ki 2:2 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Ki 2:4 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Ki 2:6 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Ki 3:14 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Ki 4:30 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Ki 5:16 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Ki 5:20 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | 2Ch 18:13 | тирүү болгондой | тирүү! | "as if the LORD were alive" (oath formula, as ruled)
+- serious | Num 14:21 | Бирок Мен тирүү болгондой жана бүт жер ТЕҢИРдин даңкына толгондой, | Бирок Мен тирүүмүн! Бүт жер ТЕҢИРдин даңкына толот! | "as if I were alive"
+- serious | Num 14:28 | Мен тирүү болгондой, – дейт | Мен тирүүмүн, – дейт | "as if I were alive"
+- serious | 1Sa 1:26 | «Кечир, мырзам, сен тирүү болгондой, мырзам, мен – | «Кечир, мырзам! Сенин жаның тирүү, мырзам! Мен – | "as if you were alive"
+- moderate | 1Sa 17:55 | «Сенин жаның тирүү! Падыша, мен билбейм» | «Сенин жаның тирүү, падыша! Мен билбейм» | oath and address run apart
+- serious | 2Sa 11:11 | Сен тирүү болгондой, сенин жаның тирүү болгондой, мен | Сен тирүүсүң, сенин жаның тирүү! Мен | "as if you were alive"
+- serious | Deu 32:40 | Мен түбөлүк тирүү болгондой, | Мен түбөлүк тирүүмүн! | "as if I were alive for ever"
+- minor | Deu 32:41 | жалтылдаган | Жалтылдаган | new sentence after the oath
+- minor | 1Ki 1:30 | мен сага Ысрайылдын Кудайы ТЕҢИРдин аты менен: „Менден кийин сенин уулуң Сулайман падыша болот, менин ордума тактымда ал отурат“, – деп ант бергендей, бүгүн мен ошондой кылам». | Мен сага Ысрайылдын Кудайы ТЕҢИРдин аты менен: „Менден кийин сенин уулуң Сулайман падыша болот, менин ордума тактымда ал отурат“, – деп ант бергендей, бүгүн мен ошондой кылам». | new sentence after the oath
+- moderate | Gen 21:23 | Кудай менен ант бер | Кудайдын аты менен ант бер | swear together with God
+- moderate | Gen 22:16 | Өзүм менен ант | Өзүмдүн атым менен ант | swear together with Me
+- moderate | Gen 24:3 | жердин Кудайы ТЕҢИР менен ант | жердин Кудайы ТЕҢИРдин аты менен ант | swear together with the LORD
+- moderate | Gen 31:53 | Ыскак корккон Кудай менен ант | Ыскак корккон Кудайдын аты менен ант | swear together with God
+- moderate | Exo 32:13 | Өзүң менен ант | Өз атың менен ант | swear together with You
+- minor | Jos 23:7 | ал ат менен ант | алардын аты менен ант | "with that horse"
+- serious | Lev 19:4 | Буттарга | Буркандарга | "do not turn to legs"
+- serious | Lev 26:1 | Өзүңөргө буттарды жасабагыла, оюлган сүрөт | Өзүңөргө буркандарды жасабагыла, оюлган буркан | "make no legs"
+- moderate | Lev 26:30 | бут кудайларыңардын | буркандарыңардын | agreed word for idol
+- serious | Deu 29:17 | алардагы буттарын | алардагы буркандарын | the nations' legs
+- serious | 1Sa 15:23 | бутпарастык | бурканга сыйынуу | agreed word for idolatry
+- serious | 1Sa 31:9 | Алар өз буттарынын үйүндө | Алар өз буркандарынын үйүндө | "in the house of their feet"
+- serious | 2Sa 5:21 | буттарын таштап | буркандарын таштап | "they left their legs there"
+- serious | 1Ki 15:12 | бардык буттарды | бардык буркандарды | "removed all the legs"
+- serious | 1Ki 21:26 | Ал буттардын | Ал буркандардын | "went after legs"
+- serious | 2Ki 17:12 | алар буттарга | алар буркандарга | "served legs"
+- serious | 2Ki 21:8 | Ысрайылдын бутун | Ысрайылдын кадамын | Israel's idol, after the idol of v. 7
+- serious | 2Ki 21:11 | буттары менен | буркандары менен | "made Judah sin with his feet"
+- serious | 2Ki 21:21 | кызмат кылган буттарга | кызмат кылган буркандарга | served feet
+- moderate | 2Ki 23:5 | бут кызматчыларын | буркан кызматчыларын | foot servants
+- serious | 2Ki 23:24 | үй кудайларын, буттарды | үй кудайларын, буркандарды | removed the legs
+- serious | 1Ch 10:9 | өз буттарына | өз буркандарына | told their feet
+- serious | 1Ch 16:26 | кудайлары – буттар | кудайлары – буркандар | "the gods are legs"
+- serious | 2Ch 15:8 | жийиркеничтүү буттарды | жийиркеничтүү буркандарды | disgusting legs
+- serious | 2Ch 24:18 | жана буттарга | жана буркандарга | served legs
+- serious | 2Ch 33:7 | буттун оюлган сүрөтүн | буркандын оюлган сөлөкөтүн | the carved picture of the leg
+- serious | 2Ch 33:15 | жана бутту | жана бурканды | removed the leg
+- moderate | Num 33:52 | оюлган сүрөттөр | оюлган буркандар... | carved picture, not an idol
+- moderate | Deu 7:5 | оюлган сүрөттөр | оюлган буркандар... | carved picture, not an idol
+- moderate | Deu 7:25 | оюлган сүрөттөр | оюлган буркандар... | carved picture, not an idol
+- moderate | Deu 12:3 | оюлган сүрөттөр | оюлган буркандар... | carved picture, not an idol
+- moderate | Jdg 3:19 | оюлган сүрөттөр | оюлган буркандар... | carved picture, not an idol
+- moderate | Jdg 3:26 | оюлган сүрөттөр | оюлган буркандар... | carved picture, not an idol
+- moderate | 2Ki 17:41 | оюлган сүрөттөр | оюлган буркандар... | carved picture, not an idol
+- moderate | 2Ch 33:19 | оюлган сүрөттөр | оюлган буркандар... | carved picture, not an idol
+- moderate | 2Ch 33:22 | оюлган сүрөттөр | оюлган буркандар... | carved picture, not an idol
+- moderate | 2Ch 34:3 | оюлган сүрөттөр | оюлган буркандар... | carved picture, not an idol
+- moderate | 2Ch 34:4 | оюлган сүрөттөр | оюлган буркандар... | carved picture, not an idol
+- moderate | 2Ch 34:7 | оюлган сүрөттөр | оюлган буркандар... | carved picture, not an idol
+- moderate | 2Ki 21:7 | оюлган сүрөтүн | оюлган бурканын | carved picture, not an idol
+- moderate | Deu 4:23 | оюлган сүрөттү | оюлган бурканды | carved picture, not an idol
+- moderate | Deu 27:15 | Оюлган сүрөттү | Оюлган бурканды | carved picture, not an idol
+- moderate | Jdg 18:17 | оюлган сүрөттү | оюлган бурканды | carved picture, not an idol
+- moderate | Jdg 18:18 | оюлган сүрөттү | оюлган бурканды | carved picture, not an idol
+- moderate | Jdg 18:20 | оюлган сүрөттү | оюлган бурканды | carved picture, not an idol
+- moderate | Jdg 18:30 | оюлган сүрөттү | оюлган бурканды | carved picture, not an idol
+- moderate | Jdg 18:31 | оюлган сүрөттү | оюлган бурканды | carved picture, not an idol
+- moderate | Exo 20:4 | оюлган сүрөт | оюлган буркан | carved picture, not an idol
+- moderate | Deu 4:16 | оюлган сүрөт | оюлган буркан | carved picture, not an idol
+- moderate | Deu 4:25 | оюлган сүрөт | оюлган буркан | carved picture, not an idol
+- moderate | Deu 5:8 | оюлган сүрөт | оюлган буркан | carved picture, not an idol
+- moderate | Jdg 17:3 | оюлган сүрөт | оюлган буркан | carved picture, not an idol
+- moderate | Jdg 17:4 | оюлган сүрөт | оюлган буркан | carved picture, not an idol
+- moderate | Jdg 18:14 | оюлган сүрөт | оюлган буркан | carved picture, not an idol
+- moderate | Jdg 3:10 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | Jdg 10:6 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Sa 8:6 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Sa 15:8 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ki 10:29 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ki 11:25 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ki 15:18 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ki 19:15 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ki 20:1 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ki 20:20 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ki 20:22 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ki 20:23 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ki 22:1 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ki 22:3 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ki 22:31 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 5:1 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 5:5 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 6:8 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 6:11 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 6:24 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 8:7 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 8:9 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 8:13 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 8:28 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 8:29 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 9:14 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 9:15 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 12:17 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 12:18 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 13:3 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 13:4 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 13:5 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 13:7 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 13:17 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 13:22 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 13:24 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 15:37 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 16:5 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 16:6 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ki 16:7 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ch 2:23 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Ch 18:6 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ch 1:17 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ch 16:2 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ch 16:7 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ch 18:30 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ch 22:5 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ch 22:6 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ch 24:23 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ch 24:24 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ch 28:5 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 2Ch 28:23 | Арам | арамей... | Арам (Syria) heard as "unclean"
+- moderate | 1Sa 15:6 | Кендер | Кенилер | mines, ores
+- moderate | 1Sa 27:10 | Кендер | Кенилер | mines, ores
+- moderate | Gen 15:19 | кендер | кенилер | mines, ores
+- moderate | Num 24:21 | кендер | кенилер | mines, ores
+- moderate | Jdg 4:11 | кендер | кенилер | mines, ores
+- moderate | 1Sa 15:6 | кендер | кенилер | mines, ores
+- moderate | 1Sa 30:29 | кендер | кенилер | mines, ores
+- moderate | 1Ch 2:55 | кендер | кенилер | mines, ores
+- moderate | Num 6:2 | назир | назорей | alms, memorial meal; a minister
+- moderate | Num 6:19 | назир | назорей | alms, memorial meal; a minister
+- moderate | Num 6:20 | назир | назорей | alms, memorial meal; a minister
+- moderate | Num 6:21 | назир | назорей | alms, memorial meal; a minister
+- moderate | Jdg 13:5 | назир | назорей | alms, memorial meal; a minister
+- moderate | Jdg 13:7 | назир | назорей | alms, memorial meal; a minister
+- moderate | Jdg 16:17 | назир | назорей | alms, memorial meal; a minister
+- moderate | Num 6:13 | Назир | Назорей | alms, memorial meal; a minister
+- moderate | Num 6:18 | Назир | Назорей | alms, memorial meal; a minister
+- moderate | Num 6:19 | Назир | Назорей | alms, memorial meal; a minister
+- moderate | Gen 17:11 | үстүңкү тери | сүннөт тери | "the outer skin", as if flayed
+- moderate | Gen 17:14 | үстүңкү тери | сүннөт тери | "the outer skin", as if flayed
+- moderate | Gen 17:23 | үстүңкү тери | сүннөт тери | "the outer skin", as if flayed
+- moderate | Exo 4:25 | үстүңкү тери | сүннөт тери | "the outer skin", as if flayed
+- moderate | Lev 12:3 | үстүңкү тери | сүннөт тери | "the outer skin", as if flayed
+- moderate | Deu 10:16 | үстүңкү тери | сүннөт тери | "the outer skin", as if flayed
+- moderate | 1Sa 18:25 | үстүңкү тери | сүннөт тери | "the outer skin", as if flayed
+- moderate | 1Sa 18:27 | үстүңкү тери | сүннөт тери | "the outer skin", as if flayed
+- moderate | 2Sa 3:14 | үстүңкү тери | сүннөт тери | "the outer skin", as if flayed
+- moderate | Gen 17:24 | Үстүңкү тери | Сүннөт тери | "the outer skin", as if flayed
+- moderate | Gen 17:25 | Үстүңкү тери | Сүннөт тери | "the outer skin", as if flayed
+- moderate | Jos 5:3 | Үстүңкү тери | Сүннөт тери | "the outer skin", as if flayed
+- moderate | Jdg 1:16 | кендин уулдары | кенинин уулдары | "sons of the mine"
+- moderate | Jdg 4:11 | Кенден чыккан Хебер кенилерден | Кени Хебер башка кенилерден | "Heber who came out of the mine"
+- moderate | Jdg 4:17 | Сисера кенден чыккан Хебердин | Сисера кени Хебердин | "who came out of the mine"
+- moderate | Jdg 4:17 | менен кенден чыккан Хебердин | менен кени Хебердин | "who came out of the mine"
+- moderate | Jdg 5:24 | кенден чыккан Хебердин | кени Хебердин | "who came out of the mine"
+- moderate | Num 24:22 | Ошентсе да Каин жок | Ошентсе да кенилер жок | Cain the brother of Abel destroyed, not the Kenites
+- moderate | 1Ki 20:35 | Пайгамбарлардын уулдарынан | Пайгамбарлар тобунун кишилеринен | the prophets' own sons, not the company of prophets
+- moderate | 2Ki 2:7 | Пайгамбарлардын уулдарынан | Пайгамбарлар тобунун кишилеринен | the prophets' own sons, not the company of prophets
+- moderate | 2Ki 4:1 | Пайгамбарлардын уулдарынын | Пайгамбарлар тобунун кишилеринин | the prophets' own sons, not the company of prophets
+- moderate | 2Ki 4:38 | пайгамбарлардын уулдарына | пайгамбарлар тобунун кишилерине | the prophets' own sons, not the company of prophets
+- moderate | 2Ki 5:22 | пайгамбарлардын уулдарынан | пайгамбарлар тобунун кишилеринен | the prophets' own sons, not the company of prophets
+- moderate | 2Ki 9:1 | пайгамбарлардын уулдарынан | пайгамбарлар тобунун кишилеринен | the prophets' own sons, not the company of prophets
+- moderate | 2Ki 2:3 | пайгамбарлардын уулдары | пайгамбарлар тобунун кишилери | the prophets' own sons, not the company of prophets
+- moderate | 2Ki 2:5 | пайгамбарлардын уулдары | пайгамбарлар тобунун кишилери | the prophets' own sons, not the company of prophets
+- moderate | 2Ki 2:15 | пайгамбарлардын уулдары | пайгамбарлар тобунун кишилери | the prophets' own sons, not the company of prophets
+- moderate | 2Ki 4:38 | Пайгамбарлардын уулдары | Пайгамбарлар тобунун кишилери | the prophets' own sons, not the company of prophets
+- moderate | 2Ki 6:1 | Пайгамбарлардын уулдары | Пайгамбарлар тобунун кишилери | the prophets' own sons, not the company of prophets
+- moderate | Exo 20:10 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 5:14 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 12:12 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 12:15 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 12:17 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 12:18 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 12:21 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 14:21 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 14:27 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 14:28 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 14:29 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 15:7 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 15:22 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 16:5 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 16:11 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 16:14 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 16:18 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 17:2 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 17:8 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 18:6 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 23:16 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 24:14 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 26:12 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 28:52 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 28:55 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 28:57 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 31:12 | дарбазаларыңдын ичинде(ги) | шаарларыңда(гы) | 'gates' alone: the gate of one's own yard, not the towns
+- moderate | Deu 14:28 | ошол жылкы түшүмүңдүн | ошол жылдагы түшүмүңдүн | жылкы = horse
+- moderate | Deu 28:57 | чыккан тонун жана | чыккан баланын тонун жана | тон = a fur coat
+- moderate | Deu 17:8 | кан менен кандын, доо менен доонун, жара менен жаранын ортосундагы иште | бир кан төгүү менен экинчи кан төгүүнүн, бир доо менен экинчи доонун, бир жарадар кылуу менен экинчисинин ортосундагы иште | "between blood and blood": not understood
+- moderate | Gen 2:24 | аялына жабышат, ошентип, алар бир эт болушат | аялына кошулат, ошентип, алар бир дене болушат | "all meat" / meat, for flesh
+- moderate | Gen 6:3 | анткени ал – эт. | анткени ал – пенде. | "all meat" / meat, for flesh
+- moderate | Gen 6:12 | бардык эт өз жолун | бардык жандыктар өз жолун | "all meat" / meat, for flesh
+- moderate | Gen 6:13 | Бардык эттин акыры | Бардык жандыктардын акыры | "all meat" / meat, for flesh
+- moderate | Gen 6:17 | бардык этти кыйратуу | бардык жандыктарды кыйратуу | "all meat" / meat, for flesh
+- moderate | Gen 6:19 | Бардык тирүү жандыктан, бардык эттен, | Бардык тирүү жандыктан, ар түрдүүсүнөн, | "all meat" / meat, for flesh
+- moderate | Gen 7:15 | бардык эттен экиден | бардык жандыктардан экиден | "all meat" / meat, for flesh
+- moderate | Gen 7:16 | бардык эттен эркеги | бардык жандыктардан эркеги | "all meat" / meat, for flesh
+- moderate | Gen 7:21 | бардык эт: куштар | бардык жандыктар: куштар | "all meat" / meat, for flesh
+- moderate | Gen 8:17 | бардык тирүү жандыкты, бардык этти: куштарды | бардык тирүү жандыктарды: куштарды | "all meat" / meat, for flesh
+- moderate | Gen 9:11 | мындан ары бардык эт топон | мындан ары бардык жандыктар топон | "all meat" / meat, for flesh
+- moderate | Gen 9:15 | бардык эттен болгон ар бир тирүү жандыктын | жердеги ар бир тирүү жандыктын | "all meat" / meat, for flesh
+- moderate | Gen 9:15 | бардык этти кыйраткан | бардык жандыктарды кыйраткан | "all meat" / meat, for flesh
+- moderate | Gen 9:16 | жер үстүндөгү бардык эттен болгон ар бир тирүү жандыктын | жер үстүндөгү ар түрдүү тирүү жандыктардын баарынын | "all meat" / meat, for flesh
+- moderate | Gen 9:17 | бардык эттин ортосунда | бардык жандыктардын ортосунда | "all meat" / meat, for flesh
+- moderate | Lev 17:11 | Анткени эттин жаны канда | Анткени жандыктын жаны канда | "all meat" / meat, for flesh
+- moderate | Lev 17:14 | Анткени бардык эттин жаны – анын каны, ал анын жаны менен бирге. Ошондуктан | Анткени ар бир жандыктын жаны – анын каны, ал анын жаны менен бирге. Ошондуктан | "all meat" / meat, for flesh
+- moderate | Lev 17:14 | „Эч бир эттин канын | „Эч бир жандыктын канын | "all meat" / meat, for flesh
+- moderate | Lev 17:14 | Анткени бардык эттин жаны | Анткени ар бир жандыктын жаны | "all meat" / meat, for flesh
+- moderate | Num 16:22 | бардык эттин рухтарынын | бардык адамзаттын рухтарынын | "all meat" / meat, for flesh
+- moderate | Num 18:15 | Бардык эттин жатынды | Бардык жандыктардын жатынды | "all meat" / meat, for flesh
+- moderate | Num 27:16 | «Бардык эттин рухтарынын | «Бардык адамзаттын рухтарынын | "all meat" / meat, for flesh
+- moderate | Deu 5:26 | бардык эттен ким | бардык адамзаттын ичинен ким | "all meat" / meat, for flesh
+- moderate | 2Ch 32:8 | Аны менен эттин колу | Аны менен пенденин колу | "all meat" / meat, for flesh
+- moderate | Gen 34:3 | кызы Динага жабышты | кызы Динага байланды | жабышуу: stick to, pester, for holding fast
+- moderate | Deu 4:4 | Кудай-ТЕҢИРиңерге жабышкан силер | Кудай-ТЕҢИРиңерди бекем карманган силер | жабышуу: stick to, pester, for holding fast
+- moderate | Deu 10:20 | Ага жабыш жана | Аны бекем карман жана | жабышуу: stick to, pester, for holding fast
+- moderate | Deu 11:22 | Ага жабышсаңар | Аны бекем кармансаңар | жабышуу: stick to, pester, for holding fast
+- moderate | Deu 13:4 | Ага жабышкыла | Аны бекем кармангыла | жабышуу: stick to, pester, for holding fast
+- moderate | Deu 30:20 | Ага жабыш. | Аны бекем карман. | жабышуу: stick to, pester, for holding fast
+- moderate | Jos 22:5 | Ага жабышкыла | Аны бекем кармангыла | жабышуу: stick to, pester, for holding fast
+- moderate | Jos 23:8 | Кудай-ТЕҢИРиңерге жабышкыла | Кудай-ТЕҢИРиңерди бекем кармангыла | жабышуу: stick to, pester, for holding fast
+- moderate | Jos 23:12 | калдыгына жабышып | калдыгына кошулуп | жабышуу: stick to, pester, for holding fast
+- moderate | 2Sa 20:2 | өз падышасына жабышып калышты | өз падышасынан ажырабай барышты | жабышуу: stick to, pester, for holding fast
+- moderate | 1Ki 9:9 | башка кудайларга жабышып | башка кудайларды карманып | жабышуу: stick to, pester, for holding fast
+- moderate | 2Ch 7:22 | башка кудайларга жабышып | башка кудайларды карманып | жабышуу: stick to, pester, for holding fast
+- moderate | 1Ki 11:2 | аларга сүйүү менен жабышты | аларга сүйүү менен байланды | жабышуу: stick to, pester, for holding fast
+- moderate | 2Ki 3:3 | күнөөлөрүнө жабышып | күнөөлөрүн карманып | жабышуу: stick to, pester, for holding fast
+- moderate | 2Ki 18:6 | Ал ТЕҢИРге жабышып | Ал ТЕҢИРди бекем карманып | жабышуу: stick to, pester, for holding fast
+- moderate | Gen 6:4 | адам кыздарына кирип, алар аларга | адам кыздарынын жанына кирип, кыздар аларга | "entered her": coarse
+- moderate | Gen 16:4 | Ал Ажарга кирди | Ал Ажардын жанына кирди | "entered her": coarse
+- moderate | Gen 29:21 | мен ага кирейин | мен анын жанына кирейин | "entered her": coarse
+- moderate | Gen 29:23 | Жакып ага кирди | Жакып анын жанына кирди | "entered her": coarse
+- moderate | Gen 29:30 | Жакып Рахелге да кирди | Жакып Рахелдин жанына да кирди | "entered her": coarse
+- moderate | Gen 30:3 | күңүм Билха, ага кир. | күңүм Билха, анын жанына кир. | "entered her": coarse
+- moderate | Gen 30:4 | Жакып ага кирди | Жакып анын жанына кирди | "entered her": coarse
+- moderate | Gen 30:16 | «Сен мага киресиң | «Сен менин жаныма киресиң | "entered her": coarse
+- moderate | Gen 38:2 | аны алып, ага кирди | аны алып, анын жанына кирди | "entered her": coarse
+- moderate | Gen 38:8 | аялына кирип, күйөөсүнүн | аялынын жанына кирип, күйөөсүнүн | "entered her": coarse
+- moderate | Gen 38:9 | аялына киргенде | аялынын жанына киргенде | "entered her": coarse
+- moderate | Gen 38:16 | мен сага кирейин | мен сенин жаныңа кирейин | "entered her": coarse
+- moderate | Gen 38:16 | «Мага киришиң үчүн | «Менин жаныма киришиң үчүн | "entered her": coarse
+- moderate | Gen 38:18 | ага берип, ага кирди | ага берип, анын жанына кирди | "entered her": coarse
+- moderate | Deu 21:13 | сен ага кирип | сен анын жанына кирип | "entered her": coarse
+- moderate | Deu 22:13 | алып, ага кирип | алып, анын жанына кирип | "entered her": coarse
+- moderate | Deu 25:5 | бир тууганы ага кирип | бир тууганы анын жанына кирип | "entered her": coarse
+- moderate | Jdg 15:1 | «Мен аялыма, бөлмөгө кирейин» | «Мен аялымдын жанына, бөлмөгө кирейин» | "entered her": coarse
+- moderate | Jdg 15:1 | атасы ага кирүүгө | атасы анын жанына кирүүгө | "entered her": coarse
+- moderate | Jdg 16:1 | көрүп, ага кирди | көрүп, анын жанына кирди | "entered her": coarse
+- moderate | Rut 4:13 | Боаз ага кирди | Боаз анын жанына кирди | "entered her": coarse
+- moderate | 2Sa 3:7 | токолуна кирдиң | токолунун жанына кирдиң | "entered her": coarse
+- moderate | 2Sa 12:24 | жубатып, ага кирип | жубатып, анын жанына кирип | "entered her": coarse
+- moderate | 2Sa 16:21 | токолдоруна кир. | токолдорунун жанына кир. | "entered her": coarse
+- moderate | 2Sa 16:22 | токолдоруна кирди | токолдорунун жанына кирди | "entered her": coarse
+- moderate | 2Sa 17:25 | Абигалга кирген | Абигалга жакындашкан | "entered her": coarse
+- moderate | 2Sa 20:3 | аларга кирген жок | алардын жанына кирген жок | "entered her": coarse
+- moderate | 1Ki 11:2 | «Силер аларга кирбегиле жана алар силерге кирбесин | «Силер алардын жанына кирбегиле жана алар силердин жаныңарга кирбесин | "entered her": coarse
+- moderate | 1Ch 2:21 | Махирдин кызына кирди | Махирдин кызынын жанына кирди | "entered her": coarse
+- moderate | 1Ch 7:23 | Ал аялына кирди | Ал аялынын жанына кирди | "entered her": coarse
+- moderate | Gen 16:2 | Менин күңүмө кир, | Менин күңүмдүн жанына кир, | "enter my maid": coarse
+- moderate | Gen 19:31 | боюнча бизге кире турган | боюнча жаныбызга кире турган | "enter us": coarse
+- moderate | Lev 14:5 | тирүү суун | агын суун | living or magic water; running water is meant
+- moderate | Lev 14:6 | тирүү суун | агын суун | living or magic water; running water is meant
+- moderate | Lev 14:50 | тирүү суун | агын суун | living or magic water; running water is meant
+- moderate | Lev 14:51 | тирүү сууга | агын сууга | living or magic water; running water is meant
+- moderate | Lev 14:52 | тирүү суу | агын суу | living or magic water; running water is meant
+- moderate | Lev 15:13 | тирүү суу | агын суу | living or magic water; running water is meant
+- moderate | Num 19:17 | тирүү суу | агын суу | living or magic water; running water is meant
+- moderate | Deu 22:8 | чатырыңа тосмо жаса | үйүңдүн төбөсүнө тосмо жаса | чатыр: a tent, not the roof
+- moderate | Jos 2:6 | аларды чатырга чыгарып, чатырга жайылган | аларды үйдүн төбөсүнө чыгарып, төбөгө жайылган | чатыр: a tent, not the roof
+- moderate | Jos 2:8 | аял чатырга, аларга чыгып | аял үйдүн төбөсүнө, аларга чыгып | чатыр: a tent, not the roof
+- moderate | Jdg 9:51 | мунаранын чатырына | мунаранын төбөсүнө | чатыр: a tent, not the roof
+- moderate | Jdg 16:27 | болчу, чатырда Шимшондун | болчу, үйдүн төбөсүндө Шимшондун | чатыр: a tent, not the roof
+- moderate | 1Sa 9:25 | чатырдын үстүндө | үйдүн төбөсүндө | чатыр: a tent, not the roof
+- moderate | 1Sa 9:26 | чатырдын үстүндөгү | үйдүн төбөсүндөгү | чатыр: a tent, not the roof
+- moderate | 2Sa 11:2 | үйүнүн чатырында ары-бери басты. Чатырдан | үйүнүн төбөсүндө ары-бери басты. Төбөдөн | чатыр: a tent, not the roof
+- moderate | 2Sa 16:22 | чатырдын үстүнө чатыр | үйдүн төбөсүнө чатыр | чатыр: a tent, not the roof
+- moderate | 2Sa 18:24 | дарбазанын чатырына | дарбазанын төбөсүнө | чатыр: a tent, not the roof
+- moderate | 2Ki 4:10 | Чатырдын үстүнө | Үйдүн төбөсүнө | чатыр: a tent, not the roof
+- moderate | 2Ki 23:12 | бөлмөсүнүн чатырына | бөлмөсүнүн төбөсүнө | чатыр: a tent, not the roof
+- moderate | Gen 26:19 | тирүү суулуу кудук | булак суулуу кудук | чатыр: a tent, not the roof
+- moderate | 1Sa 18:5 | кишилердин үстүнөн койду | кишилердин үстүнөн башчы кылып койду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Sa 8:16 | аскердин үстүнөн болду | аскердин башчысы болду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Sa 8:18 | пелеттиктердин үстүнөн болду | пелеттиктердин башчысы болду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Sa 17:25 | ордуна аскердин үстүнөн Амасаны койгон | ордуна Амасаны аскердин башчысы кылып койгон | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Sa 20:23 | аскеринин үстүнөн болду | аскеринин башчысы болду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Sa 20:23 | пелеттиктердин үстүнөн болду | пелеттиктердин башчысы болду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Sa 20:24 | эмгектин үстүнөн болду | эмгектин башчысы болду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Sa 23:23 | сакчыларынын үстүнөн койду | сакчыларынын башчысы кылып койду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ki 2:35 | Бенаяны аскердин үстүнөн койду | Бенаяны аскердин башчысы кылып койду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ki 4:4 | аскердин үстүнөн, | аскердин башчысы, | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ki 4:5 | башкаруучулардын үстүнөн, | башкаруучулардын башчысы, | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ki 4:6 | үйдүн үстүнөн, | сарай башкаруучусу, | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ki 4:6 | эмгектин үстүнөн. | эмгектин башчысы. | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ki 5:14 | эмгектин үстүнөн эле | эмгектин башчысы эле | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ki 11:28 | эмгегинин үстүнөн койду | эмгегинин башчысы кылып койду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ki 16:9 | Тирцадагы үйдүн үстүнөн болгон Арцанын | Тирцадагы сарай башкаруучусу Арцанын | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ki 18:3 | Ахап үйдүн үстүнөн болгон Обадияны | Ахап сарай башкаруучусу Обадияны | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Ki 7:17 | аскер башчысын дарбазанын үстүнөн койгон эле | аскер башчысын дарбазаны көзөмөлдөөгө койгон эле | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Ki 10:5 | Үйдүн үстүнөн болгон, шаардын үстүнөн болгон, | Сарай башкаруучусу, шаар башчысы, | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Ki 10:22 | Ал кийим сактоочу бөлмөнүн үстүнөн болгон кишиге | Ал кийим сактоочу бөлмөнү башкарган кишиге | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Ki 15:5 | Жотам үйдүн үстүнөн болуп, жердин элин соттоду | Жотам сарайды башкарып, жердин элине сот жүргүздү | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Ki 18:18 | үйдүн үстүнөн болгон Элиаким | сарай башкаруучусу Элиаким | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Ki 18:37 | үйдүн үстүнөн болгон Элиаким | сарай башкаруучусу Элиаким | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Ki 19:2 | Ал үйдүн үстүнөн болгон Элиакимди | Ал сарай башкаруучусу Элиакимди | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Ki 25:22 | калган элдин үстүнөн Шафандын уулу Ахикамдын уулу Гедалияны койду | калган элдин үстүнөн Шафандын уулу Ахикамдын уулу Гедалияны башчы кылып койду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 9:26 | казыналарынын үстүнөн болчу | казыналарынын башында турчу | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 9:28 | буюмдарынын үстүнөн болушкан | буюмдарына жооптуу болушкан | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 11:25 | сакчыларынын үстүнөн койду | сакчыларынын башчысы кылып койду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 18:15 | аскердин үстүнөн болду | аскердин башчысы болду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 18:17 | пелеттиктердин үстүнөн болду | пелеттиктердин башчысы болду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 22:12 | Ысрайылдын үстүнөн койгондо | Ысрайылдын үстүнөн башчы кылып койгондо | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 26:20 | казыналарынын үстүнөн эле | казыналарынын башчысы эле | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 26:22 | казыналарынын үстүнөн эле | казыналарынын башында турушчу | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 26:26 | казыналарынын үстүнөн эле | казыналарынын башында турушчу | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 26:32 | жарымынын үстүнөн койду | жарымынын үстүнөн башчы кылып койду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:2 | бөлүмдүн үстүнөн Забдиелдин | бөлүмдүн башчысы Забдиелдин | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:4 | бөлүмүнүн үстүнөн | бөлүмүнүн башчысы | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:6 | отуздун үстүнөн эле | отуздун башчысы эле | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:25 | кампаларынын үстүнөн | кампаларынын башчысы | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:25 | кампалардын үстүнөн | кампалардын башчысы | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:26 | жумушчуларынын үстүнөн | жумушчуларынын башчысы | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:27 | Жүзүмзарлардын үстүнөн | Жүзүмзарлардын башчысы | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:27 | кампаларынын үстүнөн | кампаларынын башчысы | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:28 | дарактарынын үстүнөн | дарактарына жооптуу | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:28 | кампаларынын үстүнөн | кампаларына жооптуу | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:29 | бодо малдын үстүнөн шарондук | бодо малга жооптуу шарондук | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:29 | бодо малдын үстүнөн Адлайдын | бодо малга жооптуу Адлайдын | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:30 | Төөлөрдүн үстүнөн | Төөлөргө жооптуу | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:30 | эшектердин үстүнөн | эшектерге жооптуу | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 1Ch 27:31 | Койлордун үстүнөн | Койлорго жооптуу | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Ch 26:21 | падышанын үйүнүн үстүнөн болуп, жердин элин соттоду | падышанын сарайын башкарып, жердин элине сот жүргүздү | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Ch 31:14 | тартуулардын үстүнөн эле | тартууларга жооптуу эле | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | 2Ch 34:13 | жүк ташуучулардын да үстүнөн болуп | жүк ташуучуларга да башчы болуп | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | Neh 7:2 | Иерусалимдин үстүнөн бир тууганым Хананини жана чептин башчысы Хананияны кой | Иерусалимдин үстүнөн бир тууганым Хананини жана чептин башчысы Хананияны башчы кылып кой | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | Neh 11:9 | бөлүгүнүн үстүнөн эле | бөлүгүнүн башчысы эле | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | Neh 11:16 | ишинин үстүнөн турган | ишин башкарган | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | Neh 11:21 | кызматчыларынын үстүнөн эле | кызматчыларынын башчылары эле | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | Neh 12:8 | ырларынын үстүнөн эле | ырларына жооптуу эле | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | Est 8:2 | Мордехайды Хамандын үйүнүн үстүнөн койду | Мордехайды Хамандын үйүн башкарууга койду | "over", in charge of: "from on top of", unfinished in Kyrgyz
+- moderate | Lev 4:3 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | Lev 4:5 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | Lev 4:16 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | Lev 6:22 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | Jdg 9:15 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 2:10 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 2:35 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 9:16 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 10:1 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 12:3 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 12:5 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 15:17 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 16:6 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 24:6 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 24:10 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 26:9 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 26:11 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 26:16 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Sa 26:23 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Sa 1:14 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Sa 1:16 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Sa 2:4 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Sa 2:7 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Sa 3:39 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Sa 5:3 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Sa 5:17 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Sa 12:7 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Sa 19:21 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Sa 22:51 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Sa 23:1 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Ki 1:34 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Ki 1:45 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Ki 5:1 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Ki 19:15 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Ki 19:16 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Ki 9:3 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Ki 9:6 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Ki 9:12 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Ch 11:3 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 1Ch 14:8 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | 2Ch 6:42 | майла- | майлап дайында- | майлоо: to grease or bribe, for appointing with oil
+- moderate | Jdg 9:8 | өздөрүнө падыша майлоого барышты | өздөрүнө падыша майлап дайындоого барышты | майлоо: to grease or bribe
+- moderate | 1Sa 15:1 | падыша кылып майлоо үчүн | падыша кылып майлап дайындоо үчүн | майлоо: to grease or bribe
+- moderate | 1Sa 16:3 | ошону Мага майла». | ошону Мага майлап дайында». | майлоо: to grease or bribe
+- moderate | 1Sa 16:12 | «Туруп, аны майла, | «Туруп, аны майлап дайында, | майлоо: to grease or bribe
+- moderate | 1Sa 16:13 | бир туугандарынын арасында майлады | бир туугандарынын арасында майлап дайындады | майлоо: to grease or bribe
+- moderate | 2Sa 1:21 | май менен майланбайт | май менен сыйпалбайт | майлоо: to grease or bribe
+- moderate | 2Sa 12:20 | жуунуп, майланып, | жуунуп, май сыйпанып, | майлоо: to grease or bribe
+- moderate | 2Sa 19:10 | Биз үстүбүздөн майлаган | Биз үстүбүздөн падыша кылып майлап дайындаган | майлоо: to grease or bribe
+- moderate | Rut 3:3 | Жуунуп, майланып, | Жуунуп, май сыйпанып, | майлоо: to grease or bribe
+- moderate | Deu 28:40 | май менен майланбайсың | денеңе май сыйпанбайсың | майлоо: to grease or bribe
+- moderate | 1Ki 1:39 | Сулайманды майлады | Сулайманды майлап дайындады | майлоо: to grease or bribe
+- moderate | 2Ki 11:12 | падыша кылып, майлап, алакан | падыша кылып майлап дайындап, алакан | майлоо: to grease or bribe
+- moderate | 2Ki 23:30 | алып, майлап, аны атасынын ордуна падыша кылышты | алып, аны майлап дайындап, атасынын ордуна падыша кылышты | майлоо: to grease or bribe
+- moderate | 1Ch 29:22 | Садокту болсо ыйык кызматчы кылып майлашты | Садокту болсо ыйык кызматчы кылып майлап дайындашты | майлоо: to grease or bribe
+- moderate | 1Ch 16:22 | „Мен майлагандарга тийбегиле | „Менин майлап дайындагандарыма тийбегиле | майлоо: to grease or bribe
+- moderate | 2Ch 22:7 | үчүн майлаган болчу | үчүн майлап дайындаган болчу | майлоо: to grease or bribe
+- moderate | 2Ch 23:11 | уулдары аны майлап: | уулдары аны майлап дайындап: | майлоо: to grease or bribe
+- moderate | 2Ch 28:15 | аларды майлап, алсыздардын | аларга май сыйпап, алсыздардын | майлоо: to grease or bribe
+- moderate | Num 3:3 | кызмат кылууга бекитилген майланган ыйык кызматчылардын | кызмат кылууга бекитилген, майланып дайындалган ыйык кызматчылардын | майлоо: to grease or bribe
+- moderate | Lev 16:32 | майланган жана кызматка бекитилген | майланып дайындалган жана кызматка бекитилген | майлоо: to grease or bribe
+- moderate | Num 25:11 | Менин кызганычым менен кызганды | Мен үчүн, Менин кызганычым менен кулшунду | jealous of a rival, not zealous
+- moderate | Num 25:13 | Кудайы үчүн кызганып | Кудайы үчүн кулшунуп | jealous of a rival, not zealous
+- moderate | 2Sa 21:2 | уулдары үчүн кызганып | уулдары үчүн кулшунуп | jealous of a rival, not zealous
+- moderate | 1Ki 19:10 | үчүн абдан кызгандым | үчүн абдан кулшундум | jealous of a rival, not zealous
+- moderate | 1Ki 19:14 | үчүн абдан кызгандым | үчүн абдан кулшундум | jealous of a rival, not zealous
+- moderate | 2Ki 10:16 | үчүн кызганганымды | үчүн кулшунганымды | jealous of a rival, not zealous
+- moderate | 2Ki 19:31 | кызганычы аткарат | кулшунуусу аткарат | jealous of a rival, not zealous
+- moderate | Gen 11:4 | өзүбүзгө ат чыгаралы | өзүбүзгө атак чыгаралы | ат: "make a horse"
+- moderate | Exo 28:21 | мөөр ойгондой бирден ат оюлуп | мөөр ойгондой бирден ысым оюлуп | ат: "make a horse"
+- moderate | Exo 39:14 | мөөр ойгондой бирден ат оюлуп | мөөр ойгондой бирден ысым оюлуп | ат: "make a horse"
+- moderate | 2Sa 7:9 | улуулардын атындай улуу ат кылып берем | улуулардын атагындай улуу атак берем | ат: "make a horse"
+- moderate | 2Sa 7:23 | Өзүнө ат жасоо үчүн | Өзүнө атак чыгаруу үчүн | ат: "make a horse"
+- moderate | 2Sa 8:13 | өзүнө ат чыгарды | өзүнө атак чыгарды | ат: "make a horse"
+- moderate | 2Sa 14:7 | жер бетинде ат да, калдык да | жер бетинде ысым да, калдык да | ат: "make a horse"
+- moderate | 1Ch 17:8 | улуулардын атындай ат кылып берем | улуулардын атагындай атак берем | ат: "make a horse"
+- moderate | 1Ch 17:21 | Өзүңө ат жасадың | Өзүңө атак чыгардың | ат: "make a horse"
+- moderate | Neh 9:10 | бүгүнкүдөй ат жасадың | бүгүнкүдөй атак чыгардың | ат: "make a horse"
+- moderate | Lev 24:11 | уулу ТЕҢИРдин атына акаарат | уулу Ыйык Ысымга акаарат | "the Name" itself, as the Hebrew; ат alone would be a horse
+- moderate | Lev 24:16 | болсо да, ТЕҢИРдин атына акаарат | болсо да, бул Ысымга акаарат | "the Name" itself, as the Hebrew; ат alone would be a horse
+- moderate | Deu 1:17 | адамдын жүзүнө карабагыла | адамдарды жүзүнө карап бөлбөгүлө | "do not look at a person's face"
+- moderate | Deu 10:17 | Ал адамдын жүзүнө карабайт | Ал адамдарды жүзүнө карап бөлбөйт | God does not look at (cares for) no man's face
+- moderate | Deu 16:19 | адамдын жүзүнө караба жана | адамдарды жүзүнө карап бөлбө жана | "do not look at a person's face"
+- moderate | Deu 28:50 | карынын жүзүнө карабаган | карыны сыйлабаган | does not look at the old man's face
+- minor | 2Ch 19:7 | бет караштык да | адамдарды жүзүнө карап бөлүү да | one wording for partiality
+- serious | Gen 26:18 | аларга атасы койгон аттарды койду | аларды атасы кандай атаган болсо, ошондой атады | "he put there the horses his father had put"
+- moderate | Num 32:38 | шаарларына башка аттарды коюшту | шаарларына башка ысымдарды беришти | "put other horses in the towns"
+- serious | Exo 32:14 | кылам деп айткан жамандыктан кайтты | жиберем деп айткан кырсыктан кайтты | жамандык: God doing wickedness, where disaster is meant
+- serious | Jdg 2:15 | ТЕҢИРдин колу жамандыкка аларга каршы болду | ТЕҢИРдин колу аларга кырсык келтирүү үчүн каршы болду | жамандык: God doing wickedness, where disaster is meant
+- serious | Rut 1:21 | мага жамандык келтирди | мага кырсык келтирди | жамандык: God doing wickedness, where disaster is meant
+- serious | 1Sa 6:9 | бул чоң жамандыкты Ошол кылган | бул чоң кырсыкты Ошол жиберген | жамандык: God doing wickedness, where disaster is meant
+- serious | 2Sa 12:11 | өз үйүңдөн жамандык көтөрөм | өз үйүңдөн кырсык чыгарам | жамандык: God doing wickedness, where disaster is meant
+- serious | 2Sa 17:14 | Абшаломго жамандык алып келиш | Абшаломго кырсык алып келиш | жамандык: God doing wickedness, where disaster is meant
+- serious | 1Ki 9:9 | бардык жамандыкты алып | бардык кырсыкты алып | жамандык: God doing wickedness, where disaster is meant
+- serious | 1Ki 14:10 | үйүнө жамандык алып | үйүнө кырсык алып | жамандык: God doing wickedness, where disaster is meant
+- serious | 1Ki 21:21 | сага жамандык алып | сага кырсык алып | жамандык: God doing wickedness, where disaster is meant
+- serious | 1Ki 21:29 | Мен жамандыкты анын күндөрүндө алып келбейм, жамандыкты анын | Мен кырсыкты анын күндөрүндө алып келбейм, кырсыкты анын | жамандык: God doing wickedness, where disaster is meant
+- serious | 2Ki 6:33 | бул жамандык ТЕҢИРден | бул кырсык ТЕҢИРден | жамандык: God doing wickedness, where disaster is meant
+- serious | 2Ki 21:12 | ушундай жамандык алып | ушундай кырсык алып | жамандык: God doing wickedness, where disaster is meant
+- serious | 2Ki 22:16 | тургундарына жамандык, | тургундарына кырсык, | жамандык: God doing wickedness, where disaster is meant
+- serious | 2Ki 22:20 | бүт жамандыкты сенин | бүт кырсыкты сенин | жамандык: God doing wickedness, where disaster is meant
+- moderate | 2Sa 15:14 | башыбызга жамандык түшүрүп | башыбызга кырсык түшүрүп | жамандык: wickedness, where calamity is meant
+- moderate | 2Sa 19:7 | түшкөн бардык жамандыктан | түшкөн бардык кырсыктан | жамандык: wickedness, where calamity is meant
+- moderate | 2Ki 14:10 | сен жамандыкты козгоп | сен кырсыкты чакырып | жамандык: wickedness, where calamity is meant
+- moderate | 2Ch 25:19 | сен жамандыкты козгоп | сен кырсыкты чакырып | жамандык: wickedness, where calamity is meant
+- moderate | 2Ch 20:9 | „Эгер бизге жамандык: кылыч | „Эгер бизге кырсык: кылыч | жамандык: wickedness, where calamity is meant
+- moderate | Est 8:6 | келе турган жамандыкты | келе турган кырсыкты | жамандык: wickedness, where calamity is meant
+- moderate | Exo 32:12 | элиңе жамандык кылуу оюңдан | элиңе кырсык жиберүү оюңдан | "give up Your plan to do wickedness"
+- moderate | Jos 24:20 | силерге жамандык кылып | силерге кырсык жиберип | God doing wickedness
+- moderate | 1Ki 17:20 | жесир аялга да жамандык кылып | жесир аялга да кырсык түшүрүп | God doing wickedness
+- moderate | 1Sa 16:23 | Кудайдан келген рух Шаулга | Кудайдан келген ал рух Шаулга | God's good Spirit came on Saul
+- minor | Gen 3:15 | Мен сен менен аялдын | Мен сени менен аялдын | "I you and": stumbles
+- serious | Gen 40:22 | Ал эми наабайчылар башчысын, Жусуп аларга чечмелегендей, асып койду. | Ал эми наабайчылар башчысын фараон, Жусуп аларга чечмелегендей, астырып койду. | Joseph hanged the baker
+- moderate | Exo 7:13 | Фараондун жүрөгү катуу болду, ТЕҢИР айткандай, ал аларды уккан жок. | Фараондун жүрөгү катуу болуп, ал аларды уккан жок. ТЕҢИР айткандай болду. | "ал" fell on the LORD: He did not listen
+- moderate | Exo 7:22 | Фараондун жүрөгү катуу болуп, ТЕҢИР айткандай, ал аларды уккан жок. | Фараондун жүрөгү катуу болуп, ал аларды уккан жок. ТЕҢИР айткандай болду. | as 7:13
+- moderate | Exo 8:15 | жүрөгүн катуу кылып, ТЕҢИР айткандай, аларды уккан жок. | жүрөгүн катуу кылып, аларды уккан жок. ТЕҢИР айткандай болду. | as 7:13
+- moderate | Exo 8:19 | Бирок фараондун жүрөгү катуу болуп, ТЕҢИР айткандай, ал аларды уккан жок. | Бирок фараондун жүрөгү катуу болуп, ал аларды уккан жок. ТЕҢИР айткандай болду. | as 7:13
+- serious | Exo 9:12 | жүрөгүн катуу кылды, ТЕҢИР Мусага айткандай, ал аларды уккан жок. | жүрөгүн катуу кылды, фараон аларды уккан жок. ТЕҢИР Мусага айткандай болду. | the LORD did not listen to them
+- moderate | Exo 9:35 | Фараондун жүрөгү катуу болуп, ТЕҢИР Муса аркылуу айткандай, ал Ысрайыл уулдарын коё берген жок. | Фараондун жүрөгү катуу болуп, ал Ысрайыл уулдарын коё берген жок. ТЕҢИР Муса аркылуу айткандай болду. | "ал" fell on the LORD or Moses
+- serious | Exo 10:27 | жүрөгүн катуу кылды, ал аларды | жүрөгүн катуу кылды, фараон аларды | the LORD would not let them go
+- moderate | Exo 12:42 | алып чыгуу үчүн кайтарган түн | алып чыгуу үчүн сергек турган түн | кайтарган: the night the LORD brought (something) back
+- serious | Exo 10:20 | катуу кылды, ал Ысрайыл | катуу кылды, фараон Ысрайыл | the LORD would not let Israel go
+- serious | Exo 11:10 | катуу кылды, ал Ысрайыл | катуу кылды, фараон Ысрайыл | the LORD would not let Israel go
+- moderate | Exo 14:8 | катуу кылды, ал Ысрайыл | катуу кылды, фараон Ысрайыл | the LORD chased Israel
+- serious | Num 15:30 | Ал эми көтөрүлгөн кол менен иш кылган жан | Ал эми атайылап, ТЕҢИРге кол көтөрүп күнөө кылган жан | with hands raised: surrender or greeting; defiance not heard
+- moderate | Exo 14:8 | болсо көтөрүлгөн кол менен чыгып | болсо башын бийик көтөрүп, тайманбай чыгып | with hands up, as in surrender
+- moderate | Num 33:3 | көзүнчө көтөрүлгөн кол менен чыгып | көзүнчө башын бийик көтөрүп, тайманбай чыгып | with hands up, as in surrender
+- minor | Lev 19:20 | анткени ал эркин болгон эмес | анткени ал күң эркин болгон эмес | the man was not free
+- moderate | Lev 25:23 | Силер Меникинде келгин | Силер Менин жанымда келгин | Меникинде: at My house
+- moderate | Deu 6:24 | ТЕҢИР бизге бардык күндөрдө жакшы болушу үчүн жана ушул күндөгүдөй бизди тирүү сактоо үчүн, ушул | Бардык күндөрдө бизге жакшы болушу үчүн жана ушул күндөгүдөй тирүү сакталышыбыз үчүн, ТЕҢИР ушул | we keep the statutes so that the LORD may be good to us
+- serious | Deu 19:5 | жакынына тийип, ал өлсө, анда ал ушул | жакынына тийип, жакыны өлсө, анда балта шилтеген киши ушул | the dead man flees to the city and lives
+- moderate | Deu 33:2 | аларга таңдай атты | аларга таң сыяктуу атты | таңдай: the palate
+- serious | Jdg 4:3 | анткени анда тогуз жүз | анткени Жабиндин тогуз жүз | the LORD had nine hundred chariots and oppressed Israel
+- moderate | Jdg 8:24 | Анткени алардын алтын | Анткени ал душмандардын алтын | the Israelites were Ishmaelites
+- moderate | Jdg 15:19 | суу чыкты. Ал ичип, | суу чыкты. Шимшон ичип, | God, last subject, drank and revived
+- moderate | Deu 4:9 | Өзүңө гана көз сал, жаныңды | Өзүң гана сак бол, жаныңды | көз сал: "cast your eye on", for taking heed
+- moderate | Deu 4:15 | Өзүңөргө абдан көз салгыла | Өзүңөр абдан сак болгула | көз сал: "cast your eye on", for taking heed
+- moderate | Deu 4:23 | өзүңөргө жасабоого көз салгыла | өзүңөргө жасоодон сак болгула | көз сал: "cast your eye on", for taking heed
+- moderate | Deu 6:12 | унутуп калбоого көз сал | унутуп калуудан сак бол | көз сал: "cast your eye on", for taking heed
+- moderate | Deu 8:11 | унутуп калбоого көз сал | унутуп калуудан сак бол | көз сал: "cast your eye on", for taking heed
+- moderate | Deu 11:16 | Көз салгыла, жүрөгүңөр | Сак болгула, жүрөгүңөр | көз сал: "cast your eye on", for taking heed
+- moderate | Deu 12:13 | чалбоого көз сал | чалуудан сак бол | көз сал: "cast your eye on", for taking heed
+- moderate | Deu 12:19 | таштап койбоого көз сал | таштап коюудан сак бол | көз сал: "cast your eye on", for taking heed
+- moderate | Deu 12:30 | тузакка түшүп калбоого көз сал | тузакка түшүп калуудан сак бол | көз сал: "cast your eye on", for taking heed
+- moderate | Deu 15:9 | коюудан көз сал | коюудан сак бол | көз сал: "cast your eye on", for taking heed
+- moderate | Deu 24:8 | Пес оорусунун жарасына көз сал. | Пес оорусунун жарасы чыкканда, сак бол. | көз сал: "cast your eye on", for taking heed
+- moderate | Jos 23:11 | жаныңарга абдан көз салгыла | өзүңөр абдан сак болгула | көз сал: "cast your eye on", for taking heed
+- moderate | 2Sa 23:4 | булутсуз таңдай, жамгырдан | булутсуз таң сыяктуу, жамгырдан | таңдай: the palate
+- moderate | 1Sa 16:21 | Ал аны абдан сүйүп калды, Дөөт анын | Шаул аны абдан жакшы көрүп калды, Дөөт анын | who loved whom not heard
+- minor | 1Sa 22:19 | Нобду да ал кылычтын | Нобду да кылычтын | "with that sword"
+- moderate | 1Ki 2:25 | ал аны урду, ал өлдү | Беная Адонияны урду, ал өлдү | who struck and who died not heard
+- serious | 1Ki 2:32 | ТЕҢИР анын канын өз башына кайтарат | ТЕҢИР ал төккөн канды анын өз башына кайтарат | the LORD brings blood on His own head
+- serious | 1Ki 2:34 | Ал чөлдөгү өз үйүндө | Жоаб чөлдөгү өз үйүндө | Benaiah was buried
+- moderate | 1Ki 2:46 | чыгып, аны урду, ал өлдү | чыгып, Шимейди урду, Шимей өлдү | who died not heard
+- moderate | 1Ki 11:4 | Анын жүрөгү атасы Дөөттүн жүрөгүндөй өзүнүн Кудай-ТЕҢИРине толук берилген болгон жок. | Анын жүрөгү, атасы Дөөттүн жүрөгү толук берилгендей, өзүнүн Кудай-ТЕҢИРине толук берилген эмес эле. | David's heart too was not wholly the LORD's
+- serious | 1Ki 11:6 | атасы Дөөттөй ТЕҢИРди толук ээрчиген жок | атасы Дөөт толук ээрчигендей ТЕҢИРди толук ээрчиген жок | like David, he did not follow the LORD fully
+- serious | 1Ki 11:33 | Анткени алар Мени таштап, сидондуктардын кудайы Аштореткө, Моабдын кудайы Кемошко жана Аммон уулдарынын кудайы Милкомго таазим кылышты. Алар Менин көзүмө туура көрүнгөндү, Менин жоболорумду жана өкүмдөрүмдү анын атасы Дөөт аткаргандай аткарып, Менин жолдорум менен жүрүшкөн жок. | Анткени алар Мени таштап, сидондуктардын кудайы Аштореткө, Моабдын кудайы Кемошко жана Аммон уулдарынын кудайы Милкомго таазим кылышты. Алар Менин жолдорум менен жүрүшкөн жок. Сулаймандын атасы Дөөт аткаргандай, алар Менин көзүмө туура көрүнгөндү, Менин жоболорумду жана өкүмдөрүмдү аткарышкан жок. | like David, they did not keep God's statutes
+- moderate | 1Ki 15:3 | Анын жүрөгү ата-бабасы Дөөттүн жүрөгүндөй өзүнүн Кудай-ТЕҢИРине толук берилген эмес эле. | Анын жүрөгү, ата-бабасы Дөөттүн жүрөгү толук берилгендей, өзүнүн Кудай-ТЕҢИРине толук берилген эмес эле. | as 11:4
+- moderate | 1Ki 22:50 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ki 8:21 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ki 8:23 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ki 8:24 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ki 11:2 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ki 12:18 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 1Ch 3:11 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ch 21:1 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ch 21:3 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ch 21:4 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ch 21:5 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ch 21:9 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ch 21:16 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ch 22:1 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ch 22:11 | Жорам | Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ki 1:17 | Жошапаттын уулу Жорам | Жошапаттын уулу Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ki 8:16 | Жошапаттын уулу Жорам | Жошапаттын уулу Жехорам | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ki 8:25 | Жорамдын уулу Ахазия | Жехорамдын уулу Ахазия | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ki 8:29 | Жорамдын уулу Ахазия | Жехорамдын уулу Ахазия | Joram of Judah and Joram of Israel not told apart by ear
+- moderate | 2Ch 22:6 | Жорамдын уулу Ахазия | Жехорамдын уулу Ахазия | Joram of Judah and Joram of Israel not told apart by ear
+- serious | 2Ki 7:17 | Падыша Кудайдын кишисине түшүп келгенде, ал айткандай, эл аны дарбазада тебелеп, ал өлдү. | Эл ал аскер башчысын дарбазада тебелеп, ал өлдү. Бул Кудайдын кишиси, падыша ага түшүп келгенде, айткандай болду. | the king was trampled to death
+- minor | 2Ki 10:17 | баарын, аны жок кылганча, өлтүрдү | баарын, аларды жок кылганча, өлтүрдү | "till he destroyed him": Ahab was long dead
+- serious | 2Ki 16:2 | Ал ата-бабасы Дөөттөй өзүнүн Кудай-ТЕҢИРинин көзүнө туура көрүнгөндү кылган жок. | Ал, ата-бабасы Дөөт кылгандай, өзүнүн Кудай-ТЕҢИРинин көзүнө туура көрүнгөндү кылган жок. | like David, he did not do right
+- moderate | 2Ki 16:3 | жолу менен жүрүп, ТЕҢИР Ысрайыл уулдарынын алдынан кууп чыккан элдердин жийиркеничтүү иштериндей кылып, ал тургай өз уулун оттон өткөрдү | жолу менен жүрүп, ал тургай өз уулун оттон өткөрүп, ТЕҢИР Ысрайыл уулдарынын алдынан кууп чыккан элдердин жийиркеничтүү иштериндей кылды | the LORD, last named, passed his own son through the fire
+- moderate | 2Ki 17:7 | Бул Ысрайыл уулдары аларды Мисир | Бул Ысрайыл уулдары өздөрүн Мисир | "аларды": others brought out of Egypt
+- serious | 2Ki 21:2 | Ал ТЕҢИР Ысрайыл уулдарынын алдынан кууп чыккан элдердин жийиркеничтүү иштериндей кылып, ТЕҢИРдин көзүнө жаман көрүнгөндү кылды. | Ал ТЕҢИРдин көзүнө жаман көрүнгөндү кылып, ТЕҢИР Ысрайыл уулдарынын алдынан кууп чыккан элдердин жийиркеничтүү иштериндей кылды. | "He, the LORD, did the abominations"
+- moderate | 2Ki 21:4 | Ал ТЕҢИР: «Мен атымды Иерусалимге коём», – деп айткан ТЕҢИРдин үйүндө курмандык чалынуучу жайларды курду. | Ал ТЕҢИРдин үйүндө курмандык чалынуучу жайларды курду. Ал үй жөнүндө ТЕҢИР: «Мен Өз атымды Иерусалимге коём», – деп айткан. | "He, the LORD, said ... built the altars"
+- moderate | 1Ch 5:10 | жагында алардын чатырларында | жагында тигилердин чатырларында | the defeated Hagrites lived in the tents
+- moderate | 1Ch 14:12 | буйрук берди, аларды отко | буйрук берди, ал кудайларды отко | the Philistines themselves were burned
+- serious | 1Ch 21:15 | Ал кыйратып жатканда, | Периште кыйратып жатканда, | God Himself destroying, and the LORD another
+- serious | 2Ch 24:22 | Ал өлүп жатканда: | Закария өлүп жатканда: | the dying king Joash says it
+- serious | 2Ch 28:1 | Ал ата-бабасы Дөөттөй ТЕҢИРдин | Ал, ата-бабасы Дөөт кылгандай, ТЕҢИРдин | like David, he did not do right
+- serious | 2Ch 28:3 | түтөтүп, ТЕҢИР Ысрайыл уулдарынын алдынан кууп чыккан элдердин жийиркеничтүү иштериндей кылып, уулдарын отто өрттөдү | түтөтүп, уулдарын отто өрттөп, ТЕҢИР Ысрайыл уулдарынын алдынан кууп чыккан элдердин жийиркеничтүү иштериндей кылды | the LORD, last named, burned his sons
+- serious | 2Ch 32:17 | Ал Ысрайылдын Кудайы | Санхериб Ысрайылдын Кудайы | Hezekiah, last named, wrote letters to revile the LORD
+- serious | 2Ch 33:2 | Ал ТЕҢИР Ысрайыл уулдарынын алдынан кууп чыккан элдердин жийиркеничтүү иштериндей кылып, ТЕҢИРдин көзүнө жаман көрүнгөндү кылды. | Ал ТЕҢИРдин көзүнө жаман көрүнгөндү кылып, ТЕҢИР Ысрайыл уулдарынын алдынан кууп чыккан элдердин жийиркеничтүү иштериндей кылды. | "He, the LORD, did the abominations"
+- moderate | 2Ch 33:4 | Ал ТЕҢИР: «Менин атым Иерусалимде түбөлүк болот», – деп айткан ТЕҢИРдин үйүндө курмандык чалынуучу жайларды курду. | Ал ТЕҢИРдин үйүндө курмандык чалынуучу жайларды курду. Ал үй жөнүндө ТЕҢИР: «Менин атым Иерусалимде түбөлүк болот», – деп айткан. | "He, the LORD, said ... built the altars"
+- moderate | 2Ch 36:8 | иштер жана анда табылгандын баары | иштер жана анын өзүнөн табылгандын баары | "what was found there"
+- minor | Neh 13:3 | Алар бул мыйзамды угуп, бардык аралашкан элди Ысрайылдан бөлүштү. | Эл бул мыйзамды угуп, бардык аралашкан элди Ысрайылдан бөлдү. | the Ammonites heard and separated them
+- moderate | Exo 34:32 | Ал ТЕҢИР ага Синай | Муса ТЕҢИР өзүнө Синай | "He, the LORD"
+- serious | 2Ki 1:17 | Ал ТЕҢИР Илияс аркылуу айткан сөз боюнча өлдү. Анын уулу жок болгондуктан, анын ордуна Иуданын падышасы Жошапаттын уулу Жехорамдын экинчи жылында Жорам падыша болду. | Ахазия ТЕҢИР Илияс аркылуу айткан сөз боюнча өлдү. Анын уулу жок болгондуктан, анын ордуна Иуданын падышасы Жошапаттын уулу Жехорамдын экинчи жылында Жорам падыша болду. | "He, the LORD, ... died"
+- minor | Gen 2:20 | Бирок Адамга | Бирок адамга | "the man", as in the rest of the chapter
+- moderate | Gen 3:17 | Адамга Ал | Адам Атага Ал | "a man": the person Adam not heard
+- moderate | Gen 3:21 | Адамга жана | Адам Атага жана | "a man": the person Adam not heard
+- moderate | Gen 4:1 | Адам аялы | Адам Ата аялы | "a man": the person Adam not heard
+- moderate | Gen 4:25 | Адам аялы | Адам Ата аялы | "a man": the person Adam not heard
+- moderate | Gen 5:1 | Адамдын урпактарынын | Адам Атанын урпактарынын | "a man": the person Adam not heard
+- moderate | Gen 5:3 | Адам жүз отуз | Адам Ата жүз отуз | "a man": the person Adam not heard
+- moderate | Gen 5:4 | кийин Адам сегиз | кийин Адам Ата сегиз | "a man": the person Adam not heard
+- moderate | Gen 5:5 | Адамдын бүт | Адам Атанын бүт | "a man": the person Adam not heard
+- moderate | 1Ch 1:1 | Адам, Шет | Адам Ата, Шет | "a man": the person Adam not heard
+- moderate | Gen 14:13 | Ыбрам Эшколдун жана Анердин бир тууганы, амор Мамренин эмендеринин жанында жашачу. Алар Ыбрам менен | Ыбрам амор Мамренин эмендеринин жанында жашачу. Мамре Эшколдун жана Анердин бир тууганы эле, алар Ыбрам менен | Abram the brother of Eshcol and Aner
+- moderate | Gen 30:8 | эжем менен Кудайдын күрөшү менен күрөшүп | эжем менен абдан катуу күрөшүп | "wrestled with God's wrestling": not understood
+- moderate | Gen 35:7 | ага ошол жерде Кудай ачылган | ага ошол жерде Кудай аян болгон | God was opened to him
+- minor | Gen 39:9 | менден улуу эч ким жок | менден жогору турган эч ким жок | nobody older than me; it is rank
+- moderate | Gen 41:45 | Ондун ыйык | Он шаарынын ыйык | the priest of ten
+- moderate | Gen 41:50 | Ондун ыйык | Он шаарынын ыйык | the priest of ten
+- moderate | Gen 46:20 | Ондун ыйык | Он шаарынын ыйык | the priest of ten
+- moderate | Gen 49:16 | өз элин соттойт | өз элине сот болот | puts his people on trial
+- moderate | Exo 18:13 | Муса элди соттогону отурду | Муса элге сот жүргүзгөнү отурду | putting the people on trial
+- moderate | Exo 18:22 | Алар элди ар дайым соттошсун | Алар элге ар дайым сот жүргүзүшсүн | putting the people on trial
+- moderate | Exo 18:26 | Алар элди ар дайым соттошчу | Алар элге ар дайым сот жүргүзүшчү | putting the people on trial
+- moderate | Lev 15:8 | түкүрсө, ал кийимин | түкүрсө, ошол таза адам кийимин | the one who spat must wash
+- moderate | Lev 15:11 | тийсе, ал кийимин | тийсе, ошол киши кийимин | the one with the discharge must wash, not the one touched
+- moderate | Num 16:45 | Алар жүзтөмөндөн | Муса менен Арун жүзтөмөндөн | the congregation fell on their faces
+- moderate | Num 21:15 | Ар турагына | Ар шаарынын турагына | ар = honour, shame, or each
+- moderate | Num 21:28 | Моабдын Арын, | Моабдын Ар шаарын, | "devoured Moab's honour"
+- moderate | Deu 2:9 | Мен Арды Луттун | Мен Ар шаарын Луттун | ар = honour, shame
+- moderate | Deu 2:18 | чегинен, Ардан, өтөсүң | чегинен, Ар шаарынан, өтөсүң | ар = honour, shame
+- moderate | Deu 2:29 | жана Арда жашаган | жана Ар шаарында жашаган | ар = honour, shame
+- moderate | Deu 2:25 | Мен бүт асман астындагы элдерге сенден үрөй учууну жана сенден коркууну сала баштайм | Мен бүт асман астындагы элдердин үрөйүн сенден учуруп, аларга сенден коркууну сала баштайм | ungrammatical: "put the flying of fright from you"
+- moderate | Deu 7:4 | алар башка кудайларга кызмат кылышат | уулуң башка кудайларга кызмат кылып калат | the foreign daughters, not the son, will serve other gods
+- moderate | Deu 29:29 | ал эми ачылган нерселер | ал эми аян кылынган нерселер | the opened things
+- serious | Deu 11:14 | Мен, ТЕҢИР, жериңердин | Мен жериңердин | the added name goes, as ruled
+- serious | Deu 29:5 | Мен, ТЕҢИР, силерди | Мен силерди | the added name goes, as ruled
+- moderate | Deu 30:12 | Ал: „Биз үчүн асманга ким чыгып, аны бизге алып келип, биз аткарышыбыз үчүн, аны бизге угузат?“ – деп айткыдай, асманда эмес. | Ал асманда эмес, ошондуктан сен: „Биз үчүн асманга ким чыгып, аны бизге алып келип, биз аткарышыбыз үчүн, аны бизге угузат?“ – деп айтпайсың. | "He: who will go up ...": who speaks is lost, the end broken
+- moderate | Deu 30:13 | Ал: „Биз үчүн деңиздин аркы өйүзүнө ким өтүп, аны бизге алып келип, биз аткарышыбыз үчүн, аны бизге угузат?“ – деп айткыдай, деңиздин аркы өйүзүндө эмес. | Ал деңиздин аркы өйүзүндө да эмес, ошондуктан сен: „Биз үчүн деңиздин аркы өйүзүнө ким өтүп, аны бизге алып келип, биз аткарышыбыз үчүн, аны бизге угузат?“ – деп айтпайсың. | as 30:12
+- moderate | Deu 32:21 | Алар кудай болбогон менен Менин | Алар кудай эместер менен Менин | ungrammatical, stumbles
+- moderate | Deu 33:20 | Ал ургаачы арстандай | Гад ургаачы арстандай | He who enlarges Gad (God) lies like a lion
+- moderate | Jos 4:24 | Жердин бардык элдери | Жер жүзүнүн бардык элдери | the peoples of this place, not of the earth
+- minor | Jos 8:22 | Алар аларды бир да | Ысрайылдыктар аларды бир да | who struck whom not heard
+- serious | Jos 10:30 | Ал аны жана андагы | Жошуа аны жана андагы | the LORD Himself put them to the sword
+- serious | Jos 10:32 | берди, ал аны экинчи | берди, Жошуа аны экинчи | the LORD Himself put them to the sword
+- moderate | 1Sa 14:13 | Алар Жонатандын алдында | Филистирлер Жонатандын алдында | Jonathan and his armour-bearer fell
+- moderate | 1Sa 18:13 | Ал элдин алдында чыгып | Дөөт элдин алдында чыгып | Saul went out and came in before the people
+- moderate | 1Sa 20:38 | Жонатандын баласы жебелерди | Жонатандын кызматчысы болгон бала жебелерди | Jonathan's own son
+- moderate | 1Sa 20:1 | эмнеге менин жанымды издеп жүрөт | эмнеге менин жанымды алууга аракет кылып жүрөт | looking for my soul
+- moderate | 1Sa 22:23 | менин жанымды издеген сенин да жаныңды издейт | менин жанымды алууга аракет кылган сенин да жаныңды алууга аракет кылат | looking for my soul
+- moderate | 1Sa 23:15 | анын жанын издеп чыкканын | анын жанын алуу үчүн чыкканын | looking for his soul
+- moderate | 1Sa 25:29 | жаныңды издеп көтөрүлсө | жаныңды алуу үчүн көтөрүлсө | looking for your soul
+- moderate | 2Sa 4:8 | сенин жаныңды издеген душманың | сенин жаныңды алууга аракет кылган душманың | looking for your soul
+- moderate | 2Sa 16:11 | менин жанымды издейт | менин жанымды алууга аракет кылып жатат | looking for my soul
+- moderate | 1Sa 22:10 | Ал ал үчүн ТЕҢИРден | Ахимелех ал үчүн ТЕҢИРден | who enquired not heard; "ал ал"
+- moderate | 1Sa 24:5 | жүрөгү өзүн урду | жүрөгү өзүн айыптады | his heart pounded: a bodily complaint
+- moderate | 2Sa 24:10 | жүрөгү өзүн урду | жүрөгү өзүн айыптады | his heart pounded: a bodily complaint
+- moderate | 1Sa 30:16 | Ал аны алып түштү. | Ал киши Дөөттү ошол жакка баштап барды. | he took him down, off his mount
+- moderate | 1Sa 30:20 | Аларды башка малдын | Эл аларды башка малдын | David himself drives them and says it
+- serious | 2Sa 4:1 | Шаулдун уулу Абнердин Хеброндо өлгөнүн укту, анын | Шаулдун уулу Иш-Бошет Абнердин Хеброндо өлгөнүн укту. Иш-Бошеттин | Abner was Saul's son; who lost heart not heard
+- serious | 2Sa 6:2 | Ал Анын аты менен, керубдардын үстүндө отурган Аскерлер ТЕҢИРинин аты менен аталат. | Ал сандык Ысым менен, керубдардын үстүндө отурган Аскерлер ТЕҢИРинин аты менен аталат. | David is called by the LORD's name
+- moderate | 2Sa 7:15 | Бирок Мен сенин алдыңан алып салган Шаулдан мээримимди алып салгандай, андан Менин мээримим кетпейт. | Бирок Менин мээримим андан кетпейт. Мен аны сенин алдыңан алып салган Шаулдан алгандай, андан албайм. | "as I took My mercy from Saul, it will not depart": knotted, whose mercy lost
+- moderate | 2Sa 7:27 | „Мен сага үй курам“, – деп, кулуңдун кулагын ачтың | „Мен сага үй курам“, – деп, кулуңа аян кылдың | "opened his ear": revelation not heard
+- moderate | 1Ch 17:25 | кулуңа үй курарың жөнүндө анын кулагын ачтың | кулуңа үй курарыңды ага аян кылдың | "opened his ear": revelation not heard
+- moderate | 1Sa 9:15 | ТЕҢИР Шемуелдин кулагын ачып, мындай | ТЕҢИР Шемуелге аян берип, мындай | "opened his ear": revelation not heard
+- moderate | 1Sa 3:7 | сөзү ага али ачыла элек | сөзү ага али аян кылына элек | "was not opened": revelation not heard
+- moderate | 1Sa 3:21 | анткени ТЕҢИР Шилодо Шемуелге ТЕҢИРдин сөзү аркылуу Өзүн ачты | анткени ТЕҢИР Шилодо Шемуелге ТЕҢИРдин сөзү аркылуу аян болду | opened Himself
+- moderate | 2Sa 14:33 | Ал Абшаломду чакырды. Ал падышага келип | Падыша Абшаломду чакырды. Абшалом падышага келип | who summoned, who bowed
+- serious | 2Sa 18:9 | анын башы эменге илинип, ал асман | Абшаломдун башы эменге илинип, ал асман | the mule's head caught, the mule hung in the oak
+- moderate | 2Sa 18:28 | «Тынчтык!» – деп | «Баары жакшы!» – деп | "Peace and quiet!"
+- moderate | 2Ki 4:23 | Ал: «Тынчтык», – деди | Аялы: «Баары жакшы», – деди | "Quiet": all is well not heard
+- moderate | 2Ki 5:22 | Ал: «Тынч. Мырзам | Ал: «Баары жакшы. Мырзам | "Quiet"
+- moderate | 2Sa 23:21 | алып, аны өз найзасы менен өлтүрдү | алып, мисирликти анын өз найзасы менен өлтүрдү | Benaiah used his own spear
+- moderate | 1Ch 11:23 | алып, аны өз найзасы менен өлтүрдү | алып, мисирликти анын өз найзасы менен өлтүрдү | Benaiah used his own spear
+- moderate | 1Ki 3:9 | Кулуңа элиңди соттоо үчүн | Кулуңа элиңе сот жүргүзүү үчүн | putting the people on trial
+- moderate | 1Ki 3:9 | бул көп элиңди ким соттой алат | бул көп элиңе ким сот жүргүзө алат | putting the people on trial
+- moderate | 1Ki 5:3 | «Менин атам Дөөт ТЕҢИР душмандарын анын таманынын астына бергенче, аны курчап алган согуштан улам, өзүнүн Кудай-ТЕҢИРинин аты үчүн үй кура албаганын сен билесиң. | «Сен билесиң, менин атам Дөөт өзүнүн Кудай-ТЕҢИРинин аты үчүн үй кура алган жок. Анткени ТЕҢИР анын душмандарын анын таманынын астына бергенге чейин аны согуш курчап турду. | "my father David the LORD": the sentence cannot be followed
+- moderate | 1Ki 8:37 | душманы аны жериндеги шаарларында | душманы элиңди өз жериндеги шаарларында | besieges whom? whose cities?
+- moderate | 2Ch 6:28 | душмандары аларды жериндеги шаарларында | душмандары элиңди өз жериндеги шаарларында | the enemies' own cities
+- moderate | 1Ki 10:5 | анын деми калбай калды | таң калганынан деми кармалып калды | her breathing stopped: she died
+- moderate | 2Ch 9:4 | анын деми калбай калды | таң калганынан ханышанын деми кармалып калды | her breathing stopped: she (or he) died
+- moderate | 1Ki 14:16 | Ал Ысрайылды таштап берет | Ал Ысрайылды таштап коёт | "He gives Israel": to whom? unfinished
+- serious | 1Ki 22:52 | Ысрайылга күнөө кылдырган Небаттын уулу Жаробамдын | Небаттын уулу, Ысрайылга күнөө кылдырган Жаробамдын | Nebat, not Jeroboam, made Israel sin
+- serious | 2Ki 23:15 | Ысрайылга күнөө кылдырган Небаттын уулу Жаробам курган | Небаттын уулу, Ысрайылга күнөө кылдырган Жаробам курган | Nebat, not Jeroboam, made Israel sin
+- moderate | 2Ki 3:11 | Илиястын колуна суу куйган Шафаттын уулу Элиша | Шафаттын уулу, Илиястын колуна суу куйган Элиша | Shaphat poured water on Elijah's hands
+- moderate | 2Ki 18:5 | Ал Ысрайылдын Кудайы ТЕҢИРге | Хизкия Ысрайылдын Кудайы ТЕҢИРге | Nehushtan, just named, trusted in the LORD
+- moderate | 2Ki 21:24 | Бирок жердин эли Амон | Бирок Иуда жеринин эли Амон | the people of the earth
+- moderate | 2Ki 25:27 | Жехояхиндин башын түрмөдөн көтөрдү | Жехояхинге ырайым кылып, аны түрмөдөн чыгарды | "lifted his head out of the prison"
+- moderate | 1Ch 2:4 | Келини Тамар ага | Иуданын келини Тамар ага | "his" fell on Er or the LORD just named
+- moderate | 1Ch 4:9 | бир туугандарынан кадырлуу эле | бир туугандарынан кадырлуураак эле | no comparative
+- moderate | 1Ch 5:6 | Ал рубендиктердин башчысы | Беера рубендиктердин башчысы | the king of Assyria was the Reubenites' leader
+- moderate | 1Ch 6:39 | Анын тууганы Асап анын оң | Хемандын тууганы Асап анын оң | "his" fell on Israel or Levi
+- moderate | 1Ch 10:7 | кишилери алардын качканын | кишилери аскердин качканын | not heard who fled
+- moderate | 1Ch 11:14 | алар болсо талаанын | Элазар менен Дөөт болсо талаанын | the people who had just fled stood their ground
+- minor | 1Ch 17:13 | ал Мага Уул болот | ал Мага уул болот | capital given to a man, as 2Sa 7:14
+- moderate | Jdg 3:20 | Ал тактысынан турду | Падыша тактысынан турду | Ehud rose from his throne
+- moderate | Jdg 5:2 | эл өз ыктыяры менен берилгенде | эл өз ыктыяры менен чыкканда | the people surrendered voluntarily
+- moderate | Jdg 5:25 | Ал суу сурады, ал сүт берди | Сисера суу сурады, Жаел сүт берди | Jael, last named, asked for water
+- serious | Jdg 9:56 | Ошентип, Кудай Абимелехтин өзүнүн жетимиш бир тууганын өлтүрүп, атасына кылган жамандыгын кайтарды. | Абимелех өзүнүн жетимиш бир тууганын өлтүрүп, атасына жамандык кылган эле. Ошентип, Кудай ошол жамандыкты анын өзүнө кайтарды. | God killed Abimelech's seventy brothers
+- minor | Jdg 11:17 | Ал Моабдын падышасына да | Ысрайыл Моабдын падышасына да | the king of Edom sent to the king of Moab
+- moderate | Jdg 14:17 | Той болгон жети күн бою ал анын алдында ыйлады. Жетинчи күнү ал ага айтты, анткени ал аны кыстап койбоду. Ал болсо табышмакты өз элинин уулдарына айтты. | Той болгон жети күн бою аялы Шимшондун алдында ыйлады. Жетинчи күнү Шимшон ага айтты, анткени ал кыстап койбоду. Аялы болсо табышмакты өз элинин уулдарына айтты. | who told whom: Samson told his own people
+- moderate | Jdg 15:6 | анткени ал анын аялын алып, жолдошуна берип койгон | анткени тимналык Шимшондун аялын алып, анын жолдошуна берип койгон | Samson took the Timnite's wife and gave her away
+- moderate | 2Ch 28:21 | төрөлөрдөн бир бөлүгүн алып | төрөлөрдөн байлыктын бир бөлүгүн алып | not heard what he took
+- moderate | 2Ch 36:14 | ТЕҢИР Иерусалимде ыйыктаган Анын үйүн булгашты | ТЕҢИРдин Иерусалимде Өзү ыйыктаган үйүн булгашты | the LORD defiled the house He had consecrated
+- moderate | Ezr 1:3 | болсун. Ал Иудадагы | болсун. Ал киши Иудадагы | God, just named, is to go up and build
+- moderate | Ezr 1:7 | Куруш падыша да Небухаднецар Иерусалимден алып чыгып, өз кудайларынын үйүнө койгон ТЕҢИРдин үйүнүн буюмдарын алып чыкты. | Куруш падыша ТЕҢИРдин үйүнүн буюмдарын да алып чыкты. Аларды Небухаднецар Иерусалимден алып чыгып, өз кудайларынын үйүнө койгон эле. | two kings run together; who carried what is lost
+- moderate | Ezr 7:25 | бүт элди, Кудайыңдын мыйзамдарын билгендердин баарын, соттой турган сотторду | бүт элге, Кудайыңдын мыйзамдарын билгендердин баарына, сот жүргүзө турган сотторду | putting the people on trial
+- minor | Ezr 10:19 | жиберебиз деп кол беришти | жиберебиз деп кол берип убада кылышты | shook hands to send them away
+- moderate | Neh 5:10 | кызматчыларым да аларга акча | кызматчыларым да бул адамдарга акча | lending to the enemies just named
+- moderate | Est 8:7 | бердим, өзүн болсо | бердим, Хамандын өзүн болсо | Esther (last named) was hanged
+- minor | 1Ki 3:9 | Кулуңа элиңе сот жүргүзүү үчүн, жакшы менен жаманды ажыратуу үчүн уга турган жүрөк бер. Анткени Сенин бул көп элиңе ким сот жүргүзө алат?» | Элиңе сот жүргүзүү үчүн, жакшы менен жаманды ажыратуу үчүн, кулуңа уга турган жүрөк бер. Анткени Сенин бул көп элиңе ким сот жүргүзө алат?» | two datives run together (own edit)
+- minor | 1Ch 17:25 | кулуңа үй курарыңды ага | кулуң үчүн үй курарыңды ага | two datives run together (own edit)
+- moderate | 2Ch 1:10 | чоң элиңди ким соттой алат | чоң элиңе ким сот жүргүзө алат | putting the people on trial
+- moderate | 2Ch 1:11 | Менин элимди соттоо үчүн | Менин элиме сот жүргүзүү үчүн | putting the people on trial
+- moderate | 2Ch 16:6 | бүт Иуданы алып келди | бүт Иуданын элин чакырып келди | Asa captured all Judah
+- serious | 2Ch 21:10 | анткени ал ата-бабаларынын | анткени Жехорам ата-бабаларынын | Libnah had forsaken the LORD
+- moderate | 2Ch 22:12 | Ал алар менен Кудайдын | Жоаш алар менен Кудайдын | Athaliah (or Jehoshabeath) lived in hiding
+- moderate | Gen 40:3 | Жусуп камалган түрмөгө, кайтарууга койду | Жусуп камалган түрмөгө, камап койду | set them to stand guard (from _repeats)
+- moderate | Gen 40:4 | Алар кайтарууда бир канча | Алар камакта бир канча | they stood guard for some days
+- moderate | Gen 40:7 | үйүндө кайтарууда болгон | үйүндө камакта отурган | the officers on guard
+- moderate | Gen 41:10 | үйүнө кайтарууга койгон эле | үйүнө камап койгон эле | set me to stand guard
+- moderate | Gen 42:17 | үч күнгө кайтарууга койду | үч күнгө камап койду | set them to stand guard (from _repeats)
+- moderate | Gen 42:19 | бири силер кайтарууда турган үйдө камалып калсын | бири силер камалган үйдө калсын | the house where you stand guard
+- moderate | Lev 24:12 | аны кайтарууга коюшту | аны камакка алышты | set him to stand guard (from _repeats)
+- moderate | Exo 30:36 | майдалап туюп | майдалап түйүп | туюп = sensing, feeling (from _repeats)
+- moderate | Exo 32:20 | болгуча туюп | болгуча түйүп | туюп = sensing, feeling (from _repeats)
+- serious | Exo 32:10 | Эми Мени калтыр, Менин | Эми Мага тоскоол болбо, Менин | "leave Me behind" (from _repeats)
+- minor | Lev 11:18 | балык жор, | балык жору, | broken word (from _repeats)
+- moderate | Deu 32:26 | адамдардын арасынан алардын эсин өчүрөм | адамдардын арасынан алар жөнүндөгү эскерүүнү өчүрөм | wipe out their wits (from _repeats)
+- moderate | 1Ch 16:25 | Ал бардык кудайлардан үрөй учурат | Ал бардык кудайлардан артык үрөй учурат | terrifies from all gods (from _repeats)
+- moderate | 1Ki 14:2 | үчүн өзүңдү өзгөртүп | үчүн кебетеңди өзгөртүп | change yourself, for disguise (from _repeats)
+- moderate | 1Ki 20:38 | жаап, өзүн өзгөртүп | жаап, кебетесин өзгөртүп | changed himself, for disguise (from _repeats)
+- moderate | 1Ki 22:30 | падышасы өзүн өзгөртүп | падышасы кебетесин өзгөртүп | changed himself, for disguise
+- moderate | 2Ch 18:29 | падышасы өзүн өзгөртүп | падышасы кебетесин өзгөртүп | changed himself, for disguise
+- moderate | 1Sa 28:8 | Шаул өзүн өзгөртүп | Шаул кебетесин өзгөртүп | changed himself, for disguise
+- moderate | Exo 23:27 | Өзүмдүн үрөйүмдү жиберем | Менден коркууну жиберем | "I will send My own fright": God is scared
+- moderate | Lev 26:16 | Мен силерге үрөйдү, көздү | Мен силерге коркунучту, көздү | үрөй is one's own fright, not a thing sent
+- moderate | Deu 11:25 | баса турган бүт жерге силерден үрөй учууну жана силерден коркууну салат | баса турган бүт жердин элинин үрөйүн силерден учуруп, аларга силерден коркууну салат | "put the flying of fright on the land"
+- moderate | 1Sa 7:6 | Мицпада Ысрайыл уулдарын соттоду | Мицпада Ысрайыл уулдарына сот болду | putting the people on trial
+- moderate | 1Sa 7:16 | жерлерде Ысрайылды соттоочу | жерлерде Ысрайылга сот жүргүзчү | putting the people on trial
+- moderate | 1Sa 7:17 | ошол жерде Ысрайылды соттоочу | ошол жерде Ысрайылга сот жүргүзчү | putting the people on trial
+- moderate | 1Sa 8:5 | бизди соттой турган падыша | бизге сот жүргүзө турган падыша | putting the people on trial
+- moderate | 1Sa 8:6 | «Бизди соттой турган падыша | «Бизге сот жүргүзө турган падыша | putting the people on trial
+- moderate | 1Sa 8:20 | Падышабыз бизди соттойт | Падышабыз бизге сот жүргүзөт | putting the people on trial
+- moderate | Deu 16:18 | Алар элди адил өкүм менен соттошсун | Алар элге адил өкүм менен сот жүргүзүшсүн | putting the people on trial
+- minor | 1Ki 7:7 | Ал өзү соттой турган | Ал өзү сот жүргүзө турган | putting the people on trial
+- moderate | Exo 18:16 | Мен бири менен бирин соттоп | Мен алардын ортосунда сот жүргүзүп | putting the people on trial
+- moderate | 1Ki 22:30 | «Мен өзүмдү өзгөртүп | «Мен кебетемди өзгөртүп | change myself, for disguise
+- moderate | 2Ch 18:29 | «Мен өзүмдү өзгөртүп | «Мен кебетемди өзгөртүп | change myself, for disguise
+- minor | Gen 32:29 | Бирок ал: «Менин | Бирок Ал: «Менин | small letter where Jacob met God
+- minor | Num 22:32 | Мына, мен сага каршылаш болуп чыктым, анткени сенин жолуң менин алдымда | Мына, Мен сага каршылаш болуп чыктым, анткени сенин жолуң Менин алдымда | small letter for the Angel of the LORD speaking as God (as Gen 22:12)
+- minor | Num 22:33 | Эшек мени көрүп, үч жолу менден бурулуп кетти. Эгер ал менден бурулбаса, мен азыр | Эшек Мени көрүп, үч жолу Менден бурулуп кетти. Эгер ал Менден бурулбаса, Мен азыр | as 22:32
+- minor | Num 22:34 | анткени сенин мага каршы жолдо турганыңды билген жокмун. Эми эгер бул сенин көзүңө | анткени Сенин мага каршы жолдо турганыңды билген жокмун. Эми эгер бул Сенин көзүңө | as 22:32
+- minor | Num 22:35 | бирок мен сага айткан | бирок Мен сага айткан | as 22:32
+- minor | Jdg 13:16 | турсаң да, мен сенин | турсаң да, Мен сенин | as Jdg 6:22
+- minor | Jdg 13:16 | Маноах анын ТЕҢИРдин | Маноах Анын ТЕҢИРдин | as Jdg 6:22
+- minor | Jdg 13:18 | «Эмнеге менин атымды | «Эмнеге Менин атымды | as Jdg 6:22
+- minor | Jdg 13:21 | Маноах анын ТЕҢИРдин | Маноах Анын ТЕҢИРдин | as Jdg 6:22
+- minor | 1Sa 25:39 | ТЕҢИР Набалдын жамандыгын өз башына | ТЕҢИР Набалдын жамандыгын анын өз башына | on His own head
+- minor | 1Ch 22:10 | Ал Мага Уул болот | Ал Мага уул болот | capital given to a man, as 2Sa 7:14, 1Ch 28:6
+- minor | Neh 9:13 | чындык мыйзамдарды | чыныгы мыйзамдарды | "truth laws": ungrammatical
+- moderate | Num 7:18 | күнү Исахардын башчысы Цуардын уулу Нетанел өз | күнү Цуардын уулу, Исахардын башчысы Нетанел, өз | the title falls on the father
+- moderate | Num 7:24 | күнү Забулун уулдарынын башчысы Хелондун уулу Элиаб өз | күнү Хелондун уулу, Забулун уулдарынын башчысы Элиаб, өз | the title falls on the father
+- moderate | Num 7:30 | күнү Рубен уулдарынын башчысы Шедеурдун уулу Элицур өз | күнү Шедеурдун уулу, Рубен уулдарынын башчысы Элицур, өз | the title falls on the father
+- moderate | Num 7:36 | күнү Симеон уулдарынын башчысы Цуришаддайдын уулу Шелумиел өз | күнү Цуришаддайдын уулу, Симеон уулдарынын башчысы Шелумиел, өз | the title falls on the father
+- moderate | Num 7:42 | күнү Гад уулдарынын башчысы Деуелдин уулу Элиасаф өз | күнү Деуелдин уулу, Гад уулдарынын башчысы Элиасаф, өз | the title falls on the father
+- moderate | Num 7:48 | күнү Эфраим уулдарынын башчысы Аммихуддун уулу Элишама өз | күнү Аммихуддун уулу, Эфраим уулдарынын башчысы Элишама, өз | the title falls on the father
+- moderate | Num 7:54 | күнү Манаше уулдарынын башчысы Педахцурдун уулу Гамалиел өз | күнү Педахцурдун уулу, Манаше уулдарынын башчысы Гамалиел, өз | the title falls on the father
+- moderate | Num 7:60 | күнү Бенжамин уулдарынын башчысы Гидеонинин уулу Абидан өз | күнү Гидеонинин уулу, Бенжамин уулдарынын башчысы Абидан, өз | the title falls on the father
+- moderate | Num 7:66 | күнү Дан уулдарынын башчысы Аммишаддайдын уулу Ахиезер өз | күнү Аммишаддайдын уулу, Дан уулдарынын башчысы Ахиезер, өз | the title falls on the father
+- moderate | Num 7:72 | күнү Ашер уулдарынын башчысы Охрандын уулу Пагиел өз | күнү Охрандын уулу, Ашер уулдарынын башчысы Пагиел, өз | the title falls on the father
+- moderate | Num 7:78 | күнү Нафтали уулдарынын башчысы Энандын уулу Ахира өз | күнү Энандын уулу, Нафтали уулдарынын башчысы Ахира, өз | the title falls on the father
+- moderate | 1Sa 26:5 | Шаул жана анын аскер башчысы Нердин уулу Абнер жаткан | Шаул жана Нердин уулу, анын аскер башчысы Абнер жаткан | the title falls on the father
+- moderate | 2Sa 2:8 | Шаулдун аскер башчысы Нердин уулу Абнер болсо | Нердин уулу, Шаулдун аскер башчысы Абнер болсо | the title falls on the father
+- moderate | 1Sa 27:2 | Гаттын падышасы Маохтун уулу Ахишке | Маохтун уулу, Гаттын падышасы Ахишке | the title falls on the father
+- moderate | 2Sa 13:37 | Гешурдун падышасы Аммихуддун уулу Талмайга | Аммихуддун уулу, Гешурдун падышасы Талмайга | the title falls on the father
+- moderate | 2Sa 8:3 | Цобанын падышасы Рехобдун уулу Хададезерди | Рехобдун уулу, Цобанын падышасы Хададезерди | the title falls on the father
+- moderate | 2Sa 8:12 | Цобанын падышасы Рехобдун уулу Хададезердин | Рехобдун уулу, Цобанын падышасы Хададезердин | the title falls on the father
+- moderate | Num 22:4 | Моабдын падышасы Циппордун уулу Балак эле | Циппордун уулу Балак Моабдын падышасы эле | the title falls on the father
+- moderate | Est 3:10 | жүйүттөрдүн каршылашы агагдык Хаммедатанын уулу Хаманга | агагдык Хаммедатанын уулу, жүйүттөрдүн каршылашы Хаманга | the title falls on the father
+- moderate | Est 9:24 | бардык жүйүттөрдүн каршылашы агагдык Хаммедатанын уулу Хаман | агагдык Хаммедатанын уулу, бардык жүйүттөрдүн каршылашы Хаман | the title falls on the father
+- moderate | Est 9:10 | жүйүттөрдүн каршылашы Хаммедатанын уулу Хамандын | Хаммедатанын уулу, жүйүттөрдүн каршылашы Хамандын | the title falls on the father
+- moderate | Neh 11:17 | сыйынууда шүгүр айтууну баштаган Асаптын уулу Забдинин уулу Миханын уулу Маттания | Асаптын уулу Забдинин уулу Миханын уулу, сыйынууда шүгүр айтууну баштаган Маттания | the title falls on the father
+- moderate | 2Ki 15:25 | Анын аскер башчысы Ремалиянын уулу Пеках | Ремалиянын уулу, анын аскер башчысы Пеках | the title falls on the father
+- moderate | 1Ch 1:44 | анын ордуна Боцралык Зерахтын уулу Жобаб | анын ордуна Зерахтын уулу, боцралык Жобаб | the title falls on the father
+- moderate | Exo 2:10 | Бала чоңойгондо, ал аны фараондун кызына алып келди, ал анын уулу болуп калды. Ал: «Мен аны суудан тартып алдым», – деп, анын атын Муса койду. | Бала чоңойгондо, энеси аны фараондун кызына алып келди, бала анын уулу болуп калды. Фараондун кызы: «Мен аны суудан тартып алдым», – деп, анын атын Муса койду. | who brought, who adopted, who named not heard
+- minor | Exo 22:14 | өлсө, ал сөзсүз төлөсүн | өлсө, сурап алган киши сөзсүз төлөсүн | the dead animal must pay
+- moderate | Jos 11:9 | ТЕҢИР Жошуага айткандай, ал аларга ошондой кылды: алардын | Жошуа аларга ТЕҢИР өзүнө айткандай кылды: ал алардын | the LORD hamstrung the horses
+- moderate | Jos 13:14 | гана ал мурас берген жок. Ал ага айткандай | гана Муса мурас берген жок. ТЕҢИР өзү айткандай | who gave, who spoke not heard
+- moderate | Jos 15:19 | Ал ага жогорку булактарды | Калеб ага жогорку булактарды | who gave to whom not heard
+- moderate | Jos 17:4 | буйругу боюнча ал аларга | буйругу боюнча Жошуа аларга | who gave not heard
+- moderate | Jdg 4:18 | Ал ага, чатырга кирди, ал аны жууркан | Сисера анын чатырына кирди, Жаел аны жууркан | who entered, who covered whom not heard
+- moderate | Jdg 4:19 | Ал ага: «Мага ичкенге бир аз суу берчи, мен суусадым», – деди. Ал сүт чаначын ачып, ага ичирип, аны кайра жаап койду. | Сисера ага: «Мага ичкенге бир аз суу берчи, мен суусадым», – деди. Жаел сүт чаначын ачып, ага ичирип, аны кайра жаап койду. | who asked, who gave not heard
+- moderate | Jdg 4:20 | Ал ага: «Чатырдын | Сисера ага: «Чатырдын | Jael, last named, says it
+- minor | Jdg 8:14 | Ал ага Суккоттун | Жигит ага Суккоттун | who wrote for whom not heard
+- moderate | Jdg 16:8 | Ал аны алар менен байлады | Делила Шимшонду ошолор менен байлады | "he/she ... him/her with them": who bound whom not heard
+- moderate | Jdg 16:9 | Ал ага: «Шимшон, сага филистирлер келди!» – деди. Ал жаа | Делила ага: «Шимшон, сага филистирлер келди!» – деди. Шимшон жаа | the men in ambush, last named, say it
+- moderate | Jdg 19:3 | Ал аны атасынын үйүнө киргизди | Токолу аны атасынын үйүнө киргизди | he brought her into his father's house
+- moderate | Rut 2:18 | Ал тойгондон кийин | Рут өзү тойгондон кийин | the mother-in-law gave the leftovers
+- serious | 1Sa 1:7 | Ал ТЕҢИРдин үйүнө чыккан сайын, ал аны ушинтип кордочу, ал ыйлап | Ханна ТЕҢИРдин үйүнө чыккан сайын, Пенинна аны ушинтип кордочу. Ханна ыйлап | Elkanah (or the LORD) humiliated her
+- minor | 1Sa 9:25 | түшүштү, ал Шаул менен | түшүштү, Шемуел Шаул менен | who spoke with Saul not heard
+- minor | 1Sa 17:30 | Ал андан башка бирөөгө бурулуп, ошол | Дөөт андан бурулуп, башка бирөөгө ошол | "other than him": knotted
+- moderate | 2Sa 3:22 | анткени ал аны жөнөткөн, ал тынчтык | анткени Дөөт аны жөнөткөн, ал тынчтык | who sent whom not heard
+- moderate | 2Sa 3:23 | келди, ал аны жөнөттү, ал тынчтык | келди, падыша аны жөнөттү, ал тынчтык | who sent whom not heard
+- minor | 2Sa 4:7 | киргенде, ал уктоочу | киргенде, Иш-Бошет уктоочу | who lay on the bed not heard
+- minor | 2Sa 10:13 | жакындады, алар андан качышты | жакындады, арамейлер андан качышты | who fled not heard
+- moderate | 2Sa 11:4 | Ал ага келди, ал аны менен жатты. | Аял ага келди, Дөөт аны менен жатты. | who came to whom not heard
+- moderate | 2Sa 11:13 | Дөөт аны чакырып, ал анын алдында жеп-ичти, ал аны мас кылды. Кечинде ал мырзасынын кызматчылары менен өз төшөгүнө жатканы чыкты, бирок өз үйүнө түшкөн жок. | Дөөт Урийяны чакырды, ал Дөөттүн алдында жеп-ичти, Дөөт аны мас кылды. Кечинде Урийя мырзасынын кызматчылары менен өз төшөгүнө жатканы чыкты, бирок өз үйүнө түшкөн жок. | who made whom drunk not heard
+- moderate | 2Sa 13:14 | Бирок ал анын үнүн | Бирок Амнон анын үнүн | who would not listen, who was stronger not heard
+- minor | 2Sa 13:16 | Бирок ал аны уккусу | Бирок Амнон аны уккусу | who would not listen not heard
+- minor | 2Sa 13:25 | Ал аны кыстады, бирок ал баргысы келген жок, ага бата берди | Абшалом аны кыстады, бирок падыша баргысы келбей, ага бата берди | who pressed, who blessed not heard
+- minor | 2Sa 14:29 | бирок ал ага келгиси келген жок. Ал экинчи | бирок Жоаб ага келгиси келген жок. Абшалом экинчи | who refused not heard
+- moderate | 1Ki 11:10 | бирок ал ТЕҢИР буйруганды | бирок Сулайман ТЕҢИР буйруганды | who did not keep it not heard
+- moderate | 1Ki 11:18 | Ал ага үй берип | Фараон Хададга үй берип | who gave to whom not heard
+- minor | 1Ki 11:19 | Ал ага өз аялынын | Фараон ага өз аялынын | who gave to whom not heard
+- moderate | 1Ki 13:19 | Ал аны менен кайтып | Кудайдын кишиси аны менен кайтып | the old prophet, last named, went back and ate
+- moderate | 1Ki 17:11 | Ал алып келүүгө баратканда, ал аны чакырып | Аял алып келүүгө баратканда, Илияс аны чакырып | who called whom not heard
+- moderate | 1Ki 17:19 | Ал аны анын койнунан | Илияс баланы анын койнунан | who took whom not heard
+- minor | 1Ki 18:7 | Ал аны таанып | Обадия аны таанып | Elijah fell on his face
+- moderate | 1Ki 19:19 | Ал алдында он эки | Элиша алдында он эки | Elijah was ploughing
+- moderate | 1Ki 19:20 | Ал өгүздөрдү таштап | Элиша өгүздөрдү таштап | who left the oxen not heard
+- moderate | 1Ki 20:33 | ага чыкты, ал аны арабага | ага чыкты, Ахап аны арабага | who took whom up not heard
+- moderate | 2Ki 1:9 | Ал ага элүү башыны анын элүү кишиси менен жиберди. Ал ага чыкты. Мына, Илияс тоонун чокусунда отурган экен. Ал ага: «Кудайдын кишиси, падыша: „Түш“, – деп айтты», – деди. | Падыша ага элүү башыны анын элүү кишиси менен жиберди. Элүү башы ага чыкты. Мына, Илияс тоонун чокусунда отурган экен. Элүү башы ага: «Кудайдын кишиси, падыша: „Түш“, – деп айтты», – деди. | three different men all "ал"
+- minor | 2Ki 1:11 | жиберди. Ал ага: | жиберди. Элүү башы ага: | the king says it himself
+- moderate | 2Ki 1:16 | Ал ага мындай деди | Илияс падышага мындай деди | the angel or the king speaks
+- moderate | 2Ki 3:27 | Ал анын ордуна падыша боло турган тун уулун алып | Моабдын падышасы өз ордуна падыша боло турган тун уулун алып | whose son was offered not heard
+- moderate | 2Ki 4:6 | Ал ага: «Мындан ары | Уулу ага: «Мындан ары | who answers not heard
+- moderate | 2Ki 4:12 | Ал аны чакырды, ал анын алдына турду | Гехази аны чакырды, аял анын алдына турду | who called, who stood not heard
+- moderate | 2Ki 4:13 | Ал ага мындай деди: «Ага айт: | Элиша Гехазиге мындай деди: «Ага айт: | the woman, last named, speaks
+- minor | 2Ki 4:13 | Ал: «Мен өз элимдин | Аял: «Мен өз элимдин | who answers not heard
+- moderate | 2Ki 4:15 | Ал аны чакырды, ал эшикке | Гехази аны чакырды, аял эшикке | who called, who stood not heard
+- moderate | 2Ki 4:20 | Ал аны көтөрүп, энесине алып келди. Ал анын | Кызматчы аны көтөрүп, энесине алып келди. Бала анын | who carried, who died not heard
+- moderate | 2Ki 4:36 | Ал аны чакырды, ал ага келди. Ал: «Уулуңду | Гехази аны чакырды, аял ага келди. Элиша: «Уулуңду | who called, who came, who spoke not heard
+- moderate | 2Ki 5:16 | Ал аны алсын деп кыстады, бирок ал баш | Нааман аны алсын деп кыстады, бирок ал баш | who pressed whom not heard
+- moderate | 2Ki 10:15 | Ал колун берди, ал аны өзүнө | Жехонадаб колун берди, Жеху аны өзүнө | who took whom up not heard
+- moderate | 2Ki 11:3 | Ал аны менен ТЕҢИРдин | Жоаш аны менен ТЕҢИРдин | Athaliah lived in hiding in the LORD's house
+- moderate | 2Ki 11:19 | Ал падышалардын тактысына | Жоаш падышалардын тактысына | Jehoiada sat on the throne
+- moderate | 2Ki 17:32 | коюшту, алар алар үчүн | коюшту, булар алар үчүн | "they for them": who served not heard
+- minor | 1Ch 19:14 | жакындады, алар андан качышты | жакындады, арамейлер андан качышты | who fled not heard
+- moderate | 2Ch 22:11 | жашырды, ал аны өлтүргөн жок | жашырды, ошентип, Аталия аны өлтүрө алган жок | Jehoshabeath did not kill him
+- moderate | 2Ch 25:15 | Ал ага: «Эмнеге | Пайгамбар ага: «Эмнеге | the LORD Himself speaks, or not heard who
+- moderate | 2Ki 5:27 | Ал андан кардай | Гехази анын жанынан кардай | who went out leprous not heard
+- moderate | 2Ki 6:6 | Ал ага жерин көрсөттү. Ал бир жыгач | Тиги ага жерин көрсөттү. Элиша бир жыгач | who cut the stick not heard
+- moderate | 2Ki 8:14 | Ал Элишадан кетип, мырзасына келди. Ал ага: | Хазаел Элишадан кетип, мырзасына келди. Падыша ага: | who asks not heard
+- serious | 2Ki 8:15 | ал жабууну алып, сууга малып, анын жүзүнө жапты, ал өлдү | Хазаел жабууну алып, сууга малып, падышанын жүзүнө жапты, падыша өлдү | Elisha or the king covers the other's face; who died not heard
+- moderate | Num 27:18 | алып, ага колуңду кой | алып, анын үстүнө колуңду кой | кол кой = sign
+- moderate | Num 27:23 | ал ага колдорун коюп, ага тапшырма | Муса анын үстүнө колдорун коюп, ага тапшырма | кол кой = sign; who laid hands not heard
+- moderate | Deu 34:9 | Муса ага колдорун койгон | Муса анын үстүнө колдорун койгон | кол кой = sign
+- moderate | Num 8:10 | колдорун левиликтерге коюшсун | колдорун левиликтердин үстүнө коюшсун | кол кой = sign
+- minor | Gen 24:36 | төрөдү, ал ага болгонунун | төрөдү, кожоюнум ага болгонунун | Sarah gave him all
+- minor | 1Sa 20:1 | алууга аракет кылып жүрөт | алмакчы болуп жүрөт | one wording with OT2: жанын алмакчы болуу
+- minor | 1Sa 22:23 | жанымды алууга аракет кылган сенин да жаныңды алууга аракет кылат | жанымды алмакчы болгон сенин да жаныңды алмакчы болот | one wording with OT2: жанын алмакчы болуу
+- minor | 2Sa 4:8 | алууга аракет кылган душманың | алмакчы болгон душманың | one wording with OT2: жанын алмакчы болуу
+- minor | 2Sa 16:11 | алууга аракет кылып жатат | алмакчы болуп жатат | one wording with OT2: жанын алмакчы болуу
+- minor | Exo 4:19 | алууга аракет кылган | алмакчы болгон | one wording with OT2: жанын алмакчы болуу
+- moderate | Lev 9:22 | Арун элге колдорун көтөрүп, аларга | Арун колдорун элге карай жайып, аларга | raised his hands against the people
+- minor | 1Ki 2:30 | келип, ага: «Падыша: „Чык“, – деп айтты», – деди. Ал: «Жок | келип, Жоабга: «Падыша: „Чык“, – деп айтты», – деди. Жоаб: «Жок | who refuses not heard
+- minor | 2Ch 22:11 | жашырды, ошентип, Аталия аны | жашырды, Аталия аны | own edit smoothed
+- minor | 2Ki 25:27 | Жехояхинге ырайым кылып, аны түрмөдөн | Жехояхиндин башын көтөрүп, аны түрмөдөн | as Jer 52:31 now
+- moderate | Num 20:10 | чогултушту. Ал аларга: | чогултушту. Муса аларга: | who of the two spoke not heard
+- minor | Num 22:41 | Ал ал жерден элдин | Балаам ал жерден элдин | who saw the people not heard
+- moderate | Num 23:6 | Ал ага кайтып келди. Мына, ал Моабдын | Балаам ага кайтып келди. Мына, Балак Моабдын | who came, who stood not heard
+- moderate | Num 23:17 | Ал ага келди. Мына, ал Моабдын | Балаам ага келди. Мына, Балак Моабдын | who came, who stood not heard

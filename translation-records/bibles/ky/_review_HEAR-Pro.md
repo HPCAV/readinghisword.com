@@ -1,0 +1,22 @@
+- moderate | Pro 1:32 | алардын кайтышы | алардын баш тартышы | their passing away (or coming back) kills them
+- moderate | Pro 5:21 | ал анын бардык | Ал анын бардык | small letter for God: the man examines his own paths
+- moderate | Pro 6:26 | бир сындырым нанга жетет, ал эми күйөөлүү аял кымбат жанды аңчылык кылат | бир сындырым нанга зар болуп калат, ал эми күйөөлүү аял кымбат жанга аңчылык кылат | through a harlot a man gets a piece of bread; object of the hunting ungrammatical
+- moderate | Pro 7:8 | Ал анын бурчунун | Ал ошондой аялдын бурчунун | the youth passes his own corner and goes to his own house
+- minor | Pro 7:22 | жазага тузакка түшкөн акылсыздай | жазага кишенделип бараткан акылсыздай | two datives in a row, not understood
+- minor | Pro 7:23 | жебе өтүн | жебе боорун | gall instead of liver
+- minor | Pro 8:5 | жүрөктү түшүнгүлө | жүрөгүңөргө түшүнүк алгыла | understand the heart
+- moderate | Pro 9:7 | өзүнө так алат | өзүнө так түшүрөт | gets himself a throne
+- minor | Pro 9:13 | Акылсыздык аял | Акылсыздык деген аял | two nouns side by side
+- moderate | Pro 9:18 | экенин ал билбейт | экенин чакырылган киши билбейт | the woman who has just spoken does not know
+- minor | Pro 10:30 | Адил түбөлүккө солкулдабайт | Адил эч качан солкулдабайт | not shaken for ever (only for a time)
+- moderate | Pro 11:26 | Эгинди берүүдөн тарткан адамды | Эгинин бербей кармап турган адамды | the man who pulled from giving grain
+- minor | Pro 19:18 | жаныңды аны өлтүрүүгө көтөрбө | аны өлтүрүүнү көздөбө | lift your soul to kill him
+- moderate | Pro 20:2 | Падышанын үрөйү арстандын | Падыша салган үрөй арстандын | the king's own fright
+- moderate | Pro 20:10 | Ар кандай тараза таштары, ар кандай өлчөмдөр | Эки башка тараза ташы, эки башка өлчөм | every kind of weight and measure is an abomination
+- moderate | Pro 20:23 | Ар кандай тараза таштары | Эки башка тараза ташы | every kind of weight is an abomination
+- moderate | Pro 21:28 | ал эми уккан адам дайыма сүйлөйт | ал эми уккан адамдын сөзү түбөлүк калат | the man who listens is always talking
+- moderate | Pro 23:2 | тамагыңа бычак | кекиртегиңе бычак | put a knife to your food
+- moderate | Pro 23:7 | ал жанында кандай эсептесе, ошондой | ал ичинде кандай ойлосо, өзү ошондой | as he reckons beside him
+- moderate | Pro 23:35 | Мен аны дагы издейм». | Мен аны дагы издейм», – дейсиң. | no speaker: the father seems to have been beaten
+- minor | Pro 26:18 | Оттуу жебелерди, жебелерди | Жалындаган чычалаларды, жебелерди | arrows, arrows: a slip of the reader
+- minor | Pro 8:34 | эшиктеримдин жаактарын | эшиктеримдин кашектерин | "jaws" of the doors; doorpost is кашек in Exodus

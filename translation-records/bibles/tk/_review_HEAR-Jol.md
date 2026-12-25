@@ -1,0 +1,3 @@
+- moderate | Jol 1:1 | Petuwel ogly Ýoele gelen Rebbiň sözi | Rebbiň Petuwel ogly Ýoele gelen sözi | "the word of the LORD who came to Joel"
+- moderate | Jol 3:21 | olaryň jezasyz goýan ganyny | olaryň henize çenli jezasyz galan ganyny | "the blood they themselves left unpunished"
+- moderate | Jol 1:1 | Rebbiň Petuwel ogly Ýoele gelen sözi | Petuwel ogly Ýoele Rebbiň sözi geldi | own first cure reshaped to match Hos, Mic, Zep

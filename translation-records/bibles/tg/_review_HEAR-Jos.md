@@ -1,0 +1,20 @@
+- Moderate | Jos 1:5 | туро намегузорам | туро танҳо намегузорам | I will not let you
+- Moderate | Jos 2:1 | ва он ҷо хобиданд | ва он ҷо шаб монданд | the spies slept with the prostitute
+- Moderate | Jos 5:7 | ки ӯ ба ҷои | ки Ӯ ба ҷои | small letter: Joshua raised up the sons, not the LORD
+- Moderate | Jos 6:25 | Еҳӯшуаъ зинда монд | Еҳӯшуаъ зинда гузошт | Joshua stayed alive
+- Minor | Jos 8:22 | ва онҳо дар миёни Исроил монданд | ва мардони Ай дар миёни Исроил монданд | which "they" were surrounded?
+- Minor | Jos 19:47 | ба номи падари худ Дон Дон номиданд | ба номи Дон, падари худ, Дон номиданд | "Dan Dan"
+- Moderate | Jos 22:20 | Ва ӯ танҳо барои ноадолатии худ намурд | Ва на танҳо ӯ барои ноадолатии худ мурд | he died not only for his own sin (but for others')
+- Minor | Jos 23:5 | худаш онҳоро | Худаш онҳоро | small letter for God
+- Moderate | Jos 23:15 | ҳамаи суханони бадро бар | ҳамаи балоҳоеро, ки гуфтааст, бар | the LORD brings bad words, abuse
+- Moderate | Jos 24:20 | ба шумо бадӣ мекунад | бар шумо бало меоварад | God does wickedness to them
+- Moderate | Jos 24:23 | «Ва акнун | Ва ӯ гуфт: «Ва акнун | no speaker: the people's answer runs on into Joshua's command
+- Moderate | Jos 9:2 | то якдилона бо Еҳӯшуаъ ва Исроил биҷанганд | то бар зидди Еҳӯшуаъ ва Исроил якдилона биҷанганд | "of one mind with Joshua and Israel": the enemy kings heard as allies
+- Minor | Jos 10:28 | зад; онҳо ва ҳар ҷонеро | зад; онҳоро ва ҳар ҷонеро | "they" heard as the doers
+- Minor | Jos 11:8 | дод, ва онҳо онҳоро зада | дод, ва онҳоро зада | "they them": who struck whom?
+- Minor | Jos 13:3 | панҷ ҳокими фалиштиён: Ғазза | панҷ ҳокими фалиштиён: ҳокимони Ғазза | five rulers named Gaza, Ashdod ...
+- Moderate | Jos 13:22 | Билъом писари Баӯри фолбинро | Билъоми фолбин писари Баӯрро | Beor, the father, was the diviner
+- Moderate | Jos 19:50 | Мувофиқи амри Парвардигор шаҳреро, ки ӯ талаб кард, Тимнат-Сераҳро дар кӯҳистони Эфроим, ба ӯ доданд | Шаҳреро, ки ӯ талаб кард, Тимнат-Сераҳро дар кӯҳистони Эфроим, мувофиқи амри Парвардигор ба ӯ доданд | the city that the LORD asked for
+- Serious | Jos 22:25 | Ва фарзандони шумо фарзандони моро аз тарси Парвардигор бозмедоранд | Ва фарзандони шумо намегузоранд, ки фарзандони мо аз Парвардигор тарсанд | "out of fear of the LORD they hold our children back": piety instead of making them stop fearing him
+- Minor | Jos 17:2 | Инҳо писарони мардинаи Менашше | Инҳо фарзандони мардинаи Менашше | "male sons"
+- Minor | Jos 22:16 | , то имрӯз бар зидди | , то ки имрӯз бар зидди | "until today you rebel" for "so as to rebel today"

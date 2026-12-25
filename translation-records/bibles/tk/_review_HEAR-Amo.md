@@ -1,0 +1,3 @@
+- serious | Amo 2:4 | Ata-babalarynyň yzyna düşen ýalan hudaýlary | Ata-babalarynyň eýeren ýalan hudaýlary | "the false gods that followed after their fathers" (reversed)
+- minor | Amo 1:5 | Beýt-Edenden hasa göterýäni | Beýt-Edenden patyşa hasasyny göterýäni | "the one carrying a walking stick" (sceptre; so Zec 10:11)
+- minor | Amo 1:8 | Aşkelondan hasa göterýäni | Aşkelondan patyşa hasasyny göterýäni | "the one carrying a walking stick"

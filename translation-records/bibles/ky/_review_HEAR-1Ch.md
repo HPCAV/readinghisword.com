@@ -1,0 +1,16 @@
+- Minor | 1:46 | Моаб талаасында мидиандыктарды талкалаган Бедаддын уулу Хадад | Бедаддын уулу, Моаб талаасында мидиандыктарды талкалаган Хадад | Bedad, not Hadad, defeated Midian
+- Moderate | 4:19 | Нахамдын карындашы болгон Ходиянын аялынын уулдары | Нахамдын карындашынын, Ходиянын аялынын, уулдары | Hodiah himself was Naham's sister
+- Moderate | 5:20 | Аларга каршы аларга жардам берилди, ажарлыктар жана алар менен | Тигилерге каршы аларга жардам берилди, ажарлыктар жана тигилер менен | "against them to them help was given": the two sides could not be told apart
+- Moderate | 5:21 | Алар алардын малын: элүү миң төө, эки жүз элүү миң кой, эки миң эшек жана жүз миң | Алар тигилердин малын: элүү миң төө, эки жүз элүү миң кой, эки миң эшекти олжолоп, жүз миң | the 100,000 people were counted among the livestock
+- Serious | 5:22 | Көбү өлтүрүлүп кулашты, анткени согуш Кудайдан эле. Алар сүргүнгө чейин алардын | Тигилердин көбү өлтүрүлүп кулашты, анткени согуш Кудайдан эле. Алар сүргүнгө чейин тигилердин | most of the Israelites, the victors, were killed
+- Minor | 6:61 | калган уулдарына, уруунун уругуна, | калган уулдарына, ошол уруунун уругунан болгондорго, | "to the tribe's clan", unclear
+- Moderate | 8:8 | балдуу болду | балалуу болду | "became honeyed" for "had children"
+- Moderate | 10:14 | Ошондуктан ал аны | Ошондуктан Ал аны | small letter where the LORD put Saul to death
+- Moderate | 13:10 | сунганы үчүн, аны урду | сунганы үчүн, ТЕҢИР аны урду | Uzzah reached out and struck it: no one named as striking
+- Moderate | 13:11 | Уззаны жарып салганы | Уззага кол салганы | the LORD cut Uzzah open (now as Exo 19:22)
+- Moderate | 15:13 | бизди жарып салды | бизге кол салды | the LORD cut us open
+- Moderate | 15:29 | Дөөт падыша бийлеп, ойноп | Дөөт падыша секирип бийлеп, ойноп | "King David ruling": бийлөө is both rule and dance (now as 2Sa 6:16)
+- Serious | 19:4 | аларды кырып, кийимдерин | алардын сакалын кырып, кийимдерин | Hanun slaughtered David's servants
+- Serious | 21:15 | жамандыктан кайтып | кырсыктан кайтып | the LORD turned from wickedness (now as Jer 26, Jon 3:10)
+- Moderate | 26:16 | Сакчылар сакчыларга каршы турушту | Сакчылар сакчылардын маңдайында турушту | the guards fought the guards
+- Moderate | 28:21 | сенин бардык сөздөрүңдө | сенин бардык сөздөрүңө баш иет | "all the people are in all your words", meaningless

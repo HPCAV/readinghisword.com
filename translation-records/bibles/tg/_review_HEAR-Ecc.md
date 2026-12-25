@@ -1,0 +1,20 @@
+- moderate | Ecc 2:16 | ёди ҳаким бо аблаҳ то абад намемонад | ёди ҳаким, мисли ёди аблаҳ, то абад намемонад | the wise man's memory does not stay with the fool
+- moderate | Ecc 2:24 | ва ҷони худро дар меҳнаташ некӣ нишон диҳад | ва ба ҷони худ дар меҳнаташ некӣ нишон диҳад | two objects; shows himself off as good
+- moderate | Ecc 4:1 | ва аз дасти ситамгаронашон қувват меояд | ва қувват дар дасти ситамгаронашон аст | the oppressed get strength from their oppressors
+- moderate | Ecc 5:3 | хоб аз корҳои бисёр меояд | хоб дидан аз корҳои бисёр меояд | sleep, not a dream, comes from much work
+- minor | Ecc 5:8 | Агар ситами камбағал ва поймолшавии инсоф ва адолатро дар вилоят бубинӣ | Агар дар вилоят ситам бар камбағал ва поймолшавии инсоф ва адолатро бубинӣ | oppression done by the poor man
+- moderate | Ecc 5:11 | Вақте ки некӣ меафзояд | Вақте ки неъмат меафзояд | when kindness grows, its eaters grow
+- moderate | Ecc 5:14 | дар кори бад нобуд мешавад | дар кори нобарор нобуд мешавад | wealth lost through a wicked deed
+- moderate | Ecc 6:3 | бачаи афтода аз ӯ беҳтар аст | бачае ки мурда ба дунё омадааст, аз ӯ беҳтар аст | a child that has fallen down is better off
+- moderate | Ecc 6:10 | маълум аст, ки ӯ инсон аст | маълум аст, ки инсон чист | "it is known that he is a man": who?
+- minor | Ecc 7:8 | пурсабри рӯҳ аз мағрури рӯҳ беҳтар аст | рӯҳи пурсабр аз рӯҳи мағрур беҳтар аст | word-for-word, not Tajik
+- moderate | Ecc 7:14 | дар рӯзи бадӣ андеша кун | дар рӯзи мусибат андеша кун | the day of wickedness, which God also made
+- moderate | Ecc 8:2 | даҳони подшоҳро нигоҳ дор | амри подшоҳро нигоҳ дор | hold the king's mouth shut
+- moderate | Ecc 8:9 | барои бадии ӯ ҳукмронӣ мекунад | ба зарари ӯ ҳукмронӣ мекунад | rules over him because of his wickedness
+- moderate | Ecc 8:16 | касе на рӯз ва на шаб бо чашмонаш хобро намебинад | на рӯз ва на шаб хоб ба чашмони кас намеояд | nobody has dreams, day or night
+- moderate | Ecc 9:9 | Бо зане ки дӯст медорӣ | Бо зани худ, ки дӯсташ медорӣ | with any woman you love
+- serious | Ecc 9:9 | ки ӯ зери офтоб ба ту додааст | ки Худо зери офтоб ба ту додааст | the woman gave you the days of your life (small letter where God is meant)
+- moderate | Ecc 9:15 | ӯ шаҳрро бо ҳикмати худ раҳо кард | ӯ шаҳрро бо ҳикмати худ наҷот дод | he left the city
+- minor | Ecc 10:15 | Меҳнати аблаҳон ӯро хаста | Меҳнати аблаҳ ӯро хаста | tires whom? plural fools, then "him"
+- minor | Ecc 11:9 | ва дар дидаи чашмони худ бирав | ва аз пайи он чи чашмонат мебинад, бирав | "go in the eye of your eyes"
+- minor | Ecc 12:10 | он чи ростӣ навишта | он чи ба ростӣ навишта | case ending missing

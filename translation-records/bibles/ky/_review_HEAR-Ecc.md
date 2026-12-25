@@ -1,0 +1,6 @@
+- moderate | Ecc 5:1 | Акылсыздар курмандык чалганча, угуу үчүн жакында, анткени | Акылсыздардын курмандык чалганынан көрө, угуу үчүн жакындаган жакшы, анткени | "until fools offer sacrifice, come near to listen" (чалганча)
+- moderate | Ecc 5:14 | ал уул төрөйт, бирок | ал уулдуу болот, бирок | a man gives birth to a son
+- moderate | Ecc 6:3 | жүз бала төрөп, көп | жүз балалуу болуп, көп | a man gives birth to a hundred children
+- moderate | Ecc 7:26 | бул – аял, ал – тузак, анын жүрөгү | бул – тузак болгон аял, анын жүрөгү | woman as such is worse than death
+- moderate | Ecc 9:5 | анткени алардын эси унутулду | анткени алар жөнүндөгү эскерүү унутулду | their wits (эс) were forgotten
+- moderate | Ecc 12:5 | жолдо үрөй бар | жолдо коркунуч бар | үрөй (one's own fright) lying on the road

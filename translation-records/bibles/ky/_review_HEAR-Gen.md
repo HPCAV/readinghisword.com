@@ -1,0 +1,30 @@
+- Minor | Gen 1:26 | өз кейпибизде, өз окшоштугубуз | Өз кейпибизде, Өз окшоштугубуз | small letter for God
+- Moderate | Gen 3:1 | Жылан Кудай-ТЕҢИР жараткан талаанын бардык жаныбарларынан куу эле. | Кудай-ТЕҢИР жараткан талаанын бардык жаныбарларынан жылан куу эле. | "the Serpent God-LORD" at the head of the verse
+- Moderate | Gen 3:22 | Бизден бириндей | Биздин бирибиздей | not Kyrgyz: "like his one from us"
+- Moderate | Gen 6:13 | Бардык эттин аягы | Бардык эттин акыры | "the foot/leg of all the meat came before Me"
+- Minor | Gen 7:16 | ТЕҢИР анын артынан | ТЕҢИР Нухтун артынан | "his" had no man to fall on
+- Minor | Gen 9:5 | ар бир бир тууганынан да | ар биринин бир тууганынан да | "every one brother"
+- Minor | Gen 9:10 | өз келишимимди | Өз келишимимди | small letter for God
+- Moderate | Gen 9:26 | Канаан ага кул болсун | Канаан Шемге кул болсун | Canaan a slave to the LORD, just named in the dative
+- Minor | Gen 12:18 | Сен мага эмне кылганың? | Бул мага эмне кылганың? | unfinished sentence (now as 29:25)
+- Serious | Gen 14:17 | Кедорлаомерди жана аны | Ыбрам Кедорлаомерди жана аны | the king of Sodom had defeated Kedorlaomer
+- Serious | Gen 15:6 | ал муну ага | ТЕҢИР муну ага | Abram (last subject, small letter) reckoned it to the LORD
+- Minor | Gen 15:11 | Өлүктөргө жырткыч куштар | Союлган малга жырткыч куштар | human corpses
+- Minor | Gen 18:15 | Бирок ал: | Бирок Ал: | small letter for the LORD
+- Minor | Gen 22:12 | сен менден уулуңду | сен Менден уулуңду | small letter where the LORD speaks (as 31:13)
+- Moderate | Gen 23:4 | Өлүгүмдү көмүшүм | Өлгөн аялымды көмүшүм | "to bury my own corpse"
+- Moderate | Gen 23:6 | Өлүгүңдү | Өлгөн аялыңды | "bury your corpse", like the curse өлүгүңдү көрөйүн
+- Moderate | Gen 23:8 | менин өлүгүмдү | менин өлгөн аялымды | same
+- Moderate | Gen 23:11 | өлүгүңдү көм | өлгөн аялыңды көм | same
+- Moderate | Gen 23:13 | мен өлүгүмдү | мен өлгөн аялымды | same
+- Moderate | Gen 23:15 | Өлүгүңдү көм | Өлгөн аялыңды көм | same
+- Minor | Gen 26:10 | Сен бизге эмне кылганың? | Бул бизге эмне кылганың? | unfinished sentence
+- Minor | Gen 26:18 | Ыскак анын атасы Ыбрайымдын | Ыскак атасы Ыбрайымдын | "his" = another man's father
+- Minor | Gen 29:25 | карасы, мына | караса, мына | misprint: "his black"
+- Moderate | Gen 34:5 | Жакып кызы Динаны арамдаганын укту. | Жакып кызы Динанын арамдалганын укту. | no doer: Jacob heard as the one who defiled her
+- Moderate | Gen 34:7 | анткени ал Жакыптын | анткени Шекем Жакыптын | "he" = Hamor, the last man named
+- Moderate | Gen 34:13 | анткени ал алардын | анткени Шекем алардын | "he" = Hamor, just named
+- Minor | Gen 35:10 | Ошентип, ал анын | Ошентип, Ал анын | small letter for God
+- Minor | Gen 36:33 | Боцралык Зерахтын уулу Жобаб | Зерахтын уулу боцралык Жобаб | the town fell on Zerah
+- Serious | Gen 36:35 | Моаб талаасында мидиандыктарды талкалаган Бедаддын уулу Хадад | Бедаддын уулу, Моаб талаасында мидиандыктарды талкалаган Хадад | Bedad, not Hadad, defeated Midian
+- Moderate | Gen 39:14 | ал бизди шылдыңдасын деп, бизге еврей кишини алып келиптир | ал бизге еврей кишини бизди шылдыңдасын деп алып келиптир | unclear who brought and who mocks

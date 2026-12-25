@@ -1,0 +1,4 @@
+- minor | Gal 2:8 | зеро он ки дар Петрус | зеро Он ки дар Петрус | God with a small letter: some man worked in Peter
+- minor | Gal 3:5 | Пас он ки ба шумо Рӯҳро | Пас Он ки ба шумо Рӯҳро | God with a small letter: some man (a preacher) gives the Spirit
+- minor | Gal 3:19 | ки ваъда ба ӯ дода | ки ваъда ба Ӯ дода | Christ, the Seed (3:16), with a small letter
+- minor | Gal 5:8 | аз он ки шуморо | аз Он ки шуморо | God with a small letter, heard as "from the fact that he calls you"

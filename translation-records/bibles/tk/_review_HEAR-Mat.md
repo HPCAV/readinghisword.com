@@ -1,0 +1,18 @@
+- minor | Mat 2:6 | bakjak hökümdar senden | bakjak Hökümdar senden | small letter for Christ (Mic 5:2 has the capital)
+- serious | Mat 4:2 | soň, açykdy | soň, ajykdy | "He was open" for "He was hungry" (açyk = open)
+- moderate | Mat 7:21 | "Ýa Reb, ýa Reb!" diýýänleriň hemmesi Gögüň Patyşalygyna girmez, diňe gökdäki Atamyň islegini ýerine ýetirýän girer | "Ýa Reb, ýa Reb!" diýýänleriň hemmesi däl-de, diňe gökdäki Atamyň islegini ýerine ýetirýän Gögüň Patyşalygyna girer | "none of those who say Lord, Lord will enter" (none for not all)
+- serious | Mat 8:34 | Isa garşy çykdy | Isanyň öňünden çykdy | the whole city "came out against, opposed" Jesus (went out to meet Him; idiom as 28:9)
+- serious | Mat 10:4 | Gaýratly Simun we Isa dönüklik eden Ýahuda | Gaýratly Simun we Isanyň Özüne dönüklik eden Ýahuda | "Simon and Jesus, the traitor Judas" (dative Isa = nominative in the list of names)
+- moderate | Mat 10:17 | sizi maslahatlara tabşyrarlar | sizi kazyýetlere tabşyrarlar | "hand you over to advice, consultations"
+- serious | Mat 12:1 | şägirtleri açypdylar | şägirtleri ajygypdylar | "His disciples had opened" for "were hungry"
+- serious | Mat 12:3 | ýanyndakylar açanda | ýanyndakylar ajyganda | "when they opened" for "were hungry"
+- serious | Mat 21:18 | Ol açdy | Ol ajykdy | "He opened" for "He was hungry"
+- moderate | Mat 21:10 | bütin şäher gozgalaňa gelip | bütin şäher tolgunyp | the whole city "rose in revolt"
+- serious | Mat 21:45 | Onuň öz hakynda aýdýandygyny | Onuň özleri hakda aýdýandygyny | they knew He was speaking "about Himself"
+- minor | Mat 23:21 | onda ýaşaýan bilen | onda Ýaşaýan bilen | small letter for God
+- minor | Mat 23:22 | onda oturan bilen | onda Oturan bilen | small letter for God (as Rev 4-7)
+- serious | Mat 23:35 | başlap, mukaddes öý bilen gurbanlyk sypasynyň arasynda öldüren Barahýanyň ogly Zekeriýanyň ganyna çenli ýer ýüzünde dökülen ähli dogruçyl gan siziň üstüňize geler. | başlap, Barahýanyň ogly Zekeriýanyň ganyna çenli ýer ýüzünde dökülen ähli dogruçyl gan siziň üstüňize geler. Siz ony mukaddes öý bilen gurbanlyk sypasynyň arasynda öldürdiňiz. | "the son of Barachiah who murdered between the temple and the altar"
+- serious | Mat 25:35 | Men açdym, siz | Men ajykdym, siz | "I opened" for "I was hungry"
+- serious | Mat 25:42 | Men açdym, siz | Men ajykdym, siz | "I opened" for "I was hungry"
+- moderate | Mat 25:46 | Bular ebedi jeza, dogruçyllar | Bular ebedi jeza çekmäge, dogruçyllar | "These are eternal punishment" (dative jeza = nominative)
+- serious | Mat 27:22 | atlandyrylýan Isa näme edeýin | atlandyrylýan Isany näme edeýin | "what shall I, Jesus called Christ, do?"

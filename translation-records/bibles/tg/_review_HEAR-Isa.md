@@ -1,0 +1,60 @@
+- minor | Isa 2:13 | ҳамаи арзҳои баланд ва бардошташудаи Лубнон | ҳамаи дарахтони арзи баланд ва бардошташудаи Лубнон | high petitions, not cedars
+- minor | Isa 5:17 | мисли дар чарогоҳи худ | гӯё дар чарогоҳи худ | "like in own pasture", stumbles
+- minor | Isa 5:24 | мисли пӯсида мешавад | мисли чизи пӯсида мешавад | unfinished: like rotten what?
+- minor | Isa 7:2 | Ва дили ӯ ва дили қавми ӯ | Ва дили Оҳоз ва дили қавми ӯ | David's heart trembled
+- moderate | Isa 7:13 | Ва ӯ гуфт: | Ва Ишаъё гуфт: | Ahaz, the last speaker, rebukes the house of David
+- moderate | Isa 9:1 | Дар замони пештара замини Забулун | Дар замони пештара Худо замини Забулун | no doer; falls on the cursing people of 8:21
+- moderate | Isa 9:9 | медонанд, ки бо ғурур | медонанд, онҳое ки бо ғурур | they know that they talk proudly
+- minor | Isa 9:10 | ба ҷои онҳо арз мешинонем | ба ҷои онҳо дарахти арз мешинонем | we plant earth / a petition
+- serious | Isa 11:10 | оромгоҳи Ӯ пурҷалол | ҷои оромии Ӯ пурҷалол | Christ's tomb (mausoleum) will be glorious
+- minor | Isa 13:20 | Ҳаргиз сокин намешавад, ва насл | Ҳаргиз касе дар он сокин намешавад, ва насл | it will never be still
+- moderate | Isa 14:29 | ки асои занандаи ту шикастааст | ки асое ки туро мезад, шикастааст | Philistia's own striking rod is broken
+- minor | Isa 19:8 | ба Нил шаст меандозанд | ба Нил қармоқ меандозанд | throw sixty into the Nile
+- minor | Isa 19:17 | ки ӯ бар зидди онҳо | ки Ӯ бар зидди онҳо | the LORD with a small letter
+- minor | Isa 19:20 | ва ӯ онҳоро раҳо мекунад | ва ӯ онҳоро халос мекунад | he leaves / lets go of them
+- minor | Isa 22:11 | аммо ба он ки инро кардааст, нанигаристед ва онеро | аммо ба Он ки инро кардааст, нанигаристед ва Онеро | God with a small letter
+- minor | Isa 22:21 | курти туро | куртаи туро | not the word for tunic (heard as dried curd)
+- serious | Isa 26:14 | Мурдагон зинда намешаванд, арвоҳи мурдагон намехезанд | Онҳо мурдаанд, зинда намешаванд; арвоҳи мурдагонанд, намехезанд | the dead do not come to life: denies the resurrection, against 26:19; the dead lords of 26:13 are meant
+- moderate | Isa 26:17 | мо аз ҳузури Ту будем | мо дар ҳузури Ту будем | we were from Your presence
+- moderate | Isa 27:7 | Оё ӯро мисли зарбаи зананда мезанад? Ё ӯ мисли куштори кушташудагони вай кушта шуд? | Оё Худо Исроилро чунон зад, ки занандагони ӯро зада буд? Ё Исроил чунон кушта шуд, ки душманони кушташудааш кушта шуданд? | who strikes whom, who is slain: cannot be followed
+- moderate | Isa 27:8 | ӯро дур кард | ӯро дур кардӣ | "You contended ... he removed": two doers
+- minor | Isa 28:21 | Парвардигор мисли дар кӯҳи Перосим бармехезад, мисли дар водии Ҷибъӯн ба хашм меояд | Парвардигор, чунон ки дар кӯҳи Перосим, бармехезад ва, чунон ки дар водии Ҷибъӯн, ба хашм меояд | "like in", stumbles
+- minor | Isa 28:29 | маслиҳати ӯ аҷиб аст, ҳикмати ӯ бузург | маслиҳати Ӯ аҷиб аст, ҳикмати Ӯ бузург | the LORD with small letters
+- moderate | Isa 29:22 | рӯи ӯ сафед намепарад | ранги рӯи ӯ намепарад | his face does not fly white (рӯсафед = honoured)
+- moderate | Isa 31:4 | то бар кӯҳи Сион ва бар теппаи он биҷангад | то дар кӯҳи Сион ва дар теппаи он биҷангад | the LORD fights against Mount Zion
+- serious | Isa 31:5 | муҳофизат карда, раҳо мекунад | муҳофизат карда, халос мекунад | the LORD lets go of / abandons Jerusalem
+- minor | Isa 31:9 | оташи ӯ дар Сион ва танӯри ӯ | оташи Ӯ дар Сион ва танӯри Ӯ | the LORD with small letters
+- moderate | Isa 32:18 | дар оромгоҳҳои бепарво | дар ҷойҳои оромии бехатар | My people will dwell in careless tombs
+- moderate | Isa 33:8 | аҳдро шикаст, шаҳрҳоро | вайронкунанда аҳдро шикаст, шаҳрҳоро | falls on the LORD (33:5-6): He broke the covenant, valued no man
+- moderate | Isa 34:11 | ва ӯ бар он ресмони | ва Парвардигор бар он ресмони | the raven stretches the line; small letter
+- minor | Isa 34:14 | барои худ оромгоҳ меёбад | барои худ ҷои оромӣ меёбад | finds herself a tomb
+- moderate | Isa 36:14 | зеро ки ӯ шуморо раҳо карда наметавонад | зеро ки ӯ шуморо халос карда наметавонад | Hezekiah cannot let you go
+- serious | Isa 36:15 | ҳатман моро раҳо мекунад | ҳатман моро халос мекунад | the LORD will surely abandon us
+- serious | Isa 36:18 | “Парвардигор моро раҳо мекунад” | “Парвардигор моро халос мекунад” | the LORD abandons us
+- moderate | Isa 37:12 | онҳоро раҳо карданд | онҳоро халос карданд | did their gods abandon them?
+- serious | Isa 37:36 | ва субҳи барвақт бархостанд, ва инак, ҳамаи онҳо ҷасадҳои | ва чун мардум субҳи барвақт бархостанд, инак, ҳамаи он нафарон ҷасадҳои | the 185,000 slain got up early and were corpses
+- serious | Isa 40:28 | Ӯ хаста намешавад ва намемонад | Ӯ хаста ва монда намешавад | God does not tire and does not remain
+- moderate | Isa 40:30 | хаста мешаванд ва мемонанд | хаста ва монда мешаванд | youths tire and stay behind
+- moderate | Isa 40:31 | медаванд ва намемонанд | медаванд ва монда намешаванд | they run and do not remain
+- moderate | Isa 41:14 | эй кирми Яъқуб | эй Яъқуб, эй кирм | Jacob's worm is addressed, not Jacob
+- minor | Isa 41:19 | Дар биёбон арз ва | Дар биёбон дарахти арз ва | earth / petition, not cedar
+- moderate | Isa 41:22 | то ба дил гирем | то дар дили худ ҷой диҳем | so that we take offence
+- minor | Isa 42:6 | туро дар адолат хондаам ва дасти туро мегирам ва туро нигоҳ медорам ва туро аҳди | Туро дар адолат хондаам ва дасти Туро мегирам ва Туро нигоҳ медорам ва Туро аҳди | Christ the Servant with small letters (cf. 42:1-4; 49:6-8)
+- minor | Isa 44:14 | Барои худ арзҳо мебурад | Барои худ дарахтони арз мебурад | petitions, not cedars
+- moderate | Isa 44:17 | Маро раҳо кун | Маро халос кун | let me go, to the idol
+- moderate | Isa 44:20 | ҷони худро раҳо намекунад | ҷони худро халос намекунад | he does not give up his own soul
+- serious | Isa 46:4 | Ман мебардорам ва раҳо мекунам | Ман мебардорам ва халос мекунам | God carries them and lets go / abandons them
+- minor | Isa 46:2 | борро раҳо карда | борро халос карда | they could not let go of the burden
+- moderate | Isa 46:8 | инро ба дил гиред | инро дар дили худ ҷой диҳед | take offence at this
+- minor | Isa 49:10 | он ки ба онҳо раҳм мекунад | Он ки ба онҳо раҳм мекунад | God with a small letter
+- moderate | Isa 50:2 | қуввати раҳо кардан | қуввати халос кардан | power to let go / abandon
+- moderate | Isa 51:1 | онҳое ки адолатро таъқиб мекунед | онҳое ки аз пайи адолат меравед | you who persecute righteousness
+- minor | Isa 51:9 | мисли дар рӯзҳои қадим | чунон ки дар рӯзҳои қадим | "like in", stumbles
+- moderate | Isa 52:5 | ва номи Ман ҳамеша, тамоми рӯз, куфр | ва ба номи Ман ҳамеша, тамоми рӯз, куфр | My name is called blasphemy
+- moderate | Isa 52:12 | Худои Исроил ақибдори шумост | Худои Исроил аз паси шумо посбонӣ мекунад | the God of Israel is your straggler
+- moderate | Isa 58:8 | ҷалоли Парвардигор ақибдори ту мешавад | ҷалоли Парвардигор аз паси ту посбонӣ мекунад | as 52:12
+- minor | Isa 53:7 | Ӯ ситам дида шуд ва | Ӯ ситам дид ва | ungrammatical
+- moderate | Isa 57:5 | дарахти сабз месӯзед | дарахти сабз аз шаҳват месӯзед | you are burning in a fire
+- moderate | Isa 57:13 | бутҳои ту туро раҳо кунанд | бутҳои ту туро халос кунанд | let your idols abandon you
+- minor | Isa 59:10 | мисли дар шом | гӯё дар шом | "like in", stumbles
+- minor | Isa 59:15 | дар назари ӯ бад омад | дар назари Ӯ бад омад | the LORD with a small letter

@@ -1,0 +1,32 @@
+- moderate | 1Co 1:26 | ки на бисёр мувофиқи ҷисм ҳаким ҳастанд, на бисёр тавоно, на бисёр наҷибзода | ки на бисёр касон мувофиқи ҷисм ҳаким ҳастанд, на бисёр касон тавоно, на бисёр касон наҷибзода | "not very wise, not very powerful" for "not many"
+- minor | 1Co 2:2 | ҷуз Исои Масеҳ ва Ӯро ба салиб мех кӯфташуда | ҷуз Исои Масеҳ ва ба салиб мех кӯфта шудани Ӯро | the sentence broke at "and Him crucified"
+- moderate | 1Co 2:7 | ҳикмати пинҳони Худоро дар сир мегӯем | ҳикмати пурасрор ва пинҳони Худоро мегӯем | Paul speaks secretly, behind closed doors
+- minor | 1Co 2:10 | чуқуриҳои Худоро | умқи Худоро | God's pits
+- minor | 1Co 2:14 | ва фаҳмида наметавонад | ва онҳоро фаҳмида наметавонад | cannot understand: nothing said what
+- moderate | 1Co 3:3 | ва мувофиқи одам рафтор намекунед | ва мисли одамони оддӣ рафтор намекунед | "do you not behave as decent human beings?", the opposite reproach
+- moderate | 1Co 3:4 | оё одам нестед? | оё одамони оддӣ нестед? | "are you not human?"
+- minor | 1Co 4:3 | аз ҷониби рӯзи доварии одамӣ | аз ҷониби додгоҳи одамӣ | a human Judgment Day
+- moderate | 1Co 7:3 | шавҳар ба зан қарзи худро адо кунад, ҳамчунин зан низ ба шавҳар | шавҳар нисбат ба зан вазифаи заношӯии худро адо кунад, ҳамчунин зан низ нисбат ба шавҳар | the husband is to repay money he owes his wife
+- minor | 1Co 7:9 | аз сӯхтан беҳтар | аз сӯхтан дар ҳавас беҳтар | to burn, in a fire or in hell
+- moderate | 1Co 7:28 | ва ман шуморо дареғ медорам | ва ман мехоҳам шуморо аз ин эмин дорам | "I withhold / begrudge you"
+- minor | 1Co 7:34 | ва тақсим шудааст. | ва дили ӯ тақсим шудааст. | "and is divided": who or what?
+- moderate | 1Co 7:35 | бар шумо ҳалқа андозам | бар шумо банд ниҳам | "put a ring on you", in a chapter on marriage
+- serious | 1Co 7:39 | агар шавҳар бихобад | агар шавҳар вафот кунад | a wife may marry another man when her husband goes to sleep
+- moderate | 1Co 8:5 | гарчанде ки худоёни номидашуда ҳастанд | гарчанде ки онҳое ҳастанд, ки худо номида мешаванд | "named gods exist", not "so-called"
+- moderate | 1Co 9:5 | хоҳареро чун зан бо худ гардонем | зани имондори худро бо худ гардонем | taking a sister about as a wife
+- moderate | 1Co 9:21 | барои бешариатон чун бешариат — гарчанде ки назди Худо бешариат нестам, балки зери шариати Масеҳ — то бешариатонро ба даст оварам | барои онҳое ки шариат надоранд, чун касе ки шариат надорад — гарчанде ки аз шариати Худо озод нестам, балки зери шариати Масеҳам — то онҳоеро, ки шариат надоранд, ба даст оварам | Paul became a lawless, wicked man among the lawless
+- minor | 1Co 9:27 | худам нораво гардам | худам рад карда шавам | "I become unlawful"
+- moderate | 1Co 10:4 | аз сахраи рӯҳоние | аз харсанги рӯҳоние | "desert" (саҳро, sounds alike): Christ was the desert that followed them
+- moderate | 1Co 10:4 | ва он сахра Масеҳ буд | ва он харсанг Масеҳ буд | same
+- serious | 1Co 11:30 | ва на каме хобидаанд | ва на каме ба хоби марг рафтаанд | not a few are asleep / lying down, not dead
+- moderate | 1Co 14:29 | ва дигарон фарқ кунанд | ва дигарон гуфтаҳоро бисанҷанд | "let the others be different"
+- minor | 1Co 14:38 | агар касе надонад, вай низ дониста намешавад | агар касе инро нашиносад, вай низ шинохта намешавад | "if anyone does not know, he is not known": know what?
+- moderate | 1Co 15:6 | баъзеҳо хобидаанд | баъзеҳо ба хоби марг рафтаанд | some are asleep
+- moderate | 1Co 15:18 | дар Масеҳ хобидаанд | дар Масеҳ ба хоби марг рафтаанд | those who slept in Christ perished
+- moderate | 1Co 15:20 | навбари хобидагон | навбари онҳое ки ба хоби марг рафтаанд | firstfruits of the sleepers
+- moderate | 1Co 15:24 | ба Худо ва Падар супорад | ба Худои Падар супорад | two persons, God and also the Father
+- minor | 1Co 15:27 | ба ҷуз он касест | ба ҷуз Он касест | small letter for God
+- moderate | 1Co 15:31 | ба фахри шумо қасам, эй бародарон, ки дар Масеҳ Исо Худованди мо дорам | ба он фахре қасам, эй бародарон, ки дар Масеҳ Исо Худованди мо аз шумо дорам | he swears by the Corinthians' pride
+- serious | 1Co 15:51 | на ҳама хоҳем хобид, аммо ҳама дигаргун | на ҳамаи мо ба хоби марг хоҳем рафт, аммо ҳамаи мо дигаргун | not all of us will go to sleep / lie down
+- moderate | 1Co 16:12 | ва ҳаргиз иродаи он набуд, ки акнун равад | ва ӯ ҳеҷ намехост, ки акнун равад | "it was never the will of it": whose will was not heard
+- moderate | 1Co 16:17 | камбудии шуморо инҳо пур карданд | ҷои холии шуморо инҳо пур карданд | they made good your fault

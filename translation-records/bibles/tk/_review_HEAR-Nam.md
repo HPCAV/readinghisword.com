@@ -1,0 +1,1 @@
+- moderate | Nam 1:8 | sil bilen onuň ýerini | sil bilen Ninewäniň ýerini | "his place" fell on those who take refuge in Him (v7)

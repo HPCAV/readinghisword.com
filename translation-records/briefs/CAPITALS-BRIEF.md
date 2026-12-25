@@ -13,3 +13,7 @@ Work through the file in order with Read (offset/limit), appending results as yo
 - Also capitalize: Psa 45:6-7 (the king addressed as God), Isa 61:1-3 (the one anointed), Psa 2:12.
 - Leave lower case: Deu 18:15, 18:18 (the prophet), Num 24:17, 2Sa 7:14, Psa 22, Psa 72.
 - Kyrgyz traps: "анда" = "then/there" and "ал" = "that" are not pronouns for God; "менен" is "with" (never listed); "ал жер/ал күн" = "that place/that day"; "ага" = "to him" only (also "elder brother").
+
+## Tajik (tg), Dec 25
+Same rules; read "Tajik" for "Uzbek, Kazakh and Kyrgyz". The Bible so far has every pronoun in lower case. Pronouns numbered: ӯ/вай, ту, ман/маро, худ, мо, and `он` before `ки` ("the One who": capital only where it is God or Christ himself, never for "whoever").
+Traps: *худ* belongs to the subject of its clause: "Худо Писари худро фиристод" capital, "ҳар кас худро инкор кунад" not; *худи ӯ*: both alike. *мо* "we" of Christians stays small. The psalmist's *ман* and *маро* stay small beside *Ту* of God. "ҷони ман" said by God or Christ: capital. Suffixes (-аш, -ат, -ам) are never capitalized.

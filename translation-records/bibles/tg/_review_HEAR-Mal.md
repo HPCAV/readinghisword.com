@@ -1,0 +1,1 @@
+- moderate | Mal 1:14 | ҳайвони айбдорро | ҳайвони нуқсондорро | a guilty (accused) animal

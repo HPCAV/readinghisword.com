@@ -1,0 +1,4 @@
+- moderate | Sng 1:7 | Эй ту, ки ҷони ман дӯст медорад | Эй ту, ки ҷони ман туро дӯст медорад | "you who love my soul"; the loved one unmarked
+- moderate | Sng 2:5 | маро бо себҳо тоза кунед | маро бо себҳо тароват бахшед | clean me with apples
+- moderate | Sng 5:4 | аз сӯрохӣ даровард, ва даруни ман барои ӯ ба ҷӯш омад | аз сӯрохии дар даровард, ва дилам барои ӯ ба ҷӯш омад | a bare "hole" and "my insides boiled": indecent or bodily
+- moderate | Sng 7:8 | ва бӯи бинии ту мисли себҳо | ва бӯи нафаси ту мисли себҳо | the smell of your nose

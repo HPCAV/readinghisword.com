@@ -1,0 +1,14 @@
+- moderate | Ezk 7:9 | Ошондо силер чапкан Мен, ТЕҢИР, экенимди билесиңер | Ошондо силерге сокку урган Мен, ТЕҢИР, экенимди билесиңер | "I whom you struck", or "I who galloped"
+- moderate | Ezk 9:5 | өтүп, чапкыла! | өтүп, кырып өлтүргүлө! | gallop through the city
+- moderate | Ezk 9:7 | шаарда чаап жүрүштү | шаарда элди кырып жүрүштү | they were galloping about the city
+- moderate | Ezk 9:8 | Алар чаап жатканда | Алар кырып жатканда | while they were galloping
+- minor | Ezk 11:15 | сенин бир туугандарыңа, бир туугандарыңа, сенин жакын | сенин бир туугандарыңа, өз бир туугандарыңа, сенин жакын | sounds like a slip of the reader
+- serious | Ezk 17:16 | ал өзүн падыша кылып койгон падышанын жеринде, анын антын теңсинбей, анын келишимин бузган падышанын жанында, Бабылда өлөт | ал өзүн падыша кылып койгон падышанын антын теңсинбей, келишимин бузгандыктан, ошол падышанын жеринде, анын жанында, Бабылда өлөт | the king of Babylon is the one who despised the oath and broke the covenant
+- moderate | Ezk 21:25 | булганган, кудайсыз Ысрайылдын төрөсү | Ысрайылдын булганган, кудайсыз төрөсү | Israel, not the prince, is defiled and godless
+- minor | Ezk 23:10 | аны өзүн кылыч | анын өзүн кылыч | doubled object, ungrammatical
+- minor | Ezk 31:10 | жүрөгү көтөрүлгөндүктөн | жүрөгү текебер болгондуктан | its heart was cheered or sick; pride not heard
+- minor | Ezk 34:2 | койчуларынын шору! | койчуларынын шору кургур! | unfinished: "the misery of the shepherds!"
+- moderate | Ezk 38:8 | Көп күндөн кийин сага кайрылып келишет. Акыркы жылдары сен кылычтан кайра тирилген жерге | Көп күндөн кийин сен чакырыласың. Акыркы жылдары сен кылычтан калыбына келген жерге | unnamed people come back to Gog; the land rises from the dead
+- minor | Ezk 41:17 | өлчөнгөн сүрөттөр | өлчөм менен жасалган сүрөттөр | pictures that someone had measured
+- minor | Ezk 42:14 | алар ыйык жайдан тышкы короого чыкпашы керек. Алар кызмат кылган кийимдерин ал жерге калтырышсын, анткени алар ыйык. | алар кызмат кылган кийимдерин ал жерге калтырмайынча, ыйык жайдан тышкы короого чыкпашы керек, анткени ал кийимдер ыйык. | the priests may never go out; "they are holy" falls on the priests
+- serious | Ezk 43:7 | Ал мага айтты: «Адам уулу, бул – Менин | Үйдөн сүйлөгөн Ал мага айтты: «Адам уулу, бул – Менин | the guide standing beside Ezekiel says the temple is his throne

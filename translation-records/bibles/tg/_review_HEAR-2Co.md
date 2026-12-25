@@ -1,0 +1,13 @@
+- moderate | 2Co 1:23 | ки шуморо дариғ дошта, ҳанӯз ба Қӯринтус наомадаам | ки ба шумо раҳм карда, дигар ба Қӯринтус наомадам | "begrudging you, I have not come yet", though he had been there
+- minor | 2Co 9:10 | Ва он ки ба коранда | Ва Он ки ба коранда | small letter for God
+- moderate | 2Co 11:2 | Зеро ба шумо бо рашки Худо рашк мебарам | Зеро шуморо бо рашки Худо рашк мекунам | I envy you
+- minor | 2Co 11:20 | агар касе бихӯрад | агар касе моли шуморо бихӯрад | you put up with it if someone eats
+- serious | 2Co 12:8 | ки аз ман дур шавад | ки он аз ман дур шавад | Paul begged the Lord three times to depart from him
+Second hearing (K15)
+- moderate | 2Co 10:2 | далер набошам бо он боварие ки гумон мекунам, ки ба баъзеҳо ҷуръат хоҳам кард, ки моро | маҷбур нашавам бо боварӣ он далериро нишон диҳам, ки нисбат ба баъзеҳо нишон доданӣ ҳастам, ба онҳое ки моро | "with that confidence which I suppose that I shall dare to some": no sense could be heard
+- minor | 2Co 10:13 | он ҳудуде ки Худо ба мо чун андоза тақсим кард, ки то ба шумо | он ҳудуде фахр мекунем, ки Худо ба мо чун андоза тақсим кард, то ба шумо | the sentence had no verb
+- minor | 2Co 11:20 | агар касе бигирад, | агар касе аз шумо суиистифода кунад, | "if someone takes": takes what?
+- moderate | 2Co 12:16 | аммо, маккор буда, | аммо, ба гуфтаи шумо, маккор буда, | Paul himself confesses that he is crafty and tricked them (ESV "you say")
+- minor | 2Co 13:6 | ки мо аз озмоиш нагузашта нестем | ки мо аз озмоиш гузаштаем | a double negative nobody can untangle by ear
+- moderate | 9:5 | ва баракати пештар ваъдакардаи шуморо пешакӣ омода созанд | ва он ҳадияи баракатро, ки пештар ваъда карда будед, пешакӣ омода созанд | "prepare the blessing you promised": the gift of money not heard
+- moderate | 9:13 | бо далели ин хизмат Худоро барои итоати эътирофи шумо ба Хушхабари Масеҳ ва барои саховати мушоракат ба онҳо ва ба ҳама ҷалол медиҳанд | бо далели ин хизмат онҳо Худоро ҷалол медиҳанд барои итоати эътирофи шумо ба Хушхабари Масеҳ ва барои саховати мушоракат ба онҳо ва ба ҳама | "they give glory ... to them and to all": men glorified beside God

@@ -1,0 +1,236 @@
+- minor | Mrk 1:43 | Ва Исо ба ӯ сахт таъкид карда, дарҳол ӯро равона кард | Ва Ӯ ба вай сахт таъкид карда, дарҳол вайро равона кард | added name trimmed: nobody but Jesus can be heard sending "him" away
+- moderate | Heb 8:3 | лозим буд, ки Ӯ низ чизе | лозим буд, ки ин Саркоҳин низ чизе | "he too" fell on every high priest just named, not on Christ (the capital is not heard)
+- serious | Heb 10:12 | аммо Ӯ, барои гуноҳҳо | аммо Масеҳ, барои гуноҳҳо | "but he" fell on the priest of verse 11: every priest offered one sacrifice for ever and sat down at God's right hand
+- moderate | 1Jn 3:9 | зеро тухми Ӯ дар вай | зеро насли Ӯ дар вай | тухм = egg, or coarse, of God's seed (lead's ruling)
+- moderate | 1Pe 1:23 | на аз тухми фасодпазир, балки аз безавол | на аз насли фасодпазир, балки аз насли безавол | тухм = egg, or coarse (lead's ruling)
+- moderate | Luk 13:17 | аз ҳамаи корҳои ҷалоле ки Ӯ мекард | аз ҳамаи корҳои пурҷалоле ки Ӯ мекард | "works of a glory which He did": noun for adjective
+- moderate | Luk 13:29 | Ва аз шарқ ва ғарб ва аз шимол ва ҷануб омада | Ва одамон аз шарқ ва ғарб ва аз шимол ва ҷануб омада | no subject: the prophets just named seemed to come from east and west
+- moderate | Luk 14:4 | Ва Ӯ вайро гирифта, шифо дод ва рухсат дод. | Ва Ӯ вайро гирифта, шифо дод ва ҷавоб дод, ки биравад. | "gave permission": the sending away not heard
+- moderate | Luk 14:7 | чӣ гуна ҷойҳои пешинро интихоб мекунанд | чӣ гуна ҷойҳои болоро интихоб мекунанд | пешин = former, or the noon prayer: "former places", not places of honour
+- moderate | Luk 14:8 | дар ҷои пешин нанишин | дар ҷои боло нанишин | as 14:7
+- moderate | Luk 14:9 | ва даъваткунандаи ту ва ӯ омада, ба ту гӯяд | ва он ки туро ва ӯро даъват кардааст, омада, ба ту гӯяд | "your inviter and he come": two people came
+- moderate | Luk 14:4 | ҷавоб дод, ки биравад | рухсат дод, ки биравад | (form settled) bare "gave permission"; now "let him go"
+- minor | Mat 23:6 | ҷойҳои пешин | ҷойҳои боло | as Luk 14:7, one wording
+- minor | Mrk 12:39 | ҷойҳои пешин | ҷойҳои боло | as Luk 14:7
+- minor | Luk 20:46 | ҷойҳои пешинро | ҷойҳои болоро | as Luk 14:7
+- minor | Jhn 3:13 | ҷуз он ки аз осмон | ҷуз Он ки аз осмон | small letter for the Son of Man
+- serious | Jhn 19:37 | «Ба он ки найза задаанд, хоҳанд нигарист» | «Ба Он ки Ӯро найза задаанд, хоҳанд нигарист» | "they will look at the one who speared": the soldier, not Christ, looked on (as Zec 12:10)
+- minor | Mrk 1:7 | «Баъд аз ман он меояд, ки | «Баъд аз ман Он меояд, ки | small letter for Christ
+- minor | Luk 3:16 | аммо он меояд, ки | аммо Он меояд, ки | small letter for Christ
+- moderate | Mat 5:43 | Ёри худро | Ёри наздики худро | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Mat 19:19 | ва ёри худро | ва ёри наздики худро | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Mat 22:39 | Ёри худро | Ёри наздики худро | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Mrk 12:31 | Ёри худро | Ёри наздики худро | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Mrk 12:33 | ёри худро | ёри наздики худро | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Luk 10:27 | Ёри худро | Ёри наздики худро | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Luk 10:29 | ёри ман кист | ёри наздики ман кист | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Luk 10:36 | ёри он касе | ёри наздики он касе | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Act 7:27 | ба ёри худ ситам | ба рафиқи худ ситам | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Rom 13:9 | Ёри худро | Ёри наздики худро | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Rom 13:10 | ба ёр бадӣ | ба ёри наздик бадӣ | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Rom 15:2 | ёри худро | ёри наздики худро | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Gal 5:14 | Ёри худро | Ёри наздики худро | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Eph 4:25 | бо ёри худ | бо ҳамсояи худ | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Heb 8:11 | ёри худро | ҳамсояи худро | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Jas 2:8 | Ёри худро | Ёри наздики худро | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- moderate | Jas 4:12 | ёри худро | ҳамсояи худро | ёр = beloved, sweetheart, friend, for neighbour (ruling)
+- serious | Rom 9:33 | сахраи лағзиш | харсанги лағзиш | сахра is heard as саҳро, desert: "a desert of stumbling" (ruling)
+- serious | 1Pe 2:8 | сахраи лағзиш | харсанги лағзиш | сахра is heard as саҳро, desert: "a desert of stumbling" (ruling)
+- moderate | Mat 24:22 | ҳеҷ ҷисме | ҳеҷ башаре | ҳар ҷисм = every body, every object, for all mankind (ruling)
+- moderate | Mrk 13:20 | ҳеҷ ҷисме | ҳеҷ башаре | ҳар ҷисм = every body, every object, for all mankind (ruling)
+- moderate | Luk 3:6 | ҳар ҷисм | ҳар башар | ҳар ҷисм = every body, every object, for all mankind (ruling)
+- moderate | Jhn 17:2 | бар ҳар ҷисм | бар ҳар башар | ҳар ҷисм = every body, every object, for all mankind (ruling)
+- moderate | Act 2:17 | бар ҳар ҷисм | бар ҳар башар | ҳар ҷисм = every body, every object, for all mankind (ruling)
+- moderate | Rom 3:20 | ҳеҷ ҷисм | ҳеҷ башар | ҳар ҷисм = every body, every object, for all mankind (ruling)
+- moderate | 1Co 1:29 | ҳеҷ ҷисм | ҳеҷ башар | ҳар ҷисм = every body, every object, for all mankind (ruling)
+- moderate | Gal 2:16 | ҳеҷ ҷисм | ҳеҷ башар | ҳар ҷисм = every body, every object, for all mankind (ruling)
+- moderate | 1Pe 1:24 | «Ҳар ҷисм | «Ҳар башар | ҳар ҷисм = every body, every object, for all mankind (ruling)
+- moderate | 1Co 15:39 | Ҳар ҷисм ҳамон як ҷисм нест | На ҳар ҷисм ҳамон як ҷисм аст | "every flesh is not one and the same": may be heard as "no flesh is the same"
+- moderate | Mat 27:52 | ки хобида буданд | ки ба хоби марг рафта буданд | хобидан alone = lay down, went to sleep, of a death (ruling)
+- moderate | Act 7:60 | Ва инро гуфта, хобид. | Ва инро гуфта, ба хоби марг рафт. | хобидан alone = lay down, went to sleep, of a death (ruling)
+- moderate | Act 13:36 | хобид ва ба падарони | ба хоби марг рафт ва ба падарони | хобидан alone = lay down, went to sleep, of a death (ruling)
+- moderate | Mat 12:32 | дар ин аср ва на дар асри оянда | дар ин замон ва на дар замони оянда | аср = this century, the end of the century (ruling)
+- moderate | Mat 13:22 | ин аср | ин замон | аср = this century, the end of the century (ruling)
+- moderate | Mat 13:39 | анҷоми аср | охири замон | аср = this century, the end of the century (ruling)
+- moderate | Mat 13:40 | анҷоми аср | охири замон | аср = this century, the end of the century (ruling)
+- moderate | Mat 13:49 | Дар анҷоми аср | Дар охири замон | аср = this century, the end of the century (ruling)
+- moderate | Mat 24:3 | анҷоми аср | охири замон | аср = this century, the end of the century (ruling)
+- moderate | Mat 28:20 | анҷоми аср | охири замон | аср = this century, the end of the century (ruling)
+- moderate | Mrk 4:19 | ин аср | ин замон | аср = this century, the end of the century (ruling)
+- moderate | Mrk 10:30 | дар асри оянда | дар замони оянда | аср = this century, the end of the century (ruling)
+- moderate | Luk 16:8 | ин аср | ин замон | аср = this century, the end of the century (ruling)
+- moderate | Luk 18:30 | дар асри оянда | дар замони оянда | аср = this century, the end of the century (ruling)
+- moderate | Luk 20:34 | ин аср | ин замон | аср = this century, the end of the century (ruling)
+- moderate | Luk 20:35 | ба он аср | ба он замон | аср = this century, the end of the century (ruling)
+- moderate | Rom 12:2 | ба ин аср | ба ин замон | аср = this century, the end of the century (ruling)
+- moderate | 1Co 1:20 | ин аср | ин замон | аср = this century, the end of the century (ruling)
+- moderate | 1Co 2:6 | ин аср | ин замон | аср = this century, the end of the century (ruling)
+- moderate | 1Co 2:8 | ин аср | ин замон | аср = this century, the end of the century (ruling)
+- moderate | 1Co 3:18 | ин аср | ин замон | аср = this century, the end of the century (ruling)
+- moderate | 1Co 10:11 | анҷоми асрҳо | охири замонҳо | аср = this century, the end of the century (ruling)
+- moderate | 2Co 4:4 | ин аср | ин замон | аср = this century, the end of the century (ruling)
+- moderate | Gal 1:4 | аз асри бади | аз замони бади | аср = this century, the end of the century (ruling)
+- moderate | Eph 1:21 | дар ин аср, балки дар асри оянда | дар ин замон, балки дар замони оянда | аср = this century, the end of the century (ruling)
+- moderate | Eph 2:2 | асри ин ҷаҳон | равиши ин ҷаҳон | аср = this century, the end of the century (ruling)
+- moderate | Eph 2:7 | дар асрҳои оянда | дар замонҳои оянда | аср = this century, the end of the century (ruling)
+- moderate | 1Ti 6:17 | дар асри ҳозира | дар замони ҳозира | аср = this century, the end of the century (ruling)
+- moderate | 2Ti 4:10 | асри ҳозираро | ин замони ҳозираро | аср = this century, the end of the century (ruling)
+- moderate | Tit 2:12 | дар асри ҳозира | дар замони ҳозира | аср = this century, the end of the century (ruling)
+- moderate | Heb 6:5 | асри ояндаро | замони ояндаро | аср = this century, the end of the century (ruling)
+- moderate | Heb 9:26 | анҷоми асрҳо | охири замонҳо | аср = this century, the end of the century (ruling)
+- moderate | Mat 24:15 | “нафрати харобкунанда”-ро | “чизи нафратангези харобкунанда”-ро | "a destroying hatred" for the abomination of desolation (ruling)
+- moderate | Mrk 13:14 | “нафрати харобкунанда”-ро | “чизи нафратангези харобкунанда”-ро | "a destroying hatred" for the abomination of desolation (ruling)
+- moderate | Mat 13:25 | кашкаш | алафи бегона | кашкаш is unknown to most hearers (ruling)
+- moderate | Mat 13:26 | кашкаш | алафи бегона | кашкаш is unknown to most hearers (ruling)
+- moderate | Mat 13:27 | кашкаш | алафи бегона | кашкаш is unknown to most hearers (ruling)
+- moderate | Mat 13:29 | кашкаш | алафи бегона | кашкаш is unknown to most hearers (ruling)
+- moderate | Mat 13:30 | кашкашро | алафи бегонаро | кашкаш is unknown to most hearers (ruling)
+- moderate | Mat 13:36 | Масали кашкаши киштзорро | Масали алафи бегонаи киштзорро | кашкаш is unknown to most hearers (ruling)
+- moderate | Mat 13:40 | кашкашро | алафи бегонаро | кашкаш is unknown to most hearers (ruling)
+- moderate | Mat 13:38 | ва кашкаш писарони шарир аст | ва алафи бегона писарони он шарир мебошанд | кашкаш unknown; "sons of evil" for the sons of the evil one
+- moderate | Eph 3:2 | назорати файзи Худо | нозирии файзи Худо | назорат = inspection, control, for stewardship (ruling)
+- moderate | Eph 3:9 | назорати он сир | нозирии он сир | назорат = inspection, control, for stewardship (ruling)
+- moderate | Col 1:25 | мувофиқи назорати Худо, ки | мувофиқи нозирии Худо, ки | назорат = inspection, control, for stewardship (ruling)
+- moderate | 1Ti 1:4 | ки на назорати Худоро | ки на нозирии Худоро | назорат = inspection, control, for stewardship (ruling)
+- moderate | 1Co 11:19 | мазҳабҳо | фирқаҳо | мазҳаб = a school of Islamic law, a neutral or good thing, where it is blamed (ruling)
+- moderate | Gal 5:20 | мазҳабҳо | фирқаҳо | мазҳаб = a school of Islamic law, a neutral or good thing, where it is blamed (ruling)
+- moderate | 2Pe 2:1 | мазҳабҳои | фирқаҳои | мазҳаб = a school of Islamic law, a neutral or good thing, where it is blamed (ruling)
+- moderate | Act 24:5 | мазҳаби | фирқаи | мазҳаб = a school of Islamic law, a neutral or good thing, where it is blamed (ruling)
+- moderate | Act 24:14 | мазҳаб меноманд | фирқа меноманд | мазҳаб = a school of Islamic law, a neutral or good thing, where it is blamed (ruling)
+- moderate | Act 28:22 | ин мазҳаб | ин фирқа | мазҳаб = a school of Islamic law, a neutral or good thing, where it is blamed (ruling)
+- moderate | Eph 1:21 | хоҷагӣ | ҳукмронӣ | хоҷагӣ = household, farm, for dominion (ruling)
+- moderate | Col 1:16 | хоҷагиҳо | ҳукмрониҳо | хоҷагӣ = household, farm, for dominion (ruling)
+- moderate | Act 2:21 | номи Худовандро бихонад | номи Худовандро ба ёрӣ бихонад | номро хондан = read the name (ruling)
+- moderate | Act 9:14 | номи Туро мехонанд | номи Туро ба ёрӣ мехонанд | номро хондан = read the name (ruling)
+- moderate | Act 9:21 | ин номро мехонанд | ин номро ба ёрӣ мехонанд | номро хондан = read the name (ruling)
+- moderate | Act 22:16 | номи Ӯро хонда | номи Ӯро ба ёрӣ хонда | номро хондан = read the name (ruling)
+- moderate | Rom 10:13 | номи Худовандро бихонад | номи Худовандро ба ёрӣ бихонад | номро хондан = read the name (ruling)
+- moderate | 1Co 1:2 | номи Худованди мо Исои Масеҳро мехонанд | номи Худованди мо Исои Масеҳро ба ёрӣ мехонанд | номро хондан = read the name (ruling)
+- moderate | 2Ti 2:22 | номи Худовандро мехонанд | номи Худовандро ба ёрӣ мехонанд | номро хондан = read the name (ruling)
+- serious | Act 20:29 | ки рамаро дареғ надоранд | ки ба рама раҳм намекунанд | дареғ надоштан turned the sense: did not withhold the flock / the branches
+- serious | Rom 11:21 | шохаҳои табииро дареғ надошт, туро низ дареғ нахоҳад дошт | ба шохаҳои табиӣ раҳм накард, ба ту низ раҳм нахоҳад кард | дареғ надоштан turned the sense: did not withhold the flock / the branches
+- moderate | Act 7:34 | то онҳоро раҳо кунам | то онҳоро наҷот диҳам | раҳо кардан without "from" = let go, abandon (ruling)
+- moderate | Act 23:27 | ӯро раҳо кардам | ӯро халос кардам | раҳо кардан without "from" = let go, abandon (ruling)
+- serious | Mat 1:25 | Аммо ӯро нашинохт | Аммо бо вай наздикӣ накард | "did not recognise her" / "I do not know a man": the virginity not heard (ruling)
+- serious | Luk 1:34 | дар ҳоле ки мардеро намешиносам | дар ҳоле ки бокира ҳастам | "did not recognise her" / "I do not know a man": the virginity not heard (ruling)
+- moderate | Mat 4:1 | озмуда шавад | васваса карда шавад | озмудан with the devil or sin as doer: tests, not tempts (ruling)
+- moderate | Mat 4:3 | озмоянда | васвасакунанда | озмудан with the devil or sin as doer: tests, not tempts (ruling)
+- moderate | Mrk 1:13 | озмуда мешуд | васваса карда мешуд | озмудан with the devil or sin as doer: tests, not tempts (ruling)
+- moderate | Luk 4:2 | озмуда мешуд | васваса карда мешуд | озмудан with the devil or sin as doer: tests, not tempts (ruling)
+- moderate | Luk 4:13 | ҳамаи озмоишро | ҳамаи васвасаҳоро | озмудан with the devil or sin as doer: tests, not tempts (ruling)
+- moderate | 1Co 7:5 | наозмояд | васваса накунад | озмудан with the devil or sin as doer: tests, not tempts (ruling)
+- moderate | Gal 6:1 | то ту низ озмуда нашавӣ | то ту низ ба васваса наафтӣ | озмудан with the devil or sin as doer: tests, not tempts (ruling)
+- moderate | 1Ti 6:9 | ба озмоиш ва дом | ба васваса ва дом | озмудан with the devil or sin as doer: tests, not tempts (ruling)
+- serious | Eph 5:20 | ба Худо ва Падар | ба Худои Падар | two persons heard: "God and also the Father"
+- moderate | Mrk 9:29 | ба ҳеҷ чиз берун омада | бо ҳеҷ чиз берун омада | "cannot come out to anything" (as Mat 17:21)
+- moderate | Luk 11:4 | ба озмоиш дароварда насоз | ба озмоиш набар | not a Tajik sentence (as Mat 6:13)
+- minor | Luk 12:5 | аз он битарсед, ки баъд | аз Он битарсед, ки баъд | small letter for God
+- moderate | Eph 4:17 | дар Худованд шаҳодат медиҳам, ки | дар Худованд таъкид мекунам, ки | "I testify that you do not walk": the charge lost
+- minor | Luk 17:28 | мешинонданд, бино | ниҳол мешинонданд, бино | "they were seating (people)"
+- minor | Luk 16:6 | Хатти худро | Қарзномаи худро | "take your letter/handwriting", not the bill
+- minor | Luk 16:7 | Хатти худро | Қарзномаи худро | as 16:6
+- moderate | 2Co 9:5 | ва баракати пештар ваъдакардаи шуморо пешакӣ омода созанд | ва он ҳадияи баракатро, ки пештар ваъда карда будед, пешакӣ омода созанд | "prepare the blessing you promised": the gift of money not heard
+- moderate | 2Co 9:13 | бо далели ин хизмат Худоро барои итоати эътирофи шумо ба Хушхабари Масеҳ ва барои саховати мушоракат ба онҳо ва ба ҳама ҷалол медиҳанд | бо далели ин хизмат онҳо Худоро ҷалол медиҳанд барои итоати эътирофи шумо ба Хушхабари Масеҳ ва барои саховати мушоракат ба онҳо ва ба ҳама | "they give glory ... to them and to all": men glorified beside God
+- moderate | Mrk 6:29 | Ва шогирдонаш инро шунида | Ва шогирдони Яҳё инро шунида | "his/her disciples" fell on the girl's mother or Herod just named
+- serious | Mrk 15:22 | Ва Ӯро ба ҷои Ҷолҷолто | Ва Исоро ба ҷои Ҷолҷолто | "they brought him to Golgotha ... crucified him" fell on Simon of Cyrene just named
+- serious | Mat 27:34 | ба Ӯ шароби бо заҳра | ба Исо шароби бо заҳра | the drink and the crucifixion fell on Simon of Cyrene, the last man named
+- moderate | Luk 7:31 | «Пас одамони ин | Ва Худованд гуфт: «Пас одамони ин | the Lord's words after the narrator's verses 29-30 had no speaker; the clause is in the KJV and ORIG
+- moderate | Act 16:29 | Ва ӯ чароғ талаб карда | Ва зиндонбон чароғ талаб карда | "he called for lights" fell on Paul, who had just spoken
+- serious | Rom 1:13 | ва то ҳол монеъ шудаам | ва то ҳол ба ман монеаҳо пеш омаданд | "and until now I have prevented (you)": Paul the hinderer
+- moderate | Rom 11:7 | ва дигарон сахт шуданд | ва дигарон сахтдил гардонда шуданд | "became hard, tough"; ἐπωρώθησαν is passive, and of the heart
+- moderate | Rom 14:18 | ва назди одамон санҷида | ва назди одамон маъқул | "tested before men": unfinished; approved by men not heard
+- moderate | 1Co 8:7 | Аммо ин дониш дар ҳама нест | Аммо на ҳама ин донишро доранд | "this knowledge is not in any": none for not all
+- moderate | 2Th 3:2 | зеро имон аз они ҳама нест | зеро на ҳама имон доранд | "faith belongs to no one": none for not all
+- moderate | Jhn 13:18 | Дар бораи ҳамаи шумо намегӯям | На дар бораи ҳамаи шумо мегӯям | "I speak about none of you": none for not all
+- minor | Mat 5:37 | аз шарир аст | аз он шарир аст | bare шарир = some wicked person; one form for the evil one
+- minor | Mat 6:13 | аз шарир халосӣ | аз он шарир халосӣ | as Mat 5:37
+- minor | Luk 11:4 | аз шарир халосӣ | аз он шарир халосӣ | as Mat 5:37
+- minor | Mat 13:19 | намефаҳмад, шарир омада | намефаҳмад, он шарир омада | as Mat 5:37
+- minor | Jhn 17:15 | аз шарир нигоҳ | аз он шарир нигоҳ | as Mat 5:37
+- moderate | Mat 4:19 | сайёди одамон хоҳам | моҳигири одамон хоҳам | сайёд = hunter: "hunters of men" (4:18 has моҳигир)
+- moderate | Mrk 1:17 | сайёди одамон хоҳам | моҳигири одамон хоҳам | as Mat 4:19
+- moderate | Mat 10:4 | ки Ӯро таслим кард | ки Исоро таслим кард | after "Simon the Zealot and": Judas betrayed Simon (capital not heard)
+- moderate | Mrk 3:19 | ки Ӯро таслим кард | ки Исоро таслим кард | as Mat 10:4
+- serious | Mat 12:14 | бар зидди Ӯ маслиҳат карданд | бар зидди Исо маслиҳат карданд | they plotted to destroy the man just healed
+- serious | Mrk 3:6 | бар зидди Ӯ маслиҳат карданд | бар зидди Исо маслиҳат карданд | as Mat 12:14
+- moderate | Mat 14:8 | Ва вай, ки модараш ӯро | Ва духтар, ки модараш ӯро | Herod, the last named, prompted by his mother, asks for the head
+- moderate | Mat 24:15 | хонанда бифаҳмад | ҳар кӣ инро мехонад, бифаҳмад | хонанда = pupil: "let the pupil understand"
+- moderate | Mrk 13:14 | хонанда бифаҳмад | ҳар кӣ инро мехонад, бифаҳмад | as Mat 24:15
+- moderate | Mat 27:53 | баъд аз эҳёи Ӯ аз қабрҳо | баъд аз эҳёи Исо аз қабрҳо | whose resurrection? the saints were last named
+- moderate | Mrk 1:32 | девзадагонро назди Ӯ | девзадагонро назди Исо | all the sick were brought to Simon's mother-in-law, the last person acting
+- moderate | Mrk 14:10 | то Ӯро ба онҳо таслим | то Исоро ба онҳо таслим | he went to betray the woman just praised
+- serious | Luk 1:68 | қавми Худро фидия дод | қавми Худро фидия дода, озод кард | "He gave His people as a ransom"
+- serious | Luk 24:21 | ки бояд Исроилро фидия диҳад | ки бояд Исроилро фидия дода, озод кунад | "who was to give Israel as a ransom"
+- moderate | Luk 9:33 | Ва ҳангоме ки онҳо аз Ӯ | Ва ҳангоме ки он ду мард аз Ӯ | "they" fell on Peter and his companions
+- moderate | Jhn 20:7 | ки бар сари Ӯ буд | ки бар сари Исо буд | the cloth round Simon Peter's head
+- moderate | Jhn 21:2 | ду нафари дигар аз шогирдонаш | ду нафари дигар аз шогирдони Исо | two disciples of Zebedee
+- moderate | Act 7:35 | ва ҳам фидиядиҳанда гардонда | ва ҳам озодкунанда гардонда | Moses heard as payer of a ransom; redeem of the exodus: озод кардан (ruling)
+- moderate | Act 9:27 | ва чӣ гуна дар Димишқ | ва чӣ гуна Шоул дар Димишқ | the Lord, last subject, heard preaching boldly in the name of Jesus
+- moderate | Act 15:26 | одамоне ки ҷонҳои худро барои номи Худованди мо Исои Масеҳ супурдаанд | маҳбубоне ки ҷонҳои худро барои номи Худованди мо Исои Масеҳ ба хатар гузоштаанд | the delegates, not Barnabas and Paul; and "have given up their lives", as if dead
+- minor | Act 23:15 | ки ӯро назди шумо фурорад | ки фардо ӯро назди шумо фурорад | "tomorrow" of ORIG and KJV was missing (cf. 23:20)
+- moderate | Rom 4:15 | таҷовуз ҳам нест | вайронкунии амр ҳам нест | таҷовуз = aggression, rape
+- serious | Rom 5:14 | ки монанди таҷовузи Одам гуноҳ накарда буданд, ки ӯ намунаи | ки гуноҳашон мисли вайронкунии амр аз ҷониби Одам набуд, ки ӯ намунаи | "Adam's aggression / rape"
+- moderate | Rom 9:12 | аз даъваткунанда — ба вай гуфта шуд | аз Даъваткунанда — ба Рибқо гуфта шуд | "to him" fell on the caller; capital for God
+- minor | Rom 9:18 | сахт мегардонад | сахтдил мегардонад | "makes hard, tough": the heart not heard
+- moderate | 1Co 2:15 | ҳама чизро фарқ мекунад, вале худаш аз ҷониби ҳеҷ кас фарқ карда намешавад | ҳама чизро месанҷад, вале худашро ҳеҷ кас санҷида наметавонад | "nobody can tell him apart"
+- moderate | 1Co 15:34 | Одилона ба ҳуш оед | Чунон ки бояд, ба ҳуш оед | "come to your senses justly"
+- moderate | Gal 5:10 | доварии худро хоҳад кашид | маҳкумияти худро хоҳад кашид | "will pull his judging": the penalty not heard
+- moderate | Php 2:22 | арзиши санҷидаи ӯро | арзиши санҷидаи Тимотиюсро | "his" fell on Jesus Christ, named last: Christ proved and serving with Paul
+- moderate | Php 3:13 | ба сӯи он чи дар пеш аст, дароз шуда, | ба сӯи он чи дар пеш аст, бо тамоми қувва талош карда, | дароз шудан = lie down, grow long
+- moderate | 1Ti 1:18 | то бо онҳо ҷанги некро биҷангӣ | то ба воситаи онҳо ҷанги некро биҷангӣ | "fight with (against) them", the prophecies
+- minor | Phm 1:10 | ки ӯро дар занҷирҳо ба дунё овардам | ки дар занҷирҳо падари ӯ шудам | "I gave birth to him"
+- moderate | Phm 1:22 | ба шумо бахшида шавам | ба шумо баргардонда шавам | бахшида = forgiven, or dedicated to you
+- moderate | Heb 3:6 | чун Писар бар хонаи Ӯ; ки хонаи Ӯ | чун Писар бар хонаи Ӯ гузошта шудааст; ки хонаи Ӯ | "Christ as a Son on top of His house", unfinished; in charge of (as OT2's pattern)
+- moderate | Heb 10:21 | ва Коҳини бузург бар хонаи Худо дорем | ва Коҳини бузурге дорем, ки бар хонаи Худо гузошта шудааст | "a priest on top of God's house"
+- moderate | Heb 11:5 | Ҳанӯх кӯчонда шуд, то | Ҳанӯх аз замин гирифта шуд, то | Enoch was moved house, evacuated (Gen 5:24 гирифт)
+- moderate | Heb 11:5 | Худо ӯро кӯчонд | Худо ӯро гирифт | as above
+- moderate | Heb 11:5 | аз кӯчонда шуданаш | аз гирифта шуданаш | as above
+- moderate | 1Jn 3:7 | чунон ки Ӯ одил аст | чунон ки Масеҳ одил аст | "he is righteous as he is righteous": a circle in hearing
+- minor | Rev 2:23 | ки Ман он ҳастам, ки | ки Ман Он ҳастам, ки | small letter for Christ
+- moderate | Rev 14:15 | Доси Худро фирист ва дарав | Доси Худро ба кор андоз ва дарав | "mail your sickle"
+- moderate | Rev 14:16 | доси Худро бар замин андохт | доси Худро бар замин ба кор андохт | He dropped His sickle on the ground
+- moderate | Rev 14:18 | Доси тези худро фирист ва | Доси тези худро ба кор андоз ва | as 14:15
+- moderate | Rev 14:19 | доси худро бар замин андохт ва | доси худро бар замин ба кор андохт ва | as 14:16
+- minor | Mat 5:37 | Балки сухани шумо | Аммо сухани шумо | Балки at the head = "perhaps" (pattern)
+- minor | Mat 16:11 | ? Балки аз | ? Аммо аз | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Mrk 7:25 | Балки зане | Аммо зане | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Luk 11:41 | Балки он чиро | Аммо он чиро | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Luk 12:31 | Балки Подшоҳии | Аммо Подшоҳии | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Luk 14:10 | Балки вақте | Аммо вақте | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Luk 14:13 | Балки вақте | Аммо вақте | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Luk 17:8 | Балки оё ба вай | Магар ба вай | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Jhn 16:6 | Балки азбаски | Аммо азбаски | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Jhn 19:34 | Балки яке | Аммо яке | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Act 7:43 | Балки хаймаи | Аммо хаймаи | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Act 15:11 | Балки мо имон | Аммо мо имон | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Rom 3:4 | Ҳаргиз! Балки Худо | Ҳаргиз! Аммо Худо | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Rom 3:31 | Балки шариатро | Баръакс, шариатро | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Rom 7:7 | Балки гуноҳро | Аммо гуноҳро | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Rom 7:13 | Балки гуноҳ | Аммо гуноҳ | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Rom 10:18 | Балки шунидаанд | Албатта, шунидаанд | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Rom 11:11 | Балки ба сабаби | Аммо ба сабаби | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Rom 12:20 | Балки «агар | Аммо «агар | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | 1Co 6:6 | Балки бародар | Аммо бародар | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | 1Co 6:8 | Балки худатон | Аммо худатон | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | 1Co 12:22 | Балки узвҳои | Баръакс, узвҳои | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | 1Co 12:24 | Балки Худо | Аммо Худо | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | 2Co 3:15 | Балки то имрӯз | Аммо то имрӯз | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | 2Co 11:1 | Балки ба ман | Аммо ба ман | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Php 3:8 | Балки ҳама чизро | Дар ҳақиқат, ҳама чизро | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Heb 12:22 | Балки ба кӯҳи | Аммо ба кӯҳи | Балки at the head of a sentence = "perhaps" (pattern)
+- minor | Act 21:20 | ҳамаи онҳо ғаюри Шариатанд | ҳамаи онҳо барои Шариат ғаюранд | "the zealous one of ..." : ezafe on ғаюр hangs loose (pattern: барои ... ғаюр)
+- minor | Act 22:3 | ғаюри Худо будам | барои Худо ғаюр будам | "the zealous one of ..." : ezafe on ғаюр hangs loose (pattern: барои ... ғаюр)
+- minor | 1Co 12:31 | ғаюри атоҳои бузургтар бошед | барои атоҳои бузургтар ғаюр бошед | "the zealous one of ..." : ezafe on ғаюр hangs loose (pattern: барои ... ғаюр)
+- minor | 1Co 14:1 | ғаюри атоҳои рӯҳонӣ бошед | барои атоҳои рӯҳонӣ ғаюр бошед | "the zealous one of ..." : ezafe on ғаюр hangs loose (pattern: барои ... ғаюр)
+- minor | 1Co 14:12 | ғаюри атоҳои рӯҳонӣ ҳастед | барои атоҳои рӯҳонӣ ғаюр ҳастед | "the zealous one of ..." : ezafe on ғаюр hangs loose (pattern: барои ... ғаюр)
+- minor | 1Co 14:39 | ғаюри нубувват кардан бошед | барои нубувват кардан ғаюр бошед | "the zealous one of ..." : ezafe on ғаюр hangs loose (pattern: барои ... ғаюр)
+- moderate | Mrk 5:17 | Ва онҳо аз Ӯ илтиҷо | Ва онҳо аз Исо илтиҷо | they begged the healed demoniac, last spoken of, to leave
+- moderate | Luk 8:37 | ҷарасиён аз Ӯ хоҳиш | ҷарасиён аз Исо хоҳиш | as Mrk 5:17
+- minor | Luk 22:4 | ки Ӯро чӣ тавр ба онҳо | ки Исоро чӣ тавр ба онҳо | "him" after Satan and Judas
+- serious | Jhn 1:40 | аз пайи Ӯ рафта буданд | аз пайи Исо рафта буданд | Andrew "heard John and followed him": followed John
+- moderate | Jhn 6:71 | буд, Ӯро таслим карданӣ | буд, Исоро таслим карданӣ | Judas would betray Simon, last named
+- moderate | Jhn 13:2 | ки Ӯро таслим кунад | ки Исоро таслим кунад | as 6:71
+- moderate | Jhn 19:39 | аввал шабона назди Ӯ омада буд | аввал шабона назди Исо омада буд | Nicodemus had come by night to Joseph, the subject before
+- serious | Rom 6:13 | чун олоти ноадолатӣ | чун силоҳи ноадолатӣ | олот beside "members" = the male organ; ὅπλα, weapons (as OT3's cure)
+- serious | Rom 6:13 | чун олоти адолат | чун силоҳи адолат | as above
+- moderate | Heb 9:25 | бо хуни бегона ба Ҷои | бо хуне ки аз они худаш нест, ба Ҷои | "with a foreigner's blood"

@@ -1,0 +1,20 @@
+- minor | Jer 2:17 | Сени жол менен жетелеп бараткан кезде Кудай-ТЕҢИРиңди таштап, | Кудай-ТЕҢИРиң сени жол менен жетелеп бараткан кезде Аны таштап, | no telling who was leading
+- moderate | Jer 4:12 | Мага алардан да | Мен үчүн алардан да | a strong wind strikes the speaker (God or the prophet)
+- serious | Jer 5:3 | алар ооруткан жок | алар ооруганын сезишкен жок | You struck them, but they hurt nobody
+- serious | Jer 9:21 | терезелерибизден чыгып | терезелерибизге чыгып | death went out through our windows
+- moderate | Jer 13:22 | согончогуң зордукталды | денеңе зордук кылынды | your heel was raped: not understood
+- moderate | Jer 14:16 | Алар пайгамбарлык кылып жаткан эл | Алардын пайгамбарлыгын угуп жаткан эл | they, the people who are prophesying
+- serious | Jer 15:15 | Каарыңды узартып, мени | Каарданууга жай болуп, мени | God's patience heard as prolonging His wrath
+- moderate | Jer 18:15 | Ал аларды өз жолдорунда | Ошол жалган аларды өз жолдорунда | He (one person, perhaps God) made them stumble
+- moderate | Jer 18:20 | Алар менин жаныма чуңкур | Алар менин жаным үчүн чуңкур | they dug a pit beside me
+- minor | Jer 19:11 | кайра бүтөлө албай турган карапачынын идишин | карапачынын кайра бүтөлө албай турган идишин | the potter, not the vessel, cannot be mended
+- serious | Jer 20:1 | ТЕҢИРдин үйүндө башкы көзөмөлчү болгон, Иммердин уулу Пашхур ыйык кызматчы Жеремиянын | ТЕҢИРдин үйүндө башкы көзөмөлчү болгон ыйык кызматчы, Иммердин уулу Пашхур Жеремиянын | "the priest Jeremiah": Pashhur's title given to Jeremiah
+- moderate | Jer 20:6 | сен жалган пайгамбарлык кылган бардык | сенин жалган пайгамбарлыгыңды уккан бардык | the friends seem to be the false prophets
+- moderate | Jer 20:11 | мени менен, ал – коркунучтуу | мени менен, Ал – коркунучтуу | small letter for the LORD
+- serious | Jer 21:2 | иш кылып, Ал бизден кетер | иш кылар, ошондо ал падыша бизден кетер | the LORD will do wonders and depart from us
+- moderate | Jer 22:12 | Ал аны сүргүнгө айдаган жерде | Ал өзү сүргүнгө айдалган жерде | he will die where he exiled him: two persons confused
+- moderate | Jer 30:16 | баарын мен тоноого | баарын Мен тоноого | small letter for God
+- minor | Jer 35:14 | уулу Жонадаб уулдарына | уулу Жонадабдын уулдарына | sentence does not hold together
+- moderate | Jer 35:15 | кулагыңарды төшөп, Мени уккан жоксуңар | кулагыңарды төшөгөн жоксуңар, Мени уккан жоксуңар | you did bend your ear, yet did not hear
+- moderate | Jer 40:1 | кийин, ага ТЕҢИРден келген сөз. Ал аны | кийин, Жеремияга ТЕҢИРден келген сөз. Башчы аны | the word may have come to Nebuzaradan, who speaks next
+- serious | Jer 46:2 | Евфрат дарыясынын боюнда, Каркемиште турган, Иуданын падышасы, Жошиянын уулу Жехоякимдин төртүнчү жылында Бабылдын падышасы Небухаднецар талкалаган Мисирдин | Иуданын падышасы, Жошиянын уулу Жехоякимдин төртүнчү жылында Бабылдын падышасы Небухаднецар Евфрат дарыясынын боюндагы Каркемиште талкалаган Мисирдин | the king of Judah was the one standing at Carchemish

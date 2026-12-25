@@ -1,0 +1,8 @@
+- moderate | Hos 1:1 | Hoşeýa gelen Rebbiň sözi | Rebbiň Hoşeýa gelen sözi | "the word of the LORD who came to Hosea" (participle hung on the LORD)
+- moderate | Hos 4:10 | Rebbi saklamagy terk etdiler | Rebbe gulak asmagy terk etdiler | "they stopped holding/detaining the LORD"
+- serious | Hos 5:13 | beýik patyşa adam iberdi | beýik patyşanyň ýanyna adam iberdi | "the great king sent a man" (dative patyşa = nominative)
+- moderate | Hos 8:12 | emma olar keseki bir zat hasaplandy | emma bular oňa keseki bir zat bolup göründi | "they (the people) were counted something foreign"
+- minor | Hos 9:8 | meniň Hudaýym bilen Efraýmyň | meniň Hudaýym bilen bile Efraýmyň | "guard over my God and Ephraim"
+- serious | Hos 10:6 | beýik patyşa salgyt hökmünde Aşura | beýik patyşa üçin salgyt hökmünde Aşura | "he too, the great king, will be carried off as tribute"
+- moderate | Hos 12:14 | onuň döken ganyny öz üstünde galdyrar | onuň döken ganyny onuň üstünde galdyrar | the Lord leaves the bloodguilt on Himself
+- moderate | Hos 1:1 | Beeriniň ogly Rebbiň Hoşeýa gelen sözi | Beeriniň ogly Hoşeýa Rebbiň sözi geldi | own first cure withdrawn: it could be heard "the LORD, son of Beeri"

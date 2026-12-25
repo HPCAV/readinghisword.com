@@ -1,0 +1,20 @@
+# Hearing 2Co (K14)
+- moderate | 2Co 1:14 | siziň bize öwünjiňiz bolşumyz ýaly, siz hem bize öwünjimizsiňiz | biziň siziň öwünjiňiz bolşumyz ýaly, siz hem biziň öwünjimizsiňiz | garbled: whose boast is whose
+- moderate | 2Co 3:1 | özümizi tabşyryp başlaýarysmy | özümizi öwüp başlaýarysmy | "surrendering ourselves" instead of commending
+- moderate | 2Co 3:1 | sizden alynýan tabşyryş hatlary | sizden alynýan, bizi öwýän hatlar | letters of handing over
+- moderate | 2Co 3:6 | ähtiň hyzmatkärleri bolmaga ukyply etdi. Bu äht ýazgynyňky däl-de | ähtiň hyzmatkärleri bolmaga ukyply etdi. Bu äht ýazylan harpyňky däl-de | see next
+- moderate | 2Co 3:6 | Çünki ýazgy öldürýär | Çünki ýazylan harp öldürýär | "Scripture kills" (ýazgy is the word for Scripture)
+- moderate | 2Co 4:2 | wyždanyna özümizi tabşyrýarys | wyždanyna özümizi tanadýarys | surrendering ourselves to consciences
+- moderate | 2Co 4:6 | Isa Mesihiň ýüzündäki Hudaýyň şöhratyny | Hudaýyň Isa Mesihiň ýüzündäki şöhratyny | "God who is in the face of Christ"
+- moderate | 2Co 5:12 | özümizi size tabşyrmaýarys | özümizi size öwmeýäris | not surrendering ourselves to you
+- moderate | 2Co 5:14 | Biri hemmeler üçin öldi | bir Adam hemmeler üçin öldi | "somebody died for everybody"
+- serious | 2Co 5:21 | Hudaý günäni bilmedigi biziň üçin günä etdi | Hudaý günäni bilmedik Kişini biziň üçin günäniň özi etdi | "God committed sin for us"
+- moderate | 2Co 6:4 | özümizi tabşyrýarys | özümizi tanadýarys | surrendering ourselves in everything
+- moderate | 2Co 6:12 | Size biziň içimizde dar däldir, siziň öz içiňiz dardyr | Size biziň ýüregimizde dar däldir, siziň öz ýüregiňiz dardyr | "içi dar" = envious
+- moderate | 2Co 9:14 | size berlen Hudaýyň çäksiz merhemeti | Hudaýyň size berlen çäksiz merhemeti | God heard as given to you
+- moderate | 2Co 10:12 | özlerini tabşyrýan käbirleriniň | özlerini öwýän käbirleriniň | people surrendering themselves
+- serious | 2Co 10:18 | özüni tabşyran däl-de, Rebbiň tabşyrany makullanýandyr | özüni öwen däl-de, Rebbiň öweni makullanýandyr | "not he who surrenders himself is approved"
+- moderate | 2Co 12:11 | Meni siz tabşyrmalydyňyz | Meni siz öwmelidiňiz | you should have handed me over
+- minor | 2Co 12:11 | hiç zatda kem däl. | hiç zatda kem däldirin. | person ending missing
+- minor | 2Co 4:6 | diýen Hudaý Hudaýyň Isa Mesihiň | diýen Hudaý Öziniň Isa Mesihiň | smoothing own change
+- moderate | 2Co 6:8 | erbet at we gowy at bilen | erbet ad-abraýda we gowy ad-abraýda | "with a bad horse and a good horse" (from _repeats)

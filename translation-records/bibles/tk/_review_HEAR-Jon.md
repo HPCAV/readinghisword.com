@@ -1,0 +1,2 @@
+- minor | Jon 1:2 | Meniň öňüme galdy | Meniň huzuryma ýetdi | "their evil was left before Me"
+- moderate | Jon 3:3 | oňa üç günlük ýoldy | ony geçmek üç günlük ýoldy | Nineveh lay three days' journey away

@@ -1,0 +1,1 @@
+- moderate | Jol 3:3 | писарро ба фоҳиша доданд | писарро ба ивази фоҳиша доданд | they gave the boy to a prostitute

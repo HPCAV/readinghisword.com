@@ -1,0 +1,1 @@
+- minor | Zep 2:11 | лоғар мекунад | гурусна мегузорад | God slims the gods: comic

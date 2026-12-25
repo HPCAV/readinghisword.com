@@ -9,7 +9,7 @@ for f in glob.glob(O+'/parts/p*.txt'):
         m=re.fullmatch(r'(\w{3} \d+:\d+)\n',l)
         if m: seen.add(m[1])
 seen|=set(json.load(open(O+'/auto.json')))
-G={'uz':r'Xudo|Egamiz|Rabbiy|Iso\b|Masih|Ruh|Ota\b|Yaratuvchi','kk':r'Құдай|Ие\b|Ием|Иса|Мәсіх|Рух|Әке|Құдір','ky':r'Кудай|Теңир|ТЕҢИР|Иса|Машаяк|Рух|Ата\b|Кудур'}[L]
+G={'uz':r'Xudo|Egamiz|Rabbiy|Iso\b|Masih|Ruh|Ota\b|Yaratuvchi','kk':r'Құдай|Ие\b|Ием|Иса|Мәсіх|Рух|Әке|Құдір','tg':r'Худо|Худованд|ХУДОВАНД|Исо|Масеҳ|Рӯҳ|Падар|Қодир','ky':r'Кудай|Теңир|ТЕҢИР|Иса|Машаяк|Рух|Ата\b|Кудур'}[L]
 W=[r'\b(he|him|his|himself|she|her|it|its|they|them|their|who|whom|whose|one|this|that|those|these)\b',r'\b(you|your|yours|yourself|yourselves)\b',r'\b(I|me|my|mine|myself)\b',r'\b(own|himself|themselves|yourself|yourselves|his|her|their|its|your|my|our)\b',r'\b(we|us|our|ourselves)\b']
 out=[];tot=0
 for b in order:

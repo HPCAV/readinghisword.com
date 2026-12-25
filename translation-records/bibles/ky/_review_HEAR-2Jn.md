@@ -1,0 +1,1 @@
+- none | 2Jn | whole book heard and checked; nothing needed changing

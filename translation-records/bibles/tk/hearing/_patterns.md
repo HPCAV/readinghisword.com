@@ -1,0 +1,60 @@
+# Wordings all judges use (first judge to reach a term writes it; add at the end, don't rewrite others' lines)
+(OT1)
+- As the LORD lives: **Rebbiň diridigine ant içýärin** (already so in 38 verses of Genesis-Esther; a clear oath). God speaking: **(Öz) diridigime ant içýärin**. "Rebbiň diri bolşy ýaly" goes.
+- God awesome (nora): **haýbatly**; "to be feared above all gods": Ondan ähli hudaýlardan beter gorkulmalydyr. elhenç, gorkunç only of beasts, deserts, calamities.
+- All flesh: people **ähli ynsan**; people and animals **ähli janly**; no flesh hiç bir ynsan. "God of the spirits of all flesh" ähli ynsan ruhlarynyň Hudaýy.
+- Eunuch: **agta**. Prostitute: **azgyn aýal**; to play the harlot azgynlyk etmek; cult prostitutes: buthana azgynlary (woman: buthananyň azgyn aýaly).
+- Win a name: **at-abraý gazanmak**. Crushed testicles: **haýasy ýenjilen**.
+- Visit (paqad, for good): **ýatlap, ýardam etmek** (X-ny ýatlap, oňa ýardam etdi). For judgement: jezalandyrmak.
+- Go out to meet: **garşylamaga çykmak / öňünden çykmak**; garşysyna çykmak only for battle or opposing.
+- Fear of the LORD that falls on others: **Rebden bolan gorky** (not Rebbiň gorkusy). In 2Ch 19:7 and "the fear of the LORD" as piety: Rebden gorkmak / Rebden gorky.
+- Beloved: **söýýäni / söýülýän / eziz**.
+- Fill the hand: özüni (Rebbe) bagyş etmek; of priests ruhanylyga bellemek.
+- Partiality (lift, regard faces): **adamlaryň arasynda tapawut goýmak**; of one person: tarapyny tutmak.
+- Joram / Jehoram: king of **Israel** (son of Ahab) = **Ýehoram**; king of **Judah** (son of Jehoshaphat) = **Ýoram** (so Mat 1:8 stands).
+- Go (command) "bar" beside a place name is heard "there is": git / ... git.
+(OT3)
+- The Branch (tsemach, Jer 23:5, 33:15; Zec 3:8, 6:12): **Pudak** (capital).
+- Kidneys of the inner self: **iň içki pikirler** (X-iň iň içki pikirleri).
+- Heart of flesh: **etden bolan ýürek**.
+- Lewdness (zimmah, Ezk) beside azgynlyk (whoredom): **bihaýalyk**.
+- The terror (pachad) of the LORD, Isa 2: **Rebbiň haýbaty**. Dunghill in Dan 2:5, 3:29: hapa üýşmegi (ders = lesson; dung elsewhere **mal dersi**).
+- Gates = towns in the laws: **şäherleriň(de)**; only in the Ten Commandments **şäher derwezeleriňiň içinde**.
+- Careful to do: **-mäge yhlas etmek** (seresap bolmak only for "beware of").
+- "Owners" of a town: **Şekemiň ýaşaýjylary** (not eýeleri).
+- Leave father and mother: ata-enesini **goýup**.
+- Full of days (old and): **doly ömür sürüp** (not doýup, tired of).
+- On (the city, Gen 41; Ezk 30:17?): On atly şäher.
+- Rahab the sea monster (Job 9:13, 26:12; Psa 89:10; Isa 30:7, 51:9) sounds like Rahap of Jericho: **deňiz mahlugy Rahab**. (Psa 87:4 = Egypt: OT2 decides.)
+- 2Ki 19:35 = Isa 37:36: "when they rose early they were all dead bodies": **Irden adamlar turanda, ine, urlanlaryň hemmesi ölen jesetlerdi.**
+- Cyrus, Kir = dirt: **patyşa Kir** where "patyşa" does not already stand beside it.
+- at bermek (gives a horse) for a name not quoted: **at dakmak**; an everlasting name: **ebedi at-abraý**.
+- doguran, never "dogran" (= chopped).
+(OT2)
+- Begotten (Psa 2:7 = Act 13:33, Heb 1:5, 5:5): «Sen Meniň Oglumsyň, **Men şu gün Seni dünýä inderdim**» (dünýä indermek already of a father in Pro 23:22 and of God in Deu 32:18). Never "Saňa Ata boldum".
+- Rahab the sea monster: as (OT3) above, **deňiz mahlugy Rahab**, Psa 87:4 too.
+- Kidneys as the inner self: **iň içki pikirler** ("ýürekleri we iň içki pikirleri synaýan", Psa 7:9, 26:2; so Jer 11:20, 17:10, 20:12, Rev 2:23); feeling pain or joy: **iç** (içim).
+- "My glory" for the self (Psa 16:9, 30:12, 57:8, 108:1): **kalbym**. Act 2:26 has the Greek (dilim).
+- "Truth" (emet) beside steadfast love: **wepalylyk**, never hakykat.
+- Remembrance of a person: **onuň / olar hakdaky ýatlama** (not onuň ýatlamasy, which is what he himself remembers); of God: Sen nesilden-nesle ýatlanýarsyň.
+- Bosom: never goýun (goýnum, goýnuna = my sheep, to his sheep): **bagyr, gujak, goltuk, ýürek**.
+- "Rescue!" alone: never bare "meni gutar" (= finish me off): **azat et / halas et**. "Consumed by Your anger": never "gazabyňdan gutarmak" (= be saved from it): ýok bolmak.
+- Son of man, an ordinary man (Job 25:6, 35:8, Psa 146:3): **adam ogly**; Psa 8:4 = Heb 2:6 keeps ynsan ogly.
+- The One who ..., of God, standing alone: the participle with a capital (Ýaradana, Görýän, Goraýan).
+- Dread of an enemy: **duşmandan bolan gorky**. Raise hands to (prayer): **... tarap ellerini galdyrmak** (bare dative = strike).
+- Crooked mouth (Pro 4:24, 6:12, 8:13): **egri / ters sözler**.
+- God's salvation in the third person: as (NT), **Onuň / Hudaýyň berýän gutulyşy** (done in Psa 35:9, 50:23, 78:22, 85:9, 96:2, 98:2-3; so 1Ch 16:23 for OT1, Isa 52:10 for OT3). "My / our salvation" and "Your salvation" in prayer stay.
+(NT)
+- Fell asleep (die) of believers: **ölüm ukusyna gitmek**. Beloved: söýgüli + noun may stand; alone never söýgülim, söýgülisi: address **Ezizlerim / Ezizim**, else söýýäni / söýülýän / eziz.
+- The evil one: **Erbet Bolan**; the good One: **Gowy Bolan** (capitals). Take heart: **gaýduwsyz bol(uň)**. Expert in the law: **Kanun bilermeni** (Kanun bilermenleri).
+- Den of robbers: **garakçylaryň süreni**. Live by them (Lev 18:5; Ezk 20:11, 13, 21; Rom 10:5; Gal 3:12): **şolar arkaly ýaşar**. Letter (gramma): **ýazylan harp**.
+- God's salvation ("Hudaýyň gutulyşy" = God being saved): **Hudaýyň berýän gutulyşy** (Luk 2:30, 3:6; Act 28:28; Rev 12:10).
+- God visits (Gospels, Acts, 1Pe): **ýanyna gelmek**; people visiting the sick, brothers: habar almak stands.
+- Virgin (Isa 7:14; Mat 1:23; Luk 1:27, 34): **päk gyz**. Betrothed: **adaglanan**, not nikalanan.
+- A bare "at" (name) heard as horse: use its own cases with an owner (ady, adyň, adynda) or lakam for names of blasphemy.
+- James 1:13-14, the tempter: **azdyrmak, azdyryjy**, not synamak. "Not all": hemmesi däl / her ... hem däldir / hemmelerde bar däldir.
+- Thousands = clans: **uruglar**. His heart struck him: **ýüregi özüni ýazgardy**.
+- Seek one's life: **janyna kast etmek** (not janyny gözlemek, look for his soul).
+- "Like David, he did not ...": **Dawut ýaly bolman, ... etmedi**.
+- Afflict, God the doer: **kynçylyga salmak** (not horlamak, torment).
+- Titles stand next to the son: Hilkiýanyň ogly, köşge seredýän Elýakim, kätip Şebna we Asafyň ogly, ýazuwçy Ýoah (also Isa 36:3, 36:22); Nebatyň ogly, Ysraýyly günä etdiren Ýerobgam.

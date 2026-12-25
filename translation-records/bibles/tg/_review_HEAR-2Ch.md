@@ -1,0 +1,28 @@
+- minor | 2Ch 1:15 | мисли санг ва арзро мисли | мисли санг ва чӯби арзро мисли | bare арз: foreign currency / petition
+- minor | 2Ch 9:27 | мисли санг ва арзро мисли | мисли санг ва чӯби арзро мисли | bare арз: foreign currency / petition
+- minor | 2Ch 25:18 | назди арзе ки дар Лубнон | назди дарахти арзе ки дар Лубнон | bare арз: a petition/currency, not a cedar
+- moderate | 2Ch 3:1 | ки он ҷо ба падараш Довуд зоҳир | ки Парвардигор он ҷо ба падараш Довуд зоҳир | no subject: the house (or Solomon) appeared to David
+- moderate | 2Ch 4:2 | Ва баҳрро рехт; | Ва баҳрро аз мис рехт; | he poured out the sea
+- moderate | 2Ch 7:6 | вақте ки Довуд бо дасти онҳо ҳамд мехонд | чунон ки Довуд ба воситаи онҳо ҳамд мехонд | David, long dead, sings at Solomon's dedication, "with their hands"
+- minor | 2Ch 7:20 | реша-кан | решакан | broken word
+- serious | 2Ch 7:22 | ҳамаи ин бадиро бар онҳо | ҳамаи ин балоро бар онҳо | the LORD brought all this wickedness on them
+- serious | 2Ch 11:15 | ва ӯ барои баландиҳо | ва Еробъом барои баландиҳо | he = last named, the LORD: appoints priests for goat idols and the calves He made
+- moderate | 2Ch 11:18 | Маҳалат, духтари Еримӯт писари Довуд ва Абиҳоил духтари Элиоб писари Йишайро, ба занӣ | Маҳалатро, ки духтари Еримӯт писари Довуд буд ва модараш Абиҳоил духтари Элиоб писари Йишай буд, ба занӣ | two wives, Mahalath and Abihail; or Abihail as David's partner
+- serious | 2Ch 14:11 | барои Ту фарқ надорад, ки ба зӯровар мадад кунӣ ё ба касе ки қувват надорад | ғайр аз Ту касе нест, ки ба касе ки қувват надорад, дар баробари зӯровар мадад кунад | it is all the same to God whether He helps the mighty or the weak
+- moderate | 2Ch 18:21 | мешавам”. Ва ӯ гуфт | мешавам”. Ва Парвардигор гуфт | the spirit goes on speaking; the LORD's command lost (small ӯ)
+- serious | 2Ch 18:22 | Парвардигор дар бораи ту бадӣ гуфтааст | Парвардигор бар зидди ту бало эълон кардааст | the LORD has spoken evil (slander) of you; now as 1Ki 22:23
+- minor | 2Ch 19:6 | ва ӯ дар ҳукм кардан | ва Ӯ дар ҳукм кардан | small letter for God
+- moderate | 2Ch 19:10 | дар бораи хуну хун | дар бораи хунрезӣ | "about blood and blood": Hebrew copied, no sense
+- minor | 2Ch 20:9 | Агар бар мо бадӣ, | Агар бар мо бало, | wickedness, not disaster
+- moderate | 2Ch 23:11 | ва шаҳодатро доданд | ва китоби шаҳодатро ба ӯ доданд | they bore witness (or were martyred)
+- moderate | 2Ch 24:22 | ки падари ӯ Еҳӯёдоъ ба ӯ карда | ки Еҳӯёдоъ, падари Закарё, ба ӯ карда | Jehoiada is king Joash's father
+- moderate | 2Ch 24:22 | балки писари ӯро кушт; ва ӯ ҳангоми маргаш | балки писари вайро кушт; ва Закарё ҳангоми маргаш | Joash speaks the dying curse; his own son killed
+- minor | 2Ch 32:24 | ва ӯ ба вай сухан | ва Ӯ ба вай сухан | small letter for God
+- serious | 2Ch 34:24 | сокинони он бадӣ меоварам | сокинони он бало меоварам | I (God) bring evil on this place
+- serious | 2Ch 34:28 | ҳамаи бадиеро, ки | ҳамаи балоеро, ки | all the evil God brings
+- serious | 2Ch 35:21 | Аз Худое ки бо ман аст, даст бардор | Ба Худое ки бо ман аст, муқобилат накун | give up God, forsake Him
+- minor | 2Ch 36:15 | саҳархезӣ карда, фиристодагони | фиристодагони | God gets up early in the morning
+- moderate | 2Ch 36:17 | ҳамаро ба дасти ӯ дод | Худо ҳамаро ба дасти вай дод | the king gives all to someone; God is meant
+- serious | 2Ch 23:15 | Ва ба вай роҳ доданд, ва вай ба | Ва вайро дастгир карданд, ва вай ба | they let Athaliah pass; Hebrew: laid hands on her (from _repeats; not heard by me)
+- minor | 2Ch 33:6 | фолбинон кор мегирифт | фолбинон сару кор дошт | broken Tajik: "took work with mediums"
+- minor | 2Ch 31:10 | ва ин фаровонӣ он чи боқӣ мондааст, мебошад | ва ин фаровонӣ он чизест, ки боқӣ мондааст | sentence stumbles

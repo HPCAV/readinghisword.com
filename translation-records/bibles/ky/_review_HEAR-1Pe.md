@@ -1,0 +1,1 @@
+- none | 1Pe | whole book heard and checked; nothing changed (эт in 1:24, 3:18, 4:1 sent to _terms.tsv)

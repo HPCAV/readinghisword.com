@@ -6,7 +6,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 1. Exo 3:15
 - Current wording / Азыркы текст: **ТЕҢИР**
-- Verse / Аят: Кудай Мусага дагы мындай деди: «Ысрайыл уулдарына мындай деп айт: „Мени силерге ата-бабаларыңардын Кудайы, Ыбрайымдын Кудайы, Ыскактын Кудайы жана Жакыптын Кудайы ТЕҢИР жиберди“. Бул – менин түбөлүк атым, бул – муундан муунга мени эскерүү.
+- Verse / Аят: Кудай Мусага дагы мындай деди: «Ысрайыл уулдарына мындай деп айт: „Мени силерге ата-бабаларыңардын Кудайы, Ыбрайымдын Кудайы, Ыскактын Кудайы жана Жакыптын Кудайы ТЕҢИР жиберди“. Бул – Менин түбөлүк атым, бул – муундан муунга Мени эскерүү.
 - Meant to say / Мааниси: the LORD (YHWH), about 6,800 times in the Old Testament
 - Alternatives / Башка варианттар: Жараткан Эге; Эгебиз; Жахве
 - Question: Is ТЕҢИР right for the divine name, or does it still recall the old sky god Tengri?
@@ -14,7 +14,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 2. Rom 10:9
 - Current wording / Азыркы текст: **Теңир**
-- Verse / Аят: эгер оозуң менен Исаны Теңир деп тааныып, Кудай аны өлгөндөрдөн тирилтти деп жүрөгүң менен ишенсең, куткарыласың.
+- Verse / Аят: эгер оозуң менен Исаны Теңир деп тааныып, Кудай Аны өлгөндөрдөн тирилтти деп жүрөгүң менен ишенсең, куткарыласың.
 - Meant to say / Мааниси: the Lord (Jesus is Lord)
 - Alternatives / Башка варианттар: Эгебиз; Раббий
 - Question: Does "Иса – Теңир" sound like "Jesus is Lord and Master"?
@@ -22,7 +22,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 3. Exo 3:14
 - Current wording / Азыркы текст: **МЕН БАР БОЛГОН МЕНМИН**
-- Verse / Аят: Кудай Мусага: «МЕН БАР БОЛГОН МЕНМИН», – деди. Дагы ал: «Ысрайыл уулдарына мындай деп айт: „Мени силерге ‚МЕН БАРМЫН‘ жиберди“», – деди.
+- Verse / Аят: Кудай Мусага: «МЕН БАР БОЛГОН МЕНМИН», – деди. Дагы Ал: «Ысрайыл уулдарына мындай деп айт: „Мени силерге ‚МЕН БАРМЫН‘ жиберди“», – деди.
 - Meant to say / Мааниси: I AM WHO I AM
 - Alternatives / Башка варианттар: Мен – Бар Болуучумун; Мен – мен Болгонмун
 - Question: Is it clear and weighty enough?
@@ -30,7 +30,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 4. Jhn 8:58
 - Current wording / Азыркы текст: **МЕН БАРМЫН**
-- Verse / Аят: Иса аларга: «Чындыгында, чындыгында силерге айтам: Ыбрайым төрөлгөнгө чейин мен бармын», – деди.
+- Verse / Аят: Иса аларга: «Чындыгында, чындыгында силерге айтам: Ыбрайым төрөлгөнгө чейин Мен бармын», – деди.
 - Meant to say / Мааниси: I AM (before Abraham was)
 - Alternatives / Башка варианттар: Мен Бар элем; Мен – Бар Болуучумун
 - Question: Does it recall Exodus 3:14?
@@ -46,7 +46,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 6. Mat 16:18
 - Current wording / Азыркы текст: **Жыйынымды**
-- Verse / Аят: Мен да сага айтам: сен Петирсиң, мен ушул аска таштын үстүнө өз Жыйынымды курам, өлгөндөр дүйнөсүнүн дарбазалары аны жеңе албайт.
+- Verse / Аят: Мен да сага айтам: сен Петирсиң, Мен ушул аска таштын үстүнө Өз Жыйынымды курам, өлгөндөр дүйнөсүнүн дарбазалары аны жеңе албайт.
 - Meant to say / Мааниси: my church (ekklesia)
 - Alternatives / Башка варианттар: Жамаат; Чиркөө
 - Question: Is Жыйын a good word for the church, or does it only mean "a meeting"?
@@ -54,7 +54,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 7. Rom 3:24
 - Current wording / Азыркы текст: **ырайымы**
-- Verse / Аят: жана анын ырайымы менен, Машаяк Исадагы кундун төлөнүп бошотулушу аркылуу белекке акталышат.
+- Verse / Аят: жана Анын ырайымы менен, Машаяк Исадагы кундун төлөнүп бошотулушу аркылуу белекке акталышат.
 - Meant to say / Мааниси: grace, a free gift (charis)
 - Alternatives / Башка варианттар: кайрым; мээрим
 - Question: Is ырайым the word used for grace, and is it distinct from мээрим (mercy, steadfast love)?
@@ -62,7 +62,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 8. Psa 136:1
 - Current wording / Азыркы текст: **мээрими**
-- Verse / Аят: ТЕҢИРге шүгүр айткыла, анткени ал жакшы, анткени анын мээрими түбөлүккө турат.
+- Verse / Аят: ТЕҢИРге шүгүр айткыла, анткени Ал жакшы, анткени Анын мээрими түбөлүккө турат.
 - Meant to say / Мааниси: steadfast covenant love (hesed)
 - Alternatives / Башка варианттар: түбөлүк сүйүүсү; ырайымы
 - Question: Does мээрим carry faithful covenant love?
@@ -70,7 +70,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 9. Rom 3:24
 - Current wording / Азыркы текст: **кундун төлөнүп бошотулушу**
-- Verse / Аят: жана анын ырайымы менен, Машаяк Исадагы кундун төлөнүп бошотулушу аркылуу белекке акталышат.
+- Verse / Аят: жана Анын ырайымы менен, Машаяк Исадагы кундун төлөнүп бошотулушу аркылуу белекке акталышат.
 - Meant to say / Мааниси: redemption, release by payment of a ransom
 - Alternatives / Башка варианттар: кунун төлөп куткаруу; бошотулуш
 - Question: Is it clear, or too long for reading aloud?
@@ -78,7 +78,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 10. Rom 3:25
 - Current wording / Азыркы текст: **каарды кайтаруучу курмандык**
-- Verse / Аят: Кудай аны өзүнүн адилдигин көрсөтүү үчүн, анын каны аркылуу, ишеним менен кабыл алынуучу каарды кайтаруучу курмандык кылып койду. Анткени Кудай өз чыдамы менен мурда кылынган күнөөлөрдү жазасыз калтырган.
+- Verse / Аят: Кудай Аны Өзүнүн адилдигин көрсөтүү үчүн, Анын каны аркылуу каарды кайтаруучу курмандык кылып койду, бул курмандык ишеним менен кабыл алынат. Анткени Кудай Өз чыдамы менен мурда кылынган күнөөлөрдү жазасыз калтырган.
 - Meant to say / Мааниси: propitiation: a sacrifice that turns away wrath
 - Alternatives / Башка варианттар: күнөөнү жабуучу курмандык; тазалоочу курмандык
 - Question: Is the meaning right?
@@ -94,7 +94,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 12. Mat 3:11
 - Current wording / Азыркы текст: **чөмүлдүрөм**
-- Verse / Аят: Мен силерди тобо үчүн суу менен чөмүлдүрөм, бирок менден кийин келе жаткан менден кудуреттүү, мен анын чарыгын көтөрүүгө да татыксызмын. Ал силерди Ыйык Рух жана от менен чөмүлдүрөт.
+- Verse / Аят: Мен силерди тобо үчүн суу менен чөмүлдүрөм, бирок менден кийин Келе Жаткан менден кудуреттүү, мен Анын чарыгын көтөрүүгө да татыксызмын. Ал силерди Ыйык Рух жана от менен чөмүлдүрөт.
 - Meant to say / Мааниси: baptize by immersion
 - Alternatives / Башка варианттар: чөмүлдүрүү аземин өткөрөм
 - Question: Is this the word your church uses?
@@ -117,24 +117,24 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 - Суроо: Бир сөз менен айтуу жакшыраакпы?
 
 ## 15. Mat 6:13
-- Current wording / Азыркы текст: **кара ниеттен**
-- Verse / Аят: Бизди азгырыкка киргизбе, бирок бизди кара ниеттен куткар“.
+- Current wording / Азыркы текст: **Кара ниеттүүдөн**
+- Verse / Аят: Бизди азгырыкка киргизбе, бирок бизди Кара ниеттүүдөн куткар. Анткени Падышачылык, күч жана даңк түбөлүккө Сеники. Оомийин“.
 - Meant to say / Мааниси: from the evil one
 - Alternatives / Башка варианттар: жамандыктан; Шайтандан
-- Question: Does кара ниет by itself name the devil?
-- Суроо: «Кара ниет» деген сөз өзү Шайтанды билдиреби?
+- Question: Does Кара ниеттүү ("the malicious one") by itself name the devil?
+- Суроо: «Кара ниеттүү» деген сөз өзү Шайтанды билдиреби?
 
 ## 16. Rom 8:9
-- Current wording / Азыркы текст: **этте**
-- Verse / Аят: Бирок эгер Кудайдын Руху силерде жашаса, силер этте эмес, Рухтасыңар. Кимде Машаяктын Руху жок болсо, ал Машаяктыкы эмес.
+- Current wording / Азыркы текст: **эт-денеде**
+- Verse / Аят: Бирок эгер Кудайдын Руху силерде жашаса, силер эт-денеде эмес, Рухтасыңар. Кимде Машаяктын Руху жок болсо, ал Машаяктыкы эмес.
 - Meant to say / Мааниси: in the flesh, the sinful nature
 - Alternatives / Башка варианттар: күнөөлүү табиятта; дене каалоосунда
-- Question: Is "этте … эмес, Рухтасыңар" understandable?
-- Суроо: «Этте эмес, Рухтасыңар» деген сөз түшүнүктүүбү?
+- Question: Is "эт-денеде … эмес, Рухтасыңар" understandable, and is эт-дене a natural word for human flesh?
+- Суроо: «Эт-денеде эмес, Рухтасыңар» деген сөз түшүнүктүүбү?
 
 ## 17. 1Co 2:14
 - Current wording / Азыркы текст: **Табигый**
-- Verse / Аят: Табигый адам Кудайдын Рухунан болгонду кабыл албайт, анткени ал ага акылсыздык болуп көрүнөт. Ал аны түшүнө да албайт, анткени ал рухий жол менен таразаланат.
+- Verse / Аят: Табигый адам Кудайдын Рухунан болгонду кабыл албайт, анткени ал ага акылсыздык болуп көрүнөт. Ал аны түшүнө да албайт, анткени мындай нерселер рухий жол менен таразаланат.
 - Meant to say / Мааниси: the natural man, without the Spirit
 - Alternatives / Башка варианттар: Рухсуз; Руху жок
 - Question: Does табигый mislead?
@@ -150,7 +150,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 19. Jhn 14:16
 - Current wording / Азыркы текст: **Жардамчы**
-- Verse / Аят: Мен Атадан суранам, ал силерге башка Жардамчы берет, ал түбөлүккө силер менен болот.
+- Verse / Аят: Мен Атадан суранам, Ал силерге башка Жардамчы берет, Ал түбөлүккө силер менен болот.
 - Meant to say / Мааниси: the Helper, Advocate (Parakletos)
 - Alternatives / Башка варианттар: Жубатуучу; Жактоочу
 - Question: Which word fits the Holy Spirit best?
@@ -166,7 +166,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 21. Jhn 3:16
 - Current wording / Азыркы текст: **жалгыз Уулун**
-- Verse / Аят: Анткени Кудай дүйнөнү ушунчалык сүйгөндүктөн, өзүнүн жалгыз Уулун берди: ага ишенген ар бир адам жок болбой, түбөлүк өмүргө ээ болсун.
+- Verse / Аят: Анткени Кудай дүйнөнү ушунчалык сүйгөндүктөн, Өзүнүн жалгыз Уулун берди: Ага ишенген ар бир адам жок болбой, түбөлүк өмүргө ээ болсун.
 - Meant to say / Мааниси: his only Son (monogenes)
 - Alternatives / Башка варианттар: жалгыз туулган Уулун; бирден-бир Уулун
 - Question: Is it warm and clear enough?
@@ -174,7 +174,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 22. Mat 5:22
 - Current wording / Азыркы текст: **тозок отуна**
-- Verse / Аят: Бирок мен силерге айтам: ким бир тууганына ачууланса, сотко жооп берет. Ким бир тууганына „Рака“ десе, Жогорку кеңешке жооп берет. Ал эми ким „Акмак!“ десе, тозок отуна татыктуу болот.
+- Verse / Аят: Бирок Мен силерге айтам: ким бир тууганына себепсиз ачууланса, сотко жооп берет. Ким бир тууганына „Рака“ десе, Жогорку кеңешке жооп берет. Ал эми ким „Акмак!“ десе, тозок отуна татыктуу болот.
 - Meant to say / Мааниси: hell (Gehenna)
 - Alternatives / Башка варианттар: жаханнам; дозок
 - Question: Is тозок the right word beside өлгөндөр дүйнөсү (Hades, Sheol)?
@@ -182,7 +182,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 23. Psa 16:10
 - Current wording / Азыркы текст: **өлгөндөр дүйнөсүндө**
-- Verse / Аят: Анткени сен менин жанымды өлгөндөр дүйнөсүндө калтырбайсың, өз Ыйыгыңа чирүүнү көрсөтпөйсүң.
+- Verse / Аят: Анткени Сен менин жанымды өлгөндөр дүйнөсүндө калтырбайсың, Өз Ыйыгыңа чирүүнү көрсөтпөйсүң.
 - Meant to say / Мааниси: Sheol, the place of the dead
 - Alternatives / Башка варианттар: көрдө; аркы дүйнөдө
 - Question: Is it clear and dignified?
@@ -197,12 +197,12 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 - Суроо: «Ыйык кызматчы» деген сөз ылайыктуубу?
 
 ## 25. Exo 20:4
-- Current wording / Азыркы текст: **оюлган сүрөт**
-- Verse / Аят: Өзүңө оюлган сүрөт жасаба, жогорудагы асмандагы, төмөндөгү жердеги жана жердин астындагы суулардагы эч нерсенин сөлөкөтүн жасаба.
+- Current wording / Азыркы текст: **оюлган буркан**
+- Verse / Аят: Өзүңө оюлган буркан жасаба, жогорудагы асмандагы, төмөндөгү жердеги жана жердин астындагы суулардагы эч нерсенин сөлөкөтүн жасаба.
 - Meant to say / Мааниси: a carved image, idol
-- Alternatives / Башка варианттар: жонулган бут; оюлган сөлөкөт
-- Question: Does сүрөт wrongly suggest a drawing or photograph?
-- Суроо: «Сүрөт» деген сөз тартылган сүрөт же фотосүрөт болуп угулбайбы?
+- Alternatives / Башка варианттар: оюлган сүрөт; оюлган сөлөкөт
+- Question: Is буркан clear for any idol, or does it suggest only a statue of Buddha?
+- Суроо: «Буркан» деген сөз ар кандай жалган кудайдын сөлөкөтүн билдиреби же Будданын айкелин гана билдиреби?
 
 ## 26. Lev 16:8
 - Current wording / Азыркы текст: **Азазел**
@@ -214,7 +214,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 27. Lev 17:11
 - Current wording / Азыркы текст: **арылтуу**
-- Verse / Аят: Анткени эттин жаны канда. Мен аны силерге жаныңарды арылтуу үчүн курмандык чалынуучу жайга бердим, анткени кан андагы жан менен арылтат.
+- Verse / Аят: Анткени жандыктын жаны канда. Мен аны силерге жаныңарды арылтуу үчүн курмандык чалынуучу жайга бердим, анткени кан андагы жан менен арылтат.
 - Meant to say / Мааниси: to make atonement
 - Alternatives / Башка варианттар: күнөөнү жабуу; тазалоо
 - Question: Does арылтуу mean the removal of guilt before God?
@@ -293,8 +293,8 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 - Суроо: Бул наам кабыл алынганбы?
 
 ## 37. Exo 32:14
-- Current wording / Азыркы текст: **жамандыктан кайтты**
-- Verse / Аят: Ошондо ТЕҢИР өз элине кылам деп айткан жамандыктан кайтты.
+- Current wording / Азыркы текст: **кырсыктан кайтты**
+- Verse / Аят: Ошондо ТЕҢИР Өз элине жиберем деп айткан кырсыктан кайтты.
 - Meant to say / Мааниси: the LORD relented of the disaster he had spoken of
 - Alternatives / Башка варианттар: райынан кайтты; жамандыктан баш тартты
 - Question: Is it clear that God turned back from a judgment, not from doing wrong?
@@ -310,7 +310,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 39. 2Th 2:3
 - Current wording / Азыркы текст: **козголоң**
-- Verse / Аят: Силерди эч ким эч кандай жол менен алдабасын, анткени адегенде козголоң болуп, мыйзамсыздыктын адамы, кыйроо уулу, ачылмайынча, ал күн келбейт.
+- Verse / Аят: Силерди эч ким эч кандай жол менен алдабасын, анткени адегенде козголоң болуп, мыйзамсыздыктын адамы, кыйроо уулу, ачыкка чыкмайынча, ал күн келбейт.
 - Meant to say / Мааниси: the rebellion, apostasy
 - Alternatives / Башка варианттар: динден чыгуу; Кудайдан четтөө
 - Question: Does козголоң suggest only a political revolt?
@@ -318,7 +318,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 40. Gen 6:4
 - Current wording / Азыркы текст: **нефилимдер**
-- Verse / Аят: Ошол күндөрдө, андан кийин да, жер үстүндө нефилимдер бар эле. Кудайдын уулдары адам кыздарына кирип, алар аларга балдарды төрөп беришкен. Алар байыркы замандагы баатырлар, атактуу адамдар болгон.
+- Verse / Аят: Ошол күндөрдө, андан кийин да, жер үстүндө нефилимдер бар эле. Кудайдын уулдары адам кыздарынын жанына кирип, кыздар аларга балдарды төрөп беришкен. Алар байыркы замандагы баатырлар, атактуу адамдар болгон.
 - Meant to say / Мааниси: the Nephilim
 - Alternatives / Башка варианттар: алптар; дөөлөр
 - Question: Keep the Hebrew name?
@@ -342,7 +342,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 43. Isa 7:14
 - Current wording / Азыркы текст: **пак кыз**
-- Verse / Аят: Ошондуктан Теңир өзү силерге белги берет: мына, пак кыз боюна бүтүп, уул төрөйт, анын атын Иммануел деп коёт.
+- Verse / Аят: Ошондуктан Теңир Өзү силерге белги берет: мына, пак кыз боюна бүтүп, уул төрөйт, Анын атын Иммануел деп коёт.
 - Meant to say / Мааниси: a virgin
 - Alternatives / Башка варианттар: кыз; жаш кыз
 - Question: Does пак кыз clearly mean a virgin?
@@ -350,7 +350,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 44. Isa 9:6
 - Current wording / Азыркы текст: **Кеңешчи**
-- Verse / Аят: Анткени бизге Бала төрөлдү, бизге Уул берилди, бийлик анын далысында болот. Анын аты Кереметтүү Кеңешчи, Кудуреттүү Кудай, Түбөлүк Ата, Тынчтыктын Төрөсү деп аталат.
+- Verse / Аят: Анткени бизге Бала төрөлдү, бизге Уул берилди, бийлик Анын далысында болот. Анын аты Кереметтүү Кеңешчи, Кудуреттүү Кудай, Түбөлүк Ата, Тынчтыктын Төрөсү деп аталат.
 - Meant to say / Мааниси: Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace
 - Alternatives / Башка варианттар: Акылман Кеңешчи
 - Question: Do these titles sound worthy?
@@ -358,7 +358,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 45. Isa 53:5
 - Current wording / Азыркы текст: **тынчтык алып келген жаза**
-- Verse / Аят: Бирок ал биздин кылмыштарыбыз үчүн сайылды, биздин адилетсиздиктерибиз үчүн талкаланды. Бизге тынчтык алып келген жаза анын үстүндө болду, анын жаралары менен биз айыктык.
+- Verse / Аят: Бирок Ал биздин кылмыштарыбыз үчүн сайылды, биздин адилетсиздиктерибиз үчүн талкаланды. Бизге тынчтык алып келген жаза Анын үстүндө болду, Анын жаралары менен биз айыктык.
 - Meant to say / Мааниси: the chastisement that brought us peace
 - Alternatives / Башка варианттар: бизди жарашууга алып келген жаза
 - Question: Is the thought clear when heard?
@@ -366,7 +366,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 46. Dan 7:13
 - Current wording / Азыркы текст: **Байыркы Күндүүгө**
-- Verse / Аят: Мен түнкү аяндарда карап турдум, мына, асмандын булуттары менен Адам Уулундай бирөө келе жатты. Ал Байыркы Күндүүгө жетип, анын алдына алынып келинди.
+- Verse / Аят: Мен түнкү аяндарда карап турдум, мына, асмандын булуттары менен Адам Уулундай бирөө келе жатты. Ал Байыркы Күндүүгө жетип, Анын алдына алынып келинди.
 - Meant to say / Мааниси: the Ancient of Days
 - Alternatives / Башка варианттар: Байыркыдан Бар Болгонго; Күндөрү Байыркыга
 - Question: Is it understandable and dignified?
@@ -382,7 +382,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 48. Psa 9:16
 - Current wording / Азыркы текст: **Села**
-- Verse / Аят: ТЕҢИР өзүн таанытты, адилеттикти орнотту, кудайсыз өз колдорунун иши менен тузакка түшөт. Хиггайон. Села.
+- Verse / Аят: ТЕҢИР Өзүн таанытты, адилеттикти орнотту, кудайсыз өз колдорунун иши менен тузакка түшөт. Хиггайон. Села.
 - Meant to say / Мааниси: Selah, a musical or worship note
 - Alternatives / Башка варианттар: (калтырып салуу); тыныгуу
 - Question: Keep it when reading aloud?
@@ -390,7 +390,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 49. Pro 8:22
 - Current wording / Азыркы текст: **ээ болгон**
-- Verse / Аят: ТЕҢИР мага өз жолунун башталышында, байыртан, өз иштеринен мурун ээ болгон.
+- Verse / Аят: ТЕҢИР мага Өз жолунун башталышында, байыртан, Өз иштеринен мурун ээ болгон.
 - Meant to say / Мааниси: the LORD possessed me (or: created me)
 - Alternatives / Башка варианттар: жараткан; менчиктеген
 - Question: Does the wording mislead?
@@ -430,7 +430,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 54. Mat 8:2
 - Current wording / Азыркы текст: **таазим кылып**
-- Verse / Аят: Мына, бир пес оорулуу киши келип, ага таазим кылып: «Теңир, эгер кааласаң, мени тазалай аласың», – деди.
+- Verse / Аят: Мына, бир пес оорулуу киши келип, Ага таазим кылып: «Теңир, эгер кааласаң, мени тазалай аласың», – деди.
 - Meant to say / Мааниси: bowed down, worshiped (proskyneo)
 - Alternatives / Башка варианттар: жүгүнүп; сыйынып
 - Question: The same word is used for worship of God. Is that enough?
@@ -438,7 +438,7 @@ Kyrgyz Bible (ky), Liberty Version, December 22, 2026. No native speaker has rea
 
 ## 55. Rev 1:8
 - Current wording / Азыркы текст: **Баарына Кудуреттүү**
-- Verse / Аят: «Мен Альфамын жана Омегамын», – дейт азыр бар, мурун болгон жана келе жаткан Кудай-Теңир, Баарына Кудуреттүү.
+- Verse / Аят: «Мен Альфамын жана Омегамын, Башталышмын жана Аякмын», – дейт азыр бар, мурун болгон жана келе жаткан Кудай-Теңир, Баарына Кудуреттүү.
 - Meant to say / Мааниси: the Almighty
 - Alternatives / Башка варианттар: Бардыгына Кудуреттүү; Кудурети Күчтүү
 - Question: Which form is used in prayer?

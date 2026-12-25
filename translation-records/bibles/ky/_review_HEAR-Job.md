@@ -1,0 +1,21 @@
+- Minor | 1:3 | уулдарынан улуу эле | уулдарынан улук эле | "older than all the sons of the East"
+- Moderate | 2:8 | Аюп өзүн кырынуу үчүн | Аюп денесин тырмоо үчүн | Job took a potsherd to shave himself (кырынуу)
+- Moderate | 4:5 | Эми болсо сага келди | Эми болсо азап сага келди | nothing named that "came to you"; the sentence had no subject
+- Moderate | 4:19 | күбөдөй эзилгендер | кийим күбөсүндөй эзилгендер | күбө is also "witness": crushed like a witness
+- Moderate | 7:15 | жаным муунууну, ушул сөөктөрүм эмес, өлүмдү тандайт | жаным муунууну, ушул сөөктөрүмдөн көрө өлүмдү тандайт | "it is not these bones of mine that choose death"
+- Serious | 8:4 | Ал аларды өз кылмышынын колуна берди | Ал аларды өздөрүнүн кылмышынын колуна берди | God gave them into the hand of His own transgression
+- Moderate | 9:34 | Анын үрөйү мени коркутпасын | Андан коркуу үрөйүмдү учурбасын | үрөй is the fright one feels oneself: "let not His being scared frighten me"
+- Minor | 12:20 | Ал ишенимдүүлөрдү тилден | Ал ишенимге ээ болгондорду тилден | the faithful struck dumb, not men trusted for their counsel
+- Moderate | 13:10 | Эгер жашыруун адамдын жүзүнө карасаңар | Эгер адамдын жүзүнө жашыруун карасаңар | "if you look at the face of a hidden man"
+- Moderate | 13:11 | Анын үрөйү силерге түшпөйбү | Андан коркуу силерди баспайбы | God's own fright falling on them
+- Moderate | 13:21 | Сенин үрөйүң мени коркутпасын | Сенден коркуу үрөйүмдү учурбасын | "let not Your fright scare me"
+- Moderate | 16:7 | Эми болсо Ал мени чарчатты | Эми болсо Кудай мени чарчатты | the pain of verse 6 (last "ал") heard as the one who wearied him
+- Moderate | 18:17 | Жерден анын эси өчөт | Жер бетинен анын эстелиги өчөт | "he loses consciousness from the ground", not his memory perishing
+- Serious | 25:2 | Бийлик жана үрөй Анда | Бийлик жана айбат Кудайда | God is said to have fright in Him; and nobody was named
+- Moderate | 26:6 | дүйнөсү анын алдында | дүйнөсү Кудайдын алдында | nobody named, and a small letter for God
+- Moderate | 27:18 | үйүн күбөдөй, кароолчу | үйүн кийим күбөсүндөй, кароолчу | built his house like a witness (күбө)
+- Minor | 27:20 | Ага үрөй суулардай жетет | Аны коркунуч суулардай каптайт | "fright arrives to him like waters"
+- Moderate | 32:3 | Ал үч досуна да | Ал Аюптун үч досуна да | Elihu's own three friends
+- Minor | 41:14 | тиштеринин айланасында үрөй бар | тиштеринин айланасында коркунуч бар | the beast's own fright around its teeth
+- Moderate | 18:17 | көчөдө анын аты калбайт | көчөдө анын аты аталбайт | "his horse does not remain in the street" (ат = horse)
+- Moderate | 30:8 | аты жоктун уулдары | аты-жөнү жоктун уулдары | "sons of the man without a horse"

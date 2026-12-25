@@ -1,0 +1,125 @@
+# Listening test, tester 1 (15 chapters, written before any change)
+Chapters: Gen 17; Exo 39, 11; Lev 19; 1Sa 12, 3; 2Ki 24; 2Ch 15; Ezr 3; Neh 13; Job 13; Psa 108; Pro 1; Act 7; 1Co 16.
+Line: severity | reference | now | should be | why
+- serious | Exo 39:2 | ... амр фармуда буд. Ва эфодро ... сохт | сохтанд | the last man named is Moses: heard as Moses making the ephod (the craftsmen, Bezalel, made it)
+- serious | Exo 39:8 | Ва синабандро ... сохт | сохтанд | same: Moses makes the breastpiece
+- serious | Exo 39:22 | Ва қабои эфодро ... сохт | сохтанд | same: Moses makes the robe
+- moderate | Exo 39:3 | паҳн карданд, ва онҳоро ба риштаҳо бурид | буриданд | they ... he ... they in one sentence: who cut?
+- moderate | Exo 39:7 | онҳоро бар китфбандҳои эфод гузошт | гузоштанд | they engraved, then an unnamed "he"
+- moderate | 1Sa 3:18 | Ва ӯ гуфт: «Ӯ Парвардигор аст» | Ва Элӣ гуфт | Samuel is the subject before it; Eli's answer can be heard as Samuel's
+- moderate | 1Sa 12:2 | подшоҳ дар пеши шумо рафтор мекунад ... рафтор кардаам | пешопеши шумо роҳ меравад ... роҳ рафтаам | heard as "behaves in front of you", not walks before, leads
+- moderate | Job 13:20 | Фақат ду чизро бо ман накун | Фақат ин ду чизро ба ман ато кун | "do not do two things to me: take Your hand away": the hearer meets the opposite of verse 21
+- moderate | Psa 108:12 | наҷоти инсон беҳуда аст | наҷоте ки инсон медиҳад, беҳуда аст | most naturally "the salvation of mankind is useless"
+- moderate | Act 7:52 | дар бораи омадани Одил | омадани он Одил | Odil is a common man's name: "the coming of Odil"
+- minor | Gen 17:4 | «Ман — инак, аҳди Ман бо туст | «Инак, аҳди Ман бо туст | broken start
+- minor | Exo 11:4 | дар миёни Миср берун хоҳам рафт | ба миёни Миср | "go outside in the midst of Egypt"
+- minor | Lev 19:15 | бузургро иззат накун | тарафи бузургро нагир | "do not honour the great" for "do not favour"
+- minor | Lev 19:36 | сангҳои дуруст | сангҳои дурусти тарозу | "right stones": weights not heard
+- minor | 1Sa 3:17 | Ва гуфт | Ва Элӣ гуфт | Samuel heard going on speaking until the question shows it is Eli
+- minor | 1Sa 12:17 | бадии шумо, ки ... карда, барои худ подшоҳ хостед, бузург аст | reordered | tangled
+- minor | 2Ki 24:1 | Набукаднесар ... баромад | ба ҷанг баромад | "came out": the attack is not heard
+- minor | 2Ki 24:10 | дар муҳосира афтод | ба муҳосира афтод | wrong preposition
+- minor | 2Ki 24:17 | амаки Еҳӯёхин Маттаниёро | Маттаниё, амаки Еҳӯёхинро | two names run together
+- minor | Ezr 3:5 | sentence without its verb | ... меовард, гузаронданд | unfinished
+- minor | Ezr 3:8 | сар карданд | ба кор сар карданд | began what?
+- minor | Neh 13:16 | Ва мардуми Сур, ки он ҷо сокин буданд | ки дар шаҳр сокин буданд | "there" heard as Tyre
+- minor | Job 13:7 | фиреб мегӯед | бо фиреб сухан меронед | wrong collocation
+- minor | Psa 108:4 | аз осмонҳо болотар бузург аст | бузург, болотар аз осмонҳост | "higher great"
+- minor | Pro 1:24 | Чунки хондам | Чунки шуморо хондам | bare хондам is "I read"
+- minor | 1Co 16:2 | то вақте ки биёям, он гоҳ ҷамъоварӣ нашавад | то ки ҳангоми омадани ман ҷамъоварӣ нашавад | "until I come": the purpose is blurred
+- minor | 1Co 16:7 | акнун | ҳоло | "now at last" for "at present"
+- minor | 1Co 16:12 | акнун | ҳоло | same
+
+Totals: 404 verses heard; serious 3, moderate 7, minor 18; without fault 376.
+
+## Changed in the sample (all of the above)
+- Exo 39:2 | тобдода сохт. > тобдода сохтанд.
+- Exo 39:3 | риштаҳо бурид, то > риштаҳо буриданд, то
+- Exo 39:7 | эфод гузошт, чун > эфод гузоштанд, чун
+- Exo 39:8 | эфод сохт, аз > эфод сохтанд, аз
+- Exo 39:22 | кабуд сохт. > кабуд сохтанд.
+- 1Sa 3:17 | Ва гуфт: > Ва Элӣ гуфт:
+- 1Sa 3:18 | Ва ӯ гуфт: > Ва Элӣ гуфт:
+- 1Sa 12:2 | подшоҳ дар пеши шумо > подшоҳ пешопеши шумо // шумо рафтор мекунад, аммо > шумо роҳ меравад, аммо // имрӯз дар пеши шумо > имрӯз пешопеши шумо // шумо рафтор кардаам. > шумо роҳ рафтаам.
+- Job 13:20 | Фақат ду > Фақат ин ду // чизро бо ман > чизро ба ман // ман накун, ва > ман ато кун, ва
+- Psa 108:12 | ки наҷоти инсон > ки наҷоте ки инсон // инсон беҳуда > инсон медиҳад, беҳуда
+- Act 7:52 | омадани Одил > омадани он Одил
+- Gen 17:4 | «Ман — инак, аҳди > «Инак, аҳди
+- Exo 11:4 | Ман дар миёни > Ман ба миёни
+- Lev 19:15 | ва бузургро > ва тарафи бузургро // бузургро иззат накун; ҳамсояи > бузургро нагир; ҳамсояи
+- Lev 19:36 | сангҳои дуруст, эфои > сангҳои дурусти тарозу, эфои
+- 1Sa 12:17 | ки бадии шумо, ки дар > ки бо подшоҳ хостан барои худ дар // Парвардигор карда, барои худ подшоҳ хостед, бузург > Парвардигор чӣ бадии бузург // бузург аст». > бузург кардаед».
+- 2Ki 24:1 | Бобил, баромад, > Бобил, ба ҷанг баромад,
+- 2Ki 24:10 | шаҳр дар муҳосира > шаҳр ба муҳосира
+- 2Ki 24:17 | Бобил амаки > Бобил Маттаниё, амаки // амаки Еҳӯёхин Маттаниёро ба > амаки Еҳӯёхинро, ба
+- Ezr 3:5 | ҳадия меовард. > ҳадия меовард, гузаронданд.
+- Ezr 3:8 | буданд, сар > буданд, ба кор сар
+- Neh 13:16 | ки он ҷо сокин > ки дар шаҳр сокин
+- Job 13:7 | Ӯ фиреб > Ӯ бо фиреб // фиреб мегӯед? > фиреб сухан меронед?
+- Psa 108:4 | Ту аз > Ту бузург, болотар аз // аз осмонҳо болотар бузург аст, ва > аз осмонҳост, ва
+- Pro 1:24 | Чунки хондам, > Чунки шуморо хондам,
+- 1Co 16:2 | то вақте ки > то ки // ки биёям, он гоҳ ҷамъоварӣ > ки ҳангоми омадани ман ҷамъоварӣ
+- 1Co 16:7 | намехоҳам акнун шуморо > намехоҳам ҳоло шуморо
+- 1Co 16:12 | ки акнун равад, > ки ҳоло равад,
+
+## Repeats elsewhere, found by searching the whole Bible, and fixed
+Speaker lines: the speaker changes with a bare "Ва гуфт", so the answer is heard as more of the same speech (as 1Sa 3:17).
+- moderate | Moses or nobody heard as the doer in 36:10-38 | Exo 36:10 | Ва панҷ > Ва Басалил панҷ
+- moderate | as Psa 108:12 | Psa 60:11 | ки наҷоти инсон > ки наҷоте ки инсон // инсон беҳуда > инсон медиҳад, беҳуда
+- moderate | "see Odil", a man's name | Act 22:14 | ва Одилро > ва он Одилро
+- moderate | "glory to Odil" | Isa 24:16 | ба Одил!» > ба он Одил!»
+- minor | as Job 13:7 | Jer 9:8 | аст, фиреб > аст, бо фиреб // фиреб мегӯяд; бо > фиреб сухан меронад; бо
+- minor | "I read" | Isa 65:12 | чунки хондам, > чунки шуморо хондам,
+- minor | "I read" | Isa 66:4 | чунки хондам, > чунки онҳоро хондам,
+- minor | weight heard as a stone | Pro 11:1 | санги дуруст хушнудии > санги дурусти тарозу хушнудии
+- minor | "until I come" | 2Co 2:3 | то вақте ки > то ки // ки биёям, аз > ки ҳангоми омаданам аз
+- minor | "until she bears" | Rev 12:4 | то вақте ки > то ки // ки бизояд, фарзанди > ки ҳангоми зоиданаш фарзанди
+- minor | speaker change not heard | Gen 18:28 | Ва гуфт: > Ва Ӯ гуфт:
+- minor | speaker change not heard | Gen 18:29 | Ва гуфт: > Ва Ӯ гуфт:
+- minor | speaker change not heard | Gen 18:30 | Ва гуфт: > Ва ӯ гуфт: // Ва гуфт: > Ва Ӯ гуфт:
+- minor | speaker change not heard | Gen 18:31 | Ва гуфт: > Ва ӯ гуфт: // Ва гуфт: > Ва Ӯ гуфт:
+- minor | speaker change not heard | Gen 18:32 | Ва гуфт: > Ва ӯ гуфт: // Ва гуфт: > Ва Ӯ гуфт:
+- minor | speaker change not heard | Gen 21:30 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 22:7 | Ва гуфт: > Ва ӯ гуфт: // Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 24:58 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 27:18 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 27:20 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 27:24 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 27:32 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 27:35 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 30:3 | Ва гуфт: > Ва вай гуфт:
+- minor | speaker change not heard | Gen 30:31 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 32:26 | Ва гуфт: > Ва Яъқуб гуфт:
+- minor | speaker change not heard | Gen 32:27 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 32:28 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 32:29 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 33:5 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 33:8 | Ва гуфт: > Ва Эсов гуфт: // Ва гуфт: > Ва Яъқуб гуфт:
+- minor | speaker change not heard | Gen 33:15 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 37:16 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 38:16 | Ва гуфт: > Ва вай гуфт:
+- minor | speaker change not heard | Gen 38:17 | Ва гуфт: > Ва ӯ гуфт: // Ва гуфт: > Ва вай гуфт:
+- minor | speaker change not heard | Gen 38:18 | Ва гуфт: > Ва ӯ гуфт: // Ва гуфт: > Ва вай гуфт:
+- minor | speaker change not heard | Gen 46:2 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 47:30 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Gen 48:9 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Exo 3:12 | Ва гуфт: > Ва Ӯ гуфт:
+- minor | speaker change not heard | Exo 4:2 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Exo 8:10 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | 1Sa 16:5 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | 1Ki 18:43 | Ва гуфт: > Ва Илёс гуфт:
+- minor | speaker change not heard | 1Ki 20:14 | Ва гуфт: > Ва Аҳъоб гуфт:
+- minor | speaker change not heard | Isa 6:11 | Ва гуфт: > Ва Ӯ гуфт:
+- minor | speaker change not heard | Dan 12:9 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Jon 4:9 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Zec 1:21 | Ва гуфт: > Ва Ӯ гуфт:
+- minor | speaker change not heard | Zec 5:6 | Ва гуфт: > Ва ӯ гуфт:
+- minor | speaker change not heard | Jhn 1:23 | Гуфт: «Ман > Ӯ гуфт: «Ман
+- minor | speaker change not heard | Gen 27:36 | Ва гуфт: > Ва Эсов гуфт:
+- minor | speaker change not heard | Gen 46:3 | Ва гуфт: > Ва Ӯ гуфт:
+- minor | speaker change not heard | Gen 47:31 | Ва гуфт: > Ва Исроил гуфт:
+
+## Left, for the judge
+- Одил at the head of Rom 1:17, Gal 3:11 («Одил бо имон зиндагӣ хоҳад кард»), Isa 57:1 and the Psalms/Proverbs can also be heard as the name; an agreed term, not changed.
+- Act 7:30 ("angel of the Lord"), 1Co 16:22 ("Jesus Christ"), 16:23 ("Christ") lack KJV words that the BSB also lacks; elsewhere (Rom 8:1, 1Jn 5:7) such words stand. Not counted as faults, not changed.
+- ба дунё овардан of fathers (Gen 17:20, Act 7:29; about 185 places) is settled usage, not counted.

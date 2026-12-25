@@ -1,0 +1,1 @@
+- moderate | Zep 1:1 | Sefaniýa gelen Rebbiň sözi | Sefaniýa Rebbiň sözi geldi | "the word of the LORD who came to Zephaniah"

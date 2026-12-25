@@ -1,0 +1,16 @@
+# Check of changed verses against the Hebrew, OT1a (Genesis to Ruth): 317 verses read
+- minor | Gen 22:13 | şahlaryndan çyrmaşan agaçlara ilişen | çyrmaşan agaçlara şahlaryndan ilişen | şahlaryndan beside the tangled trees heard as "by their branches"; the horns belong to the catching
+- moderate | Gen 34:13 | Ýakubyň ogullary uýalary Dinany haramlan Şekeme we | Uýalary Dinany Şekem haramlany üçin, Ýakubyň ogullary oňa we | the reason ("because he had defiled") had been lost
+- minor | Exo 1:16 | çaga dogrulýan | çaga dogulýan | dogrulmak = be straightened; dogulmak = be born
+- moderate | Exo 4:6 | Eliňi bagryňa sok» diýdi. Ol elini bagryna sokdy | Eliňi goltugyňa sok» diýdi. Ol elini goltugyna sokdy | bagyr = liver first of all; goltuk is in the agreed list and in Psa 74:11
+- moderate | Exo 4:7 | Eliňi ýene bagryňa sok» diýdi. Ol elini ýene bagryna sokdy. Bagryndan çykaranda | Eliňi ýene goltugyňa sok» diýdi. Ol elini ýene goltugyna sokdy. Goltugyndan çykaranda | as 4:6
+- minor | Exo 23:27 | Öz elhençligimi ibererin | Menden bolan gorkyny ibererin | "My horribleness"; the terror God sends, as in Gen 35:5 (same slip, unchanged verse)
+- moderate | Jdg 4:12 | Olar Sisera Abinogamyň ogly Baragyň Tabor dagyna çykandygyny habar berdiler. | Sisera şeýle habar berildi: «Abinogamyň ogly Barak Tabor dagyna çykdy». | Sisera (dative = nominative) ran into "son of Abinoam"; same form as Gen 38:24, Jos 10:17
+- moderate | Gen 22:12 | Ol şeýle diýdi: «Oglana | Perişde şeýle diýdi: «Oglana | speaker change unmarked: Abraham heard going on speaking
+- minor | Gen 32:28 | Ol: «Mundan beýläk | Ol Adam: «Mundan beýläk | third "Ol:" in a row, three changes of speaker
+- minor | Gen 37:14 | Ol oňa: «Bar-da | Ysraýyl oňa: «Bar-da | speaker change unmarked after Joseph's answer
+- minor | Gen 46:3 | Ol şeýle diýdi: «Men Hudaýdyryn | Hudaý şeýle diýdi: «Men Hudaýdyryn | speaker change unmarked after Jacob's answer; as Gen 22:2
+- moderate | Exo 3:5 | Ol: «Bäri ýakynlaşma | Hudaý: «Bäri ýakynlaşma | speaker change unmarked: Moses heard telling God not to come near
+- minor | Exo 10:10 | Ol olara şeýle diýdi | Faraon olara şeýle diýdi | speaker change unmarked after Moses' words
+- moderate | Jos 15:19 | diýdi. Ol oňa ýokarky | diýdi. Kaleb oňa ýokarky | Achsah heard giving the springs; as Jdg 1:15
+- moderate | Jdg 4:20 | Ol oňa: «Çadyryň | Sisera oňa: «Çadyryň | Jael, last named, heard telling Sisera to stand at the door

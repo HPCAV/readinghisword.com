@@ -1,0 +1,21 @@
+- minor | Ezk 1:28 | gepleýäniň sesini | Gepleýäniň sesini | small letter for God
+- minor | Ezk 2:2 | özüme gepleýäni | özüme Gepleýäni | small letter for God
+- serious | Ezk 4:13 | Ysraýyl ogullary Meniň kowjak milletlerimiň arasynda öz haram çöregini şeýle iýerler | Men Ysraýyl ogullaryny milletleriň arasyna kowaryn, olar ol ýerde öz haram çöregini şeýle iýerler | the nations are driven out, not Israel
+- minor | Ezk 16:7 | iň owadan çaga ýetdiň | iň owadan çagyňa ýetdiň | çaga heard as "child"
+- serious | Ezk 17:16 | ol özüni patyşa eden, andyny äsgermedik we ähtini bozan patyşasynyň ýerinde, onuň ýanynda, Babylyň içinde öler. | ol özüni patyşa eden patyşanyň ýurdunda, onuň ýanynda, Babylyň içinde öler, çünki ol şol patyşanyň andyny äsgermedi we ähtini bozdy. | the king of Babylon despised the oath and broke the covenant
+- serious | Ezk 18:17 | elini garypdan saklasa | elini garyba zulum etmekden saklasa | the righteous son keeps back his hand from (refuses to help) the poor
+- moderate | Ezk 19:10 | seniň ganyňda suw boýunda | seniň üzümçiligiňde suw boýunda | a vine planted in your blood (BSB, ESV: vineyard)
+- moderate | Ezk 20:9 | ol aralarynda bolan milletleriniň gözüniň | adym olaryň ýaşaýan milletleriniň gözüniň | what is not to be profaned, and among whom, could not be heard
+- minor | Ezk 20:14 | arasynda ol haramlanmasyn | arasynda adym haramlanmasyn | "ol" after "milletler" unclear
+- minor | Ezk 20:22 | arasynda ol haramlanmasyn | arasynda adym haramlanmasyn | "ol" after "milletler" unclear
+- serious | Ezk 20:37 | ähtiň bagyna getirerin | äht bilen baglaryn | "I will bring you into the garden of the covenant" (bag = garden)
+- moderate | Ezk 28:26 | Meniň öz Hudaýy Rebdigimi | Meniň özleriniň Hudaýy Rebdigimi | "my own God"; whose God is unclear
+- serious | Ezk 32:32 | Ol dirileriň ýurdunda howsala salan-da bolsa, faraon | Men dirileriň ýurdunda howsala saldym, faraon | Pharaoh, not God, spread the terror
+- serious | Ezk 33:22 | Ol irden ýanyma gelýänçä, Ol agzymy açdy | Ol adam irden ýanyma gelýänçä, Reb agzymy açdy | the fugitive opened the prophet's mouth
+- moderate | Ezk 34:30 | Meniň, Hudaýy Rebbiň, özleri bilen bolandygymy | Meniň, özleriniň Hudaýy Rebbiň, olar bilen bolandygymy | whose God is unclear
+- moderate | Ezk 37:16 | Ýahuda we onuň ýoldaşlary Ysraýyl ogullary üçin | Ýahuda we onuň ýoldaşlary bolan Ysraýyl ogullary üçin | Judah and his companions are "for" Israel
+- moderate | Ezk 37:16 | Efraýmyň taýagy Ýusup we onuň ýoldaşlary bütin Ysraýyl öýi üçin | Efraýmyň taýagy: Ýusup we onuň ýoldaşlary bolan bütin Ysraýyl öýi üçin | Joseph and his companions are "for" the whole house of Israel
+- serious | Ezk 39:13 | bu olara at bolar | bu olara ad-abraý bolar | "this will be a horse for them"
+- moderate | Ezk 39:22 | Meniň Hudaýy Rebdigimi | Meniň özüniň Hudaýy Rebdigimi | whose God is unclear
+- moderate | Ezk 39:28 | Meniň öz Hudaýy Rebdigimi | Meniň özleriniň Hudaýy Rebdigimi | "my own God"
+- serious | Ezk 43:6 | Men öýden maňa gepleýäni eşitdim, ol adam bolsa ýanymda durdy. | Ol adam ýanymda durka, men öýden maňa Gepleýäni eşitdim. | the man beside Ezekiel then says "this is the place of My throne"

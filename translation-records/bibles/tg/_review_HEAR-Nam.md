@@ -1,0 +1,1 @@
+- moderate | Nam 3:19 | бар ту каф мезананд | бар ту кафро ба каф мезананд | they applaud Nineveh

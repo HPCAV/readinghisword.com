@@ -1,0 +1,16 @@
+- Moderate | 1Ki 2:32 | ва падарам Довуд намедонист: Абнер | ва падарам Довуд инро намедонист: Абнер | David did not know Abner and Amasa (the men), not the killing
+- Moderate | 1Ki 9:9 | ҳамаи ин бадиро бар онҳо | ҳамаи ин балоро бар онҳо | the LORD brought wickedness on them
+- Moderate | 1Ki 9:24 | баромад, ӯ Миллоро | баромад, Сулаймон Миллоро | Pharaoh's daughter built the Millo
+- Serious | 1Ki 11:23 | Ва Худо барои ӯ душмани | Ва Худо барои Сулаймон душмани | God raised up Rezon as an enemy to Hadad, not Solomon
+- Minor | 1Ki 13:6 | файзи Парвардигор Худои худро бипурс | ба Парвардигор Худои худ илтиҷо кун | "ask about the grace of the LORD"
+- Serious | 1Ki 13:23 | харро барои ӯ, барои пайғамбаре ки ӯро баргардонда буд, зин кард | пайғамбари пир харро барои ӯ, барои пайғамбаре ки вай баргардонда буд, зин кард | the donkey was saddled for the old prophet who had brought him back, so the lion in v. 24 killed the old prophet
+- Moderate | 1Ki 14:10 | хонадони Еробъом бадӣ меоварам | хонадони Еробъом бало меоварам | God brings wickedness
+- Minor | 1Ki 17:4 | Ва аз он водӣ | Ва аз оби он водӣ | drink from a valley
+- Minor | 1Ki 17:6 | ӯ аз водӣ менӯшид | ӯ аз оби водӣ менӯшид | drank from a valley
+- Moderate | 1Ki 17:20 | низ бадӣ овардӣ | низ бало овардӣ | the LORD did evil to the widow
+- Moderate | 1Ki 20:34 | Ва ба ӯ гуфт: «Шаҳрҳоеро | Ва Бен-Ҳадад ба ӯ гуфт: «Шаҳрҳоеро | Ahab, the last subject, offers to give back the cities
+- Moderate | 1Ki 21:21 | бар ту бадӣ меоварам | бар ту бало меоварам | God brings wickedness
+- Moderate | 1Ki 21:29 | он бадиро дар рӯзҳои ӯ намеоварам; дар рӯзҳои писараш бар хонадони ӯ бадӣ меоварам | он балоро дар рӯзҳои ӯ намеоварам; дар рӯзҳои писараш бар хонадони ӯ бало меоварам | God brings wickedness
+- Minor | 1Ki 22:22 | Ва ӯ гуфт: “Фиреб | Ва Ӯ гуфт: “Фиреб | small letter for the LORD: the spirit seems to go on speaking
+- Moderate | 1Ki 22:23 | Парвардигор дар бораи ту бадӣ гуфтааст | Парвардигор бар зидди ту бало эълон кардааст | the LORD has spoken ill of (slandered) Ahab
+- Serious | 1Ki 13:24 | Ва ӯ рафт, ва дар роҳ шере | Ва марди Худо рафт, ва дар роҳ шере | "he went" falls on the old prophet, the last doer: the lion kills the wrong man

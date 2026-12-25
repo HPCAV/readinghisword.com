@@ -1,0 +1,8 @@
+- minor | 1Sa 5:6 | ва ӯ онҳоро хароб | ва Ӯ онҳоро хароб | small letter for the LORD
+- minor | 1Sa 5:9 | ва ӯ мардони | ва Ӯ мардони | small letter for the LORD
+- minor | 1Sa 12:9 | ва онҳо бо онҳо ҷангиданд | ва ин душманон бо онҳо ҷангиданд | two bare "they": who fought whom
+- moderate | 1Sa 13:13 | Зеро ки Парвардигор ҳоло | Вагарна Парвардигор ҳоло | "for the LORD was now establishing your kingdom for ever", against the next verse; "would have" not heard
+- minor | 1Sa 14:37 | Аммо ӯ дар он рӯз ба вай | Аммо Ӯ дар он рӯз ба вай | small letter for God
+- moderate | 1Sa 15:27 | ӯ домани қабояшро гирифт | Шоул домани қабои ӯро гирифт | Samuel himself seized the robe
+- moderate | 1Sa 14:45 | қавм Йӯнотонро раҳо карданд | қавм Йӯнотонро халос карданд | the people let Jonathan go or left him, not rescued him
+- moderate | 1Sa 21:12 | ин суханонро ба дил гирифт | ин суханонро дар дили худ ҷой дод | David took offence at the words (from _repeats)

@@ -1,0 +1,10 @@
+- Moderate | Num 3:12 | курсакты ачкан | жатынды ачкан | "every hungry firstborn"
+- Moderate | Num 8:16 | курсакты ачкандардын | жатынды ачкандардын | "in place of all the hungry"
+- Moderate | Num 18:15 | курсакты ачкан | жатынды ачкан | "every hungry firstborn of all flesh"
+- Moderate | Num 5:7 | өзү айыптуу болгон адамга берсин | өзү кимдин алдында айыптуу болсо, ошого берсин | the restitution goes to the guilty man
+- Moderate | Num 5:8 | айыпты төлөп бере турган төлөп бошотуучу | айып төлөмүн ала турган төлөп бошотуучу | a relative who pays the fine, not one who receives it
+- Moderate | Num 15:34 | аны кайтарууга коюшту | аны камакка алышты | they set him to stand guard
+- Moderate | Num 23:7 | мени Арамдан, Моабдын | мени арамейлердин жеринен, Моабдын | "brought me from the unclean" (арам)
+- Minor | Num 6:27 | Ысрайыл уулдарына Менин атымды коюшсун | Ысрайыл уулдарынын үстүнө Менин атымды коюшсун | give Israel God's name as their own
+- Minor | Num 21:8 | Чагылган ар ким аны караса | Жылан чаккан ар ким аны караса | "lightning" (чагылган) for "bitten"
+- Minor | Num 23:4 | Балаам ага: «Мен жети | Балаам Ага: «Мен жети | small letter for God

@@ -5,9 +5,11 @@ from collections import Counter
 L=sys.argv[1]; K=f'/home/claude/agents/bible-{L}'; O=f'/home/claude/agents/caps/{L}'; os.makedirs(O+'/parts',exist_ok=True)
 P={'uz':(r'(?:u|uni|unga|uning|undan|unda|uniki)',r'(?:sen|seni|senga|sening|sendan|senda|seniki|sensan)',r'(?:men|meni|menga|mening|mendan|menda|meniki|menman)',r'oʻz\w*',r'(?:biz|bizni|bizga|bizning|bizdan)'),
 'kk':(r'(?:ол|оны|оған|оның|одан|онда|онымен|онікі\w*|онсыз)',r'(?:сен|сені|саған|сенің|сенен|сенде|сенімен|сенікі\w*|сенсің|сендей|сендегі|сенсіз)',r'(?:мен|мені|маған|менің|менен|менде|менімен|менікі\w*|менмін|мендей|мендегі|менсіз)',r'өз\w*(?:-өз\w*)?',r'(?:біз|бізді|бізге|біздің|бізден|бізде|бізбен|біздікі\w*|біздей)'),
-'ky':(r'(?:ал|аны|ага|анын|андан|анда|аныкы\w*|ансыз)',r'(?:сен|сени|сага|сенин|сенден|сенде|сеники\w*|сенсиң|сенсиңби|сендей|сендеги|сенсиз)',r'(?:мен|мени|мага|менин|менден|менде|меники\w*|менмин|мендей|мендеги|менсиз)',r'өз\w*',r'(?:биз|бизди|бизге|биздин|бизден|бизде|биздики\w*|биздей)')}[L]
+'ky':(r'(?:ал|аны|ага|анын|андан|анда|аныкы\w*|ансыз)',r'(?:сен|сени|сага|сенин|сенден|сенде|сеники\w*|сенсиң|сенсиңби|сендей|сендеги|сенсиз)',r'(?:мен|мени|мага|менин|менден|менде|меники\w*|менмин|мендей|мендеги|менсиз)',r'өз\w*',r'(?:биз|бизди|бизге|биздин|бизден|бизде|биздики\w*|биздей)'),
+'tg':(r'(?:(?:ӯ|вай)(?:ро|ст|ву|янд|ям|е|яш)?|ваяшон|он(?= ки\b))',r'ту(?:ро|ст|ву|ӣ|е|ят)?',r'(?:ман(?:ам|у|ро|ӣ|ву|е)?|маро|манаш)',r'худ(?:и|ро|е|у|ӣ|аш|ат|ам|ашро|атро|амро|ашу|аму|ату|ашон|атон|амон|амонро|ашонро|атонро)?',r'мо(?:ро|ст|ву|ем|и)?')}[L]
 RX=re.compile(r'(?<![\w’ʻʼ-])('+'|'.join(P)+r')(?![\wʻʼ-])')
 def kind(w):
+    if w in('он','ваяшон'): return 0
     for i,p in enumerate(P):
         if re.fullmatch(p,w): return i
 order=[x.split()[0] for x in open(K+'/order.txt') if x.strip()]
@@ -31,7 +33,7 @@ for b in order:
                 elif k==2: C,Lo,A=cap1,low1,I
                 elif k==3: C,Lo,A=cap3+cap2+cap1,low3+low2+low1,amb3+amb2+I
                 else: C,Lo,A=(0,1,0) if not re.search(r'\bOur\b|\bUs\b',mid) else (1,1,1)
-                if k==3 and re.search(r'(лар|лер|дер|дар|тар|тер|lar|дор|дөр)',x[1]): continue   # themselves
+                if k==3 and re.search(r'(лар|лер|дер|дар|тар|тер|lar|дор|дөр|ашон|атон|ашонро|атонро)',x[1]): continue   # themselves
                 if C and not Lo: yes.append(i)
                 elif not C and not A: pass
                 elif not C and Lo and k!=2 and k!=3 and not A: pass

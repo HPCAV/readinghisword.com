@@ -1,0 +1,13 @@
+# Hearing Rev (K14)
+- moderate | Rev 2:22 | ony ýorgan-düşege ýykaryn | ony syrkawlyk düşegine taşlaryn | "I will lay her down on the bedding": indecent on Christ's lips, sickness not heard
+- serious | Rev 3:14 | Hudaýyň ýaradylyşynyň Başlangyjy | Hudaýyň ýaradan zatlarynyň Başlangyjy | "the beginning of God's being created": God a created being
+- minor | Rev 3:17 | hiç zada mätäç däl" | hiç zada mätäç däldirin" | person ending missing
+- minor | Rev 5:6 | bütin ýer ýüzüne iberilen Hudaýyň ýedi ruhudyr | Hudaýyň bütin ýer ýüzüne iberilen ýedi ruhudyr | "God who was sent into all the earth"
+- moderate | Rev 8:7 | ähli gök ot ýandy | ähli ýaşyl otlar ýandy | "all the sky fire burned" (gök = sky, ot = fire)
+- moderate | Rev 19:17 | Men günde duran bir perişdäni | Men günüň içinde duran bir perişdäni | günde = "every day, by day"
+- moderate | Rev 21:12 | olaryň üstünde Ysraýyl | derwezeleriň üstünde bolsa Ysraýyl | names heard as written on the angels
+- moderate | Rev 1:1 | görkezmek üçin ony Isa berdi | görkezmek üçin ony Oňa berdi | "Jesus gave it": giver and receiver confused
+- moderate | Rev 1:1 | muny guly Ýahýa bildirdi | muny Öz guluna – Ýahýa bildirdi | "His servant John made it known"
+- moderate | Rev 1:14 | ak ýüň ýaly, gar ýaly akdy | ak ýüň ýaly, gar ýaly ak reňklidi | "flowed like snow" (from _repeats)
+- moderate | Rev 12:17 | bilen söweşmäge gitdi. | garşy söweşmäge gitdi. Aždarha deňziň çägesiniň üstünde durdy. | "went to fight alongside"; also the clause "the dragon stood on the sand of the sea" (ORIG 12:18, BSB 12:17) was nowhere in the text
+- minor | Rev 12:17 | onuň nesliniň galanlary – Hudaýyň buýruklaryny berjaý edýän we Isanyň şaýatlygyny saklaýanlar garşy | onuň nesliniň galanlaryna – Hudaýyň buýruklaryny berjaý edýän we Isanyň şaýatlygyny saklaýanlara garşy | case after garşy

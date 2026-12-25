@@ -1,0 +1,21 @@
+- minor | Jdg 2:15 | дасти Парвардигор барои бадӣ бар зидди онҳо буд | дасти Парвардигор бо бало бар зидди онҳо буд | the LORD's hand set on wickedness
+- moderate | Jdg 2:16 | ва онҳо онҳоро аз дасти | ва онҳо исроилиёнро аз дасти | two bare "they": who saves whom
+- moderate | Jdg 3:24 | дар ҳуҷраи салқин пойҳои худро мепӯшонад | дар ҳуҷраи салқин барои қазои ҳоҷат нишастааст | he is covering his feet (with a blanket); now as 1Sa 24:3
+- serious | Jdg 4:3 | зеро ки ӯ нӯҳсад аробаи оҳанин дошт | зеро ки Ёбин нӯҳсад аробаи оҳанин дошт | "cried to the LORD, for he had 900 iron chariots and oppressed Israel": the LORD the oppressor
+- moderate | Jdg 5:27 | миёни пойҳои вай | назди пойҳои вай | he lay between her legs (indecent)
+- moderate | Jdg 6:15 | ҳазори ман дар Менашше заифтарин аст | авлоди ман дар Менашше заифтарин аст | "my thousand": a number, not a clan
+- minor | Jdg 6:22 | дид, ки ӯ фариштаи | дид, ки Ӯ фариштаи | small letter, capital in the rest of the scene
+- minor | Jdg 7:13 | ва хайма хобид | ва хайма бар замин афтода монд | the tent went to sleep (comic)
+- moderate | Jdg 8:24 | Зеро ки онҳо ҳалқаҳои | Зеро ки он душманон ҳалқаҳои | the men of Israel had the gold rings and were Ishmaelites
+- moderate | Jdg 9:21 | аз бародари худ Абималик он ҷо | аз тарси бародари худ Абималик он ҷо | "from his brother he settled there": unfinished, no fear
+- moderate | Jdg 9:56 | карда буд, баргардонд | карда буд, ба сари худаш баргардонд | God averted or undid Abimelech's evil
+- moderate | Jdg 11:1 | ва Ҷилъод Ифтоҳро ба дунё оварда буд | ва падари Ифтоҳ Ҷилъод буд | Gilead gave birth to Jephthah, just after his mother is named
+- minor | Jdg 11:17 | подшоҳи Адӯм нашунид | подшоҳи Адӯм гӯш надод | the king did not hear (instead of refused)
+- moderate | Jdg 11:21 | ва онҳо онҳоро заданд | ва исроилиён онҳоро заданд | two bare "they": who struck whom
+- minor | Jdg 11:25 | Оё ӯ ҳаргиз бо Исроил баҳс кардааст, ё ҳаргиз бо онҳо | Оё ӯ ягон бор бо Исроил баҳс кардааст, ё ягон бор бо онҳо | ҳаргиз without a negative: "has he never"
+- serious | Jdg 13:19 | ва ӯ кори аҷибе кард | ва Парвардигор кори аҷибе кард | Manoah, who had just offered, worked the wonder
+- minor | Jdg 14:4 | ки ӯ бар зидди | ки Ӯ бар зидди | small letter where the LORD is meant (BSB)
+- serious | Jdg 15:6 | домоди тимноӣ, зеро ки ӯ зани вайро гирифта, ба ҳамроҳаш додааст | домоди он марди тимноӣ, зеро ки вай зани Шимшӯнро гирифта, ба ҳамроҳи ӯ додааст | Samson took the man's wife and gave her to his friend
+- moderate | Jdg 20:10 | омада, мувофиқи ҳамаи кори нанговаре ки дар Исроил карданд | омада, бо сокинони он мувофиқи ҳамаи кори нанговаре ки онҳо дар Исроил карданд | Israel is to go and do the outrage that was done
+- serious | Jdg 20:34 | ва онҳо намедонистанд, ки бадӣ ба онҳо | ва бинёминиён намедонистанд, ки бало ба онҳо | Israel's ten thousand did not know that evil was near them
+- minor | Jdg 20:41 | ки бадӣ ба онҳо расидааст | ки бало ба онҳо расидааст | wickedness, not disaster, had reached them

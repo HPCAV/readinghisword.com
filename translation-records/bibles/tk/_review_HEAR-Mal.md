@@ -1,0 +1,2 @@
+- moderate | Mal 1:1 | Malaki arkaly Ysraýyla gelen Rebbiň sözi | Rebbiň Malaki arkaly Ysraýyla aýdan sözi | "the word of the LORD who came to Israel"
+- minor | Mal 3:12 | lezzetli ýurt | gözel ýurt | "a tasty country"

@@ -1,0 +1,37 @@
+- moderate | Job 3:10 | дарҳои батни маро набаст | дарҳои батни модарамро набаст | Job, a man, speaks of his own womb
+- moderate | Job 3:16 | мисли бачаи афтодаи пинҳоншуда набудам | мисли бачаи пинҳоншудае ки мурда ба дунё омадааст, набудам | a child who fell down and was hidden, not a stillbirth
+- minor | Job 4:5 | Аммо акнун ба худи ту расидааст | Аммо акнун ин ба худи ту расидааст | no subject at all: what has come?
+- moderate | Job 5:9 | наёфтанӣ | дарнаёфтанӣ | great things that cannot be found or obtained, for "unsearchable"
+- moderate | Job 9:10 | наёфтанӣ | дарнаёфтанӣ | as 5:9
+- moderate | Job 36:26 | наёфтанӣ | дарнаёфтанӣ | the number of God's years cannot be found
+- minor | Job 5:19 | ва дар ҳафтум бадӣ ба ту намерасад | ва дар ҳафт мусибат ҳам ба ту бадӣ намерасад | "in the seventh badness" run together
+- minor | Job 6:7 | Ҷони ман аз даст расондан ба онҳо рад мекунад | Ҷони ман даст расондан ба онҳоро рад мекунад | broken government of the verb
+- moderate | Job 6:29 | адолати ман ҳанӯз дар ин аст | адолати ман ҳанӯз барҷост | "my righteousness is still in this" says nothing
+- moderate | Job 7:16 | Нафрат дорам; | Аз ҳаёт нафрат дорам; | "I hate", whom?
+- moderate | Job 7:20 | маро нишонаи Худ гардондаӣ | маро нишонаи тири Худ гардондаӣ | made me Your sign or token, not Your target
+- moderate | Job 16:12 | маро нишонаи Худ гардонд | маро нишонаи тири Худ гардонд | as 7:20
+- moderate | Job 8:22 | шармандагиро мепӯшанд | либоси шармандагӣ мепӯшанд | the haters cover up the shame
+- minor | Job 11:7 | чуқуриҳои Худоро | умқи Худоро | God's pits or holes
+- moderate | Job 13:3 | Аммо ман бо Қодири Мутлақ сухан мегуфтам ва мехоҳам, ки бо Худо баҳс кунам | Аммо ман мехоҳам бо Қодири Мутлақ сухан гӯям ва бо Худо баҳс кунам | a report: I used to speak with the Almighty
+- moderate | Job 13:28 | ва ӯ мисли чизи пӯсида | ва инсон мисли чизи пӯсида | an unnamed "he" after "my feet"
+- moderate | Job 16:21 | то барои одам бо Худо даъво кунад | то касе барои одам бо Худо даъво кунад | Job's eye pleads with God for man
+- moderate | Job 17:6 | Маро барои қавмҳо масал гардондааст | Худо маро барои қавмҳо масал гардондааст | the man who sells his friends (v. 5) made Job a byword
+- moderate | Job 19:6 | Худо маро каҷ кардааст | Худо ҳаққи маро каҷ кардааст | God made Job a crooked man
+- minor | Job 19:12 | Дастаҳои Ӯ якҷоя | Лашкарҳои Ӯ якҷоя | heard as "His hands"
+- moderate | Job 20:28 | дар рӯзи хашми ӯ | дар рӯзи хашми Худо | the day the wicked man was angry
+- moderate | Job 24:13 | Онҳо аз зумраи исёнгарон бар зидди рӯшноӣ ҳастанд; роҳҳои | Касоне ҳастанд аз зумраи исёнгарон бар зидди рӯшноӣ; роҳҳои | the groaning wounded of v. 12 are the rebels against the light
+- moderate | Job 24:18 | Ӯ бар рӯи обҳо сабук аст; ҳиссаи онҳо дар замин лаънат шудааст; ба роҳи токзорҳо рӯ намеоварад | Бадкорон бар рӯи обҳо сабуканд; ҳиссаи онҳо дар замин лаънат шудааст; касе ба роҳи токзорҳои онҳо рӯ намеоварад | "He is light upon the waters", heard of God or nobody
+- moderate | Job 24:21 | Ӯ зани нозойро, ки намезояд, мехӯрад | Бадкор зани нозойро, ки намезояд, ғорат мекунад | the worm (or God) eats the barren woman
+- moderate | Job 25:2 | тарс назди Ӯст; дар баландиҳои | тарс назди Худост; Ӯ дар баландиҳои | a speech opening with "Him", nobody named
+- moderate | Job 26:6 | дар пеши ӯ бараҳна | дар пеши Худо бараҳна | God never named in 26:6-14; falls on the man addressed; small letter
+- moderate | Job 27:23 | Бар ӯ каф мезананд | Бар ӯ кафро ба каф мезананд | they applaud him
+- moderate | Job 28:9 | Дасти худро бар санги | Инсон дасти худро бар санги | the lion of v. 8 overturns mountains
+- moderate | Job 30:11 | Чунки ӯ ресмони | Чунки Худо ресмони | some man, not God, afflicted Job; small letter
+- moderate | Job 30:19 | Маро ба лой | Худо маро ба лой | the garment of v. 18 threw him into the mud
+- moderate | Job 31:15 | Ва оё як нафар моро | Ва оё ҳамон Як моро | some one person formed us
+- minor | Job 35:12 | аммо ба сабаби ғурури бадкорон ҷавоб | аммо Ӯ ба сабаби ғурури бадкорон ҷавоб | who does not answer?
+- moderate | Job 36:33 | чорво низ аз он ки меояд | чорво низ хабар медиҳад, ки Ӯ меояд | unfinished: "the cattle too from that which comes"
+- minor | Job 37:16 | аҷоиботи онеро, ки | аҷоиботи Онеро, ки | God with a small letter
+- moderate | Job 42:11 | ҳамаи бадие ки Парвардигор | ҳамаи мусибате ки Парвардигор | all the wickedness the LORD had done
+- minor | Job 40:17 | мисли арз рост | мисли дарахти арз рост | like a petition / like earth, not a cedar
+- moderate | Job 29:12 | раҳо мекардам | халос мекардам | Job let go of / abandoned the poor man who cried

@@ -1,0 +1,16 @@
+- Minor | 2Ki 3:14 | дар ҳузури ӯ меистам | дар ҳузури Ӯ меистам | small letter for the LORD
+- Moderate | 2Ki 4:37 | то замин саҷда кард | то замин таъзим кард | the woman worshipped Elisha; now as 2:15
+- Minor | 2Ki 5:16 | дар ҳузури ӯ меистам | дар ҳузури Ӯ меистам | small letter for the LORD
+- Moderate | 2Ki 6:33 | ин бадӣ аз ҷониби | ин бало аз ҷониби | this wickedness is from the LORD
+- Moderate | 2Ki 11:16 | Ва ба вай роҳ доданд, ва вай | Ва вайро дастгир карданд, ва вай | they made way for Athaliah (let her go); Hebrew: laid hands on her
+- Moderate | 2Ki 14:26 | ки ҷабри Исроил бағоят талх аст | ки ҷабре ки Исроил мекашад, бағоят талх аст | the oppression done by Israel
+- Minor | 2Ki 17:21 | Чун ӯ Исроилро | Чун Ӯ Исроилро | small letter for the LORD: some man tore Israel away
+- Serious | 2Ki 19:35 | ва субҳи барвақт бархостанд, ва инак, ҳамаи онҳо ҷасадҳои мурда буданд | ва чун мардум субҳи барвақт бархостанд, инак, ҳамаи он нафарон ҷасадҳои мурда буданд | the 185,000 slain got up early, and were all corpses
+- Moderate | 2Ki 21:12 | чунон бадӣ меоварам | чунон бало меоварам | God brings wickedness
+- Moderate | 2Ki 22:16 | сокинони он бадӣ меоварам | сокинони он бало меоварам | God brings wickedness
+- Moderate | 2Ki 22:20 | ҳамаи бадиеро, ки бар ин ҷо меоварам | ҳамаи балоеро, ки бар ин ҷо меоварам | God brings wickedness
+- Serious | 2Ki 23:29 | ва ӯ вайро дар Маҷиддӯ, чун ӯро дид, кушт | ва Фиръавн, чун ӯро дид, ӯро дар Маҷиддӯ кушт | Josiah killed Pharaoh
+- Serious | 2Ki 24:17 | амаки ӯ Маттаниёро | амаки Еҳӯёхин Маттаниёро | the king of Babylon set his own uncle on the throne of Judah
+- Moderate | 2Ki 25:27 | сари Еҳӯёхин, подшоҳи Яҳудоро, аз зиндон баланд кард | сари Еҳӯёхин, подшоҳи Яҳудоро, баланд карда, ӯро аз зиндон баровард | "raised his head out of the prison": not understood that he was set free; now as Jer 52:31
+- minor | 2Ki 21:6 | фолбинон кор мегирифт | фолбинон сару кор дошт | broken Tajik: "took work with mediums"
+- minor | 2Ki 22:16 | меоварам, ҳамаи суханони | меоварам, яъне ҳамаи суханони | second object hung in the air: "I bring disaster, all the words"

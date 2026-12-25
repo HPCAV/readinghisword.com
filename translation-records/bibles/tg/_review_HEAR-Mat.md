@@ -1,0 +1,36 @@
+- minor | Mat 4:4 | Аммо ӯ дар | Аммо Ӯ дар | small letter for Jesus
+- serious | Mat 6:2 | пеши худ карнай навоз, чунон | пеши худ карнай нанавоз, чунон | Jesus commands blowing a trumpet when giving alms, as the hypocrites do (the negative was missing)
+- moderate | Mat 6:13 | ба озмоиш дароварда насоз | ба озмоиш набар | "do not make us brought into": not a Tajik sentence, in the Lord's Prayer
+- minor | Mat 6:13 | аз они туст | аз они Туст | small letter for the Father
+- minor | Mat 8:24 | вале ӯ хоб | вале Ӯ хоб | small letter for Jesus
+- minor | Mat 8:31 | аз ӯ илтиҷо | аз Ӯ илтиҷо | small letter for Jesus
+- minor | Mat 9:12 | Аммо ӯ инро | Аммо Ӯ инро | small letter for Jesus
+- minor | Mat 9:25 | шуданд, ӯ даромада, дасти духтарро гирифт, ва ӯ бархост | шуданд, Ӯ даромада, дасти духтарро гирифт, ва вай бархост | small letter for Jesus; "he took her hand and he got up"
+- minor | Mat 9:32 | назди ӯ оварданд | назди Ӯ оварданд | small letter for Jesus
+- minor | Mat 10:4 | ки ӯро таслим | ки Ӯро таслим | small letter for Jesus
+- minor | Mat 10:28 | аз он битарсед, ки | аз Он битарсед, ки | small letter for God
+- moderate | Mat 11:3 | Оё Ту он Оянда ҳастӣ, ё | Оё Ту Он ҳастӣ, ки бояд биёяд, ё | are You "the Future"?
+- minor | Mat 12:14 | зидди ӯ маслиҳат карданд, ки ӯро | зидди Ӯ маслиҳат карданд, ки Ӯро | small letter for Jesus, twice
+- minor | Mat 12:39 | Аммо ӯ дар | Аммо Ӯ дар | small letter for Jesus
+- minor | Mat 13:10 | ба ӯ гуфтанд | ба Ӯ гуфтанд | small letter for Jesus
+- minor | Mat 17:3 | бо ӯ гуфтугӯ | бо Ӯ гуфтугӯ | small letter for Jesus
+- moderate | Mat 17:21 | ба ҳеҷ чиз берун | бо ҳеҷ чиз берун | comes out "to nothing", not "by nothing"
+- minor | Mat 19:7 | Ба ӯ гуфтанд | Ба Ӯ гуфтанд | small letter for Jesus
+- moderate | Mat 19:12 | Зеро хоҷаҳое ҳастанд, ки аз шиками модар ҳамин тавр таваллуд ёфтаанд; ва хоҷаҳое ҳастанд, ки аз ҷониби одамон хоҷа карда шудаанд; ва хоҷаҳое ҳастанд, ки худро ба хотири Подшоҳии Осмон хоҷа кардаанд | Зеро хоҷасароёне ҳастанд, ки аз шиками модар ҳамин тавр таваллуд ёфтаанд; ва хоҷасароёне ҳастанд, ки аз ҷониби одамон хоҷасаро карда шудаанд; ва хоҷасароёне ҳастанд, ки худро ба хотири Подшоҳии Осмон хоҷасаро кардаанд | men born as khojas (holy lineage) or masters, not eunuchs; хоҷасаро as in Esther and Acts 8
+- minor | Mat 19:16 | ба ӯ гуфт | ба Ӯ гуфт | small letter for Jesus
+- minor | Mat 19:18 | ба ӯ гуфт | ба Ӯ гуфт | small letter for Jesus
+- minor | Mat 19:20 | ба ӯ гуфт | ба Ӯ гуфт | small letter for Jesus
+- moderate | Mat 20:15 | Ё чашми ту бад аст, ки ман нек ҳастам? | Ё аз он ки ман нек ҳастам, ҳасад мебарӣ? | the evil eye, or a sick eye, for envy
+- minor | Mat 20:33 | Ба ӯ гуфтанд | Ба Ӯ гуфтанд | small letter for Jesus
+- minor | Mat 21:2 | модахаре бо куррааш бастаро хоҳед ёфт | модахари бастаеро бо куррааш хоҳед ёфт | broken word order
+- minor | Mat 21:7 | ва ӯ бар онҳо | ва Ӯ бар онҳо | small letter for Jesus
+- minor | Mat 21:16 | ба ӯ гуфтанд | ба Ӯ гуфтанд | small letter for Jesus
+- minor | Mat 22:21 | Ба ӯ гуфтанд | Ба Ӯ гуфтанд | small letter for Jesus
+- minor | Mat 22:34 | ки ӯ саддуқиёнро | ки Ӯ саддуқиёнро | small letter for Jesus
+- minor | Mat 23:21 | ба он ки дар он сокин | ба Он ки дар он сокин | small letter for God
+- minor | Mat 26:16 | то ӯро таслим | то Ӯро таслим | small letter for Jesus
+- minor | Mat 26:47 | Ҳанӯз ӯ сухан | Ҳанӯз Ӯ сухан | small letter for Jesus
+- minor | Mat 27:14 | Ва ӯ ба вай | Ва Ӯ ба вай | small letter for Jesus
+- minor | Mat 27:18 | ки ӯро аз ҳасад | ки Ӯро аз ҳасад | small letter for Jesus
+- minor | Mat 27:32 | салиби ӯро | салиби Ӯро | small letter: Simon's own cross
+- minor | Mat 27:53 | эҳёи ӯ | эҳёи Ӯ | small letter for Jesus

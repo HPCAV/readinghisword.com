@@ -1,0 +1,7 @@
+- Moderate | Lev 10:6 | жана ал бүт жамаатка каарданат | жана ТЕҢИР бүт жамаатка каарданат | "he will be angry": nobody named, small letter
+- Moderate | Lev 19:16 | Жакыныңдын канына каршы турба | Жакыныңдын өмүрүнө каршы турба | "do not oppose your neighbour's blood": no sense heard
+- Moderate | Lev 21:18 | мүчөсү узун да | колу же буту өтө узун да | indecent: "his member is long" (as жыныс мүчөсү, Deu 23:1)
+- Moderate | Lev 22:23 | Мүчөсү узун же кыска өгүздү | Буту өтө узун же өтө кыска өгүздү | same, of an ox
+- Serious | Lev 24:11 | уулу Атка акаарат келтирип | уулу ТЕҢИРдин атына акаарат келтирип | ат is also "horse": he blasphemed the horse
+- Serious | Lev 24:16 | да, Атка акаарат келтиргенде | да, ТЕҢИРдин атына акаарат келтиргенде | put to death for blaspheming the horse
+- Moderate | Lev 26:30 | буттарыңардын өлүктөрүнүн | бут кудайларыңардын өлүктөрүнүн | "the corpses of your legs"

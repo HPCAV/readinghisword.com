@@ -1,0 +1,21 @@
+- moderate | 1Ki 1:45 | şäher gozgalaňa düşdi | şäher galmagala düşdi | the city fell into revolt
+- minor | 1Ki 2:16 | ýüzümi yzyna öwürme | ony yzyna gaýtarma | "turn not my face backwards": word-for-word Hebrew
+- minor | 1Ki 2:17 | çünki ol seniň ýüzüňi yzyna öwürmez | çünki ol seniň dilegiňi yzyna gaýtarmaz | same idiom
+- minor | 1Ki 2:20 | bar, ýüzümi yzyna öwürme» diýdi. Patyşa oňa: «Dile, ejem, ýüzüňi yzyna öwürmerin» | bar, ony yzyna gaýtarma» diýdi. Patyşa oňa: «Dile, ejem, dilegiňi yzyna gaýtarmaryn» | same idiom
+- moderate | 1Ki 2:32 | Reb onuň ganyny öz başyna gaýtarar | Reb onuň döken ganyny onuň öz başyna gaýtarar | the LORD brings the blood back on His own head
+- moderate | 1Ki 2:33 | başyna baky gaýtar. | başyna baky gaýdar. | broken verb, heard as a command "return it"
+- minor | 1Ki 2:44 | Ýüregiň bilýän, atam Dawuda eden ähli erbetligiňi özüň bilýärsiň | Atam Dawuda eden, ýüregiňiň bilýän ähli erbetligiňi özüň bilýärsiň | sentence stumbles, "your heart knowing" hangs loose
+- minor | 1Ki 6:6 | ol öýüň daşyndan töwerekleýin basgançaklar ýasady | ol öýüň daşyndan töwerekleýin diwara basgançak şekilli söýgetler ýasady | staircases round the house instead of ledges for the beams
+- minor | 1Ki 7:9 | düýbünden basyrgasyna çenli | düýbünden üçeginiň gyrasyna çenli | word not understood
+- moderate | 1Ki 9:21 | Ysraýyl ogullary bütinleý ýok edip bilmän, olardan soň ýurtda galan nesillerini | olardan soň ýurtda galan, Ysraýyl ogullarynyň bütinleý ýok edip bilmedik nesillerini | the enslaved descendants heard as those of the sons of Israel
+- serious | 1Ki 9:24 | Süleýmanyň özüne guran öýüne çykandan soň, ol Millony gurdy | Süleýmanyň onuň üçin guran öýüne çykandan soň, Süleýman Millony gurdy | the house Solomon built for himself; Pharaoh's daughter built the Millo
+- serious | 1Ki 11:24 | gyranda, ol daşyna adamlar ýygnap | gyranda, Rezon daşyna adamlar ýygnap | David gathered men and became a bandit chief
+- moderate | 1Ki 11:33 | Süleýman gözümde dogry bolany edip, parzlarymy | Süleýman gözümde dogry bolany etmedi, parzlarymy | Solomon did what was right, yet did not keep the statutes
+- moderate | 1Ki 11:34 | Dawudyň hatyrasyna, ömrüniň ähli günlerinde ony baştutan edip goýaryn | Dawudyň hatyrasyna Süleýmany ömrüniň ähli günlerinde baştutan edip goýaryn | "him" and "his son" (v35) fall on David: the kingdom taken from Solomon himself
+- moderate | 1Ki 13:2 | Ol Rebbiň sözi boýunça gurbanlyk | Hudaýyň adamy Rebbiň sözi boýunça gurbanlyk | Jeroboam, named last, cries against the altar
+- minor | 1Ki 13:4 | Patyşa Hudaýyň adamynyň Beýteldäki gurbanlyk sypasyna garşy gygyran sözlerini eşidip, Ýerobgam gurbanlyk | Ýerobgam patyşa Hudaýyň adamynyň Beýteldäki gurbanlyk sypasyna garşy gygyran sözlerini eşidende, gurbanlyk | king and Jeroboam as two people
+- moderate | 1Ki 14:2 | üýtget we Şilo bar. | üýtget we Şilo git. | "and there is Shiloh" instead of "go to Shiloh"
+- moderate | 1Ki 14:16 | Ol Ysraýyly berer | Ol Ysraýyly elden berer | "He will give Israel" - unfinished; to whom?
+- moderate | 1Ki 17:1 | Öňünde durýan Ysraýylyň Hudaýy Rebbiň diridigine ant içýärin | Men Ysraýylyň Hudaýy Rebbiň öňünde durýaryn. Onuň diridigine ant içýärin | the LORD stands before someone, not Elijah before the LORD
+- serious | 1Ki 17:20 | Sen öýünde myhman bolup ýaşaýan dul aýalymyň-da ogluny | Sen meni öýünde myhman edip saklaýan bu dul aýalyň-da ogluny | "my wife, the widow"; the widow as the guest
+- moderate | 1Ki 18:15 | Öňünde durýan Hökmürowan Rebbimiň diridigine ant içýärin, men şu gün onuň gözüne | Men Hökmürowan Rebbiň öňünde durýaryn. Onuň diridigine ant içýärin, men şu gün Ahabyň gözüne | as 17:1; and "appear before him" falls on the LORD

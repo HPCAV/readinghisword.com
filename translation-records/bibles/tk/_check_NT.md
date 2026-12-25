@@ -1,0 +1,14 @@
+# Check of changed verses against the Greek: NT (445 verses read)
+- serious | Mat 26:50 | Oňa el urup, Ony tutdular. | Isanyň Özüne el urup, Ony tutdular. | the last person named is Judas ("Isa oňa: ..."): heard as the crowd seizing Judas; Greek names Jesus
+- serious | 1Th 2:16 | Olar başga milletler halas bolsun diýip, olara geplemegimize päsgel berýärler | Olar biziň başga milletlere halas bolar ýaly geplemegimize päsgel berýärler | "diýip" hung on "päsgel berýärler": heard as the Jews hindering us in order that the Gentiles be saved; the purpose belongs to the speaking (λαλῆσαι ἵνα σωθῶσιν)
+- moderate | Mrk 3:19 | we Oňa dönüklik eden | we Isanyň Özüne dönüklik eden | straight after Simon the Zealot in v. 18: heard as the one who betrayed Simon; now as Mat 10:4
+- moderate | Mat 23:35 | Siz ony mukaddes öý | Siz Zekeriýany mukaddes öý | "ony" after "ähli dogruçyl gan" and two names (Abel, Barachiah) had no clear person
+- moderate | Rom 3:22 | Bu Hudaýyň Isa Mesihe iman etmek arkaly iman edýänleriň hemmesine berilýän dogruçyllygydyr. | Hudaýyň bu dogruçyllygy Isa Mesihe iman etmek arkaly iman edýänleriň hemmesine berilýär. | heard "this God's ... believing in Jesus Christ", God as the believer; the possessor stood too far from its noun
+- moderate | Rom 9:6 | Ysraýyldan bolanlaryň hemmesi Ysraýyl däldir | Ysraýyldan bolan her kes hem Ysraýyl däldir | not all heard as none (settled pattern her ... hem däldir); same slip as 9:7
+- moderate | Rom 9:7 | hem hemmesiniň çaga boldugy däldir, eýsem | hemmesi çagalardyr diýmek hem däldir, eýsem | broken sentence, "all" and "child" did not agree; now follows "diýmek däldir" of v. 6
+- moderate | Eph 1:21 | ähli hökümdarlykdan, ygtyýardan, güýçden we agalykdan, | ähli hökümdarlygyň, ygtyýaryň, güýjüň we agalygyň, | the list was still in the ablative while its end had become "her bir adyň has ýokarsynda": the first four hung in the air
+- moderate | Rev 2:17 | daşa ýazylan täze ady alandan başga | daşa ýazylan täze ady ony alandan başga | "ady alandan" ran together, so what nobody knows was left unsaid
+- minor | Rom 1:7 | Rimdäki Hudaýyň söýýänleriniň, | Hudaýyň Rimdäki söýýänleriniň, | heard "the God who is in Rome"
+- minor | 1Pe 5:2 | siziň araňyzdaky Hudaýyň sürüsini | Hudaýyň siziň araňyzdaky sürüsini | same slip elsewhere: "the God among you"
+- minor | 2Co 6:8 | erbet ad-abraýda we gowy ad-abraýda | erbet at-abraýda we gowy at-abraýda | spelling: at-abraý in the pattern and in the rest of the Bible
+- minor | Php 4:8 | gowy ad-abraý gazanan | gowy at-abraý gazanan | the same

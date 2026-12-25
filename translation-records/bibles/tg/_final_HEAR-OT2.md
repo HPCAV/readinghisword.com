@@ -1,0 +1,293 @@
+- moderate | Job 16:21 | бо ёри худ. | бо ҳамсояи худ. | ёр heard as sweetheart or friend, not neighbour
+- moderate | Job 31:9 | дари ёри худ | дари ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Psa 12:2 | ба ёри худ | ба ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Psa 15:3 | ба ёри худ | ба ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Psa 28:3 | бо ёрони худ | бо ҳамсоягони худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Psa 101:5 | ба ёри худ | ба ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 3:28 | Ба ёри худ | Ба ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 3:29 | зидди ёри худ | зидди ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 6:1 | барои ёри худ | барои ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 6:3 | дасти ёри худ … аз ёри худ | дасти ҳамсояи худ … аз ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 6:29 | зани ёри худ | зани ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 11:9 | худ ёри худро | худ ҳамсояи худро | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 11:12 | ки ёри худро | ки ҳамсояи худро | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 12:26 | Одил ёри худро | Одил ҳамсояи худро | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 14:20 | ҳатто ёраш нафрат | ҳатто ҳамсояаш нафрат | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 14:21 | ки ёри худро | ки ҳамсояи худро | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 16:29 | зулмкор ёри худро | зулмкор ҳамсояи худро | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 17:18 | пеши ёри худ | пеши ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 21:10 | мекунад; ёраш дар | мекунад; ҳамсояаш дар | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 24:28 | зидди ёри худ | зидди ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 25:8 | ки ёрат туро | ки ҳамсояат туро | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 25:9 | бо ёри худ | бо ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 25:17 | хонаи ёри худ | хонаи ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 25:18 | зидди ёри худ | зидди ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 26:19 | ки ёри худро | ки ҳамсояи худро | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 27:14 | бархоста, ёри худро | бархоста, ҳамсояи худро | ёр heard as sweetheart or friend, not neighbour
+- moderate | Pro 29:5 | ба ёри худ | ба ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Ecc 4:4 | ба ёри худ | ба ҳамсояи худ | ёр heard as sweetheart or friend, not neighbour
+- moderate | Job 7:21 | ва ноадолатии маро | ва гуноҳкории маро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 10:6 | ки ноадолатии маро | ки гуноҳкории маро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 10:14 | аз ноадолатиам бегуноҳ | аз гуноҳкориам бегуноҳ | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 11:6 | аз ноадолатии туро | аз гуноҳкории туро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 13:23 | Ноадолатиҳо ва | Гуноҳкориҳо ва | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 13:26 | ва ноадолатиҳои ҷавониамро | ва гуноҳкориҳои ҷавониамро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 14:17 | ва ноадолатии маро | ва гуноҳкории маро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 15:5 | ки ноадолатии ту | ки гуноҳкории ту | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 20:27 | Осмонҳо ноадолатии ӯро | Осмонҳо гуноҳкории ӯро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 22:5 | ва ноадолатиҳои ту | ва гуноҳкориҳои ту | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 31:28 | низ ноадолатие мебуд, | низ гуноҳкорие мебуд, | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 31:33 | ва ноадолатии худро | ва гуноҳкории худро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 33:9 | ман ноадолатӣ нест. | ман гуноҳкорӣ нест. | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 18:23 | аз ноадолатии худ | аз гуноҳкории худ | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 25:11 | Парвардигор, ноадолатии маро | Парвардигор, гуноҳкории маро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 31:10 | аз ноадолатиам суст | аз гуноҳкориам суст | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 32:2 | Парвардигор ноадолатиро ба | Парвардигор гуноҳкориро ба | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 36:2 | ки ноадолатии ӯ | ки гуноҳкории ӯ | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 38:4 | ки ноадолатиҳоям аз | ки гуноҳкориҳоям аз | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 38:18 | ки ноадолатии худро | ки гуноҳкории худро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 39:11 | барои ноадолатӣ тарбия | барои гуноҳкорӣ тарбия | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 40:12 | кардаанд; ноадолатиҳоям маро | кардаанд; гуноҳкориҳоям маро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 51:2 | аз ноадолатиам бисёр | аз гуноҳкориам бисёр | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 51:5 | дар ноадолатӣ зоида | дар гуноҳкорӣ зоида | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 51:9 | ҳамаи ноадолатиҳои маро | ҳамаи гуноҳкориҳои маро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 65:3 | Ноадолатиҳо бар | Гуноҳкориҳо бар | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 69:27 | Ноадолатӣ бар … бар ноадолатии онҳо | Гуноҳкорӣ бар … бар гуноҳкории онҳо | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 78:38 | буда, ноадолатиро кафорат | буда, гуноҳкориро кафорат | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 79:8 | Ноадолатиҳои гузаштагонро | Гуноҳкориҳои гузаштагонро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 85:2 | Ноадолатии қавми | Гуноҳкории қавми | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 89:32 | ва ноадолатии онҳоро | ва гуноҳкории онҳоро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 90:8 | Ноадолатиҳои моро | Гуноҳкориҳои моро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 103:3 | ҳамаи ноадолатии туро | ҳамаи гуноҳкории туро | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 103:10 | мувофиқи ноадолатиҳои мо | мувофиқи гуноҳкориҳои мо | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 106:43 | дар ноадолатии худ | дар гуноҳкории худ | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 107:17 | сабаби ноадолатиҳои худ | сабаби гуноҳкориҳои худ | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 109:14 | Ноадолатии падарони | Гуноҳкории падарони | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 130:3 | Парвардигор, ноадолатиҳоро ба | Парвардигор, гуноҳкориҳоро ба | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Psa 130:8 | ҳамаи ноадолатиҳояш фидия | ҳамаи гуноҳкориҳояш фидия | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Pro 5:22 | Бадкорро ноадолатиҳои худаш | Бадкорро гуноҳкориҳои худаш | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Pro 16:6 | ростӣ ноадолатӣ кафорат | ростӣ гуноҳкорӣ кафорат | ноадолатӣ (avon) heard as injustice between people, not guilt before God
+- moderate | Job 39:28 | Бар сахра сокин … дандонаи сахра ва | Бар харсанг сокин … дандонаи харсанг ва | сахра heard as саҳро, desert
+- serious | Psa 18:2 | Парвардигор сахраи ман | Парвардигор харсанги ман | сахра heard as саҳро, desert
+- serious | Psa 31:3 | ки сахраи ман | ки харсанги ман | сахра heard as саҳро, desert
+- moderate | Psa 40:2 | бар сахра гузошт, | бар харсанг гузошт, | сахра heard as саҳро, desert
+- serious | Psa 42:9 | Худо, сахраи худ, | Худо, харсанги худ, | сахра heard as саҳро, desert
+- serious | Psa 71:3 | ки сахраи ман | ки харсанги ман | сахра heard as саҳро, desert
+- moderate | Psa 78:16 | аз сахра ҷӯйҳо | аз харсанг ҷӯйҳо | сахра heard as саҳро, desert
+- moderate | Psa 104:18 | кӯҳӣ, сахраҳо паноҳи | кӯҳӣ, харсангҳо паноҳи | сахра heard as саҳро, desert
+- moderate | Psa 137:9 | ба сахра бизанад! | ба харсанг бизанад! | сахра heard as саҳро, desert
+- moderate | Psa 141:6 | аз сахра партофта | аз харсанг партофта | сахра heard as саҳро, desert
+- moderate | Pro 30:26 | дар сахра месозанд; | дар харсанг месозанд; | сахра heard as саҳро, desert
+- moderate | Sng 2:14 | шикофҳои сахра, дар | шикофҳои харсанг, дар | сахра heard as саҳро, desert
+- moderate | Job 6:23 | рақиб раҳо кунед”, ё: | рақиб раҳонед”, ё: | раҳо кардан heard as let go, abandon
+- moderate | Job 33:24 | чоҳ раҳо кун; фидия | чоҳ бираҳон; фидия | раҳо кардан heard as let go, abandon
+- moderate | Psa 17:13 | бадкор раҳо кун, | бадкор бираҳон, | раҳо кардан heard as let go, abandon
+- moderate | Psa 18:43 | қавм раҳо кардӣ, маро | қавм раҳондӣ, маро | раҳо кардан heard as let go, abandon
+- moderate | Psa 18:48 | душманонам раҳо мекунад! Бале, | душманонам мераҳонад! Бале, | раҳо кардан heard as let go, abandon
+- moderate | Psa 22:20 | шамшер раҳо кун, ҷони | шамшер бираҳон, ҷони | раҳо кардан heard as let go, abandon
+- moderate | Psa 34:4 | тарсҳоям раҳо кард. | тарсҳоям раҳонд. | раҳо кардан heard as let go, abandon
+- moderate | Psa 34:17 | тангиҳояшон раҳо мекунад. | тангиҳояшон мераҳонад. | раҳо кардан heard as let go, abandon
+- moderate | Psa 34:19 | онҳо раҳо мекунад. | онҳо мераҳонад. | раҳо кардан heard as let go, abandon
+- moderate | Psa 35:10 | аст, раҳо мекунӣ, ва | аст, мераҳонӣ, ва | раҳо кардан heard as let go, abandon
+- moderate | Psa 35:17 | онҳо раҳо кун, ҷони | онҳо бираҳон, ҷони | раҳо кардан heard as let go, abandon
+- moderate | Psa 37:40 | онҳоро раҳо мекунад; онҳоро … бадкорон раҳо мекунад ва | онҳоро мераҳонад; онҳоро … бадкорон мераҳонад ва | раҳо кардан heard as let go, abandon
+- moderate | Psa 39:8 | таҷовузҳоям раҳо кун; маро | таҷовузҳоям бираҳон; маро | раҳо кардан heard as let go, abandon
+- moderate | Psa 54:7 | тангӣ раҳо кардааст, ва | тангӣ раҳондааст, ва | раҳо кардан heard as let go, abandon
+- moderate | Psa 59:1 | душманонам раҳо кун, эй | душманонам бираҳон, эй | раҳо кардан heard as let go, abandon
+- moderate | Psa 59:2 | ноадолатӣ раҳо кун ва | ноадолатӣ бираҳон ва | раҳо кардан heard as let go, abandon
+- moderate | Psa 60:5 | Ту раҳо шаванд, бо | Ту раҳоӣ ёбанд, бо | раҳо кардан heard as let go, abandon
+- moderate | Psa 71:2 | маро раҳо намо; гӯши | маро бираҳон; гӯши | раҳо кардан heard as let go, abandon
+- moderate | Psa 71:4 | ситамгар раҳо кун. | ситамгар бираҳон. | раҳо кардан heard as let go, abandon
+- moderate | Psa 82:4 | бадкорон раҳо намоед. | бадкорон бираҳонед. | раҳо кардан heard as let go, abandon
+- moderate | Psa 89:48 | мурдагон раҳо кунад? Селоҳ. | мурдагон бираҳонад? Селоҳ. | раҳо кардан heard as let go, abandon
+- moderate | Psa 91:3 | ҳалокатовар раҳо мекунад. | ҳалокатовар мераҳонад. | раҳо кардан heard as let go, abandon
+- moderate | Psa 107:6 | мусибатҳояшон раҳо кард | мусибатҳояшон раҳонд | раҳо кардан heard as let go, abandon
+- moderate | Psa 107:20 | чоҳҳояшон раҳо кард. | чоҳҳояшон раҳонд. | раҳо кардан heard as let go, abandon
+- moderate | Psa 108:6 | Ту раҳо шаванд, бо | Ту раҳоӣ ёбанд, бо | раҳо кардан heard as let go, abandon
+- moderate | Psa 120:2 | фиребгар раҳо кун. | фиребгар бираҳон. | раҳо кардан heard as let go, abandon
+- moderate | Psa 136:24 | мо раҳо кард, зеро | мо раҳонд, зеро | раҳо кардан heard as let go, abandon
+- moderate | Psa 144:10 | бад раҳо мекунӣ. | бад мераҳонӣ. | раҳо кардан heard as let go, abandon
+- moderate | Pro 11:8 | тангӣ раҳо мешавад, ва | тангӣ раҳоӣ меёбад, ва | раҳо кардан heard as let go, abandon
+- moderate | Pro 11:9 | дониш раҳо мешаванд. | дониш раҳоӣ меёбанд. | раҳо кардан heard as let go, abandon
+- moderate | Pro 11:21 | одилон раҳо мешавад. | одилон раҳоӣ меёбад. | раҳо кардан heard as let go, abandon
+- moderate | Ecc 8:8 | худро раҳо намекунад. | худро намераҳонад. | раҳо кардан heard as let go, abandon
+- moderate | Psa 25:10 | ва ростист барои | ва садоқат аст барои | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 26:3 | дар ростии Ту | дар садоқати Ту | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 40:10 | ва ростии Туро | ва садоқати Туро | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 40:11 | ва ростии Ту | ва садоқати Ту | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 57:3 | ва ростии Худро | ва садоқати Худро | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 57:10 | ва ростии Ту | ва садоқати Ту | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 61:7 | ва ростиро таъин | ва садоқатро таъин | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 85:10 | ва ростӣ вомехӯранд, | ва садоқат вомехӯранд, | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 86:15 | ва ростӣ. | ва садоқат. | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 89:14 | ва ростӣ пеши | ва садоқат пеши | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 108:4 | ва ростии Ту | ва садоқати Ту | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 115:1 | барои ростии Худ! | барои садоқати Худ! | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 117:2 | ва ростии Парвардигор | ва садоқати Парвардигор | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Psa 138:2 | барои ростии Ту | барои садоқати Ту | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Pro 3:3 | ва ростӣ туро | ва садоқат туро | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Pro 14:22 | ва ростӣ меёбанд. | ва садоқат меёбанд. | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Pro 16:6 | ва ростӣ гуноҳкорӣ | ва садоқат гуноҳкорӣ | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Pro 20:28 | ва ростӣ подшоҳро | ва садоқат подшоҳро | ростӣ beside steadfast love heard as truth-telling or straightness, not faithfulness
+- moderate | Pro 18:17 | то даме ки ёраш омада | то даме ки дигаре омада | his sweetheart comes and examines him; the other party in the lawsuit
+- minor | Psa 85:11 | Ростӣ аз замин | Садоқат аз замин | the faithfulness of 85:10 not heard as the same
+- moderate | Psa 30:1 | Туро баланд мехонам | Туро ситоиш мекунам | I read You aloud
+- moderate | Psa 34:3 | номи Ӯро якҷоя баланд хонем | номи Ӯро якҷоя ситоиш кунем | let us read His name aloud
+- moderate | Psa 68:4 | савор аст, баланд хонед | савор аст, ситоиш кунед | read Him aloud
+- moderate | Psa 99:5 | баланд хонед | ситоиш кунед | read Him aloud
+- moderate | Psa 99:9 | баланд хонед | ситоиш кунед | read Him aloud
+- moderate | Psa 107:32 | баланд хонанд | ситоиш кунанд | read Him aloud
+- moderate | Psa 118:28 | Туро баланд мехонам | Туро ситоиш мекунам | I read You aloud
+- moderate | Psa 145:1 | Туро баланд мехонам | Туро ситоиш мекунам | I read You aloud
+- moderate | Psa 83:6 | исмоилиён | авлоди Исмоил | the Ismaili Muslims as enemies of God's people
+- moderate | Psa 65:9 | Заминро боздид мекунӣ ва онро | Ба замин ғамхорӣ мекунӣ ва онро | God pays the earth a visit
+- moderate | Psa 80:14 | ин токро боздид кун | ба ин ток ғамхорӣ кун | pay this vine a visit
+- moderate | Psa 106:4 | маро бо наҷоти Худ боздид кун | бо наҷоти Худ ба ман ғамхорӣ кун | pay me a visit
+- minor | Psa 92:12 | мисли арзи Лубнон | мисли дарахти арзи Лубнон | arz: petition, currency
+- minor | Psa 29:5 | арзҳоро мешиканад; Парвардигор арзҳои Лубнонро | дарахтони арзро мешиканад; Парвардигор арзҳои Лубнонро | breaks petitions; the tree not heard
+- minor | Psa 80:10 | арзҳои Худо | дарахтони арзи Худо | God's petitions; the tree not heard
+- minor | Psa 148:9 | ҳамаи арзҳо | ҳамаи дарахтони арз | all petitions; the tree not heard
+- minor | Sng 1:17 | хонаи мо арз аст, сақфи мо сарв | хонаи мо аз чӯби арз аст, сақфи мо аз чӯби сарв | our beams are a petition
+- minor | Sng 5:15 | мисли арзҳо | мисли дарахтони арз | like petitions
+- minor | Sng 8:9 | тахтаҳои арз | тахтаҳои чӯби арз | boards of a petition
+- moderate | Psa 73:21 | гурдаҳоям захм мехӯрданд | ботинам захм мехӯрд | my kidneys were being wounded (bodily organ)
+- moderate | Psa 7:9 | дилҳо ва гурдаҳоро | дилҳо ва ботинҳоро | God tests hearts and kidneys (bodily organs)
+- moderate | Psa 16:7 | гурдаҳоям маро таълим медиҳанд | ботинам маро таълим медиҳад | my kidneys teach me
+- moderate | Psa 26:2 | гурдаҳо ва дили маро | ботин ва дили маро | my kidneys in the fire
+- minor | Psa 139:13 | гурдаҳои маро офаридаӣ | даруни маро офаридаӣ | You made my kidneys
+- moderate | Job 19:27 | Гурдаҳои ман дар синаам гудохта мешаванд | Дили ман дар синаам гудохта мешавад | my kidneys melt in my chest
+- moderate | Pro 23:16 | гурдаҳоям ба ваҷд меоянд | ботинам ба ваҷд меояд | my kidneys rejoice: comic
+- moderate | Psa 7:13 | олоти марг | силоҳи марг | olot: coarse second sense
+- minor | Psa 44:13 | Моро таънаи ҳамсоягони | Моро мояи таънаи ҳамсоягони | made us our neighbours' taunt
+- minor | Psa 79:4 | Таънаи ҳамсоягони худ | Мояи таънаи ҳамсоягони худ | we became a taunt
+- minor | Psa 89:41 | таънаи ҳамсоягони худ | мояи таънаи ҳамсоягони худ | he became a taunt
+- minor | Psa 109:25 | барои онҳо таъна шудаам | барои онҳо мояи таъна шудаам | I became a taunt
+- minor | Psa 22:6 | таънаи одамон | мояи таънаи одамон | I am people's taunt
+- minor | Psa 69:10 | ин барои ман таъна гардид | ин барои ман мояи таъна гардид | became a taunt
+- moderate | Psa 39:8 | маро нанги аблаҳ нагардон | маро мояи таънаи аблаҳ нагардон | do not make me the fool's disgrace: he, not I, would be shamed
+- minor | Psa 74:2 | фидия дода озод кардаӣ | озод кардаӣ | of the exodus: a ransom paid to Pharaoh
+- minor | Psa 77:15 | фидия дода озод кардӣ | озод кардӣ | of the exodus: a ransom paid to Pharaoh
+- minor | Psa 78:42 | фидия дода озод кард | озод кард | of the exodus: a ransom paid to the foe
+- minor | Psa 106:10 | фидия дода озод кард | озод кард | of the exodus: a ransom paid to the foe
+- minor | Psa 111:9 | Ба қавми Худ фидия фиристод | Ба қавми Худ озодӣ фиристод | God sent His people a ransom payment
+- serious | Psa 107:2 | фидиядодашудагони Парвардигор, ки онҳоро | фидия дода озодшудагони Парвардигор, ки Ӯ онҳоро | those whom the LORD gave away as a ransom
+- moderate | Psa 90:15 | моро ҷабр додаӣ, мувофиқи солҳое ки бадиро | моро азоб додаӣ, мувофиқи солҳое ки мусибатро | God oppressed us unjustly; the years when we saw wickedness
+- minor | Psa 107:39 | аз ситам, бадӣ ва ғам | аз ситам, мусибат ва ғам | brought low by their wickedness
+- moderate | Psa 88:7 | маро ҷабр додаӣ | маро азоб додаӣ | God does him injustice
+- moderate | Psa 119:75 | дар садоқат маро ҷабр додаӣ | дар садоқат маро азоб додаӣ | God wronged me in faithfulness
+- minor | Psa 119:50 | дар ҷабри ман | дар азоби ман | my oppression, that I do
+- minor | Psa 119:67 | ҷабр бинам | азоб бинам | one word with 119:75
+- moderate | Psa 119:71 | ҷабр дидам | азоб дидам | it is good that I suffered injustice
+- minor | Psa 119:92 | дар ҷабри худ | дар азоби худ | in my own oppressing
+- minor | Psa 119:107 | ҷабр дидаам | азоб дидаам | one word with 119:75
+- minor | Psa 119:153 | Ҷабри маро | Азоби маро | see my oppressing
+- minor | Psa 107:17 | ҷабр диданд | азоб диданд | suffered injustice because of their sins
+- serious | Psa 132:1 | ҳамаи ҷабрҳои ӯро | ҳамаи ранҷҳои ӯро | remember all David's acts of oppression
+- moderate | Psa 32:5 | ва ноадолатии худро напӯшондам | ва гуноҳкории худро напӯшондам | injustice between people, not guilt before God
+- moderate | Psa 32:5 | Ту ноадолатии гуноҳи маро | Ту айби гуноҳи маро | the injustice of my sin
+- moderate | Psa 59:4 | Бе ноадолатии ман | Бе гуноҳкории ман | injustice between people
+- moderate | Psa 106:6 | ноадолатӣ кардаем | каҷрафторӣ кардаем | did injustice; one wording with 1Ki 8:47
+- moderate | Psa 2:10 | тарбия гиред | панд гиред | get yourselves an education, where God warns
+- moderate | Psa 6:1 | маро тарбия накун | маро ҷазо надеҳ | do not educate me in Your anger
+- moderate | Psa 38:1 | маро тарбия накун | маро ҷазо надеҳ | do not educate me in Your anger
+- moderate | Psa 39:11 | барои гуноҳкорӣ тарбия мекунӣ | барои гуноҳкорӣ ҷазо медиҳӣ | You educate man for sin
+- moderate | Psa 57:1 | аз рӯи Шоул | аз пеши Шоул | fled according to Saul
+- moderate | Psa 68:1 | аз рӯи Ӯ | аз пеши Ӯ | flee according to Him
+- minor | Psa 44:16 | аз рӯи душман ва интиқомгир | аз дидани душман ва интиқомгир | according to the enemy
+- minor | Psa 61:3 | аз рӯи душман | дар баробари душман | a tower according to the enemy
+- serious | Psa 106:33 | бар зидди рӯҳи Ӯ исён карданд, ва ӯ бо лабҳои | бар зидди Рӯҳи Ӯ исён карданд, ва Мусо бо лабҳои | God (last named) spoke rashly with His lips
+- minor | Psa 33:16 | раҳо намешавад | раҳоӣ намеёбад | the mighty man is not let go
+- minor | Psa 141:5 | сари ман аз он рад накунад | сари ман онро рад накунад | broken government of the verb
+- moderate | Psa 136:12 | бозуи дарозшуда | бозуи афрошта | an arm that has grown long: comic
+- moderate | Psa 44:2 | халқҳоро аз мерос маҳрум кардӣ | халқҳоро ронда баровардӣ | disinherited the nations like a son
+- minor | Psa 49:18 | туро ҳамд мегӯянд | туро ситоиш мекунанд | the praise given to God alone
+- minor | Pro 12:8 | ҳамд меёбад | ситоиш меёбад | the praise given to God alone
+- minor | Pro 27:2 | Туро дигаре ҳамд гӯяд | Туро дигаре ситоиш кунад | the praise given to God alone
+- minor | Pro 27:21 | ҳамде ки ба ӯ мегӯянд | ситоише ки меёбад | the praise given to God alone
+- minor | Pro 28:4 | бадкорро ҳамд мегӯянд | бадкорро ситоиш мекунанд | the praise given to God alone
+- minor | Pro 31:28 | ва ӯро ҳамд мегӯяд | ва ӯро ситоиш мекунад | the praise given to God alone
+- minor | Pro 31:30 | ӯ ҳамд меёбад | ӯ ситоиш меёбад | the praise given to God alone
+- minor | Pro 31:31 | дар дарвозаҳо ҳамд гӯянд | дар дарвозаҳо ситоиш кунанд | the praise given to God alone
+- minor | Ecc 8:10 | ҳамд меёфтанд | ситоиш меёфтанд | the praise given to God alone
+- minor | Sng 6:9 | ӯро ҳамд гуфтанд | ӯро ситоиш карданд | the praise given to God alone
+- moderate | Psa 79:6 | ки номи Туро намехонанд | ки номи Туро ба ёрӣ намехонанд | do not read Your name
+- moderate | Psa 80:18 | номи Туро мехонем | номи Туро ба ёрӣ мехонем | we read Your name
+- moderate | Psa 99:6 | ки номи Ӯро мехонданд | ки номи Ӯро ба ёрӣ мехонданд | read His name
+- moderate | Psa 105:1 | номи Ӯро бихонед | номи Ӯро ба ёрӣ бихонед | read His name
+- moderate | Psa 116:4 | номи Парвардигорро хондам | номи Парвардигорро ба ёрӣ хондам | read the name
+- moderate | Psa 116:13 | номи Парвардигорро мехонам | номи Парвардигорро ба ёрӣ мехонам | read the name
+- moderate | Psa 116:17 | номи Парвардигорро мехонам | номи Парвардигорро ба ёрӣ мехонам | read the name
+- moderate | Psa 65:2 | ҳар ҷисм меояд | ҳар башар меояд | every body, every object comes
+- moderate | Psa 145:21 | ҳар ҷисм номи | ҳар башар номи | every body, every object
+- moderate | Psa 136:25 | ки ба ҳар ҷисм нон | ки ба ҳар ҷондор нон | bread to every body, object
+- minor | Job 12:10 | нафаси ҳар ҷисми инсон | нафаси ҳар башар | every human body
+- moderate | Job 34:15 | ҳар ҷисм якҷоя | ҳар ҷондор якҷоя | every body, object gives up the ghost
+- moderate | Job 2:11 | ҳамаи ин бадие ки | ҳамаи ин мусибате ки | the wickedness come upon Job (as 42:11)
+- minor | Job 10:15 | ҷабри худро мебинам | азоби худро мебинам | I see my own oppressing
+- moderate | Job 30:11 | маро ҷабр дод | маро хор кард | God wronged Job
+- serious | Job 36:15 | Ӯ ҷабрдидаро бо ҷабри ӯ халос мекунад ва гӯши онҳоро бо ситам мекушояд | Ӯ ҷабрдидаро бо азоби вай мераҳонад ва гӯши онҳоро бо тангӣ мекушояд | God saves by tyranny and opens ears with oppression
+- moderate | Job 31:11 | ва ин ноадолатист, ки | ва ин гуноҳкорӣ аст, ки | injustice between people
+- moderate | Job 21:19 | Худо ноадолатии ӯро | Худо ҷазои гуноҳкории ӯро | God stores up his injustice for his children
+- moderate | Job 21:30 | раҳо карда мешавад | наҷот дода мешавад | is let loose on the day of wrath
+- moderate | Job 12:19 | зӯроваронро | тавоноёнро | God only throws down bullies
+- minor | Job 12:21 | камарбанди зӯроваронро | камарбанди тавоноёнро | bullies
+- moderate | Job 34:20 | ва зӯроварон на бо | ва тавоноён на бо | only bullies are taken away
+- moderate | Job 34:24 | Ӯ зӯроваронро | Ӯ тавоноёнро | only bullies are broken
+- minor | Job 41:25 | ӯ зӯроварон метарсанд | ӯ тавоноён метарсанд | bullies
+- minor | Pro 18:18 | зӯроваронро | тавоноёнро | bullies
+- moderate | Job 27:2 | ки ҷони маро талх кардааст: | ки ҷони маро талх кардааст, қасам мехӯрам: | the oath is not heard: a sentence without a verb
+- serious | Job 24:9 | Ятимро аз пистон | Касоне ҳастанд, ки ятимро аз пистон | the poor of 24:4-8 (last named) snatch the orphan from the breast
+- moderate | Job 24:10 | Бараҳна, бе либос, мегарданд | Мискинон бараҳна, бе либос, мегарданд | the robbers of 24:9 go naked and hungry
+- minor | Job 24:11 | деворҳои онҳо равған | деворҳои бадкорон равған | within whose walls?
+- minor | Job 28:3 | Одам ба торикӣ охир мегузорад | Инсон ба торикӣ охир мегузорад | Adam puts an end to darkness
+- minor | Pro 13:21 | Бадӣ гуноҳкоронро | Бало гуноҳкоронро | wickedness pursues sinners
+- moderate | Pro 24:16 | дар бадӣ пешпо | дар бало пешпо | stumble in doing wrong, not into disaster
+- moderate | Pro 28:14 | ба бадӣ меафтад | ба бало меафтад | falls into wickedness, not disaster
+- minor | Ecc 11:2 | чӣ бадӣ дар замин | чӣ бало дар замин | what wickedness
+- minor | Job 29:11 | маро хушо мегуфт | маро хушбахт мехонд | not a Tajik sentence
+- minor | Job 31:6 | бигзор маро дар тарозуи адолат баркашад, ва Худо беайбии | бигзор Худо маро дар тарозуи адолат баркашад ва беайбии | who weighs me?
+- minor | Job 34:14 | Агар дили Худро ба ӯ монад | Агар дили Худро ба ин монад | an unnamed "him"
+- serious | Job 42:7 | чунки шумо дар бораи Ман мисли бандаи Ман Айюб дуруст нагуфтед | чунки шумо дар бораи Ман он чиро, ки дуруст аст, нагуфтед, чунон ки бандаи Ман Айюб гуфт | you, like My servant Job, have not spoken rightly of Me
+- serious | Job 42:8 | чунки шумо дар бораи Ман мисли бандаи Ман Айюб дуруст нагуфтед | чунки шумо дар бораи Ман он чиро, ки дуруст аст, нагуфтед, чунон ки бандаи Ман Айюб гуфт | you, like My servant Job, have not spoken rightly of Me
+- minor | Job 42:10 | ҳоли Айюбро баргардонд | ҳоли Айюбро барқарор кард | returned or reversed Job's state
+- moderate | Job 42:17 | Айюб пир ва аз рӯзҳо сер шуда, мурд | Айюб пир шуда ва умри дароз дида, мурд | Job died weary of life
+- moderate | Psa 16:9 | ҷалоли ман ба ваҷд омад | ҷони ман ба ваҷд омад | my glory (fame, greatness) rejoiced, for the inner self
+- moderate | Psa 30:12 | то ҷалоли ман ба Ту | то ҷони ман ба Ту | my glory (fame) sings, for the inner self
+- moderate | Psa 57:8 | Бедор шав, эй ҷалоли ман! | Бедор шав, эй ҷони ман! | Awake, my glory (fame)!
+- moderate | Psa 108:1 | суруд мехонам, ҷалоли ман низ | суруд мехонам, бо тамоми ҷони худ | unfinished: "my glory (fame) too"
+- minor | Psa 19:4 | Дар онҳо барои офтоб хаймае | Дар онҳо Худо барои офтоб хаймае | who pitched the tent? the voice or the words of the heavens
+- moderate | Psa 56:4 | ҷисм ба ман чӣ карда метавонад | инсони фонӣ ба ман чӣ карда метавонад | what can the body do to me
+- minor | Psa 79:11 | писарони маргро зинда | маҳкумони маргро зинда | the sons of death: not Tajik
+- minor | Psa 102:20 | писарони маргро озод | маҳкумони маргро озод | the sons of death: not Tajik
+- moderate | Psa 81:15 | вақти онҳо то абад мебуд | сарнавишти онҳо то абад ҳамин мебуд | their time would be for ever: the haters of the LORD live for ever
+- serious | Psa 81:16 | Ва ӯро аз беҳтарин | Аммо Исроилро аз беҳтарин | God would feed those who hate Him (81:15) with the finest wheat
+- moderate | Psa 65:4 | Аз некии хонаи Ту, аз муқаддасии маъбади Ту сер мешавем | Бо некии хонаи Ту, бо муқаддасии маъбади Ту қонеъ мешавем | we shall be fed up with the goodness of Your house
+- moderate | Psa 90:14 | моро аз меҳру вафои Худ сер кун | моро бо меҳру вафои Худ қонеъ гардон | make us weary of Your love (as 17:15)
+- moderate | Psa 103:5 | туро аз некӣ сер мекунад | туро бо чизҳои нек сер мекунад | makes you weary of goodness
+- moderate | Psa 106:26 | Ва дасти Худро бар зидди онҳо бардошт, то онҳоро дар биёбон афтонад | Ва дасти Худро бардошта, ба онҳо қасам хӯрд, ки онҳоро дар биёбон афтонад | raised His hand to strike them; the oath is not heard (_repeats)
+- moderate | Psa 132:18 | Душманони ӯро шармандагӣ мепӯшонам | Ба душманони ӯ либоси шармандагӣ мепӯшонам | God covers up their shame (_repeats)
+- minor | Psa 132:16 | Ва коҳинони онро наҷот мепӯшонам | Ва ба коҳинони он либоси наҷот мепӯшонам | two objects: hides its priests, salvation
+- moderate | Psa 106:34 | Қавмҳоеро, ки Парвардигор ба онҳо гуфта буд, нобуд накарданд | Қавмҳоеро, ки Парвардигор нобуд карданашонро ба онҳо фармуда буд, нобуд накарданд | the peoples to whom the LORD had spoken; no command to destroy heard
+- moderate | Psa 119:86 | ноҳақ маро таъқиб мекунанд | одамон ноҳақ маро таъқиб мекунанд | the commandments, just named, persecute me
+- moderate | Psa 22:29 | Ҳамаи фарбеҳони замин | Ҳамаи сарватмандони замин | all the fat people of the earth
+- minor | Pro 23:35 | «Маро заданд, ва дардам | Мегӯӣ: «Маро заданд, ва дардам | no speaker
+- minor | Pro 18:5 | дар доварӣ маҳрум кардан | дар доварӣ аз ҳаққаш маҳрум кардан | unfinished: deprive him of what?
+- minor | Pro 22:3 | Зирак бадиро дида | Зирак балоро дида | sees wickedness, not danger
+- minor | Pro 27:12 | Зирак бадиро дида | Зирак балоро дида | sees wickedness, not danger
+- minor | Psa 106:26 | ки онҳоро дар биёбон афтонад | ки онҳоро дар биёбон меафтонад | the content of the oath
+- minor | Psa 106:27 | дар миёни халқҳо афтонад ва онҳоро дар заминҳо пароканда кунад | дар миёни халқҳо меафтонад ва онҳоро дар заминҳо пароканда мекунад | the content of the oath goes on
+- minor | Psa 22:29 | ва он ки ҷони худро | ҳатто он ки ҷони худро | unfinished end of the sentence
+- moderate | Psa 27:9 | маро нагузор ва маро тарк накун | маро танҳо нагузор ва маро тарк накун | do not let me; broken for "do not forsake"
+- moderate | Psa 94:14 | қавми Худро намегузорад | қавми Худро танҳо намегузорад | the LORD will not let His people (do what?)
+- minor | Job 20:13 | эҳтиёт карда, нагузорад ва | эҳтиёт карда, раҳо накунад ва | does not allow; unfinished
+- moderate | Ecc 7:2 | инро ба дили худ мегирад | инро дар дили худ ҷой медиҳад | takes offence at it
+- moderate | Ecc 9:1 | ҳамаи инро ба дили худ гирифтам | ҳамаи инро дар дили худ ҷой додам | I took offence at all this
+- serious | Psa 105:37 | Ва онҳоро бо нуқра ва тилло | Ва қавми Худро бо нуқра ва тилло | God led out the Egyptians (105:36, last named) with silver and gold
+- minor | Psa 131:2 | Балки ҷони худро ором | Аммо ҷони худро ором | Балки at the head of a sentence: "perhaps"
+- minor | Psa 102:23 | Қуввати маро дар роҳ | Ӯ қуввати маро дар роҳ | who weakened me? the kingdoms of 102:22
+- minor | Psa 105:14 | нагузошт, ки касе | Ӯ нагузошт, ки касе | no subject; one wording with 1Ch 16:21
+- minor | Psa 107:33 | Дарёҳоро ба биёбон | Ӯ дарёҳоро ба биёбон | who turns rivers into desert?
+- minor | Psa 104:28 | аз некӣ сер мешаванд | аз чизҳои нек сер мешаванд | weary of goodness (as 103:5)
+- minor | Psa 107:9 | аз некӣ пур мегардонад | аз чизҳои нек пур мегардонад | as 103:5
+- moderate | Job 32:2 | писари Баракили бузӣ, аз авлоди Рам | писари Баракил, аз мардуми Буз, аз авлоди Рам | Barakel the goat-ish (буз = goat)
+- moderate | Job 32:6 | писари Баракили бузӣ ҷавоб | писари Баракил, аз мардуми Буз, ҷавоб | Barakel the goat-ish (буз = goat)

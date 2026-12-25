@@ -1,0 +1,44 @@
+# Jer: heard in Turkmen alone, then checked against ORIG (listener K9)
+
+- minor | Jer 1:3 | Iýerusalimiň ýesirlige gidýänçä | Iýerusalim ýesirlige gidýänçä | genitive with no noun to hang on; stumbles
+- moderate | Jer 2:8 | Kanun bilen iş edýänler | Meniň kanunym bilen iş edýänler | lawyers, people who work with civil law
+- moderate | Jer 5:3 | olar agyrmadylar | olar agyry duýmadylar | "they did not fall ill"; felt no pain is meant
+- moderate | Jer 8:2 | Olary söýen, gulluk eden | Olary özleriniň söýen, gulluk eden | the sun and moon that loved and served the bones
+- moderate | Jer 8:2 | topragyň ýüzünde ders bolar | topragyň ýüzünde mal dersi ýaly bolar | "will be a lesson on the earth" (ders = lesson)
+- moderate | Jer 8:16 | Onuň atlarynyň hyrlamasy | Olaryň atlarynyň hyrlamasy | after v. 14 the horses fell on the LORD
+- moderate | Jer 8:17 | doga alyp bilmejek ýylanlary | jadylap bolmajak ýylanlary | "snakes that cannot take a prayer" (now as Psa 58:5, Ecc 10:11)
+- minor | Jer 9:22 | ýüzünde ders ýaly | ýüzünde mal dersi ýaly | ders = lesson
+- moderate | Jer 12:14 | Reb Öz halky Ysraýyla miras beren mirasyna degýän ähli erbet goňşularym hakda şeýle diýýär: «Ine, Men olary | Reb şeýle diýýär: «Halkym Ysraýyla miras beren mirasyma degýän ähli erbet goňşularyma gelsek, ine, Men olary | "my evil neighbours" fell on Jeremiah; now inside the LORD's own words, as in the Hebrew
+- moderate | Jer 13:4 | Perata git | Ýewfrata git | an unknown place; the river is Ýewfrat everywhere else
+- minor | Jer 13:5 | Peratyň ýanynda | Ýewfratyň ýanynda | same
+- minor | Jer 13:6 | Perata git-de | Ýewfrata git-de | same
+- minor | Jer 13:7 | Perata gitdim | Ýewfrata gitdim | same
+- moderate | Jer 14:1 | Ýeremiýa gelen Rebbiň sözi | Rebbiň Ýeremiýa gelen sözi | "the word of the LORD who came to Jeremiah"
+- moderate | Jer 16:4 | topragyň ýüzünde ders bolarlar | topragyň ýüzünde mal dersi ýaly bolarlar | "will be a lesson"
+- minor | Jer 20:2 | aýaklaryna kündeli saldy | aýaklaryna künde saldy | "fettered" for "fetters"; broken
+- minor | Jer 21:4 | siziň diwaryň daşyndan gabaýan Babyl patyşasyna we haldeýlere garşy söweşýän eliňizdäki | diwaryň daşyndan sizi gabaýan Babyl patyşasyna we haldeýlere garşy söweşýän, eliňizdäki | whom they besiege was not heard; "your" hung in the air
+- moderate | Jer 21:5 | uly gyzgyn bilen | uly gazap bilen | "with great heat" for wrath (now as Deu 29:28)
+- minor | Jer 22:7 | her haýsy öz ýaragly ýok edijileri | hersi öz ýaragly ýok edijileri | ungrammatical
+- minor | Jer 22:25 | gorkýanlaryňyň eline | özüň gorkýan adamlaryňyň eline | "those of yours who are afraid"
+- moderate | Jer 25:33 | topragyň ýüzünde ders bolar | topragyň ýüzünde mal dersi ýaly bolar | "will be a lesson"
+- minor | Jer 25:38 | öz hüjresini | Öz hüjresini | small letter for the LORD
+- moderate | Jer 28:3 | Men Babylyň patyşasy Nebukadnesaryň bu ýerden alyp, Babyla äkiden Rebbiň öýüniň ähli gaplaryny bu ýere gaýtararyn | Men Rebbiň öýüniň ähli gaplaryny – Babylyň patyşasy Nebukadnesaryň bu ýerden alyp, Babyla äkiden gaplaryny bu ýere gaýtararyn | "the LORD whom Nebuchadnezzar took to Babylon"
+- moderate | Jer 29:23 | özlerine buýurmadyk ýalan sözlerimi geplediler | özlerine buýurmadyk zadymy – ýalan sözleri geplediler | "MY lying words": the lies were heard as the LORD's
+- moderate | Jer 31:20 | lezzetli çagam | Meniň lezzet alýan çagam | "my tasty child"
+- minor | Jer 31:39 | Goga öwrüler | Goga diýen ýere öwrüler | the line turns to Gog, the enemy of Ezk 38
+- moderate | Jer 32:37 | uly gyzgynymda | uly gazabymda | "in My great heat"; as 21:5
+- moderate | Jer 36:6 | meniň agzymdan düýrleme ýazan Rebbiň sözlerini Rebbiň öýünde | meniň agzymdan düýrleme ýazan sözleriňi, Rebbiň sözlerini, Rebbiň öýünde | "the LORD who wrote on the scroll from my mouth"; Baruch wrote
+- serious | Jer 37:17 | Ýeremiýa: «Bar» diýdi. Ol: «Sen | Ýeremiýa: «Bar» diýip, soňra: «Sen | "he" fell on the king: Zedekiah tells Jeremiah that he will be handed to the king of Babylon
+- moderate | Jer 42:6 | seni ýanyna iberýän Hudaýymyz | biziň seni ýanyna iberýän Hudaýymyz | the LORD heard as the sender of Jeremiah; they send him to the LORD
+- moderate | Jer 42:9 | meni ýanyna iberen Ysraýylyň | siziň meni ýanyna iberen Ysraýylyň | same
+- moderate | Jer 42:11 | Gorkýan Babyl patyşaňyzdan gorkmaň! | Özüňiziň gorkýan adamyňyzdan, Babyl patyşasyndan gorkmaň! | "do not fear your frightened king of Babylon"
+- minor | Jer 42:16 | onda gorkýan gylyjyňyz | onda siziň gorkýan gylyjyňyz | the sword that is afraid
+- minor | Jer 43:9 | ýahuda adamlarynyň | ýahudy adamlarynyň | misspelt; men of the Jews
+- moderate | Jer 43:12 | ol olary ýakar we ýesir alyp gider | patyşa olary ýakar we ýesir alyp gider | the fire took the gods captive and went out in peace
+- moderate | Jer 44:10 | kiçelmediler | özlerini kiçeltmediler | "did not get smaller"; humbling lost (now as 2Ch)
+- moderate | Jer 46:1 | Ýeremiýa pygambere gelen Rebbiň sözi | Rebbiň Ýeremiýa pygambere gelen sözi | "the LORD who came to Jeremiah"
+- moderate | Jer 46:6 | Çalt gaçyp bilmez | Çalt aýakly gaçyp bilmez | "he cannot run fast"; the swift man lost (now as Amo 2:15)
+- moderate | Jer 46:26 | Soňra ol ýene | Soňra ol ýurt ýene | "he", Nebuchadnezzar, becomes a dwelling place
+- moderate | Jer 47:1 | Ýeremiýa pygambere gelen Rebbiň sözi | Rebbiň Ýeremiýa pygambere gelen sözi | as 46:1
+- moderate | Jer 49:3 | çünki Aý weýran | çünki Aý şäheri weýran | "for the Moon has been destroyed"
+- moderate | Jer 49:34 | Ýeremiýa pygambere gelen Rebbiň sözi | Rebbiň Ýeremiýa pygambere gelen sözi | as 46:1

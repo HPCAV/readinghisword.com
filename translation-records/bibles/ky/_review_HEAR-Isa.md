@@ -1,0 +1,32 @@
+- Minor | 3:8 | алардын тили жана иштери ТЕҢИРге каршы, Анын даңкынын көзүнө карап козголоң чыгаруу. | алардын тили жана иштери ТЕҢИРге каршы, алар Анын даңкынын көзүнө карап козголоң чыгарышат. | the sentence hung unfinished on a verbal noun
+- Moderate | 7:2 | Арам Эфраимге токтоду | Арам Эфраим менен бириккен | "Aram stopped at Ephraim": the alliance that frightened Ahaz not heard
+- Moderate | 10:28 | Ал Аятка келди | Ашур Аятка келди | the LORD (last subject, verse 26) heard marching on Zion
+- Moderate | 10:32 | колун булгалайт | колун кезейт | waving or beckoning to Zion, not threatening her
+- Serious | 13:12 | Офирдин алтынынан кымбат кылам | Офирдин алтынынан сейрек кылам | judgment heard as a promise: "I will make man more precious than gold"; scarcity is meant
+- Serious | 14:6 | Ал элдерди каар менен | Ошол чыбык элдерди каар менен | the LORD (subject of verse 5) heard striking the nations without ceasing and persecuting them; it is the rulers' rod
+- Minor | 14:22 | Бабылдын атын жана калдыгын | Бабылдын ысымын жана калдыгын | "Babylon's horse and remnant" (ат = horse)
+- Serious | 23:17 | Ал өз акысына кайтып келип | Тир өз акысына кайтып келип | the LORD heard returning to His hire and committing whoredom with all kingdoms
+- Minor | 32:5 | ак сөөк деп аталбайт | айкөл деп аталбайт | ак сөөк = an aristocrat by birth, not noble in character
+- Moderate | 32:8 | Ал эми ак сөөк ак сөөктүк пландарды курат, ал ак сөөктүктө бекем турат | Ал эми айкөл адам айкөл пландарды курат, ал айкөлдүктө бекем турат | "the aristocrat makes aristocratic plans"
+- Moderate | 32:9 | Ишенгич кыздар | Өзүңөргө ишенген кыздар | gullible or trusting daughters blamed, not self-confident ones
+- Moderate | 32:10 | титирейсиңер, ишенгичтер | титирейсиңер, өзүңөргө ишенгендер | same
+- Moderate | 32:11 | Титирегиле, ишенгичтер | Титирегиле, өзүңөргө ишенгендер | same
+- Minor | 36:3 | үйдүн үстүнөн болгон Хилкиянын уулу Элиаким, катчы Шебна жана жылнаамачы Асаптын уулу Жоах | Хилкиянын уулу, үйдүн үстүнөн болгон Элиаким, катчы Шебна жана Асаптын уулу, жылнаамачы Жоах | Hilkiah and Asaph heard as the officers; as 2Ki 18:18
+- Minor | 36:22 | үйдүн үстүнөн болгон Хилкиянын уулу Элиаким, катчы Шебна жана жылнаамачы Асаптын уулу Жоах | Хилкиянын уулу, үйдүн үстүнөн болгон Элиаким, катчы Шебна жана Асаптын уулу, жылнаамачы Жоах | same; as 2Ki 18:37
+- Minor | 42:6 | сени адилдик менен чакырдым, сени колуңдан кармайм, сени сактайм, сени элге | Сени адилдик менен чакырдым, Сени колуңдан кармайм, Сени сактайм, Сени элге | small letters for the Servant, who has capitals in 42:1-4 and 49:6-8
+- Serious | 42:24 | Биз күнөө кылган ТЕҢИР эмеспи | Биз Ага каршы күнөө кылган ТЕҢИР эмеспи | "was it not the LORD who sinned": күнөө кылган stood bare before the LORD
+- Minor | 43:19 | ал эми өсүп чыгууда | эми ал өсүп чыгууда | "ал эми" heard as the conjunction "whereas"
+- Moderate | 51:2 | Мен аны чакырганда | Мен Ыбрайымды чакырганда | Sarah, last named, heard as the one called, blessed and multiplied
+- Moderate | 55:13 | Бул ТЕҢИРге ат, | Бул ТЕҢИРге атак, | "this shall be a horse for the LORD"
+- Moderate | 56:5 | эстелик жана ат берем. Мен аларга үзүлбөй турган түбөлүк ат берем | эстелик жана ысым берем. Мен аларга үзүлбөй турган түбөлүк ысым берем | "I will give them a horse better than sons ... an everlasting horse"
+- Moderate | 57:8 | ачынып, төшөгүңө | чечинип, төшөгүңө | she left the LORD in grief (ачынуу), not uncovering herself
+- Moderate | 62:1 | Анын адилдиги жарыктай чыкканча, анын куткарылуусу күйгөн чырактай болгончо, мен Сион үчүн унчукпай койбойм, Иерусалим үчүн тынчтанбайм. | Мен Сион үчүн унчукпай койбойм, Иерусалим үчүн тынчтанбайм, анын адилдиги жарыктай чыкканча, анын куткарылуусу күйгөн чырактай болгончо. | His righteousness and salvation, the LORD's of 61:11, not Zion's
+- Moderate | 63:12 | Өзүнө түбөлүк ат кылуу | Өзүнө түбөлүк атак алуу | "to make Himself an everlasting horse", with a horse in the next verse
+- Moderate | 63:14 | Өзүңө даңктуу ат кылуу | Өзүңө даңктуу атак алуу | "to make Yourself a glorious horse", after the cattle and the horse
+- Moderate | 66:7 | Ал толготконго чейин төрөдү | Сион толготконго чейин төрөдү | the LORD, last named in verse 6, heard giving birth
+- Moderate | 66:22 | тукумуңар жана атыңар да | тукумуңар жана ысымыңар да | "your offspring and your horse shall stand"
+- Moderate | 7:1 | Ысрайылдын падышасы Ремалиянын уулу Пеках Иерусалимге | Ремалиянын уулу, Ысрайылдын падышасы Пеках, Иерусалимге | Remaliah heard as king of Israel; as 2Ki 16:5
+- Moderate | 8:14 | жыгылуучу аска | жыга турган аска | a rock that falls down, not one that makes men fall; as Rom 9:33
+- Minor | 28:19 | эртең менен сайын | ар күнү эртең менен | ungrammatical "every in the morning"
+- Moderate | 37:4 | сенин Кудай-ТЕҢИРиң тирүү Кудайды кордоо үчүн мырзасы Ашурдун падышасы жиберген Рабшакенин сөздөрүн угуп | тирүү Кудайды кордоо үчүн мырзасы Ашурдун падышасы жиберген Рабшакенин сөздөрүн сенин Кудай-ТЕҢИРиң угуп | "the LORD your God, to revile the living God"; as 2Ki 19:4
+- Minor | 50:4 | эртең менен сайын | ар күнү эртең менен | ungrammatical "every in the morning"

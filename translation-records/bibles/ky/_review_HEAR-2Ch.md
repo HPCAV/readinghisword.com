@@ -1,0 +1,23 @@
+- Minor | 1:5 | жыйын Андан сурашты | жыйын ТЕҢИРден сурашты | asked "him": Bezalel, the last person named
+- Moderate | 7:22 | ушул бардык жамандыкты алып | ушул бардык кырсыкты алып | the LORD brought wickedness on them (now as Jeremiah)
+- Minor | 16:12 | отуз тогузунчу жылында буттары менен ооруду, анын оорусу | отуз тогузунчу жылында анын буттары ооруду, оорусу | Asa fell ill "together with his feet (or idols)"
+- Minor | 17:16 | ТЕҢИРге өзүн ыктыярдуу берген Зихринин уулу Амасия | Зихринин уулу, ТЕҢИРге өзүн ыктыярдуу берген Амасия | Zichri, not Amasiah, volunteered
+- Minor | 20:35 | жамандык кылган Ысрайылдын падышасы Ахазия менен | Ысрайылдын падышасы, жамандык кылган Ахазия менен | Israel, not Ahaziah, did evil
+- Moderate | 22:1 | топ улууларынын баарын | топ анын улуу уулдарынын баарын | the raiders killed their own (or the camp's) elders
+- Moderate | 22:11 | аны өлтүрүлүп жаткан падышанын уулдарынын арасынан | аны падышанын өлтүрүлүп жаткан уулдарынын арасынан | the king was being killed, not his sons
+- Moderate | 24:27 | Анын уулдары, ал | Жоаштын уулдары, ал | the sons (and heir) of Jehozabad the conspirator
+- Moderate | 25:20 | үчүн, ал аларды душмандын | үчүн, Ал аларды душмандын | small letter for God: Amaziah would hand them over
+- Moderate | 32:21 | жок кылды. Ал уят менен | жок кылды. Падыша уят менен | the angel went home in shame and was killed
+- Serious | 33:8 | Ысрайылдын бутун | Ысрайылдын кадамын | straight after Manasseh's idol (бут): "I will not remove Israel's idol from the land"
+- Minor | 34:22 | Ал кийимдерди сактаган Хасранын уулу Токхаттын уулу Шаллумдун | Ал Хасранын уулу Токхаттын уулу, кийимдерди сактаган Шаллумдун | Hasrah, not Shallum, kept the wardrobe
+- Moderate | 34:24 | тургундарына жамандык, Иуданын | тургундарына кырсык, Иуданын | God brings wickedness on the place (now as Jeremiah)
+- Moderate | 34:28 | бүт жамандыкты сенин | бүт кырсыкты сенин | the same
+- Moderate | 35:22 | согушуу үчүн өзүн өзгөрттү | согушуу үчүн кебетесин өзгөрттү | Josiah changed himself, not his appearance
+- Serious | 36:17 | алып чыкты. Ал алардын жигиттерин | алып чыкты. Бул падыша алардын жигиттерин | the LORD himself killed the young men in the sanctuary and spared no one
+- Minor | 11:3 | Иуданын падышасы Сулаймандын уулу Рехабамга | Сулаймандын уулу, Иуданын падышасы Рехабамга | title falling on Solomon (now as 1Ki 12:23)
+- Moderate | 13:6 | Дөөттүн уулу Сулаймандын кулу Небаттын уулу Жаробам | Небаттын уулу, Дөөттүн уулу Сулаймандын кулу Жаробам | Nebat, not Jeroboam, was Solomon's servant
+- Minor | 19:11 | Иуданын үйүнүн башчысы Исмаилдин уулу Зебадия | Исмаилдин уулу, Иуданын үйүнүн башчысы Зебадия | the father was the ruler
+- Minor | 31:14 | Чыгыш дарбазасын кайтарган левилик Имнанын уулу Коре | Левилик Имнанын уулу, чыгыш дарбазасын кайтарган Коре | the father kept the gate
+- Minor | 31:14 | уулу, чыгыш дарбазасын | уулу, Чыгыш дарбазасын | capital of the gate's name kept
+- Moderate | 18:32 | анын артынан кайтышты | аны кубалоону токтотуп, кайтышты | the captains went back after him (from _repeats; now as 1Ki 22:33)
+- Minor | 9:12 | Ал кызматчылары менен бурулуп | Ханыша кызматчылары менен бурулуп | Solomon, the last person acting, went home (from _repeats; now as 1Ki 10:13)

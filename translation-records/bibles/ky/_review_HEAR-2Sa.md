@@ -1,0 +1,9 @@
+- Moderate | 2Sa 6:2 | Ал Ат менен, керубдардын | Ал Анын аты менен, керубдардын | "it, by horse / with a horse" (ат)
+- Moderate | 2Sa 6:8 | ТЕҢИР Уззаны жарып салганы | ТЕҢИР Уззага кол салганы | the LORD cut Uzzah open
+- Minor | 2Sa 7:14 | ал Мага Уул болот. Ал адилетсиздик | ал Мага уул болот. Ал адилетсиздик | capital, as for Christ, on the son who does iniquity
+- Minor | 2Sa 7:27 | кулуң сага ушул сыйынуу | кулуң Сага ушул сыйынуу | small letter for God
+- Moderate | 2Sa 11:4 | жатты. Ал арамдыгынан | жатты. Аял арамдыгынан | David was the one just purified
+- Serious | 2Sa 17:25 | уулу болчу. Ал Жоабдын энеси | уулу болчу. Итра Жоабдын энеси | Amasa went in to Abigal, his own mother
+- Minor | 2Sa 20:10 | сактанган жок. Ал аны курсагына | сактанган жок. Жоаб аны курсагына | Amasa heard as the one who stabbed
+- Moderate | 2Sa 20:14 | Ал Ысрайылдын бардык урууларынан | Шеба Ысрайылдын бардык урууларынан | Joab, last named, passed through the tribes to Abel
+- Serious | 2Sa 24:16 | ТЕҢИР жамандыктан кайтып | ТЕҢИР кырсыктан кайтып | the LORD turned from wickedness (His own)

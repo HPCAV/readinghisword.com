@@ -1,0 +1,4 @@
+- serious | Lam 1:10 | Ал өз ыйык жайына башка | Иерусалим өз ыйык жайына башка | the enemy (last named) saw nations enter his own sanctuary
+- serious | Lam 2:18 | Алардын жүрөгү Теңирге | Элдин жүрөгү Теңирге | the enemies of v16-17 cried to the Lord
+- minor | Lam 3:1 | Мен – анын ачуусунун | Мен – Анын ачуусунун | small letter for God
+- minor | Lam 3:23 | Алар эртең менен сайын жаңырат | Алар ар күнү эртең менен жаңырат | ungrammatical "every in the morning"

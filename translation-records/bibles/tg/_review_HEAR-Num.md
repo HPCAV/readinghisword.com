@@ -1,0 +1,17 @@
+- moderate | 3:3 | ки дасти онҳоро пур кард, | ки дасти онҳо пур карда шуд, | Aaron filled their hands; doer unnamed
+- moderate | 7:89 | то бо ӯ сухан гӯяд … ва ӯ ба вай сухан мегуфт | то бо Парвардигор сухан гӯяд … ва Ӯ бо Мусо сухан мегуфт | Moses went in to speak with someone unnamed; who spoke to whom unclear
+- moderate | 11:1 | Ва қавм мисли онҳое ки аз бадӣ шикоят мекунанд, ба гӯши Парвардигор буданд | Ва қавм ба гӯши Парвардигор аз сахтӣ шикоят мекарданд | the people were to the ear of the LORD like those who complain of wickedness; not understood
+- minor | 11:17 | аз рӯҳе | аз Рӯҳе | God's Spirit, small letter
+- minor | 11:25 | аз рӯҳе … ки рӯҳ бар | аз Рӯҳе … ки Рӯҳ бар | God's Spirit, small letter
+- minor | 11:26 | ва рӯҳ бар | ва Рӯҳ бар | God's Spirit, small letter
+- minor | 11:29 | рӯҳи Худро | Рӯҳи Худро | God's Spirit, small letter
+- moderate | 12:14 | берун аз урдугоҳ баста шавад | берун аз урдугоҳ нигоҳ дошта шавад | Miriam is to be tied up
+- moderate | 12:15 | берун аз урдугоҳ баста шуд | берун аз урдугоҳ нигоҳ дошта шуд | Miriam was tied up
+- moderate | 14:18 | аммо ҳаргиз бегуноҳ намешуморад | аммо гунаҳкорро ҳаргиз беҷазо намегузорад | as Exo 34:7
+- moderate | 21:3 | ва онҳо онҳоро ва шаҳрҳояшонро ба нобудӣ маҳкум карданд | ва Исроил онҳоро ва шаҳрҳояшонро ба нобудӣ маҳкум кард | they (the Canaanites) destroyed them and their cities
+- serious | 23:4 | ва ӯ ба вай гуфт | ва Билъом ба Ӯ гуфт | God says to Balaam "I have prepared seven altars and offered a bull and a ram"
+- moderate | 23:21 | Дар Яъқуб бадбахтӣ назар накардааст ва дар Исроил машаққат надидааст | Ӯ ба бадбахтӣ дар Яъқуб назар накардааст ва машаққатро дар Исроил надидааст | misfortune has not looked in Jacob; no subject
+- moderate | 24:7 | ва тухми ӯ | ва насли ӯ | his egg(s) in many waters; coarse second sense
+- moderate | 25:15 | буд; ӯ сари қабилаҳои | буд; ва Сур сари қабилаҳои | Cozbi was head of the tribes
+- minor | 27:18 | дар ӯ рӯҳ ҳаст | дар ӯ Рӯҳ ҳаст | the Spirit, small letter
+- minor | 32:15 | боз онро дар | боз онҳоро дар | He will leave it (the land)

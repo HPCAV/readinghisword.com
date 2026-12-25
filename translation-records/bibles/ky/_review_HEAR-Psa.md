@@ -1,0 +1,60 @@
+- moderate | Psa 2:12 | Ал каарданбасын, силер жолдо жок болбогула деп, Уулду өпкүлө, анткени Анын каары тез тутанат. | Уулду өпкүлө, антпесе Ал каарданып, силер жолдо жок болосуңар, анткени Анын каары тез тутанат. | the anger heard of the LORD of v11 before the Son is named; stumbling clause order
+- moderate | Psa 7:13 | Ал Өзү үчүн өлүм куралдарын | Ал ага өлүм куралдарын | God prepared deadly weapons for himself
+- moderate | Psa 8:2 | Өз каршылаштарың үчүн, душманды | Өз каршылаштарыңдан улам, душманды | strength founded for the good of God's enemies
+- moderate | Psa 9:6 | алардын эси да алар менен бирге жок болду | алар жөнүндөгү эскерүү да алар менен бирге жок болду | their wits (эс) perished, not the memory of them
+- minor | Psa 9:18 | түбөлүккө унутулбайт | түбөлүккө унутулуп калбайт | "for ever not forgotten" for "not always forgotten"
+- minor | Psa 9:20 | Аларга үрөй сал | Аларга коркунуч сал | put wits/soul into them; үрөй is one's own fright
+- minor | Psa 10:5 | теңсинбей үйлөйт | теңсинбей, мыскылдайт | he blows on his foes
+- serious | Psa 10:10 | Ал эзилет, бүгүлөт, алсыздар анын күчтүүлөрүнө жыгылат. | Алсыздар эзилип, бүгүлөт, анын күчүнөн жыгылат. | the wicked man himself is crushed and bowed down
+- moderate | Psa 10:11 | Ал жүрөгүндө: «Кудай | Кудайсыз адам жүрөгүндө: «Кудай | after the weak of v10, the victim says "God has forgotten"
+- moderate | Psa 15:4 | четке кагылган адам | жексур адам | the righteous man despises outcasts, rejected people
+- serious | Psa 19:5 | ал өз бөлмөсүнөн чыккан күйөө жигиттей | күн болсо өз бөлмөсүнөн чыккан күйөө жигиттей | God (subject of v4) comes out like a bridegroom and runs round the sky
+- moderate | Psa 22:29 | бардык семиздери | бардык бакубаттары | all the fat people of the earth
+- moderate | Psa 27:11 | мени аңдыгандар үчүн мени | мени аңдыгандардан улам мени | lead me for the good of those who lie in wait
+- moderate | Psa 31:11 | улам мен кордукка, коңшуларыма андан да көп калдым, тааныштарыма | улам мен кордук болуп калдым, коңшуларыма андан бетер, тааныштарыма | "to my neighbours I remained even more": no sense
+- minor | Psa 31:13 | айланамда үрөй бар | айланамда коркунуч бар | үрөй as a thing lying about
+- moderate | Psa 34:16 | ал алардын эсин жерден өчүрөт | ал алар жөнүндөгү эскерүүнү жерден өчүрөт | the LORD wipes out their wits
+- moderate | Psa 39:11 | анын кымбатын күбөдөй эритесиң | анын кымбат нерсесин кийим күбөсүндөй эритесиң | you melt his darling like a witness (күбө)
+- serious | Psa 44:2 | кууп чыгып, аларды отургуздуң, калктарды кыйратып, аларды жайдың | кууп чыгып, аталарыбызды отургуздуң, калктарды кыйратып, аталарыбызды жайдың | God planted and spread the heathen nations He drove out
+- minor | Psa 55:4 | өлүмдүн үрөйү | өлүмдүн коркунучу | death's own fright
+- serious | Psa 55:20 | Ал өзү менен тынчтыкта жашагандарга колун сунду, өз келишимин бузду. | Ал досум өзү менен тынчтыкта жашагандарга каршы колун көтөрдү, өз келишимин бузду. | God (subject of v19) broke His covenant and reached out against His friends
+- moderate | Psa 58:7 | Ал жаасын тартканда | Алар жаасын тартканда | may God's own arrows be blunt
+- moderate | Psa 63:11 | Аны менен ант бергендердин | Анын аты менен ант бергендердин | those who swear together with him
+- moderate | Psa 69:33 | Өзүнүн туткундарын теңсинбей койбойт | Өзүнүн туткундарын кемсинтпейт | double negative, heard as "is sure to despise"
+- moderate | Psa 102:17 | алардын сыйынуусун теңсинбей койбойт | алардын сыйынуусун четке какпайт | double negative, heard as "is sure to despise"
+- minor | Psa 73:19 | үрөйдөн түгөнүп | коркунучтан түгөнүп | үрөй misused
+- minor | Psa 78:33 | жылдарын үрөйдө бүтүрдү | жылдарын коркунучта бүтүрдү | үрөй misused
+- minor | Psa 88:15 | Сенин үрөйлөрүңдү тартып | Сенин коркунучтарыңды тартып | God's own frights
+- minor | Psa 88:16 | Сенин үрөйүң мени | Сенин коркунучуң мени | God's own fright
+- moderate | Psa 79:11 | колуңдун улуулугу менен өлүмгө өкүм кылынгандарды тирүү калтыр | өлүмгө өкүм кылынгандарды колуңдун улуулугу менен тирүү калтыр | people condemned to death by God's hand
+- serious | Psa 81:16 | Ал аларды эң жакшы буудай менен | Ал Ысрайылды эң жакшы буудай менен | God would feed those who hate Him (v15)
+- minor | Psa 87:7 | булактарым Сенде | булактарым сенде | capital made Zion God
+- moderate | Psa 89:3 | «Мен тандап алганым | Сен мындай дедиң: «Мен тандап алганым | Ethan, speaking in v2, seems to make the covenant with David
+- minor | Psa 91:4 | жүндөрү менен жабат | канат жүндөрү менен жабат | God covers you with His wool or hair
+- moderate | Psa 96:4 | Ал бардык кудайлардан үрөй учурат | Ал бардык кудайлардан артык үрөй учурат | "from all gods He terrifies": comparison lost
+- serious | Psa 103:22 | Анын бардык жараткандары, ТЕҢИРге | Ал жараткандардын баары, ТЕҢИРге | "all His Creators": Жараткан is the Creator
+- serious | Psa 145:9 | Анын бардык жараткандарынын үстүндө | Ал жараткандардын баарынын үстүндө | "over all His Creators"
+- serious | Psa 145:10 | Сенин бардык жараткандарың Сага | Сен жараткандардын баары Сага | "all Your Creators thank You"
+- minor | Psa 145:12 | анын кудуреттүү иштерин, анын падышачылыгынын | Анын кудуреттүү иштерин, Анын падышачылыгынын | small letter for God
+- serious | Psa 105:37 | Ал аларды күмүш жана | Ал Өз элин күмүш жана | the Egyptians of v36 are led out with silver and gold
+- serious | Psa 106:29 | анын ачуусун | ТЕҢИРдин ачуусун | they angered Baal of Peor
+- serious | Psa 106:32 | анын ачуусун | ТЕҢИРдин ачуусун | they angered Phinehas
+- serious | Psa 106:33 | ал эриндери менен ойлонбой | Муса эриндери менен ойлонбой | God or His Spirit spoke rashly
+- moderate | Psa 109:15 | Ал алардын эсин жерден | Ал алар жөнүндөгү эскерүүнү жерден | cut off their wits
+- moderate | Psa 119:86 | ишенимдүү. Алар мени жалган жерден | ишенимдүү. Текеберлер мени жалган жерден | the commandments persecute me
+- moderate | Psa 119:98 | Сенин осуяттарың мени душмандарымдан акылман кылат, анткени алар дайыма мени менен. | Сенин осуяттарың дайыма мени менен, ошондуктан алар мени душмандарымдан акылман кылат. | my enemies are always with me
+- moderate | Psa 119:136 | анткени алар Сенин | анткени адамдар Сенин | my eyes do not keep the law
+- moderate | Psa 144:14 | Өгүздөрүбүз жүктүү болот | Өгүздөрүбүз оор жүк тартат | our oxen will be pregnant
+- moderate | Psa 40:10 | мээримиңди жана чындыгыңды | мээримиңди жана ишенимдүүлүгүңдү | God's truthfulness of fact, not faithfulness (emet beside hesed; as 25:10, 86:15)
+- moderate | Psa 40:11 | мээримиң жана чындыгың | мээримиң жана ишенимдүүлүгүң | as 40:10
+- moderate | Psa 57:3 | мээримин жана чындыгын | мээримин жана ишенимдүүлүгүн | as 40:10
+- moderate | Psa 57:10 | Сенин чындыгың булуттарга | Сенин ишенимдүүлүгүң булуттарга | as 40:10; 36:5
+- moderate | Psa 61:7 | мээримди жана чындыкты | мээримди жана ишенимдүүлүктү | as 40:10
+- moderate | Psa 85:10 | Мээрим жана чындык | Мээрим жана ишенимдүүлүк | as 40:10
+- moderate | Psa 85:11 | Чындык жерден | Ишенимдүүлүк жерден | as 40:10
+- moderate | Psa 89:14 | мээрим жана чындык | мээрим жана ишенимдүүлүк | as 40:10
+- moderate | Psa 108:4 | Сенин чындыгың булуттарга | Сенин ишенимдүүлүгүң булуттарга | as 40:10
+- moderate | Psa 115:1 | чындыгың үчүн | ишенимдүүлүгүң үчүн | as 40:10
+- moderate | Psa 138:2 | чындыгың үчүн | ишенимдүүлүгүң үчүн | as 40:10
+- moderate | Psa 146:6 | Ал чындыкты түбөлүккө сактайт | Ал ишенимдүүлүктү түбөлүккө сактайт | as 40:10
+- moderate | Psa 78:71 | Аны эмизген койлордун артынан | Аны козулуу койлордун артынан | the sheep that suckled David

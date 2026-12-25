@@ -1,0 +1,11 @@
+- minor | 1Jn 2:13 | зеро онеро | зеро Онеро | small letter for Christ
+- minor | 1Jn 2:14 | зеро онеро | зеро Онеро | small letter for Christ
+- moderate | 1Jn 3:2 | вақте ки зоҳир шавад | вақте ки Ӯ зоҳир шавад | when "what we shall be" appears
+- minor | 1Jn 3:7 | чунон ки ӯ одил | чунон ки Ӯ одил | small letter for Christ
+- minor | 1Jn 3:9 | тухми ӯ дар вай | тухми Ӯ дар вай | small letter for God
+- minor | 1Jn 5:20 | то онеро, ки | то Онеро, ки | small letter for God
+Second hearing (K15)
+- serious | 1Jn 3:6 | гуноҳ намекунад; ҳар кӣ гуноҳ мекунад, Ӯро | гуноҳ карданро давом намедиҳад; ҳар кӣ гуноҳ карданро давом медиҳад, Ӯро | a believer never sins; whoever sins at all has never known Christ (against 1:8-2:1; ESV, BSB "keeps on sinning")
+- moderate | 1Jn 3:8 | Ҳар кӣ гуноҳ мекунад, аз иблис аст | Ҳар кӣ гуноҳ карданро давом медиҳад, аз иблис аст | any man who sins once is of the devil
+- serious | 1Jn 3:9 | гуноҳ намекунад, зеро тухми Ӯ дар вай мемонад; ва вай гуноҳ карда наметавонад | гуноҳ карданро давом намедиҳад, зеро тухми Ӯ дар вай мемонад; ва вай гуноҳ карданро давом дода наметавонад | one born of God is unable to sin at all
+- serious | 1Jn 5:18 | гуноҳ намекунад, балки | гуноҳ карданро давом намедиҳад, балки | one born of God never sins, two verses after a brother sins

@@ -1,0 +1,6 @@
+- moderate | Gal 1:12 | аны Иса Машаяктын ачылышы аркылуу алдым | аны Иса Машаяктын мага ачылышы аркылуу алдым | ачылыш = "opening, discovery" of Christ; revelation to Paul not heard
+- moderate | Gal 2:2 | Мен ачылыш боюнча чыгып | Мен мага берилген ачылыш боюнча чыгып | "I went up on the matter of an opening/discovery"
+- serious | Gal 6:1 | эгер адам кандайдыр бир кылмышка туш болсо | эгер адам кандайдыр бир кылмыштын үстүндө колго түшсө | "if a man falls victim to a crime, set him right"
+- moderate | Gal 2:9 | биз башка улуттарга, алар сүннөттөлгөндөргө барсын деп, | биз башка улуттарга барабыз, алар сүннөттөлгөндөргө барышат деп, | "we ... let them go": persons clash, who goes where blurred
+- moderate | Gal 3:24 | биз ишеним аркылуу акталсын деп, | биз ишеним аркылуу акталышыбыз үчүн, | "we, let him be justified": persons clash
+- moderate | Gal 4:17 | Силер аларга ынталуулук көрсөтсүн деп, | Силер аларга ынталуулук көрсөтүшүңөр үчүн, | "you, let him show zeal": persons clash

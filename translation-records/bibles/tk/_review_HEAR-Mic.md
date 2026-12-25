@@ -1,0 +1,5 @@
+- moderate | Mic 1:1 | moreşetli Mika gelen Rebbiň sözi | Rebbiň moreşetli Mika gelen sözi | "the word of the LORD who came to Micah"
+- serious | Mic 5:2 | Hökümdar boljak Meniň üçin senden çykar | Hökümdar boljak Kişi Meniň üçin senden çykar | "for Me, who am to be Ruler in Israel, [something] will come out of you"; the promised Ruler vanished
+- moderate | Mic 1:16 | Lezzet alýan çagalaryň üçin | Eziz görýän çagalaryň üçin | "your children who enjoy themselves"
+- minor | Mic 2:9 | lezzetli öýlerinden | ýakymly öýlerinden | "tasty houses"
+- moderate | Mic 1:1 | Rebbiň moreşetli Mika gelen sözi | moreşetli Mika Rebbiň sözi geldi | own first cure reshaped to match Hos, Jol, Zep

@@ -1,0 +1,55 @@
+- minor | 1:28 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 1:32 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 2:2 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 3:1 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 3:3 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 3:19 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 5:10 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 5:12 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 5:17 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 5:38 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 6:35 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 6:47 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 6:54 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 7:1 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 7:26 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 7:28 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 8:9 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 8:19 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 8:28 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 9:9 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 9:11 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 9:30 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 10:10 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 11:12 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 11:21 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 14:10 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 14:17 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 14:56 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 15:10 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 15:21 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 15:22 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 15:28 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 16:1 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 16:12 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 1:30 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 1:40 | ӯ, ӯ | Ӯ, Ӯ | small letter where Jesus/God is meant
+- minor | 3:6 | ӯ, ӯро | Ӯ, Ӯро | small letter where Jesus/God is meant
+- minor | 3:23 | ӯ, худ | Ӯ, Худ | small letter where Jesus/God is meant
+- minor | 7:19 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 7:29 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 8:22 | ӯ, ӯ | Ӯ, Ӯ | small letter where Jesus/God is meant
+- minor | 8:26 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 9:21 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 10:52 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 14:3 | ӯ, ӯ | Ӯ, Ӯ | small letter where Jesus/God is meant
+- minor | 14:11 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 14:43 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 14:51 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 15:44 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 15:46 | ӯро | Ӯро | small letter where Jesus/God is meant
+- minor | 1:43 | Ва ба ӯ сахт таъкид карда | Ва Исо ба ӯ сахт таъкид карда | the man just healed seems to be the one giving a stern charge
+- moderate | 4:38 | дар қафои қаиқ бар болишт | дар қисми қафои қаиқ бар болишт | He was asleep behind the boat (outside it)
+- moderate | 6:14 | зеро ки номи ӯ машҳур | зеро ки номи Исо машҳур | Herod heard, because his own (Herod's) name had become famous
+- moderate | 3:10 | ба сӯи Ӯ ҳуҷум мекарданд, то | ба Ӯ фишор меоварданд, то | the sick were attacking Him
+- moderate | 7:22 | чашми бад, куфр | бахилӣ, куфр | the evil eye (casting a spell by a look) instead of envy

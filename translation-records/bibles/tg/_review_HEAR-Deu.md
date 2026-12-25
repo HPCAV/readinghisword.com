@@ -1,0 +1,28 @@
+- Minor | Deu 1:17 | аз рӯи ҳеҷ кас натарсед | аз ҳеҷ кас натарсед | "do not fear on the basis of anyone": stumbles
+- Moderate | Deu 3:24 | мисли зӯровариҳои Ту | мисли корҳои пурқудрати Ту | God's "acts of violence"
+- Minor | Deu 4:39 | бидон ва ба дил гир, ки | бидон ва дар дили худ ҷой деҳ, ки | idiom "take offence"
+- Moderate | Deu 7:16 | хоҳӣ хӯрд; чашми | нест хоҳӣ кард; чашми | Israel is to eat all the peoples
+- Moderate | Deu 10:17 | Худои бузург, зӯровар ва | Худои бузург, тавоно ва | a violent, coercing God
+- Minor | Deu 10:22 | Падарони ту бо ҳафтод ҷон ба | Падарони ту, ҳафтод ҷон, ба | the fathers went with seventy others
+- Minor | Deu 11:7 | ки ӯ кард | ки Ӯ кард | small letter for the LORD
+- Moderate | Deu 11:14 | борони замини шуморо дар вақташ, борони аввал ва борони охирро, медиҳам | Ӯ борони замини шуморо дар вақташ, борони аввал ва борони охирро, медиҳад | Moses, who is speaking, gives the rain (third person as the ESV)
+- Moderate | Deu 11:15 | Ва дар саҳрои ту барои чорпоёнат алаф медиҳам | Ва Ӯ дар саҳрои ту барои чорпоёнат алаф медиҳад | Moses gives the grass (as 11:14)
+- Moderate | Deu 12:9 | ба оромгоҳ ва | ба ҷои оромӣ ва | you have not yet reached the tomb
+- Moderate | Deu 12:30 | онҳо напурсида, нагӯӣ | онҳо напурсӣ ва нагӯӣ | "without having asked, do not say": the ban on asking is lost
+- Moderate | Deu 13:8 | ӯро напӯшон | ӯро пинҳон накун | do not dress him
+- Moderate | Deu 17:8 | дар байни хун ва хун, дар байни даъво ва даъво ва дар байни зарба ва зарба | дар байни як хунрезӣ ва хунрезии дигар, дар байни як даъво ва даъвои дигар ва дар байни як зарба ва зарбаи дигар | "between blood and blood": word-for-word Hebrew, no sense
+- Minor | Deu 19:14 | ҷунбон накун | наҷунбон | ungrammatical (now as Pro 22:28)
+- Moderate | Deu 22:5 | Чизи мардона бар зан набошад | Либоси мардона дар тани зан набошад | "a man's thing on a woman": coarse
+- Moderate | Deu 22:9 | вақф шавад | мамнӯъ гардад | the harvest becomes an Islamic endowment, a good thing
+- Moderate | Deu 25:5 | зани мурда ба марди бегона | зани он марди мурда ба марди бегона | the dead woman must not marry a stranger
+- Minor | Deu 28:20 | ки маро тарк кардӣ | ки Маро тарк кардӣ | small letter for the LORD
+- Minor | Deu 29:20 | бар ӯ мехобад | бар сари ӯ меояд | the oath sleeps on him
+- Moderate | Deu 29:21 | барои бадӣ ҷудо | барои бало ҷудо | God sets the man apart to do evil
+- Minor | Deu 29:26 | ва ӯ барои онҳо | ва Ӯ барои онҳо | small letter for the LORD
+- Moderate | Deu 30:1 | онҳоро ба дил гирӣ | онҳоро ба ёд оварӣ | idiom "bear a grudge over them"
+- Moderate | Deu 31:6 | Ӯ туро намегузорад | Ӯ туро танҳо намегузорад | He will not let you
+- Moderate | Deu 31:8 | Ӯ туро намегузорад | Ӯ туро танҳо намегузорад | He will not let you
+- Serious | Deu 31:23 | Ва Ӯ ба Еҳӯшуаъ | Ва Парвардигор ба Еҳӯшуаъ | Moses (v. 22) swore the land to Israel and says "I will be with you"
+- Moderate | Deu 32:12 | Парвардигор танҳо ӯро роҳнамоӣ | Танҳо Парвардигор ӯро роҳнамоӣ | the LORD led only him, not the LORD alone led him
+- Moderate | Deu 32:23 | Бадиҳоро бар | Балоҳоро бар | God heaps wickedness on them
+- Serious | Deu 33:5 | Ва ӯ дар Ешурун подшоҳ буд | Ва Парвардигор дар Ешурун Подшоҳ буд | Moses (v. 4) was king in Israel

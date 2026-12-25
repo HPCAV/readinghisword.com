@@ -1,0 +1,30 @@
+- moderate | Heb 2:10 | Зеро барои он ки ҳама чиз барои ӯ ва ҳама чиз ба воситаи ӯст, шоиста буд | Зеро ба Худо, ки ҳама чиз барои Ӯ ва ҳама чиз ба воситаи Ӯст, шоиста буд | "because everything is for him": some man, and for whom it was fitting is lost; small letters for God
+- minor | Heb 2:11 | Зеро он ки | Зеро Он ки | small letter for Jesus
+- moderate | Heb 3:3 | Зеро ӯ аз Мусо | Зеро Ӯ аз Мусо | small letter for Jesus right after Moses
+- serious | Heb 3:17 | Ва аз киҳо чил сол дар хашм буд? | Ва Худо аз киҳо чил сол дар хашм буд? | Moses, last named, was angry forty years and (v. 18) swore
+- moderate | Heb 4:8 | баъд аз он дар бораи рӯзи дигар намегуфт | Худо баъд аз он дар бораи рӯзи дигар намегуфт | Joshua would not have spoken of another day
+- minor | Heb 4:15 | балки онеро | балки Онеро | small letter for Jesus
+- minor | Heb 6:17 | маслиҳати Худро | қасди Худро | God's advice does not change
+- moderate | Heb 7:1 | вақте ки аз зарбаи подшоҳон бармегашт | вақте ки баъд аз мағлуб кардани подшоҳон бармегашт | Abraham was coming back from being struck by the kings (now as Gen 14:17)
+- minor | Heb 7:24 | аммо ин, азбаски | аммо Ӯ, азбаски | "but this": this what?
+- minor | Heb 8:3 | ки ин низ чизе | ки Ӯ низ чизе | "this too"
+- minor | Heb 9:15 | ки марг барои фидия аз вайронкуниҳои дар аҳди аввал карда шуда воқеъ гардид | ки барои фидия аз вайронкуниҳое ки дар аҳди аввал карда шуда буданд, марг воқеъ гардид | tangled participles
+- moderate | Heb 10:5 | Бинобар ин, ба ҷаҳон омада, мегӯяд | Бинобар ин Масеҳ, ба ҷаҳон омада, мегӯяд | nobody named as the speaker; bulls and goats come just before
+- minor | Heb 10:12 | аммо ин, барои | аммо Ӯ, барои | "but this"
+- minor | Heb 10:23 | зеро он ки | зеро Он ки | small letter for God
+- minor | Heb 10:30 | мо онеро | мо Онеро | small letter for God
+- minor | Heb 10:37 | ва он ки меояд | ва Он ки меояд | small letter for Christ
+- minor | Heb 11:11 | зеро онеро | зеро Онеро | small letter for God
+- moderate | Heb 11:27 | гӯё ки нонамоёнро | гӯё ки Нонамоёнро | he saw invisible things; God with a small letter
+- minor | Heb 12:1 | ҳар бор ва гуноҳеро | ҳар бори гарон ва гуноҳеро | "every time"
+- minor | Heb 12:25 | агар аз он ки | агар аз Он ки | small letter for God
+- minor | Heb 13:5 | Туро ҳаргиз нахоҳам гузошт | Туро ҳаргиз танҳо нахоҳам гузошт | "I will never let you" (as Deu 31:6)
+Second hearing (K15)
+- moderate | Heb 6:1 | каломи ибтидоии Масеҳро гузошта | таълимоти ибтидоиро дар бораи Масеҳ паси сар гузошта | abandoning the first word of Christ
+- moderate | Heb 6:15 | Ва ҳамин тавр, бо пурсабрӣ | Ва ҳамин тавр Иброҳим, бо пурсабрӣ | God, subject of v. 13-14, waited patiently and obtained the promise
+- moderate | Heb 10:2 | дигар ҳеҷ виҷдони гуноҳҳо намедоштанд | дигар гуноҳҳоро дар виҷдони худ ҳис намекарданд | once cleansed, the worshippers would have no conscience left
+- minor | Heb 11:29 | Бо имон аз баҳри | Бо имон қавм аз баҳри | who crossed? only Moses and the firstborn had been named
+- moderate | Heb 12:8 | ҳаромзода ҳастед, на писар | фарзандони берун аз никоҳ ҳастед, на писар | a common swearword thrown at the church
+- minor | Heb 2:2 | ҳар вайронкунӣ ва беитоатӣ | ҳар вайронкунии он ва беитоатӣ | every act of wrecking things
+- minor | Heb 4:8 | ба оромӣ расонда бошад | ба оромӣ мерасонд | "if Joshua has brought them to rest", as though he had
+- minor | Heb 10:28 | бе раҳм мемирад | бе ҳеҷ раҳме мемирад | heard as бераҳм: he dies a merciless man

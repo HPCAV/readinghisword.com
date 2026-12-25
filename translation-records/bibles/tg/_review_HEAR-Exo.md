@@ -1,0 +1,24 @@
+- moderate | 3:2 | аммо бутта хӯрда намешуд | аммо бутта сӯхта тамом намешуд | the bush was not being eaten
+- moderate | 3:3 | ки чаро бутта намесӯзад | ки чаро бутта сӯхта тамом намешавад | the bush does not burn, though verse 2 says it was burning
+- serious | 4:26 | Ва ӯ аз вай дур шуд. Он вақт вай | Ва Парвардигор аз ӯ даст кашид. Он вақт Сиппӯро | Moses went away from his wife; it is the LORD who let Moses go
+- minor | 5:13 | чунон ки вақте ки коҳ буд | мисли вақте ки коҳ буд | two conjunctions, stumbles
+- moderate | 8:10 | «Фардо». Ва гуфт: | «Фардо». Ва Мусо гуфт: | Pharaoh himself says "that you may know there is none like the LORD our God"
+- minor | 8:12 | ва Мусо дар бораи қурбоққаҳое ки Ӯ бар Фиръавн оварда буд, ба Парвардигор фарёд кард | ва Мусо ба Парвардигор дар бораи қурбоққаҳое ки Ӯ бар Фиръавн оварда буд, фарёд кард | frogs that Moses had brought
+- moderate | 11:2 | ҳар зан аз ёри худ | ҳар зан аз дугонаи худ | every woman ask from her lover
+- minor | 12:10 | чизе то субҳ намонед | чизе то субҳ нагузоред | мондан heard as stay
+- moderate | 12:42 | Ин шаби бедорхобии Парвардигор аст, ки онҳоро … шаби бедорхобӣ барои | Ин шаби посдории Парвардигор аст, то онҳоро … шаби посдорӣ барои | the night of the LORD's insomnia
+- moderate | 15:9 | ҷони ман аз онҳо сер мешавад | хоҳиши ман аз онҳо қонеъ мешавад | I get sick and tired of them
+- moderate | 15:25 | Дар он ҷо барои онҳо | Дар он ҷо Парвардигор барои онҳо | Moses, who threw in the tree, gave the statute and tested them
+- moderate | 16:19 | то субҳ намонад | то субҳ чизе нагузорад | let nobody of it stay till morning
+- moderate | 16:20 | аз он то субҳ монданд | аз он то субҳ гузоштанд | some of the persons stayed till morning
+- minor | 16:32 | то ноне ки дар | то нонеро, ки дар | object unmarked
+- moderate | 22:3 | Ӯ албатта товон диҳад | Дузд албатта товон диҳад | the one who killed the thief pays
+- serious | 23:11 | онро ором гузор ва бикор намон | онро ором деҳ ва нокорам гузор | do not leave it, sow (бикор = the command "sow" of verse 10); the opposite of the law
+- serious | 32:12 | аз ин бадӣ бар | аз ин бало бар | the LORD asked to repent of His wickedness against His people
+- serious | 32:14 | аз бадие ки | аз балое ки | the LORD repented of wickedness He meant to do
+- moderate | 32:34 | барои гуноҳашон боздид хоҳам кард | барои гуноҳашон ҷазо хоҳам дод | I will pay them a visit for their sin (punish, as in the prophets)
+- moderate | 33:9 | ва ӯ бо Мусо сухан мегуфт | ва Парвардигор бо Мусо сухан мегуфт | somebody unnamed (small letter) spoke with Moses
+- moderate | 33:11 | ва ӯ ба урдугоҳ бармегашт | ва Мусо ба урдугоҳ бармегашт | the LORD went back to the camp
+- minor | 33:15 | Ва ба ӯ гуфт | Ва ба Ӯ гуфт | small letter for God
+- moderate | 34:7 | аммо ҳаргиз бегуноҳ намешуморад | аммо гунаҳкорро ҳаргиз беҷазо намегузорад | forgives, but never counts (anyone) innocent; no object; now as Nam 1:3
+- minor | 34:35 | сухан гуфтан бо ӯ | сухан гуфтан бо Ӯ | small letter for God

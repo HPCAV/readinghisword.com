@@ -1,0 +1,4 @@
+- Moderate | Rut 1:21 | ба ман бадӣ овард | ба сари ман бало овард | the Almighty brought wickedness
+- Moderate | Rut 2:1 | марди зӯровари сарватманд | марди бонуфуз ва сарватманд | Boaz a violent, bullying rich man
+- Minor | Rut 3:14 | касе ёри худро шинохта | касе касеро шинохта | recognise his sweetheart, in a night scene
+- Moderate | Rut 4:5 | зани мурдаро, низ | зани он марди мурдаро, низ | Ruth, the dead woman

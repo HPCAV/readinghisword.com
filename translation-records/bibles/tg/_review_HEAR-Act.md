@@ -1,0 +1,15 @@
+- minor | Act 2:1 | ҳама дар як ҷо якҷо буданд | ҳама бо ҳам дар як ҷо буданд | "together together", a stumble
+- minor | Act 2:27 | ҷони Маро | ҷони маро | capital in the middle of David's own words (vv. 25-28 all small)
+- minor | Act 7:37 | ӯро бишнавед | Ӯро бишнавед | small letter where Christ is meant (as 3:22)
+- minor | Act 7:44 | чунон ки он ки ба Мусо сухан гуфт, амр фармуд, ки онро | ҳамон тавре ки Он ки ба Мусо сухан гуфт, амр фармуд, ки онро | God with a small letter, and "ки он ки" stumbles
+- moderate | Act 7:53 | Шариатро бо фармони фариштагон гирифтед | Шариатро, ки ба воситаи фариштагон муқаррар шуда буд, гирифтед | the angels were heard as the ones who commanded the Law
+- minor | Act 8:16 | Зеро ӯ ҳанӯз | Зеро Ӯ ҳанӯз | the Holy Spirit with a small letter: some man had not yet come down on them
+- moderate | Act 9:5 | ба хормӯла лагад | ба чӯби говронӣ лагад | a word no hearer knows (goad)
+- moderate | Act 26:14 | ба хормӯла лагад | ба чӯби говронӣ лагад | a word no hearer knows (goad)
+- moderate | Act 9:22 | ки ин Масеҳ аст | ки Масеҳ ҳамин Исо аст | "that this is Christ": nobody named to whom "this" points
+- minor | Act 13:23 | Аз насли Ӯ Худо | Аз насли ӯ Худо | capital letter on David
+- minor | Act 13:38 | ба воситаи ӯ бахшиши | ба воситаи Ӯ бахшиши | forgiveness through a "him" in small letters, after David was named
+- moderate | Act 19:31 | ки худро ба театр надиҳад | ки ба театр надарояд | "not to give himself to the theatre", as if taking up acting
+- serious | Act 20:28 | Аз худ ва аз тамоми рамае ки Рӯҳи Муқаддас шуморо дар он нигаҳбон таъин кардааст, эҳтиёт шавед, то | Худатон ва тамоми рамаеро, ки Рӯҳи Муқаддас шуморо дар он нигаҳбон таъин кардааст, эҳтиёт кунед, то | "beware of yourselves and of the whole flock": the flock was the danger
+- moderate | Act 25:4 | нигоҳ дошта мешавад ва худаш ба зудӣ рафтанист | нигоҳ дошта мешавад, ва гуфт, ки худаш ба зудӣ ба он ҷо рафтанист | Paul himself was about to leave soon
+- moderate | Act 27:9 | ва шино аллакай | ва сафари баҳрӣ аллакай | "swimming was already dangerous"

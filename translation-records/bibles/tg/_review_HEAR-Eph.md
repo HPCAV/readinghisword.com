@@ -1,0 +1,4 @@
+- minor | Eph 3:5 | пайғамбарони муқаддаси ӯ | пайғамбарони муқаддаси Ӯ | God with a small letter: some man's apostles and prophets
+- minor | Eph 3:15 | аз ӯ ном | аз Ӯ ном | the Father with a small letter
+- minor | Eph 3:20 | Ва ба он ки қодир | Ва ба Он ки қодир | God with a small letter
+- moderate | Eph 6:6 | чун писандомадагони одамон | чун касоне ки мехоҳанд ба одамон писанд оянд | "like men whom people have come to like", not those out to please men

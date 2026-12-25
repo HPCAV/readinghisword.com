@@ -1,0 +1,29 @@
+- minor | 1:40 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 2:18 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 3:4 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 4:30 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 6:7 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 6:14 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 6:20 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 6:28 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 6:34 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 6:59 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 7:9 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 8:25 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 8:39 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 9:38 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 10:42 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 11:24 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 11:39 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 19:32 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 20:7 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 20:9 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 5:15 | Он ки Ӯро солим кард | Он ки ӯро солим кард | capital on the healed man, as if Jesus had been healed
+- serious | 7:39 | зеро Рӯҳ ҳанӯз набуд, чунки | зеро Рӯҳ ҳанӯз дода нашуда буд, чунки | the Holy Spirit did not yet exist
+- minor | 8:50 | яке ҳаст, ки меҷӯяд | Яке ҳаст, ки меҷӯяд | small letter where God is meant ("somebody")
+- moderate | 19:21 | балки ки Ӯ гуфтааст | балки навис, ки Ӯ гуфтааст | broken sentence
+- minor | 20:18 | ва ки Ӯ инро ба вай гуфт. | ва гуфт, ки Ӯ инро ба вай гуфтааст. | broken sentence
+- moderate | 21:21 | Худовандо, ва ин чӣ? | Худовандо, ва бо ӯ чӣ мешавад? | "Lord, and what is this?" instead of asking about the other disciple
+- minor | 7:50 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 8:4 | ӯ | Ӯ | small letter where Jesus/God is meant
+- minor | 12:3 | ӯро | Ӯро | small letter where Jesus/God is meant

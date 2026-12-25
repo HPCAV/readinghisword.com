@@ -1,0 +1,13 @@
+- moderate | Amo 1:3 | инро барнамегардонам | ҷазоро барнамегардонам | "I will not return this": what?
+- moderate | Amo 1:6 | инро барнамегардонам | ҷазоро барнамегардонам | same
+- moderate | Amo 1:9 | инро барнамегардонам | ҷазоро барнамегардонам | same; after "exiles", not sending someone back
+- moderate | Amo 1:11 | инро барнамегардонам | ҷазоро барнамегардонам | same
+- moderate | Amo 1:13 | инро барнамегардонам | ҷазоро барнамегардонам | same
+- moderate | Amo 2:1 | инро барнамегардонам | ҷазоро барнамегардонам | same
+- moderate | Amo 2:4 | инро барнамегардонам | ҷазоро барнамегардонам | same
+- moderate | Amo 2:6 | инро барнамегардонам | ҷазоро барнамегардонам | same
+- moderate | Amo 3:1 | Парвардигор дар бораи шумо гуфтааст, эй банӣ-Исроил, дар бораи тамоми авлоде | Парвардигор бар зидди шумо гуфтааст, эй банӣ-Исроил, бар зидди тамоми авлоде | a word about you, not against you
+- moderate | Amo 4:13 | Зеро ки инак, онро, ки кӯҳҳоро | Зеро ки инак, Он ки кӯҳҳоро | an object with no verb, small letter: the sentence breaks
+- moderate | Amo 7:2 | Ва вақте ки хӯрдани | Ва вақте ки малах хӯрдани | God, the last one named, finished eating the grass
+- minor | Amo 8:14 | «Худои ту зинда аст, эй Дон!» | «худои ту зинда аст, эй Дон!» | the idol of Dan with a capital
+- moderate | Amo 9:4 | барои бадӣ медӯзам | барои бало медӯзам | God watches them in order to do wickedness

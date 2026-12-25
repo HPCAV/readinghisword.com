@@ -1,6 +1,6 @@
 # Глоссарий / Glossary (ky)
 
-Method: essentially literal (ESV-style decisions): concordant key terms, original images and repetitions kept, critical text as in the BSB. Pronouns for God/Jesus are lower case; titles (Уул, Ата, Рух, Теңир, Падыша of Christ) are capitalized. Quotes: « » outer, „ “ inner. No notes, brackets or parentheses.
+Method: essentially literal (ESV-style decisions): concordant key terms, original images and repetitions kept, critical text as in the BSB. Pronouns for God, Christ and the Spirit are CAPITALIZED (since December 23), as are titles (Уул, Ата, Рух, Теңир, Падыша of Christ) are capitalized. Quotes: « » outer, „ “ inner. No notes, brackets or parentheses.
 
 ## Key terms
 God = Кудай | YHWH (the LORD, OT) = ТЕҢИР (capitals) | Adonai / kyrios (Lord) = Теңир | "the Lord your God" in NT quotations = Кудай-Теңириң | kyrios (human master, sir) = мырза

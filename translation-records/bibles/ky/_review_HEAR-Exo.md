@@ -1,0 +1,16 @@
+- Serious | Exo 21:22 | анын баласы түшсө, бирок башка зыян болбосо | анын баласы мөөнөтүнөн мурда төрөлүп калса, бирок зыян болбосо | she miscarried (the child died), and that is called "no harm"
+- Moderate | Exo 6:26 | ТЕҢИР: «Ысрайыл уулдарын | ТЕҢИР өздөрүнө: «Ысрайыл уулдарын | Aaron and Moses are the ones who said it
+- Moderate | Exo 13:2 | курсакты ачкан | жатынды ачкан | "the hungry" (курсагы ачкан) belong to God
+- Moderate | Exo 13:12 | курсакты ачкандын | жатынды ачкандын | "set apart all the hungry"
+- Moderate | Exo 13:15 | курсакты ачкан | жатынды ачкан | "every hungry male I sacrifice"
+- Moderate | Exo 34:19 | Курсакты ачкандын | Жатынды ачкандын | "all the hungry are Mine"
+- Moderate | Exo 20:5 | Мени жек көргөндөрдүн аталарынын адилетсиздиги үчүн балдарын үчүнчү жана төртүнчү муунуна чейин жазалайм | аталардын адилетсиздиги үчүн балдарын, Мени жек көргөндөрдүн үчүнчү жана төртүнчү муунуна чейин, жазалайм | the sins of the fathers of those who hate God are punished
+- Moderate | Exo 32:31 | Кана эми! Бул эл | Аттиң! Бул эл | "if only!", a wish that they had sinned
+- Moderate | Exo 34:29 | Муса аны менен | Муса Кудай менен | spoke "with it" (the tablet) or with nobody named
+- Minor | Exo 34:35 | Муса аны менен | Муса Аны менен | small letter for the LORD
+- Minor | Exo 32:29 | бүгүн ал силерге | бүгүн Ал силерге | small letter for the LORD: the brother blessed them
+- Minor | Exo 33:4 | бул жаман сөздү | бул жаман кабарды | "this foul word", of what God said
+- Minor | Exo 19:13 | Ага кол тийбесин, ал таш бараңга алынсын же жаа менен атылсын. Мал болсун, адам болсун, тирүү калбасын | Ага кол тийгизбей, аны таш бараңга алышсын же жаа менен атышсын. Мал болсун, адам болсун, ал тирүү калбасын | "let no one harm him", then stone him
+- Minor | Exo 14:24 | мисирликтердин чатырларына карап, мисирликтердин чатырларын | мисирликтердин кошуунуна карап, мисирликтердин кошуунун | the Egyptians' tents stood in the sea
+- Minor | Exo 12:36 | алар сурагандарын беришти | мисирликтер алардын сурагандарын беришти | Israel did the giving
+- Minor | Exo 1:11 | Алар фараонго | Ысрайыл уулдары фараонго | the Egyptian overseers built the cities

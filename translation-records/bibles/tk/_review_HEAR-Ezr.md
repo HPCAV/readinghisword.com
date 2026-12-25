@@ -1,0 +1,3 @@
+- moderate | Ezr 4:21 | bu adamlary saklamak | bu adamlary işden saklamak | an order to hold (detain) these men
+- moderate | Ezr 4:23 | güýç bilen sakladylar | güýç bilen işden sakladylar | held the Jews by force
+- moderate | Ezr 5:5 | olary saklamadylar | olary işden saklamadylar | did not detain them

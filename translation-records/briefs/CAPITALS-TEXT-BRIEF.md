@@ -9,3 +9,6 @@ File: t-<lang>/parts/tN.txt. `## <id>` starts a document (O = a lesson outline, 
 Output: t-<lang>/out/tN.txt, one line per block that has at least one capital: `<id> <block>|<numbers>`, e.g. `O2018-09-16-hosea-1-3 12|1,3`. Leave out blocks with none. Judge every block by reading it, never by a script that guesses. Truly unclear: leave lower case, and list it in t-<lang>/out/unsure_N.txt.
 Work through the file in order with Read (offset/limit), appending results after each stretch, so nothing is lost if you are stopped. Before you finish, check by script that every id, block and number exists. Change no other file. Start no agents, publish nothing. Final reply under 60 words.
 - Several readers work at once: keep every scratch file in your own folder t-<lang>/tmp-N/, never in /tmp.
+
+## Tajik (tg), Dec 25
+Same rules. All pronouns stand in lower case so far, in the quotations too, so judge the quotations as well. Numbered: ӯ/вай, ту, ман/маро, худ, мо, and `он` before `ки` ("the One who": capital only for God or Christ). *худ* belongs to the subject of its clause. *мо* of Christians, the psalmist's and the writer's *ман* stay small. *ӯ* = he, she, it: the lesson often means a king or a prophet. Run-together мананд/туанд/туянд/ӯем (are Mine, are Yours, we are His) aren't numbered: list any that mean God in out/extra_N.txt (id, block, word).

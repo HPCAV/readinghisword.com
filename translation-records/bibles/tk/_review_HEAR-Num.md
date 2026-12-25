@@ -1,0 +1,13 @@
+- minor | Num 5:21 | Reb buduňy gaçyryp | Reb buduňy düşürip | "make your thigh run away", comic (gaçyrmak)
+- minor | Num 5:22 | buduňy gaçyrmak üçin | buduňy düşürmek üçin | as 5:21
+- minor | Num 5:27 | budy gaçar | budy düşer | her thigh "runs away"
+- moderate | Num 5:28 | çaga dogrup biler | çaga dogurup biler | "she can chop up a child" (dogrup, as herbs in 2Ki 4:39)
+- moderate | Num 11:28 | olary sakla! | olary togtat! | Joshua asks Moses to keep or protect them, not to stop them
+- minor | Num 12:6 | görnüşde özümi oňa | görnüşde Özümi oňa | small letter where the LORD speaks of Himself
+- moderate | Num 14:31 | Olja bolarlar, diýen çagalaryňyzy bolsa Men getirerin, olar | Siz çagalaryňyz hakda: Olja bolarlar, diýdiňiz, emma Men olary getirerin, olar | the children themselves say "they will be plunder"
+- moderate | Num 15:39 | yzyndan azgynlyk edýän öz ýüregiňize we öz gözleriňize eýermäň | öz ýüregiňize we öz gözleriňize eýermäň, siz olaryň yzyndan azgynlyk edýärsiňiz | the heart and eyes whore after something unnamed; it is the people who whore after them
+- moderate | Num 16:1 | hem Pelediň ogly On adamlary | hem Pelediň On atly ogly adamlary | the son of Peleth took "ten men" (On = ten)
+- minor | Num 33:55 | gözleriňizde tiken, gapdallaryňyzda çöp | gözleriňizde çöp, gapdallaryňyzda tiken | "rubbish at your sides"
+- minor | Num 35:16 | gural bilen urup, ol ölse, ol ganhordyr | gural bilen urup öldürse, ol ganhordyr | "if he dies, he is a murderer": the dead man
+- minor | Num 35:17 | daş bilen urup, ol ölse, ol ganhordyr | daş bilen urup öldürse, ol ganhordyr | as 35:16
+- minor | Num 35:18 | gural bilen urup, ol ölse, ol ganhordyr | gural bilen urup öldürse, ol ganhordyr | as 35:16

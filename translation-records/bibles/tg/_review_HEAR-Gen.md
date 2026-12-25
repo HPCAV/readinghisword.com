@@ -1,0 +1,46 @@
+- serious | Gen 3:15 | вай сари туро хоҳад кӯфт, ва ту пошнаи вайро хоҳӣ | он насл сари туро хоҳад кӯфт, ва ту пошнаи ӯро хоҳӣ | вай (after "насли вай") = the woman herself crushes the serpent's head and is struck
+- minor | Gen 4:5 | ва рӯяш афтод | ва чеҳрааш гирифта шуд | his face fell off / he fell on his face
+- minor | Gen 4:6 | рӯят афтодааст | чеҳраат гирифта аст | same
+- moderate | Gen 4:10 | Ва гуфт: «Чӣ | Ва Парвардигор гуфт: «Чӣ | Cain heard as going on speaking
+- minor | Gen 4:23 | барои захми худ куштам, ва ҷавонеро барои зарбаи худ | барои захме ки ба ман расонд, куштам, ва ҷавонеро барои зарбае ки ба ман зад | for my own blow (who struck whom?)
+- moderate | Gen 7:23 | Ва ҳар мавҷудеро | Ва Парвардигор ҳар мавҷудеро | no subject: the water, or Noah, blots out
+- minor | Gen 9:20 | марди замин | марди заминкор | a man of the earth, not a farmer
+- moderate | Gen 14:11 | Ва тамоми дороии | Ва душманон тамоми дороии | the survivors who had fled to the hills carry off the goods of Sodom
+- moderate | Gen 14:15 | Ва шабона бар зидди онҳо тақсим шуд, ӯ ва ғуломонаш, ва онҳоро | Ва шабона одамони худро тақсим карда, бар зидди онҳо баромад, ӯ ва ғуломонаш, ва онҳоро | Abram himself was divided at night
+- moderate | Gen 14:21 | Ҷонҳоро ба ман деҳ | Одамонро ба ман деҳ | the king of Sodom asks for souls
+- minor | Gen 15:4 | аз дарунҳои ту берун меояд | аз пушти ту берун меояд | comes out of your insides (as 2Sa 7:12, 1Ki 8:19)
+- serious | Gen 15:6 | ва ӯ инро барояш | ва Парвардигор инро барояш | Abram counted it to himself as righteousness; small letter for God
+- moderate | Gen 15:13 | ва ба онҳо ғуломӣ хоҳанд кард | ва ба мардуми он ғуломӣ хоҳанд кард | they will serve themselves (онҳо = the offspring just before)
+- minor | Gen 16:7 | Парвардигор ӯро назди | Парвардигор вайро назди | the angel found Sarai (Hagar is вай all round)
+- moderate | Gen 18:15 | Ва ӯ гуфт: «Не | Ва Парвардигор гуфт: «Не | Sarah, or Abraham, says it; small letter for the LORD
+- minor | Gen 19:2 | худ гардед ва | худ биёед ва | stroll to the house
+- minor | Gen 19:3 | ва назди ӯ гаштанд ва | ва онҳо назди ӯ рафтанд ва | they strolled about near him
+- serious | Gen 19:26 | Ва зани ӯ аз паси ӯ | Ва зани Лут аз паси ӯ | the LORD (subject of 24-25) has a wife who looks back
+- minor | Gen 21:15 | зери яке аз буттаҳо партофт | зери яке аз буттаҳо гузошт | she flung the boy away
+- minor | Gen 22:12 | аз ман дареғ | аз Ман дареғ | small letter; the same speaker has a capital in 22:16-18
+- minor | Gen 24:33 | Ва гуфт: «Бигӯ» | Ва Лобон гуфт: «Бигӯ» | the servant tells himself to speak
+- moderate | Gen 24:53 | асбобҳои нуқра ва асбобҳои тилло | зеварҳои нуқра ва зеварҳои тилло | silver and gold tools given to the bride
+- moderate | Gen 25:28 | шикори ӯ дар даҳонаш буд | аз шикори ӯ мехӯрд | his game was in his mouth, whose?
+- minor | Gen 27:11 | ва ман марди ҳамвор ҳастам | ва пӯсти ман ҳамвор аст | I am a flat / level man
+- moderate | Gen 29:12 | бародари падари вай | хеши падари вай | Jacob is Laban's brother
+- minor | Gen 29:15 | ту бародари ман ҳастӣ | ту хеши ман ҳастӣ | same
+- serious | Gen 29:23 | назди ӯ овард | назди Яъқуб овард | only Laban named: Laban goes in to his own daughter
+- moderate | Gen 30:38 | гарм мешуданд | ҷуфт мешуданд | the flocks got warm at the troughs
+- moderate | Gen 30:39 | гарм мешуданд | ҷуфт мешуданд | same
+- moderate | Gen 30:41 | рамаи қавӣ гарм мешуд | рамаи қавӣ ҷуфт мешуд | same
+- moderate | Gen 30:41 | шохаҳо гарм шаванд | шохаҳо ҷуфт шаванд | same
+- moderate | Gen 31:10 | гарм шудани рама | ҷуфт шудани рама | same
+- serious | Gen 34:5 | ки духтари ӯ | ки Шахем духтари ӯ | no doer: Jacob himself had defiled his daughter
+- moderate | Gen 34:7 | зеро бо духтари | зеро Шахем бо духтари | no doer after "Jacob's sons" and Hamor
+- minor | Gen 35:1 | аз рӯи бародари | аз пеши бародари | "according to / on the basis of your brother"
+- minor | Gen 35:7 | аз рӯи бародари | аз пеши бародари | same
+- minor | Gen 36:6 | аз рӯи бародари | аз пеши бародари | he moved according to his brother
+- minor | Gen 37:7 | саҳро бандҳо мебастем | саҳро бандҳои ғалла мебастем | tying ropes / fetters
+- moderate | Gen 37:14 | сулҳи бародарони худ ва сулҳи гӯсфандонро бубин | бубин, ки бародарони ту ва гӯсфандон саломатанд ё на, | see your brothers' truce and the truce of the sheep
+- minor | Gen 39:4 | ӯро бар хонаи худ гузошт | ӯро бар хонаи худ таъин кард | put him on top of the house
+- minor | Gen 39:5 | ва бар ҳар чи дошт, гузошт | ва бар ҳар чи дошт, таъин кард | same
+- minor | Gen 41:33 | ӯро бар замини Миср гузорад | ӯро бар замини Миср таъин кунад | same
+- minor | Gen 41:41 | замини Миср гузоштам | замини Миср таъин кардам | same
+- minor | Gen 41:43 | замини Миср гузошт | замини Миср таъин кард | same
+- moderate | Gen 41:47 | мушт-мушт меовард | бо фаровонӣ ҳосил медод | by the handful: hardly anything, in the years of plenty
+- minor | Gen 50:12 | Ва писаронаш, чунон | Ва писарони Яъқуб, чунон | Joseph's sons

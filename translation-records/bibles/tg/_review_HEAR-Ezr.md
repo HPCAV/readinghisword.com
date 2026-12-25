@@ -1,0 +1,2 @@
+- Moderate | Ezr 3:7 | ва ба сидӯниён ва суриён хӯрок | ва ба мардуми Сидӯн ва Сур хӯрок | Syrians, not the men of Tyre
+- Minor | Ezr 7:11 | фаризаҳои ӯ барои | фаризаҳои Ӯ барои | small letter for the LORD: Ezra's own statutes

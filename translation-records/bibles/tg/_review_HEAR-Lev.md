@@ -1,0 +1,15 @@
+- minor | Lev 1:15 | сарашро бикашад | сарашро тоб дода канад | pulls (tugs at) its head
+- serious | Lev 4:2 | дар ягон аз ҳамаи аҳкоми Парвардигор, ки набояд карда шаванд | дар ягон аз ҳамаи корҳое ки мувофиқи аҳкоми Парвардигор набояд карда шаванд | the LORD's commandments are what must not be done
+- serious | Lev 4:13 | ҳамаи аҳкоми Парвардигорро, ки набояд карда шаванд | ҳамаи корҳоеро, ки мувофиқи аҳкоми Парвардигор набояд карда шаванд | they become guilty by doing one of the LORD's commandments
+- serious | Lev 4:22 | ҳамаи аҳкоми Парвардигор, Худои худро, ки набояд | ҳамаи корҳоеро, ки мувофиқи аҳкоми Парвардигор, Худои худ, набояд | same
+- serious | Lev 4:27 | яке аз аҳкоми Парвардигорро, ки набояд | яке аз корҳоеро, ки мувофиқи аҳкоми Парвардигор набояд | same
+- serious | Lev 5:17 | ҳамаи аҳкоми Парвардигорро, ки набояд | ҳамаи корҳоеро, ки мувофиқи аҳкоми Парвардигор набояд | same
+- minor | Lev 5:8 | гарданаш бикашад | гарданаш тоб диҳад | pulls its head
+- moderate | Lev 10:6 | ва ӯ бар тамоми ҷамоат | ва Парвардигор бар тамоми ҷамоат | he (Aaron? the dead?) grows angry at the people; small letter for God
+- moderate | Lev 10:17 | ва онро ба шумо дод | ва Парвардигор онро ба шумо дод | who gave it? no subject
+- moderate | Lev 16:2 | ки ҳар вақт ба Ҷои | ки на ҳар вақте ки хоҳад, ба Ҷои | let him never enter the Holy Place at all
+- moderate | Lev 16:2 | надарояд, то | дарояд, то | (same correction)
+- moderate | Lev 19:15 | рӯи камбағалро набин | ба камбағал рӯбинӣ накун | do not look the poor man in the face, shun him
+- serious | Lev 23:29 | рӯз ранҷ надиҳад | рӯз худро ранҷ надиҳад | whoever does not torment others that day is to be cut off
+- moderate | Lev 25:53 | ва ӯ дар пеши чашмони ту бар вай бо | ва харидораш дар пеши чашмони ту бар ӯ бо | the enslaved brother is told not to rule harshly over his buyer
+- minor | Lev 26:26 | асои нони | такягоҳи нони | break your walking-stick of bread (as Isa 3:1, Psa 105:16)

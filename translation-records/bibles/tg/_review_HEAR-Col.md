@@ -1,0 +1,3 @@
+- minor | Col 1:14 | ки дар ӯ ба воситаи хуни ӯ фидия | ки дар Ӯ ба воситаи хуни Ӯ фидия | Jesus with small letters twice: redemption in the blood of a mere man
+- moderate | Col 2:18 | ва ба он чи дидааст, дода мешавад | ва ба он чи дидааст, фурӯ меравад | "is given to what he has seen": no sense to a hearer
+- moderate | Col 3:22 | чун писандомадагони одамон | чун касоне ки мехоҳанд ба одамон писанд оянд | "like men whom people have come to like", not those out to please men

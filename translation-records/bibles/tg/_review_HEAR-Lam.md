@@ -1,0 +1,6 @@
+- minor | Lam 1:18 | бар зидди даҳони Ӯ исён кардам | бар зидди сухани Ӯ исён кардам | rebelled against His mouth
+- minor | Lam 3:1 | аз чӯби ғазаби ӯ | аз чӯби ғазаби Ӯ | small letter where God is meant
+- moderate | Lam 3:22 | меҳру вафои Парвардигор қатъ намешавад, ки мо нест нашудаем | аз меҳру вафои Парвардигор аст, ки мо нест нашудаем | "does not cease, that we are not consumed": no sense
+- moderate | Lam 3:28 | вақте ки ӯ онро бар вай ниҳодааст | вақте ки он бар вай ниҳода шудааст | who laid it on whom? small letter for God
+- serious | Lam 3:31 | Зеро ки Худованд то абад рад намекунад | Зеро ки рад кардани Худованд то абад нест | the Lord will never at all reject
+- moderate | Lam 5:14 | ҷавонон аз навозиши худ | ҷавонон аз созу навои худ | the young men have stopped their caresses

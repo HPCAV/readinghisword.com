@@ -1,0 +1,2 @@
+- Moderate | Est 9:25 | бар зидди яҳудиён кашида буд | Ҳомон бар зидди яҳудиён кашида буд | the king, the only one named, made the plot and is hanged with his sons
+- Minor | Est 10:2 | қудрат ва зӯроварии ӯ | қудрат ва тавоноии ӯ | his violence

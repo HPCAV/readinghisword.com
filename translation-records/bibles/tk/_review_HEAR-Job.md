@@ -1,0 +1,24 @@
+- moderate | Job 2:6 | onuň janyny gora | onuň janyna degme | Satan told to guard Job's life, not to spare it
+- moderate | Job 3:17 | erbetler gozgalaňyny bes edýärler | erbetler biynjalyk etmegini bes edýärler | the wicked stop their uprising
+- moderate | Job 3:23 | Hudaýyň daşyna haýat aýlan adamyna | daşyna Hudaýyň haýat aýlan adamyna | a man who put a hedge round God
+- moderate | Job 3:26 | emma gozgalaň geldi | emma biynjalyklyk geldi | "a rebellion came" for trouble
+- serious | Job 5:13 | Ol paýhaslylary öz mekirliginde tutýar | Ol paýhaslylary olaryň öz mekirliginde tutýar | God catches the wise by His own craftiness (now as 1Co 3:19)
+- serious | Job 7:5 | gurtlar | gurçuklar | flesh covered with wolves (gurt = wolf)
+- moderate | Job 8:4 | Ol olary öz jenaýatlarynyň eline berdi | Ol olary olaryň öz jenaýatlarynyň eline berdi | God's own crimes
+- minor | Job 8:9 | biz düýn dörän, hiç zat | biz düýn döredik, hiç zat | unfinished clause
+- moderate | Job 9:24 | Ol onuň kazylarynyň | Hudaý onuň kazylarynyň | the wicked man covers the judges' faces, so "if not He, who?" has no sense
+- moderate | Job 10:16 | Başym galsa | Başymy galdyrsam | "if my head is left"
+- minor | Job 12:6 | götirýänler | göterýänler | non-word
+- serious | Job 14:1 | ol gozgalaňdan doludyr | ol biynjalyklykdan doludyr | every man born of woman is full of rebellion, for trouble
+- moderate | Job 17:8 | muňa haýran galýar | muňa aňk bolýar | the upright admire Job's ruin
+- serious | Job 17:14 | gurda:  | gurçuga:  | calls the wolf his mother and sister
+- minor | Job 19:11 | garşydaşlary hasaplady | garşydaşlarynyň biri hasaplady | counted me "His enemies"
+- serious | Job 21:26 | gurtlar | gurçuklar | wolves cover the dead
+- serious | Job 24:20 | gurt lezzet | gurçuk lezzet | a wolf eats the sinner
+- minor | Job 24:22 | olar galsalar-da | olar ýerinden galsalar-da | "though they remain" for rise
+- serious | Job 25:6 | gurt bolan adam | gurçuk bolan adam | man is a wolf before God
+- moderate | Job 31:31 | Onuň etinden doýmadyk | Onuň beren etinden doýmadyk | who has not eaten his fill of his (the enemy's) flesh
+- minor | Job 35:2 | Hudaýdan dogruçyl | Hudaýdan has dogruçyl | comparison not heard
+- serious | Job 36:9 | Ol olara öz işlerini | Ol olara olaryň öz işlerini | God tells them of His own deeds and arrogant crimes
+- serious | Job 36:15 | öz ejiri arkaly | onuň ejiri arkaly | God saves the sufferer through His own suffering
+- minor | Job 41:25 | Ol galanda | Ol ýerinden galanda | "when he is left"

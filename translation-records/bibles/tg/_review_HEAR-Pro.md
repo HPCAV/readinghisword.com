@@ -1,0 +1,30 @@
+- moderate | Pro 1:32 | баргаштани соддадилон | рӯгардонии соддадилон | the simple die by returning, though 1:23 calls them to return
+- moderate | Pro 4:4 | ва ӯ маро таълим дода | ва падарам маро таълим дода | the mother (last named) taught him
+- moderate | Pro 4:16 | хобашон меравад | хоб аз онҳо гирифта мешавад | idiom: they fall asleep (opposite)
+- minor | Pro 5:21 | ва ӯ ҳамаи | ва Ӯ ҳамаи | small letter for the LORD
+- moderate | Pro 6:12 | бо даҳони каҷ мегардад | бо суханони каҷ мегардад | walks about with a deformed mouth
+- moderate | Pro 8:13 | ва даҳони каҷ нафрат | ва сухани каҷ нафрат | hatred of a deformed mouth
+- minor | Pro 6:22 | туро роҳнамоӣ мекунад; вақте ки дароз мекашӣ, туро нигоҳ медорад; ва вақте ки бедор мешавӣ, бо ту сухан мегӯяд | онҳо туро роҳнамоӣ мекунанд; вақте ки дароз мекашӣ, туро нигоҳ медоранд; ва вақте ки бедор мешавӣ, бо ту сухан мегӯянд | someone unnamed guides
+- serious | Pro 6:26 | инсон ба қурси нон мерасад, ва зани мард | инсон то ба як қурси нон мӯҳтоҷ мешавад, ва зани шавҳардор | through a harlot a man comes by a loaf of bread
+- minor | Pro 7:23 | ин бар ҷони ӯст | ин ба баҳои ҷони ӯст | "this is on his life", not understood
+- minor | Pro 10:25 | бадкор нест, аммо | бадкор нест мешавад, аммо | "it is not a wicked one"
+- moderate | Pro 11:5 | Адолати беайб роҳи | Адолати шахси беайб роҳи | blameless righteousness straightens "his" way: whose?
+- minor | Pro 12:2 | ӯ маҳкум мекунад | Ӯ маҳкум мекунад | small letter for the LORD
+- minor | Pro 12:27 | Суст сайди | Шахси суст сайди | "slowly/weakly" for the slack man
+- minor | Pro 13:4 | ҳеҷ чиз нест, аммо | ҳеҷ чиз намеёбад, аммо | "and there is nothing"
+- moderate | Pro 14:6 | ва он нест, аммо | ва намеёбад, аммо | the scoffer seeks wisdom and it does not exist
+- serious | Pro 14:14 | Он ки дилаш баргаштааст, аз роҳҳои худ | Он ки дилаш аз роҳи рост баргаштааст, аз меваи роҳҳои худ | the man whose heart has turned back (repented) is tired of his old ways
+- moderate | Pro 18:18 | ва дар миёни зӯроварон ҷудоӣ меандозад | ва зӯроваронро аз ҳамдигар ҷудо мекунад | the lot sows discord among the mighty
+- minor | Pro 19:18 | ҷони худро ба куштани ӯ набардор | дили худро ба куштани ӯ наниҳ | Hebrew idiom not understood
+- moderate | Pro 19:26 | Он ки падарро зӯрӣ мекунад | Он ки бар падар зӯроварӣ мекунад | indecent second sense, and ungrammatical
+- moderate | Pro 20:10 | Санги гуногун ва паймонаи гуногун | Ду гуна санги тарозу ва ду гуна паймона | various stones are an abomination; no hint of weights
+- moderate | Pro 20:23 | Санги гуногун дар | Ду гуна санги тарозу дар | various stones are an abomination
+- moderate | Pro 21:28 | марде ки мешунавад, ҳамеша сухан мегӯяд | сухани марде ки мешунавад, то абад мемонад | a man who listens is always talking
+- moderate | Pro 23:6 | Нони бадчашмро | Нони бахилро | bread of one who casts the evil eye
+- moderate | Pro 28:22 | Марди бадчашм | Марди бахил | a man who casts the evil eye
+- minor | Pro 24:12 | оё он ки дилҳоро месанҷад, намефаҳмад? Ва он ки ҷони | оё Он ки дилҳоро месанҷад, намефаҳмад? Ва Он ки ҷони | small letter for God
+- moderate | Pro 26:14 | Дар бар болои ошиқмаъшуқи худ | Дари хона бар меҳвари худ | "in upon its lover", next to a bed
+- moderate | Pro 28:17 | касе ӯро дастгирӣ накунад | касе ба ӯ ёрӣ надиҳад | let no one arrest him (opposite)
+- moderate | Pro 16:4 | барои рӯзи бадӣ | барои рӯзи бало | the LORD made the wicked for a day of wickedness (from the _repeats pattern)
+- moderate | Pro 21:12 | ба бадӣ сарнагун мекунад | ба ҳалокат сарнагун мекунад | the Righteous One plunges the wicked into wickedness (same pattern)
+- minor | Pro 25:3 | наёфтанӣ аст | дарнаёфтанӣ аст | the heart of kings cannot be found (from _repeats)

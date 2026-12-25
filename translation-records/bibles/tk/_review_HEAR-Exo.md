@@ -1,0 +1,13 @@
+- minor | Exo 1:16 | dogurýan daşlaryň | çaga dogrulýan daşlaryň | the stones themselves give birth
+- minor | Exo 3:19 | Emma Müsür patyşasynyň güýçli el mejbur etmese, sizi goýbermejekdigini bilýärin | Emma güýçli el mejbur etmese, Müsür patyşasynyň sizi goýbermejekdigini bilýärin | "the king of Egypt's strong hand" compels him
+- minor | Exo 5:14 | goýan ýolbaşçylaryny urup: «Näme üçin düýn hem, bu gün hem öňküsi ýaly bellenen kerpiç sanyny tamamlamadyňyz?» diýdiler | goýan ýolbaşçylary urlup, olara: «Näme üçin düýn hem, bu gün hem öňküsi ýaly bellenen kerpiç sanyny tamamlamadyňyz?» diýildi | no subject: who beats the officers is unclear
+- moderate | Exo 6:9 | ruh gysgalygyndan we agyr gulçulykdan ýaňa | ruhdan düşendikleri we agyr gulçulyk sebäpli | "shortness of spirit", a word-for-word copy nobody understands
+- moderate | Exo 6:26 | Reb: «Ysraýyl ogullaryny goşunlaryna görä Müsür ýurdundan çykaryň» diýip, şu Harun bilen Musa aýtdy. | Reb hut şu Harun bilen Musa: «Ysraýyl ogullaryny goşunlaryna görä Müsür ýurdundan çykaryň» diýdi. | Aaron and Moses themselves speak ("Musa aýtdy")
+- minor | Exo 8:12 | Musa Rebbe faraonyň üstüne iberen gurbagalary | Musa Rebbe Onuň faraonyň üstüne iberen gurbagalary | the frogs that Moses sent
+- moderate | Exo 13:15 | ähli ilkinji erkekleri | ähli ilkinji erkek mallary | "I sacrifice all the first men": human sacrifice
+- moderate | Exo 16:31 | Ol keşniş tohumy ýaly akdy | Ol keşniş tohumy ýaly ak reňklidi | manna "flowed like coriander seed" (akdy)
+- moderate | Exo 20:5 | Meni ýigrenýänleriň atalarynyň ýazygy üçin çagalaryny | Atalaryň ýazygy üçin Meni ýigrenýänleriň çagalaryny | the sin is that of the fathers of those who hate God
+- minor | Exo 25:22 | zatlarymyň hemmesini seniň | zatlarymyň hemmesi barada seniň | "speak all the things with you", wrong government
+- moderate | Exo 28:3 | Özlerini paýhas ruhundan dolduran ähli | Meniň paýhas ruhundan dolduran ähli | people who filled themselves with a spirit of wisdom
+- moderate | Exo 28:35 | çykanda onuň sesi | çykanda donuň sesi | Aaron's own voice must be heard, not the robe's bells
+- moderate | Exo 36:2 | Rebbiň ýüregine paýhas beren her bir paýhas ýürekli adamyny | ýüregine Rebbiň paýhas beren her bir paýhas ýürekli adamyny | a man who gave wisdom to the LORD's heart

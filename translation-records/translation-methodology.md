@@ -249,3 +249,51 @@ Dick asked at 9:24 a.m. Central for the readers to go through Kazakh, Kyrgyz, Ta
 - Where Matthew Henry explains the literal word ("no flesh", Rom 3:20; "fear", Lev 19:3) his quotation keeps the literal wording.
 - Old helper scripts from before December 23 lower-cased God's pronouns. Two readers ran one; every book was compared with the copy taken before, the damage undone, and the scripts removed from all kits.
 - Left for a Kazakh speaker or Dick: bibles/kk/hearing/_for-dick.md.
+- **A last check against the Hebrew and Greek** (1,514 changed verses) found 31 of our own corrections wrong or weaker than before, one passage seriously (Job 42:7-8). 32 follow-up verses went live at 11:56 a.m. Eastern.
+
+## The source check (new, December 25)
+Judges correct for the ear, and several admitted they had not opened the Hebrew or Greek each time. So every verse changed by readers, judges and testers is now set beside the original once more by an agent that took no part (briefs/CHECK-SRC.md, scripts/srccheck.py). About 1 to 2% of our own corrections turned out wrong, a few of them seriously. Do this for every Bible before it goes live.
+
+## Kyrgyz (KYLV): hearing the whole text, December 25
+Live 11:56 a.m. Eastern.
+| Step | Verses | Serious | Moderate | Minor |
+|---|---|---|---|---|
+| Fourteen readers | all | 101 | 350 | 264 |
+| Three judges (Gen–Est, Job–Mal, NT) | changes, repeats, patterns | 297 | 1,265 | 173 |
+| Test: whole random chapters, fresh hearers | 1,637 | 3 | 41 | 39 |
+
+- 2,459 verses changed in 65 books; quotations and terms in 113 lessons and 16 chapters of Matthew Henry. The judges' figures include one fault repeated many times (бут, "idol", also means leg; now буркан).
+- Source check of 1,917 changed verses: 59 corrected.
+- God as "awesome": айбаттуу in 18 verses, since үрөй учурат means "horrifies".
+- 2 Samuel 13:34: the watchman's report, a Greek addition found in neither the KJV nor the ESV, removed (also in Kazakh and Tajik).
+
+## Tajik (TGLV): capitals for God and hearing the whole text, December 25
+Live 12:12 p.m. Eastern.
+- **Capitals:** 5,973 verses in the Bible; 3,135 capitals in 283 files of lessons and Henry. The script missed about 130 small letters for Jesus and joined forms (мананд, туанд); readers and judges found them.
+
+| Step | Verses | Serious | Moderate | Minor |
+|---|---|---|---|---|
+| Fifteen readers | all | 100 | 489 | 451 |
+| Four judges (three for the OT, one for the NT) | changes, repeats, patterns | 99 | 1,514 | 208 |
+| Test: whole random chapters, fresh hearers | 1,620 | 5 | 37 | 50 |
+
+- 8,354 verses changed, mostly capitals; 304 lesson and Henry files.
+- "Transgression" was таҷовуз, which today is also the word for rape; now исён (121 verses).
+- Matthew 6:2 had lost its "not" since the first edition.
+- Source checks: 71 of our own corrections corrected again.
+
+## Turkmen (TKLV): hearing the whole text, December 25
+Live 12:29 p.m. Eastern.
+| Step | Verses | Serious | Moderate | Minor |
+|---|---|---|---|---|
+| Readers | all | 91 | 364 | 185 |
+| Four judges (three for the OT, one for the NT) | changes, repeats, patterns | 95 | 688 | 311 |
+| Test: whole random chapters, fresh hearers | 1,616 | 3 | 42 | 33 |
+
+- 1,917 verses changed in 64 books; 115 lessons and 16 chapters of Henry.
+- Source checks: 42 corrected (Matthew 26:50 and 1 Thessalonians 2:16 seriously), then 21 more among the 223 verses the testers changed.
+- **Purpose after a finished deed:** goý … -syn is heard as a wish ("let Him taste death", Hebrews 2:9). About 80 verses reworded, John 3:16 among them.
+
+## What the four tests say together
+13 serious faults in 6,536 verses heard blind: about 0.2%, or roughly 60 in each Bible, anywhere from 10 to 170 for any one of them. All that were found are corrected. A fluent reader in each language is still the next real improvement.
+

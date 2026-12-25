@@ -1,0 +1,13 @@
+- Moderate | 1Sa 1:10 | Анын жаны ачуу эле, ал | Ханнанын жаны катуу кейип, ал | Eli, last named, was in an angry mood and wept
+- Serious | 1Sa 4:2 | алар талаада, согуш сабында, төрт миңдей кишини | филистирлер талаада, согуш сабында, анын төрт миңдей кишисин | Israel, though beaten, killed four thousand
+- Minor | 1Sa 6:9 | чоң жамандыкты ошол кылган | чоң жамандыкты Ошол кылган | small letter for God; the ark did it
+- Moderate | 1Sa 9:14 | аларга каршы чыкты | алардын алдынан чыкты | Samuel came out against them
+- Moderate | 1Sa 10:26 | Кудай жүрөгүнө тийген | Кудай жүрөгүн козгогон | "жүрөгүнө тийүү": to sicken, offend: men whom God disgusted
+- Serious | 1Sa 12:21 | куру нерселердин артынан четтебегиле | куру нерселердин артынан түшүп, четтеп кетпегиле | do not turn away from following the empty things
+- Minor | 1Sa 14:37 | Бирок ошол күнү ал ага | Бирок ошол күнү Ал ага | small letter for God
+- Moderate | 1Sa 17:12 | Анын сегиз уулу | Ал кишинин сегиз уулу | David had eight sons
+- Moderate | 1Sa 19:14 | жибергенде, ал: «Ал ооруп | жибергенде, Михал: «Ал ооруп | speaker lost: Saul or David himself
+- Minor | 1Sa 20:15 | мээримиңди түбөлүк үзбө | мээримиңди эч качан үзбө | do not cut it off for good (a time might be allowed)
+- Moderate | 1Sa 22:2 | жаны ачуу болгондордун | жаны кейигендердин | the angry-tempered
+- Serious | 1Sa 25:31 | мырзам себепсиз кан төккөнү жана өзү өч алганы үчүн мырзамда | мырзам себепсиз кан төкпөгөндүктөн жана өзү өч албагандыктан, мырзамда | David will have shed blood without cause and will feel no remorse
+- Minor | 1Sa 25:36 | мас болчу. Ал ага таң | мас болчу. Аялы ага таң | Nabal said nothing to her

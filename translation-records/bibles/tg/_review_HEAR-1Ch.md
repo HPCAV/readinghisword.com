@@ -1,0 +1,25 @@
+- moderate | 1Ch 2:3 | ва ӯ вайро миронд | ва Ӯ вайро миронд | small letter: Judah (or Er) kills; God is meant
+- moderate | 1Ch 2:21 | ки вайро дар шастсолагӣ ба занӣ гирифта буд | ки вайро, вақте ки худаш шастсола буд, ба занӣ гирифта буд | the bride heard as sixty years old
+- minor | 1Ch 2:48 | Суррияи Колеб Маахо Шебер | Ва Маахо, суррияи Колеб, Шебер | Maacah and Sheber run into one name
+- serious | 1Ch 4:17 | Ва вай ҳомиладор шуда | Ва зани Меред ҳомиладор шуда | Jalon, a man, conceives and bears Miriam
+- moderate | 1Ch 4:18 | Ва зани яҳудии ӯ Еред, падари Ҷедӯр, ва Ҳебер | Ва зани яҳудии Меред инҳоро зоид: Еред, падари Ҷедӯр, ва Ҳебер | the wife is called Jered, father of Gedor; whose wife unclear
+- moderate | 1Ch 4:18 | падари Зонӯаҳро, зоид. Ва | падари Зонӯаҳ. Ва | (same correction)
+- minor | 1Ch 4:40 | чарогоҳи фарбеҳ ва хуб | чарогоҳи серҳосил ва хуб | a fat (stout) pasture
+- moderate | 1Ch 4:41 | хаймаҳои онҳо ва меуниёнеро, ки дар он ҷо ёфт шуданд, заданд ва | бар хаймаҳои онҳо ва бар меуниёне ки дар он ҷо ёфт шуданд, ҳамла карданд ва | хайма задан: they pitched tents
+- serious | 1Ch 5:20 | зеро ки дар ҷанг ба Худо | зеро ки писарони Исроил дар ҷанг ба Худо | the Hagrites cried to God, trusted Him and were heard
+- minor | 1Ch 6:49 | бар қурбонгоҳи бухур месӯзонданд | бар қурбонгоҳи бухур ҳадияҳо месӯзонданд | burned what? unfinished
+- minor | 1Ch 7:18 | Ва хоҳари ӯ Ҳаммӯлехет Ишҳӯд | Ва Ҳаммӯлехет, хоҳари ӯ, Ишҳӯд | mother and son run into one name
+- moderate | 1Ch 10:14 | бинобар ин ӯро миронд | бинобар ин Ӯ вайро миронд | no subject: Saul killed him(self); God is meant
+- minor | 1Ch 13:6 | бароранд, ки бо Ном хонда мешавад | бароранд, сандуқеро, ки бо Ном хонда мешавад | "which is called by the Name" hangs on nothing
+- moderate | 1Ch 14:14 | дарахтони бало | дарахтони балзам | trees of disaster
+- moderate | 1Ch 14:15 | дарахтони бало | дарахтони балзам | trees of disaster
+- minor | 1Ch 16:21 | нагузошт, ки касе | Ӯ нагузошт, ки касе | no subject
+- minor | 1Ch 16:33 | зеро ки барои доварии замин меояд | зеро ки Ӯ барои доварии замин меояд | no subject: who comes?
+- moderate | 1Ch 20:5 | Лаҳмӣ, бародари Ҷӯлёти ҷатиро, кушт | Лаҳмиро, бародари Ҷӯлёти ҷатиро, кушт | son of Jair-Lahmi killed ...: Lahmi heard as part of the father's name
+- serious | 1Ch 21:15 | аз он бадӣ пушаймон | аз он бало пушаймон | the LORD repented of the wickedness (He did)
+- moderate | 1Ch 22:14 | ва мису оҳани бевазн омода кардам, зеро ки он бисёр аст | ва он қадар мису оҳан омода кардам, ки вазнаш чен карда намешавад, зеро ки он бисёр аст | weightless copper and iron
+- moderate | 1Ch 23:22 | бародарони онҳо, онҳоро | хешовандони онҳо, онҳоро | their brothers married them
+- moderate | 1Ch 28:20 | Ӯ туро намегузорад ва тарк | Ӯ туро танҳо намегузорад ва тарк | He will not let you
+- moderate | 1Ch 22:4 | сидӯниён ва суриён ба | мардуми Сидӯн ва Сур ба | Syrians, not men of Tyre (from _repeats; not heard by me)
+- minor | 1Ch 26:17 | дугонӣ буданд | ду-ду нафар буданд | unknown word; Hebrew: two and two
+- minor | 1Ch 29:21 | қурбониҳо заб карданд | қурбониҳо забҳ карданд | misspelt word for slaughter

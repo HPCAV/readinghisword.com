@@ -1,0 +1,9 @@
+- moderate | Dan 2:8 | шумо вақт меёбед | шумо вақтро дароз мекашед | "you find time", not "you play for time"
+- moderate | Dan 3:8 | аз яҳудиён айбҷӯӣ карданд | яҳудиёнро бадхоҳона айбдор карданд | criticised the Jews; the charge before the king lost
+- moderate | Dan 3:25 | ман чор марди кушодаро мебинам, ки дар миёни | ман чор мардро мебинам, ки бе банд дар миёни | "four open men"
+- minor | Dan 5:11 | падарат, подшоҳ, падарат, ӯро | падарат, оре, падарат подшоҳ, ӯро | heard as the reader's slip
+- moderate | Dan 6:24 | аз Дониёл айбҷӯӣ карда буданд | Дониёлро бадхоҳона айбдор карда буданд | criticised, not accused
+- moderate | Dan 8:25 | аммо бе даст шикаста мешавад | аммо бе дасти одам шикаста мешавад | broken "without a hand": handless
+- minor | Dan 9:14 | ин балоро нигоҳ дошта | ин балоро омода нигоҳ дошта | God held the disaster back
+- minor | Dan 11:9 | Ва ӯ ба подшоҳии | Ва ин охирин ба подшоҳии | the southern king invades his own kingdom
+- moderate | Dan 12:13 | барои қуръаи худ бармехезӣ | барои гирифтани насиби худ бармехезӣ | Daniel rises for a lottery draw

@@ -1,0 +1,50 @@
+- minor | Ezk 1:7 | Ва пойҳояшон пойҳои рост буданд | Ва пойҳояшон рост буданд | "right feet" for straight legs
+- minor | Ezk 2:2 | ва онеро, ки ба ман | ва Онеро, ки ба ман | small letter for God
+- serious | Ezk 3:19 | ту ҷони худро раҳо кардӣ | ту ҷони худро халос кардӣ | you let go of / gave up your soul (as 33:9 now)
+- serious | Ezk 3:21 | ту ҷони худро раҳо кардӣ | ту ҷони худро халос кардӣ | you let go of / gave up your soul
+- moderate | Ezk 3:24 | дар хонаи худ пӯшида бош | дарро ба рӯи худ баста, дар хонаи худ бимон | be dressed (covered) in your house
+- minor | Ezk 4:16 | асои нонро | такягоҳи нонро | "walking stick of bread" (now as Lev 26:26)
+- minor | Ezk 5:16 | асои нони шуморо | такягоҳи нони шуморо | "walking stick of bread"
+- minor | Ezk 14:13 | асои нони онро | такягоҳи нони онро | "walking stick of bread"
+- moderate | Ezk 4:16 | бо ҳайрат менӯшанд | бо даҳшат менӯшанд | they drink water in amazement
+- moderate | Ezk 4:17 | дар ҳайрат монанд | дар даҳшат монанд | amazed at one another
+- moderate | Ezk 12:19 | бо ҳайрат менӯшанд | бо даҳшат менӯшанд | they drink water in amazement
+- moderate | Ezk 7:27 | сарвар ҳайратро мепӯшад | сарвар либоси даҳшат мепӯшад | the prince puts on amazement
+- moderate | Ezk 20:26 | то онҳоро ба ҳайрат андозам | то онҳоро ба даҳшат андозам | so that I might amaze them
+- moderate | Ezk 23:33 | косаи ҳайрат | косаи даҳшат | a cup of amazement
+- moderate | Ezk 6:8 | то аз шумо халосшудагони шамшер дар | то касоне аз шумо, ки аз шамшер халос шудаанд, дар | those freed by the sword
+- minor | Ezk 7:9 | мувофиқи роҳҳои ту бар ту меоварам | мувофиқи роҳҳои ту ба ту подош медиҳам | "I bring upon you" - what? unfinished
+- moderate | Ezk 7:19 | онҳоро раҳо карда наметавонад | онҳоро халос карда наметавонад | silver and gold cannot let go of them
+- moderate | Ezk 9:1 | бо олати нобудкунии худ | бо силоҳи нобудкунии худ | олат "in his hand": the male organ (so Deu 23:1)
+- moderate | Ezk 9:2 | олати кӯфтани | силоҳи кӯфтани | same coarse sense
+- moderate | Ezk 11:15 | мардони фидияи ту | мардони хешовандии ту | men of your ransom, not kinsmen
+- serious | Ezk 11:19 | дили ҷисмонӣ | дили гӯштин | God gives a carnal heart (ҷисмонӣ = carnal in the NT); now as 2Co 3:3
+- serious | Ezk 36:26 | дили ҷисмонӣ | дили гӯштин | God promises a carnal heart
+- serious | Ezk 14:14 | фақат ҷонҳои худро раҳо мекунанд | фақат ҷонҳои худро халос мекунанд | Noah, Daniel and Job let go of (give up) their own souls
+- serious | Ezk 14:16 | на писарон ва на духтаронро раҳо мекунанд; фақат худашон раҳо мешаванд | на писарон ва на духтаронро халос мекунанд; фақат худашон халос мешаванд | they do not abandon sons or daughters (opposite)
+- serious | Ezk 14:18 | писарон ва духтаронро раҳо намекунанд, балки фақат худашон раҳо мешаванд | писарон ва духтаронро халос намекунанд, балки фақат худашон халос мешаванд | they do not abandon sons or daughters (opposite)
+- serious | Ezk 14:20 | на писар ва на духтарро раҳо мекунанд; онҳо бо адолати худ фақат ҷонҳои худро раҳо мекунанд | на писар ва на духтарро халос мекунанд; онҳо бо адолати худ фақат ҷонҳои худро халос мекунанд | they do not abandon son or daughter; they give up their own souls
+- moderate | Ezk 16:5 | аз нафрати ҷони ту ба рӯи | аз нафрате ки ба ҷони ту доштанд, ба рӯи | because of your soul's hatred: the baby hates
+- minor | Ezk 16:15 | рехтӣ; аз они ӯ мешуд | рехтӣ; зебоии ту аз они ӯ мешуд | what became his?
+- moderate | Ezk 17:16 | ки қасами вайро хор шумурд ва аҳди вайро шикаст, назди вай, дар миёни Бобил, мемирад | ки ӯ қасами вайро хор шумурд ва аҳди вайро шикаст, назди вай, дар миёни Бобил, ӯ мемирад | the king of Babylon despised the oath and dies
+- minor | Ezk 18:8 | аз ноинсофӣ бозорад | аз ноинсофӣ боздорад | not a word; heard as "bazaar"
+- moderate | Ezk 18:11 | ҳарчанд худаш ҳеҷ | ҳарчанд падараш ҳеҷ | the wicked son himself did none of these things
+- serious | Ezk 18:17 | дасти худро аз мискин бозорад | дасти худро аз ситами мискин боздорад | the righteous son withholds his hand from the poor
+- minor | Ezk 18:32 | аз марги мемурда | аз марги касе ки мемирад, | not a word a hearer knows
+- minor | Ezk 27:6 | белҳои туро | белҳои киштии туро | they made your spades
+- moderate | Ezk 28:24 | мушавваши дардовар | буттаи хори дардовар | a painful "confused/troubled one", not a thorn
+- moderate | Ezk 29:9 | чунки гуфт: | чунки Фиръавн гуфт: | "I am the LORD, because he said: the Nile is mine": the LORD seems the speaker
+- minor | Ezk 32:18 | нола кун ва онро, онро ва духтарони | нола кун ва онро фурӯ овар, онро ва духтарони | stammering word order, verb lost
+- minor | Ezk 32:18 | ба замини поёнӣ фурӯ овар. | ба замини поёнӣ! | (same correction)
+- serious | Ezk 33:12 | раҳо намекунад, ва бадкории бадкор — аз он дар рӯзе ки аз бадкории худ баргардад, намеафтад; | халос намекунад, ва бадкории бадкор ӯро дар рӯзе ки аз бадкории худ баргардад, намеафтонад; | his righteousness does not abandon him on the day of his transgression (opposite); second clause garbled
+- serious | Ezk 20:5 | дасти Худро ба насли хонадони Яъқуб бардоштам ва | дасти Худро бардошта, ба насли хонадони Яъқуб қасам хӯрдам ва | I raised My hand against (struck) Jacob's offspring; no oath heard (now as Exo 6:8)
+- serious | Ezk 20:5 | дасти Худро ба онҳо бардошта, гуфтам | дасти Худро бардошта, ба онҳо қасам хӯрдам ва гуфтам | (same correction)
+- serious | Ezk 20:6 | дасти Худро ба онҳо бардоштам, ки | дасти Худро бардошта, ба онҳо қасам хӯрдам, ки | I raised My hand against them
+- moderate | Ezk 20:15 | дасти Худро ба онҳо бардоштам, ки | дасти Худро бардошта, ба онҳо қасам хӯрдам, ки | I raised My hand against them; no oath heard
+- moderate | Ezk 20:23 | дасти Худро ба онҳо бардоштам, ки | дасти Худро бардошта, ба онҳо қасам хӯрдам, ки | I raised My hand against them; no oath heard
+- minor | Ezk 20:28 | дасти Худро бардошта будам, ки | дасти Худро бардошта, қасам хӯрда будам, ки | no oath heard
+- minor | Ezk 20:42 | дасти Худро бардошта будам, ки | дасти Худро бардошта, қасам хӯрда будам, ки | no oath heard
+- minor | Ezk 36:7 | дасти Худро бардоштаам, ки | дасти Худро бардошта, қасам хӯрдаам, ки | no oath heard
+- moderate | Ezk 44:12 | дасти Худро бар онҳо бардоштаам, — | дасти Худро бардошта, дар бораи онҳо қасам хӯрдаам, — | I raised My hand against them; no oath heard
+- moderate | Ezk 44:18 | чизе ки арақ меоварад | чизе ки кас аз он арақ мекунад | a thing that brings vodka
+- minor | Ezk 47:14 | дасти Худро бардоштам, ки | дасти Худро бардошта, қасам хӯрдам, ки | no oath heard; tangled

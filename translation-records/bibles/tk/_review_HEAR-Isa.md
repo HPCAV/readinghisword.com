@@ -1,0 +1,17 @@
+- moderate | Isa 2:10 | Rebbiň howsalasyndan | Rebbiň elhençliginden | hide from the panic the LORD is in (howsala = panic one feels)
+- moderate | Isa 2:19 | Onuň howsalasyndan | Onuň elhençliginden | the LORD's own panic
+- moderate | Isa 2:21 | Onuň howsalasyndan | Onuň elhençliginden | the LORD's own panic
+- moderate | Isa 24:10 | Bulaşyk şäher | Bulaşyklyk şäheri | "the dirty city" for the city of chaos (now as 34:11)
+- minor | Isa 27:8 | Sen onuň bilen ölçeg bilen, ony kowup, iberip dawa etdiň | Sen ony ölçeg bilen kowup, iberip, onuň bilen dawa etdiň | sentence stumbles
+- moderate | Isa 36:7 | Hizkiýanyň beýik ýerlerini | Hizkiýa Şol Hudaýyň beýik ýerlerini | the high places and altars heard as Hezekiah's own; who said what unclear
+- moderate | Isa 36:7 | diýeni Şol dälmi? | diýmedimi? | same sentence, main verb restored
+- serious | Isa 42:24 | Biziň garşysyna günä eden Rebbimiz dälmi? | Reb dälmi? Biz Oňa garşy günä etdik! | "was it not our LORD, who sinned against us?"
+- moderate | Isa 44:10 | Hudaýy kim ýasady | Kim hudaý ýasady | "Who made God?"
+- moderate | Isa 47:9 | dogalaryňa | doga-tilsimleriňe | Babylon's powerful prayers, for spells (word as Deu 18:11)
+- moderate | Isa 47:11 | doga bilen kowup | doga-tilsim bilen kowup | disaster not to be driven off by prayer
+- moderate | Isa 47:12 | dogalaryň | doga-tilsimleriň | "your prayers" for spells
+- serious | Isa 50:10 | Garaňkylykda ýöräp, ýagtysy bolmadyk Rebbiň adyna | Ol garaňkylykda ýöräp, ýagtysy bolmasa-da, goý, Rebbiň adyna | the LORD walks in darkness and has no light
+- moderate | Isa 51:2 | Men ony ýekekä çagyrdym | Men Ybraýymy ýekekä çagyrdym | God called and blessed Sarah alone
+- minor | Isa 53:2 | bizi özüne | bizi Özüne | small letter for Christ
+- moderate | Isa 57:16 | ebedi dawalaşmaryn, hemişe gaharlanmaryn | ebedi dawalaşyp durmaryn, hemişe gaharlanyp durmaryn | "I will never contend or be angry", for not for ever
+- moderate | Isa 66:7 | Ol dogruş agyrysyny | Sion dogruş agyrysyny | the LORD (just named, v6) gives birth to a son

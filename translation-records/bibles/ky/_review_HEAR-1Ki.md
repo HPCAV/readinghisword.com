@@ -1,0 +1,18 @@
+- Serious | 1:4 | падыша аны тааныган жок | падыша ага жакындашкан жок | the old king did not recognise her (not: had no relations with her)
+- Moderate | 2:3 | жана кайда бурулбагын, ийгиликтүү болосуң | жана кайда бурулсаң да, ийгиликтүү болосуң | "do not turn anywhere", a command breaking the promise
+- Moderate | 2:13 | келди. Ал: «Тынчтык менен келдиңби?» – деди. Ал: «Тынчтык менен», – деди. | келди. Бейт-Шеба: «Тынчтык менен келдиңби?» – деди. Адония: «Тынчтык менен», – деди. | Adonijah, who came, asking Bathsheba whether she came in peace
+- Moderate | 2:32 | Ысрайылдын аскер башчысы Нердин уулу Абнерди жана Иуданын аскер башчысы Жетердин уулу Амасаны | Нердин уулу, Ысрайылдын аскер башчысы Абнерди, жана Жетердин уулу, Иуданын аскер башчысы Амасаны | Ner and Jether heard as the commanders
+- Moderate | 2:39 | Гаттын падышасы Мааханын уулу Ахишке | Мааханын уулу, Гаттын падышасы Ахишке, | Maacah heard as king of Gath
+- Moderate | 6:6 | үйдүн сыртына айланта тепкичтерди чыгарды | үйдүн сыртына айланта кемерлерди чыгарды | stairs built round the house, not ledges
+- Moderate | 6:38 | Бул айында, сегизинчи айда | Бул деген айда, сегизинчи айда | month name Bul heard as "in this month"
+- Minor | 7:8 | Сулайман аялдыкка алган фараондун кызына да | Фараондун Сулайман аялдыкка алган кызына да | the clause "whom Solomon married" falling first on Pharaoh
+- Minor | 9:18 | жердеги чөлдөгү Тамарды | өлкөнүн чөлүндөгү Тамарды | "Tamar on the ground in the desert"
+- Serious | 9:24 | чыгары менен, ал Миллону курду | чыгары менен, Сулайман Миллону курду | Pharaoh's daughter built the Millo
+- Moderate | 10:13 | Ал кызматчылары менен бурулуп | Ханыша кызматчылары менен бурулуп | Solomon left for his own land
+- Moderate | 11:23 | Кудай ага дагы бир каршылаш | Кудай Сулайманга дагы бир каршылаш | adversary raised up against Hadad or Pharaoh, the last named
+- Serious | 11:24 | өлтүргөндө, ал өзүнө кишилерди чогултуп | өлтүргөндө, Резон өзүнө кишилерди чогултуп | David became leader of a band
+- Moderate | 12:23 | Иуданын падышасы Сулаймандын уулу Рехабамга | Сулаймандын уулу, Иуданын падышасы Рехабамга | title falling on Solomon
+- Minor | 15:5 | ал ага буйругандын | Ал ага буйругандын | small letter for the LORD
+- Moderate | 15:18 | Дамаскта жашаган Арамдын падышасы Хезиондун уулу Табриммондун уулу Бен-Хададга | Хезиондун уулу Табриммондун уулу, Дамаскта жашаган Арамдын падышасы Бен-Хададга, | Hezion heard as the king living in Damascus
+- Moderate | 22:33 | анын артынан кайтышты | аны кубалоону токтотуп, кайтышты | they went back after him
+- Serious | 16:34 | ТЕҢИР Нундун уулу Жошуа аркылуу айткан сөзү боюнча, ал тун уулу Абирамдын баасына анын пайдубалын салды, кенже уулу Сегубдун баасына анын дарбазаларын тургузду. | Ал тун уулу Абирамдын баасына анын пайдубалын салды, кенже уулу Сегубдун баасына анын дарбазаларын тургузду. Бул ТЕҢИР Нундун уулу Жошуа аркылуу айткан сөзү боюнча болду. | Joshua, last named (or the LORD), laid Jericho's foundation at the cost of his own firstborn
