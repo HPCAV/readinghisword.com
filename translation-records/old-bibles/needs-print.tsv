@@ -1,0 +1,215 @@
+bible	book	c:v	text	note
+bg1881	1Ch	11:19	krew tych mężów pić będą	„będę” expected (I)
+bg1881	1Ch	16:4	z Lewitów sługu	sługi?
+bg1881	1Ch	29:19	któregom potrzebu zgotował	potrzeby?
+bg1881	1Sa	23:9	Co gdy wzwiedział Dawid	zwiedział or wywiedział
+bg1881	2Ki	9:27	na wstąpie Guru	wstępie?
+bg1881	Act	26:29	i w mału, i w wielu	w male?
+bg1881	Gen	24:42	drogę moję, którę ja idę	którą?
+bg1881	Hos	2:21	a one wusłuchają ziemię	wysłuchają or usłuchają
+bg1881	Jer	22:28	niemasz żednej	żadnej?
+bg1881	Mal	1:10	ofiary nie przyjmię	przyjmę?
+bg1881	Mic	7:1	po sprzątanieniu owoców	sprzątnieniu?
+bg1881	Mal	3:10	do szpichleża	szpichlerza?
+bg1881	Ezk	42:3	sieni wewnętrzej	wewnętrznej? (also 42:8 zewnętrzej)
+bg1881	1Ch	9:37	Giedeor	1Ch 8:31 has Giedor
+bg1881	1Ch	11:30	syn Baamy	Baany?
+bg1881	Gen	46:21	Naamann	Naaman?
+bg1881	2Sa	17:17	Achimmas	Achimaas?
+bg1881	Jer	52:9	w ziemi Eamat	Emat?
+bg1881	Jer	1:17	nie bój się ich bym cię	comma before bym?
+bg1881	Psa	51:9	Oczyść mię, isopem	stray comma?
+bg1881	Rev	7:16	ani żadne gorąco	no full stop at the end; so in about 40 verses
+bg1881	Ezk	28:18	patrzą,.	which mark is right; likewise Neh 10:27; Amo 5:5, Gen 18:11, Rev 19:8 have ,;
+bg1881	Pro	5:18	Niech będzie zdrój	other copies read „Niech nie będzie”; the site differs from its source
+bg1881	1Th	4:1	( ),	empty brackets
+riv	1Ch	11:11	figliuolo di una Hakmonita	laparola: un
+riv	Isa	6:13	alle querce	laparola: alla querce
+riv	Isa	7:4	due avanzi di tizzone fumanti	laparola: tizzoni
+riv	Isa	11:16	E ci farà una strada	ci sarà / vi sarà
+riv	Isa	18:2	vogati a pel d’acqua	laparola: voganti
+riv	Isa	28:18	da essi calpestati	laparola: esso
+riv	Isa	40:25	A chi dunque voi vorreste somigliare	laparola: mi
+riv	Isa	47:8	orbata dai figliuoli	laparola: di
+riv	Jer	50:32	chi lo rialzi	laparola: la
+riv	Mic	6:10	c’è cosa abominevole	laparola: ch’è
+riv	Neh	8:4	Anania	laparola: Anaia
+riv	Num	6:7	di sua madre, del suo fratello	laparola: di
+riv	Ezk	39:28	non lascerò più là più	laparola: one „più”
+riv	Ezk	40:49	la larghezza … e la larghezza	laparola: lunghezza first
+riv	Ezk	27:19	i tuoi mercanti	laparola: mercati
+riv	Ezk	24:16	come un colpo	laparola: con
+riv	Ezk	29:18	e né egli e né	laparola: né egli né
+riv	Mrk	8:20	quanti panieri pieni levaste	laparola adds „di pezzi”
+riv	Dan	3:19	e si ordinò	laparola: e ordinò
+riv	Deu	4:6	e li metterete in pratica	laparola: le
+riv	Ecc	4:3	è più felice	laparola: e
+riv	Ezk	11:23	di su mezzo alla città	laparola: di sul mezzo della
+lut1912	Rev	7:16	Sie wird nicht mehr hungern	„werden“? Luther 1545 also has „wird“
+lut1912	Hos	4:13	Ehebrechrinnen	Ehebrecherinnen?
+lut1912	Dan	2:46	man sollt ihm	sollte?
+lut1912	Neh	6:2	Sanaballat	elsewhere Saneballat
+lut1912	Gen	25:13	Nebajoth, -Kedar	stray mark; or words lost („dann Kedar“)
+lut1912	1Ch	1:7	Tharsisa	Tharsis?
+alm	Ezk	36:32	ficae confusa	confusos?
+alm	Eph	4:8	deu dons aos homem	aos homens / ao homem?
+alm	Isa	60:15	Em logar de que foste	do que?
+alm	Pro	20:2	o que o provoca a ira	á ira?
+alm	Eph	4:16	toma augmento	other copy: tome
+alm	2Co	3:13	filhos de Israel	other copy: do
+alm	Ezk	10:11	est'outras	other copy: est’ outras
+alm	1Ch	11:13	(many verses)	about 200 places where this text has a colon and the other copy a semicolon were left
+oab	Exo	12:3	ጉባኤ ይህን ንገሩ፤ ‘በዚህ ወር ዐሥረኛ ቀን ላይ እያንዳንዳቸው ለራሳቸው አንድ ጠቦት የሚያንስ	start and middle of the verse lost; the original ULB file has the same gap
+oab	Exo	12:4	የቅርብ ጎረቤቱ ከቊጥራቸው ጋር የሚመጣጠን ጠቦት ያዘጋጁ። የሚመገቡትን በቂ ሥጋ መውሰድ እንዲች	start lost; the original ULB file has the same gap
+oab	Eph	4:30	ቀን የታተማችሁበትን ቅዱሱን የእግዚአብሔር መንፈስ አታሳዝኑ።	“redemption” lost at the start; the original ULB file has the same gap
+oab	Rev	19:6	ከዚያም እንደ ብዙ ሕዝብ ድምፅ፣ እንደ ብዙ ውሆች ድምፅና የብርቱ ነጎድጓድ የሚመስል ድምፅ እን	the words spoken are missing; the original ULB file has the same gap
+oab	Psa	119:161	መመሪያህን እንዴት እንደምወድ እይ፤ እግዚአብሔር ሆይ፣ እንደ ምሕረትህ ሕያው አድርገኝ።	holds the text of verse 159; the original ULB file has the same gap
+oab	Jhn	8:47	ከእግዚአብሔር ስላልሆናችሁ፣ ቃሉን አትሰሙም።”	first half lost; the original ULB file has the same gap
+oab	Heb	2:3	ታዲያ፣ ይህንን ታላቅ መዳን ቸል ካልን እንዴት ማምለጥ እንችላለን?	second half lost; the original ULB file has the same gap
+oab	2Co	12:20	ምⶉት	wrong character
+oab	1Co	2:10	ገልጦናን	ገልጦልናል?
+oab	Gen	15:1	እኔው ነን	ነኝ?
+oab	Rom	4:23	የባለው	የተባለው?
+oab	Psa	51:5	በደለኛ ነህ ገና	ነኝ?
+oab	2Pe	1:1	ክርስቶስ አገልጋይና	የኢየሱስ missing
+oab	Lev	16:10	ዕጣ የጣትን	የወጣለትን?
+benirv	1Co	13:12	যিশু জীয়খন	যীশু যখন?
+benirv	Mat	25:46	পেতে	পাবে?
+benirv	Rom	8:15	মন্দ আত্মার মাধ্যমে	“evil” wrongly there; sense
+benirv	Deu	5:11	নিয় না	নিও না?
+benirv	Psa	56:8	তাকি	তা কি?
+benirv	Ezr	5:17	রাজস্য	রাজস্ব?
+benirv	Mat	1:10	মনংশি ছেলে	মনঃশির ছেলে?
+benirv	2Ki	18:23	অশূররে এখন	unclear
+benirv	Tit	2:7	অনিন্দা	অনিন্দ্যতা?
+hausa	Eph	3:20	gare shi shi wanda	repeated word?
+hausa	Isa	45:10	‘Me ka manta?’	sense: “what have you begotten”
+hausa	1Ki	2:5	fage yaƙi	fagen yaƙi?
+lsg	Exo	15:2	célèbrerai	accent (also 1Co 3:13 révèlera); old printing may have it
+ost	Neh	8:15	myrthe	myrte? (old spelling possible)
+ost	Mrk	12:42	quadrain	Mat 5:26 has quadrin
+ost	Psa	85:10	entrebaisées	entre-baisées?
+ost	1Ch	16:38	Jédithun	Jéduthun?
+ost	Mat	1:8	Hosias	Ozias? (also 1:9)
+ost	2Ch	31:13	Josabad	Jozabad?
+sv	1Ch	12:13	Jormeja	second copies read Jirmeja
+sv	2Ki	10:6	de zonen uws heren	der zonen?
+sv	Gen	43:33	aten	zaten? (one copy)
+sv	Act	2:5	volke	volken? (one copy)
+pcv1939	1Sa	13:1	was 1 jaar	figure or note mark?
+pcv1939	Gal	3:24	Christus’ 3:opdat	punctuation and note mark
+pcv1939	Job	1:7	zwerfen	zwerven / zwervende?
+pcv1939	Jer	30:18	plaats;,	which mark is right?
+pcv1939	1Ch	9:24	 noordkant en de zuidkant	end mark missing
+pcv1939	1Co	7:8	blijven, zoals ikzelf ben	end mark missing
+pcv1939	1Ki	1:33	 leidt hem naar de Gichon	end mark missing
+pcv1939	1Ki	1:50	de hoornen van het altaar	end mark missing
+pcv1939	1Sa	25:24	worden van uw dienstmaagd	end mark missing
+pcv1939	2Ki	23:14	dden, vol mensenbeenderen	end mark missing
+pcv1939	2Ki	23:30	plaats van zijn vader tot	end mark missing
+pcv1939	2Sa	21:1	e Gibonieten gedood heeft	end mark missing
+pcv1939	Act	1:5	pt met den Heiligen Geest	end mark missing
+pcv1939	Act	2:25	de, opdat ik niet wankele	end mark missing
+pcv1939	Act	4:22	eer dan veertig jaren oud	end mark missing
+pcv1939	Act	4:32	ar ze hadden alles gemeen	end mark missing
+pcv1939	Act	7:30	van een brandend braambos	end mark missing
+pcv1939	Act	7:47	mon bouwde Hem een woning	end mark missing
+pcv1939	Act	8:23	ongerechtigheid verstrikt	end mark missing
+pcv1939	Act	8:26	pt, en wel de woestijnweg	end mark missing
+pcv1939	Act	9:22	ijzen: Hij is de Christus	end mark missing
+pcv1939	Act	11:20	Heer Jesus te verkondigen	end mark missing
+pcv1939	Act	12:3	en der ongedesemde broden	end mark missing
+pcv1939	Act	12:17	ok naar een andere plaats	end mark missing
+pcv1939	Act	13:13	erde naar Jerusalem terug	end mark missing
+pcv1939	Act	15:20	rstikt vlees en van bloed	end mark missing
+pcv1939	Act	18:18	 want hij had een gelofte	end mark missing
+pcv1939	Act	18:25	leen de doop van Johannes	end mark missing
+pcv1939	Act	19:3	 het doopsel van Johannes	end mark missing
+pcv1939	Act	19:6	 in talen en profeteerden	end mark missing
+pcv1939	Act	19:23	ding los aangaande de Weg	end mark missing
+pcv1939	Act	21:4	et naar Jerusalem te gaan	end mark missing
+pcv1939	Act	21:21	nze gebruiken mogen leven	end mark missing
+pcv1939	Act	22:9	ij sprak, hoorden ze niet	end mark missing
+pcv1939	Act	23:27	d had, dat hij Romein was	end mark missing
+pcv1939	Act	28:19	van iets wil beschuldigen	end mark missing
+pcv1939	Act	28:25	ot onze vaderen gesproken	end mark missing
+pcv1939	Col	2:7	st zeer dankbaar daarvoor	end mark missing
+pcv1939	Deu	3:28	van het land dat gij ziet	end mark missing
+pcv1939	Deu	32:34	ijn schatkamers verzegeld	end mark missing
+pcv1939	Deu	33:4	van Jakob werd zijn bezit	end mark missing
+pcv1939	Deu	34:9	 Jahweh Moses bevolen had	end mark missing
+pcv1939	Ezk	42:14	 voor het volk is bestemd	end mark missing
+pcv1939	Hos	10:9	 de kinderen der boosheid	end mark missing
+pcv1939	Isa	14:7	n maken zich vrolijk om u	end mark missing
+pcv1939	Isa	29:5	otseling, heel onverwacht	end mark missing
+pcv1939	Isa	65:6	in hun schoot heb betaald	end mark missing
+pcv1939	Jer	2:14	ij dan een prooi geworden	end mark missing
+pcv1939	Jer	23:9	hweh en zijn heilig woord	end mark missing
+pcv1939	Jhn	16:22	l u deze vreugde ontnemen	end mark missing
+pcv1939	Job	3:1	geboorte dag te verwensen	end mark missing
+pcv1939	Job	5:5	nkt de melk van hun kudde	end mark missing
+pcv1939	Job	5:23	eeft in vriendschap met u	end mark missing
+pcv1939	Job	15:19	eemde was binnengedrongen	end mark missing
+pcv1939	Job	18:14	n vorst der verschrikking	end mark missing
+pcv1939	Job	24:8	de schuilplaats ontbreekt	end mark missing
+pcv1939	Job	26:1	Job antwoordde, en sprak	end mark missing
+pcv1939	Job	27:3	En Gods adem in mijn neus	end mark missing
+pcv1939	Job	29:1	olgde zijn rede, en sprak	end mark missing
+pcv1939	Job	30:14	inhopen kwam ze aangerold	end mark missing
+pcv1939	Job	31:27	nd mijn mond heeft gekust	end mark missing
+pcv1939	Job	33:24	eb zijn losprijs gevonden	end mark missing
+pcv1939	Job	40:6	sprak tot Job in de storm	end mark missing
+pcv1939	Job	41:9	ik wordt men neergeslagen	end mark missing
+pcv1939	Job	41:15	r van steen hem omsluiten	end mark missing
+pcv1939	Job	42:15	l evenals aan haar broers	end mark missing
+pcv1939	Jos	14:12	jn hulp kunnen uitdrijven	end mark missing
+pcv1939	Lam	1:1	ndouwen Slavendienst doen	end mark missing
+pcv1939	Luk	1:46	 geest jubelt van vreugde	end mark missing
+pcv1939	Luk	11:37	rad binnen, en nam plaats	end mark missing
+pcv1939	Luk	18:21	n reeds van mijn jeugd af	end mark missing
+pcv1939	Luk	20:26	 antwoord, en zwegen stil	end mark missing
+pcv1939	Mat	27:16	vangene, Barabbas genaamd	end mark missing
+pcv1939	Mic	2:3	en boze tijd zal het zijn	end mark missing
+pcv1939	Mic	5:1	sraëls heerser op de wang	end mark missing
+pcv1939	Mrk	3:6	 samen, om Hem ten val te	end mark missing
+pcv1939	Mrk	11:6	ad; en men liet ze begaan	end mark missing
+pcv1939	Nam	1:9	de maal richt Hij zich op	end mark missing
+pcv1939	Pro	5:9	en aan een ongenadig mens	end mark missing
+pcv1939	Pro	5:15	le dronk uit uw eigen put	end mark missing
+pcv1939	Pro	6:26	ht op een kostelijk leven	end mark missing
+pcv1939	Pro	7:3	e op de tafel van uw hart	end mark missing
+pcv1939	Pro	10:6	ezicht der bozen bedekken	end mark missing
+pcv1939	Pro	11:7	ndaars loopt uit op niets	end mark missing
+pcv1939	Pro	18:20	ippen wordt hij verzadigd	end mark missing
+pcv1939	Pro	19:22	ter arm te zijn dan wreed	end mark missing
+pcv1939	Pro	20:14	aan, gaat hij er groot op	end mark missing
+pcv1939	Pro	21:4	nplant der bozen is zonde	end mark missing
+pcv1939	Pro	22:16	geeft, veroorzaakt gebrek	end mark missing
+pcv1939	Pro	22:21	aan hen die u ondervragen	end mark missing
+pcv1939	Pro	24:23	 rechtszaak is nooit goed	end mark missing
+pcv1939	Pro	26:5	 hij nog, dat hij wijs is	end mark missing
+pcv1939	Pro	26:8	oon schenkt aan een dwaas	end mark missing
+pcv1939	Pro	27:14	t als een vloek beschouwd	end mark missing
+pcv1939	Pro	27:16	dt hij geluksbode genoemd	end mark missing
+pcv1939	Pro	28:2	g man worden ze bijgelegd	end mark missing
+pcv1939	Pro	28:10	ullen het goede verwerven	end mark missing
+pcv1939	Pro	29:24	e zaak toch niet aangeeft	end mark missing
+pcv1939	Pro	30:23	 haar meesteres verdringt	end mark missing
+pcv1939	Psa	76:4	Gij Uit de eeuwige bergen	end mark missing
+pcv1939	Psa	80:1	bs, laat stralen uw licht	end mark missing
+pcv1939	Psa	96:12	t woud alle bomen juichen	end mark missing
+pcv1939	Psa	116:2	de naar mij, toen ik riep	end mark missing
+pcv1939	Rom	2:16	elen, naar mijn Evangelie	end mark missing
+bibla	Lev	1:17	a ande san li	an de?
+bibla	Num	3:47	gara	unclear
+bibla	2Sa	16:1	pake fwi	pakèt?
+bibla	2Sa	23:13	Refrayim	Refayim?
+bibla	Psa	107:34	kòt yo	kote yo?
+bsa	1Sa	27:7	1 nan	“yon lane/ennan” damaged by a search-and-replace; also Deu 24:5, Lev 23:18-19, 25:29-30, Isa 44:25, Jer 13:23
+bsa	Lev	23:12	ennan(1 an)	same damage
+bsa	Act	18:25	fevè	fèvè?
+vi1934	Num	20:18	bằng cượng	bằng chẳng?
+vi1934	Est	8:5	lấy việc làm tiện ích	second copy: lấy việc ấy làm
+vi1934	Jdg	7:11	mình có mạnh	second copy: có sức mạnh
+vi1934	Deu	8:15	bò kẹp	bò cạp?
+vi1934	Mrk	3:22	nhờ chúa quỉ	second copy: nhờ phép chúa quỉ
