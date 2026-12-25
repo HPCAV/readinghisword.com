@@ -1,0 +1,93 @@
+# Review of section A (Gen Exo Lev), Dec 24, 2026
+S serious, M moderate, m minor. Each entry: reference, old → new, why.
+
+- m Gen 2:17: መልካምንና ክፉን ከሚያሳውቀው ዛፍ ግን → መልካምንና ክፉን ከማወቂያው ዛፍ ግን (the same tree has the same name as in 2:9)
+- m Gen 9:20: የመሬት ሰው የሆነው ኖሕም → መሬት የሚያርስ ሰው የሆነው ኖሕም ("man of the land" is no idiom; man of the soil, as 4:2)
+- m Gen 12:5: ይዞ፣ ወደ ከነዓን ምድር ለመሄድ ወጡ፤ → ወሰደ፤ ወደ ከነዓን ምድር ለመሄድም ወጡ፤ (singular converb hung on a plural verb)
+- M Gen 13:6: ምድሪቱ አልበቃቸውም → ምድሪቱ አልበቃቻቸውም (land with a masculine verb)
+- m Gen 19:12: አማችም ይሁን፣ ወንዶችና → አማችህን፣ ወንዶችና (loose nominative before "bring out")
+- m Gen 24:48: የጌታዬንም ወንድም የልጅ ልጅ → የጌታዬንም ዘመድ ልጅ ("grandchild of the brother" is not in the Hebrew; "daughter of my master's kinsman")
+- m Gen 31:1: ይህንንም ክብር ሁሉ → ይህንንም ሀብት ሁሉ (kavod here is wealth; ክብር is heard as honor)
+- m Gen 32:16: ዕለፉ → እለፉ (spelling (አለፈ))
+- m Gen 34:2: ወሰዳትም፤ ከእርሷም ጋር በግድ ተኝቶ አዋረዳት → ወሰዳትም፤ አስገድዶም ተኛት፤ አዋረዳትም (glossary idiom for rape)
+- m Gen 22:7: ዕንጨቱ → እንጨቱ (spelling, one form)
+- m Gen 22:9: ዕንጨቱንም → እንጨቱንም (spelling, one form)
+- m Exo 17:5: ዕለፍ → እለፍ (spelling)
+- M Gen 35:18: ሞታለችና ነፍሷ በምትወጣበት ጊዜ ስሙን → ልትሞት ነበርና፣ ነፍሷ በምትወጣበት ጊዜ ስሙን (heard as a dead woman naming her son)
+- m Gen 41:45: ዮሴፍም በግብጽ ምድር ላይ ወጣ → ዮሴፍም በግብጽ ምድር ላይ ተሹሞ ወጣ ("came up on Egypt" has no sense; went out over the land, in charge of it)
+- m Gen 46:10: የከነዓናዊቷ ሴት ልጅ ሳኦል → የከነዓናዊቷ ልጅ ሳኦል (ሴት ልጅ is "daughter"; Shaul was her son)
+- M Gen 49:16: ዳን በሕዝቡ ላይ ይፈርዳል፤ እርሱም እንደ ሌሎቹ የእስራኤል ነገዶች ነው። → ዳን ከእስራኤል ነገዶች እንደ አንዱ ሆኖ ለሕዝቡ ይፈርዳል። (በ...ላይ ይፈርዳል is "condemns"; "like one of the tribes" restored)
+- m Gen 49:24: የእስራኤል ዐለት የሆነው → የእስራኤል ድንጋይ የሆነው (even is "stone", not tsur "rock")
+- m Exo 5:4: ሕዝቡን ለምን ከሥራው ታስተዋላችሁ? → ሕዝቡን ለምን ሥራ ታስፈቱታላችሁ? (ታስተዋላችሁ is heard as "you notice")
+- m Exo 6:15: የከነዓናዊቷ ሴት ልጅ ሳኦል → የከነዓናዊቷ ልጅ ሳኦል (ሴት ልጅ is "daughter")
+- m Exo 7:20: በፈርዖንና በባሪያዎቹ ዐይን ፊት በትሩን → አሮንም በፈርዖንና በባሪያዎቹ ዐይን ፊት በትሩን (two men before a singular verb: the doer named (7:19))
+- m Exo 8:13: ከቤቶቹ፣ ከግቢዎቹና ከእርሻዎቹ ሞቱ → በቤቶቹ፣ በግቢዎቹና በእርሻዎቹ ሞቱ ("died from the houses" is no Amharic)
+- m Exo 8:24: ከዝንቡ መንጋ የተነሣ ጠፋች → ከዝንቡ መንጋ የተነሣ ተበላሸች (ruined, not "got lost")
+- M Exo 1:8: አዲስ ንጉሥ ተነሣ → አዲስ ንጉሥ ነገሠ (በግብጽ ላይ ተነሣ is heard as "rose against Egypt" (as Act 7:18))
+- M Exo 13:15: ማኅፀን የሚከፍቱትን ወንዶች ሁሉ ለእግዚአብሔር እሠዋለሁ፤ የልጆቼንም በኩር ሁሉ እዋጃለሁ → ማኅፀን የሚከፍተውን ተባዕት ሁሉ ለእግዚአብሔር እሠዋለሁ፤ የልጆቼን በኩር ሁሉ ግን እዋጃለሁ (heard as the sacrifice of men and boys; the contrast with sons was lost)
+- m Exo 16:26: በሰባተኛው ቀን፣ በሰንበት፣ ግን በእርሱ አይገኝም → ሰባተኛው ቀን ግን ሰንበት ነው፤ በእርሱ አይገኝም (broken word order)
+- M Exo 18:13: በሕዝቡ ላይ ሊፈርድ → ለሕዝቡ ሊፈርድ (በ...ላይ ፈረደ is "condemn"; Moses judges the people's cases)
+- M Exo 18:22: እነርሱም ሁልጊዜ በሕዝቡ ላይ ይፍረዱ → እነርሱም ሁልጊዜ ለሕዝቡ ይፍረዱ (as 18:13)
+- M Exo 18:26: በሕዝቡ ላይ ይፈርዱ ነበር → ለሕዝቡ ይፈርዱ ነበር (as 18:13)
+- m Exo 29:27: የተወዘወዘውን የመወዝወዣውን መባ ፍርምባና የተነሣውን የተለየውን ስጦታ ወርች ቀድስ → የተወዘወዘውን መባ ፍርምባና የተነሣውን የተለየ ስጦታ ወርች ቀድስ (doubled word, did not read; as Lev 7:34)
+- M Lev 4:33: የኃጢአት መሥዋዕት አድርጎ ይረዳት → የኃጢአት መሥዋዕት አድርጎ ይረድ (ይረዳት is heard as "let him help her")
+- m Lev 7:2: የበደሉን መሥዋዕት ይረዱ → የበደሉን መሥዋዕት ያርዳሉ (ይረዱ is also "let them help")
+- m Lev 13:45: ከንፈሩንም እስከ ጢሙ ይሸፍን → የላይኛውን ከንፈሩንም ይሸፍን (the upper lip, not "lip as far as the beard")
+- m Lev 14:45: ዕንጨቶቹንና → እንጨቶቹንና (spelling)
+- m Lev 14:21: ድኻ → ድሃ (spelling (glossary))
+- m Lev 19:10: ለድኻና → ለድሃና (spelling (glossary))
+- m Lev 19:15: ለድኻ → ለድሃ (spelling (glossary))
+- M Lev 16:2: በታቦቱ ላይ ባለው የስርየት መክደኛ ፊት → በታቦቱ ላይ ባለው የማስተስረያ መክደኛ ፊት (kapporet: binding term, as in Exodus and Heb 9:5)
+- M Lev 16:2: በስርየት መክደኛው ላይ → በማስተስረያ መክደኛው ላይ (same)
+- M Lev 16:13: የስርየት መክደኛ → የማስተስረያ መክደኛ (same)
+- M Lev 16:14: በስርየት መክደኛው ፊት ላይ → በማስተስረያ መክደኛው ፊት ላይ (same)
+- M Lev 16:14: በስርየት መክደኛውም ፊት ለፊት → በማስተስረያ መክደኛውም ፊት ለፊት (same)
+- M Lev 16:15: በስርየት መክደኛው ላይና በስርየት መክደኛው ፊት → በማስተስረያ መክደኛው ላይና በማስተስረያ መክደኛው ፊት (same)
+- m Lev 16:4: የበፍታ ሱሪ → የበፍታ የውስጥ ሱሪ (undergarments, as Exo 28:42; Lev 6:10)
+- m Lev 16:12: የደቀቀ ጣፋጭ ዕጣን → የደቀቀ መዓዛማ ዕጣን ("sweet-tasting" incense; term of Exodus)
+- M Lev 16:16: ስለ መተላለፋቸውም → ስለ ዐመፃቸውም (pesha is ዐመፅ (glossary), also in 16:21)
+- M Lev 16:21: መተላለፋቸውንም ሁሉ → ዐመፃቸውንም ሁሉ (same)
+- m Lev 16:25: ያጢስ → ያቃጥል (binding verb for hiqtir on the altar)
+- m Lev 17:6: ያጢስ → ያቃጥል (same)
+- M Lev 18:6: ኀፍረተ ሥጋውን ለመግለጥ ወደ ቅርብ ሥጋ ዘመዱ አይቅረብ → የቅርብ ሥጋ ዘመዱን ኀፍረተ ሥጋ ለመግለጥ አይቅረብ (heard as uncovering his own nakedness)
+- m Lev 18:30: ትእዛዜን ጠብቁ → የሰጠኋችሁን ኃላፊነት ጠብቁ (mishmeret (keep my charge), glossary idiom)
+- m Lev 19:16: በባልንጀራህ ደም ላይ አትቁም → በባልንጀራህ ሕይወት ላይ አትነሣ (heard as standing in a pool of blood; against his life (ESV sense))
+- M Lev 21:4: በሕዝቡ መካከል አለቃ ስለ ሆነ ራሱን አያርክስ፤ ራሱንም አያዋርድ። → በሕዝቡ መካከል ባል እንደ መሆኑ ራሱን አያርክስ፤ ራሱንም ያልተቀደሰ አያድርግ። (baʿal is "husband" (ESV), not "chief"; ራሱን አያዋርድ means "let him not humble himself", not "profane himself")
+- m Lev 22:7: ፀሐይ በገባች ጊዜ → ፀሐይ በገባ ጊዜ (the sun is masculine (glossary 9))
+- m Lev 22:9: ትእዛዜን ይጠብቁ → የሰጠኋቸውን ኃላፊነት ይጠብቁ (mishmeret, as 8:35 and 18:30)
+- m Lev 22:14: አምስተኛ እጁን ጨምሮ → አንድ አምስተኛውን ጨምሮ ("fifth hand"; binding form of a fifth (as 5:16))
+- M Lev 22:28: ላምን ወይም በግን ከልጇ ጋር በአንድ ቀን አትረዱ። → ላም ወይም በግ ከልጇ ጋር በአንድ ቀን አይታረዱ። (አትረዱ is heard as "do not help the cow")
+- m Lev 23:22: ለድኻና → ለድሃና (spelling (glossary))
+- m Lev 24:7: የመታሰቢያ ድርሻ → የመታሰቢያ ክፍል (azkarah: one term, as Lev 2 and the glossary)
+- m Lev 24:8: በእስራኤል ልጆች ስም የሚቀርብ → ከእስራኤል ልጆች ዘንድ የሚቀርብ ("from the people of Israel", not "in their name")
+- m Lev 25:42: ያወጣኋቸው አገልጋዮቼ ናቸውና → ያወጣኋቸው ባሪያዎቼ ናቸውና (servants of God are ባሪያ (glossary); the play with "sold as slaves" was lost)
+- m Lev 25:55: የእስራኤል ልጆች የእኔ አገልጋዮች ናቸውና፤ ከግብጽ ምድር ያወጣኋቸው አገልጋዮቼ ናቸው → የእስራኤል ልጆች የእኔ ባሪያዎች ናቸውና፤ ከግብጽ ምድር ያወጣኋቸው ባሪያዎቼ ናቸው (same)
+- M Lev 25:43: በጭካኔ አትግዛው → በጭካኔ አትሠልጥንበት (in a chapter on buying men, አትግዛው is heard as "do not buy him cruelly")
+- M Lev 25:46: ወንድሞቻችሁን የእስራኤልን ልጆች አንዱ ሌላውን በጭካኔ አይግዛ → በወንድሞቻችሁ በእስራኤል ልጆች መካከል አንዱ በሌላው ላይ በጭካኔ አይሠልጥን (same; right after "you may buy")
+- M Lev 25:53: በጭካኔ አይግዛው → በጭካኔ አይሠልጥንበት (same)
+- m Lev 26:17: የሚጠሏችሁም ይገዟችኋል → የሚጠሏችሁም ይሠለጥኑባችኋል (also heard as "will buy you")
+- m Lev 26:36: ፍርሃትን → ፍርሀትን (spelling (glossary))
+- m Lev 27:8: ከድኽነቱ → ከድህነቱ (spelling (glossary))
+- m Lev 27:13: አምስተኛ እጁን ይጨምር → አንድ አምስተኛውን ይጨምር (a fifth, not "his fifth hand")
+- m Lev 27:15: አምስተኛ እጁን → አንድ አምስተኛውን (same)
+- m Lev 27:19: አምስተኛ እጁን → አንድ አምስተኛውን (same)
+- m Lev 27:27: አምስተኛ እጁንም → አንድ አምስተኛውንም (same)
+- m Lev 27:31: አምስተኛ እጁን → አንድ አምስተኛውን (same)
+- m Lev 27:16: ሆሜር → ሖሜር (spelling of the measure (glossary))
+- M Lev 27:24: እርሻው ወደ ገዛበት ሰው፣ ምድሪቱ ርስቱ ወደ ሆነችው ሰው ይመለሳል → እርሻው መጀመሪያ ለሸጠው ሰው፣ ምድሪቱ ርስቱ ለሆነችው ለእርሱ ይመለሳል ("to the man on whom he bought it" did not say who gets the field)
+- m Gen 5:32, Gen 6:10, Gen 7:13, Gen 9:18, Gen 9:22, Gen 10:1, Gen 10:6, Gen 10:20: ሐም → ካም (Ham, the form the churches know; _names.tsv H2526 changed too)
+- m Gen 27:40; 45:14; Exo 28:32; 39:23: አንገት → ዐንገት; Lev 19:25; 22:14; 23; 25–27 (17 verses): ዐምስት-, ዐምሳ → አምስት-, አምሳ; Gen 25:25; 27:11, 23, Lev 10; 13; 14; 19; 21 (26 verses): ጠጉር → ፀጉር (one spelling per word, glossary and the other books)
+
+## Count
+All 117 chapters (3,605 verses) read first in Amharic, then against the glossed Hebrew (ORIG); the BSB and ESV weighed only from general knowledge at disputed places, not opened verse by verse. Verses with faults: serious 0, moderate 22 (Gen 3, Exo 5, Lev 14), minor 52 (Gen 15, Exo 8, Lev 29); all corrected. Not counted: spelling made uniform (ዐንገት, አምስት, ፀጉር) and Ham. check.py clean. like.py lists only genealogies (Gen 11) and set formulas (Lev 18:2; 25:1).
+
+## The translator's doubts
+- Gen 49 stands, with v. 16 corrected (judged "against" his people) and v. 24 "stone". V. 10 Shiloh, v. 21 fawns and v. 26 "my parents" kept.
+- Lev 11 birds and lizards agree with the glossary list and with Deu 14; nothing changed. Tabernacle terms uniform between Exo 25-30 and 35-40. Skin-disease terms uniform in Lev 13-14.
+- Exo 21:6; 22:8-9 "God" kept (ESV). Lev 19:20 "punishment" kept (BSB). Lev 21:4 changed to "husband" (ESV).
+
+## For the coordinator and a native reader
+- Ham is still ሐም in 1Ch 1:4, 8; 4:40; Psa 78:51; 105:23, 27; 106:22. With ካም it is spelled like the place Ham in Gen 14:5.
+- ገረዘ for pruning (Lev 25:3-5, 11) is the word of Isa 5:6 and Jhn 15:2, but is also "circumcise".
+- Gen 37:28 names the brothers as those who drew Joseph up (so the BSB); the Hebrew has only "they".
+- Lev 23-25, 27: the spelling of ደኸየ "become poor" kept as ደኽይቶ.

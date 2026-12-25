@@ -1,0 +1,9 @@
+# Decisions of section E (Job Pro Ecc Sng), Amharic
+**Terms.** Shaddai alone ሁሉን ቻዩ (the article form of ሁሉን ቻይ; -ን, የ-, ለ- attach) · Eloah, El እግዚአብሔር · tam, tom ነቀፋ የሌለበት (አካሄድ) · ʿamal መከራ (Ecc ድካም) · kaʿas ብስጭት · rogez ሁከት · siach (complaint) ማንጎራጎር · tsalmavet የሞት ጥላ (as Psa 23:4) · chanef እግዚአብሔርን የካደ · ʿawel, ʿawwal (person) ፍትሕ አጉዳይ · beliyyaʿal ምናምንቴ · nogeʿim, shachat መጥፊያው · melits (Job 33:23) አማላጅ · mashal (Job's speech) ንግግር · bar, zakh ንጹሕ, የጠራ.
+**Wisdom.** tevunah ብልኃት · mezimmah, good ጥንቃቄ · tachbulot መልካም አመራር · leqach ትምህርት · mesharim ቅንነት · iwwelet ተላላነት · kesilut, sikhlut ሞኝነት · sakhal ሞኝ · holelot እብደት · peti as a noun አላዋቂነት · remiyyah ታካችነት, ታካች · charuts ትጉህ · betsaʿ ያለ አግባብ ጥቅም · nirgan, rakhil ሐሜተኛ · nadiv መኮንን, pl. መኳንንት · zarah የተከለከለች ሴት (ESV's sense; እንግዳ ሴት is "a guest"), nokhriyah ባዕድ ሴት · eshet chayil ጠንካራ ሴት.
+**Ecclesiastes.** Qohelet ሰባኪው · yitron ትርፍ, over another ብልጫ, ይበልጣል · ʿinyan ሥራ · cheleq ዕጣ · miqreh ዕጣ ፈንታ · Ecc 3:2–8 የ...ጊዜ፣ የ...ም ጊዜ.
+**Song.** dodi ውዴ · raʿyati ወዳጄ ሆይ · yafati ውቤ · kallah ሙሽራዬ · dodim ፍቅር · refrain 2:7 = 3:5, 8:4 without the gazelles.
+**Trap.** አደነ "hunt" and አዳነ "save" are written alike in many forms: Job 10:16; 4:11; Pro 6:5, 26 reworded.
+**Names, beasts.** Job 9:9 ድብ, ኦሪዮን, ፕሊያዲስ. qesitah (Job 42:11) ጥሬ ብር.
+**Refrains.** Pro 14:12 = 16:25; 6:10–11 = 24:33–34; 18:8 = 26:22; 21:9 = 25:24; 20:16 = 27:13.
+**Text.** Job 7:20 to you; 9:19 summon him; 13:15; 19:26 "in my flesh"; 23:2; 26:9; 38:10 as _ot-terms.md. Job 6:6 "white of an egg" (rare word, perhaps a plant); 6:14 as BSB; 39:13 doubtful. Pro 8:22 "made me his own" (qanah, with ESV and KJV, not "created"). Pro 12:28 "no death" (Hebrew, ESV). Pro 22:20 thirty; 25:20 natron, not "wound"; 30:1 weary. Ecc 2:25 apart from him; 8:10 "praised" (ESV, BSB; Hebrew "forgotten"). Sng 3:10 love; 6:12 "my noble people" (doubtful); 7:9 lips and teeth; 8:6 flame of the LORD.

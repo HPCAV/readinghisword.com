@@ -1,0 +1,212 @@
+# Consistency pass, agent 3: open points, searches, reader questions (Dec 24, 2026)
+Whole Bible. Each entry: severity (S serious, M moderate, m minor), reference, old → new (why). Bible-wide changes name the rule and list the references.
+
+## Changes
+- m ሣለ([ቂቃቁቀቅ]) → ሳለ\1 (one spelling: ሳለቀ): 12: Jdg 8:15, Jer 10:15, Jer 24:9, Jer 51:18, Ezk 5:15, Ezk 22:4, Ezk 22:5, Ezk 23:32, Hab 2:6, Mat 20:19, Mrk 10:34, Luk 18:32
+- m (?<![ንሺ])ሣ([ቂቀ]) → ሳ\1 (one spelling: ሳቀ): 7: 2Ki 19:21, Isa 37:22, Jer 20:7, Jer 48:26, Jer 48:27, Jer 48:39, Ezk 23:32
+- m \b(\w?)ስጋት(ም?)\b → \1ሥጋት\2 (one spelling: ሥጋት): 11: Psa 4:8, Psa 16:9, Psa 78:53, Isa 14:30, Isa 32:9, Isa 32:10, Isa 32:11, Isa 32:17, Amo 6:1, Mic 2:8, Zep 2:15
+- m ሠረገሎ → ሠረገላዎ (one plural: ሠረገላዎች): 29: Jos 24:6, Jdg 1:19, Jdg 4:3, Jdg 4:7, Jdg 4:13, Jdg 4:15, Jdg 4:16, Jdg 5:28, 1Ki 4:26, 1Ki 9:22, 1Ki 16:9, 2Ki 2:12, 2Ki 8:21, 2Ki 9:21, 2Ki 13:14, 1Ch 19:6, 1Ch 19:7, 2Ch 8:9, 2Ch 9:25, 2Ch 16:8, 2Ch 18:30, 2Ch 18:31, 2Ch 18:32, 2Ch 21:9, Jer 4:13, Jer 46:9, Jer 47:3, Ezk 26:7, Ezk 26:10
+- m ያሴ(?=ረ|ራል|ሩት) → ያሤ (one spelling: አሤረ): 5: Est 8:3, Est 9:25, Psa 37:12, Lam 3:60, Lam 3:61
+- m አሴሩ → አሤሩ (one spelling: አሤረ): 1: Psa 31:13
+- m \bሴራ\b → ሤራ (one spelling: ሤራ): 1: Psa 31:20
+- m ዐምድ → ዓምድ (one spelling: ዓምድ): 3: Isa 9:18, Jer 36:23, Rev 3:12
+- m \b(በ?)እቅፍ → \1ዕቅፍ (one spelling: ዕቅፍ): 3: 2Sa 12:8, 1Ki 3:20, Lam 2:12
+- m አቀፋቸውም → ዐቀፋቸውም (one spelling: ዐቀፈ): 1: Mrk 10:16
+- m በአንገቱ → በዐንገቱ (one spelling: ዐንገት): 5: Gen 27:16, Gen 33:4, Gen 41:42, Gen 45:14, Gen 46:29
+- m \bአንገት\b → ዐንገት (one spelling: ዐንገት): 1: 2Ch 3:16
+- m ደህና → ደኅና (one spelling: ደኅና, as ደኅንነት): 12: Job 9:4, Mat 12:13, Mat 15:31, Mrk 3:5, Mrk 5:34, Mrk 16:18, Luk 6:10, Luk 15:27, Act 15:29, Act 23:24, Act 27:44, Act 28:1
+- m እንቅፋት → ዕንቅፋት (one spelling): 1: 1Th 2:18
+- m ዕንቁላ → እንቁላ (one spelling): 1: Jer 17:11
+- m ከሃዲ → ከሓዲ (one spelling of the root, as ክሕደት): 5: Jer 3:7, Jer 3:8, Jer 3:10, Jer 3:11, Luk 6:16
+- m ክህደ → ክሕደ (one spelling: ክሕደት): 2: 2Ki 9:23, 2Th 2:3
+- m \bአውጅ\b → ዐውጅ (one spelling: ዐወጀ (imperative)): 9: Deu 11:29, Jdg 7:3, Jer 7:2, Jer 11:6, Jer 19:2, Ezk 30:2, Zec 1:14, Zec 1:17, Luk 9:60
+- m \bአውጁ → ዐውጁ (one spelling: ዐወጀ): 3: Isa 48:20, Jer 31:10, Jer 50:2
+- m \bአወጁ\b → ዐወጁ (one spelling: ዐወጀ): 1: Act 13:5
+- m \bአወጅሁ → ዐወጅሁ (one spelling: ዐወጀ): 1: Ezk 31:15
+- m \bአውጃለሁ → ዐውጃለሁ (one spelling: ዐወጀ): 1: Jer 34:17
+- m \bዐዝነው → አዝነው (one spelling: አዘነ): 1: Gen 40:6
+- m \bዐዘ([ነኑ])\b → አዘ\1 (one spelling: አዘነ): 5: Gen 6:6, Gen 34:7, Gen 37:34, Gen 40:7, Exo 33:4
+- m \bዐጠረ\b → አጠረ (one spelling: አጠረ): 1: Lam 3:7
+- m \bዐናት\b → አናት (one spelling: አናት): 2: 2Sa 14:25, Psa 68:21
+- m ዐንካሳ → አንካሳ (one spelling: አንካሳ): 1: Lev 21:18
+- m \bዐፈሩ\b → አፈሩ ("were ashamed": አፈረ (ዐፈር is "dust")): 2: Job 6:20, Luk 13:17
+- m \bዐጣሁ → አጣሁ (one spelling: አጣ): 1: Psa 102:7
+- m \bዐጥቶ\b → አጥቶ (one spelling: አጣ): 1: Psa 109:24
+- m በአውድማ → በዐውድማ (one spelling: ዐውድማ): 1: Job 39:12
+- m \bአቀበት → ዐቀበት (one spelling: ዐቀበት): 1: 2Ch 20:16
+- m \bአቅሙ\b → ዐቅሙ (one spelling: ዐቅም): 1: Ezk 46:7
+- m \bአረፋ → ዐረፋ (one spelling: ዐረፋ (foam)): 2: Psa 46:3, Psa 75:8
+- m \bአርፎ\b → ዐርፎ (one spelling: ዐረፈ): 1: Hab 2:5
+- m \bአርደህ → ዐርደህ (one spelling: ዐረደ): 1: Gen 43:16
+- m \bአመዱን → ዐመዱን (one spelling: ዐመድ): 1: Num 4:13
+- m ብልሆች → ብልኆች (one spelling: ብልኅ): 1: Jer 4:22
+- m \bዐለምሁ → አለምሁ (one spelling: አለመ (dream)): 1: Jdg 7:13
+- m \bአውቃችሁ → ዐውቃችሁ (one spelling: ዐወቀ): 1: 1Sa 23:23
+- m \bአውቃለሁን → ዐውቃለሁን (one spelling: ዐወቀ): 2: 2Sa 7:7, 1Ch 17:6
+- m እህቷ → እኅቷ (one spelling: እኅት): 2: Jer 3:7, Jer 3:10
+- m የሰርግ\b → የሠርግ (one spelling: ሠርግ): 1: Psa 78:63
+- m \bበይ\b → በዪ (feminine imperative, one spelling): 6: Psa 66:1, Psa 98:4, Psa 100:1, Isa 54:1, Zep 3:14, Gal 4:27
+- m አህያይቱ → አህያዪቱ (one spelling): 1: 2Ki 4:24
+- m (እውነተኛ|አውራጃ|ችኛ|እቴጌ)ይቱ → \1ዪቱ (one spelling of the feminine article): 7: 1Ki 3:22, 1Ki 3:23, 2Ki 10:13, Ezr 2:1, Neh 7:6, Heb 8:2, Heb 9:24
+- m ይከናወንላችሁማል → ይከናወንላችኋልም (archaic form): 1: 2Ch 20:20
+- m ቀድሰናቸውማል → ቀድሰናቸዋልም (archaic form): 1: 2Ch 29:19
+- m \bስለሆን → ስለ ሆን (word division): 1: Isa 43:4
+- m \bስለሆነ\b → ስለ ሆነ (word division): 1: Isa 60:9
+- m \bስለማንኛውም → ስለ ማንኛውም (word division): 1: 2Ch 8:15
+- m \bወደነበ → ወደ ነበ (word division): 2: 2Ki 18:14, Ezk 42:1
+- m \bወደቀሩት → ወደ ቀሩት (word division): 1: 1Ch 13:2
+- m \bወደተባለችው → ወደ ተባለችው (word division): 1: Jdg 19:10
+- m \bእስቲ\b → እስኪ (one spelling: እስኪ): 11: Jdg 12:6, Job 1:11, Job 2:5, Job 5:1, Job 8:8, Job 12:7, Job 17:10, Job 40:10, Ecc 2:1, 1Co 1:26, Gal 4:21
+- m \bአቅፌ → ዐቅፌ (one spelling: ዐቀፈ): 1: Isa 46:3
+- m \bዐናቱ → አናቱ (one spelling: አናት): 1: Psa 7:16
+- m \bይህቺ → ይህች (one form of "this"): 1: Jdg 15:2
+- m ጎጆአቸው → ጎጇቸው (joined ending (glossary 8)): 1: Isa 60:8
+- m Num 11:1: በመካከላቸው ነደደች፤ የሰፈሩንም ዳርቻ በላች። → በመካከላቸው ነደደ፤ የሰፈሩንም ዳርቻ በላ። (fire is masculine everywhere else)
+- m Num 11:3: ስለ ነደደች → ስለ ነደደ (fire masculine)
+- m Num 16:35: እሳት ወጣች፤ → እሳት ወጣ፤ (fire masculine)
+- m Num 16:35: መቶ አምሳ ሰዎች በላች። → መቶ አምሳ ሰዎች በላ። (fire masculine)
+- m 1Ki 18:38: እሳት ወደቀች፤ → እሳት ወደቀ፤ (fire masculine)
+- m 1Ki 18:38: ዐፈሩን በላች፤ → ዐፈሩን በላ፤ (fire masculine)
+- m 1Ki 18:38: የነበረውን ውሃ ላሰች። → የነበረውን ውሃ ላሰ። (fire masculine)
+- m 2Ki 1:10: ከሰማይ ትውረድ፤ አንተንና አምሳ ሰዎችህንም ትብላ» → ከሰማይ ይውረድ፤ አንተንና አምሳ ሰዎችህንም ይብላ» (fire masculine)
+- m 2Ki 1:10: ከሰማይ ወርዳ እርሱንና አምሳ ሰዎቹን በላች። → ከሰማይ ወርዶ እርሱንና አምሳ ሰዎቹን በላ። (fire masculine)
+- m 2Ki 1:12: ከሰማይ ትውረድ፤ አንተንና አምሳ ሰዎችህንም ትብላ» → ከሰማይ ይውረድ፤ አንተንና አምሳ ሰዎችህንም ይብላ» (fire masculine)
+- m 2Ki 1:12: ከሰማይ ወርዳ እርሱንና አምሳ ሰዎቹን በላች። → ከሰማይ ወርዶ እርሱንና አምሳ ሰዎቹን በላ። (fire masculine)
+- m 2Ki 1:14: እሳት ከሰማይ ወርዳ → እሳት ከሰማይ ወርዶ (fire masculine)
+- m 2Ki 1:14: ሰዎቻቸውን በላች፤ → ሰዎቻቸውን በላ፤ (fire masculine)
+- m Psa 21:9: እሳትም ትበላቸዋለች። → እሳትም ይበላቸዋል። (fire masculine)
+- m Pro 20:1: በእርሱ የሚስት ሁሉ ጥበበኛ አይደለም። → በእርሱ የሚስት ማንም ጥበበኛ አይደለም። ("not everyone who errs is wise" for "no one")
+- M Isa 33:20: ገመዷም ሁሉ አይበጠስም። → ከገመዶቿም አንድ እንኳ አይበጠስም። ("not all her cords" for "none")
+- M Isa 54:17: የተሠራ መሣሪያ ሁሉ አይከናወንለትም፤ → የተሠራ ማንኛውም መሣሪያ አይሳካለትም፤ ("not every weapon" for "no weapon")
+- m Ezk 31:8: አትክልት ስፍራ ያለ ዛፍ ሁሉ በውበት አልመሰለውም። → አትክልት ስፍራ ያለ ማንኛውም ዛፍ በውበት አልመሰለውም። ("not all" for "none")
+- m Ezk 31:14: በውሃ ዳር የሚያድግ ዛፍ ሁሉ በርዝመቱ → በውሃ ዳር የሚያድግ ማንኛውም ዛፍ በርዝመቱ ("not all" for "none")
+- m Ezk 44:21: የሚገባ ካህን ሁሉ የወይን ጠጅ → የሚገባ ማንኛውም ካህን የወይን ጠጅ ("not all" for "none")
+- m Jer 36:24: ንጉሡና ይህን ቃል ሁሉ የሰሙት አገልጋዮቹ ሁሉ አልፈሩም፤ → ንጉሡም ሆነ ይህን ቃል ሁሉ ከሰሙት አገልጋዮቹ ማንም አልፈሩም፤ ("not all his servants feared" for "none")
+- M 2Ki 20:5: ያነባኸውንም አየሁ፤ → ያፈሰስኸውንም እንባ አየሁ፤ (weep / read; as Isa 38:5 (same Hebrew))
+- M Isa 52:15: ሰምተው የማያውቁትንም ይረዳሉ። → ሰምተው የማያውቁትንም ያስተውላሉ። (understand / help: ይረዳሉ is also "they will help")
+- m Isa 26:11: ቅናት አይተው ይፈሩ፤ → ቅናት አይተው ኀፍረት ይያዛቸው፤ (be ashamed / be afraid, as Psa 31:17)
+- m Jer 17:18: አሳዳጆቼ ይፈሩ፤ → አሳዳጆቼን ኀፍረት ይያዛቸው፤ (be ashamed / be afraid, as Psa 31:17)
+- m Ezk 36:10: የፈረሱትም ይሠራሉ። → የፈረሱትም ይታነጻሉ። (be built / work)
+- m Deu 13:16: ዳግመኛ አትሠራም። → ዳግመኛ አትታነጽም። (be built / work, of a city)
+- m 2Ch 18:34: ፀሐይም በምትጠልቅበት → ፀሐይም በሚጠልቅበት (sun masculine)
+- m Jer 15:9: ፀሐይዋ ትጠልቃለች፤ → ፀሐይዋ ይጠልቃል፤ (sun masculine)
+- m Ezk 12:7: ፀሐይ እንደ ጠለቀች → ፀሐይ እንደ ጠለቀ (sun masculine)
+- m Ezk 12:4: ፀሐይ ስትጠልቅ → ፀሐይ ሲጠልቅ (sun masculine)
+- M Isa 5:17: የሰቡትን ሰዎች ፍርስራሾች ይበላሉ። → በሰቡት ሰዎች ፍርስራሾች መካከል ይመገባሉ። (heard "strangers will eat the ruins")
+- m Jer 21:14: በአካባቢዋ ያለ ሁሉ በእርሱ ይበላል። → እርሱም በአካባቢዋ ያለውን ሁሉ ይበላል። (eat / be eaten; the fire eats, as 50:32)
+- m Lev 6:23: ይቃጠል፤ አይበላም።» → ይቃጠል፤ ማንም አይብላው።» (eat / be eaten (አይበላም is also "it does not eat"))
+- m Lev 19:23: ያልተገረዘ ይሁን፤ አይበላም። → ያልተገረዘ ይሁን፤ አትብሉት። (eat / be eaten)
+- m Ezr 4:5: በገንዘብ አማካሪዎችን ይገዙባቸው ነበር። → አማካሪዎችን በዋጋ ይቀጥሩባቸው ነበር። (buy / hire, as Neh 6:12; 13:2)
+- m Jos 5:12: መናው ቀረ፤ → መናው ተቋረጠ፤ (cease / remain)
+- M Isa 25:2: የባዕዳን ግንብ ከተማ መሆኑ ቀረ፤ → የባዕዳን ግንብ ከእንግዲህ ከተማ አይሆንም፤ (cease / remain: heard "remained a city")
+- M Deu 4:38: አንተን አግብቶ → አንተን አስገብቶ (bring in / marry)
+- M Deu 6:10: ምድር ሲያገባህ፣ → ምድር ሲያስገባህ፣ (bring in / marry)
+- M Deu 7:1: አምላክህ ሲያገባህ፣ → አምላክህ ሲያስገባህ፣ (bring in / marry)
+- m Deu 7:26: ወደ ቤትህ አታግባ፤ → ወደ ቤትህ አታስገባ፤ (bring in / marry)
+- m Deu 21:12: ወደ ቤትህ አግባት፤ → ወደ ቤትህ አስገባት፤ (bring in / marry)
+- m Deu 22:2: ወደ ቤትህ አግባው፤ → ወደ ቤትህ አስገባው፤ (bring in / marry)
+- M Deu 26:9: ወደዚህ ስፍራ አገባን፤ → ወደዚህ ስፍራ አስገባን፤ (bring in / marry)
+- m Mat 6:13: ወደ ፈተና አታግባን፤ → ወደ ፈተና አታስገባን፤ (bring in / marry; one verb with the whole Bible)
+- m Luk 11:4: ወደ ፈተናም አታግባን፤ → ወደ ፈተናም አታስገባን፤ (the same, as Mat 6:13)
+- m Mrk 7:33: በጆሮዎቹ ውስጥ አገባ፤ → በጆሮዎቹ ውስጥ አስገባ፤ (put in / marry)
+- M Luk 22:54: ሊቀ ካህናቱም ቤት አገቡት፤ → ሊቀ ካህናቱም ቤት አስገቡት፤ (bring in / marry ("they married him"))
+- m Jhn 20:25: ምልክት ካላገባሁ፣ → ምልክት ካላስገባሁ፣ (put in / marry)
+- m Jhn 20:25: በጎኑ ካላገባሁ → በጎኑ ካላስገባሁ (put in / marry)
+- m Jhn 20:27: በጎኔ አግባ፤ → በጎኔ አስገባ፤ (put in / marry)
+- m Hos 1:7: የማድናቸው በቀስት → ይህንም የማደርገው በቀስት (save / hunt, beside "bow")
+- m Neh 9:38: እንጽፈውማለን፤ → እንጽፈዋለንም፤ (archaic form)
+- m Deu 28:39: ትንከባከባቸውማለህ፤ → ትንከባከባቸዋለህም፤ (archaic form)
+- m Jer 49:25: እንዴት ሳትተው ቀረች! → እንዴት ያልተተወች ሆነች! (heard "without leaving"; passive "not forsaken")
+- m Dan 11:34: በጥቂት እርዳታ ይረዳሉ፤ → ጥቂት እርዳታ ያገኛሉ፤ (help / be helped)
+- m Deu 32:27: በስሕተት እንዳይረዱ፣ → ነገሩን እንዳያጣምሙ፣ (understand / be helped: heard "lest they be helped by mistake")
+- M Jdg 11:33: እጅግ ታላቅ በሆነ አመታት መታቸው። → እጅግ ታላቅ በሆነ ጥፋት መታቸው። ("blow" heard as "years" (ዓመታት))
+- M Jdg 15:8: በታላቅ አመታት መታቸው፤ → በታላቅ ጥፋት መታቸው፤ ("blow" heard as "years")
+- m Lev 4:3: በደለኛ በሚያደርግ ኃጢአት ኃጢአት ቢሠራ፣ → በደለኛ በሚያደርግ መንገድ ኃጢአት ቢሠራ፣ (one word twice running)
+- m Jos 5:3: ‹የሸለፈቶች ኮረብታ› → «የሸለፈቶች ኮረብታ» (outer marks outside speech)
+- M 1Ch 22:18: በእግዚአብሔርና በሕዝቡ ፊት ተገዝታለች። → በእግዚአብሔርና በሕዝቡ ፊት በሥልጣን ሥር ሆናለች። (subdued / bought, as Num 32:22)
+- m ዐምዶ → ዓምዶ (one spelling: ዓምድ): 5: Jol 2:30, Amo 9:1, Zep 2:14, Gal 2:9, Rev 10:1
+- m Jhn 10:35: «አማልክት» ካላቸው → ‹አማልክት› ካላቸው (inner marks inside speech)
+- m 1Ch 15:11: ዓሚናዳብን ጠርቶ → ዓሚናዳብን ጠርቶ፣ (verse ended without a mark)
+- m 2Ch 20:5: መካከል ቆሞ → መካከል ቆሞ፣ (verse ended without a mark)
+- m 2Ch 28:12: ላይ ተነሥተው → ላይ ተነሥተው፣ (verse ended without a mark)
+- m 2Ch 34:12: የሠለጠኑት ሌዋውያን ሁሉ → የሠለጠኑት ሌዋውያን ሁሉ፣ (verse ended without a mark)
+- m Pro 25:7: ዐይኖችህ ያዩትን → ዐይኖችህ ያዩትን፣ (verse ended without a mark)
+- M Exo 5:16: ባሪያዎችህ ይመታሉ፤ → ባሪያዎችህ ይደበደባሉ፤ (strike / be struck: heard "your servants strike")
+- m Jer 18:21: በጦርነት በሰይፍ ይመቱ። → በጦርነት በሰይፍ ተመትተው ይውደቁ። (strike / be struck)
+- m Deu 28:32: ለሌላ ሕዝብ ይሰጣሉ፤ → ለሌላ ሕዝብ ተላልፈው ይሰጣሉ፤ (give / be given)
+- M 2Ch 18:14: በእጃችሁ ይሰጣሉ» → በእጃችሁ ተላልፈው ይሰጣሉ» (give / be given)
+- m Jer 34:3: በእጁም ትሰጣለህ፤ → በእጁም ተላልፈህ ትሰጣለህ፤ (give / be given)
+- m Jer 37:17: በባቢሎን ንጉሥ እጅ ትሰጣለህ» → በባቢሎን ንጉሥ እጅ ተላልፈህ ትሰጣለህ» (give / be given)
+- m Jer 38:3: ጦር እጅ ትሰጣለች፤ → ጦር እጅ ተላልፋ ትሰጣለች፤ (give / be given)
+- m Jer 38:18: በከለዳውያን እጅ ትሰጣለች፤ → በከለዳውያን እጅ ተላልፋ ትሰጣለች፤ (give / be given)
+- m Dan 11:11: በደቡብ ንጉሥ እጅ ይሰጣል። → በደቡብ ንጉሥ እጅ ተላልፎ ይሰጣል። (give / be given)
+- m 2Ki 6:33: እግዚአብሔርን ለምን እጠብቃለሁ?» → እግዚአብሔርን ለምን እጠባበቃለሁ?» (wait for / guard)
+- M Psa 33:20: ነፍሳችን እግዚአብሔርን ትጠብቃለች፤ → ነፍሳችን እግዚአብሔርን ትጠባበቃለች፤ (wait for / guard: heard "our soul guards the LORD")
+- M Psa 59:9: አንተን እጠብቃለሁ፤ → አንተን እጠባበቃለሁ፤ (wait for / guard: heard "I will guard you", said to God)
+- m Psa 130:5: ቃሉንም እጠብቃለሁ። → ቃሉንም ተስፋ አደርጋለሁ። (hope in his word / keep his word)
+- M Psa 130:6: ነፍሴ ጌታን ትጠብቃለች። → ነፍሴ ጌታን ትጠባበቃለች። (wait for / guard)
+- m Psa 104:27: ሁሉም አንተን ይጠብቃሉ። → ሁሉም አንተን ይጠባበቃሉ። (wait for / guard)
+- m Psa 145:15: አንተን ይጠብቃሉ፤ → አንተን ይጠባበቃሉ፤ (wait for / guard)
+- m Isa 5:2: እንዲያፈራ ጠበቀ፤ → እንዲያፈራ ተስፋ አደረገ፤ (look for / guard; one verb with 5:7 (same Hebrew))
+- m Isa 59:11: ድነትን እንጠብቃለን፤ → ድነትን እንጠባበቃለን፤ (wait for / keep)
+- M Lam 4:17: ሕዝብን ጠበቅን። → ሕዝብን ተጠባበቅን። (wait for / guard: heard "we guarded a nation")
+- m Job 32:11: ቃሎቻችሁን ጠበቅሁ፤ → ቃሎቻችሁን ተጠባበቅሁ፤ (wait for / keep (your words))
+- m Isa 5:4: ፍሬ እንዲያፈራ ስጠብቅ፣ → ፍሬ እንዲያፈራ ተስፋ ሳደርግ፣ (look for / guard; one verb with 5:2, 7)
+- m Hab 2:3: ቢዘገይም ጠብቀው፤ → ቢዘገይም ተጠባበቀው፤ (wait for / guard)
+- m Jdg 5:30: አንዲት ሴት ልጅ ወይም ሁለት ሴቶች ልጆች፣ → አንዲት ልጃገረድ ወይም ሁለት ልጃገረዶች፣ (girl / daughter)
+- m Isa 64:4: ካንተ ሌላ፣ → ከአንተ ሌላ፣ (spoken contraction)
+- m Jer 22:17: ያንተ ዐይንና ልብ → የአንተ ዐይንና ልብ (spoken contraction)
+- m 1Sa 7:10: በእስራኤልም ፊት ድል ሆኑ። → በእስራኤልም ፊት ተሸነፉ። ("victory" heard first, as 1Ki 8:33)
+- m 2Sa 2:17: አገልጋዮች ፊት ድል ሆኑ። → አገልጋዮች ፊት ተሸነፉ። (the same)
+- m 2Sa 18:7: አገልጋዮች ፊት ድል ሆኑ፤ → አገልጋዮች ፊት ተሸነፉ፤ (the same)
+- m Mat 19:14: «ልጆቹን ተዋቸው፤ → «ልጆቹን ተዉአቸው፤ (said to several: plural, as Act 5:38)
+- m Mrk 10:14: ይምጡ፤ ተዋቸው፤ → ይምጡ፤ ተዉአቸው፤ (the same)
+- m Luk 18:16: ይምጡ፤ ተዋቸው፤ → ይምጡ፤ ተዉአቸው፤ (the same)
+- m Mat 15:14: ተዋቸው፤ እነርሱ → ተዉአቸው፤ እነርሱ (the same)
+- m Mat 13:30: አብረው ይደጉ፤ ተዋቸው። → አብረው ይደጉ፤ ተዉአቸው። (the same)
+- m Mrk 14:6: «ተዋት፤ ለምን ታስቸግሯታላችሁ? → «ተዉአት፤ ለምን ታስቸግሯታላችሁ? (the same)
+- M Jer 6:7: የውሃ ጉድጓድ ውሃውን እንደሚያፈልቅ፣ እርሷም ክፋቷን ታፈልቃለች፤ → የውሃ ጉድጓድ ውሃውን ሁልጊዜ አዲስ አድርጎ እንደሚያቆይ፣ እርሷም ክፋቷን ሁልጊዜ አዲስ አድርጋ ታቆያለች፤ (the Hebrew, as the ESV: a well keeps its water fresh (not "gushes"); one verb twice, and no hot water)
+- B Num 16:1: የሌዊ ልጅ፣ የቀዓት ልጅ፣ የይጽሃር ልጅ → የሌዊ ልጅ የቀዓት ልጅ የይጽሃር ልጅ (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Num 25:7: የአሮን ልጅ፣ የአልዓዛር ልጅ ፊንሐስም → የአሮን ልጅ የአልዓዛር ልጅ ፊንሐስም (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Num 25:11: የአሮን ልጅ፣ የአልዓዛር ልጅ ፊንሐስ → የአሮን ልጅ የአልዓዛር ልጅ ፊንሐስ (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Num 27:1: የምናሴ ልጅ፣ የማኪር ልጅ፣ የገለዓድ ልጅ፣ የሔፌር ልጅ የሰለጰዓድ → የምናሴ ልጅ የማኪር ልጅ የገለዓድ ልጅ የሔፌር ልጅ የሰለጰዓድ (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B 2Sa 23:20: የጀግና ሰው ልጅ፣ የዮዳሄ ልጅ በናያስም → የጀግና ሰው ልጅ የዮዳሄ ልጅ በናያስም (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B 1Ch 9:19: የቆሬ ልጅ፣ የኤብያሳፍ ልጅ፣ የቆሬ ልጅ → የቆሬ ልጅ የኤብያሳፍ ልጅ የቆሬ ልጅ (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 32:12: ለማሕሴያ ልጅ፣ ለኔሪያ ልጅ ለባሮክ → የማሕሴያ ልጅ የኔሪያ ልጅ ለሆነው ለባሮክ (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 35:3: የሐባጻንያን ልጅ፣ የኤርምያስን ልጅ ያአዛንያን → የሐባጻንያ ልጅ የኤርምያስ ልጅ የሆነውን ያአዛንያን (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 36:11: የሳፋን ልጅ፣ የግማርያ ልጅ ሚካያም → የሳፋን ልጅ የግማርያ ልጅ ሚካያም (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 36:14: የኩሺን ልጅ፣ የስሌምያን ልጅ፣ የንታንያን ልጅ ይሁዲን → የኩሺ ልጅ የስሌምያ ልጅ የንታንያ ልጅ የሆነውን ይሁዲን (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 37:13: የሐናንያ ልጅ፣ የስሌምያ ልጅ ይሪያ → የሐናንያ ልጅ የስሌምያ ልጅ ይሪያ (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 39:14: ለሳፋን ልጅ፣ ለአኪቃም ልጅ ለጎዶልያስ → የሳፋን ልጅ የአኪቃም ልጅ ለሆነው ለጎዶልያስ (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 40:5: ወደ ሳፋን ልጅ፣ ወደ አኪቃም ልጅ ወደ ጎዶልያስ → የሳፋን ልጅ የአኪቃም ልጅ ወደ ሆነው ወደ ጎዶልያስ (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 40:9: የሳፋን ልጅ፣ የአኪቃም ልጅ → የሳፋን ልጅ የአኪቃም ልጅ (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 40:11: የሳፋንን ልጅ፣ የአኪቃምን ልጅ ጎዶልያስንም → የሳፋን ልጅ የአኪቃም ልጅ የሆነውን ጎዶልያስንም (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 41:1: የኤሊሳማዕ ልጅ፣ የንታንያ ልጅ → የኤሊሳማዕ ልጅ የንታንያ ልጅ (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 41:2: የሳፋንን ልጅ፣ የአኪቃምን ልጅ ጎዶልያስን → የሳፋን ልጅ የአኪቃም ልጅ የሆነውን ጎዶልያስን (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 43:6: ከሳፋን ልጅ፣ ከአኪቃም ልጅ ከጎዶልያስ → የሳፋን ልጅ የአኪቃም ልጅ ከሆነው ከጎዶልያስ (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Jer 51:59: የማሕሴያ ልጅ፣ የኔሪያ ልጅ ስራያ → የማሕሴያ ልጅ የኔሪያ ልጅ ስራያ (comma after the grandfather's name made him the father; the chain now reads as one line of descent)
+- B Num 36:1: የምናሴ ልጅ፣ የማኪር ልጅ፣ የገለዓድ ልጆች → የምናሴ ልጅ የማኪር ልጅ የገለዓድ ልጆች (comma made the grandfather the father)
+- B Dan 1:21: ንጉሥ ቂሮስ እስከ ነገሠበት እስከ መጀመሪያው ዓመት ድረስ → ንጉሥ ቂሮስ በነገሠ እስከ መጀመሪያው ዓመት ድረስ (heard as 'until Cyrus became king')
+- C Pro 12:4: ጠንካራ ሴት → ብርቱ ሴት (one wording with Rut 3:11)
+- C Pro 31:10: ጠንካራ ሴትን → ብርቱ ሴትን (one wording with Rut 3:11)
+
+## Settled
+- Deu 34:6: God stays named ("he buried him" is heard as Moses burying). 
+- Jer 6:7 follows "as a well keeps its water fresh".
+- A chain of grandfather, father and son has no commas before the name (Jer 40:5, Num 16:1); lists after the name keep them.
+- One wording for Ruth and Proverbs: ብርቱ ሴት.
+- "Wait for" ተጠባበቀ, "guard" ጠበቀ; "were defeated" ተሸነፉ; "bring in" አስገባ; "leave them alone" ተዉአቸው.
+- Sun, fire and kingdom are masculine; "none" is ማንኛውም / አንድም / ማንም with the negative.
+
+## Checked, nothing (more) to change
+- Numbers against the BSB, 66 books: the remaining differences are verse numbering, converted measures, or readings settled in the reviews.
+- Quotation marks balance and nest; no ። before a closing mark with the verb to come; no doubled word, sign or space left.
+- Shortest and longest verses against the source; words that occur once: no lost text, no typing slip left that the search can see.
+- Every look-alike pair in the task, each hit read in context; also weep/read, cease/remain, build/work, give/be given, strike/be struck, fear/be ashamed.
+- FINAL-TODO points: Psa 2:8; Isa 37:22; Jer 52:5; Jos 15:18; 1Ki 22:17; 2Ki 11:12; 14:13; 1Ki 14:26; Job 9:13; 26:12; 1Ch 22:18 stand as wanted.
+- My edits were compared with the text at the end: all stand, apart from a few that agents 1 and 2 reworded later in the same sense (Jdg 4 ጅረት, 2Ch 18 and 21 የሠረገላ አዛዦች).
+- tools/check.py: only 3Jn 1:15 and Rev 12:18 missing. tools/like.py: none of the verses I changed is too close; the flags in those books are lists, formulas and very short verses.
+
+## Left for others
+- shaphat, Ham, Rahab the monster, "remnant" and Lev 16 "the holy place" belong to agent 1.
+- The quotations in _reader-questions.md were checked against the text by tools/finalot/a3/q2.py. Run it again after any later change: it names each quotation that no longer stands.

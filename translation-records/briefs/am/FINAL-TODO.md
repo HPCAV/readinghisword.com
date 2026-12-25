@@ -1,0 +1,22 @@
+- Ham: familiar church form is ካም (names table has ሐም): a well-known man, so use the familiar form everywhere unless it clashes; fix _names.tsv.
+- 2Sa 22 = Psa 18 (F wrote first).
+- Rahab the sea monster: ራሃብ sounds like "famine" (ረኃብ); find a form that does not (e.g. ራሐብ/ራሓብ judged by ear, or the glossary's choice), same in Job, Psa, Isa; not Rahab of Jericho.
+- Gender of መንፈሴ ("my spirit"): one rule in Job, Psalms and elsewhere.
+- Compare 2Ch 18; 20:31-37; 21-28; 32-36 with 1Ki 22 and 2 Kings (written without seeing each other). 2Ch 34:22 Tokhath/Tikvah name.
+- 2Ki 18-20 = Isa 36-39 (G first).
+- 2Ki 24-25 = Jer 39, 52 (H first). 2Ch 32-36 to compare with 2Ki 18-25 (review D log).
+- Ham ካም: still ሐም in 1Ch 1:4, 8; 4:40; Psa 78:51; 105:23, 27; 106:22. 'judge' heard as condemn, 'rule' (ገዛ) heard as buy, 'slaughter' (አረደ/ረዳ) heard as help: search all books.
+- Repeats listed in _review_OT-G.md: search every section, NT too (አዳኝ/አዳኝ hunter/savior; በላ/ተበላ; ሥር/ሥራ; ቁርባን for offering in Malachi and elsewhere).
+- Lev 16 "the holy place" (the inner room): ቅድስት is the OUTER room in Heb 9:2. Find a wording for haqqodesh in Lev 16 that cannot be taken for the outer room.
+- Lev second look found: active heard for passive; doer missing; look-alike words (ልጅ/ልጃገረድ, መከር/መከራ harvest/tribulation; ታላቅ ወንድም). Search all books.
+- ሥጋት/ስጋት mixed; Ezk 48 tribe formula worded three ways.
+- Pro 12:4, 31:10: ብርቱ ሴት as Rut 3:11. ፀሐይ masculine: one feminine verb each in Gen, Ezk, 2Ch. Misspelled አምላካችሁ (55 in B): search all; doubled prefixes/endings.
+- From review C: Isa 37:22, Jer 52:5, Psa 2:8 (see _review_OT-C.md); 2Sa 22:29, 32 against Psa 18; አገባ (married/brought in); መንግሥት masculine.
+- From the listener of Deu/Jos: Num 14:42 (እንዳትመቱ), 2Ki 5:7 (የማድን), Lev 6:23 and 19:23 (አይበላም): strike/be struck, eat/be eaten.
+- Deu 34:6: the Hebrew has only "he buried him". Keep "he" if a hearer understands God from verse 5; name God only if it would be misheard.
+- Jer 6:7: follow the Hebrew as the ESV does (a well keeps its water fresh/cool), not the BSB's 'gushes'. More pairs: weep/read; ይቀራል cease/remain.
+- 'old/new self', 'inner self' = ሰውነት: may be heard as 'body' (Rom 6:6): put it among the reader questions.
+- Job 9:13, 26:12: the listener ADDED 'the dragon' beside Rahab: not in the Hebrew. Take it out, and cure the mishearing by the spelling of the name (Rahab point above), the same in Psa 87:4, 89:10, Isa 30:7, 51:9. Psa 49:14, 106:41: rule/buy.
+- Jos 15:18 'from her father a field' (heard 'from her father's field'), same as Jdg 1:14; 1Ch 22:18 ተገዝታለች heard 'bought'.
+- 'Remnant' ቅሬታ now usually means 'grievance': choose ቀሪዎች / ትሩፋን by glossary and unify (NT Rom 9, 11 too). Seth ሴት is the church form: keep (ሤት if it helps). _glossary.md radah: ሠለጠነ, not ገዛ.
+- Isa 7:14 and Mat 1:23 are too close to known wording (.93): agent 2 recomposes both together from the Hebrew and Greek (virgin ድንግል stays).

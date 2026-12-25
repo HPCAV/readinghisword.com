@@ -1,0 +1,9 @@
+# Section G decisions (Isa Dan Hos Jol Amo Oba Jon Mic Nam Hab Zep Hag Zec Mal)
+
+**Text.** Isa 19:18 የጥፋት ከተማ. Isa 28:16 አይሸበርም. Isa 48:16 the Lord GOD and his Spirit have sent me. Isa 52:15 ይረጫል. Isa 66:19 Hebrew Pul ፉል, not Put. Dan 9:25 seven weeks and sixty-two weeks, to መሲሕ. Hos 7:14 gash themselves; 13:9, 14:2 Hebrew; 13:14 "where". Amo 5:26 ሲኩት, ኪዩን. Zec 5:6 their iniquity. Zec 9:1 the LORD's eye is on mankind. Zec 11:7, 11 "poor of the flock" as the Hebrew, not "sheep traders". Zec 12:10 "me, whom they pierced". Zec 13:6 between your hands. Zec 14:5 "with him" (review: ESV and BSB both). Zec 14:6 cold and frost. Zec 14:21 Canaanite, not trader. Mal 2:12 "him who wakes and him who answers". Mal 2:15 "made them one, with a portion of the Spirit" (review: ESV and BSB). Mal 2:16 እግዚአብሔር ... መፋታትን እንደሚጠላ ይናገራል.
+
+**Daniel.** Officials 3:2 ሳትራፖች፣ ሹማምንት፣ አገረ ገዥዎች፣ አማካሪዎች፣ የግምጃ ቤት ኃላፊዎች፣ ፈራጆች፣ ዳኞች; sarekhin የበላይ አስተዳዳሪዎች. ማኔ፣ ቴቄል፣ ፋርሲን; ፋሬስ. Ancient of Days በዘመናት የሸመገለው. Watcher ጠባቂ. Seven times ሰባት ዘመናት. Time, times, half a time ለዘመን፣ ለዘመናትና ለዘመን እኩሌታ. Beautiful land ውብዪቱ ምድር.
+
+**Names and signs.** Lo-Ruhamah ሎ ሩሐማ, Lo-Ammi ሎ ዓሚ; ishi, baali (Hos 2:16) ባሌ, በኣሌ. Hephzibah, Beulah (Isa 62:4) translated. Gad, Meni (Isa 65:11) ጋድ, ምኒ. Aiath = ጋይ. Michmash ማክማስ (table), Calno ካልኖ, Achzib አክዚብ, Moreshite ሞሬሴታዊ. Topheth (Isa 30:33) የማቃጠያው ስፍራ. Pleiades and Orion ፕሊያዲስና ኦሪዮን. Azal (Zec 14:5) አጼል. Tobijah (Zec 6) ጦብያ. Chislev ክስሌው. Shebat ስባጥ. Staffs (Zec 11) ሞገስ, አንድነት.
+
+**Terms.** Yehudit (Isa 36) በአይሁድ ቋንቋ, Aramit በሶርያ ቋንቋ. anakh, the tin stone (Zec 4:10) ቱንቢ. massa የትንቢት ቃል; massa devar YHWH (Zec 9:1; 12:1; Mal 1:1) የትንቢት ቃል። then the word of the LORD. I am against you እነሆ፣ እኔ በ...ላይ ተነሥቻለሁ. blight and mildew ዋግና አረማሞ. cherem (Zec 14:11; Mal 4:6) ለጥፋት መለየት. "Seek the favour of the LORD" (Zec 7–8) በእግዚአብሔር ፊት ሞገስን መለመን. Hag 2:16 has no unit in the Hebrew: መስፈሪያ, ማድጋ. bene hayyitshar (Zec 4:14) በዘይት የተቀቡ. signet የማኅተም ቀለበት. bagad (Mal 2) ከዳ.
