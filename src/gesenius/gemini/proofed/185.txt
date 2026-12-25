@@ -1,0 +1,41 @@
+=== LEAF 185 ===
+@@ cont | ? | ? | I. גָּזַל
+<p>Egyptian;” 1 Ch. 11:23; Job 24:9, “they <span class="sp">pluck</span> the orphan from the mother's breast;” Gen. 31:31. “I feared lest thou wouldst <span class="sp">take</span> thy daughters <span class="sp">away</span> from me,” Deu. 28:31. Used of the carrying off of women, Jud. 21:23. In an applied sense, Job 24:19, צִיָּה גַם־חֹם יִגְזְלוּ מֵימֵי־שֶׁלֶג “drought and heat <span class="sp">take away</span> the snow water,” i. e. they absorb, drink up. It is more often used—(<i>b</i>) of one who <i><span class="sp">takes</span> to <span class="sp">himself</span>, <span class="sp">claims</span> for <span class="sp">himself</span></i> (an sich reißen) the goods of another by injustice of any kind, Job 20:19; 24:2; Mic. 2:2; especially used of the more powerful who takes for himself the goods of the weaker, whether by violence or by fraud, Levit. 5:23; Jer. 21:12; 22:3.</p>
+<p>(3) with acc. of person, <i>to <span class="sp">despoil</span></i> any one—(<i>a</i>) properly, Jud. 9:25; Ps. 35:10.—(<i>b</i>) by fraud and injustice, i. q. עָשַׁק. Lev. 19:13; Pro. 22:22; 28:24. Part. pass. גָּזוּל Deu. 28:29.</p>
+<p><span class="sc">Niphal</span> pass. <i>to be <span class="sp">taken away</span></i>, used of sleep, Pro. 4:16.</p>
+<p>[The derivatives follow presently.]</p>
+@@ new | ? | ? | II. גָּזַל
+<p>II. <b>גָּזַל</b> an unused root, i. q. Arab. جزل <i>to <span class="sp">chirp</span>, to <span class="sp">coo</span></i>, of a dove. Hence גּוֹזָל.</p>
+@@ new | ? | ? | גָּזֵל
+<p><b>גָּזֵל</b> m. <i><span class="sp">rapine</span>, <span class="sp">robbery</span></i>, and concr. <i>goods obtained by <span class="sp">force</span> and <span class="sp">wrong</span></i>, Lev. 5:21; Isa. 61:8; גָּזַל גָּזֵל Eze. 22:29. Followed by a genitive, there twice occurs the form—</p>
+@@ new | ? | ? | גֵּזֶל
+<p><b>גֵּזֶל</b> id. Eze. 18:18; Ecc. 5:7.</p>
+@@ new | ? | ? | גְּזֵלָה
+<p><b>גְּזֵלָה</b> const. גְּזֵלַת (Isa. 3:14) id. גָּזַל גְּזֵלָה Eze. 18:7, 12. גְּזֵלַת הֶעָנִי goods taken away from the poor, Isa. 3:14.</p>
+@@ new | ? | ? | גָּזַם
+<p><b>גָּזַם</b> an unused root, pr. <i>to <span class="sp">cut off</span></i>, like the Arabic جَذَمَ and جَزَمَ (whence جَزْمٌ <i>Jesm</i>, the cutting off of a syllable); compare under the root גָּזַז. In the use of Hebrew language it is applied to the signification of <i><span class="sp">cutting off</span>, <span class="sp">devouring</span></i>, like the kindred כָּסַם, כִּרְסֵם (compare גָּזַר No. 3); whence—</p>
+@@ new | ? | ? | גָּזָם
+<p><b>גָּזָם</b> m. <i>a species of <span class="sp">locust</span></i>, so called from its eating off; like חָסִיל. Joel 1:4; 2:25; Amos 4:9; Targ. זָחֲלָא <i>a <span class="sp">creeping</span></i> locust, without wings. Syriac ܙܳܚܽܘܠܳܐ, which Lexicographers explain, <i>a <span class="sp">locust</span> without wings</i>; comp. መስጠ: to pull in pieces; مشط to comb, both from the idea of plucking. LXX. κάμπη. Vulg. <i>eruca</i>. [“See Credner on Joel loc. cit.”]</p>
+@@ new | ? | ? | גַּזָּם
+<p><b>גַּזָּם</b> (“<span class="sp">eating up</span>”), [<i>Gazzam</i>], pr. n. of a man, Ezr. 2:48; Neh. 7:51.</p>
+@@ new | ? | ? | גִּזֹנִי
+<p><b>גִּזֹנִי</b> see גִּזֹה.</p>
+@@ new | ? | ? | גָּזַע
+<p><b>גָּזַע</b> an unused root, i. q. גָּדַע No. 1, <i>to <span class="sp">cut down</span> a</i> tree. Compare جدع Conj. II. and جزع I. II. to cut, to prune; VIII. to cut wood from a tree. Hence—</p>
+@@ new | ? | ? | גֶּזַע
+<p><b>גֶּזַע</b> m. with suff. גִּזְעוֹ <i>the <span class="sp">trunk</span> of a <span class="sp">felled tree</span></i>, Job 14:8; hence, <i>any <span class="sp">trunk</span></i>, Isa. 11:1; and even that of a tree newly planted, and putting forth its first roots, Isa. 40:24. Arabic جِذْعٌ the trunk of a palm; Syr. ܓܶܕܡܳܐ a trunk, a slender stem.</p>
+@@ new | ? | ? | גָּזַר
+<p><b>גָּזַר</b> fut. יִגְזֹר (see No. 3), and יִגְזַר (No. 4).</p>
+<p>(1) <span class="sc">to cut, to divide</span>, 1 Ki. 3:25, 26; Ps. 136:13. (Arab. جَزَرَ to cut off; Syr. ܓܙܰܪ to cut away, around. Comp. the remark on גָּזַז, גָּדַד. Especially related are קָצַר, כָּזַר, كسر; and with the letters transposed, גָּרַז, קָרַץ, כָּרַת.)</p>
+<p>(2) <i>to <span class="sp">cut down wood</span></i>, 2 Ki. 6:4. See מִגְזָרָה, and גַּרְזֶן an axe, from the kindred גָּרַז.</p>
+<p>(3) <i>to <span class="sp">eat up</span>, to <span class="sp">devour</span></i>, from the idea of cutting food, see בָּרָא No. 4, and בָּרָה No. 2. So fut. O. Isa. 9:19, used there of the slaughter of war. Arab. جرز to eat quickly, to slaughter, to kill.</p>
+<p>(4) <i>to <span class="sp">decree</span>, to <span class="sp">decide</span>, to <span class="sp">constitute</span></i>, fut. A. Job 22:28; as גְּזַר, ܓܙܰܪ in Chaldee and Syriac, compare גְּזֵרָה.</p>
+<p>(5) intrans. <i>to <span class="sp">cut off</span>, to <span class="sp">fail</span></i>. Hab. 3:17, גָּזַר מִמִּכְלָה צֹאן “the sheep <span class="sp">fail</span> in the folds.” LXX. ἐξέλιπεν πρόβατα. (Arabic جزر specially used of water decreasing.)</p>
+<p><span class="sc">Niphal</span>—(1) pass. of Kal No. 4, <i>to be <span class="sp">decreed</span></i>, Est. 2:1.</p>
+<p>(2) <i>to be <span class="sp">separated</span>, excluded</i> [<i><span class="sp">cut off</span></i>]. 2 Ch. 26:21, כִּי נִגְזַר מִבֵּית יְהוָֹה “for he was <span class="sp">excluded</span> from the house of God.” Isa. 53:8, כִּי נִגְזַר מֵאֶרֶץ חַיִּים “he was <span class="sp">excluded</span> [<span class="sp">cut off</span>] from the land of the living.” Ps. 88:6.</p>
+<p>(3) <i>to be <span class="sp">taken away</span></i> [<i><span class="sp">cut off</span></i>], <i>to <span class="sp">perish</span></i>, Lam. 3:54. With a dat. pleon. Eze. 37:11, נִגְזַרְנוּ לָנוּ “we are <span class="sp">lost</span>.” (Arab. جَزَرَةٌ calamity, destruction.)</p>
+<p>Derivatives follow, except מִגְזָרָה.</p>
+@@ new | ? | ? | גְּזַר
+<p><b>גְּזַר</b> Ch.—(1) i. q. Heb. No. 1, <i>to <span class="sp">cut</span>, to <span class="sp">cut away</span></i>, see Ithpeal.</p>
+<p>(2) i. q. Heb. No. 4, <i>to <span class="sp">decree</span>, to <span class="sp">decide</span>, to <span class="sp">establish</span></i>, specially used of fate. Part. pl. גָּזְרִין pr. <i>the <span class="sp">deciders</span>, <span class="sp">determiners</span></i>, hence the Chaldee astrologers, who, from the position of the stars at the hou</p>
+=== END LEAF 185 ===
