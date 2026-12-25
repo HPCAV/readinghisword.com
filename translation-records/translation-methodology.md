@@ -200,3 +200,18 @@ Dick approved it at 7:32 p.m. Central. Twelve listeners read every verse in Swah
 - Commonest kinds, to search for in every language: unnamed subject; swapped subject and object; "from" heard as "and/with"; words with two senses (pepo wind/demon; kumwangukia strike/fall at the feet; msiiche fear/abandon; mtupu empty/naked; chungu heap/pot).
 - Usage: about 6.9 million tokens (estimate had been 3 to 4 million).
 - Records: LISTENER.md, LISTEN-FINAL.md, LISTEN-TEST.md and the logs, in translation-records/.
+
+### Second reading (approved by Dick at 8:39 p.m. Central)
+Eleven new readers, with the books split differently; a twelfth reread Romans, Galatians and Ephesians and compared every verse. Smaller batches, doubts written down before printing more, and one question for every pronoun: whom would a hearer take it to mean? One judge then checked every change and searched the whole Bible for repeats.
+
+| Check | Verses | Serious | Moderate | Minor |
+|---|---|---|---|---|
+| Second reading (all but Jeremiah and Ezekiel, already read twice) | about 28,500 | 43 | 115 | 16 |
+| Judge's search for repeats | whole Bible | 7 | 42 | 17 |
+| Second test: 65 new random chapters (seed 20261229) | 1,636 | 2 (0.12%) | 22 (1.3%) | 21 (1.3%) |
+
+- 296 verses changed; 953 since the first reading began.
+- Serious faults in the tests: 5 in 1,612, then 2 in 1,636. That suggests roughly 40 left in the whole Bible, anywhere from 5 to 140. The samples are too small to prove the drop, but the readings point the same way.
+- **A correction can do harm.** "Wa kweli" (heard as "true") became "tumetoka katika kweli" in 1 John 3:19, heard as "we have left the truth". Every change needs a second pair of eyes that hears it fresh.
+- Usage: about 5.7 million tokens (12.6 million for both readings).
+- Briefs: LISTENER2.md, HEAR2-FINAL.md, LISTEN-TEST2.md in translation-records/briefs/sw/.

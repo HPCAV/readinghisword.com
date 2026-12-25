@@ -1,0 +1,8 @@
+# After the second hearing: judge and repeats (one agent)
+Read README.md, LISTENER2.md, LISTEN-FINAL.md (agent 1's part), _glossary.md, _ot-terms.md, out/sw/_final_LISTEN-1.md, every out/sw/_review_HEAR2-*.md and _review_HEAR3-*.md, tools/listen2/_repeats.tsv and tools/listen2/R12.
+1. Judge every verse that differs from before_listen2/ against ORIG and the BSB: right, idiomatic, no larger than needed, no settled ruling broken. Added names only where a hearer would take the wrong person. Trim or restore the rest. Weigh specially: Luk 13:35 (the critical text has no "desolate"; the ESV reads "forsaken"), 1Ch 29:15 (ESV "there is no abiding"), Jas 5:20 (ambiguous "his soul": don't settle more than the ESV does), Heb 7:1, Hos 12:7, 12:14, Lev 16:2, 25:23, Rom/Gal/Eph all.
+2. Settle all of _repeats.tsv, in all books.
+3. Search the whole Bible, Jer and Ezk included, for the kinds this hearing found, and read the hits in context: negative + wowote/kabisa/milele ("never at all" for "not at any time/permanently"); object put first and heard as subject, above all king/priest names followed by a-/wa- verbs with -m-/-wa-; "akaondoka" (left/arose); "-tupa" (give us/throw); "kwa nini" (with what/why); "bila ... na"; "Naye/Akaingia/Akamwambia" opening a verse after another person was named last; "wake/yake" after two persons.
+4. notes.json and _reader-questions.md quotations match; tools/check.py; nothing else changed.
+Edits: load fresh, one verse, save at once. Log out/sw/_final_HEAR2.md. No agents, git, website or other Swahili Bible. Scratch tools/hear2final/. Final reply under 120 words: verses judged, trimmed, restored, repeats fixed by severity, anything unsettled.
+Also judge 'kutoa mbele ya' -> 'kabidhi' (Deu, by R3): right, and the same everywhere?
