@@ -716,3 +716,8 @@ html:lang(my) .masthead .brand-text { line-height: 1.7; }   /* as on the main si
 .ser-tr { display: inline; }
 .ser-tr summary { display: inline; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
 .ser-tr[open] summary { display: block; margin-top: 2px; }
+
+/* [NATCOMM] commentaries first written in the reader's language (site-map chat, Dec 25, 2026) */
+.comm-body .natc .nc-h, .pc-item .natc .nc-h { margin: .9em 0 .2em; color: var(--navy, #1f3a5f); }
+.comm-body .natc .nc-l, .pc-item .natc .nc-l { margin: .7em 0 .2em; }
+.comm-body .natc .nc-fn, .pc-item .natc .nc-fn { font-size: .85em; opacity: .85; }

@@ -203,7 +203,7 @@
       else al.hidden = true;
       return;
     }
-    if (isD43(cid) || isRashiTr(cid)) { al.hidden = true; return; }
+    if (isD43(cid) || isRashiTr(cid) || isNatc(cid)) { al.hidden = true; return; }
     al.href = "commentary.html#" + cid + "/" + curBook().slug + "/" + state.c;
     al.textContent = T("readXOn", (info && info.name) || T("thisComm"), curName() + " " + state.c);
     al.hidden = false;
@@ -279,6 +279,73 @@
   function d43Merge(ch) {
     if (!ch || ch.missing || ch.d43Done) return ch;
     return Promise.all(D43_LANGS.map(function (l) { return d43MergeOne(ch, l); })).then(function () { ch.d43Done = true; return ch; }, function () { return ch; });
+  }
+
+
+  /* ---------- [NATCOMM] Commentaries first written in the reader's language (site-map chat; Dick, Dec 25, 2026) ----------
+     Public-domain works first published in a site language, not translations: Lopukhin's Explanatory Bible (Russian,
+     1904–1913). Kept in data/nc/<id>/<book>/<chapter>.json as {"bi": book introduction (chapter 1), "ci": chapter
+     introduction, "v": {"<KJV verse>": html}, "r": {"<verse>": "c:v–v"}}, with data/nc/<id>/index.json = {book: [chapters]};
+     verse numbers already mapped to the KJV. Merged like the Door43 notes, but only for readers of that language (or a
+     reader who picked the work), so nobody else loads anything. To add one: build its folder and add it here. */
+  var NATC = [
+    { id: "lop", name: "Лопухин. Толковая Библия", author: "А. П. Лопухин и др.", lang: "ru",
+      license: "Общественное достояние (1904–1913)", natc: true }
+  ];
+  function isNatc(cid) { return NATC.some(function (c) { return c.id === cid; }); }
+  var natcIndex = {};
+  function natcChapters(id, slug) {
+    if (!natcIndex[id]) natcIndex[id] = getX("data/nc/" + id + "/index.json").then(function (x) { return x || {}; });
+    return natcIndex[id].then(function (ix) { return ix[slug] || []; });
+  }
+  function natcWanted() {
+    var ul = String(I18N.lang || "en").split("-")[0];
+    return NATC.filter(function (c) { return c.lang === ul || state.comm === c.id; });
+  }
+  function natcMergeOne(ch, nc) {
+    var cid = nc.id, slug = curBook().slug, wrap = function (h) { return '<div class="natc" lang="' + nc.lang + '">' + h + "</div>"; };
+    var rg = ch.verseOnly ? (ch.range || { c1: state.c, c2: state.c }) : { c1: ch.chapter || state.c, c2: ch.chapter || state.c };
+    return natcChapters(cid, slug).then(function (have) {
+      var cs = []; for (var c = rg.c1; c <= rg.c2; c++) if (have.indexOf(c) >= 0) cs.push(c);
+      if (!cs.length) return;
+      return Promise.all(cs.map(function (c) { return getX("data/nc/" + cid + "/" + slug + "/" + c + ".json").then(function (d) { return [c, d]; }); })).then(function (got) {
+        got.forEach(function (g) {
+          var c = g[0], d = g[1]; if (!d) return;
+          var vv = d.v || {}, rr = d.r || {};
+          var keys = Object.keys(vv).map(Number).sort(function (a, b) { return a - b; });
+          if (ch.verseOnly) {
+            ch.notes = ch.notes || {}; var list = ch.notes[cid] = ch.notes[cid] || [], seen = {};
+            (ch.verses || []).forEach(function (x) {
+              if ((x.c || c) !== c) return;
+              var k = null; keys.forEach(function (n) { if (n <= x.v) k = n; });
+              if (k === null || seen[k]) return;
+              var r = rr[k] || (c + ":" + k), m = /:(\d+)[–-](\d+)$/.exec(r), end = m ? +m[2] : k;
+              if (k !== x.v && end < x.v && list.length) return;
+              seen[k] = 1;
+              list.push({ c: c, v: k, range: r, covers: k === x.v || end >= x.v, preceding: k < x.v, html: wrap(vv[k]) });
+            });
+            if (!list.length && d.ci) list.push({ c: c, v: 0, intro: true, covers: true, html: wrap(d.ci) });
+            if (list.length && (ch.comms || (ch.comms = [])).indexOf(cid) < 0) ch.comms.push(cid);
+          } else {
+            if (d.ci) { ch.intro = ch.intro || {}; ch.intro[cid] = wrap(d.ci); }
+            if (d.bi && c === 1) { ch.prologue = ch.prologue || {}; ch.prologue[cid] = wrap(d.bi); }
+            (ch.verses || []).forEach(function (x) {
+              var h = vv[x.v]; if (!h) return;
+              x.comm = x.comm || {}; x.comm[cid] = wrap(h);
+              if (rr[x.v]) { x.commRange = x.commRange || {}; x.commRange[cid] = rr[x.v]; }
+            });
+          }
+        });
+      });
+    }).catch(function () { /* that work is simply missing here */ });
+  }
+  function natcMerge(ch) {
+    if (!ch || ch.missing || ch.plain) return ch;
+    var ls = natcWanted().filter(function (c) { return !(ch.natcDone && ch.natcDone[c.id]); });
+    if (!ls.length) return ch;
+    return Promise.all(ls.map(function (c) {
+      return natcMergeOne(ch, c).then(function () { (ch.natcDone = ch.natcDone || {})[c.id] = 1; });
+    })).then(function () { return ch; }, function () { return ch; });
   }
 
   /* ---------- Rashi in other languages (Dick, Dec 16, 2026) ----------
@@ -613,7 +680,8 @@
   /* Dick, Dec 9-10, 2026: the same linked references, with the verses in a pop-up, in every English commentary (the
      commentators' abbreviations, "Sa1 3:4", "1Kgs 2:3", "Mr 2:3", are in refpop.js). Not the German and Dutch ones. */
   var COMM_NOLINK = { rieger: 1, kant: 1 };
-  RASHI_L.forEach(function (c) { COMM_NOLINK[c.id] = 1; });   // Rashi in other languages: references not in English
+  RASHI_L.forEach(function (c) { COMM_NOLINK[c.id] = 1; });
+  NATC.forEach(function (c) { COMM_NOLINK[c.id] = 1; });   // [NATCOMM] references in Synodal numbering   // Rashi in other languages: references not in English
   var commScans = {};
   function linkComm(html, cid) {
     if (COMM_NOLINK[cid] || !window.RHWPop || !meta) return html;
@@ -875,7 +943,7 @@
     if (bookChanged) buildChapterSelect();
     // Each mode loads only what it shows: the chapter, or just the verse or range (verse.php).
     var token = ++routeSeq;
-    var p = (!reload ? Promise.resolve(state.chapter) : r.mode === "chapter" ? loadChapter(r.c1) : loadVerses(r)).then(function (d) { return glLoad(curBook().slug).then(function () { return d; }, function () { return d; }); }).then(d43Merge).then(rashiMerge).then(trcMerge);   /* [TRCOMM] */
+    var p = (!reload ? Promise.resolve(state.chapter) : r.mode === "chapter" ? loadChapter(r.c1) : loadVerses(r)).then(function (d) { return glLoad(curBook().slug).then(function () { return d; }, function () { return d; }); }).then(d43Merge).then(natcMerge).then(rashiMerge).then(trcMerge);   /* [TRCOMM] */
     p.then(function (ch) {
       if (token !== routeSeq) return; // a newer route won
       var c = r.c1, v;
@@ -2826,7 +2894,8 @@
     initBooks();
     if (LIVE_OK) Array.prototype.splice.apply(meta.translations, [1, 0].concat(LIVE));
     meta.commentaries = (meta.commentaries || []).concat(D43);   // Hindi, Telugu and Tamil notes (data/<lang>/, Dec 9 and 11, 2026)
-    meta.commentaries = meta.commentaries.concat(RASHI_L);       // Rashi in Korean, German, Spanish, French, Ukrainian, Hindi, Chinese (data/rashi/, Dec 16, 2026)
+    meta.commentaries = meta.commentaries.concat(RASHI_L);
+    meta.commentaries = meta.commentaries.concat(NATC);   // [NATCOMM] Lopukhin for Russian readers (data/nc/, Dec 25, 2026)       // Rashi in Korean, German, Spanish, French, Ukrainian, Hindi, Chinese (data/rashi/, Dec 16, 2026)
     buildToolbar();
     if (readyResolve) readyResolve(meta);   /* [PWA] */
     // A link can choose the commentary for this visit: ?comm=dick from a lesson's "Study …" button, ?comm=rashi from
