@@ -31,7 +31,7 @@ Drafting began about 7:45 p.m. on Dec 21 and the last final pass ended about 7:1
 - **Terms, including the divine name:** "Use prevailing conventions in local Baptist congregations." (Dec 23)
 - **Capitals for God:** "Follow local language conventions for reverential capitalization. We do not have a dogmatic position on this." (Dec 23) This replaces the earlier lower-case rule. Clarified the same evening: "I like reverential capitalization, but only where it is reasonably common in that language." The test is what published Christian texts in the language do. Swahili: lower case (the open Swahili Bible capitalizes a pronoun for God mid-sentence 24 times against about 19,000 in lower case).
 - **Swahili key terms:** approved, with *mwangalizi* for "overseer". (Dec 23)
-- **Passages in the KJV but not in the critical text:** "All those passages that are in the KJV but not in the critical text should be included but with a footnote. This is the rule for all translations across the site." (Dec 24) This replaces the earlier rule that left 16 verses blank.
+- **Passages in the KJV but not in the critical text:** "All those passages that are in the KJV but not in the critical text should be included but with a footnote. This is the rule for all translations across the site." (Dec 24) This replaces the earlier rule that left 16 verses blank. **Narrowed the same day:** "I don't care about missing words, but rather missing verses or passages" (2:49 p.m. Central); "We don't need a footnote for every little word, only for whole verses or passages" (4:21 p.m.); "remove footnotes on single words unless they are of major doctrinal significance, which should be close to none ... too many notes are too distracting" (6:30 p.m.). The settled list is 119 notes: 16 whole verses, 100 verses lacking a clause or full phrase, 3 long passages. 34 to 35 shorter notes were removed from each of the first six Bibles; the words stay in the text.
 
 ## 1.3 Sources
 Each chapter file (source/<Book>/<ch>.txt) gives four things for every verse:
@@ -166,3 +166,20 @@ A complete translation from the public-domain English (Spurgeon and others) with
 - Dec 23: record created from the kits, briefs and review logs. Later the same day: rulings on local terms and capitals; records added to the repository.
 - Dec 24: Uzbek proofread, corrected and uploaded. Uzbek terms changed: Hebrew pesha is now "isyon" (rebellion), not "xato", except in 9 verses about offenses between people; emet beside hesed is "sodiqlik"; "all flesh" is "butun insoniyat" or "barcha jonzot"; "zot" takes a capital for God.
 - Dec 24, afternoon: whole Swahili Bible published; KJV passages and footnotes added to all six Liberty Versions.
+- Dec 24, evening: whole RHW Amharic Liberty Version published; short footnotes removed.
+
+## Amharic (AMLV), December 24
+Same method as Swahili, with three changes: key terms and five trial chapters approved by Dick first; a test after every chapter that the wording is not too close to the older Amharic Bible (translators never opened it); and a **listener reading**: a reader who sees only the Amharic, every verse, marking whatever is unclear, wrong or contradictory, before anything is checked against the source.
+
+| Check | Verses | Serious | Moderate | Minor |
+|---|---|---|---|---|
+| New Testament, blind sample | 500 | 0 | 6 | 27 |
+| New Testament, listener reading | all | 12 | 24 | 17 |
+| Old Testament, listener reading | all | 28 | 147 | 139 |
+| Old Testament, final blind sample | 1,000 | 0 | 16 (1.6%) | 74 |
+
+- **Lesson:** the sample found no serious fault in the New Testament, but the listener reading of every verse then found 12. A sample measures the rate; it does not clear a Bible. Every new Bible should get a listener reading before its final sample. Swahili has not had one.
+- The 0.5% target for moderate faults was missed (1.6%). Everything found was fixed, with repeats elsewhere, except a few small points left on purpose.
+- About 0.4% of verses are nearly identical to the older Amharic Bible (four words in five the same, in order); median likeness 0.40.
+- No Amharic speaker has read it. 60 questions for one: translation-records/bibles/am/_reader-questions.md. The word for "oak" (በሉጥ) needs confirming.
+- Records: translation-records/bibles/am/ and briefs/am/.

@@ -1,6 +1,8 @@
 # Plan: ten more RHW Liberty Versions (Dec 23, 2026)
 
-**Status, Dec 24, about 1:30 p.m. Eastern: the whole Swahili Bible is live (Dick: "Go ahead and publish"), although both Testaments miss the pass mark. Passages in the KJV but not in the critical text are in all six Liberty Versions, with footnotes. No other language has been started; Amharic is next if Dick says so.** Method: claude/translation-methodology.md.
+**Status, Dec 24, 7:30 p.m. Eastern: the whole Amharic Bible (AMLV) is live too (Dick: "roll out live versions of the bibles that you have translated"); figures in claude/translation-methodology.md. No later language has been started.**
+
+**Status, Dec 24, about 1:30 p.m. Eastern: the whole Swahili Bible is live (Dick: "Go ahead and publish"), although both Testaments miss the pass mark. Passages in the KJV but not in the critical text are in all six Liberty Versions, with footnotes. Amharic was next if Dick says so.** Method: claude/translation-methodology.md.
 
 **The need:** Swahili, Amharic, Yoruba, Hausa, Lingala, Hindi, Tamil, Telugu, Bengali and Uyghur readers have only CC BY-SA Bibles on the site. (Checked Dec 23 against the license lines in app.js.) Those may be copied, but adaptations must keep the same license and give credit. A CC0 Bible removes both conditions.
 
