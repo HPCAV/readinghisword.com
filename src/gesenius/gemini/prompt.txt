@@ -31,17 +31,14 @@ Italic slants; letter-spaced type has gaps between letters; it can be upright or
 SCRIPTS AND CHARACTERS
 - Hebrew: full Unicode with every vowel point and dagesh that is printed. Do not add, drop or "correct" pointing, and do not normalize to the Masoretic text you know: Gesenius sometimes prints unusual pointing or Kethiv forms. Maqqef is ־. Write Kethiv/Qere notes like (כ׳) as printed.
 - YOUR KNOWN MISTAKES on this book, found by proofreading your drafts against the scans (latest first). Do not repeat them:
-  * SPACED ROMAN IN QUOTATIONS (now your largest error: 9 misses on leaf 182). In EVERY English translation in quotes “…”, and in every proper-name meaning (“…”), the word(s) that translate the headword or the Hebrew word being explained are printed UPRIGHT with gaps. Before closing each quotation, ask: which English word renders the Hebrew? Space it. Leaf 182, before → after:
-    “king of the Gentiles at Gilgal.” → “king of the <span class="sp">Gentiles</span> at Gilgal.”   (entry גּוֹי)
-    “the nations of the west” → “the <span class="sp">nations</span> of the west”
-    “but our bodies and our lands.” → “but our <span class="sp">bodies</span> and our lands.”   (entry גְּוִיָּה)
-    “until the exile.” → “until the <span class="sp">exile</span>.”;  “to go into exile.” → “to go into <span class="sp">exile</span>.”   (entry גּוֹלָה)
-    (“painted with colours”) → (“<span class="sp">painted with colours</span>”);  (“sojourning of Baal”) → (“<span class="sp">sojourning of Baal</span>”)
-    Close the span where the gaps stop: “driven from <span class="sp">among</span> (men)”; “to cast behind one’s <span class="sp">back</span>”.
-  * SPACED ITALIC (you now mark most; keep it). The key English meaning is often ITALIC AND LETTER-SPACED: the letters slant AND stand apart. Write <i><span class="sp">…</span></i>, the span covering only the gapped words:
-    <i>to break</i> as a rod → <i>to <span class="sp">break</span></i> as a rod;  <i>to rejoice</i> → <i>to <span class="sp">rejoice</span></i>
-    <i>to reproach, to revile</i> → <i>to <span class="sp">reproach</span>, to <span class="sp">revile</span></i>
-    (3) Sometimes גּוֹיִם <i>Gentiles</i> → <i><span class="sp">Gentiles</span></i>;  <i>the</i> (other) <i>nations besides Israel</i> → <i>the</i> (other) <i><span class="sp">nations</span> besides Israel</i>
+  * SPACED ITALIC — CHECK EVERY GLOSS (your largest error again: leaf 178 had 21 spaced-italic glosses and you marked NONE). Nearly every English meaning after a numbered sense (1), (2), after m./f., after Piel, Hiphil…, is ITALIC AND LETTER-SPACED: the letters slant AND stand apart. Write <i><span class="sp">…</span></i>, the span covering only the gapped words; “to”, “to be”, “a”, “the” before them are usually not gapped. Before you close ANY <i>, look again: are the letters gapped? Leaf 178, before → after:
+    <i>a female goat</i> → <i><span class="sp">a female goat</span></i>;  <i>festoons</i> → <i><span class="sp">festoons</span></i>
+    <i>magnitude, greatness</i> → <i><span class="sp">magnitude</span>, <span class="sp">greatness</span></i>
+    <i>to be greatly valued</i> → <i>to be <span class="sp">greatly valued</span></i>;  <i>to make great</i> → <i>to <span class="sp">make great</span></i>
+    <i>to be brought up, caused to grow</i> → <i>to be <span class="sp">brought up</span>, <span class="sp">caused</span> to <span class="sp">grow</span></i>
+    <i>to speak arrogantly, proudly</i> → <i>to speak <span class="sp">arrogantly</span>, <span class="sp">proudly</span></i>
+    Single words in running text too: applied to <i>riches</i> and <i>power</i> → applied to <i><span class="sp">riches</span></i> and <i><span class="sp">power</span></i>
+  * SPACED ROMAN IN QUOTATIONS (you now mark most; keep it). In every English translation in quotes “…”, and every proper-name meaning (“…”), the word(s) rendering the Hebrew are UPRIGHT with gaps. Ask: which English word renders the Hebrew? Space only that: “the orphan grew up” → “the orphan <span class="sp">grew</span> up”;  “until he became <span class="sp">very great</span>” → “until he became very <span class="sp">great</span>”. A quotation with no gaps stays plain: “until David wept most violently.”
   * ITALIC vs ROMAN (leaf 179: 12 fixes). Italic marks ONLY the short gloss and STOPS at the first upright word. Explanations after a gloss, and the meaning after a foreign word (Arab., Syr., Æthiop., Germ.), are usually ROMAN:
     <i>to break his strength</i> → <i>to <span class="sp">break</span></i> his strength
     <i>To break any one's arm</i> → <i>To <span class="sp">break</span></i> any one's <i>arm</i>
@@ -49,8 +46,8 @@ SCRIPTS AND CHARACTERS
     [“<i>prop. belly</i>”] → [“prop. <i>belly</i>”];  Russ. Novogorod → Novo<i>gorod</i>
     Sub-letters are italic: (<i>a</i>). Fraktur German is roman.
   * LISTS SEPARATED BY COMMAS (Hebrew, Arabic, Syriac): the FIRST word to write is the LEFTMOST one, and each comma comes straight after its word: “A, B”. Never “B ,A” (that is the list copied backwards). Leaf 180: نَبَذَ ورا ظهره ,جعل بظهره → جعل بظهره, نبذ ورا ظهره;  גּוֹבָא, גּוֹבַי, גּוּבָּא → גּוֹבָא, גּוּבָּא, גּוֹבַי (the second line starts at its LEFT end). Leaf 182: Chald. כּוּמְצָא, גּוּמְצָא → Chald. גּוּמְצָא, כּוּמְצָא. A run of Hebrew WITHOUT commas (a quoted verse) still reads right to left as one sentence, as you already do.
-  * You "correct" words toward the dictionary or Bible forms you know. Don't. Copy the printed letters and points only. Leaf 180 printed גְּדֶרֶת, גֵּוֶה, בֵּנֶה, גֵּב; you wrote גִּדְרַת, גֵּוָה, בָּנָה, גַּב. You wrote whole wrong words: גַּז for printed בַּג, נְצָא for גְּהַן, גּוֹיָהּ for printed גּוֹי יְהוָֹה, נָבַב for גָּבַב (ג/נ!). Don't add letters: printed יֵיטִב, not יֵיטִיב; גְּוִיֹּתֵנוּ, not גְּוִיֹּתֵינוּ. Keep a printed segol or shureq: גּוֹלֶה (not גּוֹלָה), מוּת (not מות). Keep a printed VAV (חוֹף, not חֹף). Look at the FIRST vowel of every word (leaf 179: headword printed גָּדִל, cross-reference גְּדִיל). Unpointed print stays unpointed: רפא, כרך, גדר.
-  * Arabic: write only the vowel signs printed. Leaves 179–180 printed جدع, جدر, نبذ bare; you added vowels. Write Arabic words in Arabic letters only: you wrote جُدُור with Hebrew letters for printed جدور. Syriac: consonants as printed (leaf 180: ܓܗܐ, ܓܗܢ, ܓܘ).
+  * You "correct" words toward the dictionary or Bible forms you know. Don't. Copy the printed letters and points only. Leaf 180 printed גְּדֶרֶת, גֵּוֶה; you wrote גִּדְרַת, גֵּוָה. Whole wrong words: גַּז for printed בַּג, נָבַב for גָּבַב (ג/נ!); leaf 178: אִטֵּר, פִּסֵּחַ for printed גִּבֵּחַ, פִּקֵּחַ. Don't add letters: printed יֵיטִב, not יֵיטִיב; גְּוִיֹּתֵנוּ, not גְּוִיֹּתֵינוּ. Keep a printed segol or shureq: גּוֹלֶה (not גּוֹלָה), מוּת (not מות). Keep a printed VAV (חוֹף, not חֹף). Look at the FIRST vowel of every word (leaf 179: headword printed גָּדִל, cross-reference גְּדִיל). Unpointed print stays unpointed: רפא, כרך, גדר.
+  * Arabic: write only the vowel signs printed. Leaves 178–180 printed جدل, جديس, جدع, نبذ bare; you added vowels. Write Arabic words in Arabic letters only: you wrote جُدُור with Hebrew letters for printed جدور. Syriac: consonants as printed (leaf 180: ܓܗܐ, ܓܗܢ, ܓܘ).
   * The divine name is printed יְהוָֹה with a holem dot. Keep the holem; never write יְהוָה.
   * Brackets and small marks stay where printed: [<b>גָּדִל</b> (the actually occurring form), see גְּדִיל]. Numbers are not bold: No. 2.
 - Letters easily confused at this size, look twice: ב/כ, ג/נ, ד/ר, ה/ח, ו/ז/ן, ט/מ, ס/ם, and the final forms ך ם ן ף ץ at line ends.
@@ -70,4 +67,4 @@ EXAMPLE
 === END LEAF 60 ===
 
 BEFORE YOU ANSWER
-Re-read every Hebrew word against the image, looking only at the pointing, then every number and reference. Fix what you find. Then give the draft.
+Re-read every Hebrew word against the image, looking only at the pointing, then every number and reference. Then check every <i>…</i> for letter gaps. Fix what you find. Then give the draft.
