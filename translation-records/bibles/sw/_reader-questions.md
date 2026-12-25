@@ -7,12 +7,12 @@
 # Old Testament / Agano la Kale
 
 ## 1. Gen 3:15
-- **Text / Maandishi:** Nami uadui nitauweka kati yako na mwanamke, kati ya uzao wako na uzao wake; yeye atakiponda kichwa chako, nawe utakiponda kisigino chake.”
-- **Wording / Maneno:** uzao wako na uzao wake; yeye atakiponda kichwa chako
+- **Text / Maandishi:** Nami uadui nitauweka kati yako na mwanamke, kati ya uzao wako na uzao wake; huyo mzao wake atakiponda kichwa chako, nawe utakiponda kisigino chake.”
+- **Wording / Maneno:** uzao wako na uzao wake; huyo mzao wake atakiponda kichwa chako
 - **Meant to say:** Her offspring, one person, will crush the serpent's head.
-- **Alternatives / Maneno mengine:** mzao wake; mbegu yake
-- **Question:** Is uzao heard as one person who crushes the serpent?
-- **Swali:** Je, "uzao ... yeye" inasikika kama mtu mmoja atakayemponda nyoka?
+- **Alternatives / Maneno mengine:** yeye atakiponda; mbegu yake
+- **Question:** Is huyo mzao wake heard as one person, the woman's offspring, who crushes the serpent?
+- **Swali:** Je, "huyo mzao wake" inasikika kama mtu mmoja, mzao wa mwanamke, atakayemponda nyoka?
 - **Answer / Jibu:**
 
 ## 2. Gen 6:6
@@ -286,7 +286,7 @@
 - **Answer / Jibu:**
 
 ## 32. Dan 9:24-26
-- **Text / Maandishi:** Majuma sabini yameamriwa juu ya watu wako na juu ya mji wako mtakatifu, ili kuyakomesha maasi, na kuzimaliza dhambi, na kufanya upatanisho kwa ajili ya uovu, na kuleta haki ya milele, na kuyatia muhuri maono na nabii, na kupapaka mafuta Patakatifu pa Patakatifu. Basi ujue na kufahamu: tangu kutoka kwa neno la kuirejesha na kuijenga Yerusalemu, mpaka Masihi, Mtawala, kutakuwa na majuma saba, na majuma sitini na mawili; utajengwa tena, pamoja na uwanja na handaki, lakini katika nyakati za taabu. Na baada ya yale majuma sitini na mawili, Masihi atakatiliwa mbali, wala hatakuwa na kitu; na watu wa mtawala atakayekuja watauangamiza mji na patakatifu; na mwisho wake utakuja kwa gharika, na mpaka mwisho kutakuwa na vita; ukiwa umeamriwa.
+- **Text / Maandishi:** Majuma sabini yameamriwa juu ya watu wako na juu ya mji wako mtakatifu, ili kuyakomesha maasi, na kuzimaliza dhambi, na kufanya upatanisho kwa ajili ya uovu, na kuleta haki ya milele, na kuyatia muhuri maono na nabii, na kupapaka mafuta Patakatifu pa Patakatifu. Basi ujue na kufahamu: tangu kutoka kwa neno la kuirejesha na kuijenga Yerusalemu, mpaka Masihi, Mtawala, kutakuwa na majuma saba, na majuma sitini na mawili; mji utajengwa tena, pamoja na uwanja na handaki, lakini katika nyakati za taabu. Na baada ya yale majuma sitini na mawili, Masihi atakatiliwa mbali, wala hatakuwa na kitu; na watu wa mtawala atakayekuja watauangamiza mji na patakatifu; na mwisho wake utakuja kwa gharika, na mpaka mwisho kutakuwa na vita; ukiwa umeamriwa.
 - **Wording / Maneno:** Majuma sabini ... Masihi, Mtawala
 - **Meant to say:** Seventy weeks (sevens), commonly taken as weeks of years, up to the Messiah.
 - **Alternatives / Maneno mengine:** Vipindi sabini vya miaka saba
@@ -324,7 +324,7 @@
 # New Testament / Agano Jipya
 
 ## 36. Mat 6:9-13
-- **Text / Maandishi:** Basi ninyi ombeni hivi: ‘Baba yetu uliye mbinguni, jina lako na litakaswe. Ufalme wako na uje. Mapenzi yako na yafanyike, kama mbinguni, vivyo hivyo duniani. Utupe leo mkate wetu wa kila siku. Utusamehe madeni yetu, kama sisi nasi tulivyowasamehe wadeni wetu. Wala usituingize katika jaribu, bali utuokoe kutoka kwa yule mwovu.’
+- **Text / Maandishi:** Basi ninyi ombeni hivi: ‘Baba yetu uliye mbinguni, jina lako na litakaswe. Ufalme wako na uje. Mapenzi yako na yafanyike, kama mbinguni, vivyo hivyo duniani. Utupe leo mkate wetu wa kila siku. Utusamehe madeni yetu, kama sisi nasi tulivyowasamehe wadeni wetu. Wala usituingize katika jaribu, bali utuokoe kutoka kwa yule mwovu. Kwa maana ufalme, na nguvu, na utukufu ni vyako milele. Amina.’
 - **Wording / Maneno:** jina lako na litakaswe ... utuokoe kutoka kwa yule mwovu
 - **Meant to say:** The Lord's Prayer, worded afresh, to be prayed aloud.
 - **Alternatives / Maneno mengine:** the wording churches already recite
@@ -450,7 +450,7 @@
 - **Answer / Jibu:**
 
 ## 50. Rom 8:1
-- **Text / Maandishi:** Basi sasa hakuna adhabu ya hatia kwa wale walio katika Kristo Yesu.
+- **Text / Maandishi:** Basi sasa hakuna adhabu ya hatia kwa wale walio katika Kristo Yesu, wasioenenda kulingana na mwili, bali kulingana na Roho.
 - **Wording / Maneno:** adhabu ya hatia
 - **Meant to say:** Condemnation: the sentence on the guilty.
 - **Alternatives / Maneno mengine:** hukumu ya adhabu; hukumu
@@ -504,12 +504,12 @@
 - **Answer / Jibu:**
 
 ## 56. Php 2:7
-- **Text / Maandishi:** bali alijifanya kuwa mtupu, akitwaa umbo la mtumwa, akizaliwa katika mfano wa wanadamu.
-- **Wording / Maneno:** alijifanya kuwa mtupu
+- **Text / Maandishi:** bali alijimimina mwenyewe, akitwaa umbo la mtumwa, akizaliwa katika mfano wa wanadamu.
+- **Wording / Maneno:** alijimimina mwenyewe
 - **Meant to say:** He emptied himself, without ceasing to be God.
 - **Alternatives / Maneno mengine:** alijiondolea utukufu; alijinyenyekeza
-- **Question:** Could mtupu sound like worthless or naked?
-- **Swali:** Je, "mtupu" inaweza kusikika kama asiye na thamani, au uchi?
+- **Question:** Is it heard that he emptied himself, giving himself fully?
+- **Swali:** Je, inasikika kwamba alijimimina na kujitoa kabisa?
 - **Answer / Jibu:**
 
 ## 57. Col 1:15

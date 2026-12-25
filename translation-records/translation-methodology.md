@@ -178,8 +178,25 @@ Same method as Swahili, with three changes: key terms and five trial chapters ap
 | Old Testament, listener reading | all | 28 | 147 | 139 |
 | Old Testament, final blind sample | 1,000 | 0 | 16 (1.6%) | 74 |
 
-- **Lesson:** the sample found no serious fault in the New Testament, but the listener reading of every verse then found 12. A sample measures the rate; it does not clear a Bible. Every new Bible should get a listener reading before its final sample. Swahili has not had one.
+- **Lesson:** the sample found no serious fault in the New Testament, but the listener reading of every verse then found 12. A sample measures the rate; it does not clear a Bible. Every new Bible should get a listener reading before its final sample. Swahili had its own the same evening (below).
 - The 0.5% target for moderate faults was missed (1.6%). Everything found was fixed, with repeats elsewhere, except a few small points left on purpose.
 - About 0.4% of verses are nearly identical to the older Amharic Bible (four words in five the same, in order); median likeness 0.40.
 - No Amharic speaker has read it. 60 questions for one: translation-records/bibles/am/_reader-questions.md. The word for "oak" (በሉጥ) needs confirming.
 - Records: translation-records/bibles/am/ and briefs/am/.
+
+## Swahili (SWLV): listener reading, December 24, evening
+Dick approved it at 7:32 p.m. Central. Twelve listeners read every verse in Swahili only, then checked their suspicions against the Hebrew and Greek; a second listener repeated Jeremiah and Ezekiel. Three agents then judged every change, searched the whole Bible for "na" ("from" heard as "and") and for the other repeats.
+
+| Check | Verses | Serious | Moderate | Minor |
+|---|---|---|---|---|
+| Listener reading | all | 63 | 192 | 128 |
+| Second reading, Jeremiah and Ezekiel | 2,637 | 3 | 19 | 12 |
+| Final test: 63 random whole chapters (seed 20261228), heard blind, then compared | 1,612 | 5 (0.3%) | 28 (1.7%) | 20 (1.2%) |
+
+- 668 verses changed in all; live since late evening, Dec 24.
+- **Earlier blind checks of 1,400 single verses found no serious fault.** Single verses hide the commonest one: a "he" that falls on the wrong person. Test whole chapters from now on.
+- **One listener is not enough.** The second one in Jeremiah and Ezekiel found more than the first. The final test implies that very roughly 100 serious faults may remain in the whole Bible (anywhere from about 30 to 220).
+- **Added names:** only where a hearer would take the wrong person; not at chapter openings where the Greek and the ESV have "he".
+- Commonest kinds, to search for in every language: unnamed subject; swapped subject and object; "from" heard as "and/with"; words with two senses (pepo wind/demon; kumwangukia strike/fall at the feet; msiiche fear/abandon; mtupu empty/naked; chungu heap/pot).
+- Usage: about 6.9 million tokens (estimate had been 3 to 4 million).
+- Records: LISTENER.md, LISTEN-FINAL.md, LISTEN-TEST.md and the logs, in translation-records/.

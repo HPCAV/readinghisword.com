@@ -60,7 +60,7 @@ Text: critical text as in the BSB; a verse with no BSB line is an empty string. 
 | שׁוּב H7725 | turn, return | rudi; geuka | shuv is not rendered tubu unless it is plainly turning from sin |
 | ἄνωθεν G0509 | again / from above | upya; kutoka juu | born anothen: zaliwa upya (Jhn 3:3, 7); from above (3:31) kutoka juu |
 | בָּחַר H0977, ἐκλεκτός G1588 | choose; elect | chagua; mteule, wateule | election: uteule |
-| προορίζω G4309 | predestine | amuru tangu awali | foreknow: jua tangu awali |
+| προορίζω G4309 | predestine | amuru tangu awali | foreknow: jua tangu awali. Of persons, never "aliwaamuru" (heard as an order given to them): aliamuru tangu awali kwamba wa-...; wale aliowaamuria hayo tangu awali (Rom 8:29-30; Eph 1:5, 11) |
 | υἱοθεσία G5206 | adoption | kufanywa wana |  |
 | נַחֲלָה H5159, κληρονομία G2817 | inheritance | urithi |  |
 | חַי H2416, ζωή G2222 | life | uzima; uhai | eternal life: uzima wa milele; lifetime maisha |
@@ -341,7 +341,7 @@ Customary forms come first (Musa, Yesu, Yohana, Daudi, Misri, Sayuni). All other
 7. Peoples: wa- / m- before the stem of the place name, usually with -i kept: Wamoabu, Waamoni, Waedomu, Wamidiani, Waamaleki, Wakanaani, Wahiti (Hittites), Waamori, Waperizi, Wahivi, Wayebusi, Wagirgashi, Wafilisti (land: Ufilisti), Waashuru, Wakaldayo, Waaramu, Waebrania, Wamisri, Wakushi, Walawi, Waisraeli, Wayahudi. Man of a town: Mbethlehemu, Mtishbi, Mgileadi; or mtu wa ...
 8. "sons of X" is wana wa X, not turned into a people name.
 9. Same person or place in Hebrew and Greek = same form. The Greek spelling does not change it: Isaya, Eliya, Yona, Hosea, Ashdodi (Azotus), Beori (Bosor), Shela (Sala), Kenani (Cainan).
-- **Exceptions made for sense or clarity:** Zeina for Zina (zina = fornication); Haruzi for Haruz (harusi = wedding); Beth-Harama for Beth-Haram (haramu = forbidden); Sitsi for Ziz (sisi = we); Tsini for the wilderness of Zin (Sini is the wilderness of Sin); Salamini for Salamis (salami = greetings); Amozi, father of Isaiah (Amosi is the prophet Amos); Baraki for Barak (baraka = blessing); Elishaa for Elishah son of Javan (Elisha is the prophet).
+- **Exceptions made for sense or clarity:** Zeina for Zina (zina = fornication); Haruzi for Haruz (harusi = wedding); Beth-Harama for Beth-Haram (haramu = forbidden); Sitsi for Ziz (sisi = we); Tsini for the wilderness of Zin (Sini is the wilderness of Sin); Salamini for Salamis (salami = greetings); Amozi, father of Isaiah (Amosi is the prophet Amos); Baraki for Barak (baraka = blessing); Elishaa for Elishah son of Javan (Elisha is the prophet); Rahavu for Rahab the sea monster or Egypt (H7293, H7294: Job 9:13; 26:12; Psa 87:4; 89:10; Isa 30:7; 51:9), because Rahabu is the woman of Yeriko (H7343; Mat 1:5; Heb 11:31; Jas 2:25).
 - **Harmless overlaps left as they are:** Hana (also "has not"), Ana ("has"), Uza ("sell"), Toa ("give"), Kuni ("firewood"), Mara ("time"), Pua ("nose"), Hamu ("longing"), Buzi. The capital marks the name; avoid starting a sentence with Hana or Ana.
 - **Different people or places with one form** (67 cases, mostly the same name in two spellings) are listed in `_names-identical.tsv`. Those that need a helping word in context: Amoni (the people; King Amon), Yuda (Judah, Judas, Jude), Yakobo (Jacob, James), Gadi, Sela (the city; Zelah), Harani (city; man).
 - Rows marked `→ glossary` are titles or common nouns. Rows marked `[si jina: kitenzi]` are Hebrew verbs that the name list caught by mistake: translate them.
@@ -575,3 +575,9 @@ Use this wording in the Old Testament unless the Hebrew differs.
 In the Old Testament, Bwana in these lines becomes BWANA where the Hebrew has the divine name.
 
 - Round brackets: allowed only for asides that belong to the text itself (Jhn 1:38; Act 1:18-19), as in the ESV; never for added notes.
+
+## 11. Settled after the listeners (Dec 24, 2026; details in _final_LISTEN-1.md)
+- Joshua the son of Nun is **Yoshua** in every book, also Neh 8:17 (H3442) and Deu 32:44 (H1954). Hoshea only in Num 13:8, 16, where the change of name is told. Yeshua is the high priest and the others of Ezra and Nehemiah.
+- A name that is not in the Hebrew or Greek is added only where a hearer would truly go wrong and "naye", "huyo" or word order cannot cure it; one name for each verse where possible. At a mere chapter opening (Mat 5:1; Luk 8:1) the pronoun stays, as in the source.
+- "The truth" after a noun: ile kweli (ujuzi wa ile kweli) wherever "wa kweli" would be heard as "genuine".
+- "Went up" to Jerusalem straight after a voyage (Act 18:22): kwea, since panda is heard as boarding.
