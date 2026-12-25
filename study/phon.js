@@ -1,4 +1,4 @@
-/* phon.js: the interlinear's transliteration in the reader's own script (Dick, Dec 20, 2026).
+/* phon.js: the interlinear's transliteration in the reader's own script (Dick, Dec 20, 2026; the last nine languages Dec 25).
    Input: the `tr` of a word (Hebrew: a capital letter starts the stressed syllable, ' = aleph/ayin;
    Greek: ē ō long vowels, h = rough breathing, capitals only begin sentences or names).
    Output: a pronunciation guide in the reader's script or spelling. English keeps `tr` as it is.
@@ -34,6 +34,27 @@
     while (out.length && out[out.length - 1].k === "x" && out[out.length - 1].t === "'") out.pop();
     return out;
   }
+  // Token fixes for the nine languages of Dec 25, 2026 (and, for one word, Russian).
+  var NINE = /^(ha|ln|uz|kk|ky|tg|tk|bn|my)$/;
+  function prep(tk, heb, lang) {
+    var out = [];
+    tk.forEach(function (t, n) {
+      var pv = out[out.length - 1], nx = tk[n + 1];
+      if (NINE.test(lang)) {
+        if (!heb && t.t === "h" && pv && pv.t === "r") return;                                         // Greek rh is r
+        if (!heb && t.t === "g" && nx && /^(k|ch|kh|x)$/.test(nx.t)) { out.push({ k: "c", t: "ŋ" }); return; }   // gamma before a k sound is ng
+        if (heb && t.t === "h" && !nx && vow(pv) && n > 1) return;                                      // the he that only marks a last vowel (torah) is silent
+        if (t.k === "x" && t.t === "'" && nx && nx.t === "-") return;
+        if (!heb && t.t === "u") t = { k: "v", t: "u", up: true };                                      // upsilon: ü where the alphabet has it
+        if (!heb && t.t === "ui") { out.push({ k: "v", t: "u", up: true }, { k: "v", t: "i", dip: true }); return; }
+      }
+      // h-u-y in one breath spells an obscenity to Russian readers and their neighbours
+      if (/^(ru|uk|uz|kk|ky|tg|tk)$/.test(lang) && heb && pv && pv.t === "u" && out.length > 1 && /^(h|ch|kh)$/.test(out[out.length - 2].t) && t.t === "y") out.push({ k: "x", t: "-" });
+      if (/^(ru|uk|uz|kk|ky|tg|tk)$/.test(lang) && heb && t.t === "ui" && pv && /^(h|ch|kh)$/.test(pv.t)) { out.push({ k: "v", t: "u" }, { k: "x", t: "-" }, { k: "v", t: "i", st: t.st }); return; }
+      out.push(t);
+    });
+    return out;
+  }
   function vow(t) { return t && t.k === "v"; }
   function con(t) { return t && t.k === "c"; }
 
@@ -50,15 +71,27 @@
     sw: { ch: "kh", kh: "kh", ē: "e", ō: "o", acc: false },
     yo: { sh: "ṣ", ch: "h", kh: "h", ē: "ẹ", ō: "ọ", acc: false },
     tl: { sh: "sy", ch: "kh", kh: "kh", ē: "e", ō: "o", acc: false },
-    vi: { sh: "s", ch: "kh", kh: "kh", ē: "ê", ō: "ô", acc: false }
+    vi: { sh: "s", ch: "kh", kh: "kh", ē: "ê", ō: "ô", acc: false },
+    // Dec 25, 2026 (Dick): the nine languages that still showed the English spelling
+    // Hausa: c is English ch there, so chet and chi are h; ts is a Hausa letter
+    ha: { gk: { ch: "k", kh: "k" }, sh_: "’", ch: "h", kh: "h", ph: "f", th: "t", q: "k", c: "k", x: "ks", tz: "ts", gg: "ng", ē: "e", ō: "o", ou: "u", acc: false },
+    ln: { gk: { ch: "k", kh: "k" }, sh_: "’", ch: "h", kh: "h", ph: "f", th: "t", q: "k", c: "k", x: "ks", tz: "ts", j: "dz", gg: "ng", ē: "e", ō: "o", ou: "u", acc: false },
+    // Uzbek: x is the sound of chet; oʻ is a close o, o an open one (omega); s and h side by side are kept apart from sh
+    uz: { sh_: "ʼ", ch: "x", kh: "x", ph: "f", th: "t", w: "v", c: "k", x: "ks", tz: "ts", gg: "ng", o: "oʻ", ē: "e", ō: "o", ou: "u", ai: "ay", ei: "ey", oi: "oʻy", ui: "uy", au: "av", eu: "ev", q: "q", br: "ʼ", acc: false },
+    // Turkmen: ý for y, w for v, ş for sh; h is the sound of chet as well
+    tk: { sh: "ş", ch: "h", kh: "h", ph: "f", th: "t", v: "w", q: "k", c: "k", x: "ks", tz: "ts", gg: "ng", y: "ý", ē: "e", ō: "o", ou: "u", ai: "aý", ei: "eý", oi: "oý", ui: "uý", au: "aw", eu: "ew", br: "", up: "ü", acc: false }
   };
   LAT["pt-PT"] = LAT.pt;
   var ACUTE = { a: "á", e: "é", i: "í", o: "ó", u: "ú" };
-  function latin(tk, L) {
+  // a break between two like vowels (ha'aretz)
+  function same(tk, n) { var a = tk[n - 1], b = tk[n + 1]; return vow(a) && vow(b) && a.t.charAt(a.t.length - 1) === b.t.charAt(0); }
+  function latin(tk, L, heb) {
     var s = "";
-    tk.forEach(function (t) {
-      if (t.k === "x") { if (t.t === "-") s += "-"; else s += "’"; return; }
-      var x = L[t.t] != null ? L[t.t] : t.t;
+    tk.forEach(function (t, n) {
+      if (t.k === "x") { if (t.t === "-") s += "-"; else s += L.br === "" ? (same(tk, n) ? "-" : "") : L.br || "’"; return; }
+      var x = t.up && L.up ? L.up : !heb && L.gk && L.gk[t.t] || (L[t.t] != null ? L[t.t] : t.t === "ŋ" ? "n" : t.t);
+      if (t.dip) x = L.up ? L.y : "i";
+      if (L.sh_ && x.charAt(0) === "h" && /s$/.test(s)) s += L.sh_;                      // s + h kept apart from sh
       if (t.k === "v" && t.st && L.acc) x = (ACUTE[x.charAt(0)] || x.charAt(0)) + x.slice(1);
       s += x;
     });
@@ -81,10 +114,126 @@
       } else {
         x = V[t.t];
         if (n && tk[n - 1].yy) x = { a: "я", e: uk ? "є" : "е", i: uk ? "ї" : "и", o: "йо", u: "ю" }[t.t.charAt(0)] + V[t.t].slice(1);
-        if (t.st) x = x.charAt(0) + "\u0301" + x.slice(1);
+        else if (!uk && x.charAt(0) === "е" && !con(tk[n - 1])) x = "э" + x.slice(1);   // Russian: э where no consonant stands before it (элохим)
+        if (t.st) x = x.indexOf("йо") === 0 ? "йо\u0301" + x.slice(2) : x.charAt(0) + "\u0301" + x.slice(1);
       }
       s += x;
     });
+    return s;
+  }
+  // Greek words that would look obscene to a Russian or Ukrainian reader (huios, son; ischuei; ebalen)
+  function clean(s) { return s.replace(/ху(?=[йеиоюяэі])/g, "хю").replace(/^еб/, "е\u0301б"); }
+
+  /* ---------- Cyrillic of Kazakh, Kyrgyz and Tajik (Dec 25, 2026) ---------- */
+  var CAS = {
+    kk: { h: "һ", q: "қ", ng: "ңг", gg: "ңг", "ŋ": "ң", w: "в", up: "ү", au: "ау", eu: "еу", yo: "йо", br: "" },
+    ky: { h: "х", q: "к", ng: "ңг", gg: "ңг", "ŋ": "ң", up: "ү", w: "в", j: "ж", au: "ау", eu: "еу", yo: "йо", br: "" },
+    tg: { tz: "тс", ts: "тс", "ŋ": "н", h: "ҳ", q: "қ", ng: "нг", gg: "нг", w: "в", j: "ҷ", au: "ав", eu: "ев", yo: "ё", br: "ъ" }
+  };
+  function cas(tk, lang) {
+    var L = CAS[lang];
+    var C = { sh: "ш", ch: "х", kh: "х", tz: "ц", ts: "ц", th: "т", ph: "ф", ps: "пс", b: "б", c: "к", d: "д", f: "ф", g: "г", j: "ж", k: "к", l: "л", m: "м", n: "н", p: "п", r: "р", s: "с", t: "т", v: "в", x: "кс", y: "й", z: "з" };
+    var V = { a: "а", e: "е", i: "и", o: "о", u: "у", ē: "е", ō: "о", ai: "ай", ei: "ей", oi: "ой", ou: "у", ui: "уй" };
+    var s = "";
+    tk.forEach(function (t, n) {
+      var x, pv = tk[n - 1];
+      if (t.k === "x") { s += t.t === "-" ? "-" : L.br || (same(tk, n) ? "-" : ""); return; }
+      if (t.k === "c") {
+        if (t.t === "y" && vow(tk[n + 1])) { t.yy = 1; return; }
+        s += L[t.t] || C[t.t]; return;
+      }
+      x = t.up && L.up ? L.up : L[t.t] || V[t.t];
+      if (t.dip) { s += L.up ? "й" : "и"; return; }
+      if (pv && pv.yy) {                                    // y + vowel: я, ю, йо/ё, йи; е or йе
+        var ini = x.charAt(0), afterC = con(tk[n - 2]);
+        x = ({ "а": "я", "у": "ю", "о": L.yo, "и": "йи", "е": afterC ? "йе" : "е" }[ini] || ini) + x.slice(1);
+        if (t.st) x = x.replace(/[яюоёие]/, "$&\u0301");
+      } else {
+        if (x.charAt(0) === "е" && !con(pv) && !/й$/.test(s)) x = "э" + x.slice(1);   // e with no consonant before it
+        if (t.st) x = lang === "tg" && t.t === "i" && n === tk.length - 1 ? "ӣ" : x.charAt(0) + "\u0301" + x.slice(1);
+      }
+      s += x;
+    });
+    return lang === "tg" ? s : s.replace(/(^|-)а(\u0301?)м(?=-|$)/g, "$1аа$2м");   // 'am, people: the bare word is coarse in Kazakh and Kyrgyz
+  }
+
+  /* ---------- Bengali (Dec 25, 2026): a is always written out, so a bare last consonant has no vowel ---------- */
+  var BN = {
+    C: { sh: "শ", ch: "খ", kh: "খ", tz: "ৎস", ts: "ৎস", th: "থ", ph: "ফ", ps: "প্স", ng: "ঙ্গ", gg: "ঙ্গ", b: "ব", c: "ক", d: "দ", f: "ফ", g: "গ", h: "হ", j: "জ", k: "ক", l: "ল", m: "ম", n: "ন", p: "প", q: "ক", r: "র", s: "স", t: "ত", v: "ভ", x: "ক্স", z: "জ" },
+    I: { a: "আ", e: "এ", i: "ই", o: "ও", u: "উ", ē: "এ", ō: "ও", ai: "আই", ei: "এই", oi: "ওই", ou: "উ", au: "আউ", eu: "এউ", ui: "উই" },
+    M: { a: "া", e: "ে", i: "ি", o: "ো", u: "ু", ē: "ে", ō: "ো", ai: "াই", ei: "েই", oi: "োই", ou: "ু", au: "াউ", eu: "েউ", ui: "ুই" }
+  };
+  // Joined letters a reader knows; any other pair keeps a visible hasanta (ZWNJ), as do ব and ম as second letters, which would fall silent
+  var BNJ = /^(র.|[^র]্?র|স্?[তকপথখফলন]|ন্?[তদথন]|ম্?[পবভমফ]|ক্?[তকল]|প্?[তপল]|ল্?[লকপদ]|ব্?[দবলজ]|দ্?দ|ত্?ত|ফ্?ল|গ্?[লগ]|শ্?[লন]|জ্?জ|ঙ্?[কখগ])$/;
+  function bn(tk) {
+    var s = "", pc = "", joined = false;
+    tk.forEach(function (t, n) {
+      var nx = tk[n + 1], pv = tk[n - 1];
+      if (t.k === "x") { pc = ""; if (t.t === "-") s += "-"; return; }
+      if (t.k === "c") {
+        if (t.t === "y" || t.t === "w") {
+          if (vow(nx)) { s += (t.t === "w" ? "ও" : vow(pv) && !(pv.t === "o" && !con(tk[n - 2])) ? "" : "ই") + "য়"; pc = "য়"; joined = false; }
+          else { s += t.t === "w" ? "উ" : vow(pv) && !nx ? "য়" : "ই"; pc = ""; }
+          return;
+        }
+        var c = t.t === "ŋ" ? "ঙ" : BN.C[t.t];
+        joined = !!pc;
+        if (t.t === "t" && !vow(nx) && !(con(nx) && /^[rt]$/.test(nx.t))) { if (pc && pc !== "ৎ") s += "্" + (/^[কপসনর]$/.test(pc) ? "" : "\u200c") + "ত", pc = "ত"; else s += "ৎ", pc = "ৎ", joined = false; if (nx && con(nx) && pc === "ত") return; return; }
+        if (pc && pc !== "ৎ" && c.charAt(0) !== "ৎ") s += "্" + (BNJ.test(pc.slice(-1) + c.charAt(0)) ? "" : "\u200c");
+        s += c; pc = c;
+        if (c.length > 1) joined = true;
+      } else { s += pc && pc !== "ৎ" ? BN.M[t.t] : BN.I[t.t]; pc = ""; joined = false; }
+    });
+    return s + (pc && pc !== "ৎ" && joined && !/^য়$/.test(pc) ? "্" : "");
+  }
+
+  /* ---------- Burmese (Dec 25, 2026): onset + vowel; a consonant that closes a syllable takes the asat; one before any vowel stays bare ---------- */
+  var MY = {
+    C: { sh: "ရှ", ch: "ခ", kh: "ခ", tz: "ဆ", ts: "ဆ", th: "သ", ph: "ဖ", b: "ဘ", c: "က", d: "ဒ", f: "ဖ", g: "ဂ", h: "ဟ", j: "ဂျ", k: "က", l: "လ", m: "မ", n: "န", p: "ပ", q: "က", r: "ရ", s: "စ", t: "တ", v: "ဗ", w: "ဝ", y: "ယ", z: "ဇ" },
+    O: { a: "ာ", e: "ေ", i: "ီ", o: "ို", u: "ူ", ē: "ေ", ō: "ော", ai: "ာအီ", ei: "ေ", oi: "ိုအီ", ou: "ူ", au: "ာအူ", eu: "ေအူ", ui: "ူအီ" }   // open syllable
+  };
+  // A closed syllable: the vowel spelling depends on the consonant, because Burmese reads -က်, -င်, -စ် and ို + consonant in ways of its own
+  // (ခရစ်, ပို့စ်, ဘလော့ဂ် are the models).
+  function rime(v, c) {
+    var np = /^[nmtp]$/.test(c), D = { ai: ["a", "အိ"], oi: ["o", "အိ"], ui: ["u", "အိ"], au: ["a", "အု"], eu: ["e", "အု"] }[v];
+    if (D) return MY.O[D[0]] + D[1] + MY.C[c === "ŋ" ? "n" : c] + "်";
+    if (c === "ŋ") return v === "i" ? "င်" : rime(v, "n");
+    var fin = MY.C[c] + "်";
+    if (v === "a") return (np ? "" : "ာ") + fin;
+    if (v === "ei" && np) return "ိ" + fin;                                  // Burmese reads ိန် as "ein"
+    if (v === "e" || v === "ē" || v === "ei") return "ဲ" + fin;
+    if (v === "i") return (c === "s" ? "" : np ? "ိ" : "ီ") + fin;
+    if (v === "o") return (np ? "ု" : "ို့") + fin;
+    if (v === "ō") return "ော့" + fin;
+    return (np ? "ွ" : "ူ") + fin;
+  }
+  function my(tk) {
+    // two-sound letters first
+    var q = [], s = "";
+    tk.forEach(function (t) {
+      var two = { x: ["k", "s"], ps: ["p", "s"], ng: ["ŋ", "g"], gg: ["ŋ", "g"] }[t.t];
+      if (t.k === "c" && two) two.forEach(function (c) { q.push({ k: "c", t: c }); }); else q.push(t);
+    });
+    function base(t) { return t.t === "ŋ" ? "င" : MY.C[t.t]; }
+    for (var n = 0; n < q.length; n++) {
+      var t = q[n], nx = q[n + 1];
+      if (t.k === "x") { if (t.t === "-") s += "-"; continue; }
+      if (t.k === "c" && !vow(nx)) {
+        if (vow(q[n - 1]) || (!nx && s)) { if (t.t === "h") continue; s += t.t === "y" ? "အိ" : t.t === "w" ? "အု" : base(t) + "်"; }   // closes the syllable
+        else s += base(t);                                                                                                   // spoken with a short, weak vowel
+        continue;
+      }
+      var on = "အ", v = t;
+      if (t.k === "c") { on = base(t); v = nx; n++; }
+      var a = q[n + 1], b = q[n + 2];
+      var closed = con(a) && !vow(b) && !/^[hyw]$/.test(a.t);
+      var r = closed ? rime(v.t, a.t) : MY.O[v.t];
+      if (closed && v.t === "i" && on === "ယ" && a.t === "s") on = "အ";            // yis-: ယစ် means drunk; cf. အစ္စရေး, Israel
+      if (closed && v.t === "i" && on === "အ" && a.t === "m") r = "ီမ်";            // 'im: အိမ် is "house"
+      if (closed) n++;
+      if (/^[ခဂငဒပဝ]$/.test(on)) r = r.replace("ာ", "ါ");    // the tall form after these letters
+      s += on + r;
+    }
     return s;
   }
 
@@ -268,18 +417,23 @@
   /* ---------- dispatch ---------- */
   function conv(tr, heb, lang) {
     if (!tr || !lang || lang === "en") return tr;
-    var tk = tokens(tr, heb);
+    var tk = prep(tokens(tr, heb), heb, lang);
     switch (lang) {
-      case "ru": return cyr(tk, false);
-      case "uk": return cyr(tk, true);
+      case "ru": return heb ? cyr(tk, false) : clean(cyr(tk, false));
+      case "uk": return heb ? cyr(tk, true) : clean(cyr(tk, true));
       case "hi": case "te": case "ta": return indic(tk, INDIC[lang], lang);
+      case "kk": case "ky": case "tg": return cas(tk, lang);
+      case "bn": return bn(tk);
+      case "my": return my(tk);
       case "am": return eth(tk);
       case "ko": return ko(tk);
       case "ar": return ar(tk);
       case "ug": return ug(tk);
       case "zh": return pinyinSyls(tk).join("·");
       case "zh-TW": return pinyinSyls(tk).map(zySyl).join(" ");
-      default: return LAT[lang] ? latin(tk, LAT[lang]) : tr;
+      case "tk": return latin(tk, LAT.tk, heb).replace(/(^|-)am(?=-|$)/g, "$1aam");      // the same in Turkmen and Uzbek
+      case "uz": return latin(tk, LAT.uz, heb).replace(/(^|-)am(?=-|$)/g, "$1aʼm");
+      default: return LAT[lang] ? latin(tk, LAT[lang], heb) : tr;
     }
   }
   root.RHWPhon = { conv: conv, rtl: function (l) { return l === "ar" || l === "ug"; }, tokens: tokens };
