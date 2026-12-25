@@ -63,7 +63,10 @@ def bands(leaf):
             buf = io.BytesIO(); cr.save(buf, 'JPEG', quality=92); out[f'{c}{i+1}'] = base64.b64encode(buf.getvalue()).decode()
     return out, gm
 
+LASTREPLY = {'finish': None}   # Gemini's finishReason for the last reply, saved with a cut-off draft
+
 def call(model, parts, system=None, json_out=False):
+    LASTREPLY['finish'] = None
     body = {'contents': [{'role': 'user', 'parts': parts}],
             'generationConfig': {'temperature': 0, 'maxOutputTokens': 65536, 'mediaResolution': 'MEDIA_RESOLUTION_HIGH'}}
     if system: body['system_instruction'] = {'parts': [{'text': system}]}
@@ -73,6 +76,7 @@ def call(model, parts, system=None, json_out=False):
                                      data=json.dumps(body).encode(), headers={'Content-Type': 'application/json', 'x-goog-api-key': KEY})
         try:
             r = json.load(urllib.request.urlopen(req, timeout=900))
+            LASTREPLY['finish'] = r.get('candidates', [{}])[0].get('finishReason')
             txt = ''.join(p.get('text', '') for p in r['candidates'][0]['content']['parts'] if not p.get('thought'))
             return txt, r.get('usageMetadata', {})
         except urllib.error.HTTPError as e:
@@ -103,18 +107,19 @@ def main():
     unproofed = [l for l in range(FIRST, LAST + 1) if l != EX_LEAF and
                  (not proofread(l) or (l in FORCE and not os.path.exists(os.path.join(OUT, f'{l:03d}.txt'))))]
     redo = [l for l in unproofed[:REDO_NEXT] if os.path.exists(os.path.join(OUT, f'{l:03d}.txt')) and stale(l)]
-    for l in ([] if DRY else redo):
-        os.remove(os.path.join(OUT, f'{l:03d}.txt'))
-        print(f'leaf {l}: redrafting with instructions {VERSION}')
+    # the old draft is kept until its re-draft has succeeded; only then is it replaced
+    redo = set([] if DRY else redo)
+    for l in sorted(redo):
+        print(f'leaf {l}: redrafting with instructions {VERSION} (old draft kept until the new one succeeds)')
     ex_imgs = bands(EX_LEAF)[0] if EX_TEXT and not DRY else None
     for leaf in unproofed:
         if n >= MAXL or not dm or not bm: break
-        if done(leaf): continue
+        if done(leaf) and leaf not in redo: continue
         imgs, gm = bands(leaf); n += 1
         if DRY: print('dry run', leaf, 'gutter', gm, {k: len(v) for k, v in imgs.items()}, 'version', VERSION, 'example', EX_LEAF); continue
         meta = {'leaf': leaf, 'gutter': gm, 'version': VERSION, 'example': EX_LEAF}
         tp = os.path.join(OUT, f'{leaf:03d}.txt')
-        if os.path.exists(tp):   # only the positions are missing: keep the draft's own version
+        if os.path.exists(tp) and leaf not in redo:   # only the positions are missing: keep the draft's own version
             try: meta.update({k: v for k, v in json.load(open(os.path.join(OUT, f'{leaf:03d}.meta.json'))).items() if k in ('version', 'example', 'draft_model')})
             except Exception: meta['version'] = None
         else:
@@ -138,9 +143,18 @@ def main():
                     break
                 except Quota:
                     print('daily quota used up:', dm.pop(0))
+            bad = os.path.join(OUT, f'{leaf:03d}.bad.txt')
             if not txt or f'=== END LEAF {leaf} ===' not in txt:
-                print(f'leaf {leaf}: draft missing or cut off; will retry another day'); continue
+                if txt:   # keep the cut-off reply so it can be diagnosed
+                    open(bad, 'w', encoding='utf-8').write(f'finishReason: {LASTREPLY["finish"]}\nmodel: {meta.get("draft_model")}\nversion: {VERSION}\n\n{txt}')
+                print(f'leaf {leaf}: draft missing or cut off (finishReason {LASTREPLY["finish"]}); '
+                      + ('old draft kept; ' if os.path.exists(tp) else '') + 'will retry another day'); continue
             open(tp, 'w', encoding='utf-8').write(txt)
+            if os.path.exists(bad): os.remove(bad)
+            if leaf in redo:   # new text is in: drop the old positions and record the new version now,
+                ob = os.path.join(OUT, f'{leaf:03d}.boxes.json')   # so a positions failure retries positions only
+                if os.path.exists(ob): os.remove(ob)
+                json.dump(meta, open(os.path.join(OUT, f'{leaf:03d}.meta.json'), 'w'))
         boxes = {}
         for col in 'LR':
             bs = [f'{col}{i}' for i in (1, 2, 3)]
