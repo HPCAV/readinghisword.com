@@ -1,0 +1,41 @@
+=== LEAF 297 ===
+@@ new | ? | ? | חָכְמָה
+<p><b>חָכְמָה</b> f.—(1) <i><span class="sp">skill of an artificer</span>, <span class="sp">dexterity</span></i>, Ex. 28:3; 31:6; 36:1, 2.</p>
+<p>(2) <i><span class="sp">wisdom</span></i>, see more as to the idea which this comprises, under the word חָכָם No. 2, Job 11:6; 12:2, 12; 15:8; 26:3; 28:18. It comprehends various learning, Dan. 1:17; piety towards God (Job 28:28); it is ascribed to a ruler, Deut. 34:9; to a king [Messiah], Isa. 11:2; in a greater and more eminent sense to God, Job 12:13; 28:12, seq.</p>
+@@ new | ? | ? | חָכְמָה
+<p><b>חָכְמָה</b> Ch. id. Dan. 2:20.</p>
+@@ new | ? | ? | חַכְמוֹנִי
+<p><b>חַכְמוֹנִי</b> (“<span class="sp">wise</span>”), [<i>Hachmoni, Hachmonite</i>], pr. n. m. 1 Ch. 11:11; 27:32.</p>
+@@ new | ? | ? | חָכְמוֹת
+<p><b>חָכְמוֹת</b> f. sing. (like הוֹלֵלוֹת) <i><span class="sp">wisdom</span></i>, construed with sing. Prov. 9:1, compare 14:1 (perhaps 1:20, where however תָּרֹנָּה may be taken as a pl. [“more correctly”]); with plur. 24:7; it occurs once besides, Ps. 49:4.</p>
+@@ new | ? | ? | חַכְמוֹת
+<p><b>חַכְמוֹת</b> id. with sing. Pro. 14:1.</p>
+@@ new | ? | ? | חֵל
+<p><b>חֵל</b> see חַיִל.</p>
+@@ new | ? | ? | חֹל
+<p><b>חֹל</b> m. <i><span class="sp">profane</span>, <span class="sp">unholy</span>, <span class="sp">common</span></i>, opp. to holy or consecrated, Lev. 10:10; 1 Sa. 21:5, 6; from the root חָלַל <span class="sc">Piel</span> No. 4.</p>
+@@ new | ? | ? | חָלָא
+<p><b>חָלָא</b> (kindred to חָלָה)—(1) probably <span class="sc">to rub</span>, also <span class="sc">to strip</span>, reiben, aufreiben, streichen, aufstreichen. (Arab. حَلَأَ to <i>rub</i> and to <i>smear</i> the eyes with collyrium, aufstreichen, <i>percussit gladio</i>, streichen; to strip off skin, abstreifen.) Hence חֶלְאָה. [This is omitted in Ges. corr.]</p>
+<p>(2) <i>to be <span class="sp">sick</span></i> or <i><span class="sp">diseased</span></i>, perhaps properly <i>to be rubbed away</i>, i. q. חָלָה No. 2, 3. It occurs once וַיֶּחֱלָא 2 Ch. 16:12. Hence תַּחֲלוּא.</p>
+@@ new | ? | ? | חֶלְאָה
+<p><b>חֶלְאָה</b> f.—(1) <i><span class="sp">rust</span></i> of a copper pot, perhaps so called from its being rubbed or scoured off, Eze. 24:6, seq. [Qu. does not the passage speak of the contents of the pot without any mention of rust? Engl. Trans. <i>scum</i>.]</p>
+<p>(2) [<i>Helah</i>], pr. n. 1 Ch. 4:5, 7.</p>
+@@ new | ? | ? | חֶלְאִים
+<p><b>חֶלְאִים</b> see חֲלִי.</p>
+@@ new | ? | ? | חָלַב
+<p><b>חָלַב</b> an unused root, <i>to be <span class="sp">fat</span></i>. (The primary idea is that of the smoothness, lubricity of fat substances; corresponding are the Greek λίπα, λιπάω, λιπόω, ἀλείφω; Lat. <i>lippus</i>.) Hence pr. n. אַחְלָב, and the words which immediately follow.</p>
+@@ new | ? | ? | חָלָב
+<p><b>חָלָב</b> m. with art. הֶחָלָב, const. חֲלֵב (as if from חָלֵב), with suffix חֲלָבִי <i><span class="sp">milk</span></i>, whilst fresh, differing from חֶמְאָה, so called from fatness, Gen. 18:8; 49:12; Pro. 27:27. For the phrase אֶרֶץ זָבַת חָלָב וּדְבַשׁ, see under the root זוּב. <i>To suck the milk of nations</i>, poet. for to make their wealth one's own, claim for oneself, Isa. 60:16. (Arabic حَلَبٌ, حَلِيبٌ id.; whence حَلَبَ to milk; Æth. ሐሊብ፡ milk.)</p>
+@@ new | ? | ? | חֵלֶב
+<p><b>חֵלֶב</b> &amp; <b>חֶלֶב</b> (Isa. 34:6) with suff. חֶלְבּוֹ pl. חֲלָבִים const. חֶלְבֵי Gen. 4:4, m.</p>
+<p>(1) <i><span class="sp">fat</span>, <span class="sp">fatness</span></i>, Levit. 3:3, seq.; 4:8, 31, 35; metaph.—(<i>a</i>) <i>the best</i> or <i>most excellent</i> of any kind. חֵלֶב הָאָרֶץ the fat of the land, i. e. the best of its fruits, Gen. 45:18; חֵלֶב חִטָּה Ps. 81:17; חֵלֶב חִטִּים Psa. 147:14, fat of wheat, and חֵלֶב כִּלְיוֹת חִטָּה Deut. 32:14 (comp. Isa. 34:6), fat of the kidneys of wheat, i. e. the best wheat.—(<i>b</i>) <i>a fat heart</i>, i. e. torpid, unfeeling, Ps. 17:10; compare 73:7, and Gr. παχύς, Lat. <i>pinguis</i>, for foolish, stupid. Some have compared خِلْبٌ <i>pericardium</i>, but that also seems to be so called from fatness, although under the root خلب there are in Arabic all kinds of other things.</p>
+<p>(2) [<i>Heleb</i>], pr. n. of one of David's captains, 2 Sam. 23:29; for which 1 Chr. 11:30 is חֵלֶד, and 27:15 חֶלְדַּי.</p>
+@@ new | ? | ? | חֶלְבָּה
+<p><b>חֶלְבָּה</b> (“<span class="sp">fatness</span>,” i. e. a fertile region), [<i>Helbah</i>], pr. n. of a town belonging to the tribe of Asher, Jud. 1:31. [Prob. i. q. אַחְלָב.]</p>
+@@ new | ? | ? | חֶלְבּוֹן
+<p><b>חֶלְבּוֹן</b> (“<span class="sp">fat</span>,” i. e. fertile), [<i>Helbon</i>], pr. n. of a city of Syria, fruitful in good wine, Eze. 27:18; Gr. Χαλυβών; as to the excellent wine of this place, formerly brought to the kings of Persia, see Strabo xv. page 1068 (al. 735). This city, which was very celebrated in the middle ages (see Freytag, Hist. Halebi), is called in Arabic حَلَبٌ, and now bears the name of <i>Aleppo</i>, see Bochart, Hieroz. i. 543; Abulfeda, Syria, page 118; Golius ad Alferganum, page 270, seq.;—J. D. Michaëlis (Supplem. page 748, seq.) conjectures that the city <i>Kennesrin</i> is meant (which some call Old Aleppo), but there is no need of this.</p>
+@@ new | ? | ? | חֶלְבְּנָה
+<p><b>חֶלְבְּנָה</b> f. <i><span class="sp">galbanum</span></i>, a strong smelling gum; the produce of the Ferula Galbanifera, growing in Syria and Arabia, Ex. 30:34. Syr. ܚܠܒܢܐ gum. Comp Celsii Hierob., t. i. p. 267.</p>
+@@ new | ? | ? | חָלַד
+<p><b>חָלַד</b> an unused root.—(I) i. q. Syr. ܚܠܕ to <i><span class="sp">dig</span></i>, whence חֹלֶד.—(II) Arabic خلد <i>to <span class="sp">continue</span>, to be <span class="sp">lasting</span>, to be always <span class="sp">enduring</span></i>. Hence חֶלֶד. [In</p>
+=== END LEAF 297 ===
