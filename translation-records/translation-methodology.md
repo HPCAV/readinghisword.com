@@ -17,6 +17,7 @@ Started Dec 23, 2026, at Dick's request: "Make sure good records of the translat
 | RHW Tajik Liberty Version | TGLV | Dec 22 | 31,102 | CC0 |
 | RHW Turkmen Liberty Version | TKLV | Dec 22 | 31,102 | CC0 |
 | RHW Swahili Liberty Version | SWLV | Dec 24 | 31,102 | CC0 |
+| RHW Amharic Liberty Version | AMLV | Dec 24 | 31,102 | CC0 |
 
 Drafting began about 7:45 p.m. on Dec 21 and the last final pass ended about 7:15 a.m. on Dec 22, with the five running side by side. No native speaker has read any of them. Drafting, reviewing and checking were all done by AI (Claude).
 
@@ -215,3 +216,21 @@ Eleven new readers, with the books split differently; a twelfth reread Romans, G
 - **A correction can do harm.** "Wa kweli" (heard as "true") became "tumetoka katika kweli" in 1 John 3:19, heard as "we have left the truth". Every change needs a second pair of eyes that hears it fresh.
 - Usage: about 5.7 million tokens (12.6 million for both readings).
 - Briefs: LISTENER2.md, HEAR2-FINAL.md, LISTEN-TEST2.md in translation-records/briefs/sw/.
+
+## Amharic (AMLV): second reading, December 25
+Dick approved it at 1:11 a.m. Central. Fourteen readers, all 66 books, Amharic only, then checked against the Hebrew and Greek; Romans, Galatians, Ephesians and Colossians were compared verse by verse. Two judges, one for each Testament, then weighed every change, searched for repeats and read every verse where Swahili had had a serious fault.
+
+| Check | Verses | Serious | Moderate | Minor |
+|---|---|---|---|---|
+| Second reading | all | 55 | 229 | 66 |
+| Judges' searches | whole Bible | 26 | 73 | 11 |
+| Final test: 63 random whole chapters (seed 20261230), heard blind, then compared | 1,611 | 0 | 26 (1.6%) | 26 (1.6%) |
+
+- 545 verses changed.
+- No serious fault in 1,611 verses doesn't mean none are left: up to about 60 in the whole Bible would still fit that result. The two tests in Swahili found 5 and then 2.
+- **Pace matters.** Nearly every reader first printed too many chapters at once. Sent back to hear them again 3 or 4 at a time, they found many more faults, among them serious ones (Jeremiah 23:6, Genesis 29:23, John 10:40). Say so in the brief, and check it in the first report.
+- **Formulas multiply a fault.** "Not wholly true, as David's was" heard as "like David, not true" (Kings, Chronicles); "as the LORD had said, he did not listen" heard of the LORD (Exodus 7-9); "he who has an ear" heard of the Spirit (Revelation 2-3); the third commandment. Read each repeated formula once with great care.
+- **The same verses trip hearers in both languages** (Genesis 29 and 34:27; Deuteronomy 33:5; 2 Chronicles 24:22, 36:4, 36:10; Hosea 12:7; Mark 15; Hebrews 7:1). The list is in HEAR2-FINAL.md, item 3: use it for every Bible.
+- Ezekiel 36:1 and Jeremiah 2:1 were too near the older Amharic Bible and were translated afresh.
+- Usage: about 10 million tokens counted, probably nearer 11.
+- Briefs: LISTENER2.md, HEAR2-FINAL.md, LISTEN-TEST.md in translation-records/briefs/am/.

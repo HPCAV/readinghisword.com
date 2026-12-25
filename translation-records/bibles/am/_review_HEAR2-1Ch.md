@@ -1,0 +1,11 @@
+# Second hearing: 1Ch (reader A6)
+Reference: before → after (why) severity
+- moderate 1Ch 3:2: የታልማይ ልጅ የመዓካ ልጅ አቤሴሎም → የታልማይ ሴት ልጅ ከሆነችው ከመዓካ የተወለደው አቤሴሎም (Maacah was heard as a man, Talmai's son and Absalom's father; as 2Sa 3:3)
+- serious 1Ch 5:10: እነርሱም በእጃቸው ወደቁ፤ ከገለዓድ በስተ ምሥራቅ ባለው አገር ሁሉ በድንኳኖቻቸው ተቀመጡ → ሃግራውያንም በእጃቸው ስለ ወደቁ፣ ከገለዓድ በስተ ምሥራቅ ባለው አገር ሁሉ በእነርሱ ድንኳኖች ተቀመጡ (the Reubenites, subject of the clause before, were heard falling to the Hagrites, and dwelling in their own tents)
+- moderate 1Ch 7:21: እንስሶቻቸውን ሊወስዱ ስለ → እንስሶቻቸውን ሊወስዱባቸው ስለ ("to fetch their own cattle"; the cattle were the men of Gath's. Word order of the first hearing kept)
+- minor 1Ch 9:26: ተሰጥቷቸው ነበርና፤ → ተሰጥቷቸው ነበር፤ ("but ... because" with no main clause; the sentence hung in the air)
+- moderate 1Ch 10:14: ስለዚህ ገደለው፤ → ስለዚህ እግዚአብሔር ገደለው፤ (God stood only as the object of the clause before, Saul as its subject: who killed whom? No pronoun cures it; as BSB)
+- moderate 1Ch 11:11: በአንድ ጊዜ በተገደሉ ሦስት መቶ ሰዎች ላይ ጦሩን አነሣ → በአንድ ጊዜ በሦስት መቶ ሰዎች ላይ ጦሩን አንሥቶ ገደላቸው (heard raising his spear over men already killed; as BSB)
+- moderate 1Ch 11:20: በተገደሉ ሦስት መቶ ሰዎች ላይ ጦሩን አነሣ → በሦስት መቶ ሰዎች ላይ ጦሩን አንሥቶ ገደላቸው (as 11:11)
+- moderate 1Ch 14:12: በዚያም አማልክታቸውን ተዉ፤ → ፍልስጥኤማውያንም በዚያ አማልክታቸውን ተዉ፤ (David's men, who had just gone up, were heard leaving gods of their own; as BSB)
+- moderate 1Ch 21:7: ይህም ነገር በእግዚአብሔር → ይህም የቆጠራ ነገር በእግዚአብሔር ("this thing" fell on Joab's leaving out Levi and Benjamin (21:6), not on the census)

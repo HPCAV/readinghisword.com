@@ -1,0 +1,18 @@
+# Second hearing: Jer (listener A9)
+Heard alone first (tools/listen2/Jer.tsv), then checked with ORIG and the BSB.
+
+- Jer 2:3: እርሱን የነከሰ ሁሉ → እርሱን የበላ ሁሉ (heard "whoever bit him"; ORIG "ate", said of firstfruits; minor)
+- Jer 4:27: ሆኖም ፈጽሜ አላጠፋትም → ሆኖም ሙሉ በሙሉ አላጠፋትም (heard "I will not destroy it at all", against "desolate"; ORIG "not a full end"; wording of 5:18; moderate)
+- Jer 11:15: ቅዱሱ ሥጋስ ጥፋትሽን → ለመሥዋዕት የተቀደሰው ሥጋስ ጥፋትሽን (ቅዱስ ሥጋ is the communion bread to an Ethiopian ear; ORIG consecrated sacrificial meat; moderate)
+- Jer 25:9: አመጣቸዋለሁ። ፈጽመው እንዲጠፉ እለያቸዋለሁ → አመጣቸዋለሁ። ይህችን ምድርና እነዚህን አሕዛብ ፈጽመው እንዲጠፉ እለያቸዋለሁ (the same -ቸው twice: heard God destroying the northern tribes he brings, not those they come against; moderate)
+- Jer 25:18: መረገሚያ እንዳደርጋቸው ነው → መረገሚያ እንዲሆኑ ነው (Jeremiah is speaking: heard that he himself makes them a ruin; moderate)
+- Jer 31:7: በአሕዛብ ራስ ላይ እልል በሉ → የአሕዛብ ራስ ስለ ሆነው ሕዝብ እልል በሉ (heard a shout of triumph over the heads of the nations; ORIG Jacob, chief of the nations; moderate)
+- Jer 38:22: ይወሰዳሉ፤ እነርሱም፣ → ይወሰዳሉ፤ ሴቶቹም፣ (the last named are the Babylonian officials: heard them taunting; ORIG feminine; moderate)
+- Jer 39:6: በርብላ የሴዴቅያስን ልጆች ዐይኑ እያየ ዐረዳቸው → በርብላ የሴዴቅያስን ልጆች በአባታቸው ዐይን ፊት ዐረዳቸው ("his eye watching" fell on the subject, the king of Babylon, not on Zedekiah; moderate)
+- Jer 39:14: ሰጡት፤ እርሱም በሕዝቡ → ሰጡት፤ ኤርምያስም በሕዝቡ (the last named is Gedaliah; minor)
+- Jer 43:12: እርሱም ያቃጥላቸዋል → ያም ንጉሥ ያቃጥላቸዋል (after እሳት: heard the fire taking the gods captive and putting on Egypt; moderate)
+- Jer 46:2: ስለ ግብጽ፦ የኢዮስያስ ልጅ ኢዮአቄም በይሁዳ ላይ በነገሠ በአራተኛው ዓመት የባቢሎን ንጉሥ ናቡከደነፆር በኤፍራጥስ ወንዝ አጠገብ በካርክሚስ ድል ስላደረገው፣ ስለ ግብጽ ንጉሥ ስለ ፈርዖን ኒካዑ ጦር። → ስለ ግብጽ፦ ይህ በኤፍራጥስ ወንዝ አጠገብ በካርክሚስ ስለ ነበረው ስለ ግብጽ ንጉሥ ስለ ፈርዖን ኒካዑ ጦር ነው፤ ይህንም ጦር የኢዮስያስ ልጅ ኢዮአቄም በይሁዳ ላይ በነገሠ በአራተኛው ዓመት የባቢሎን ንጉሥ ናቡከደነፆር ድል አደረገው። (ስላደረገው was heard "because he defeated him", and the sentence never closed; moderate)
+- Jer 52:10: የባቢሎን ንጉሥም የሴዴቅያስን ልጆች ዐይኑ እያየ ዐረዳቸው → የባቢሎን ንጉሥም የሴዴቅያስን ልጆች በአባታቸው ዐይን ፊት ዐረዳቸው (as 39:6; moderate)
+- Jer 11:12: ጨርሰው ሊያድኗቸው አይችሉም → ከቶ ሊያድኗቸው አይችሉም (heard "cannot save them completely", as if in part; ORIG and KJV "not at all"; moderate)
+- Jer 23:6: የሚጠራበትም ስም → ይህ ንጉሥ የሚጠራበትም ስም (the last named is Israel, also masculine: heard Israel called "the LORD our righteousness"; it is the name of the king, the Branch; serious)
+- Jer 41:9: እስማኤል ከጎዶልያስ ጋር የገደላቸውን ሰዎች → እስማኤል ጎዶልያስን ጨምሮ የገደላቸውን ሰዎች (heard the men whom Ishmael and Gedaliah had killed together: the murdered man as a murderer; serious)

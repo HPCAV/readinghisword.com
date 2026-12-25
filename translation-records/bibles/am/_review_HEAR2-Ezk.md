@@ -1,0 +1,15 @@
+# Second hearing, Ezk (reader A10)
+sev | reference: before → after (why)
+
+- serious Ezk 7:19: ያሰናከላቸው እርሱ ነውና → ያሰናከላቸው ይኸው ሀብት ነውና (እርሱ after "the LORD": heard "it was he who made them stumble into sin"; it is their silver and gold)
+- moderate Ezk 16:32: እንግዶችን → ባዕዳንን (heard "who receives guests"; strange men are meant)
+- moderate Ezk 16:61: እኔም እንደ ሴቶች ልጆች አድርጌ → እነርሱንም እንደ ሴቶች ልጆች አድርጌ (object missing: heard "I will give you away as daughters"; it is the sisters who are given)
+- moderate Ezk 20:48: ያያል፤ አይጠፋምም → ያያል፤ እሳቱም አይጠፋም (heard "all flesh will not perish"; it is the fire that is not quenched)
+- serious Ezk 21:27: ፍርድ የሚገባው እርሱ እስኪመጣ → የመፍረድ መብት የእርሱ የሆነው እስኪመጣ (heard "until he who deserves condemnation comes", said of the promised King; the right of judgment is his)
+- moderate Ezk 28:26: በእርሱም ላይ ተማምነው → በዚያም ተማምነው (heard "trusting in him" (Jacob, just named); it is the land)
+- minor Ezk 36:25: እኔ ካረከሳችሁ ነገር ሁሉና ከርኩሳን ጣዖታት ሁሉ አነጻችኋለሁ → ካረከሳችሁ ነገር ሁሉና ከርኩሳን ጣዖታት ሁሉ እኔ አነጻችኋለሁ (I stood before "defiled you", as if God had defiled them)
+Suspicions noted while hearing: tools/listen2/Ezk.tsv. Left as they stand: 27:33 (-ን settles).
+- moderate Ezk 29:16: የሠራውን በደል ያስታውሳሉ እንጂ → የሠራውን በደል ያሳስቡታል እንጂ (heard "the Egyptians will remember"; they will be a reminder to Israel)
+- moderate Ezk 30:9: ጭንቀት ይይዛቸዋል → ጭንቀት ኢትዮጵያውያንን ይይዛቸዋል (heard as anguish seizing the LORD’s messengers; it seizes the people of Cush)
+- moderate Ezk 31:15: ወደ ሲኦል በወረደ ዕለት → ዝግባው ወደ ሲኦል በወረደ ዕለት (no subject right after "the LORD says": who went down to Sheol? the cedar)
+- moderate Ezk 39:10: ትናንት የበዘበዟቸውን እነርሱ ይበዘብዛሉ፤ የዘረፏቸውንም ይዘርፋሉ → ትናንት እነርሱን የበዘበዙትን ይበዘብዛሉ፤ እነርሱን የዘረፉትንም ይዘርፋሉ (could be heard "those whom they themselves robbed"; it is those who robbed them)

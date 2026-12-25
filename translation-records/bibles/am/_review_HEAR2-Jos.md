@@ -1,0 +1,13 @@
+# Second hearing: Jos (reader A3)
+Reference: severity, before → after (why). Suspicions in tools/listen2/Jos.tsv. Batches were at first larger than ordered; those chapters were heard a second time in batches of 2 to 4. The first-hearing log of this book was opened after the first run and before that re-hearing.
+- moderate Jos 1:17: እግዚአብሔር አምላክህ ብቻ ከሙሴ → ብቻ እግዚአብሔር አምላክህ ከሙሴ (heard "only the LORD be with you", no one else; the only belongs to the wish)
+- minor Jos 1:18: አንተ ብቻ በርታ → ብቻ በርታ (heard "you alone be strong"; as 1:7)
+- moderate Jos 6:24: ከዚያም እሳት ለቀቁባት፤ ከተማዋና በውስጧ የነበረው ነገር ሁሉ ተቃጠለ። → ከዚያም ከተማዋንና በውስጧ የነበረውን ነገር ሁሉ በእሳት አቃጠሉ። (right after Rahab "they set fire to her" fell on her)
+- moderate Jos 9:17: ወደ ከተሞቻቸው ደረሱ፤ የከተሞቻቸውም ስም → ወደ ሰዎቹ ከተሞች ደረሱ፤ የከተሞቹም ስም (Israel, the subject, was heard reaching its own cities)
+- moderate Jos 9:27: በዚያ ቀን ኢያሱ ለማኅበሩና ለእግዚአብሔር መሠዊያ፣ እርሱ በሚመርጠው ስፍራ፣ እንጨት ቆራጮችና ውሃ ቀጂዎች አደረጋቸው፤ እስከ ዛሬም እንዲሁ ናቸው። → ኢያሱም በዚያ ዕለት እንጨት ቆራጮችና ውሃ ቀጂዎች አደረጋቸው፤ ይህም ለማኅበሩና ለእግዚአብሔር መሠዊያ፣ እግዚአብሔር ራሱ በሚመርጠው ስፍራ ነው፤ እስከ ዛሬም እንዲሁ ናቸው። (Joshua, the subject, was heard choosing the place of worship; word order recast because like.py gave .81 after the one-word cure)
+- minor Jos 10:8: በእጅህ ሰጥቼሃለሁና → በእጅህ ሰጥቻቸዋለሁና (the object was "thee", not "them")
+- moderate Jos 10:30: እርሱም ከተማዋንና በእርሷ → ኢያሱም ከተማዋንና በእርሷ (God, the subject, was heard wielding the sword as he had done to Jericho's king; as BSB)
+- moderate Jos 10:32: እርሱም በሁለተኛው ቀን ያዛት → ኢያሱም በሁለተኛው ቀን ያዛት (the same; as BSB)
+- moderate Jos 17:13: እንጂ ፈጽሞ አላስወጧቸውም → እንጂ ሙሉ በሙሉ አላስወጧቸውም (ፈጽሞ with a negative is heard "not at all"; the final reader had chosen it only to match Jdg 1:28, now in _repeats.tsv; as BSB)
+- moderate Jos 22:34: «እግዚአብሔር አምላክ እንደ ሆነ በመካከላችን → «ይህ መሠዊያ እግዚአብሔር አምላክ እንደ ሆነ በመካከላችን (the LORD himself, not the altar, was heard as the witness)
+- moderate Jos 24:19: ከቶ አትችሉም → አትችሉም ("never at all can you serve the LORD"; the Hebrew has a plain "not able", and Israel does serve him (24:31))

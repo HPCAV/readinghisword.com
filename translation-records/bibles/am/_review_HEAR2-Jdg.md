@@ -1,0 +1,11 @@
+# Second hearing: Jdg (reader A4)
+Reference: before → after (why) severity
+- serious Jdg 3:6: ሴቶች ልጆቻቸውን አገቡ፤ የገዛ ሴቶች ልጆቻቸውንም ለወንዶች ልጆቻቸው ሰጡ → የእነዚህን ሕዝቦች ሴቶች ልጆች አገቡ፤ የገዛ ሴቶች ልጆቻቸውንም ለእነርሱ ወንዶች ልጆች ሰጡ (-ቸው fell on Israel throughout: they were heard marrying their own daughters and giving their own daughters to their own sons)
+- serious Jdg 5:20: ከሲሣራ ጋር ተዋጉ → በሲሣራ ላይ ተዋጉ (the stars were heard fighting alongside Sisera; no enemy is named beside him to settle ከ ... ጋር)
+- moderate Jdg 5:27: በእግሮቿ መካከል → በእግሮቿ ሥር (እግር is also the leg: with "lay down" it was heard indecently; BSB and KJV "at her feet"; both places)
+- moderate Jdg 9:25: በተራሮች ራስ ላይ አድፍጠው የሚጠብቁት ሰዎች አስቀመጡ → በአቢሜሌክ ላይ አድፍጠው የሚጠብቁ ሰዎች በተራሮች ራስ ላይ አስቀመጡ ("men who guard him": protect/wait for)
+- moderate Jdg 13:14: ከወይን ተክል ከሚወጣው → እርሷ ከወይን ተክል ከሚወጣው ("let her not eat/drink" is written and said like "do not you (Manoah) eat/drink")
+- moderate Jdg 18:27: ሚክያስ የሠራውንና የእርሱ የነበረውን ካህን → ሚክያስ የሠራቸውን ነገሮችና የእርሱ የነበረውን ካህን (both relatives hung on "priest": the priest whom Micah made; the stolen idols went unheard)
+- minor Jdg 12:5: ከኤፍሬም የሸሸ ሰው → የሸሸ የኤፍሬም ሰው (heard "a man who had fled from the Ephraimites")
+- minor Jdg 20:2: ጉባኤ ቆሙ፤ እነርሱም ሰይፍ → ጉባኤ ቆሙ፤ ሕዝቡም ሰይፍ (the leaders were heard to number 400,000)
+- minor Jdg 21:22: ለእያንዳንዱ ሚስት → ለእያንዳንዳቸው ሚስት ("for each wife")
