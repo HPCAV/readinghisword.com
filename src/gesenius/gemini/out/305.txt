@@ -1,0 +1,45 @@
+=== LEAF 305 ===
+@@ cont | ? | ? | חֶמְאָה
+<p>Orientals was only accustomed to be used medically; see Michaëlis Suppl., p. 807. J. H. Voss, on Virg. Georg., p. 634. By syncope, as derived from this, is the form חֵמָה, which see. [See מַחֲמָאוֹת.]</p>
+@@ new | ? | ? | חָמַד
+<p><b>חָמַד</b> fut. יַחְמֹד and יֶחְמַד, whence נֶחְמָד Isaiah 53:2—(1) <span class="sc">to desire, to covet</span>, Exod. 20:17; 34:24; Mic. 2:2.</p>
+<p>(2) <i>to <span class="sp">delight</span> in any thing</i>, Psa. 68:17; Isa. 1:29; 53:2; Prov. 12:12, with the addition of a dat. of benefit לוֹ Pro. 1:22. Part. חָמוּד <i><span class="sp">something to be desired</span>, <span class="sp">something desirable</span></i>, hence that which is dearest to one, Job 20:20; Ps. 39:12. חֲמוּדֵיהֶם Isa. 44:9, “their <span class="sp">delight</span>,” i. e. idols (comp. Dan. 11:37).</p>
+<p><span class="sc">Niphal</span>, participle נֶחְמָד—(1) <i><span class="sp">desirable</span></i>, hence <i><span class="sp">pleasant</span>, <span class="sp">agreeable</span></i>, Gen. 2:9; 3:6.</p>
+<p>(2) <i><span class="sp">precious</span></i>, Ps. 19:11; Pro. 21:20.</p>
+<p><span class="sc">Piel</span>, i. q. <span class="sc">Kal</span> No. 1. Cant. 2:3, בְּצִלּוֹ חִמַּדְתִּי וְיָשַׁבְתִּי “I <span class="sp">desire</span> to sit down in his shadow.” Lehrgeb. § 222, 1 note.</p>
+<p>Hence מַחְמָד, מַחְמֹד, and the words immediately following.</p>
+@@ new | ? | ? | חֶמֶד
+<p><b>חֶמֶד</b> m. <i><span class="sp">beauty</span>, <span class="sp">desirableness</span>, <span class="sp">pleasantness</span></i>. Eze. 23:6, בַּחוּרֵי חֶמֶד “<span class="sp">handsome</span> young men.” שְׂדֵי חֶמֶד pleasant fields, Isa. 32:12; comp. Am. 5:11.</p>
+@@ new | ? | ? | חֶמְדָּה
+<p><b>חֶמְדָּה</b> f.—(1) <i><span class="sp">desire</span>, <span class="sp">regret</span></i>. 2 Ch. 21:20, בְּלֹא חֶמְדָּה “he departed <span class="sp">regretted</span> by no one.”</p>
+<p>(2) <i><span class="sp">that which is desired</span>, <span class="sp">delight</span></i>. 1 Sam. 9:20; Dan. 11:37, חֶמְדַּת נָשִׁים “the <span class="sp">delight</span> of women;” this is to be understood, as the context shews it must, of some idol, especially worshipped by the Syrian women, such as Astarte, or Anaitis.</p>
+<p>(3) <i><span class="sp">pleasantness</span>, <span class="sp">excellence</span></i>. אֶרֶץ חֶמְדָּה the pleasant land, Jer. 3:19; Eze. 26:12. כְּלֵי חֶמְדָּה precious jewels, 2 Ch. 32:27; 36:10.</p>
+@@ new | ? | ? | חֲמוּדוֹת
+<p><b>חֲמוּדוֹת</b> &amp; <b>חֲמֻדוֹת</b> f. pl. <i><span class="sp">precious things</span></i>, Dan. 11:38, 43. בִּגְדֵי חֲמֻדוֹת handsome garments, precious jewels, Gen. 27:15; 2 Chr. 20:25. לֶחֶם חֲמוּדוֹת more agreeable food (from which any one who fasts, abstains), Dan. 10:3. אִישׁ חֲמוּדוֹת verse 11, 19; and without אִישׁ 9:23, a man beloved [of God], delighted in (by heaven).</p>
+@@ new | ? | ? | חֶמְדָּן
+<p><b>חֶמְדָּן</b> (“<span class="sp">pleasant</span>”), [<i>Hemdan</i>], pr. n. m., Gen. 36:26; for which, 1 Chr. 1:41, there is incorrectly written חַמְרָן.</p>
+@@ new | ? | ? | חָמָה
+<p><b>חָמָה</b> an unused root. Arab. حما <i>to <span class="sp">guard</span>, to surround with a wall</i> [<i>to <span class="sp">join together</span></i>, Thes.], whence חוֹמָה, and the proper names חֲמָת, יַחְמַי.</p>
+@@ new | ? | ? | חַמָּה
+<p><b>חַמָּה</b> f. (from the root חָמַם)—(1) <i><span class="sp">heat</span></i>, of the sun, Ps. 19:7.</p>
+<p>(2) poetically for <i><span class="sp">the sun itself</span></i>, Job 30:28; Cant. 6:10; Isa. 30:26. (So often in the Mishnah.)</p>
+@@ new | ? | ? | חֵמָה
+<p>I. <b>חֵמָה</b> f. constr. חֲמַת (for יְחֵמָה from the root יָחַם),—(1) <i><span class="sp">warmth</span></i> [“sc. from wine, Hos. 7:5”], <i><span class="sp">anger</span></i> (Arab. حَمِيَّةٌ, حَمَةٌ), Gen. 27:44; Jer. 6:11. כּוֹס הַיַּיִן הַחֵמָה Jer. 25:15, and כּוֹס הַחֵמָה Isa. 51:17, the cup of wrath of which Jehovah makes the nations drink, comp. Rev. 16:19; and Job 21:20, “let him drink of the <span class="sp">wrath</span> of the Almighty.”</p>
+<p>(2) <i><span class="sp">poison</span></i> (as that which burns the bowels), Deu. 32:24; Psa. 58:5. Arab. حُمَةٌ poison of a scorpion. Æth. ሐሞት: poison.</p>
+@@ new | ? | ? | חֵמָה
+<p>II. <b>חֵמָה</b> i. q. חֶמְאָה (with the radical א omitted), f. <i><span class="sp">milk</span></i>, Job 29:6.</p>
+@@ new | ? | ? | חֲמוּאֵל
+<p><b>חֲמוּאֵל</b> (“<span class="sp">heat of God</span>”), [<i>Hamuel</i>], pr. n. m., 1 Ch. 4:26.</p>
+@@ new | ? | ? | חֲמוּטַל
+<p><b>חֲמוּטַל</b> (“<span class="sp">father-in-law</span>,” or connection by marriage “<span class="sp">of the dew</span>” [‘<span class="sp">whose near connection is the dew</span>’], i. e. refreshing like dew; perhaps also for חֲמוֹת טַל), [<i>Hamutal</i>], pr. n. of the wife of king Josiah, 2 Ki. 23:31; 24:18; Jer. 52:1, in which latter places the כתיב is חֲמִיטַל.</p>
+@@ new | ? | ? | חָמוּל
+<p><b>חָמוּל</b> (“<span class="sp">who has experienced mercy</span>”), [<i>Hamul</i>], pr. n. m., Gen. 46:12; 1 Chr. 2:5. Patron. חָמוּלִי Nu. 26:21.</p>
+@@ new | ? | ? | חַמּוֹן
+<p><b>חַמּוֹן</b> (“<span class="sp">warm</span>” or “<span class="sp">sunny</span>,” from the root חָמַם), [<i>Hammon</i>], pr. n.—(1) of a town in the tribe of Asher, Josh. 19:28.—(2) of a town in the tribe of Naphtali, 1 Ch. 6:61.</p>
+@@ new | ? | ? | חָמוֹץ
+<p><b>חָמוֹץ</b> m. <i><span class="sp">a violent man</span>, <span class="sp">an oppressor</span></i>, i. q. חָמִיץ. Isai. 1:17; from the root חָמַץ No. 3, <i>a</i>. According to others, <i><span class="sp">one who has suffered violence</span></i> or <i><span class="sp">wrong</span></i>; LXX. ἀδικούμενος, Vulg. <i>oppressus</i>; nor do I object to its being thus taken, as the intransitive form (חָמוֹץ) may assume a passive signification.</p>
+@@ new | ? | ? | חַמּוּק
+<p><b>חַמּוּק</b> m. <i><span class="sp">circuit</span></i>. Cant. 7:2, חַמּוּקֵי יְרֵכַיִךְ כְּמוֹ חֲלָאִים “the <span class="sp">circuit</span> of thy thighs is like necklaces,” that is, the knobs [qu. beads] in necklaces; from the root חמק.</p>
+@@ new | ? | ? | חֲמוֹר
+<p><b>חֲמוֹר</b>, <b>חֲמֹר</b> [“once f. 2 Sa. 19:27”], m.—(1) <i><span class="sp">an ass</span></i>, Genesis 49:14; Ex. 13:13; so called from the reddish colour, which in southern countries belongs not only to the wild ass, but also to the common or</p>
+=== END LEAF 305 ===

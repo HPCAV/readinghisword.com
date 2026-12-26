@@ -1,0 +1,28 @@
+=== LEAF 309 ===
+@@ cont | ? | ? | חֲמֻשִׁים
+<p>4:13 (compare verse 12). Num. 32:30, 32. Aqu. ἐνωπλισμένοι. Symm. καθωπλισμένοι. Vulg. <i>armati</i>, and similarly Onk. Syr. Some have referred this word to חֹמֶשׁ No. III; comparing خَمِيس i. e. a host arrayed (for battle), properly five-parted, as consisting of the centre, the front and rear guard, and the two-wings. Theod. πεμπταΐζοντες: variously rendered by others; but the explanation previously given, is that which best suits the context and the structure of the language.</p>
+@@ new | ? | ? | חָמֵשׁ
+<p>III. <b>חָמֵשׁ</b> constr. חֲמֵשׁ f. and חֲמִשָּׁה, חֲמֶשֶׁת m., the numeral <span class="sc">five</span>. Arabic خَمْسٌ, خَمْسَةٌ, in the other cognate languages חֲמַשׁ. In the Indo-Germanic stock of languages this numeral is in Sanscr. <i>pantshan</i>, Zend. and Pehlev. <i>peantche, pandj</i>. Pers. پنج. Gr. πέντε (Æol. πέμπε), all of which agree with the Phenicio-Shemitic in the two latter radicals; with a palatal instead of a labial also in Lat. <i>quinque</i> (κένκε), like πῶς, κῶς, λύκος, <i>lupus</i>, ἵππος, <i>equus</i>, ἕπομαι, <i>sequor</i>, etc. As a septenary number is often used for a sacred and round number, so also sometimes is a quinquenary, Isa. 17:6; 30:17; especially, it may be noticed with regard to Egyptian affairs, Gen. 43:34; 45:22; 47:2; Isa. 19:18 [these instances do not prove it; <i>five</i> appears to have been the exact number in each case]. This seems to have been borrowed from the religions of the Egyptians, Indians, and other Eastern nations, amongst whom, <i>five</i> minor planets, <i>five</i> elements, and elemental powers were accounted sacred (compare the sacred πεντάς of the Basilidians, Iren. Adv. Hæres., i. 23. Epiphan. i. p. 68, Colon.). [The fact of <i>five</i> having been a sacred number amongst any ancient nations, is in no way applicable; for 1st. it would be needful to prove that the Jews so regarded it, and 2nd. if they did so regard it, it must be shewn that they borrowed it from the idolaters around them; a thought utterly inadmissible on the part of those who regard the Scripture as inspired by God, and who rightly reverence the revealed religion contained therein.]</p>
+<p>Pl. חֲמִשִּׁים <i><span class="sp">fifty</span></i>, with suff. חֲמִשֶּׁיךָ, חֲמִשָּׁיו <i><span class="sp">thy fifty</span></i>, <i><span class="sp">his fifty</span></i>, 2 Ki. 1:9—12. שַׂר חֲמִשִּׁים <i>a <span class="sp">captain of fifty</span></i> (soldiers), πεντηκόνταρχος, 2 Ki. 1:9—14; Isa. 3:3.</p>
+<p>Hence—</p>
+@@ new | ? | ? | חִמֵּשׁ
+<p><b>חִמֵּשׁ</b> <span class="sc">Piel</span>, as if <i>to <span class="sp">fifth</span></i> any one, i. e. to exact a fifth part of produce from him, Gen. 41:34; and—</p>
+@@ new | ? | ? | חֹמֶשׁ
+<p>I. <b>חֹמֶשׁ</b> m. <i>a <span class="sp">fifth part</span></i> (from חָמֵשׁ <i><span class="sp">five</span></i>, like רֹבַע <i>a <span class="sp">fourth part</span></i>, from רֶבַע, אַרְבַּע). Specially, the fifth part of produce, which the Egyptians paid as a tax, Gen. 47:26.</p>
+@@ new | ? | ? | חֹמֶשׁ
+<p>II. <b>חֹמֶשׁ</b> m. <i><span class="sp">abdomen</span></i>, 2 Sa. 2:23; 3:27; 4:6; 20:10; from the root חָמַשׁ No. 1. (Syr. ܚܽܘܡܫܳܐ 2 Sa. 3:27; 4:6, id.; Æth. ሐምስ፡ womb; Talmud. חִימְצָה; שׁ and צ being interchanged, abdomen. The Phœnicio-Shemitic words appear to have given rise to the Lat. <i>omasum</i>.)</p>
+@@ new | ? | ? | חֲמִשִׁי
+<p><b>חֲמִשִּׁי</b> see חֲמִישִׁי.</p>
+@@ new | ? | ? | חָמַת
+<p><b>חָמַת</b> an unused root. Arab. حَمَتَ to be hot, warm (spoken of the day), to become stagnant, or rancid (as water, butter, etc.); whence حَمِيتٌ and تَحَمَّوْتَ a bottle and its contents become rancid; unless that root should rather be secondary and derived from these nouns; the primary root being حَمَى to be hot; whence حَمِيت for حَمِيَّة. Either from חָמַת or from חָמָה is—</p>
+@@ new | ? | ? | חֵמֶת
+<p><b>חֵמֶת</b> m. Gen. 21:15, 19; constr. חֲמַת verse 14 (but חֲמַת Job 21:20; Hos. 7:5, is constr. from חֵמָה heat), <i>a <span class="sp">bottle</span></i>.</p>
+@@ new | ? | ? | חֲמָת
+<p><b>חֲמָת</b> (“<span class="sp">defence</span>,” “<span class="sp">citadel</span>,” from the root חָמָה, kindred to חוֹמָה a wall), pr. n. <i>Hamath</i>, a distinguished city of Syria, situated on the Orontes, on the northern frontier of the Holy Land (Num. 13:21; 34:8), formerly the capital of a great king, a friend of David;—it was called by the Greeks Epiphania, by the Arabs by the ancient name حَمَاةٌ: called more fully Am. 6:2, חֲמַת רַבָּה “Hamath the great,” and חֲמַת צוֹבָה 2 Chron. 8:3. The Gentile noun is חֲמָתִי Gen. 10:18. אֶרֶץ חֲמָת 2 Ki. 25:21, “the territory of Hamath.” See Abulfeda (who was prince of this yet distinguished city), Tab. Syriæ, page 108, 109; Relandi Palæstina, page 119, seq.; Burckhardt's Travels, i. page 249, 514, Germ. trans.</p>
+@@ new | ? | ? | חַמַּת
+<p>[“<b>חַמַּת</b> (“<span class="sp">warm baths</span>”), pr. n. of a town in the tribe of Naphtali, Josh. 19:35, near Tiberias. Josephus calls it Ἀμμαοῦς, which he interprets by θερμά, B. J. 1, 3. The same prob. is—</p>
+<p><b>חַמּוֹת דֹּאר</b> pr. n. of a town in the tribe of Naphtali, Josh. 21:32.”]</p>
+@@ new | ? | ? | חֵן
+<p><b>חֵן</b> with suff. חִנִּי m. (from the root חָנַן).</p>
+<p>(1) <i><span class="sp">grace, favour, good-will</span></i>.—(<i>a</i>) מָצָא חֵן בְּעֵינֵי פְּלָנִי to find favour in the eyes of some one, to be acceptable to him, Gen. 6:8; 19:19; 32:6; 33:8, אִם־נָא מָצָאתִי חֵן בְּעֵינֶיךָ “if now thou art <span class="sp">favourable</span></p>
+=== END LEAF 309 ===

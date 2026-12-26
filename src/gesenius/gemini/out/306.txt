@@ -1,0 +1,34 @@
+=== LEAF 306 ===
+@@ cont | ? | ? | חֲמוֹר
+<p>domestic ass; from which it is called in Spanish, <i>burro, burrico</i>. Comp. also צָחֹר.</p>
+<p>(2) i. q. חֹמֶר <i>a <span class="sp">heap</span></i>; this more rare form is perhaps employed on account of the paronomasia. Jud. 15:16, בִּלְחִי הַחֲמוֹר חֲמוֹר חֲמוֹרָתַיִם “with the jaw-bone of an ass (I have killed) a <span class="sp">heap</span>, (even) two <span class="sp">heaps</span>.” Root חָמַר No. 3.</p>
+<p>(3) [<i>Hamor</i>], pr. n. of a Hivite, a cotemporary of the patriarchs, Genesis 33:19; 34:2; Josh. 24:32; Jud. 9:28.</p>
+@@ new | ? | ? | חֲמוֹרָה
+<p><b>חֲמוֹרָה</b> f. [dual חֲמוֹרָתַיִם] i. q. חֲמוֹר No. 2, <i>a <span class="sp">heap</span></i>, which see.</p>
+@@ new | ? | ? | חָמוֹת
+<p><b>חָמוֹת</b> f. (of the form אָחוֹת, for חֲמוֹת, from the masc. חָמוּ = חָמִי, חָם), <i>a <span class="sp">mother-in-law</span></i>, Ruth 1:14; 2:11; see חָם No. 1.</p>
+@@ new | ? | ? | חָמַט
+<p><b>חָמַט</b> an unused root. Ch. <i>to <span class="sp">lie on the ground</span></i>. In the Targums for the Heb. כָּרַע. Hence—</p>
+@@ new | ? | ? | חֹמֶט
+<p><b>חֹמֶט</b> m. Lev. 11:30, prob. a species of <i><span class="sp">lizard</span></i>, <span class="sc">lxx</span>. σαύρα. Vulg. <i>lacerta</i>.</p>
+<p>[“<b>חֻמְטָה</b> (perhaps i. q. Syr. ܥܘܼܡܛܳܐ “a <span class="sp">defence</span>” or “<span class="sp">place of lizards</span>”), pr. n. of a town in the tribe of Judah, Josh. 15:54.”]</p>
+@@ new | ? | ? | חָמִיץ
+<p><b>חָמִיץ</b> m. adj. <i><span class="sp">salted</span></i>. Isaiah 30:24, בְּלִיל חָמִיץ “<span class="sp">salted</span> provender,” i. e. sprinkled with salt; of which flocks and herds are so fond, that the Arabs say proverbially, sweet fodder (حلة) is the camels’ bread, when salted it is their sweetmeats. See Bochart, Hieroz. t. i. p. 113. Faber in Harmer’s Observations, vol. i. p. 409.</p>
+@@ new | ? | ? | חֲמִישִׁי
+<p><b>חֲמִישִׁי</b> &amp; <b>חֲמִשִּׁי</b> m. ית־ f. adj. numeral ordinal (from card. חָמֵשׁ), <i><span class="sp">fifth</span></i>, Gen. 1:23; 30:17; Lev. 19:25; Num. 7:36, etc. Fem. is often used ellipt. (חֶלְקָה being omitted), <i>a <span class="sp">fifth part</span></i>, Gen. 47:24; Lev. 5:16; 27:15. Plur. irreg. חֲמִישִׁיתָיו Lev. 5:24.</p>
+@@ new | ? | ? | חָמַל
+<p><b>חָמַל</b> fut. יַחְמֹל inf. חֶמְלָה Eze. 16:5, <span class="sc">to be mild, gentle</span>. (Arab. with the letters transposed حَلُمَ to be gentle, longsuffering, حِلْمٌ μακροθυμία, حَلِيمٌ gentle. The primary idea is that of softness, and this signification is preserved in the Greek, ἁμαλός, ἀμαλός, ἁπαλός.) Hence—</p>
+<p>(1) <i>to <span class="sp">pity</span>, to have <span class="sp">compassion on</span></i>, followed by עַל of pers. Ex. 2:6; 1 Sa. 23:21.</p>
+<p>(2) <i>to <span class="sp">spare</span></i>, followed by עַל 1 Sam. 15:3, 15; 2 Sa 21:7; 2 Ch. 36:15, 17; followed by אֶל Isa. 9:18; also, <i>to be <span class="sp">sparing</span> of any thing, to use <span class="sp">sparingly</span></i>, followed by אֶל Jer. 50:14; לְ with inf. 2 Sa. 12:4; עַל Job 20:13; Ezekiel 36:21, “I will be <span class="sp">sparing</span> of my holy name,” I will care for its honour.</p>
+<p>Hence מַחְמָל (unless it be from the Arab. جمل) [also pr. n. חָמוּל] and—</p>
+@@ new | ? | ? | חֶמְלָה
+<p><b>חֶמְלָה</b> f. <i><span class="sp">mercy, gentleness</span></i>, Gen. 19:16; Isa 63:9.</p>
+@@ new | ? | ? | חָמַם
+<p><b>חָמַם</b> fut. O יֵחַם with Vav conv. וַיַּחַם, but fut. A יֵחַם Hos. 7:7, <span class="sc">to be warm, to become warm</span>. A kindred root is יָחַם. Arab. حَمَّ to make warm, Med. Kesra to be warm; حَمِىَ to be hot (as the day). Ex. 16:21; Isa. 44:16. כְּחֹם הַיּוֹם at noon, Gen. 18:1; 1 Sa. 11:9. Impers. חַם לוֹ fut. יֵחַם לוֹ to become warm (German es ward ihm warm), 1 Ki. 1:2; Eccles. 4:11. Metaph. of the heat or excitement of the mind, Ps. 39:4; of heat arising from wine, Jer. 51:39; of lust, Hos. 7:7. לְחֻמָּם is referred to inf. Kal of this verb, but see Ind. Analyt.</p>
+<p><span class="sc">Niphal</span>, part. נֵחָמִים Isa. 57:5, <i><span class="sp">made hot, burning</span></i>, sc. with lust, followed by בְּ. The other forms which have been referred to this conjugation in part belong to Kal (יֵחַמּוּ compare Lehrgeb. p. 366), and in part to the root חָם fut. יֵחַם, חָם. [In Thes. they are put under this verb.]</p>
+<p><span class="sc">Piel</span>, <i>to <span class="sp">make warm</span></i>, Job 39:14.</p>
+<p><span class="sc">Hithpael</span>, <i>to <span class="sp">make oneself warm</span></i>, Job 31:20.</p>
+<p>Derivatives, חָם No. II, חֹם, חַמָּה, חַמָּן and the pr. n. חַמּוּאֵל, חַמּוֹן, [חַמּוֹת דֹּאר, חַמַּת].</p>
+@@ new | ? | ? | חַמָּן
+<p><b>חַמָּן</b> plur. only חַמָּנִים a certain kind of <i>images</i>, Lev. 26:30; Isa. 17:8; 27:9; Eze. 6:4; 2 Ch. 14:4; 34:7; in these passages it is several times connected with the statues of Astarte (אֲשֵׁרִים); from 2 Ch. 34:4, it appears that חַמָּנִים stood upon the altar of Baal. Jarchi [and Erp. Ar.] explained it to mean <i>statues of the sun</i>; and now some Phœnician inscriptions illustrate exceedingly well both this interpretation and the thing itself; in these inscriptions בעלחמן (read בַּעַל חַמָּן) is the name of a deity to whom votive stones were inscribed. Amongst these were—(1) Humbert’s four stones preserved at Leyden, published and deciphered by Hamaker (in Diatribe Philol. Crit. aliquot Monumentorum Punicorum nuper in Africa repertorum interpretationem exhibente, Lugd. Bat., 1822, 4to). My interpretation of these inscriptions in Ephemerid. Hal. (1826, No. 111) mostly agrees with that of Etienne Quatremère (Nouveau Journal Asiatique, 1828, p. 15 seq.) against the publisher of them, who had read בַּעַל חֲמָלֹא, and has since made an unsatisfactory defence of his opinion (see Miscellanea Phœnicia, Lugd. 1828, p. 106 seq.);—(2) of a Maltese</p>
+=== END LEAF 306 ===

@@ -1,0 +1,36 @@
+=== LEAF 310 ===
+@@ cont | ? | ? | חֵן
+<p>to me,” Gen. 30:27; 47:29; 50:4. In the same sense נָשָׂא חֵן וגו׳ Est. 2:15, 17.—(<i>b</i>) נָתַן חֵן פ׳ בְּעֵינֵי to give some one favour with somebody. Ex. 3:21, וְנָתַתִּי אֶת־חֵן הָעָם הַזֶּה בְּעֵינֵי מִצְרַיִם “and I will give this people <span class="sp">favour</span> with the Egyptians.” Ex. 11:3; 12:36; Gen. 39:21; Ecc. 9:11.</p>
+<p>(2) <i><span class="sp">grace</span></i>, i. q. <i><span class="sp">gracefulness</span></i>, <i><span class="sp">beauty</span></i>, Prov. 22:11; 31:30. Prov. 5:19, יַעֲלַת חֵן “the <span class="sp">beautiful</span> wild roe.” Psa. 45:3 [?]; Eccl. 10:12. אֶבֶן חֵן “a <span class="sp">beautiful</span> (i. e. a precious) stone,” Pro. 17:8.</p>
+<p>(3) <i><span class="sp">supplication</span></i>, <i><span class="sp">prayer</span></i>, Zec. 12:10. See the verb in Hithpael.</p>
+<p>(4) [<i>Hen</i>], pr. n. m. Zec. 6:14; but comp. ver. 10.</p>
+@@ new | ? | ? | חֵנָדָד
+<p><b>חֵנָדָד</b> (for חֵן הָדָד “the <span class="sp">favour of Hadad</span>,” see הֲדָד), [<i>Henadad</i>], pr. n. Ezr. 3:9; Neh. 3:18.</p>
+@@ new | ? | ? | חָנָה
+<p><b>חָנָה</b> fut. יַחֲנֶה, apoc. יִחַן—(1) <span class="sc">to bow down, to incline</span> (<span class="sc">to decline</span>). (Kindred roots are חָנַן, עָנָה. Arab. حنا to bend, to incline; metaph. to be inclined to any thing; compare חָפֵץ.) Jud. 19:9, הִנֵּה חֲנוֹת הַיּוֹם “behold the <span class="sp">inclining</span> of the day,” the day already declining. Hence חֲנִית a spear, from its flexibility.</p>
+<p>(2) <i>to <span class="sp">set oneself down</span>, to <span class="sp">pitch one’s tent</span></i>, Gen. 26:17; <i>to <span class="sp">encamp</span></i>, Ex. 13:20; 17:1; 19:2. Nu. 1:50, בַּחֲנֹת הַמִּשְׁכָּן “where the tabernacle is <span class="sp">let down</span>,” i. e. is pitched.—(<i>a</i>) followed by עַל <i>to <span class="sp">encamp against</span></i> any person or city; hence <i>to <span class="sp">besiege</span></i>, Ps. 27:3; 2 Sa. 12:28; Isa. 29:3. Followed by an acc. id. Ps. 53:6.—(<i>b</i>) <i>to <span class="sp">defend</span></i> any thing, followed by לְ Zec. 9:8; compare Ps. 34:8.</p>
+<p>(3) <i>to <span class="sp">inhabit</span></i>, Isa. 29:1.</p>
+<p>Derivatives, חֲנוּת, חֲנִית, מַחֲנֶה, מַחֲנוֹת, pr. n. חָנוּן.</p>
+@@ new | ? | ? | חַנָּה
+<p><b>חַנָּה</b> f. (from the root חָנַן)—(1) pl. חַנּוֹת <i><span class="sp">grace</span></i>, <i><span class="sp">mercy</span></i>, Ps. 77:10.</p>
+<p>(2) [“perhaps”] <i><span class="sp">entreaty</span></i>, <i><span class="sp">prayer</span></i>, like חֵן No. 3. Job 19:17, וְחַנּוֹתִי לִבְנֵי בִטְנִי “and my <span class="sp">entreaties</span> (are loathsome) to the sons of my womb,” i. e. to my brethren. חַנּוֹתִי (which some take for 1 pret. from חָנַן, although contradicted by the accent) for חֲנוֹתַי.</p>
+<p>(3) pr. n. <i>Hannah</i>, the mother of Samuel, 1 Sa. 1:2, seq.</p>
+@@ new | ? | ? | חֲנוֹךְ
+<p><b>חֲנוֹךְ</b> (“<span class="sp">initiated</span>,” or “<span class="sp">initiating</span>”), [<i>Enoch</i>], pr. n.</p>
+<p>(1) the eldest son of Cain, Gen. 4:17; whose name was also given to the city which his father built.</p>
+<p>(2) the father of Methuselah, translated to heaven because of his piety [“by faith,” Hebrews 11:5], (Gen. 5:18—24). From the etymology of his name the later Jews have not only conjectured him to have been a most distinguished antediluvian prophet, but they have also imagined him to have been the inventor of letters and learning; and thus books have been ascribed to him (see the Epistle of Jude, ver. 12). [Whatever the Jews may have feigned, and whatever books may have been falsely ascribed to him, we may rest assured on the authority of God in the New Test., that he was a prophet, and that he uttered the prophecy recorded in Jude 12; the same Spirit who spoke by his mouth wrote by the pen of Jude.] The Arabs have re-wrought these fables, by whom he is called ادريس.</p>
+<p>(3) the eldest son of Reuben, Gen. 46:9; Ex. 6:14.</p>
+<p>(4) a son of Midian, Gen. 25:4. Patron. No. 3, חֲנֹכִי Nu. 26:5.</p>
+@@ new | ? | ? | חָנוּן
+<p><b>חָנוּן</b> (“<span class="sp">gracious</span>” [“<span class="sp">whom God pities</span>”]), [<i>Hanun</i>], pr. n.—(1) of a king of the Ammonites, 2 Sa. 10:1; 1 Ch. 19:2.—(2) Neh. 3:30.—(3) Neh 3:13.</p>
+@@ new | ? | ? | חַנּוּן
+<p><b>חַנּוּן</b> m. adj. <i><span class="sp">gracious</span></i>, <i><span class="sp">merciful</span></i>, <i><span class="sp">benignant</span></i>, Ps. 111:4; 112:4; from the root חָנַן.</p>
+@@ new | ? | ? | חֲנוּת
+<p><b>חֲנוּת</b> f. <i>a <span class="sp">stall</span></i>, <i><span class="sp">cell</span></i>, <i><span class="sp">dwelling</span></i> (Chald. and Syr. חֲנוּת, ܚܳܢܽܘܬܳܐ a tradesman’s stall, Gewölbe, Arabic حَانُوتٌ, حَانَاةٌ), so called from its being curved or arched (see the root No. 1). Hence Jeremiah, 37:16, is said to have been cast אֶל בֵּית הַבּוֹר וְאֶל הַחֲנֻיוֹת “into the dungeon, and into the stalls (or vaults)” (die Gewölbe), i. e. subterranean. So the passage is usually taken, and not unsuitably. The exposition of Ev. Scheid in Diss. Lugdun. page 988, is however a little more suited to the context; he understands the word to mean <i>curved posts</i> or <i>crooked bars</i>, in which the captive sat in a distorted position; elsewhere called סַד, מַהְפֶּכֶת, compare Jer. 20:2, 3; 29:26; Gr. κύφων, from κύπτω; compare Arab. حَنُوٌ the crooked wooden frame of a saddle.</p>
+@@ new | ? | ? | חָנַח
+<p>[“<b>חָנַח</b> an unused root, i. q. חָנַךְ &amp; חָנַק (which see; comp. Gr. ἄγχω, Lat. <i>ango</i>), <i>to press upon, to make narrow</i>; hence <i>to suffocate, to strangle</i>, and intrans. <i>to be narrow</i>. Two nouns are doubtless derived from this root, חָח and חוֹחַ.”]</p>
+@@ new | ? | ? | חָנַט
+<p><b>חָנַט</b> <span class="sc">to spice</span> or <span class="sc">season</span>, used in the sense—</p>
+<p>(<i>a</i>) <i>to <span class="sp">embalm</span></i> corpses, Gen. 50:2, 3, 26 (حنط I. II. id.).—(<i>b</i>) poet. the fig <i>spices</i>, i. e. fills its fruit with aromatic juice, <i>to <span class="sp">mature</span></i>, Cant. 2:13. [“Arabic حنط to mature (fodder for camels), etc.” See Thes.]</p>
+<p>Hence חֲנֻטִים [“also חִטָּה, חִנְטִין”].</p>
+=== END LEAF 310 ===
