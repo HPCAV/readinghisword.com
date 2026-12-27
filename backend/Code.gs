@@ -771,7 +771,7 @@ function planFooter_(row) {
 }
 
 // Email header graphic per site language (email/header-<code>.png, rendered from the site header): [css width, css height, alt]
-const EMAIL_HEADERS_ = {"en": [453, 99, "Reading His Word — Bible study tools and Sunday School lessons"], "es": [609, 99, "Leyendo Su Palabra — Herramientas de estudio bíblico y lecciones de escuela dominical"], "fr": [519, 99, "Lire Sa Parole — Outils d’étude biblique et leçons d’école du dimanche"], "de": [481, 99, "Sein Wort lesen — Bibelstudienhilfen und Sonntagsschul-Lektionen"], "zh": [234, 99, "读祂的话语 — 研经工具与主日学课程"], "zh-TW": [235, 99, "讀祂的話語 — 研經工具與主日學課程"], "pt": [562, 99, "Lendo a Sua Palavra — Ferramentas de estudo bíblico e lições da Escola Dominical"], "pt-PT": [562, 99, "Ler a Sua Palavra — Ferramentas de estudo bíblico e lições da Escola Dominical"], "it": [550, 99, "Leggere la Sua Parola — Strumenti di studio biblico e lezioni di scuola domenicale"], "nl": [542, 99, "Zijn Woord lezen — Hulpmiddelen voor bijbelstudie en zondagsschoollessen"], "pl": [520, 99, "Czytając Jego Słowo — Narzędzia do studium Biblii i lekcje szkoły niedzielnej"], "uk": [558, 99, "Читаючи Його Слово — Інструменти для вивчення Біблії та уроки недільної школи"], "ru": [593, 99, "Читая Его Слово — Инструменты для изучения Библии и уроки воскресной школы"], "vi": [513, 99, "Đọc Lời Ngài — Công cụ học Kinh Thánh và bài học Trường Chúa Nhật"], "sw": [535, 99, "Kusoma Neno Lake — Zana za kujifunza Biblia na masomo ya Shule ya Jumapili"], "ht": [459, 99, "Li Pawòl Li — Zouti pou etidye Bib la ak leson Lekòl Dimanch"], "hi": [329, 99, "उसका वचन पढ़ना — बाइबल अध्ययन के साधन और संडे स्कूल के पाठ"], "ta": [623, 99, "அவருடைய வசனத்தை வாசித்தல் — வேதாகம ஆய்வுக் கருவிகளும் ஞாயிறு பள்ளிப் பாடங்களும்"], "te": [374, 99, "ఆయన వాక్యాన్ని చదవడం — బైబిల్ అధ్యయన సాధనాలు, ఆదివారం బడి పాఠాలు"], "ko": [269, 99, "주의 말씀 읽기 — 성경 공부 도구와 주일학교 공과"], "am": [383, 99, "ቃሉን ማንበብ — የመጽሐፍ ቅዱስ ጥናት መሣሪያዎችና የሰንበት ትምህርት ቤት ትምህርቶች"], "yo": [441, 99, "Kíka Ọ̀rọ̀ Rẹ̀ — Irinṣẹ́ ìkẹ́kọ̀ọ́ Bíbélì àti ẹ̀kọ́ Ilé-ẹ̀kọ́ Ọjọ́ Ìsinmi"], "ar": [341, 99, "قراءة كلمته — أدوات لدراسة الكتاب المقدس ودروس مدرسة الأحد"], "tl": [647, 99, "Pagbasa ng Kanyang Salita — Mga kagamitan sa pag-aaral ng Bibliya at mga aralin sa Sunday School"], "ug": [426, 99, "ئۇنىڭ سۆز-كالامىنى ئوقۇش — مۇقەددەس كىتاب ئۆگىنىش قوراللىرى ۋە يەكشەنبە مەكتىپى دەرسلىرى"], "bn": [308, 108, "তাঁর বাক্য পাঠ — বাইবেল অধ্যয়নের সরঞ্জাম ও সানডে স্কুলের পাঠ"], "ha": [595, 99, "Karatun Maganarsa — Kayan nazarin Littafi Mai Tsarki da darussan Makarantar Lahadi"], "ln": [565, 99, "Kotanga Liloba na Ye — Bisaleli ya boyekoli Biblia mpe mateya ya Eteyelo ya Lomingo"], "my": [452, 124, "နှုတ်ကပတ်တော်ကို ဖတ်ရှုခြင်း — ကျမ်းစာလေ့လာရေး ကိရိယာများနှင့် တနင်္ဂနွေကျောင်း သင်ခန်းစာများ"]};
+const EMAIL_HEADERS_ = {"en": [453, 99, "Reading His Word — Bible study tools and Sunday School lessons"], "es": [609, 99, "Leyendo Su Palabra — Herramientas de estudio bíblico y lecciones de escuela dominical"], "fr": [519, 99, "Lire Sa Parole — Outils d’étude biblique et leçons d’école du dimanche"], "de": [481, 99, "Sein Wort lesen — Bibelstudienhilfen und Sonntagsschul-Lektionen"], "zh": [234, 99, "读祂的话语 — 研经工具与主日学课程"], "zh-TW": [235, 99, "讀祂的話語 — 研經工具與主日學課程"], "pt": [562, 99, "Lendo a Sua Palavra — Ferramentas de estudo bíblico e lições da Escola Dominical"], "pt-PT": [562, 99, "Ler a Sua Palavra — Ferramentas de estudo bíblico e lições da Escola Dominical"], "it": [550, 99, "Leggere la Sua Parola — Strumenti di studio biblico e lezioni di scuola domenicale"], "nl": [542, 99, "Zijn Woord lezen — Hulpmiddelen voor bijbelstudie en zondagsschoollessen"], "pl": [520, 99, "Czytając Jego Słowo — Narzędzia do studium Biblii i lekcje szkoły niedzielnej"], "uk": [558, 99, "Читаючи Його Слово — Інструменти для вивчення Біблії та уроки недільної школи"], "ru": [593, 99, "Читая Его Слово — Инструменты для изучения Библии и уроки воскресной школы"], "vi": [513, 99, "Đọc Lời Ngài — Công cụ học Kinh Thánh và bài học Trường Chúa Nhật"], "sw": [535, 99, "Kusoma Neno Lake — Zana za kujifunza Biblia na masomo ya Shule ya Jumapili"], "ht": [459, 99, "Li Pawòl Li — Zouti pou etidye Bib la ak leson Lekòl Dimanch"], "hi": [329, 99, "उसका वचन पढ़ना — बाइबल अध्ययन के साधन और संडे स्कूल के पाठ"], "ta": [623, 99, "அவருடைய வசனத்தை வாசித்தல் — வேதாகம ஆய்வுக் கருவிகளும் ஞாயிறு பள்ளிப் பாடங்களும்"], "te": [374, 99, "ఆయన వాక్యాన్ని చదవడం — బైబిల్ అధ్యయన సాధనాలు, ఆదివారం బడి పాఠాలు"], "ko": [269, 99, "주의 말씀 읽기 — 성경 공부 도구와 주일학교 공과"], "am": [383, 99, "ቃሉን ማንበብ — የመጽሐፍ ቅዱስ ጥናት መሣሪያዎችና የሰንበት ትምህርት ቤት ትምህርቶች"], "yo": [441, 99, "Kíka Ọ̀rọ̀ Rẹ̀ — Irinṣẹ́ ìkẹ́kọ̀ọ́ Bíbélì àti ẹ̀kọ́ Ilé-ẹ̀kọ́ Ọjọ́ Ìsinmi"], "ar": [341, 99, "قراءة كلمته — أدوات لدراسة الكتاب المقدس ودروس مدرسة الأحد"], "tl": [647, 99, "Pagbasa ng Kanyang Salita — Mga kagamitan sa pag-aaral ng Bibliya at mga aralin sa Sunday School"], "ug": [426, 99, "ئۇنىڭ سۆز-كالامىنى ئوقۇش — مۇقەددەس كىتاب ئۆگىنىش قوراللىرى ۋە يەكشەنبە مەكتىپى دەرسلىرى"], "bn": [308, 108, "তাঁর বাক্য পাঠ — বাইবেল অধ্যয়নের সরঞ্জাম ও সানডে স্কুলের পাঠ"], "ha": [595, 99, "Karatun Maganarsa — Kayan nazarin Littafi Mai Tsarki da darussan Makarantar Lahadi"], "ln": [565, 99, "Kotanga Liloba na Ye — Bisaleli ya boyekoli Biblia mpe mateya ya Eteyelo ya Lomingo"], "my": [452, 124, "နှုတ်ကပတ်တော်ကို ဖတ်ရှုခြင်း — ကျမ်းစာလေ့လာရေး ကိရိယာများနှင့် တနင်္ဂနွေကျောင်း သင်ခန်းစာများ"], "uz": [639, 99, "Uning Soʻzini oʻqish — Muqaddas Kitobni oʻrganish vositalari va yakshanba maktabi darslari"], "kk": [645, 99, "Оның Сөзін оқу — Киелі Кітапты зерттеу құралдары және жексенбілік мектеп сабақтары"], "ky": [682, 99, "Анын Сөзүн окуу — Ыйык Китепти изилдөө куралдары жана Жекшемби мектебинин сабактары"], "tg": [641, 99, "Хондани Каломи Ӯ — Абзорҳои омӯзиши Китоби Муқаддас ва дарсҳои мактаби якшанбегӣ"], "tk": [646, 99, "Onuň Sözüni okamak — Mukaddes Kitaby öwreniş gurallary we Ýekşenbe mekdebiniň sapaklary"]};
 const SUBJECT_PREFIX_ = '[Reading His Word] ';   // Dick, Dec 6, 2026: every subject starts with this
 function normLang_(x) {
   const l = String(x || '').trim();
@@ -817,6 +817,78 @@ function emailHeader_(lang) {
 /* ------------------------------------------------------------------ */
 
 const EMAIL_STR_ = {
+ "uz": {
+  "nOfM": "{0}-dars (jami {1} ta)",
+  "caughtUp": "Bu eng soʻnggi dars. Yangi konspektlar yozilgani sari sizga yuboriladi.",
+  "last": "Bu turkumning oxirgi darsi. Tez orada sizga keyingi oʻqish rejasini tanlashga taklif qiluvchi xat keladi.",
+  "unsub": "Obunani bekor qilish",
+  "open": "Dars sahifasini ochish",
+  "next": "Keyingi: {0}",
+  "change": "Oʻqish rejangizni oʻzgartirish",
+  "daily": "Kuniga bitta dars",
+  "weekly": "Haftasiga bitta dars",
+  "trNote": "Ingliz tilidan sunʼiy intellekt (AI) yordamida tarjima qilingan; asl nusxa inglizcha konspektdir. Muqaddas Kitobdan iqtiboslar: oʻzbekcha RHW tarjimasi (RHW Uzbek Liberty Version), jamoat mulki."
+ },
+ "kk": {
+  "nOfM": "{0}-сабақ (барлығы {1})",
+  "caughtUp": "Бұл — ең соңғы сабақ. Жаңа конспектілер жазылған сайын сізге жіберіліп тұрады.",
+  "last": "Бұл — топтаманың соңғы сабағы. Жақында сізге келесі оқу жоспарын таңдауға шақыратын хат келеді.",
+  "unsub": "Жазылудан бас тарту",
+  "open": "Сабақ бетін ашу",
+  "next": "Келесі: {0}",
+  "change": "Оқу жоспарыңызды өзгерту",
+  "daily": "Күніне бір сабақ",
+  "weekly": "Аптасына бір сабақ",
+  "trNote": "Ағылшын тілінен AI (жасанды интеллект) көмегімен аударылған; түпнұсқасы — ағылшынша конспект. Киелі Кітаптан алынған дәйексөздер: RHW қазақша «Бостандық» аудармасы (RHW Kazakh Liberty Version), қоғамдық игілік."
+ },
+ "ky": {
+  "nOfM": "{0}-сабак (баары {1})",
+  "caughtUp": "Бул – эң акыркы сабак. Жаңы конспектилер жазылган сайын сизге жөнөтүлүп турат.",
+  "last": "Бул – сериянын акыркы сабагы. Жакында сизге кийинки окуу планын тандоого чакырган кат келет.",
+  "unsub": "Жазылуудан баш тартуу",
+  "open": "Сабактын барагын ачуу",
+  "next": "Кийинки: {0}",
+  "change": "Окуу планын өзгөртүү",
+  "daily": "Күнүнө бир сабак",
+  "weekly": "Аптасына бир сабак",
+  "trNote": "Англис тилинен жасалма интеллект (AI) менен которулган; түпнускасы – англисче конспект. Ыйык Китептен алынган цитаталар: RHW кыргызча «Эркиндик» котормосу (RHW Kyrgyz Liberty Version), коомдук менчик."
+ },
+ "tg": {
+  "nOfM": "Дарси {0} аз {1}",
+  "caughtUp": "Ин дарси навтарин аст. Конспектҳои нав баробари навишта шуданашон ба шумо фиристода мешаванд.",
+  "last": "Ин дарси охирини силсила аст. Ба наздикӣ ба шумо номае меояд, ки шуморо ба интихоби нақшаи навбатии хониш даъват мекунад.",
+  "unsub": "Бекор кардани обуна",
+  "open": "Кушодани саҳифаи дарс",
+  "next": "Навбатӣ: {0}",
+  "change": "Нақшаи хониши худро иваз кунед",
+  "daily": "Рӯзе як дарс",
+  "weekly": "Ҳафтае як дарс",
+  "trNote": "Аз забони англисӣ бо ёрии зеҳни сунъӣ (AI) тарҷума шудааст; асли он конспекти англисӣ мебошад. Иқтибосҳо аз Китоби Муқаддас: Тарҷумаи тоҷикии RHW (RHW Tajik Liberty Version), моликияти ҷамъиятӣ."
+ },
+ "tk": {
+  "nOfM": "Sapak {0} (jemi {1})",
+  "caughtUp": "Bu iň soňky sapak. Täze konspektler ýazyldygyça size iberiler.",
+  "last": "Bu tapgyryň ahyrky sapagy. Ýakynda size indiki okaýyş meýilnamasyny saýlamaga çagyrýan hat geler.",
+  "unsub": "Ýazylmakdan ýüz öwürmek",
+  "open": "Sapagyň sahypasyny açmak",
+  "next": "Indiki: {0}",
+  "change": "Okaýyş meýilnamaňyzy üýtgetmek",
+  "daily": "Günde bir sapak",
+  "weekly": "Hepdede bir sapak",
+  "trNote": "Iňlis dilinden emeli aň (AI) arkaly terjime edildi; asyl nusga iňlisçe konspektdir. Mukaddes Kitapdan sitatalar: RHW türkmençe «Erkinlik» terjimesi (RHW Turkmen Liberty Version), jemgyýetçilik eýeçiligi."
+ },
+ "pt-PT": {
+  "nOfM": "Lição {0} de {1}",
+  "caughtUp": "Esta é a lição mais recente. Receberá os novos esboços à medida que forem escritos.",
+  "last": "Esta é a última lição da série. Em breve receberá uma mensagem para escolher o seu próximo plano de leitura.",
+  "unsub": "Cancelar a subscrição",
+  "open": "Abrir a página da lição",
+  "next": "Seguinte: {0}",
+  "change": "Alterar o seu plano de leitura",
+  "daily": "Uma lição por dia",
+  "weekly": "Uma lição por semana",
+  "trNote": "Traduzido do inglês com IA; o esboço em inglês é o original."
+ },
  "es": {
   "nOfM": "Lección {0} de {1}",
   "caughtUp": "Esta es la lección más reciente. Los nuevos bosquejos le llegarán a medida que se escriban.",
