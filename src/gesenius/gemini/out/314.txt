@@ -1,0 +1,54 @@
+=== LEAF 314 ===
+@@ cont | ? | ? | חָסַם
+<p>up the way against passers by.” [“Kindred to חָטַם, which see.”] Hence מַחְסֹם.</p>
+@@ new | ? | ? | חָסַן
+<p><b>חָסַן</b>—(1) <span class="sc">to be strong</span>, like Syr. and Chald. ܚܣܢ, חֲסַן. Hence חָסִין, חָסֹן, חֹסֶן. [“The primary idea lies in <i>binding together</i>; comp. in חָזַק No. 3.”]</p>
+<p>(2) <i>to be <span class="sp">wealthy</span></i> (see חֹסֶן); whence <i>to <span class="sp">heap up</span></i>, <i>to <span class="sp">lay up in store</span></i>. (Arabic خزن, whence مَخْזَنٌ a storehouse.)</p>
+<p><span class="sc">Niphal</span>, <i>to be <span class="sp">laid up</span></i>, Isa. 23:18.</p>
+<p>Derivatives, see Kal No. 1.</p>
+@@ new | ? | ? | חֲסַן
+<p><b>חֲסַן</b> Chald. Aphel (or rather Hiph. in the Hebrew manner), <i>to <span class="sp">possess</span></i>, Dan. 7:18, 22.</p>
+@@ new | ? | ? | חֲסַן
+<p><b>חֲסַן</b> Ch. emphat. חִסְנָא, <i><span class="sp">strength, power</span></i>, Dan. 2:37; 4:27.</p>
+@@ new | ? | ? | חֹסֶן
+<p><b>חֹסֶן</b> m. <i><span class="sp">riches</span></i>, see the root No. 2, Pro. 15:6; 27:24; Jer. 20:5; Eze. 22:25; <i><span class="sp">treasure, abundance</span></i>, Isa. 33:6, חֹסֶן יְשׁוּעֹת “<span class="sp">abundance</span> of salvation.” In the other member is אוֹצָר. (Ch. אֶחְסָן to possess.)</p>
+@@ new | ? | ? | חָסַף
+<p><b>חָסַף</b> root unused in Kal, i. q. חָשַׂף <span class="sc">to strip off bark, to peel, to scale</span>. Arab. حسف to peel dates, and transp. سحف to scrape or rub off; hence Ch. חֲסַף; Arab. خَزَفٌ and حرشف a scale, a sherd; Syr. ܚܶܨܦܳܐ id. There are of the same origin in the Western languages, σκάπτω, <i>scabo, squama</i>; German schaben, schuppen, Schuppe, Scherbe, Schiefer, schaufeln [Eng. <i>scab, scale, sherd</i>]; in all of which the sibilant comes first, as in Hebr. and Arab. סָחַף, سحف.</p>
+<p>Quadril. חִסְפֵּס part. pass. מְחֻסְפָּס Exodus 16:14, <i><span class="sp">something peeled off, scaled off</span></i>, i. e. like a scale. Hence—</p>
+@@ new | ? | ? | חֲסַף
+<p><b>חֲסַף</b> m. Chald. <i><span class="sp">earthenware, sherds, potter's ware</span></i>, Dan. 2:33, seq. Root חָסַף.</p>
+@@ new | ? | ? | חָסֵר
+<p><b>חָסֵר</b> fut. יֶחְסַר plur. יַחְסְרוּ [“<span class="sc">to diminish, to cut short</span>”]—(1) <span class="sc">to be devoid of</span> anything, <span class="sc">to lack, to be without</span>, followed by an acc. (like verbs of plenty and want), Deu. 2:7; 8:9; Ps. 34:11; Pro. 31:11. Gen. 18:28, אוּלַי יַחְסְרוּן חֲמִשִּׁים הַצַּדִּיקִם חֲמִשָּׁה “perhaps five shall be <span class="sp">lacking</span> to the fifty righteous;” properly, “perhaps the fifty righteous shall <span class="sp">lack</span> five.”</p>
+<p>(2) absol. <i>to <span class="sp">suffer want</span></i>, Ps. 23:1; Pro. 13:25.</p>
+<p>(3) <i>to <span class="sp">fail</span>, to be <span class="sp">lessened</span></i>, Gen. 8:3, 5; 1 Ki. 17:14.</p>
+<p>(4) <i>to be <span class="sp">wanting</span></i>, Ecc. 9:8; Deu. 15:8. (Arab. خسر and خسير to suffer harm or loss.)</p>
+<p><span class="sc">Piel</span>, <i>to <span class="sp">cause to want</span></i>. Psa. 8. 6, וַתְּחַסְּרֵהוּ מְּעַט מֵאֱלֹהִים “thou hast made him to be <span class="sp">wanting</span> but a little of God;” that he should not be much lower than God; [but see the true meaning of this passage from the use made of it in Heb. ii. 7, 9]; followed by מִן of the thing, Ecc. 4:8.</p>
+<p><span class="sc">Hiphil</span>—(1) causat. <i>to <span class="sp">make to fail</span></i> (fehlen, mangeln lassen), Isa. 32:6.</p>
+<p>(2) intrans. <i>to be in <span class="sp">want</span></i>, Ex. 16:18.</p>
+<p>Derivatives, חָסֵר, מַחְסוֹר, and the following words.</p>
+@@ new | ? | ? | חָסֵר
+<p><b>חָסֵר</b> [verbal] adj. <i><span class="sp">wanting, lacking, needing</span></i>, followed by acc. 1 Ki. 11:22; followed by מִן ... לְ Ecc. 6:2. חֲסַר לֶחֶם <i>in <span class="sp">want of bread</span></i>, 2 Sa. 3:29. חֲסַר לֵב <i><span class="sp">wanting understanding</span></i>, Pro. 6:32; 7:7; 9:4; subst. <i>want of understanding</i>, 10:21.</p>
+@@ new | ? | ? | חֹסֶר
+<p><b>חֹסֶר</b> m. <i><span class="sp">want, penury</span></i>, Pro. 28:22; Job 30:3.</p>
+@@ new | ? | ? | חֶסֶר
+<p><b>חֶסֶר</b> m. id. Am. 4:6.</p>
+@@ new | ? | ? | חַסְרָה
+<p><b>חַסְרָה</b> [<i>Hasrah</i>], pr. n. m. 2 Chron. 34:22; for which in the parallel place, 2 Ki. 22:14, there is חַרְהַס.</p>
+@@ new | ? | ? | חֶסְרוֹן
+<p><b>חֶסְרוֹן</b> m. <i><span class="sp">want</span></i>, Ecc. 1:15.</p>
+@@ new | ? | ? | חַף
+<p><b>חַף</b> adj. m. <i><span class="sp">pure</span></i>, in a moral sense, Job 33:9. Root חָפַף No. II.</p>
+@@ new | ? | ? | חֹף
+<p><b>חֹף</b> see חוֹף.</p>
+@@ new | ? | ? | חָפָא
+<p><b>חָפָא</b> prob. i. q. חָפָה and חָפַף No. I, <span class="sc">to cover</span>; whence <span class="sc">Piel</span>, <i>to do <span class="sp">secretly</span></i> [“i. e. <i>to act perfidiously</i>”], 2 Ki. 17:9.</p>
+@@ new | ? | ? | חָפָה
+<p><b>חָפָה</b>—(1) <span class="sc">to cover, to veil</span>; as the head, 2 Sa. 15:30; Jer. 14:4; the face, Esth. 6:12; 7:8. (Syr. ܚܦܳܐ, Arab. خفا id.) Compare חָפַף No. I.</p>
+<p>(2) <i>to <span class="sp">protect</span></i>, see <span class="sc">Pual</span>.</p>
+<p><span class="sc">Piel</span>, <i>to <span class="sp">overlay</span></i> with silver, gold, wood; followed by two accusatives, 2 Ch. 3:5, 7, 8, 9.</p>
+<p><span class="sc">Pual</span> חֻפָּה <i>to be <span class="sp">covered</span>, <span class="sp">protected</span></i>, followed by עַל like many other verbs of covering, Isa. 4:5, עַל־כָּל־כָּבוֹד חֻפָּה “all glorious things shall be <span class="sp">covered</span> over (or protected).” LXX. σκεπασθήσεται. Others take חֻפָּה in this place as a noun in the same sense, “over all the glory (is) a <span class="sp">covering</span> (or defence);” which seems more harsh; [perhaps not to every one; Gesenius himself altered his judgment in Thes.].</p>
+<p><span class="sc">Niphal</span>, pass. of Piel, Ps. 68:14.</p>
+@@ new | ? | ? | חֻפָּה
+<p><b>חֻפָּה</b> f. (from the root חָפַף No. I)—(1) properly <i>a <span class="sp">covering</span></i> (see חָפָה <span class="sc">Pual</span>); hence <i>a <span class="sp">bed with a canopy</span>, a nuptial bed</i>, Himmelbett, Brautbett; compare עֶרֶשׂ. Ps. 19:6; Joel 2:16.</p>
+<p>(2) [<i>Huppah</i>], pr. n. m. 1 Ch. 24:13.</p>
+=== END LEAF 314 ===

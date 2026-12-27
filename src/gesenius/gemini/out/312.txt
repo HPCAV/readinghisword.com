@@ -1,0 +1,50 @@
+=== LEAF 312 ===
+@@ cont | ? | ? | חָנַן
+<p><i>compassionated, to be an object of pity</i>, Jer. 22:23; pass. of Poel No. 2.</p>
+<p><span class="sc">Piel</span>, <i>to <span class="sp">make acceptable</span></i> (compare חֵן, חִין), Pro. 26:25.</p>
+<p><span class="sc">Poel</span>—(1) i. q. Kal No. 2, Prov. 14:21.</p>
+<p>(2) <i>to <span class="sp">compassionate</span>, to <span class="sp">lament for</span></i>, Ps. 102:15.</p>
+<p><span class="sc">Hophal</span>, <i>to <span class="sp">receive favour</span>, to be <span class="sp">favoured</span></i>, i. q. מָצָא חֵן Mitleid, Gnade finden, Pro. 21:10; Isa. 26:10.</p>
+<p><span class="sc">Hithpael</span>, <i>to <span class="sp">intreat for mercy</span></i>, followed by לְ of pers., Est. 4:8; Job 19:16, אֶל 1 Ki. 8:33, 47; Job 8:5; Psa. 30:9, and לִפְנֵי 1 Ki. 8:59; 9:3; 2 Chr. 6:24.</p>
+<p>Derivatives (besides those immediately following), חֵן, חִין, חַנָּה, חַנּוּן, חֲנִינָה, חִנָּם, תְּחִנָּה, תַּחֲנוּנִים, and the pr. n. חָנוּן, חֲנִיאֵל, יְהוֹחָנָן [and חֵנָדָד, חָנָן].</p>
+@@ new | ? | ? | חֲנַן
+<p><b>חֲנַן</b> Chald. <i>to <span class="sp">have mercy on</span></i>, followed by acc. inf. מִחַן, Dan. 4:24.</p>
+<p><span class="sc">Ithpael</span>, <i>to <span class="sp">make supplication</span></i>, Dan. 6:12.</p>
+@@ new | ? | ? | חָנָן
+<p><b>חָנָן</b> (“<span class="sp">merciful</span>” [“unless rather it be used as an abbreviation of יְחָנָן whom Jehovah gave”]), [<i>Hanan</i>], pr. n.—(1) of one of David's captains, 1 Chr. 11:43.—(2) of various other men of less note, Ezr. Neh.</p>
+@@ new | ? | ? | חֲנַנְאֵל
+<p><b>חֲנַנְאֵל</b> (“which God gave”), [<i>Hananeel</i>], pr. n. of a tower of Jerusalem, Jer. 31:38; compare Zec. 14:10; Neh. 3:1; 12:39. [So called probably from its builder. Thes.]</p>
+@@ new | ? | ? | חֲנָנִי
+<p><b>חֲנָנִי</b> (“<span class="sp">favourable</span>” [perhaps contracted from חֲנַנְיָה; see Thes.]), [<i>Hanani</i>], pr. n. m.—(1) of a prophet, the father of Jehu, 1 Ki. 16:1; 2 Ch. 16:7.—(2) of a brother of Nehemiah, Neh. 1:2; 7:2; also of others.</p>
+@@ new | ? | ? | חֲנַנְיָה
+<p><b>חֲנַנְיָה</b> [and יָהוּ׳] (“whom Jehovah gave”), [<i>Hananiah</i>], Greek Ἀνανίας, pr. n.—(1) of a false prophet, cotemporary with Jeremiah, Jer. 28:1, seq.—(2) of a companion of Daniel, afterwards called Shadrach, Dan. 1:6, 7; also of others.</p>
+@@ new | ? | ? | חָנֵס
+<p><b>חָנֵס</b> once Isa. 30:4 [<i>Hanes</i>], pr. n. of a city of middle Egypt, situated on an island to the west of the Nile; called by the Greeks Heracleopolis, Ἡρακλέους πόλις, Arabic اهناس, in Egyptian ⲚⲈⲤ, ⲚⲎⲤ, ⲈϨⲚⲎⲤ, formerly a royal city of Egypt; see Etienne Quatremère, Mémoires sur l'Egypte, t. i. p. 500, 501. Champollion, L'Egypte sous les Pharaons, i. p. 309, and my observations on Isa. loc. cit.</p>
+@@ new | ? | ? | חָנֵף
+<p><b>חָנֵף</b> fut. יֶחֱנַף—(1) <span class="sc">to be profaned, polluted, defiled</span>, Ps. 106:38. Isa. 24:5.</p>
+<p>(2) <i>to be <span class="sp">profane</span>, <span class="sp">impious</span></i>, Jer. 23:11.</p>
+<p>(3) Jer. 3:9, causat. like Hiphil, <i>to <span class="sp">pollute</span></i>, <i>to <span class="sp">make profane</span></i>. (The origin uncertain.)</p>
+<p><span class="sc">Hiphil</span>, <i>to <span class="sp">profane</span></i> a land. Nu. 35:33; Jer. 3:2; men, i. e. to lead them to impiety or rebellion, Dan. 11:32. Syriac ܚܢܦܐ unclean, a gentile, ܚܢܦ to turn aside from the true religion. Hence—</p>
+@@ new | ? | ? | חָנֵף
+<p><b>חָנֵף</b> <i><span class="sp">profane</span>, <span class="sp">impious</span></i>, i. q. Arab. كَافِرٌ Job 8:13; 13:16; 15:34; 17:8, etc. LXX. ἀσεβής, ἄνομος, παράνομος, twice ὑποκριτής.</p>
+@@ new | ? | ? | חֹנֶף
+<p><b>חֹנֶף</b> m. <i><span class="sp">impiety</span></i>, Isa. 32:6.</p>
+@@ new | ? | ? | חֲנֻפָּה
+<p><b>חֲנֻפָּה</b> f. id. Jer. 23:15.</p>
+@@ new | ? | ? | חָנַק
+<p><b>חָנַק</b> unused in Kal; properly <span class="sc">to be narrow</span>, enge seyn, of the same stock as אָנַק, חָנַךְ, עָנַק (עוּק), and in the western languages, ἄγχω, ἀνάγκη, <i>ango, angustus</i>, enge (Zange, Zwang). Hence—</p>
+<p><span class="sc">Piel</span>, <i>to <span class="sp">strangle</span></i>, ἄγχω (würgen), πνίγω, used of a lion, Nah. 2:13. (Arab. خَنَقَ, Æth. ኀነቀ: Syr. ܚܢܩ id.).</p>
+<p><span class="sc">Niphal</span>, <i>to <span class="sp">hang</span></i>, or <i><span class="sp">strangle oneself</span></i>, 2 Sam. 17:23. Hence מַחֲנָק.</p>
+@@ new | ? | ? | חַנָּתֹן
+<p><b>חַנָּתֹן</b> (“<span class="sp">gracious</span>”), [<i>Hannathon</i>], pr. n. of a town in the tribe of Zebulon, Josh. 19:14.</p>
+@@ new | ? | ? | חָסַד
+<p><b>חָסַד</b> a root not used in Kal, to which is ascribed the sense of benignity, and also (by antiphrasis) that of reproach, disgrace. The primary signification appears to me to be that of <span class="sc">eager and ardent desire</span> by which any one is led, i. q. קָנָא, and then like קָנָא, it is applied—</p>
+<p>(1) <i>to <span class="sp">love</span></i>, <i><span class="sp">desire towards</span></i> any one (see Hithpael and חֶסֶד No. 1).</p>
+<p>(2) <i>to <span class="sp">emulation</span>, <span class="sp">envy</span></i> (Arab. حَسَدَ to envy, حَسَدٌ envy), whence <i><span class="sp">odium</span></i> and <i><span class="sp">opprobrium</span></i> (see חֶסֶד No. 2, and Piel).</p>
+<p><span class="sc">Piel</span>, <i>to <span class="sp">put to shame</span></i>, or <i><span class="sp">contempt</span></i>, Prov. 25:10. Syr. ܚܣܕ id., in Targ. חִסֵּד for the Heb. חֵרֵף to reproach, ܚܣܝܕܐ envied, also, beloved, see Kal.</p>
+<p><span class="sc">Hithpael</span>, <i>to <span class="sp">show one's self gracious</span></i>, Ps. 18:26; comp. Kal No. 1.</p>
+<p>Derivatives, besides the words which follow, are חָסִיד, חֲסִידָה.</p>
+@@ new | ? | ? | חֶסֶד
+<p><b>חֶסֶד</b> [“in pause חָסֶד”], with suff. חַסְדִּי pl. חֲסָדִים, const. חַסְדֵּי prop. <i><span class="sp">desire</span>, <span class="sp">ardour</span></i> (see the root), whence—</p>
+<p>(1) in a good sense, <i><span class="sp">zeal</span></i> towards any one, <i><span class="sp">love</span>,
+=== END LEAF 312 ===

@@ -1,0 +1,33 @@
+=== LEAF 304 ===
+@@ new | ? | ? | חֶלְקַי
+<p><b>חֶלְקַי</b> (“<span class="sp">flattering</span>”), [“for חֶלְקִיָּה the <span class="sp">portion of Jehovah</span>”], [<i>Helkai</i>], pr. n. m. Neh. 12:15.</p>
+@@ new | ? | ? | חִלְקִיָּה &amp; חִלְקִיָּהוּ
+<p><b>חִלְקִיָּה</b> &amp; <b>חִלְקִיָּהוּ</b> (“<span class="sp">the portion of Jehovah</span>,” i. e. peculiarly appropriated to God), <i>Hilkiah</i>, pr. n.—(1) of the high priest in the reign of Josiah, 2 Ki. 22:8, 12.—(2) of the father of Jeremiah, Jer. 1:1.—(3) the father of Eliakim, 2 Ki. 18:18, 26; Isaiah 22:20; 36:3.—(4) 1 Ch. 26:11.—(5) Jer. 29:3.—(6) 1 Ch. 6:30.—(7) Neh. 8:4.</p>
+@@ new | ? | ? | חֲלַקְלַקּוֹת
+<p><b>חֲלַקְלַקּוֹת</b> pl. f.—(1) <i><span class="sp">slippery places</span></i>, Psalm 35:6; Jer. 23:12.</p>
+<p>(2) <i><span class="sp">flatteries</span>, <span class="sp">blandishments</span></i>, Dan. 11:21, 34.</p>
+@@ new | ? | ? | חָלַשׁ
+<p><b>חָלַשׁ</b>—(1) fut. יַחֲלֹשׁ <span class="sc">to prostrate, to vanquish</span>, Ex. 17:13; followed by עַל Isa. 14:12; like the Germ. siegen über. (Arab. حلس to prostrate, حَلِيسٌ manful, brave). Hence חֲלוּשָׁה.</p>
+<p>(2) fut. יֶחֱלַשׁ intrans. <i>to be <span class="sp">weak</span>, to <span class="sp">waste away</span>, to be <span class="sp">frail</span></i>, properly <i>to be <span class="sp">prostrated</span></i>; Job 14:10. (Syr. Ethpael, to be weakened, ܢܰܚܺܝܫܳܐ weak.)</p>
+<p>[Derivatives חַלָּשׁ, חֲלוּשָׁה.]</p>
+@@ new | ? | ? | חַלָּשׁ
+<p><b>חַלָּשׁ</b> m. <i><span class="sp">weak</span></i>, Joel 4:10.</p>
+@@ new | ? | ? | I. חָם
+<p>I. <b>חָם</b> [In Thes. referred to חָמָה unused root, to join together], only with suff. חָמִיךְ, חָמִיהָ m. <span class="sc">a father-in-law</span>, Gen. 38:13, 25; 1 Sa. 4:19, 21. The fem. is חֲמוֹת which see. It follows the analogy of the irregular nouns, אָב, אָח, Lehrg. pp. 479, 605, 606. (Arabic حَمٌ a relation of either husband or wife, Æth. ሐም፡ a father-in-law; ተሐመወ፡ to contract affinity, to become son-in-law; Sam. ࠏࠌ a son-in-law, also one espoused. It is thus evident that the proper signification of this word lies in the idea of affinity, and thus it answers to the Greek γαμβρός for γαμερός, a father-in-law, a son-in-law, one espoused, or connected by marriage, from γάμος, γαμέω. Nor is it in signification alone that these words correspond, but both are from the same stock, for both the Phenicio-Shemitic חָם and the Greek γάμος, belong to the wide-spread family of roots which denote the idea of joining together; such as אָמַם, גָּמַם, especially עָמַם, where more instances are given.)</p>
+@@ new | ? | ? | II. חָם
+<p>II. <b>חָם</b>—(1) adj. <i><span class="sp">hot</span>, <span class="sp">warm</span></i> (from the root חָמַם), used of bread newly baked, Josh. 9:12; plur. חַמִּים Job 37:17.</p>
+<p>(2) pr. n.—(<i>a</i>) <i><span class="sp">Ham</span></i>, the son of Noah, whose descendants, Gen. 10:6—20, are described as occupying the southern regions of the earth; this is very suitable to the name of their progenitor which signified <i><span class="sp">hot</span></i>.</p>
+@@ new | ? | ? | III. חָם
+<p>III. <b>חָם</b> a name of Egypt; properly its domestic name amongst the Egyptians themselves, but however so inflected, that the Hebrews supposed Ham the son of Noah to have been the ancestor of the Egyptians amongst other nations. [This, of course, was the simple fact, if we are to believe what God has revealed.] Psal. 78:51; 105:23, 27; 106:22. The name of Egypt in the more recent Coptic tongue is written ⲬⲎⲘⲒ, in the Sahidic dialect ⲔⲎⲘⲈ; words which signify blackness and heat, as Plutarch observed, <i>De Iside et Osir</i>, vii. page 437, Reisk., and which is, according to their Coptic etymology, in which ⲬⲀⲘⲈ signifies black, ϨⲘⲞⲘ hot, or heat. [“In the Hieroglyphic language it is written with two letters K M.”] Egypt is so named likewise in the Rosetta inscription, in which this word occurs more than ten times (Lin. 1, 6, 7, 8, 11, 12, 13), and is read by Champollion <i>chmè</i>, see Jablonskii <i>Opuscc.</i> ed. te Water, i. p. 404, seq Champollion, <i>L’Egypte sous les Phar.</i> i. page 104, seq Åkerblad, <i>Lettre à Silv. De Sacy, sur l’Inscription de Rosette</i>, p. 33—37.</p>
+@@ new | ? | ? | חֹם
+<p><b>חֹם</b> masc. <i><span class="sp">heat</span></i>, Gen. 8:22; from the root חָמַם [classed in Thes. under Inf.].</p>
+@@ new | ? | ? | חָמָא
+<p><b>חָמָא</b> an unused root. Arab. خما to become thick, to curdle, as milk [“the primary meaning seems to be that of growing together, see the root חָמָה and the remarks under עָמַם”], whence חֶמְאָה, מַחֲמָאָה and חֵמָה No. II.</p>
+@@ new | ? | ? | חֲמָא
+<p><b>חֲמָא</b> written in the Chaldee manner for חֵמָה <i><span class="sp">anger</span></i>, Dan. 11:44.</p>
+@@ new | ? | ? | חֲמָא, חֲמָה
+<p><b>חֲמָא</b>, <b>חֲמָה</b> f. Chald. <i><span class="sp">heat</span>, <span class="sp">anger</span></i>, Dan. 3:13, 19; i. q. Hebr. חֵמָה.</p>
+@@ new | ? | ? | חֶמְאָה
+<p><b>חֶמְאָה</b> f.—(1) <i><span class="sp">curdled milk</span></i> (from the root חָמָא), Gen. 18:8; Jud. 5:25 (Joseph. Arch. v. 6, γάλα διέφθορος ἤδη, such milk having an intoxicating power [?]); Isa. 7:22; 2 Sam. 17:29; used poetically in speaking of any milk, Job 20:17; Isa. 7:15; Deut. 32:14. In Isa. loc. cit. the inhabitants of the land when it has been laid waste by enemies, and is devoid of the fruits of the field, are said to <i>feed on milk and honey</i>.</p>
+<p>(2) <i><span class="sp">cheese</span></i>, Prov. 30:33. In no place of the Old Testament does it appear that <i>butter</i> should be understood, which, by the ancients, and even now by the</p>
+=== END LEAF 304 ===

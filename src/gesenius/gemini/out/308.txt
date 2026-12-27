@@ -1,0 +1,32 @@
+=== LEAF 308 ===
+@@ cont | ? | ? | חֹמֶץ
+<p>Michaëlis, in Suppl. p. 828; but the common rendering is not unsuitable to any of the passages [and we <i>know</i> that vinegar is the meaning in Ps. 69:22].</p>
+@@ new | ? | ? | חָמַק
+<p><b>חָמַק</b>—(1) <span class="sc">to go round</span>, a kindred root to חָבַק. See <span class="sc">Hithpael</span>.</p>
+<p>(2) <i>to <span class="sp">turn oneself round</span>, to <span class="sp">depart</span></i>, Cant. 5:6.</p>
+<p><span class="sc">Hithpael</span>, <i>to <span class="sp">wander about</span></i>, see Kal, Jer. 31:22.</p>
+<p>Derivative חַמּוּק.</p>
+@@ new | ? | ? | חָמַר
+<p><b>חָמַר</b>—(1) <span class="sc">to boil up, to ferment</span> (Arab. خَمَرَ Conj. I., II., VIII., to ferment, as leaven; and Conj. VIII. to ferment, as wine). Used of the foaming or raging of the sea, Ps. 46:4; of wine, Ps. 75:9 (where others assign the sense of redness, compare No. 2); compare pass., חֶמֶר wine, חֹמֶר No. 1.</p>
+<p>(2) <i>to be <span class="sp">red</span></i>, from the idea of boiling, foaming, becoming inflamed (Arab. حَمِرَ Conj. IX. and XI. to be red; Conj. I, Med. E, to burn with anger. Conj. II, to write with any thing red, أَحْمَرُ red, حُمْרَةٌ redness, حَمْرَاءُ very vehement ardour, خَمِرَ to blush, to be ashamed.) Used of the face inflamed with weeping, Job 16:16 [Poalal]; according to some used of wine, Psa. 75:9 (compare No. 1). Hence חָמָר, חֲמוֹר, חֹמֶר No. 2.</p>
+<p>(3) <i>to <span class="sp">swell up</span></i>, also from the idea of foaming and boiling; as those things which boil up or foam, as the sea, leaven, etc., also swell. Hence חֹמֶר, חֲמוֹר, חֲמוֹרָה a heap.</p>
+<p>(4) denom. from חֵמָר <i>to <span class="sp">daub with bitumen</span></i>, Exod. 2:3.</p>
+<p>Pass. of a gem. form <i>Poalal</i>, חֳמַרְמַר <i>to be <span class="sp">made to boil</span></i> (gähren, brausen), used of the bowels when much troubled (comp. הָמָה No. 3, רָתַח), Lam. 1:20; 2:11; used of the face as inflamed with weeping, Job 16:16. (Such geminate forms as this are especially used in the Phœnicio-Shemitic languages, when swift motion is the signification intended; as has been shewn by many examples by H. Hupfeld, in Exercitatt. Æth., p. 27, 28.)</p>
+<p>For the derivatives, see under Kal No. 1—3.</p>
+@@ new | ? | ? | חֵמָר
+<p><b>חֵמָר</b> m. ἄσφαλτος, <i><span class="sp">bitumen</span></i>, which boils up from subterranean fountains like oil or hot pitch, in the vicinity of Babylon, and also near the Dead Sea, and from its bottom; it afterwards hardens through the heat of the sun, and is collected on the surface of the Dead Sea, which hence receives the name of <i>lacus asphaltites</i>. (Tac. Hist. 5, 6. Strabo, xvi. page 763. Diod., ii. 48; xix. 98, 99. Curt., v. 16; see also the accounts of modern travellers collected by Rosenmüller, altes und neues Morgenland, i. No. 24, 31.) Gen. 11:3; 14:10; Ex. 2:3. Arab. حُمَرٌ. It receives its name either from its boiling up from the fountains (see Gen. 14:14), from the root No. 1, or from redness, the best kind being of that colour; Diosc. i. 99, ἄσφαλτος διαφέρει ἡ ἰουδαϊκὴ τῆς λοιπῆς· ἔστι δὲ καλὴ ἡ πορφυροειδῶς στίλβουσα ...... Γεννᾶται καὶ ἐν Φοινίκῃ καὶ ἐν Σιδόνι καὶ ἐν Βαβυλῶνι καὶ ἐν Ζακύνθῳ.</p>
+@@ new | ? | ? | חֶמֶר
+<p><b>חֶמֶר</b> m. <i><span class="sp">wine</span></i>, so called from its fermenting, Deu. 32:14; Isa. 27:2. See the root חָמַר No. 1. (Arab. خَمْرَةٌ, Syr. ܚܰܡܪܳܐ id.)</p>
+@@ new | ? | ? | חֲמַר
+<p><b>חֲמַר</b> Chald. emph. חַמְרָא m. id., Ezr. 6 9; 7:22; Dan. 5:1, 2, 4, 23.</p>
+@@ new | ? | ? | חֹמֶר
+<p><b>חֹמֶר</b> m.—(1) <i><span class="sp">boiling</span></i>, or <i><span class="sp">foaming</span></i> (of waves), Hab. 3:15; compare חָמַר No. 1.</p>
+<p>(2) <i><span class="sp">clay</span></i> (so called from its being of a red kind, comp. the root No. 2)—(<i>a</i>) of the potter, Isa. 45:9. (<i>b</i>) for sealing with, Job 38:14;—<i><span class="sp">cement</span>, <span class="sp">mortar</span></i>, Gen. 11:3; <i><span class="sp">mire</span></i>, Isaiah 10:6; Job 10:9; 30:19.</p>
+<p>(3) <i>a <span class="sp">heap</span>, a <span class="sp">mound</span></i> (see the root No. 3), Ex. 8:10; hence <i>a <span class="sp">Homer</span></i>, a measure of dry things containing ten Baths, Levit. 27:16; Num. 11:32; Eze. 45:11, 13, 14. By later writers the same measure is called כֹּר, which see.</p>
+@@ new | ? | ? | חַמְרָן
+<p><b>חַמְרָן</b> [<i>Amran</i>], pr. n., see חֶמְדָּן.</p>
+@@ new | ? | ? | חָמַשׁ
+<p>I. <b>חָמַשׁ</b> an unused root, <i>to be <span class="sp">fat</span></i>, whence חֹמֶשׁ abdomen. Arabic حَمِيشٌ fat, Kam. p. 826; but much more commonly with the letters transposed, شَاحِمٌ fat, fatness, شَحَمَ to be fat; also حَشَمَ to become fat after having been lean.</p>
+@@ new | ? | ? | חָמַשׁ
+<p>II. <b>חָמַשׁ</b> a root nearly allied to the roots חָמַם and חָמַץ i. q. Arabic حَمَسَ to be eager or manly in battle. II. IV. to excite anger. XII. to be angry. V. to act harshly and obstinately (in religion and) in war; حَمِيسٌ, أَحْمَسُ brave, warlike, حَمَاسَةٌ martial valour, comp. حَمِشَ to be angry, حَمَّشَ to kindle with anger; all which words have a sense springing from that of <i>sharpness, acrimony</i>. Hence part. pass. plur. חֲמֻשִׁים (a word, the etymology of which has been long sought for), i. e. <i>the <span class="sp">eager, active, brave, ready prepared for fighting</span></i>, Ex. 13:18; Josh. 1:14; 4:12; Jud. 7:11; comp. in the context חֲלוּצִים, Josh.
+=== END LEAF 308 ===
