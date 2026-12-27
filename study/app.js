@@ -1990,7 +1990,7 @@
   }
   function rngHtml(x) { return refHtml(x, rngLabel(x)); }
   function reEsc(x) { return x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
-  function linkText(el, list) {
+  function linkText(el, list, src) {   // [NATDICT] src: which dictionary (default Easton)
     var tn = null;
     for (var i = el.childNodes.length - 1; i >= 0; i--) if (el.childNodes[i].nodeType === 3) { tn = el.childNodes[i]; break; }
     if (!tn) return;
@@ -2006,13 +2006,33 @@
       if (h[0] < pos) return;
       frag.appendChild(document.createTextNode(s.slice(pos, h[0])));
       var a = document.createElement("a");
-      a.className = "dict"; a.href = "#"; a.dataset.d = h[2]; a.textContent = s.slice(h[0], h[1]);
+      a.className = "dict"; a.href = "#"; a.dataset.d = h[2]; if (src) a.dataset.src = src; a.textContent = s.slice(h[0], h[1]);
       frag.appendChild(a); pos = h[1];
     });
     frag.appendChild(document.createTextNode(s.slice(pos)));
     tn.parentNode.replaceChild(frag, tn);
   }
+  /* [NATDICT] A Bible dictionary written in the reader's language (site-map chat; Dick, Dec 25, 2026): Archimandrite
+     Nikifor's Bible Encyclopedia (Russian, 1891–1892, public domain), data/dict/nik/<n/100>.json. Its words are linked in
+     the Synodal text where the article itself cites the verse (data/dict/nik/links/<book>.json, KJV numbering:
+     [[word as printed, article, headword]]), and the "this verse" panel lists them. Only Russian readers load it. */
+  var NDICT = { ru: { src: "nik", tr: "SYN", label: "Словарь", lic: "Общественное достояние" } };
+  function ndict() { return NDICT[String(I18N.lang || "en").split("-")[0]] || null; }
+  function applyNatDictLinks() {
+    var nd = ndict(), bk = curBook(); if (!nd || !bk) return;
+    getX("data/dict/" + nd.src + "/links/" + bk.slug + ".json").then(function (L) {
+      if (!L || curBook().slug !== bk.slug) return;
+      document.querySelectorAll('.prow [data-tr="' + nd.tr + '"], #curTexts [data-tr="' + nd.tr + '"]').forEach(function (el) {
+        if (el.dataset.ndl) return;
+        el.dataset.ndl = "1";
+        var row = el.closest(".prow"), c = row ? +(row.dataset.c || state.c) : state.c, v = row ? +row.dataset.v : state.v;
+        var list = L[c] && L[c][v];
+        if (list) linkText(el, list.map(function (x) { return [x[0], String(x[1])]; }), nd.src);
+      });
+    });
+  }
   function applyDictLinks() {
+    applyNatDictLinks();   // [NATDICT]
     var bk = curBook(); if (!bk) return;
     getX("data/dict/links/" + bk.slug + ".json").then(function (L) {
       if (!L || curBook().slug !== bk.slug) return;
@@ -2033,8 +2053,9 @@
     card.hidden = false;
     if (window.matchMedia && window.matchMedia("(max-width: 900px)").matches) card.scrollIntoView({ behavior: "smooth", block: "start" });
   }
-  var DICTS = { easton: "Easton\u2019s Bible Dictionary (1897)", smith: "Smith\u2019s Bible Dictionary (1863)", isbe: "International Standard Bible Encyclopedia (1915)" };
+  var DICTS = { nik: "Библейская энциклопедия архим. Никифора (1891–1892)", easton: "Easton\u2019s Bible Dictionary (1897)", smith: "Smith\u2019s Bible Dictionary (1863)", isbe: "International Standard Bible Encyclopedia (1915)" };
   function dictFile(src, slug) {
+    if (src === "nik") return Promise.resolve("data/dict/nik/" + Math.floor(+slug / 100) + ".json");   // [NATDICT]
     if (src !== "isbe") return Promise.resolve("data/dict/" + src + "/" + bucketOf(slug) + ".json");
     return getX("data/dict/isbe/buckets.json").then(function (b) { return "data/dict/isbe/" + ((b && b[slug.slice(0, 2)]) || bucketOf(slug)) + ".json"; });
   }
@@ -2053,15 +2074,25 @@
         }).join(" \u00b7 ") + "</p>";
       }
       $("dictBody").dataset.src = src; $("dictBody").dataset.base = eb || "";
-      showDictCard(e.h, tabs + '<div class="dict-entry">' + clean(e.html) + "</div>" + '<p class="lic">' + esc(DICTS[src]) + " \u00b7 Public domain</p>");
+      showDictCard(e.h, tabs + '<div class="dict-entry">' + clean(e.html) + "</div>" + '<p class="lic">' + esc(DICTS[src]) + " \u00b7 " + (src === "nik" ? "Общественное достояние" : "Public domain") + "</p>");   // [NATDICT]
     });
   }
+  /* [NAVE-L10N] Nave's Topical Bible headings in the reader's language (site-map chat; Dick, Dec 26, 2026).
+     data/topics/nave/<lang>/<bucket>.json = {slug: {h: name, l: [item labels by index, null = keep English]}} and
+     <lang>/index.json = [[slug, name]]. References stay as they are. Where two English topics share one translated name
+     (Hagar/Agar → Agar), they open together and show as one chip. English is shown beside each heading. Add a language
+     by building its folder and adding it here. */
+  var NAVEL = { es: { lic: "Nave\u2019s Topical Bible (1896), dominio p\u00fablico \u00b7 Traducido al espa\u00f1ol para ReadingHisWord.com (CC0)" } };
+  function naveL() { var l = String(I18N.lang || "en").split("-")[0]; return NAVEL[l] ? l : null; }
   function topicName(slug) {
-    return getX("data/topics/nave/index.json").then(function (ix) {
+    var lg = naveL();
+    return getX("data/topics/nave/" + (lg ? lg + "/" : "") + "index.json").then(function (ix) {
       var m = {}; (ix || []).forEach(function (r) { m[r[0]] = r[1]; }); return m;
     });
   }
   function openTopic(slug) {
+    var lg = naveL();
+    if (lg) return openTopicL(slug, lg);
     Promise.all([getX("data/topics/nave/" + bucketOf(slug) + ".json"), topicName()]).then(function (r) {
       var e = r[0] && r[0][slug], names = r[1] || {};
       if (!e) return;
@@ -2075,6 +2106,41 @@
       showDictCard(e.h, html + '<p class="lic">Nave’s Topical Bible (1896) · Public domain</p>');
     });
   }
+  function openTopicL(slug, lg) {
+    Promise.all([getX("data/topics/nave/" + lg + "/index.json"), getX("data/topics/nave/index.json")]).then(function (q) {
+      var ix = q[0] || [], names = {}, en = {}, nm, grp;
+      ix.forEach(function (r) { names[r[0]] = r[1]; });
+      (q[1] || []).forEach(function (r) { en[r[0]] = r[1]; });
+      nm = names[slug];
+      grp = nm ? ix.filter(function (r) { return r[1] === nm; }).map(function (r) { return r[0]; }) : [slug];
+      grp = [slug].concat(grp.filter(function (x) { return x !== slug; }));
+      return Promise.all(grp.map(function (s) {
+        return Promise.all([getX("data/topics/nave/" + bucketOf(s) + ".json"), getX("data/topics/nave/" + lg + "/" + bucketOf(s) + ".json")]).then(function (r) {
+          return [s, r[0] && r[0][s], (r[1] && r[1][s]) || { l: [] }];
+        });
+      })).then(function (parts) {
+        parts = parts.filter(function (p) { return p[1]; });
+        if (!parts.length) return;
+        var html = '<p class="nave-en" lang="en">' + parts.map(function (p) { return esc(p[1].h); }).join(" \u00b7 ") + "</p>";
+        parts.forEach(function (p) {
+          var e = p[1], tr = p[2];
+          var body = (e.items || []).map(function (it, i) {
+            if (parts.length > 1 && !(it[1] || []).length && String(tr.l[i] || "").toUpperCase() === ("Véase " + nm).toUpperCase()) return "";   // points to itself once merged
+            var lab = tr.l[i] || it[0], eng = tr.l[i] && tr.l[i] !== it[0] ? ' <span class="nave-en" lang="en">(' + esc(it[0]) + ")</span>" : "";
+            return '<div class="topic-item' + (it[2] ? " sub" : "") + '">' + (lab ? "<b>" + esc(lab) + "</b>" + eng + " " : "") +
+              (it[1] || []).map(function (x) { return rngHtml(x); }).join(", ") + "</div>";
+          }).join("");
+          if (body && parts.length > 1) body = '<h4 class="topic-part">' + esc(e.h) + "</h4>" + body;
+          html += body;
+          var see = (e.see || []).filter(function (x) { return grp.indexOf(x) < 0; });
+          if (see.length) html += '<p class="topic-see">' + esc(T("topicSee")) + " " + see.map(function (x) {
+            return '<button type="button" class="linkish" data-topic="' + esc(x) + '">' + esc(names[x] || en[x] || x) + "</button>";
+          }).join(", ") + "</p>";
+        });
+        showDictCard(nm || parts[0][1].h, html + '<p class="lic">' + esc(NAVEL[lg].lic) + "</p>");
+      });
+    });
+  }
   function renderCurExtra() {
     var box = $("curExtra"); if (!box) return;
     var bk = curBook(), c = state.c, v = state.v, key = bk.slug + "|" + c + "|" + v;
@@ -2083,6 +2149,7 @@
     var done = function () { if (box.dataset.key === key) box.innerHTML = parts.filter(Boolean).join(""); };
     var pTopics = Promise.all([getX("data/topics/byverse/" + bk.slug + ".json"), topicName()]).then(function (r) {
       var t = r[0] && r[0][c] && r[0][c][v], names = r[1] || {};
+      if (t && t.length) { var seenN = {}; t = t.filter(function (x) { var n = names[x] || x; if (seenN[n]) return false; seenN[n] = 1; return true; }); }   // [NAVE-L10N] one chip per translated name
       if (t && t.length) parts[0] = '<p class="cur-topics"><span class="xlabel">' + esc(T("topicsLabel")) + "</span> " + t.map(function (x) {
         return '<button type="button" class="chip" data-topic="' + esc(x) + '">' + esc(names[x] || x) + "</button>";
       }).join(" ") + "</p>";
@@ -2122,7 +2189,14 @@
           return '<a href="images/' + esc(x[0]) + '.html" title="' + esc(x[1]) + '"><img src="' + esc(x[2]) + '" alt="' + esc(x[1]) + '" loading="lazy" width="120" height="84"></a>';
         }).join("") + "</div></div>";
     });
-    Promise.all([pTopics, pHarm, pImg]).then(done);
+    var ndc = ndict();   // [NATDICT]
+    var pNDict = ndc ? getX("data/dict/" + ndc.src + "/links/" + bk.slug + ".json").then(function (L) {
+      var list = L && L[c] && L[c][v];
+      if (list && list.length) parts[3] = '<p class="cur-ndict"><span class="xlabel">' + esc(ndc.label) + "</span> " + list.map(function (x) {
+        return '<a href="#" class="dict chip" data-d="' + esc(String(x[1])) + '" data-src="' + esc(ndc.src) + '">' + esc(x[2]) + "</a>";
+      }).join(" ") + "</p>";
+    }) : null;
+    Promise.all([pTopics, pHarm, pImg, pNDict]).then(done);
   }
   function fillKjvCounts(s) {
     if (!/^[GH]\d{4}/.test(s || "")) return;
@@ -2159,7 +2233,7 @@
   // Tamil translations added Dec 16, 2026: study/sermons/ta/, listed in data/sermons/ta.json
   // Spanish and Arabic translations added Dec 20, 2026: study/sermons/es/ and ar/, listed in data/sermons/es.json and ar.json
   // German, French, Italian, Dutch, Polish, Portuguese, Haitian Creole, Lingala, Hausa, Amharic and Bengali added Dec 25, 2026
-  var TR_SERM = { hi: "हिन्दी", te: "తెలుగు", ko: "한국어", ta: "தமிழ்", es: "Español", ar: "العربية", ug: "ئۇيغۇرچە", de: "Deutsch", fr: "Français", it: "Italiano", nl: "Nederlands", pl: "Polski", pt: "Português", ht: "Kreyòl ayisyen", ln: "Lingála", ha: "Hausa", am: "አማርኛ", bn: "বাংলা" };
+  var TR_SERM = { hi: "हिन्दी", te: "తెలుగు", ko: "한국어", ta: "தமிழ்", es: "Español", ar: "العربية", ug: "ئۇيغۇرچە", de: "Deutsch", fr: "Français", it: "Italiano", nl: "Nederlands", pl: "Polski", pt: "Português", ht: "Kreyòl ayisyen", ln: "Lingála", ha: "Hausa", am: "አማርኛ", bn: "বাংলা", ru: "Русский", uk: "Українська", zh: "简体中文", "zh-tw": "繁體中文" };
   var trSerm = {}, trSermP = {};
   function trSermLoad(l) {
     if (!TR_SERM[l]) return Promise.resolve();
@@ -2196,7 +2270,7 @@
       list.forEach(function (x) { (state.mode === "verse" && v >= (x.v1 || 1) && v <= (x.v2 || x.v1 || 999) ? on : other).push(x); });
       var li = function (x) {
         // Spurgeon sermons in our original-wording edition have no url; the rest still open at CCEL (x.url).
-        var href = (trSet && !x.lang) ? ("sermons/" + rl + "/" + encodeURIComponent(x.id) + ".html") : (x.url || ("sermons/" + encodeURIComponent(x.id) + ".html"));
+        var href = (trSet && !x.lang) ? ("sermons/" + (I18N.lang === "zh-TW" ? "zh-tw" : rl) + "/" + encodeURIComponent(x.id) + ".html") : (x.url || ("sermons/" + encodeURIComponent(x.id) + ".html"));
         var ext = x.url && !(trSet && !x.lang);
         return '<li><a href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + (x.lang ? ' lang="' + esc(x.lang) + '"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(sermonRef(x, c)) +
           " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? "No. " : "") + esc(x.no) : "") + (ext ? " · CCEL" : "") +

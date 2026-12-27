@@ -4,6 +4,7 @@ HERE=os.path.join(os.path.dirname(os.path.abspath(__file__)),LANG)
 D='/home/claude/rhw/demo'
 SITE='https://readinghisword.com'
 e=html.escape
+DIR=LANG.lower()
 _s=open('/home/claude/rhw/demo/i18n.js',encoding='utf-8').read(); _a=_s.index('/*PACKS*/')+9; _d=0; _i=_a
 while True:
     if _s[_i]=='{': _d+=1
@@ -20,11 +21,12 @@ EN={"Gen":"Genesis","Exo":"Exodus","Lev":"Leviticus","Num":"Numbers","Deu":"Deut
 ALIAS={'Nah':'Nam','Joe':'Jol','Eze':'Ezk','Mar':'Mrk','Joh':'Jhn','Phi':'Php','Jam':'Jas','Son':'Sng','Sol':'Sng'}
 _S=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),f'strings_{LANG}.json'),encoding='utf-8'))
 T=_S['T']
-SEP='، ' if LANG in ('ar','ug') else ', '
+SEP='、' if LANG[:2]=='zh' else '، ' if LANG in ('ar','ug') else ', '
 ARW=('→','←') if LANG in ('ar','ug') else ('←','→')
 tpl=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),f'tpl_{LANG}.html'),encoding='utf-8').read()
 PAR=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'parallel.json'),encoding='utf-8'))[LANG]
-STOP={'am':'።','bn':'।'}.get(LANG,'.')
+TFIX=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'titles_fix.json'),encoding='utf-8'))
+STOP={'am':'።','bn':'।','zh':'。','zh-TW':'。'}.get(LANG,'.')
 RTL=LANG in('ar','ug')
 BRAND=html.unescape(re.search(r'<title>(.*?)</title>',tpl).group(1)).split(' — ')[-1].strip()
 HEAD=tpl[:tpl.index('<main')]; FOOT=tpl[tpl.index('</main>'):]
@@ -65,6 +67,7 @@ def parse(sid):
         d['paras'].append(('p',[' '.join(lines)]))
     for k in ('title','text','ref'):
         if k not in d: raise SystemExit(f'{sid}: header block is missing "{k}"')
+    if sid in TFIX and LANG in TFIX[sid]: d['title']=TFIX[sid][LANG]
     teref(d['ref'])   # fail early on a bad @ref
     return d
 def one(kind,ls):
@@ -89,7 +92,7 @@ def site_path(u): return u[len(SITE):] if u.startswith(SITE+'/') else u
 def page(sid,d,prev,nxt):
     M=META[sid]; p=preacher(sid); P=PR[p]; sp=(p=='spurgeon')
     tr,er=teref(d['ref'])
-    canon=f'{SITE}/study/sermons/{LANG}/{slug(sid)}.html'
+    canon=f'{SITE}/study/sermons/{DIR}/{slug(sid)}.html'
     en_path=site_path(M['en']); en_full=SITE+en_path if en_path.startswith('/') else M['en']
     label=T['sermon_no'].format(int(sid)) if sp else M.get('label','')
     vol=f", {T['vol'].format(M['vol'])}" if M.get('vol') else ''
@@ -128,7 +131,7 @@ def li(sid,d):
     lab=META[sid].get('label')
     return f'<li><a href="{sid}.html">{e(d["title"])}</a> <span class="r">{e(tr)}'+(f' · {e(lab)}' if lab else '')+'</span></li>'
 def index(groups):
-    out=[head(T['idx_title'],T['idx_desc'],f'{SITE}/study/sermons/{LANG}/',noindex=not groups)]
+    out=[head(T['idx_title'],T['idx_desc'],f'{SITE}/study/sermons/{DIR}/',noindex=not groups)]
     out.append(f'<main class="wrap bio-page sermon-index">\n<p class="crumbs"><a href="/study/">{T["study"]}</a> › <a href="/study/sermons/" hreflang="en">Sermons</a></p>')
     out.append(f'<h1>{T["idx_title"]}</h1>')
     out.append(f'<p class="lede">{T["idx_lede"]}</p>')
@@ -137,17 +140,17 @@ def index(groups):
     for p,items in groups:
         P=PR[p]
         out.append(f'<h2 id="{p}">{e(P["name"])} <span class="r">{e(P["dates"])}</span></h2>')
-        out.append(f'<p class="r"><a href="/study/preachers/{LANG}/{p}.html">{T["intro"]}</a> · <a href="{p}.html">{e(T["all_of"].format(P["list_title"]))}</a></p>')
+        out.append(f'<p class="r"><a href="/study/preachers/{DIR}/{p}.html">{T["intro"]}</a> · <a href="{p}.html">{e(T["all_of"].format(P["list_title"]))}</a></p>')
         out.append('<ul class="sermons">'+''.join(li(s,d) for s,d in items)+'</ul>')
     out.append('\n'); out.append(FOOT)
     return '\n'.join(out)
 def author_page(p,items):
     P=PR[p]
     eng='/study/sermons/' if p=='spurgeon' else f'/study/sermons/{p}.html'
-    out=[head(T['in_lang'].format(P['list_title']),T['auth_desc'].format(P['name'],P['dates']),f'{SITE}/study/sermons/{LANG}/{p}.html',SITE+eng,noindex=not items)]
+    out=[head(T['in_lang'].format(P['list_title']),T['auth_desc'].format(P['name'],P['dates']),f'{SITE}/study/sermons/{DIR}/{p}.html',SITE+eng,noindex=not items)]
     out.append(f'<main class="wrap bio-page sermon-index">\n<p class="crumbs"><a href="/study/">{T["study"]}</a> › <a href="./">{T["all"]}</a></p>')
     out.append(f'<h1>{e(T["in_lang"].format(P["list_title"]))}</h1>')
-    out.append(f'<p class="lede">{P["lede"]} <a href="/study/preachers/{LANG}/{p}.html">{e(T["intro_of"].format(P["short"]))}</a> · <a href="{eng}" hreflang="en" lang="en">English</a></p>')
+    out.append(f'<p class="lede">{P["lede"]} <a href="/study/preachers/{DIR}/{p}.html">{e(T["intro_of"].format(P["short"]))}</a> · <a href="{eng}" hreflang="en" lang="en">English</a></p>')
     if items:
         out.append(f'<p class="r">{T["ai_short"]}</p>')
         out.append('<ul class="sermons">'+''.join(li(s,d) for s,d in items)+'</ul>')

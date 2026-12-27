@@ -721,3 +721,11 @@ html:lang(my) .masthead .brand-text { line-height: 1.7; }   /* as on the main si
 .comm-body .natc .nc-h, .pc-item .natc .nc-h { margin: .9em 0 .2em; color: var(--navy, #1f3a5f); }
 .comm-body .natc .nc-l, .pc-item .natc .nc-l { margin: .7em 0 .2em; }
 .comm-body .natc .nc-fn, .pc-item .natc .nc-fn { font-size: .85em; opacity: .85; }
+/* [NATDICT] dictionary in the reader's language: article chips in the "this verse" panel (Dec 25, 2026) */
+.cur-ndict .chip { display: inline-block; font: inherit; text-decoration: none; border: 1px solid rgba(31,58,95,.25); background: #fff; color: #1f3a5f; border-radius: 999px; padding: .05em .6em; margin: .1em .1em; cursor: pointer; }
+.cur-ndict .chip:hover { background: #f6f1e7; border-color: #d4a94e; }
+
+/* [NAVE-L10N] translated Nave's headings (site-map chat, Dec 26, 2026) */
+.nave-en { color: #6b6b6b; font-size: .85em; font-weight: normal; }
+p.nave-en { margin: 0 0 .6em; }
+.topic-part { margin: .9em 0 .3em; color: var(--navy, #1f3a5f); }

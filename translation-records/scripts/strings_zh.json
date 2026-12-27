@@ -1,0 +1,116 @@
+{
+ "T": {
+  "study": "查经",
+  "all": "中文讲道",
+  "sermon_no": "讲道第 {0} 篇",
+  "no": "第 {0} 篇",
+  "vol": "第 {0} 卷",
+  "study_verse": "研读经文：",
+  "read_en": "Read in English",
+  "all_of": "{0}（全部）",
+  "intro": "生平",
+  "intro_of": "{0}生平 →",
+  "back_all": "← 所有中文讲道",
+  "source": "出处：",
+  "en_local": "英文文本：<a href=\"{0}\" hreflang=\"en\">本站，保留初版原文</a>",
+  "en_sc": "英文文本：<a href=\"{0}\" hreflang=\"en\">Spurgeon Center（spurgeon.org）</a>，采用初版原文",
+  "en_ccel": "英文文本：<a href=\"{0}\" hreflang=\"en\">Christian Classics Ethereal Library</a>（CCEL），所据为1998年文字略加现代化的版本",
+  "en_other": "英文文本：<a href=\"{0}\" hreflang=\"en\">{1}</a>",
+  "en_other_default": "本站，保留原版措辞",
+  "ai": "本篇中文译文由 Claude（Anthropic 公司的人工智能）于2026年12月为 ReadingHisWord.com 翻译。欢迎指正。译文属于公有领域（<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>）。",
+  "bible": "经文引自<cite>和合本</cite>（1919年，公有领域）。诗歌由本站翻译。",
+  "ai_short": "由 Claude（人工智能）翻译。",
+  "more": "更多讲道将陆续加入。",
+  "none_yet": "这些讲道正在译成中文，完成后将陆续在此刊出。",
+  "idx_title": "中文讲道",
+  "idx_desc": "司布真、卫斯理、怀特菲尔德、奥古斯丁等伟大传道人的讲道，译成中文；经文引自和合本。",
+  "idx_lede": "教会历史上伟大传道人的讲道，中文译本。经文引自和合本。",
+  "in_lang": "{0}（中文）",
+  "sermon_desc": "{0}根据{1}所讲的道，中文译本。",
+  "sp_desc": "司布真讲道第 {0} 篇，经文：{1}，中文译本。",
+  "auth_desc": "{0}（{1}）的讲道，中文译本。",
+  "sp_src": "司布真，<cite lang=\"en\">{0}</cite>，第 {1} 卷，伦敦：Passmore &amp; Alabaster。",
+  "pager_aria": "讲道",
+  "lab_sermon": "讲道第 {0} 篇",
+  "lab_essay": "文章第 {0} 篇",
+  "lab_chapter": "第 {0} 章"
+ },
+ "PR": {
+  "spurgeon": {
+   "name": "司布真",
+   "short": "司布真",
+   "dates": "1834–1892",
+   "list_title": "司布真讲道",
+   "lede": "司布真（1834–1892）的讲道，中文译本。",
+   "pd": "司布真去世已逾百年，他的讲道属于公有领域。"
+  },
+  "maclaren": {
+   "name": "麦拉伦",
+   "short": "麦拉伦",
+   "dates": "1826–1910",
+   "list_title": "麦拉伦讲道",
+   "lede": "麦拉伦（1826–1910）的讲道，中文译本。",
+   "pd": "麦拉伦去世已逾百年，他的讲道属于公有领域。"
+  },
+  "ryle": {
+   "name": "莱尔",
+   "short": "莱尔",
+   "dates": "1816–1900",
+   "list_title": "莱尔讲道",
+   "lede": "莱尔（1816–1900）的讲道，中文译本。",
+   "pd": "莱尔去世已逾百年，他的讲道属于公有领域。"
+  },
+  "mcheyne": {
+   "name": "麦琴",
+   "short": "麦琴",
+   "dates": "1813–1843",
+   "list_title": "麦琴讲道",
+   "lede": "麦琴（1813–1843）的讲道，中文译本。",
+   "pd": "麦琴去世已逾百年，他的讲道属于公有领域。"
+  },
+  "moody": {
+   "name": "慕迪",
+   "short": "慕迪",
+   "dates": "1837–1899",
+   "list_title": "慕迪讲道",
+   "lede": "慕迪（1837–1899）的讲道，中文译本。",
+   "pd": "慕迪去世已逾百年，他的讲道属于公有领域。"
+  },
+  "whitefield": {
+   "name": "怀特菲尔德",
+   "short": "怀特菲尔德",
+   "dates": "1714–1770",
+   "list_title": "怀特菲尔德讲道",
+   "lede": "怀特菲尔德（1714–1770）的讲道，中文译本。",
+   "pd": "怀特菲尔德去世已逾百年，他的讲道属于公有领域。"
+  },
+  "wesley": {
+   "name": "约翰·卫斯理",
+   "short": "卫斯理",
+   "dates": "1703–1791",
+   "list_title": "卫斯理讲道",
+   "lede": "约翰·卫斯理（1703–1791）的讲道，中文译本。",
+   "pd": "卫斯理去世已逾百年，他的讲道属于公有领域。"
+  },
+  "chrysostom": {
+   "name": "金口约翰",
+   "short": "金口约翰",
+   "dates": "约347–407",
+   "list_title": "金口约翰讲道",
+   "lede": "金口约翰（约347–407）的讲道，中文译本。",
+   "pd": "此英译本属于公有领域。",
+   "en_text": "见本站，采用 <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite> 英译本",
+   "via": "中文译文由该英译本转译，并非直接译自希腊文原文。"
+  },
+  "augustine": {
+   "name": "希波的奥古斯丁",
+   "short": "奥古斯丁",
+   "dates": "354–430",
+   "list_title": "奥古斯丁讲道",
+   "lede": "希波的奥古斯丁（354–430）的讲道，中文译本。",
+   "pd": "此英译本属于公有领域。",
+   "en_text": "见本站，采用 <cite lang=\"en\">Nicene and Post-Nicene Fathers</cite> 英译本",
+   "via": "中文译文由该英译本转译，并非直接译自拉丁文原文。"
+  }
+ }
+}
