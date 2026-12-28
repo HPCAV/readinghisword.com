@@ -11,7 +11,7 @@ def enparas(sid):
     f=f'{KIT}/{sid}.txt'
     if not os.path.exists(f): return {}
     return {int(m[1]):m[2].strip() for m in re.finditer(r'(?m)^¶(\d+) ?(.*(?:\n(?!¶).*)*)',open(f,encoding='utf-8').read())}
-DROP={'spurgeon-1064':{1,2,3,4},'spurgeon-1234':{1,2,3,4,5},'spurgeon-0460':{2,4,8,14,15,16,17,18},'spurgeon-1896':{1},'whitefield-0002':{8,25,26},'whitefield-0049':{13,31}}
+DROP={'spurgeon-1064':{1,2,3,4},'spurgeon-1234':{1,2,3,4,5},'spurgeon-0460':{2,4,8,14,15,16,17,18},'spurgeon-1896':{1},'spurgeon-0003':{25},'whitefield-0002':{8,25,26},'whitefield-0049':{13,31}}
 TAG=re.compile(r'\[/?(?:p|div|blockquote|sermon-\w+|delivered|pager)(?: [^\]]*)?\] ?')
 FOOT=re.compile(r"^(?:\[[^\]]*\] ?)?(?:Text: (?=[A-Z]).{0,400}?(?:1[789]|c\. )|←|This site's own code|“Thy word is a lamp unto my feet, and a light unto my path\.”(?:\s+Psalm 119:105.*)?$|Psalm 119:105 \(KJV\)$)")
 LONE=re.compile(r'^(?:\d+|[IVX]+)\.$')

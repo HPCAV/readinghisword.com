@@ -29,6 +29,7 @@ TFIX=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'tit
 STOP={'am':'።','bn':'।','zh':'。','zh-TW':'。'}.get(LANG,'.')
 RTL=LANG in('ar','ug')
 BRAND=html.unescape(re.search(r'<title>(.*?)</title>',tpl).group(1)).split(' — ')[-1].strip()
+NAVS=re.search(r'<a [^>]*href="/%s/sermons/"[^>]*>(.*?)</a>'%DIR,tpl).group(1)
 HEAD=tpl[:tpl.index('<main')]; FOOT=tpl[tpl.index('</main>'):]
 HEAD=re.sub(r'<link rel="alternate"[^\n]*\n','',HEAD)
 HEAD=HEAD.replace('</head>','<link rel="stylesheet" href="/study/sermons/sermons.css?v=20261225pt1">\n<style>.sermon-page .sermon-body p{hyphens:manual}.sermon-page .study-links{margin-bottom:1.2em}</style>\n</head>',1)
@@ -132,7 +133,7 @@ def li(sid,d):
     return f'<li><a href="{sid}.html">{e(d["title"])}</a> <span class="r">{e(tr)}'+(f' · {e(lab)}' if lab else '')+'</span></li>'
 def index(groups):
     out=[head(T['idx_title'],T['idx_desc'],f'{SITE}/study/sermons/{DIR}/',noindex=not groups)]
-    out.append(f'<main class="wrap bio-page sermon-index">\n<p class="crumbs"><a href="/study/">{T["study"]}</a> › <a href="/study/sermons/" hreflang="en">Sermons</a></p>')
+    out.append(f'<main class="wrap bio-page sermon-index">\n<p class="crumbs"><a href="/study/">{T["study"]}</a> › <a href="/{DIR}/sermons/">{NAVS}</a></p>')
     out.append(f'<h1>{T["idx_title"]}</h1>')
     out.append(f'<p class="lede">{T["idx_lede"]}</p>')
     if not groups: out.append(f'<p class="r">{T["none_yet"]}</p>')

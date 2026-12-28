@@ -2243,7 +2243,16 @@
   // A reader in a translated language needs that list only; an English reader sees links to every translation.
   function hiSermLoad() {
     var rl = String(I18N.lang || "en").split("-")[0];
-    return rl === "en" ? Promise.all(Object.keys(TR_SERM).map(trSermLoad)) : trSermLoad(rl);
+    return rl === "en" ? Promise.all(Object.keys(TR_SERM).map(trSermLoad)) : trTitles(serDir());
+  }
+  // [SERTITLES] Dick, Dec 27, 2026: the box speaks the reader's language throughout. data/sermons/t/<dir>.json =
+  // {p: {<preacher>: name}, no: "№ {0}", t: {<id>: title}, n: {<id>: its number or label, where not just "no"}}; built by scripts/sermon_titles.py.
+  var serT = {}, serTP = {};
+  function serDir() { return I18N.lang === "zh-TW" ? "zh-tw" : String(I18N.lang || "en").split("-")[0]; }
+  function trTitles(d) {
+    if (!TR_SERM[d]) return Promise.resolve();
+    if (!serTP[d]) serTP[d] = fetch("data/sermons/t/" + d + ".json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (o) { serT[d] = { p: o.p || {}, no: o.no || "{0}", t: o.t || {}, n: o.n || {} }; });
+    return serTP[d];
   }
   function serTr(id) {
     var ls = Object.keys(TR_SERM).filter(function (l) { return trSerm[l] && trSerm[l][id]; });
@@ -2255,7 +2264,7 @@
     var card = $("sermonCard"), body = $("serBody");
     if (!card || !body || !state.chapter) return;
     var bk = curBook(), slug = bk.slug, c = state.c, v = state.v;
-    var key = slug + "|" + c + "|" + v + "|" + state.mode;
+    var key = slug + "|" + c + "|" + v + "|" + state.mode + "|" + (I18N.lang || "en");
     if (body.dataset.key === key) return;
     var show = function (list) {
       if (body.dataset.pending !== key) return;
@@ -2263,17 +2272,22 @@
       // Dick, Dec 17, 2026: only sermons available in the reader's language (chosen, or from the browser).
       // English readers: the English sermons; hi/te/ko/ta readers: the sermons translated into their language;
       // other languages: sermons written in that language (x.lang, e.g. "zh" for both Chinese scripts).
-      var rl = String(I18N.lang || "en").split("-")[0], trSet = trSerm[rl];
+      var rl = String(I18N.lang || "en").split("-")[0], sd = serDir(), ST = rl === "en" ? null : serT[sd], trSet = ST && ST.t;
       list = (list || []).filter(function (x) { return x.lang ? x.lang === rl : (rl === "en" || !!(trSet && trSet[x.id])); });
       if (!list.length) { card.hidden = true; body.innerHTML = ""; return; }
       var on = [], other = [];
       list.forEach(function (x) { (state.mode === "verse" && v >= (x.v1 || 1) && v <= (x.v2 || x.v1 || 999) ? on : other).push(x); });
       var li = function (x) {
         // Spurgeon sermons in our original-wording edition have no url; the rest still open at CCEL (x.url).
-        var href = (trSet && !x.lang) ? ("sermons/" + (I18N.lang === "zh-TW" ? "zh-tw" : rl) + "/" + encodeURIComponent(x.id) + ".html") : (x.url || ("sermons/" + encodeURIComponent(x.id) + ".html"));
+        var href = (trSet && !x.lang) ? ("sermons/" + sd + "/" + encodeURIComponent(x.id) + ".html") : (x.url || ("sermons/" + encodeURIComponent(x.id) + ".html"));
         var ext = x.url && !(trSet && !x.lang);
+        var tt = trSet && !x.lang && trSet[x.id];
+        if (tt) {
+          var pr = ST.p[x.id.replace(/-\d+$/, "")] || x.by || "", nr = ST.n[x.id] || (x.no && /^\d+$/.test(x.no) ? ST.no.replace("{0}", x.no) : "");
+          return '<li><a href="' + esc(href) + '">' + esc(tt) + '</a> <small class="muted">' + esc(sermonRef(x, c)) + " · " + esc(pr) + (nr ? " · " + esc(nr) : "") + "</small></li>";
+        }
         return '<li><a href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + (x.lang ? ' lang="' + esc(x.lang) + '"' : "") + ">" + esc(x.title) + '</a> <small class="muted">' + esc(sermonRef(x, c)) +
-          " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? "No. " : "") + esc(x.no) : "") + (ext ? " · CCEL" : "") +
+          " · " + esc(x.by || "C. H. Spurgeon") + (x.no ? " · " + (/^\d/.test(x.no) ? (rl === "en" ? "No. " + esc(x.no) : ST ? esc(ST.no.replace("{0}", x.no)) : esc(x.no)) : esc(x.no)) : "") + (ext ? " · CCEL" : "") +
           (!trSet && rl === "en" ? serTr(x.id) : "") + "</small></li>";
       };
       // Dick, Dec 9, 2026: a short list, so the commentary above stays beside the text; the rest open on request
@@ -2299,8 +2313,7 @@
       body.innerHTML = html; card.hidden = false;
     };
     body.dataset.pending = key;
-    if (sermonCache[slug]) { show(sermonCache[slug][c]); return; }
-    Promise.all([fetch("data/sermons/" + slug + ".json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+    Promise.all([sermonCache[slug] || fetch("data/sermons/" + slug + ".json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
       hiSermLoad()])
       .then(function (d) { sermonCache[slug] = d[0] || {}; show(sermonCache[slug][c]); });
   }
