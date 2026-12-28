@@ -1,0 +1,36 @@
+=== LEAF 323 ===
+@@ new | ? | ? | בֵּית חֹרוֹן
+<p>[<b>בֵּית חֹרוֹן</b> see חֹרוֹן.]</p>
+@@ new | ? | ? | חָרוּץ
+<p><b>חָרוּץ</b> (Kametz pure, see Amos 1:3), part. pass. from the root חָרַץ to cut into, to sharpen.—(1) <i><span class="sp">cut in</span>, <span class="sp">dug</span></i>, hence <i>the ditch of a fortified city</i>, Dan. 9:25. (Chald. חֲרִיץ.) Compare the root No. 1, <i>b</i>, where the verb נִבְנְתָה can only be referred to חָרוּץ by zeugma.</p>
+<p>(2) <i><span class="sp">sharpened</span></i> (see the root No. 2), hence as a <i>poet. epith.</i> for <i>a threshing wain</i>, an agricultural instrument used for rubbing out corn; more fully מוֹרַג חָרוּץ a sharpened threshing instrument, Isaiah 41:15; and hence used without the substantive in the same sense, Isa. 28:27; Job 41:22. Plur. חֲרוּצוֹת Amos 1:3. As to the form of this instrument, see מוֹרַג.</p>
+<p>(3) <i>something decided</i>, hence <i>judgment</i> (see the root No. 3). Joel 4:14, בְּעֵמֶק הֶחָרוּץ “in the valley of <span class="sp">judgment</span>,” i. e. of punishment. LXX. ἐν τῇ κοιλάδι τῆς δίκης.</p>
+<p>(4) poetically used for <i>gold</i>, Psa. 68:14; Prov. 3:14; 8:10; 16:16; Zec. 9:3; so called either from the sharp (bright) colour (see חָמַץ No. 3), or else from its being eagerly desired by men (see חָרַץ No. 4, <i>b</i>. Arab. حرص to be eager, to covet), or else perhaps for some other reason; [“properly that which is dug out”]. It seems to answer to the Gr. χρυσός.</p>
+@@ new | ? | ? | חָרוּץ
+<p><b>חָרוּץ</b> (of a form which regularly receives dagesh, for חַרּוּץ)—(1) <i><span class="sp">eager</span></i> (see the root No. 4, <i>b</i>), hence <i><span class="sp">diligent</span>, <span class="sp">sedulous</span></i>. Pl. חֲרוּצִים Pro. 10:4; 12:24; 13:4; 21:5.</p>
+<p>(2) [<i>Haruz</i>], pr. n. of the father-in-law of king Manasseh, 2 Ki. 21:19.</p>
+@@ new | ? | ? | חָרַז
+<p><b>חָרַז</b> an unused root, cognate to חָרַץ <i>to puncture</i>, hence <i>to perforate, to bore through</i>. Arab. خَرَزَ to perforate e. g. pearls or gems, in order to string them. Hence חָרוּז.</p>
+@@ new | ? | ? | חַרְהַס
+<p>[“<b>חַרְהַס</b> (<i>Harhas</i>), pr. n. m., 2 Ki. 22:14, written חַסְרָה 2 Ch. 34:22.”]</p>
+@@ new | ? | ? | חַרְחֻר
+<p><b>חַרְחֻר</b> m. (from the root חָרַר)—(1) <i><span class="sp">inflammation</span>, <span class="sp">burning fever</span></i>, Deut. 28:22. LXX. ἐρεθισμός. Vulg. <i>ardor</i>.</p>
+<p>(2) [<i>Harhur</i>], pr. n. of a man, Ezr. 2:51; Neh. 7:53.</p>
+@@ new | ? | ? | חָרַט
+<p><b>חָרַט</b> an unused root. Syriac ܚܪܰܛ to cut in, to engrave, like the kindred root חָרַץ, חָרַת, חָרַשׁ, χαράσσω, χαράττω. See more under the root גָּרַד. Hence חֶרֶט a graving tool or chisel, and Arab. خَرَطَ to turn [as in a lathe]. [Hence חָרִיט and חֶרֶט, חַרְטֹם.]</p>
+@@ new | ? | ? | חֶרֶט
+<p><b>חֶרֶט</b> m.—(1) <i><span class="sp">a graving tool</span></i>, Ex. 32:4.</p>
+<p>(2) <i><span class="sp">a style</span></i>, with which letters were inscribed on wood or stone; hence poetically used of a kind of writing, Isa. 8:1, בְּחֶרֶט אֱנוֹשׁ “with the <span class="sp">style</span> of a man” (of the common people), i. e. with letters of the common sort, such as the common people might easily read.</p>
+@@ new | ? | ? | חַרְטֹם
+<p><b>חַרְטֹם</b> m. only in plur. חַרְטֻמִּים <i><span class="sp">sacred scribes</span></i>, skilled in the sacred writing (i. e. in the hieroglyphics), ἱερογραμματεῖς, a kind of Egyptian priests (see Jablonskii Prolegg., in Panth. Ægypt., page 91, seq Creuzer, Mythologie und Symbolik, i. p. 245). Gen 41:8, 24; Exod. 7:11, 22; 8:3, 14, 15; 9:11; this name is also applied to the Babylonian magi, Dan. 1:20; 2:2. This word appears to me to be of Hebrew origin, whether it be derived from חֶרֶט a style, and ם־ formative (comp. פִּדְיוֹם from פָּדָה, דָּרוֹם from דָּרַר), or whether it be taken as a quadriliteral, formed from the triliterals חָרַט and חָרַם to be sacred.</p>
+<p>But, however, it is not an improbable opinion that the Hebrews imitated in these letters a similar Egyptian word (comp. אַבְרֵךְ, מֹשֶׁה, בְּהֵמוֹת); thus, according to Jablonski (loc. cit., and Opuscc. ed te Water, i. p. 401) ερχωμ <i>thaumaturgus</i>, or according to Ignatius Rossius (in Etymol. Ægypt., p. 366) ϲαρεϲτωμ i. e. guardian of secret things. On the other hand it seems altogether absurd to seek for this word, which occurs so frequently in the Pentateuch, another etymology when found in Daniel, by deriving it from the Persic; namely, from خردمند <i>chyredmand</i> (not <i>chardamand</i>), endued with wisdom. Besides Jablonski and Rossius, see Michaëlis Supplem. p 920; Rosenmüller ad Bocharti Hieroz. ii. page 468; Pfeifferi Dubia Vexata, ad Exod. 7:11.</p>
+@@ new | ? | ? | חַרְטֻמִּין
+<p><b>חַרְטֻמִּין</b> Ch. pl. i. q. Heb. Dan. 2:10, 27; 4:4, 6; 5:11.</p>
+@@ new | ? | ? | חֳרִי
+<p><b>חֳרִי</b> m. with the addition of אַף <i><span class="sp">heat of anger</span></i>, Ex. 11:8; Deu. 29:23; Isa. 7:4, etc. Root חָרָה.</p>
+@@ new | ? | ? | חֹרִי
+<p>I. <b>חֹרִי</b> m. <i><span class="sp">white bread</span></i>, made of fine flour, from the root חוּר No. I. It occurs once, Gen. 40:16, סַלֵּי חֹרִי Vulg. <i>canistra farinæ</i>; LXX. κανᾶ χονδριτῶν. In the treatise of the Mishnah, Edaioth, iii. § 10, חֹרִי is a kind of loaf or cake; Arab. حُوَّارَى white bread, white flour.</p>
+@@ new | ? | ? | חֹרִי
+<p>II. <b>חֹרִי</b> (“<span class="sp">a troglodyte</span>,” “<span class="sp">cave-dweller</span>,” from חוֹר No. II, a hole, a cavern, and the termination ־ִי), [<i>Horite</i>], pr. n.</p>
+<p>(1) of a people, who in very ancient time inhabited</p>
+=== END LEAF 323 ===

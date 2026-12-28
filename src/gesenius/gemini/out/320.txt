@@ -1,0 +1,44 @@
+=== LEAF 320 ===
+@@ cont | ? | ? | חֻקָּה
+<p>17:8; Lev. 20:23, <i><span class="sp">right, privilege</span></i>, Ex. 29:9 [such a privilege being God’s ordinance].</p>
+@@ new | ? | ? | חֲקוּפָא
+<p><b>חֲקוּפָא</b> (“<span class="sp">bent</span>”), [<i>Hakupha</i>], pr. n. m. Ezr. 2:51; Neh. 7:53, from the unused root —</p>
+@@ new | ? | ? | חָקַף
+<p><b>חָקַף</b> = حَقِفَ <span class="sc">to bend one’s self</span>.</p>
+@@ new | ? | ? | חָקַק
+<p><b>חָקַק</b> prop. <span class="sc">to cut, to cut into, to hack</span>, hauen, einhauen; compare the kindred roots, all of which are onomatopoetic, חָקָה, هَقَّ and هَقْهَقَ to strike with a sword, hauen, then to stamp violently; also, to encounter violently; هَكَّ and هَكْهَكَ id.; hacken, <i>to <span class="sp">hack</span></i>. In passing, we may observe that especially in verbs geminate in the middle radical, there are many which are imitations of sound, and hence are common to many languages; as לָקַק lecken [<i>to lick</i>], דָּבַב, טָפַף, tappen, הָלַל hallen, צָלַל <i>tinnio</i>, schallen, דָּקַק to beat, to beat to powder, etc.; and in the geminate forms, גַּרְגַּר <i>gargarizavit</i>, צִפְצֵף <i>pipivit</i>, צִלְצַל <i>tintinnum edidit</i>, etc. Specially—</p>
+<p>(1) <i>to <span class="sp">carve out</span></i> a sepulchre, in a rock, Isaiah 22:16; <i>to <span class="sp">engrave</span></i> letters and figures on a tablet, Isa. 30:8; Eze. 4:1.</p>
+<p>(2) i. q. γράφειν, <i>to <span class="sp">delineate</span>, to <span class="sp">paint</span></i>, Isa. 49:16; Eze. 23:14.</p>
+<p>(3) <i>to <span class="sp">decree</span>, to <span class="sp">ordain</span></i> (verbs of inscribing and writing are used in the sense of decreeing, since it is the work of a legislator to write or inscribe his laws), Isa. 10:1; <i>to <span class="sp">determine</span>, to <span class="sp">appoint</span>, to <span class="sp">describe</span></i>, Prov. 8:27, 29. Part. חֹקֵק poet. for שֹׁפֵט a judge, Jud. 5:9.</p>
+<p><span class="sc">Pual</span> part. מְחֻקָּק <i><span class="sp">what is decreed</span></i>, Pro. 31:5.</p>
+<p><span class="sc">Hophal</span>, fut. יֻחַק for יֻחַקּ (with the omission of Dag. forte) <i>to <span class="sp">engrave</span>, to <span class="sp">inscribe</span></i>, Job 19:23.</p>
+<p><span class="sc">Poel</span>, i. q. Kal No. 3, <i>to <span class="sp">decree</span></i>, Pro. 8:15. Part. מְחֹקֵק—(1) <i>a <span class="sp">law giver</span></i>, Deut. 33:21; Isa. 33:22; <i>a <span class="sp">leader</span></i>, Jud. 5:14.—(2) <i>a <span class="sp">sceptre</span></i>, Num. 21:18; Ps. 60:9; Gen. 49:10.</p>
+<p>Hence חֹק, חֻקָּה, [חֻקֹּק], and—</p>
+@@ new | ? | ? | חֵקֶק
+<p><b>חֵקֶק</b> m. only in pl. const. חִקְקֵי <i><span class="sp">decrees, things determined</span></i>, Isa. 10:1; Jud. 5:15 (where it corresponds to a similar word, חִקְרֵי, verse 16).</p>
+@@ new | ? | ? | חֻקֹּק
+<p>[“<b>חֻקֹּק</b> <i>Hukkok</i>, pr. n. of a town on the borders of Asher and Naphtali, Josh. 19:34; called חוּקֹק 1 Ch. 6:60.”]</p>
+@@ new | ? | ? | חָקַר
+<p><b>חָקַר</b> fut. יַחְקֹר (Job 13:9) <span class="sc">to search, to investigate</span>. (The primary idea is perhaps that of searching in the earth by digging, so that kindred roots are נָקַר, כָּרָה, see מֶחְקָר Ps. 95:4.) Const. absol. Deu. 13:15; Eze. 39:14; followed by acc. of person or thing, <i>to <span class="sp">explore</span>, <span class="sp">search out</span></i>, as a country, Jud 18:2; (to taste) food or drink, Prov. 23:30; wisdom, Job 28:27; the mind of any one, 1 Sa. 20:12; Psa. 139:1. Prov. 28:11, “a rich man seems to himself to be wise, וְדַל מֵבִין יַחְקְרֶנּוּ but a poor man who has understanding <span class="sp">searches</span> him.” LXX. καταγνώσεται. Aqu. Theod. ἐξιχνιάσει.</p>
+<p><span class="sc">Piel</span>, i. q. Kal. Eccles. 12:9.</p>
+<p><span class="sc">Niphal</span>, pass. of Kal. Jer. 31:37. 1 Ki. 7:47, לֹא נֶחְקַר מִשְׁקַל נְחֹשֶׁת “the weight of the brass could not be <span class="sp">searched</span> out,” comp. אֵין חֵקֶר.</p>
+<p>Hence מֶחְקָר and—</p>
+@@ new | ? | ? | חֵקֶר
+<p><b>חֵקֶר</b> (1) <i><span class="sp">searching, investigation</span></i>, Job 34:24. אֵין חֵקֶר <i><span class="sp">that which cannot be sought out</span></i>, Prov. 25:3; hence used of any thing that is innumerable, Job 5:9; 9:10; 36:26; also <i><span class="sp">deliberation</span></i>, Jud. 5:16.</p>
+<p>(2) <i><span class="sp">that which is known by investigation, hidden, secret</span></i>. Job 38:16, חֵקֶר תְּהוֹם “the most secret recesses of the sea.” Metaph. חֵקֶר אֱלוֹהַּ Job 11:7, i. q. τὰ βάθεα τοῦ Θεοῦ. [Prof. Lee questions the propriety of this comparison on the ground of the Hebrew construction.]</p>
+@@ new | ? | ? | חֹר
+<p><b>חֹר</b> m. only in plur. חֹרִים, <i><span class="sp">noble, freeborn</span></i>, 1 Ki. 21:8, 11; Neh. 2:16; 4:13; once fully written חוֹרִים Ecc. 10:17. Root חָרַר No. 2.</p>
+@@ new | ? | ? | חֹר
+<p><b>חֹר</b> <i>a <span class="sp">hole</span></i>, see חוֹר.</p>
+@@ new | ? | ? | חָר
+<p><b>חָר</b> see חוּר.</p>
+@@ new | ? | ? | חֹר הַגִּדְגָּד
+<p>[<b>חֹר הַגִּדְגָּד</b> see גִּדְגָּד.]</p>
+@@ new | ? | ? | חָרָא
+<p><b>חָרָא</b> or <b>חָרָה</b> an unused root. Arabic خَرِئَ to do one's easement, a low word rather than a decent one. Hence whenever its derivative occurs in the sacred text, the Hebrew critics have placed [what they deemed] a more decent word in the margin. See מַחֲרָאוֹת, חֲרֵי יוֹנִים for חֶרְאֵי יוֹנִים, and—</p>
+@@ new | ? | ? | חֲרָאִים
+<p><b>חֲרָאִים</b> m. plur. <i><span class="sp">dung, excrements</span></i>, Isa. 36:12. In the margin the more decent word צוֹאָה is found [as the קְרִי]; the vowels of which are subjoined to this.</p>
+@@ new | ? | ? | חָרֵב
+<p><b>חָרֵב</b> whence imp. חֲרַב, and <b>חָרַב</b> future יֶחֱרַב—</p>
+<p>(1) <span class="sc">to be dried up</span>, spoken of water, rivers, earth. Gen. 8:13; Job 14:11; Isai. 19:6; Ps. 106:9. It differs [“as merely denoting the absence of water”] from יָבֵשׁ <i>to be <span class="sp">dry</span>, to become <span class="sp">dried</span></i>, see Gen. 8:13, compare 14; also Isa. 19:5, where there is a gradation, וְנָהָר יֶחֱרַב וְיָבֵשׁ. Compare Reimarus, De Differentia Vocc. Hebr. p. 64. (From the same stock is Gr. κάρφω <i>to become dry</i>, κράμβος <i>dry</i>.)</p>
+=== END LEAF 320 ===

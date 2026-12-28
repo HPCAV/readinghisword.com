@@ -1,0 +1,40 @@
+=== LEAF 319 ===
+@@ cont | ? | ? | חָצֵר
+<p>(1) <i>a <span class="sp">court</span>, an <span class="sp">enclosure</span></i> before a building, Neh. 8:16; Est. 5:2; especially before the holy tabernacle and temple, Ex. 27:9, seq. הֶחָצֵר הַפְּנִימִית the inner court, or court of the priests. 1 Ki. 6:36, חֲצַר הַגְּדֹלָה the great court, 1 Ki. 7:12.</p>
+<p>(2) <i>a <span class="sp">village</span>, <span class="sp">hamlet</span>, <span class="sp">country village</span></i>, such as are elsewhere called בְּנוֹת הָעִיר, Josh. 13:23, 28; 15:32, seq.; Levit. 25:31. Also used of the <i>moveable villages</i> of Nomade tribes, consisting of tents, Gen. 25:16; Isa. 42:11 (compare Cant. 1:5).</p>
+<p>Hence are the following names of towns or villages:—</p>
+<p>(1) חֲצַר־אַדָּר (“the <span class="sp">village of Addar</span>”), [<i>Hazar-addar</i>], a town on the borders of the tribe of Judah, Nu. 34:4; more briefly called אַדָּר, Josh. 15:3.</p>
+<p>[“(2*) חֲצַר גַּדָּה (‘<span class="sp">village of good fortune</span>’), [<i>Hazar-gaddah</i>], in the southern part of the tribe of Judah, Josh. 15:27.”]</p>
+<p>(2) חֲצַר סוּסָה, Josh. 19:5, and חֲצַר סוּסִים (“the <span class="sp">village of horses</span>”), [<i>Hazar-susah, Hazar-susim</i>], 1 Ch. 4:31, in the tribe of Simeon.</p>
+<p>(3) חֲצַר עֵינוֹן Eze. 47:17, and חֲצַר עֵינָן (“the <span class="sp">village of fountains</span>”), [<i>Hazar-Enan</i>], Eze. 48:1; Nu. 34:9, 10, on the northern borders of Palestine.</p>
+<p>(4) חֲצַר שׁוּעָל (“the <span class="sp">fox's village</span>”), [<i>Hazar-shual</i>], Josh. 15:28; 19:3; 1 Ch. 4:28; Neh. 11:27, in the tribe of Simeon.</p>
+<p>(5) חֲצַר הַתִּיכוֹן (“the <span class="sp">middle village</span>”), [<i>Hazar-hatticon</i>], Ezek. 47:16, on the borders of Auranitis.</p>
+<p>(6) plur. חֲצֵרוֹת [<i>Hazeroth</i>], a station of the Israelites in Arabia Petræa, Num. 11:35; 12:16; 33:17; Deu. 1:1.</p>
+@@ new | ? | ? | חֶצְרוֹ
+<p>[<b>חֶצְרוֹ</b> see חֶצְרִי.]</p>
+@@ new | ? | ? | חֶצְרוֹן
+<p><b>חֶצְרוֹן</b> (“<span class="sp">enclosed</span>,” “<span class="sp">surrounded by a wall</span>”), [<i>Hezron</i>], pr. n.—(1) of a son of Reuben, Gen. 46:9; Exod. 6:14.—(2) of a son of Pharez, Gen. 46:12; Ruth 4:18. Gr. Ἐσρώμ, Mat. i. 3. Patron. is חֶצְרוֹנִי Nu. 26:6. [“(3) of a town in the tribe of Judah, Josh. 15:3, 25.”]</p>
+@@ new | ? | ? | חֶצְרַי
+<p><b>חֶצְרַי</b> (id.), [<i>Hezrai</i>], pr. name of one of David's captains, 2 Sam. 23:35 קרי In כתיב and 1 Ch. 11:37, חֶצְרוֹ.</p>
+@@ new | ? | ? | חֲצֵרִים
+<p>[<b>חֲצֵרִים</b> <i>Hazerim</i>, pr. n. Deu. 2:23.]</p>
+@@ new | ? | ? | חֲצַרְמָוֶת
+<p><b>חֲצַרְמָוֶת</b> (“the <span class="sp">court of death</span>”), [<i>Hazarmaveth</i>], pr. n. of a district in Arabia Felix, situated on the Indian sea, abounding in frankincense, myrrh, and aloes; but remarkable on account of the unhealthiness of the climate (whence its name); it is still called by the Arabs حَضْرَمَوْתُ, حَضْرَمُوتُ, Gen 10:26. See Abulfedæ Arabia, edit. Gagn. page 45; Niebuhr's Description of Arabia, page 283—294.</p>
+@@ new | ? | ? | חֲצֹצְרֵר
+<p>[<b>חֲצֹצְרֵר</b> (כ׳) <span class="sc">Piel</span> part. 2 Ch. 5:12; see חֲצֹצֵר.]</p>
+@@ new | ? | ? | חֵק
+<p><b>חֵק</b> see חֵיק.</p>
+@@ new | ? | ? | חֹק
+<p><b>חֹק</b> m. followed by Makk. חָק־, with suff. חֻקִּי, חֻקְּךָ Lev. 10:13; חָקְכֶם Ex. 5:14; plur. חֻקִּים, constr. חֻקֵּי and חוּקֵי Ezek. 20:18, properly <i>that which is established</i> or <i>definite</i> (from the root חָקַק No. 3), e. g. חֻקִּי that which is appointed for me, Job 23:14. Specially—</p>
+<p>(<i>a</i>) <i>an <span class="sp">appointed portion</span></i> of labour, a <i><span class="sp">task</span></i>, Ex. 5:14; Pro. 31:15; of food, Pro. 30:8.</p>
+<p>(<i>b</i>) <i>a <span class="sp">defined limit</span></i>, a <i><span class="sp">bound</span></i>, Job 26:10; Prov. 8:29. לִבְלִי חֹק without limit, Isa. 5:14; 24:5.</p>
+<p>(<i>c</i>) <i>an <span class="sp">appointed time</span></i>, Job 14:13; 28:26.</p>
+<p>(<i>d</i>) <i>an <span class="sp">appointed law</span>, a <span class="sp">statute</span>, an <span class="sp">ordinance</span></i>, Gen. 47:26; Ex. 12:24; used of the laws of nature [as prescribed by God], Job 28:26; of laws given by God to man, Deu. 4:5, 8, 14; 6:24; 11:32; 12:1: a <i><span class="sp">decree</span></i> of God, Psa. 2:7; a <i><span class="sp">custom</span></i> observed as though it were a law, Jud. 11:39; <i><span class="sp">right</span>, <span class="sp">privilege</span></i>, observed as though it had been a law, Exod. 29:28 [This passage speaks of an actual ordinance of God].</p>
+@@ new | ? | ? | חָקָה
+<p><b>חָקָה</b> unused in <span class="sc">Kal</span>, i. q. חָקַק <span class="sc">pr. to cut into</span> (hacken, hauen), <i>to <span class="sp">hack</span></i>; hence <i>to <span class="sp">engrave</span>, to <span class="sp">carve</span></i> (<span class="sc">Pual</span>, No. 1); <i>to <span class="sp">draw</span>, to <span class="sp">paint</span></i> (<span class="sc">Pual</span>, No. 2; see חָקַק, No. 2); also, <i>to <span class="sp">hack up the ground</span></i> (aufhacken); see <span class="sc">Hithpael</span>.</p>
+<p><span class="sc">Pual</span> part. מְחֻקֶּה—(1) <i><span class="sp">something carved</span>, <span class="sp">engraved</span></i>, 1 Ki. 6:35.</p>
+<p>(2) <i><span class="sp">drawn</span>, <span class="sp">painted</span></i>, Eze. 8:10; comp. 23:14.</p>
+<p><span class="sc">Hithpael</span>, <i>to <span class="sp">dig up</span>, to <span class="sp">hack up the ground</span></i>, aufhacken, einen Graben aufwerfen. I would thus, from the primary signification, explain Job 13:27, עַל־שָׁרְשֵׁי רַגְלַי תִּתְחַקֶּה “around the roots of my feet thou hast <span class="sp">dug up</span> (the ground);” or, hast made a trench, so that I cannot go on, i. e. thou hast stopped up my way, compare Job 19:8; Lam. 3:7. It is commonly interpreted, around the roots of my feet thou hast delineated; i. e. hast marked out to my feet how far they shall go.</p>
+@@ new | ? | ? | חֻקָּה
+<p><b>חֻקָּה</b> f. from חֹק, <i>that which is established</i> or <i>defined</i> [“Sing. spoken always of a single law or ordinance; e. g. חֻקַּת הַפֶּסַח “<i>law, ordinance of the passover</i>”]; specially—(<i>a</i>) <i><span class="sp">law</span></i>, e. g. of heaven, of nature, Job 38:33; Jer. 31:35; 33:25; of God, Ex. 27:21, חֻקַּת עוֹלָם “an <span class="sp">everlasting law</span>.”—(<i>b</i>) <i><span class="sp">practice</span>, <span class="sp">custom</span></i>, e.g. of the Gentiles, i. e. idolatry, 2 Ki</p>
+=== END LEAF 319 ===

@@ -1,0 +1,29 @@
+=== LEAF 318 ===
+@@ cont | ? | ? | חֵצֶן
+<p>is carried. Arabic حِضْنٌ, Æth. ሕፅን፡ id., whence denom. verb حَضَنَ to carry in the bosom. [In Thes. חֹצֶן <i>arm, forearm</i>; so called from strength (root חָצַן);—חֵצֶן id., also <i>bosom</i> where any thing is carried.]</p>
+@@ new | ? | ? | חֲצַף
+<p><b>חֲצַף</b> Chald. <span class="sc">to be sharp</span>, hence <span class="sc">to be harsh, severe</span>, and (especially Pa. and Aph.) trans. <i>to <span class="sp">urge</span>, to <span class="sp">hasten</span></i>.</p>
+<p>Part. Aphel מַהְחֲצָפָה <i><span class="sp">severe</span></i> or <i><span class="sp">hasty</span></i> (spoken of the king's edict), Dan. 2:15; 3:22.</p>
+@@ new | ? | ? | חָצַץ
+<p><b>חָצַץ</b> <span class="sc">to divide</span>, and intrans. <span class="sc">to be divided</span>. Arabic حَصَّ Conj. III. to divide one's share with another, حِصَّةٌ a part, a portion. Talmud. to cut up, to cut in pieces (whence חֲצִיצָה an axe or adze), hence figuratively, to distinguish. Kindred roots are חָצָה, חָצַב, Chald. חֲצַף. The primary syllable חץ has the power of cutting, dividing, or sharpening, in common with the cognates חז (see חָזַז), חד (see חָדַד, חָדַשׁ), also קץ, כס, גז, גד (see the roots גָּדַד, גָּזַז, קָצַץ). Pro. 30:27, “the locusts have no king, וַיֵּצֵא חֹצֵץ כֻּלּוֹ and yet they all go forth <span class="sp">divided</span>,” i. e. in a divided host (comp. Gen. 14:15). Jerome, <i>per turmas suas</i>.</p>
+<p><span class="sc">Piel</span>, part. מְחַצְצִים Jud. 5:11, <i><span class="sp">those who divide</span></i> (booty), (compare Isai. 9:2; 33:23; Psal. 68:13). Others, following the Targum and the Jewish writers, translate it <i>archers</i>, taking it as a denom. from חֵץ. [So Gesenius himself in Thes. “Compare Targ., Jud. 5:8.”]</p>
+<p><span class="sc">Pual</span>, <i>to be <span class="sp">cut off</span></i>, i. e. <i><span class="sp">finished, ended</span></i> (spoken of the months of one's life), Job 21:21.</p>
+<p>Hence חֵץ and the following words.</p>
+@@ new | ? | ? | חָצָץ
+<p><b>חָצָץ</b> m.—(1) <i>a <span class="sp">small stone, gravel stone</span></i> (from being broken up, made small), and collect. <i><span class="sp">small stones, gravel</span></i>, Prov. 20:17; Lam. 3:16. (Syr. ܚܨܳܨܳܐ, Arab. حَصًى.)</p>
+<p>(2) i. q. חֵץ <i>an <span class="sp">arrow</span></i>, poetically for lightning, Ps. 77:18.</p>
+@@ new | ? | ? | חַצְצֹן־תָּמָר
+<p><b>חַצְצֹן־תָּמָר</b>, <b>חַצְצוֹן־תָּמָר</b> (“<span class="sp">pruning of the palm</span>”), [<i>Hazazon-tamar</i>, <i>Hazezon-tamar</i>], Gen. 14:7; 2 Ch. 20:2, pr. n. of a town situated in the desert of the tribe of Judah, celebrated for its palms; afterwards called עֵין גֶּדִי. As to the palms of Engadda, see Plin. H. N. v. 7. Celsii, Hierob. ii. 491.</p>
+@@ new | ? | ? | חֲצֹצְרָה
+<p><b>חֲצֹצְרָה</b> &amp; <b>חֲצוֹצְרָה</b> f. <i>a <span class="sp">trumpet</span></i>, Nu. 10:2, seq.; 31:6; Hos. 5:8; 2 Kings 12:14. [“This was the <i>straight trumpet</i>, different from the שׁוֹפָר <i>buccina</i> or <i>horn</i>, which was crooked like a horn. See Jos., Ant. iii. 12:6. Jerome on Hosea 5:8; Buxtorf's Lexicon, p. 816.”] Various have been the conjectures as to the etymology. Most (with whom I formerly agreed), derive it from חָצַר, Arab. حَضَرَ to be present, Conj. X. to call together; hence the form חֲצוֹצַר was considered to be after the analogy of the 12th Arabic conjugation, to call together (with a trumpet), whence חֲצֹצְרָה a trumpet, so called from calling together. Others (amongst whom of late Ewald, Hebr. Gram. p. 242), derive חֲצֹצְרָה from חָצַר No. I; supposing it to be so called because of its being narrow and slender, an etymology much less suitable. I have no doubt that this word is onomatopoetic, imitating the clangour of the sound of a trumpet, as in Latin <i>taratantara</i>, in the verse of Ennius ap. Serv., ad Virg. Æn., ix. 503, Germ. trarara. To this the Hebrew word before us is similar, especially if pronounced in the Arabic manner حَضَاضِرَةٌ <i>hadâdera</i>. From this noun is derived the verb—</p>
+@@ new | ? | ? | חִצֵּר
+<p><b>חִצֵּר</b> <i>to <span class="sp">blow a trumpet</span>, to <span class="sp">trumpet</span></i>. It occurs in part. מחצצרים (מְחַצְצְרִים), 1 Chr. 15:24; 2 Chr. 5:13; 7:6; 13:14; 29:28 כתיב; where in קרי one צ being rejected, it becomes מחצרים (מְחַצְרִים or מְחַצְּרִים, part. Piel or Hiphil), by a jejune correction of a more uncommon form.—2 Chron. 5:12, it is מחצררים, which appears to be a transcriptural error.</p>
+@@ new | ? | ? | חָצַר
+<p>I. <b>חָצַר</b> an unused root. Arabic حَصَرَ, Æthiop. ሐፀረ፡ <i>to surround to enclose with a wall</i>, whence حِصَارٌ an enclosure, defence, castle. Kindred roots are עָצַר, and those given under the words אָזַר and גָּדַר. Hence חָצֵר, חָצִיר No. I, and pr. n. חָצוֹר.</p>
+@@ new | ? | ? | חָצַר
+<p>II. <b>חָצַר</b> an unused root, i. q. خَضِرَ <i>to be <span class="sp">green</span></i>, whence חָצִיר <i>grass</i>, which see. [The identity <i>of</i> this root with the preceding is maintained in Thes. “Etymologists have usually assumed here two different roots. But the connection of the ideas is shewn in the Greek χόρτος, which, like חָצִיר, signifies first <i>an enclosure, court</i>, specially for cattle, and then <i>a pasture</i>, and by meton. pasturage; i. e. <i>grass, green herbage</i>, etc. See Passow, h. v.”]</p>
+@@ new | ? | ? | חָצַר
+<p>[III. <b>חָצַר</b> (ק׳) Piel, 2 Ch. 5:13; Hiphil, 1 Ch. 15:24; 2 Ch. 5:12; 7:6; 13:14; 29:28, <i>to <span class="sp">blow with a trumpet</span></i>; see חִצֵּר and חֲצַר כ׳.]</p>
+@@ new | ? | ? | חָצֵר
+<p><b>חָצֵר</b> constr. חֲצַר with suff. חֲצֵרִי, pl. חֲצֵרִים constr. חַצְרֵי and חֲצֵרוֹת const. חַצְרוֹת comm. <i>an <span class="sp">enclosure</span></i>, <i>a <span class="sp">place surrounded by a fence</span></i>, specially—</p>
+=== END LEAF 318 ===

@@ -1,0 +1,47 @@
+=== LEAF 317 ===
+@@ new | ? | ? | חָפְשׁוּת & חָפְשִׁית
+<p><b>חָפְשׁוּת</b> &amp; <b>חָפְשִׁית</b> f. <i><span class="sp">infirmity</span>, <span class="sp">disease</span></i>, whence בֵּית הַחָפְשִׁית <i>nosocomium, a sick house, hospital</i>, 2 Ki. 15:5; 2 Ch. 26:21.</p>
+@@ new | ? | ? | חָפְשִׁי
+<p><b>חָפְשִׁי</b> adj. (pr. from the subst. חֹפֶשׁ = חֻפְשָׁה with the adj. termination ־ִי) pl. חָפְשִׁים—(1) <i><span class="sp">prostrate, infirm</span></i>, Ps. 88:6. [See חָפַשׁ.]</p>
+<p>(2) <i><span class="sp">free</span></i>, as opposed to a slave or captive, Job 3:19. שִׁלַּח חָפְשִׁי <i>to <span class="sp">set a slave free</span>, to make him a freed man</i>, Deu. 15:12, 13, 18; שִׁלַּח לַחָפְשִׁי id. Ex. 21:26, 27, יָצָא חָפְשִׁי, לַחָפְשִׁי to be set free (see יָצָא).</p>
+<p>(3) <i><span class="sp">free</span></i>, enjoying immunity from public burdens, 1 Sa. 17:25.</p>
+@@ new | ? | ? | חֵץ
+<p><b>חֵץ</b> m. with suff. חִצִּי pl. חִצִּים.</p>
+<p>(1) <i><span class="sp">an arrow</span></i>, from the root חָצַץ. בַּעֲלֵי־חִצִּים <i><span class="sp">archers</span></i>, Genesis 49:23. Arrows of God are—(<i>a</i>) lightnings, as Habak. 3:11, then—(<i>b</i>) poet. evils, calamities inflicted on men, Deu. 32:42; Job 6:4; Psa. 38:3; 91:5; especially famine, Ezek. 5:16.—Nu. 24:8, חִצָּיו יִמְחַץ “he will dash his <span class="sp">arrows</span> (into blood), comp. Ps. 68:24.</p>
+<p>(2) <i><span class="sp">a wound</span> inflicted by an arrow</i>, Job 34:6. (On the contrary Euripides, Iphig. Taur. 314, calls weapons τραύματα ἐπιόντα, flying wounds).</p>
+<p>(3) חֵץ הַחֲנִית 1 Sa. 17:7 (כתיב) is the <i>iron head of a spear</i>; but in קרי and in similar passages, 2 Sam. 21:19; 1 Ch. 20:5, there is found עֵץ <i>wood</i>, the shaft of a spear; and it is this only which suits the context. For it is a mistake to suppose that חֵץ can have the same meaning, and denote the wooden part of a spear.</p>
+@@ new | ? | ? | חָצַב & חָצֵב
+<p><b>חָצַב</b> &amp; <b>חָצֵב</b> fut. יַחְצֹב—(1) <span class="sc">to cut, to hew out</span>, especially stones (compare حَطَبَ) Deut. 6:11; 8:9; Isa. 5:2; 10:15; 22:16; Proverbs 9:1. Part. חֹצֵב <i>a <span class="sp">stonecutter</span></i>, 2 Ki. 12:13; also <i>a <span class="sp">woodcutter</span></i>, Isa. 10:15; used of both, 1 Ki. 5:29. Metaph. Psa. 29:7, “the voice of Jehovah cutteth out flames of fire;” i. e. sends out divided flames of fire.</p>
+<p>(2) figuratively, <i>to <span class="sp">destroy</span>, to <span class="sp">slay</span></i>. Hos. 6:5, חָצַבְתִּי בַּנְּבִיאִים “I have <span class="sp">hewed</span> (them) by the prophets;” i. e. I have declared to them death and destruction. In the other member there is הֲרַגְתִּים.</p>
+<p><span class="sc">Niphal</span>, <i>to be <span class="sp">graven</span></i> (on stones), Job 19:24.</p>
+<p><span class="sc">Pual</span>, <i>to be <span class="sp">hewn out</span></i>, i. e. to be formed, Isa. 51:1.</p>
+<p><span class="sc">Hiphil</span>, i. q. Kal No. 2. Isa. 51:9.</p>
+<p>Derivative מַחְצֵב.</p>
+@@ new | ? | ? | חָצָה
+<p><b>חָצָה</b> i. q. חָצַץ (which see) <span class="sc">to divide</span>, especially—(<i>a</i>) into two parts, Genesis 32:8; Ps. 55:24, לֹא יֶחֱצוּ יְמֵיהֶם “let them not <span class="sp">halve</span> (or divide) their days” (the days of their lives), i. e. let them not reach to half of their length of life. Followed by—בֵּין…וּבֵין <i>to divide and distribute between…and between</i>, Nu. 31:27, 42. Isa. 30:28, עַד צַוָּאר יֶחֱצֶה “(the river) shall divide (a man) unto the neck,” i. e. reaching as high as the neck it shall, as it were, divide him into two parts.—(<i>b</i>) also used of more than two parts, Jud. 9:43; Job 40:30.</p>
+<p><span class="sc">Niphal</span>, <i>to be <span class="sp">divided</span>, to <span class="sp">divide one's self</span></i>, 2 Ki. 2:8, 14; Dan. 11:4. Specially into two parts, Eze. 37:22.</p>
+<p>Derivative nouns, חֲצִי, חֲצוֹת, מֶחֱצָה, מַחֲצִית and the pr. n. יַחְצְאֵל, יַחְצִיאֵל.</p>
+@@ new | ? | ? | חָצוֹר
+<p><b>חָצוֹר</b> (“village,” “hamlet” [“fence, castle, i. q. Arab. حِصَارٌ.”]), [<i>Hazor</i>], pr. n.—(1) of a town in the tribe of Naphtali, fortified by Solomon, Josh. 11:1; 12:19; 19:36; Jud. 4:2; 1 Ki. 9:15; 2 Ki. 15:29.—(2) of a town in the tribe of Benjamin, Neh. 11:33.—(3) of a district of Arabia, Jer. 49:28; [also other places].</p>
+@@ new | ? | ? | חָצוֹר חֲדַתָּה
+<p>[“<b>חָצוֹר חֲדַתָּה</b> (“new castle”), [<i>Hazor Hadattah</i>,] pr. n. of a town in the southern part of the tribe of Judah, Josh. 15:25.”]</p>
+@@ new | ? | ? | חֲצוֹצְרָה
+<p><b>חֲצוֹצְרָה</b> see חֲצֹצְרָה <i>a trumpet</i>.</p>
+@@ new | ? | ? | חֲצוֹת
+<p><b>חֲצוֹת</b> [“Inf. used as a noun.”] only in constr. חֲצוֹת f. sing. <i><span class="sp">middle</span></i>, from the root חָצָה to divide, to halve, Job 34:20; Ps. 119:62; Ex. 11:4.</p>
+@@ new | ? | ? | חֲצִי & חֵצִי
+<p><b>חֲצִי</b> &amp; <b>חֵצִי</b> constr. חֲצִי, with suff. חֶצְיוֹ m.</p>
+<p>(1) <i>a <span class="sp">half</span></i>, Exod. 24:6; Nu. 12:12; Josh. 4:12, חֶצְיֵינוּ our half, i. e. half of us, 2 Sa. 18:3.</p>
+<p>(2) <i><span class="sp">middle</span></i>, Jud. 16:3.</p>
+<p>(3) i. q. חֵץ <i><span class="sp">an arrow</span></i>, from חָצָה in the signification of dividing, 1 Sa. 20:36, 37, 38; 2 Ki. 9:24.</p>
+@@ new | ? | ? | חֲצִי הַמְּנֻחוֹת
+<p><b>חֲצִי הַמְּנֻחוֹת</b> (“the midst of the places of quiet”), pr. n. m., 1 Chr. 2:52; whence patron. חֲצִי הַמְּנַחְתִּי verse 54.</p>
+@@ new | ? | ? | חָצִיר
+<p>I. <b>חָצִיר</b> i. q. חָצֵר prop. <i><span class="sp">a fence</span></i>; hence poetically <i><span class="sp">a habitation, dwelling</span></i>, i. q. בַּיִת. Isa. 34:13 [a dwelling for ostriches, 35:7.], “a dwelling for reeds and rushes.” Root חָצַר No. I.</p>
+@@ new | ? | ? | חָצִיר
+<p>II. <b>חָצִיר</b> m.—(1) <i><span class="sp">grass</span></i>, Job 8:12; 40:15; Ps. 104:14.—(2) <i><span class="sp">a leek</span></i>, Nu. 11:5. Root חָצַר No. II.</p>
+@@ new | ? | ? | חָצַן
+<p>[“<b>חָצַן</b> an unused root, whose primary power appears to have been that of strength and firmness; compare Arab. حَصُنَ to be strong, to be fortified.”]</p>
+@@ new | ? | ? | חֹצֶן & חֵצֶן
+<p><b>חֹצֶן</b> Psalm 129:7, and <b>חֵצֶן</b> Isai. 49:22, Neh. 5:13, m., <span class="sc">the bosom</span> of garments in which any thing</p>
+=== END LEAF 317 ===

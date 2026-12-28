@@ -1,0 +1,38 @@
+=== LEAF 315 ===
+@@ new | ? | ? | חָפַז
+<p><b>חָפַז</b> fut. יַחְפֹּז [“<span class="sc">to leap</span> or <span class="sc">spring up</span>, kindred to קָפַז, قَفَزَ; comp. אָפַז, وَفَزَ, نَفَزَ”]—(1) <span class="sc">to flee with haste, or fright</span> [“to spring up suddenly in order to flee”]. (Arab. causat. حَفَزَ to thrust forward, to impel. A kindred root is פָּחַד.) 2 Ki. 7:15 (כתיב); Job 40:23; <i>to be in <span class="sp">alarm</span></i>, Psa. 31:23; 116:11.</p>
+<p>(2) <i>to <span class="sp">make haste</span></i>, 2 Sam. 4:4. Compare Lat. <i>fugere, trepidum esse</i>, used of any kind of haste. Virg. Georg. iii. 462; iv. 73; so Hebr. נִבְהַל, Syr. ܐܶܬ݂ܪܗܶܒ݂ to be in alarm, to cause to make haste [but see above].</p>
+<p><span class="sc">Niphal</span>—(1) <i>to <span class="sp">flee</span></i>, Ps. 48:6; 104:7.</p>
+<p>(2) <i>to <span class="sp">make haste</span></i>, 1 Sa. 23:26. Hence—</p>
+@@ new | ? | ? | חִפָּזוֹן
+<p><b>חִפָּזוֹן</b> m. <i>a <span class="sp">hasty flight</span></i>, Ex. 12:11; Deu. 16:3.</p>
+@@ new | ? | ? | חֻפִּים
+<p><b>חֻפִּים</b> (“<span class="sp">coverings</span>”), [<i>Huppim</i>], pr. n. m.—(1) Gen. 46:21, otherwise called חוּפָם.—(2) 1 Chr. 7:12, 15.</p>
+@@ new | ? | ? | חָפַן
+<p><b>חָפַן</b> an unused root. Arab. حَفَنَ <i>to take with both hands, to fill both hands</i>. Hence (unless the verb should rather be taken as a denominative)—</p>
+@@ new | ? | ? | חֹפֶן
+<p><b>חֹפֶן</b>, only in dual חָפְנַיִם <i>both <span class="sp">fists</span></i> [<i>both hands, as full of any thing</i>], Ex. 9:8; Levit. 16:12; Prov. 30:4; Eze. 10:2, 7; Eccles. 4:6. (Aram. ܚܽܘܦܢܳܐ, Arab. حُفْنَةٌ. Hence by transposition πύגμη, fist).</p>
+@@ new | ? | ? | חָפְנִי
+<p><b>חָפְנִי</b> (perhaps “<span class="sp">pugilist</span>,” “<span class="sp">fighter</span>”), [<i>Hophni</i>], pr. n. of a son of Eli, 1 Sa. 1:3; 2:34; 4:4.</p>
+@@ new | ? | ? | חָפַף
+<p>I. <b>חָפַף</b> i. q. חָפָה <span class="sc">to cover</span>, followed by עַל (compare כָּסָה), hence <span class="sc">to protect</span>, Deut. 33:12. (Arab. حَفَّ to cover with a garment. The signification of covering is founded in the syllable חַף, as also in the cognates עב, עף, כף, חב, compare besides חָפָה and חָפָא the roots חָבָה and חָבָא to hide; כָּפַר, كَفَرَ, خَفَرَ and כָּפַשׁ to cover, עוּף Isaiah 31:5, עָבַב, עָבָה etc., also כָּנַף, עָלַף, in which Nun and Lamed are inserted in the primary syllyable, as in אָנַף, אָלַף etc.)</p>
+<p>Derivatives, חֻפָּה, חֻפִּים.</p>
+@@ new | ? | ? | חָפַף
+<p>II. <b>חָפַף</b> an unused root —(1) <i>to <span class="sp">rub off</span>, to <span class="sp">scrape off</span>, to <span class="sp">wipe off</span></i>. (Arab. حَفَّ to rub off.)</p>
+<p>(2) <i>to <span class="sp">wash off</span>, to <span class="sp">wash</span></i>.</p>
+<p>Derivatives, חוֹף, חֹף.</p>
+@@ new | ? | ? | חָפֵץ
+<p><b>חָפֵץ</b> fut. יַחְפֹּץ and יֶחְפַּץ—(1) i. q. Arabic حَفَضَ <i>to <span class="sp">bend</span>, to <span class="sp">curve</span></i>. Job 40:17, יַחְפֹּץ זְנָבוֹ “he <span class="sp">bends</span> his tail.”</p>
+<p>(2) intrans. and metaph. <i>to <span class="sp">incline</span>, to be <span class="sp">favourable</span></i>.—(<i>a</i>) to do something; <i>to <span class="sp">will</span>, to <span class="sp">desire</span></i>, absol. Cant. 2:7; 3:5; followed by a gerund, Deut. 25:8, Ps. 40:9; Job 9:3; 1 Sa. 2:25; by a naked infinitive Isa. 53:10; Job 13:3; 33:32, חָפַצְתִּי צַדְּקֶךָּ “I <span class="sp">desire</span> thy justification.”—(<i>b</i>) towards some one, i. e. <i>to <span class="sp">favour</span> him, to <span class="sp">delight</span> in him</i> as in God, in men; <i>to <span class="sp">love</span> some one</i>, followed by בְּ Gen. 34:19; 2 Sam. 20:11; Nu. 14:8; 2 Sa. 22:20; 24:3; followed by an acc., Psa. 40:7; Mic. 7:18. It is also applied to things, 2 Sa. 24:3.</p>
+@@ new | ? | ? | חָפֵץ
+<p><b>חָפֵץ</b> m. (with Tzere impure), [“pl. constr. חֶפְצֵי, Ps. 35:27; 40:15; but חֲפָצֵיהֶם, Ps. 111:2.”] verbal adj. from the preceding; often used with personal pronouns instead of the verb, e. g. 1 Ki. 21:6, אִם חָפֵץ אַתָּה “if thou art <span class="sp">willing</span>,” if it please thee. Mal. 3:1, אַתֶּם חֲפֵצִים “you <span class="sp">wish for</span>,” delight in. נֶפֶשׁ חֲפֵצָה a willing mind, 1 Ch. 28:9.</p>
+@@ new | ? | ? | חֵפֶץ
+<p><b>חֵפֶץ</b> m. with suff. חֶפְצִי [pl. חֲפָצִים]—(1) <i><span class="sp">delight</span></i>. 1 Sa. 15:22; Psa. 1:2; 16:3; 1 Ki. 10:13, כָּל־חֶפְצָהּ “every thing in which she <span class="sp">delighted</span>.” דִּבְרֵי חֵפֶץ pleasant, acceptable words. Ecc. 12:10; 5:3, אֵין חֵפֶץ בַּכְּסִילִים “(God) has no <span class="sp">pleasure</span> in fools.”</p>
+<p>(2) <i><span class="sp">desire</span>, <span class="sp">will</span></i>, Job 31:16.</p>
+<p>(3) <i><span class="sp">something precious</span></i> (comp. חֶמֶד). אַבְנֵי־חֵפֶץ precious stones, Isa. 54:12; plural חֲפָצִים precious things, Pro. 3:15; 8:11.</p>
+<p>(4) <i><span class="sp">pursuit</span>, <span class="sp">ardour</span></i>, hence <i><span class="sp">affair</span>, <span class="sp">matter</span></i>, LXX. πρᾶγμα. Ecc. 3:1, וְעֵת לְכָל־חֵפֶץ “and its own time for every thing,” i. e. all things are fleeting and unenduring, nothing is stable and everlasting. 5:7, אַל־תִּתְמַהּ עַל הַחֵפֶץ “marvel not at this <span class="sp">thing</span>.” The origin of this signification may be seen from passages such as these, Isa. 53:10, חֵפֶץ יְהוָֹה בְּיָדוֹ יִצְלָח “the <span class="sp">affairs</span> of Jehovah shall prosper in his hand,” Isa. 44:28; 58:3, 13; Job 21:21; 22:3. (Similar to this is the Syriac ܨܶܒ݂ܘܽ, a thing, an affair, from ܨܒܳܐ i. q. חָפֵץ to will, desire.)</p>
+@@ new | ? | ? | חֶפְצִי־בָהּ
+<p><b>חֶפְצִי־בָהּ</b> (“in whom is my <span class="sp">delight</span>,” “in whom I <span class="sp">delight</span>”), [<i>Hephzi-bah</i>], pr. n. of the mother of king Manasseh, 2 Ki. 21:1; comp. the symbolic name of Zion, Isa. 62:4.</p>
+@@ new | ? | ? | חָפַר
+<p>I. <b>חָפַר</b> fut. יַחְפֹּר, Arabic حَفَرَ—(1) <i>to <span class="sp">dig</span></i>, as a well, a pit, Gen. 21:30; 26:15, seq.; Eccles. 10:8; spoken of a horse, Job 39:21, יַחְפְּרוּ בָעֵמֶק “they <span class="sp">dig</span> in the valley.” Virg. Georg. 3:87, 88, ‘<i>cavat tellurem</i>.’ (In the Western languages this power is found in the same letters transposed in the roots <i>grf, glf</i>, as γράφω, χρίμπτω; γλάφω, γλύφω; sCRiBo, sCaLPo, sCuLPo;</p>
+=== END LEAF 315 ===

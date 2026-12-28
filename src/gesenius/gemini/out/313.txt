@@ -1,0 +1,33 @@
+=== LEAF 313 ===
+@@ cont | ? | ? | חֶסֶד
+<p><i><span class="sp">kindness</span></i>, specially—(<i>a</i>) of men amongst themselves, <i><span class="sp">benignity</span>, <span class="sp">benevolence</span></i>, as shown in mutual benefits; <i><span class="sp">mercy</span>, <span class="sp">pity</span></i>, when referring to those in misfortune, Gen. 21:23; 2 Sam. 10:2 (LXX. often ἔλεος); Job 6:14. The expression often occurs, עָשָׂה חֶסֶד עִם to act kindly towards, Gen. loc. cit.; 2 Sa. 3:8; 9:1, 7; also followed by אֵת Zec. 7:9; עַל 1 Sa. 20:8; more fully, עָשָׂה חֶסֶד וֶאֱמֶת עִם Gen. 24:49; 47:29; Josh. 2:14; 2 Sa. 9:3, אֶעֱשֶׂה עִמּוֹ חֶסֶד אֱלֹהִים “I will act kindly towards him like unto God.” נָטָה חֶסֶד לְ to turn, or incline, kindness upon any one, Gen. 39:21; more fully, Ezr. 7:28, עָלַי הִטָּה חֶסֶד לִפְנֵי הַמֶּלֶךְ “(God) turned kindness upon me before the king,” and Dan. 1:9, וַיִּתֵּן הָאֱלֹהִים אֶת־דָּנִיֵּאל לְחֶסֶד “and God caused that Daniel should obtain favour.”—(<i>b</i>) <i><span class="sp">piety</span></i> of men towards God. אַנְשֵׁי חֶסֶד .. חֲסִידִים the pious saints, Isa. 57:1.—(<i>c</i>) the <i><span class="sp">grace</span>, <span class="sp">favour</span>, <span class="sp">mercy</span></i> of God towards men. Psalm 5:8; 36:6; 48:10, etc. It is often joined with אֱמֶת (see אֱמֶת No. 2) constant or abiding favour. The same expressions likewise occur as under letter <i>a</i>, as עָשָׂה חֶסֶד עִם Gen. 24:12, 14; followed by לְ Ex. 20:6; Deut. 5:10: עָשָׂה חֶסֶד וֶאֱמֶת עִם 2 Sa. 2:6; 15:20. Pl. חֲסָדִים <i><span class="sp">mercies</span></i> or <i><span class="sp">benefits</span></i> (of God), Ps. 89:2, 50; 107:43; Isa. 55:3, חַסְדֵי דָוִד הַנֶּאֱמָנִים “the sure mercies of David,” abiding mercies such as were bestowed on David [or rather, which were securely promised to David]. Figuratively, God himself is called חֶסֶד q. d. die Huld, Liebe. Ps. 144:2; Jon. 2:9.—Once, like its synonym חֵן, it seems to signify <i><span class="sp">grace</span></i> in the sense of beauty, Isaiah 40:6. LXX. δόξα, and so 1 Pet. 1:24.</p>
+<p>(2) in a bad sense, <i><span class="sp">zeal, ardour against</span></i> any one, <i><span class="sp">envy</span></i>, hence <i><span class="sp">reproach</span></i> (see root No. 2). Prov. 14:34; Lev. 20:17. Some would also place here Job 6:14.</p>
+<p>(3) [<i>Hesed</i>], pr. n. m. 1 Ki. 4:10.</p>
+@@ new | ? | ? | חַסְדְיָה
+<p><b>חַסְדְיָה</b> (“whom God loves”) [<i>Hasadiah</i>], pr. n. of a son of Zerubbabel, 1 Ch. 3:20.</p>
+@@ new | ? | ? | חָסָה
+<p><b>חָסָה</b> [fut. יֶחֱסֶה and יֶחְסֶה] properly <span class="sc">to flee</span> (see the root חוּשׁ), specially <i>to <span class="sp">take refuge</span>, to <span class="sp">flee</span> some where for refuge</i>, followed by בְּ of the place, as בְּצֵל פ׳ under the shadow (protection) of some one, Jud. 9:15; Isa. 30:2; בְּצֵל כְּנָפֵי יְיָ under the shadow of the wings of God, Ps. 57:2; 61:5; hence <i>to <span class="sp">trust</span> in some one</i>, especially in God, followed by בְּ, Psalm 2:12; 5:12; 7:2; 25:20; 31:2; 37:40, etc. Absol. Psal. 17:7. Prov. 14:32, חֹסֶה בְמוֹתוֹ צַדִּיק “the righteous confides (in God) in his death,” i. e. when dying, or as about to die.</p>
+<p>Derivatives, חָסוּת, מַחֲסֶה, מַחְסֵיָה, and—</p>
+@@ new | ? | ? | חֹסָה
+<p><b>חֹסָה</b> (“fleeing for refuge,” or “a refuge”) [<i>Hosah</i>], pr. n. m. 1 Ch. 16:38; 26:10.</p>
+@@ new | ? | ? | חָסֹן
+<p><b>חָסֹן</b> adj. <i><span class="sp">strong</span>, <span class="sp">mighty</span></i>, Am. 2:9; <i><span class="sp">powerful</span></i>, collect. the rulers (of a city), Isa. 1:31. Root חָסַן.</p>
+@@ new | ? | ? | חָסוּת
+<p><b>חָסוּת</b> <i><span class="sp">refuge</span></i> [or “<i>trust, confidence</i>”], Isaiah 30:3; from the root חָסָה.</p>
+@@ new | ? | ? | חָסִיד
+<p><b>חָסִיד</b> adj. (from the root חָסַד)—(1) <i><span class="sp">kind</span>, <span class="sp">excellent</span></i>, Ps. 12:2; 18:26; 43:1.</p>
+<p>(2) used of God, <i><span class="sp">merciful</span>, <span class="sp">gracious</span></i>, Jer. 3:12; Ps. 145:17.</p>
+<p>(3) <i><span class="sp">pious</span></i> towards God. חֲסִידֵי יְהוָֹה the pious worshippers of Jehovah, the saints of Jehovah, Psalm 30:5; 31:24; 37:28; חָסִיד לוֹ Ps. 4:4.</p>
+@@ new | ? | ? | חֲסִידָה
+<p><b>חֲסִידָה</b> f. <i>the <span class="sp">stork</span></i>, prop. <i>the <span class="sp">pious</span></i> (bird), so called from its love towards [“its parents and”] its young, of which the ancients made much mention (see Plin. H. N. x. 28. Ælian. Hist. Anim. iii. 23; x. 26); as, on the contrary, the Arabs call the female ostrich ظَلِيمٌ impious bird, on account of her neglect of her young; (see Job 39:13, seq.) Levit. 11:19; Deu. 14:18; Psal. 104:17; Jer. 8:7; Zec. 5:9; see Bochart, Hier. ii. 327, seq.—Job. 39:13, חֲסִידָה is not to be taken as the name of the stork, but as the fem. adj. <i>pious</i>, yet with an allusion to the stork. The words are, “the wing of the ostrich exults, אִם אֶבְרָה חֲסִידָה וְנֹצָה but (is her) wing and feather (also) pious?” i. e. but she is not (like the stork) pious or affectionate towards her young, but she treats them cruelly (verses 14—16).</p>
+@@ new | ? | ? | חָסִיל
+<p><b>חָסִיל</b> m. <i>a <span class="sp">species of locust</span>;</i> prop. that which eats away or devours (root חָסַל), 1 Ki. 8:37; Ps. 78:46; Isaiah 33:4; Joel 1:4. LXX. [“ἀκρὶς, and in 2 Ch.”] βροῦχος [Aqu.], i. e. a locust not yet winged, so called from βρύκειν, to devour.</p>
+@@ new | ? | ? | חֲסִין
+<p><b>חֲסִין</b> adj. <i><span class="sp">strong</span>, <span class="sp">mighty</span></i>, Ps. 89:9. Root חָסַן.</p>
+@@ new | ? | ? | חֲסִיר
+<p><b>חֲסִיר</b> Chald. adj. <i><span class="sp">wanting</span></i>, used of weight, <i><span class="sp">too light</span></i>, Dan. 5:27.</p>
+@@ new | ? | ? | חָסַל
+<p><b>חָסַל</b> <span class="sc">to eat off, to devour</span> (used of the locust), Deu. 28:38. (Ch. id. This is a kindred root to קָצַר, גָּזַר, חָסַר, which see.) Hence חָסִיל.</p>
+@@ new | ? | ? | חָסַם
+<p><b>חָסַם</b> <span class="sc">to stop up, to muzzle</span> the mouth, Deu. 25:4; the nostrils, Eze. 39:11, וְחֹסֶמֶת הִיא אֶת־הָעֹבְרִים “(this valley) shall stop (the nostrils) of those who pass through;” that is, because of the stench; unless the sense adopted in the Syriac version be preferred, “by reason of the multitude of corpses it will stop</p>
+=== END LEAF 313 ===

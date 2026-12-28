@@ -1,0 +1,41 @@
+=== LEAF 316 ===
+@@ cont | ? | ? | חָפַר
+<p>graben.) Metaph. <i>to dig a pit for</i>, to lay snares, to plot, Ps. 35:7.</p>
+<p>(2) <i>to <span class="sp">search out</span>, to <span class="sp">explore</span></i> (comp. חָקַר No. 3, and Sim. Arc. Form., page 62). Job 39:29, “from thence she seeketh the prey;” followed by an acc. <i>to <span class="sp">explore</span></i> (a country), Deu. 1:22; Josh. 2:2, 3. As to Isa. 2:20, see חֲפַרְפָּרָה.</p>
+@@ new | ? | ? | חָפֵר
+<p>II. <b>חָפֵר</b> fut. יַחְפַּר once in plur. תַּחְפְּרוּ, Isa. 1:29. Arabic خَفِرَ <i>to blush, to be ashamed</i>. (Perhaps kindred to חָמַר No. 2, to be red.) Mostly used of shame arising from disappointed hope, Ps. 35:4, 26; 40:15; 70:3; 83:18; with the addition of פָּנִים Ps. 34:6; Job 11:18, וְחָפַרְתָּ לָבֶטַח תִּשְׁכָּב “(now) thou <span class="sp">art ashamed</span>, (afterwards), thou shalt dwell in tranquillity;” followed by מִן of the thing in which any one is disappointed, Isa. 1:29 (comp. בּוֹשׁ).</p>
+<p><span class="sc">Hiphil</span>—(1) <i>to <span class="sp">put to shame</span>, to <span class="sp">cause dishonour</span></i>, Pro. 13:5; 19:26.</p>
+<p>(2) intrans. like Kal (compare verbs of colour). Isa. 54:4; spoken of Mount Lebanon, Isa. 33:9.</p>
+@@ new | ? | ? | חֲפֹר
+<p><b>חֲפֹר</b> see חֲפַרְפָּרָה.</p>
+@@ new | ? | ? | חֵפֶר
+<p><b>חֵפֶר</b> (“<span class="sp">pit</span>,” “<span class="sp">well</span>”), [<i>Hepher</i>], pr. n.—</p>
+<p>(1) of a royal city of the Canaanites, Josh. 12:17 (compare 1 Ki. 4:10).</p>
+<p>(2) of several men—(<i>a</i>) of a son of Gilead, Nu. 26:32; 27:1; Josh. 17:2.—(<i>b</i>) of one of David's captains, 1 Ch. 11:36.—(3) 1 Ch. 4:6. Patron. No. 1. חֶפְרִי Nu. 26:32.</p>
+@@ new | ? | ? | חֲפָרַיִם
+<p><b>חֲפָרַיִם</b> (“<span class="sp">two pits</span>”), [<i>Haphraim</i>], pr. n. of a town in the tribe of Issachar, Josh. 19:19.</p>
+@@ new | ? | ? | חָפְרַע
+<p><b>חָפְרַע</b> pr. n. <i>Hophra</i>, king of Egypt, cotemporary with Nebuchadnezzar, Jeremiah 44:30. LXX. Οὐαφρῆ (perhaps priest of the sun, Coptic ΟγΗΒ ΦΡΗ), called by Manetho, Οὔαφρις; the seventh king of the second Saïtic dynasty; whom Herodotus (ii. 161, 162, 169; iv. 159) and Diodorus (i. 68) call Apries (Ἀπρίης).</p>
+@@ new | ? | ? | חֲפַרְפָּרָה
+<p><b>חֲפַרְפָּרָה</b> f. <i><span class="sp">some domestic reptile, a digging animal</span></i>. Jerome <i>talpa</i>, a mole; better <i>mus major, rat</i>, so called from digging. It appears that this name ought to be restored to the text in Isaiah 2:20, where now there is read separately, לַחְפֹּר פֵּרוֹת i. e. “into the hole of the mice.” It would be much more suitable to the context to read לַחֲפַרְפָּרוֹת <i><span class="sp">to the mice, or rats, or moles</span></i>. Compare פֵּרָה.</p>
+@@ new | ? | ? | חָפַשׂ
+<p><b>חָפַשׂ</b> <span class="sc">to search for</span> [“LXX. σκάλλω, Psalm 76:7. Ch. and Sam. חֲפַס, id. Kindred perhaps to חָפַר, the ר and שׂ being interchanged”]. Always in Kal metaph. <span class="sc">to seek out</span>, e.g. wisdom. Prov. 2:4; comp. Proverbs 20:27. Ps. 64:7, יַחְפְּשׂוּ עוֹלֹת “they devise wicked things.” (In Chald. and Sam. the proper sense is that of digging the ground, searching in the earth, comp. חָפַר No. I. 2.)</p>
+<p><span class="sc">Niphal</span> pass. <i>to be <span class="sp">sought out</span></i>, Obad. 6.</p>
+<p><span class="sc">Piel</span>, <i>to <span class="sp">search</span></i>, Gen. 31:35; 44:12; followed by an acc. 1 Sa. 23:23; <i>to <span class="sp">search through</span></i>, 1 Ki. 20:6; Zeph. 1:12. Metaph. once Ps. 77:7, וַיְחַפֵּשׂ רוּחִי “and my spirit <span class="sp">made diligent search</span>.”</p>
+<p><span class="sc">Pual</span>—(1) <i>to be <span class="sp">sought</span></i>, hence to let one's self be sought for; <i>to <span class="sp">hide one's self</span></i>, Prov. 28:12; compare verse 28 and Hithpael.</p>
+<p>(2) <i>to be <span class="sp">devised</span></i>, Ps. 64:7.</p>
+<p><span class="sc">Hithpael</span>, properly to allow one's self to be sought for; <i>to <span class="sp">hide one's self</span></i> (see Pual No. 1), hence <i>to <span class="sp">feign one's self to be another</span>, to <span class="sp">disguise one's self</span></i>. 1 Sa. 28:8. 1 Ki. 20:38, וַיִּתְחַפֵּשׂ בָּאֲפֵר עַל־עֵינָיו “and he <span class="sp">disguised himself</span>, having a bandage over his eyes.” 1 Kings 22:30. Job 30:18, בְּרָב־כֹּחַ יִתְחַפֵּשׂ לְבוּשִׁי “by (its) great power my garment (i. e. skin) <span class="sp">is changed</span>,” comp. verse 19.</p>
+@@ new | ? | ? | חֵפֶשׂ
+<p><b>חֵפֶשׂ</b> m. <i>a <span class="sp">device</span>, a <span class="sp">counsel</span></i>, Psalm 64:7; see Pual No. 2.</p>
+@@ new | ? | ? | חָפַשׁ
+<p><b>חָפַשׁ</b> pr. <span class="sc">to be loosed, free</span>, opp. to that which is bound, restrained. Hence—(1) <i>to <span class="sp">spread out loose things on the ground</span></i> (see חֹפֶשׁ). Arabic خَفَشَ II. to stretch out.</p>
+<p>(2) <i>to be <span class="sp">prostrate</span></i>, hence <i>to be <span class="sp">weak, infirm</span></i>, as if <i>with one's strength loosened</i>. (Compare חָלַשׁ. Arabic خَفِشَ Med. E.). Hence חָפְשִׁי, חָפְשׁוּת.</p>
+<p>(3) <i>to <span class="sp">set free</span>, to <span class="sp">liberate</span></i> (a slave). Arab. حَفَشَ to be poured out freely.</p>
+<p><span class="sc">Pual</span>, <i>to be <span class="sp">set free</span></i>, spoken of a slave, Lev. 19:20.</p>
+<p>Hence the following words—</p>
+@@ new | ? | ? | חֹפֶשׁ
+<p><b>חֹפֶשׁ</b> m. <i>a <span class="sp">spreading out</span></i>, once Ezek. 27:20, בִּגְדֵי־חֹפֶשׁ לְרִכְבָּה “cloths spread out for riding,” see the root No. 1.</p>
+<p>[“(2) <i>a <span class="sp">bed</span>, a <span class="sp">couch</span></i>, place of lying down, Psalm 88:6, בַּמֵּתִים חָפְשִׁי “among the dead <span class="sp">is my couch</span>.” More commonly “among the dead I (am) <span class="sp">laid prostrate</span>;” comp. הָיִיתִי in verse 5, also the root No. 2, and חָפְשׁוּת.”]</p>
+@@ new | ? | ? | חֻפְשָׁה
+<p><b>חֻפְשָׁה</b> f. <i><span class="sp">liberty, freedom</span></i>, Lev. 19:20; see the verb No. 3.</p>
+=== END LEAF 316 ===

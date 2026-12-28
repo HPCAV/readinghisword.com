@@ -1,0 +1,42 @@
+=== LEAF 322 ===
+@@ new | ? | ? | חַרְגֹּל
+<p><b>חַרְגֹּל</b> m. <i><span class="sp">a locust</span></i>, so called from its leaping (see the root, comp. ἀττακός, ἀττέλαβος, from ᾄττειν), with wings and fit for food, Lev. 11:22. (Arab. حَرْجَلَةٌ a troop of horses, also of locusts, حُرْجُوَانٌ, <i>l</i> and <i>n</i> being interchanged, a kind of locust without wings).</p>
+@@ new | ? | ? | חָרַד
+<p><b>חָרַד</b> fut. יֶחֱרַד—(1) <span class="sc">to tremble, to be frightened</span>. (‘The unused חָרַד prob. had the signification of terrifying, compare עָרַץ, ἀράσσω.) Exod. 19:16; 1 Sa. 28:5; Isa. 10:29 [“ascribed to the heart, 1 Sa. 28:5”]; followed by לְ of the cause, Job 37:1. Used in a pregnant sense, Gen. 42:28, וַיֶּחֶרְדוּ אִישׁ אֶל אָחִיו לֵאמֹר “they were afraid (i. e. afraid they turned) one to another, saying.”</p>
+<p>(2) Followed by אֶל prop. <i>to <span class="sp">fear for any one</span></i>, i. e. to take care of him, 2 Ki. 4:13 [“followed by אַחֲרֵי <i>to <span class="sp">follow any one trembling</span></i>, 1 Sa. 13:7”].</p>
+<p>(3) <i>to <span class="sp">come trembling</span>, to <span class="sp">hasten</span></i> (compare חָפַז <span class="sc">Niphal</span>), followed by מִן from a place, Hos. 11:10, 11; לִקְרַאת to meet, 1 Sa. 16:4; 21:2.</p>
+<p><span class="sc">Hiphil</span>, <i>to <span class="sp">terrify</span>, to <span class="sp">make afraid</span></i>, Jud. 8:12; 2 Sa. 17:2; Lev. 26:6; Job 11:19; Isa. 17:2.</p>
+<p>The derivative nouns follow with the exception of the pr. n. חֲרוֹד.</p>
+@@ new | ? | ? | חָרֵד
+<p><b>חָרֵד</b> adj.—(1) <i><span class="sp">trembling, fearful, afraid</span></i>, Jud. 7:3; followed by עַל, for that of which one is afraid, 1 Sa. 4:13.</p>
+<p>(2) Applied to the fear of God and piety; <i><span class="sp">reverence</span></i>, Ezr. 10:3, הַחֲרֵדִים בְּמִצְוַת אֱלֹהֵינוּ “those who <span class="sp">fear</span> (or <span class="sp">reverence</span>) the commandment of our God;” compare 9:4; Isa. 66:2, חָרֵד עַל דְּבָרִי “who <span class="sp">reverences</span> my words,” followed by אֶל verse 5.</p>
+@@ new | ? | ? | חֲרָדָה
+<p><b>חֲרָדָה</b> f. constr. חֶרְדַּת plur. חֲרָדוֹת, Eze. 26:16.—</p>
+<p>(1) <i><span class="sp">terror, fear</span></i>. Gen. 27:33, “and Isaac feared חֲרָדָה גְדֹלָה <span class="sp">a great fear</span>.” A genitive after this word sometimes refers to the person who is feared, as, חֶרְדַּת אָדָם the fear of man, Prov. 29:25; sometimes to him who inspires fear, חֶרְדַּת אֱלֹהִים terror, or fear, sent by God (a panic fear), 1 Sa. 14:15.</p>
+<p>(2) <i><span class="sp">care, concern</span></i>, 2 Ki. 4:13.</p>
+<p>(3) pr. n. of a station of the Israelites in the desert [<i><span class="sp">Haradah</span></i>], Nu. 33:24.</p>
+@@ new | ? | ? | חָרָה
+<p><b>חָרָה</b> fut. יֶחֱרֶה apoc. יִחַר.</p>
+<p>(1) <span class="sc">to burn, to be kindled</span>, cogn. to חָרַר. Always spoken of anger, concerning which these expressions are used—(<i>a</i>) חָרָה אַפּוֹ, Exod. 22:23; followed by בְּ against any one, Gen. 30:2; 44:18; Job 32:2, 3; 42:7; less often followed by אֶל Nu. 24:10; עַל Zec. 10:3—(<i>b</i>) without אַף: חָרָה לוֹ “(anger) was kindled to him;” he was angry, Gen. 31:36; 34:7; 1 Sa. 15:11; 2 Sa. 19:43.—(<i>c</i>) חָרָה בְּעֵינָיו “(anger) was kindled in his eyes;” since anger is visible in the kindling of eyes, and inflamed countenance, Gen. 31:35; 45:5.</p>
+<p>These expressions sometimes rather denote sorrow than anger; and hence they are rendered by the LXX. by the verb λυπέομαι, as Gen. 4:5; Jon. 4:4, 9; Neh. 5:6; compare as to the connection of the two ideas כָּעַס <span class="sc">Niphal</span>, and עָצַב <span class="sc">Hithpael</span>.</p>
+<p>(2) <i>to <span class="sp">be angry</span></i>, followed by בְּ Hab. 3:8.</p>
+<p><span class="sc">Niphal</span> (Cant. 1:6 [referred in Thes. to the root חָרַר]). part. נֶחֱרִים pl. i. q. <span class="sc">Kal</span> No. 2, <i>to <span class="sp">be angry</span></i>, Isa. 41:11; 45:24; followed by בְּ against any one, Cant. 1:6 [but this should be referred to חָרַר].</p>
+<p><span class="sc">Hiphil</span> הֶחֱרָה fut. וַיַּחַר—(1) <i>to <span class="sp">make to burn</span>, to <span class="sp">kindle</span></i> anger, Job 19:11; followed by עַל.</p>
+<p>(2) <i>to <span class="sp">do any thing with ardour</span>, to be <span class="sp">earnest</span></i>; followed by another finite verb, Neh. 3:20, אַחֲרָיו הֶחֱרָה בָרוּךְ הֶחֱזִיק “after him Baruch <span class="sp">earnestly</span> repaired (the wall),” or, emulating him, repaired, etc.</p>
+<p><span class="sc">Tiphil</span>, fut. תְּתַחֲרֶה (of the form תִּקְטֵל) <i>to <span class="sp">emulate</span>, to <span class="sp">rival</span></i>, Jer. 22:15; followed by אֶת with any one, Jer. 12:5.</p>
+<p><span class="sc">Hithpael</span>, <i>to <span class="sp">fret oneself</span>, to be <span class="sp">angry</span></i>, Psa. 37:1, 7, 8; Pro. 24:19.</p>
+<p>Derived nouns, תַּחֲרָא, חֳרִי, חָרוֹן.</p>
+@@ new | ? | ? | חַרְהֲיָה
+<p>[“<b>חַרְהֲיָה</b>” (<i><span class="sp">Harhaiah</span></i>), according to other copies חֲרָהָיָה (“who was <span class="sp">dried up</span>”), pr. n. of a man, Neh. 3:8.”]</p>
+@@ new | ? | ? | חֲרוֹד
+<p><b>חֲרוֹד</b> (“<span class="sp">fear</span>,” “<span class="sp">terror</span>”), [<i><span class="sp">Harod</span></i>], pr. n. of a fountain, or of a place near it. עֵין חֲרֹד Jud. 7:1. Hence Gentil. חֲרֹדִי 2 Sa. 23:25.</p>
+@@ new | ? | ? | חֲרוּזִים
+<p><b>חֲרוּזִים</b> m. pl. <i><span class="sp">strings of pearls, or other gems, or coral</span></i>, Cant. 1:10; from the root חָרַז which see. Syr. ܚܪܳܙܳܐ and Arab. خَرَزٌ a necklace composed of gems or pearls.</p>
+@@ new | ? | ? | חָרוּל
+<p><b>חָרוּל</b> m., Job 30:7; Zeph. 2:9; pl. חֲרוּלִים Prov. 24:31, <i>the <span class="sp">nettle</span></i>, so called from its burning, from the root חָרַל = חָרַר. Comp. Æth. አሕለለ፡ to singe, for አሕረረ፡. See Celsii Hierobot. t. ii. p. 165.</p>
+@@ new | ? | ? | חֲרוּמַף
+<p>[“<b>חֲרוּמַף</b>” (contracted from חֲרוּם אַף <i><span class="sp">flat-nosed</span></i>), [<i><span class="sp">Harumaph</span></i>], pr. n. of a man, Neh. 3:10”].</p>
+@@ new | ? | ? | חָרוֹן
+<p><b>חָרוֹן</b> m. (from the root חָרָה) <i><span class="sp">heat</span>, <span class="sp">burning</span></i>, and <i>concr.</i> of something burning, Ps. 58:10.</p>
+<p>There is often found the phrase חֲרוֹן אַף “<span class="sp">heat of anger</span>,” Nu. 25:4; 32:14; 1 Sa. 28:18, and <i>simpl.</i> חָרוֹן is used for <i><span class="sp">wrath</span></i>, Neh. 13:18; Ps. 2:5. Plur. חֲרוֹנִים <i><span class="sp">angers</span></i>, Ps. 88:17.</p>
+=== END LEAF 322 ===
