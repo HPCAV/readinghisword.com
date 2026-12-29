@@ -1,0 +1,28 @@
+=== LEAF 328 ===
+@@ cont | ? | ? | חָרַר
+<p><i>with anger</i>, Cant. 1:6, נָחֲרוּ־בִי. See Thes. In Man. from חָרָה.]</p>
+<p><span class="sc">Pilpel</span> inf חַרְחַר <i>to <span class="sp">kindle</span></i> (contention), Proverbs 26:21.</p>
+<p>Derived nouns [חֹר], חַרְחֻר, חָרוֹן and—</p>
+@@ new | ? | ? | חֲרֵרִים
+<p><b>חֲרֵרִים</b> m. pl. <i><span class="sp">parched, or sunburnt places</span></i>, Jer. 17:6</p>
+@@ new | ? | ? | חֶרֶשׂ
+<p><b>חֶרֶשׂ</b> i. q. חֶרֶס which see. Hence—</p>
+@@ new | ? | ? | חֶרֶשׂ
+<p><b>חֶרֶשׂ</b> m. <i>a <span class="sp">potsherd</span></i>, Job 2:8; 41:22; Ps. 22:16; Eze. 23:34. כְּלִי חֶרֶשׂ <i>a vessel of earthenware</i>, Levit. 6:21; 11:33; 14:5, 50; 15:12; instead of which, poetically, חֶרֶשׂ stands alone, Proverbs 26:23. <i>A potsherd</i> proverbially for anything of no value, Isa. 45:9 [“also for any thing very dry, Ps. 22:16”]. (Arab. خَرَسٌ a wine jar, خَرَّسَ to make an earthen-ware wine jar, Gol. ex Maruph.)</p>
+@@ new | ? | ? | חָרַשׁ
+<p><b>חָרַשׁ</b> [fut. יַחֲרֹשׁ and יֶחֱרַשׁ]—(1) <span class="sc">to cut into, to inscribe</span> letters on a tablet, Gr. χαράσσω, χαράττω, Jer. 17:1. (Kindred roots are חָרַר, חָרַץ, חָרַט [חָרַת], which see. Syr. ܚܪܰܫ is, to cut some one's throat.)</p>
+<p>(2) <i>to <span class="sp">fabricate</span></i>, out of metal (1 Ki. 7:14), wood, stone (see חָרָשׁ), with an acc. of the material, 1 Ki. loc. cit. Metaph. <i>to <span class="sp">devise</span></i> evil things, Prov. 6:14; 12:20; 14:22 (where alone by zeugma there is also חָרֵשׁ טוֹב); followed by עַל against some one, Proverbs 3:29. So in Lat. <i>fabricari fraudem</i>, Plaut. Asin. i. 1, 89; <i>doli fabricator</i>, Virg. Æn. ii. 264; κακὰ τεύχειν, δόλον τεύχειν, Hom., Hesiod., τεχνάζω to devise, τέκτων a deviser, τεκταίνεσθαι μῆτιν, Il. x. 19.</p>
+<p>(3) fut. יַחֲרֹשׁ <i>to <span class="sp">plow</span></i> (Arab. حَرَثَ Æth. ሐረሰ፡ id., حَارِثٌ a plowman, a husbandman, مِحْرَاثٌ a plow); spoken of oxen plowing, Job 1:14; and of the plowman; with בְּ before the cattle, Deu. 22:10; Jud. 14:18; with an acc. of the field, 1 Ki. 19:19; Ps. 129:3, עַל גַּבִּי חָרְשׁוּ חֹרְשִׁים “the plowers plowed upon my back,” i. e. they furrowed my back with stripes, as the ground is furrowed with the plow. Metaph. <i>to plow</i>, or <i>to plow in iniquity</i> (Unheil einackern), as elsewhere <i>to sow evil</i>, to prepare it for time to come, opp. to, <i>to reap calamity</i>, Job 4:8; Hos. 10:13.</p>
+<p>(4) fut. יֶחֱרַשׁ <i>to be <span class="sp">deaf</span></i> (compare חֵרֵשׁ <i><span class="sp">deaf</span></i>), Mic. 7:16, also <i>to be <span class="sp">dumb</span></i> (which often is the result of deafness, and is thus connected with it), <i>to <span class="sp">keep silence</span></i>. (Syr. ܚܪܶܫ, Med. E., Arab. خَرِسَ id., أَخْرَسُ dumb. The origin of this meaning lies in cutting off, hacking, and חֵרֵשׁ properly is <i>blunted</i>, stumpf, stumpfsinnig, like κωφός dumb and deaf, from κόπτειν, and Germ. stumm of the same origin as stumpf. Others regard חָרַשׁ as applied to one from whom speech and hearing are cut off.) [“But the examples show that חָרַשׁ implies only voluntary silence, and so differs from אָלַם which refers to that which is involuntary.”] Often used of God when not answering the prayers of men, i. e. not attending to them (opp. to עָנָה). Ps. 35:22, רָאִיתָה יְיָ אַל־תֶּחֱרַשׁ “thou hast seen (all) O Jehovah, keep not silence.” Psalm 39:13; 83:2; 109:1. Followed by מִן in a pregnant sense, Psalm 28:1, אַל תֶּחֱרַשׁ מִמֶּנִּי “be not silent from me,” do not silently turn away from me.</p>
+<p>(5) A trace of the Chaldee signification <i>to be entangled</i>, is found in the noun חֹרֶשׁ.</p>
+<p><span class="sc">Niphal</span>, pass. of No. 3, <i>to be <span class="sp">plowed</span></i>, Jer. 26:18; Mic. 3:12.</p>
+<p><span class="sc">Hiphil</span>—(1) i. q. Kal No. 3, <i>to <span class="sp">devise evil</span></i>, 1 Sam. 23:9.</p>
+<p>(2) i. q. Kal No. 4, <i>to be <span class="sp">deaf</span></i> (properly, to act as if deaf), 1 Sa. 10:27, <i>to be <span class="sp">dumb</span></i> (properly, to act as if dumb); <i>to <span class="sp">keep silence</span></i>, Gen. 34:5; Psa. 32:3; 50:21. Followed by לְ <i>to bear silently, to pass by</i>, Nu. 30:5, 8, 12, 15; followed by an acc. id., Job 11:3; followed by מִן <i>to be silent from some one</i>, i. e. <i>to hear some one silently</i>; followed by אֶל id., Isa. 41:1; <i>to be silent about any thing</i> (etwas verschweigen), Job 41:4. Like Kal, it often signifies <i>to be quiet</i>. Exod. 14:14, “the Lord will fight for you, וְאַתֶּם תַּחֲרִישׁוּן and you shall keep quiet,” or <i>be still</i>. Followed by מִן quietly to depart from some one, to desist from some thing, Jer. 38:27; 1 Sam. 7:8; followed by a gerund, quietly and inactively to omit doing something, 2 Sa. 19:11. Used of God; to be quiet as to sin, to pardon (opp. to punishing), Zeph. 3:17.</p>
+<p>[“Causat. <i>to put to silence, to make one hold his peace</i>, Job 11:3.”]</p>
+<p><span class="sc">Hithpael</span>, <i>to <span class="sp">keep oneself quiet</span></i>, Jud. 16:2.</p>
+<p>The derivative nouns follow, except [חָרִישׁ] חֲרִישִׁי, מַחֲרֵשָׁה, מַחֲרֶשֶׁת.</p>
+@@ new | ? | ? | חָרָשׁ
+<p><b>חָרָשׁ</b> (of a form which takes dagesh, for חַרָּשׁ) constr. חֲרַשׁ (Exod. 28:11; Isa. 44:12, 13; compare פָּרָשׁ constr. פָּרַשׁ Eze. 26:10)—</p>
+<p>(1) <i>an <span class="sp">engraver</span></i>, of stones, Ex. 28:11.</p>
+<p>(2) <i>an <span class="sp">artificer</span></i>, of iron, brass, stone, wood [<i>a smith, mason, or carpenter</i>], Exod. 35:35; Deu. 27:15; sometimes more fully, חָרַשׁ בַּרְזֶל an artificer of iron. Isa. 44:12, חָרַשׁ עֵצִים an artificer of wood, ib.</p>
+=== END LEAF 328 ===

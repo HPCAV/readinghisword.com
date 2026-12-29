@@ -1,0 +1,34 @@
+=== LEAF 325 ===
+@@ cont | ? | ? | חָרַם
+<p>devote any thing; i. e. utterly to destroy it as something so devoted. Isa. 11:15, וְהֶחֱרִים יְהוָֹה אֵת לְשׁוֹן יָם מִצְרַיִם “and Jehovah will <span class="sp">devote</span> (i. e. will <span class="sp">dry up</span>) the bay of the Egyptian sea.”</p>
+<p><span class="sc">Hophal</span> הָחֳרַם <i>to be <span class="sp">devoted</span>, to be <span class="sp">consecrated</span></i>, Ezr. 10:8; when used of men, i. q. <i>to be <span class="sp">slain</span></i>, Ex. 22:19; Lev. 27:29.</p>
+@@ new | ? | ? | חֳרֵם
+<p><b>חֳרֵם</b> (“<span class="sp">devoted</span>,” “<span class="sp">sacred</span>”), [<i>Horem</i>], pr. n. of a town in the tribe of Naphtali, Josh. 19:38.</p>
+@@ new | ? | ? | חָרִם
+<p><b>חָרִם</b> for חָרִים (i. q. חָרוּם “<span class="sp">flat-nosed</span>”), [<i>Harim</i>], pr. n. of a man, Ezr. 2:32; 10:31; Neh. 3:11.</p>
+@@ new | ? | ? | חֵרֶם
+<p><b>חֵרֶם</b>, once <b>חֶרֶם</b> (Zec. 14:11), with suffix חֶרְמִי, pl. חֲרָמִים.</p>
+<p>(1) <i>a <span class="sp">net</span></i>, of a fisherman or fowler, so called from shutting, see the root No. 1, Hab. 1:16, 17; Ezek. 26:5, 14; 47:10. Metaph. nets are used of the blandishments of women, Ecc. 7:26.</p>
+<p>(2) <i>the devoting of any thing to utter destruction</i>, Mal. 3:24; Zec. 14:11. אִישׁ חֶרְמִי a man <span class="sp">devoted</span> by me, 1 Ki. 20:42; Isa. 34:5.</p>
+@@ new | ? | ? | חָרְמָה
+<p><b>חָרְמָה</b> (“<span class="sp">a devoting</span>,” a place laid waste), [<i>Hormah</i>], pr. n. of a royal city of the Canaanites, afterwards allotted to the tribe of Simeon, Num. 14:45; 21:3; Deut. 1:44; Joshua 12:14; 19:4; formerly called צְפַת Jud. 1:17.</p>
+@@ new | ? | ? | חֶרְמוֹן
+<p><b>חֶרְמוֹן</b> (i. q. خَرِمٌ, خَرِمَةٌ prominent summit of a mountain; properly it seems the nose of a mountain; compare أَنْفٌ), <i>Hermon</i>, a spur of Antilibanus, Josh. 11:3, 17; Ps. 89:13; 133:3; near the spring of the Jordan; now called Jebel esh-Sheikh (جَبَل الشَّيْخ) and towards the south <i>Jebel el-Heish</i>; it consists of several mountains, and is therefore spoken of in the pl. חֶרְמוֹנִים Ps. 42:7. We learn from Deut. 3:9; 4:48, that these mountains were called by the Amorites שְׂנִיר, by the Sidonians שִׂרְיוֹן; and they were also sometimes called שִׂיאֹן; but 1 Ch. 5:23, <i>Senir</i> and <i>Sirion</i> are distinguished from one another. The names applied to the mountains of this region appear sometimes to have been used in a wider, sometimes in a narrower, sense.</p>
+@@ new | ? | ? | חַרְמֵשׁ
+<p><b>חַרְמֵשׁ</b> quadril. prob. compounded of خَرَمَ to cut off, and חָרַשׁ to cut into. Hence—</p>
+@@ new | ? | ? | חֶרְמֵשׁ
+<p><b>חֶרְמֵשׁ</b> m. <i>a <span class="sp">sickle</span>, <span class="sp">reaping hook</span></i>, Deut. 16:9; 23:26.</p>
+@@ new | ? | ? | חָרָן
+<p><b>חָרָן</b> (i. q. Arab. حَرَّانُ a place dried up, or parched with the sun), [<i>Haran</i>], pr. n.—(1) of a town of Mesopotamia, called in Gr. and Lat. Κάῤῥαι, <i>Carræ</i>, Arab. and Syr. حَرَّانُ, ܚܪܢ, afterwards celebrated for the defeat of Crassus; Gen. 11:31; 12:5; 27:43; 2 Ki. 19:12; and Eze. 27:23 (in this passage, J. D. Michaëlis, who follows a false hypothesis as to this whole verse, understands some other city in Arabia Felix); see Gol. ad Alferg. p. 249; Schult. Ind Geogr. v. Charræ; J. D. Michaëlis, Suppl. p. 930.—(2) of a man, 1 Chr. 2:46.</p>
+@@ new | ? | ? | חֹרֹנַיִם
+<p><b>חֹרֹנַיִם</b> (“<span class="sp">two caverns</span>,” dual from חֹרֹן = חוֹר), [<i>Horonaim</i>], pr. n. of a town of the Moabites, situated on the ascent of a hill, Isa. 15:5; Jer. 48:3, 5, 34. The Gentile noun is חֹרֹנִי Neh. 2:10, 19 בֵּית חֹרוֹן page <span class="sc">cxvii</span>, B, is altogether a different place</p>
+@@ new | ? | ? | חַרְנֶפֶר
+<p><b>חַרְנֶפֶר</b> (perhaps for נַחְרְנֶפֶר from נָחַר <i>to <span class="sp">snore</span></i>, and ܢܦܫ to inhale, to pant), [<i>Harnepher</i>], pr. n. m. 1 Ch. 7:36.</p>
+@@ new | ? | ? | חָרַס & חָרַשׁ
+<p><b>חָרַס</b> &amp; <b>חָרַשׁ</b> an unused root.</p>
+<p>(1) i. q. حَرَسَ and خَرَشَ <i>to <span class="sp">scrape</span>, to <span class="sp">scratch</span></i> and intrans. <i>to be <span class="sp">rough</span></i>; جِرْشٌ a potsherd, so called from its being scratching, rough. Hence חֶרֶשׂ <i>a <span class="sp">sherd</span></i>, and חַרְסוּת, חֶרֶס.</p>
+<p>(2) <i>perhaps to be <span class="sp">dry</span>, <span class="sp">arid</span>, <span class="sp">hot</span></i>. The idea of roughness is applied to things which are dried up, arid, and thus to heat; see under the root חָרַר. Hence חֶרֶס the sun.</p>
+@@ new | ? | ? | חֶרֶס
+<p><b>חֶרֶס</b> m. [in pause חָרֶס, root חָרַס].—(1) <i>the <span class="sp">itch</span></i>, Deut. 28:27; so called from scratching (Krätze von kratzen).</p>
+<p>(2) <i>the <span class="sp">sun</span></i>, an uncommon word, mostly poetic [Qu. see the occurrences in prose]. Job 9:7; Jud. 8:13; with ה parag. חַרְסָה Jud. 14:18 (like אַרְצָה, לַיְלָה). It seems properly to signify <i>heat</i>, like חַמָּה, see the root No. 2; unless it be preferred with Hitzig (whom I followed edit. 3 [Germ.]), to hold that חֶרֶס properly is the <i>orb</i>, or <i>disc</i> of the sun, die Sonnenscheibe, from the idea of scraping or forming, as the Germ. Scheibe from the verb schaben (see Adelung h. v.).—עִיר הַחֶרֶס, in Isa. 19:18 is found in sixteen codices, and in some editions, and is expressed by the LXX. Compl. (’Αχερές), Symm. (πόλις ἡλίου), Vulg. (<i>civitas solis</i>), Saadiah (قَرْيَة حرس), and is also confirmed by the Talmudists in Menachoth fol. 110 A.: this must, if we follow the certain and ascertained use of words, mean <i>the city of the sun</i>; i. e. Helio-
+=== END LEAF 325 ===

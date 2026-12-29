@@ -1,0 +1,34 @@
+=== LEAF 324 ===
+@@ cont | ? | ? | חֹרִי
+<p>Mount Seir (Gen. 14:6), afterwards expelled by the Edomites (Deu. 2:12, 22), Gen. 36:20—30.</p>
+<p>(2) [<i><span class="sp">Hori</span></i>], pr. n. of several men—(<i>a</i>) Gen. 36:22.—(<i>b</i>) Nu. 13:5.</p>
+@@ new | ? | ? | חֲרֵי יוֹנִים
+<p><b>חֲרֵי יוֹנִים</b> for <b>חֶרְאֵי יוֹנִים</b> (from the root חָרָא), <i><span class="sp">doves' dung</span></i>, 2 Ki. 6:25 כתיב. This may be taken in its proper sense, for it is not incredible that men oppressed by long-continued famine should have eaten doves' dung; (compare Celsii Hierob. ii. p. 32; Rosenmüller ad Bocharti Hieroz. ii. p. 582); but it is not less probable that this name should be applied to some kind of vegetable food, just as in Arabic the herb Kali is called <i><span class="sp">sparrows' dung</span></i> (حرو العصافير), and in the shops of the chymists [in Germany] assa fœtida is called Teufelsdreck. See Bochart, Hieroz. ii. page 44, seq.; comp. however Celsius, loc. cit., who rightly shews that Bochart has erred in saying that the Arabs are in the habit of calling fried beans, doves' and sparrows' dung. In קרי 2 Ki. loc. cit. is דִּבְיוֹנִים, which see.</p>
+@@ new | ? | ? | חָרִיט
+<p><b>חָרִיט</b> m. pr. <i><span class="sp">something turned</span></i> or <i><span class="sp">carved</span></i> (from the root חָרַט); specially a <i><span class="sp">conical pouch</span></i> or <i><span class="sp">purse</span></i>, 2 Ki. 5:23; Isa. 3:22. Arabic خَرِيطَةٌ. Compare Schrœderus, De Vestitu Mulierum Heb. c. 17.</p>
+@@ new | ? | ? | חָרִיף
+<p><b>חָרִיף</b> (Arabic خَرِيفٌ “<span class="sp">autumnal showers</span>,” from חָרַף autumn), [<i><span class="sp">Hariph</span></i>], pr. n. of a man, Neh. 7:24; 10:20. Instead of this, there occurs in Ezr. 2:18, יוֹרָה (also signifying autumnal showers).</p>
+@@ new | ? | ? | חָרִיץ
+<p><b>חָרִיץ</b> (a verbal noun, from the root חָרַץ to cut, to sharpen).</p>
+<p>(1) <i>a <span class="sp">cutting</span>, <span class="sp">piece cut off</span></i>, τμῆμα. 1 Sam. 17:18, עֲשֶׂרֶת חֲרִצֵי הֶחָלָב “ten cuttings of (thickened) milk (or of soft cheese).” LXX. τρυφαλίδες, i. e. according to Hesychius, τμήματα τοῦ ἁπαλοῦ τυροῦ. Vulg. <i>decem formellæ casei</i>. Arab. كَرِيص (خ being changed into ك) soft cheese.</p>
+<p>(2) <i><span class="sp">sharpened</span></i>, i. q. חָרוּץ No. 2. Specially of a sharp threshing instrument, 2 Sam. 12:31; 1 Chr. 20:3.</p>
+@@ new | ? | ? | חָרִישׁ
+<p><b>חָרִישׁ</b> (from the root חָרַשׁ) m. <i><span class="sp">plowing</span></i>, 1 Sam. 8:12, <i><span class="sp">plowing time</span></i>, ἀροτός, Gen. 45:6; Ex. 34:21.</p>
+@@ new | ? | ? | חֲרִישִׁי
+<p><b>חֲרִישִׁי</b> adj. <i><span class="sp">silent</span>, <span class="sp">quiet</span></i>; hence <i><span class="sp">hot</span></i>, spoken of the east wind, Jon. 4:8.</p>
+@@ new | ? | ? | חָרַךְ
+<p><b>חָרַךְ</b> a root, ἅπαξ λεγόμ. Pro. 12:27, prob. <span class="sc">to burn, to singe</span> (like Chald. חֲרַךְ and Arab. حَرَقَ), hence <i>to roast flesh</i>. Prov. loc. cit., לֹא־יַחֲרֹךְ רְמִיָּה צֵידוֹ “the slothful man will not roast his prey,” i. e. the lazy man will always be in want of wished-for gain; for nothing is to be procured without labour, der Träge brät kein Wildpret. רְמִיָּה for אִישׁ ר׳. LXX. οὐκ ἐπιτεύξεται θήραν, pursues not prey. Chald. and Syr. יְסַפְסֵק will take, will catch; but all these translators appear only to have given the sense freely. The signification of taking is indeed <i>doubtful</i>, unless the idea be connected with חֲרָכִים. C. B. Michaëlis interprets, <i>will catch in a net</i>, making it thus, denom. from חֲרָכִים net-work, lattice. [To this Gesenius accedes in Thes.]</p>
+@@ new | ? | ? | חֲרַךְ
+<p><b>חֲרַךְ</b> Chald. <i>to <span class="sp">burn</span>, to <span class="sp">singe</span></i>, i. q. Arab. حَرَقَ.</p>
+<p><span class="sc">Ithpael</span>, אִתְחָרַךְ <i>to be <span class="sp">singed</span></i>, Dan. 3:27.</p>
+@@ new | ? | ? | חֲרָכִים
+<p><b>חֲרָכִים</b> m. <i><span class="sp">lattices of windows</span></i>, properly <i>a <span class="sp">net</span>, <span class="sp">net-work</span></i>, Cant. 2:9. LXX. δίκτυα. (Chaldee חֲרָכָא a window.)</p>
+@@ new | ? | ? | חָרַל
+<p><b>חָרַל</b> see חָרוּל [given as an unused root in Thes.].</p>
+@@ new | ? | ? | חָרַם
+<p><b>חָרַם</b> unused in Kal, properly <span class="sc">to shut up</span> (comp. חֶרֶם a net, No. 1.)—</p>
+<p>(1) specially <i>to <span class="sp">shut in</span>, to <span class="sp">contract the nose</span></i> (comp. חָסַם). Hence part. חָרוּם Levit. 21:18, <i><span class="sp">drawn in</span>, or <span class="sp">depressed at the nose</span></i>. Vulg. <i>naso parvo</i>. Arab. خَرَمَ and خَزَمَ to bore through the cartilage between the nostrils of a camel and put in a ring, properly to draw down the nose.</p>
+<p>(2) <i>to <span class="sp">prohibit to common use</span>; to <span class="sp">consecrate to God</span></i> (opp. to חִלֵּל). Arabic حَرَمَ to prohibit, especially to common use. II. to render sacred. IV. to devote. حَرَمٌ a sacred place, adytum, also women's apartment [<i>Haram</i>]. Æth. ሐረመ፡ to account unlawful, አሕረመ፡ to forbid, to prohibit. See <span class="sc">Hiphil</span>.</p>
+<p><span class="sc">Hiphil</span>, הֶחֱרִים—(1) <i>to <span class="sp">consecrate</span>, to <span class="sp">devote</span></i> (Æth. አሕረመ፡ to lay under a curse) to God, so that it could not be redeemed, Lev. 27:28, 29; Mic. 4:13. In the wars of extermination against the Canaanites, cities were thus devoted, so that when they were taken, both man and beast were one and all destroyed, and the city itself razed. Hence—</p>
+<p>(2) <i>to <span class="sp">extirpate</span>, to <span class="sp">destroy utterly</span></i>, cities (Luth. <i>verbannen</i>), Deut. 2:34; 3:6; 7:2; 20:17; Josh. 8:26; 10:28, 37; 11:21; 1 Sam. 15:3, seq.; Isaiah 34:2; 37:11. There is sometimes added לְפִי חֶרֶב Josh. 11:12; 1 Sa. 15:8. The phrase הֶחֱרִים אַחֲרֵי פ׳ Jer. 50:21, seems to denote an enemy pursuing after those who are to be destroyed (comp. בִּעֵר אַחֲרֵי 1 Ki. 14:10; 21:21). Poetically, God himself is said to</p>
+=== END LEAF 324 ===
