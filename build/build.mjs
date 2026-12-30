@@ -1225,6 +1225,20 @@ async function main() {
   await write('/search.json', JSON.stringify(all.map((l) => ({
     id: l.id, u: l.url, p: l.passage, h: l.heading !== l.passageRaw ? l.heading : '', s: l.series, ss: l.seriesSlug, d: l.date,
   }))));
+  // The same two lists in every other language (Dick, Dec 30, 2026): passage, heading and series as that reader sees them,
+  // with the English passage (pe) and heading (he) kept for working out verse ranges and for searches typed in English.
+  for (const { code } of LANGS) {
+    if (code === 'en') continue;
+    const P = prefix(code);
+    await write(P + '/series.json', JSON.stringify(lib.series.map((s, i) => ({
+      slug: s.slug, title: serName(code, s.slug, s.title), order: s.order, n: s.lessons.length, current: i === 0,
+    }))));
+    await write(P + '/search.json', JSON.stringify(all.map((l) => {
+      const has = l.tr && l.tr[code], he = l.heading !== l.passageRaw ? l.heading : '';
+      return { id: l.id, u: l.url, p: has ? trMain(l, code) : trPassage(code, l.passage), h: has ? trHeading(l, code) : he,
+        s: serName(code, l.seriesSlug, l.series), ss: l.seriesSlug, d: l.date, pe: l.passage, he };
+    })));
+  }
 
   // The Android app's content feed (/app/v1/, see build/app-feed.mjs and docs/app-feed.md).
   await writeAppFeed({ out: OUT, root: ROOT, lib, all, linkRefs, trMain, trHeading, enBooks: RHWPop.en });

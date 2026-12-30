@@ -43,10 +43,13 @@
     return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : '';
   }
 
+  var PRE = (/^\/[a-z]{2}(?:-[a-z]{2})?(?=\/)/.exec(location.pathname) || [''])[0];   // '/es', '/zh-tw' … on that language's pages
   var indexPromise = null;
   function lessonIndex() {
     if (!indexPromise) {
-      indexPromise = fetch('/search.json').then(function (r) { return r.json(); })
+      var en = function () { return fetch('/search.json').then(function (r) { return r.json(); }); };
+      // each language has its own list (passages, headings and series in that language)
+      indexPromise = (PRE ? fetch(PRE + '/search.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(en) : en())
         .catch(function (e) { indexPromise = null; throw e; });
     }
     return indexPromise;
@@ -172,13 +175,13 @@
         if (q.value.trim().toLowerCase() !== term) return;
         var words = term.split(/\s+/);
         var hits = all.filter(function (l) {
-          var hay = (l.p + ' ' + l.h + ' ' + l.s + ' ' + prettyDate(l.d)).toLowerCase();
+          var hay = (l.p + ' ' + l.h + ' ' + l.s + ' ' + (l.pe || '') + ' ' + (l.he || '') + ' ' + prettyDate(l.d)).toLowerCase();
           return words.every(function (w) { return hay.indexOf(w) >= 0; });
         }).slice(0, 80);
         grid.style.display = 'none';
         results.innerHTML = hits.length
           ? '<ul class="card lesson-list" style="margin-bottom:10px">' + hits.map(function (l) {
-            return '<li><a class="lesson-row" href="' + esc(l.u) + '"><span class="date">' + esc(prettyDate(l.d, true)) + '</span>' +
+            return '<li><a class="lesson-row" href="' + esc((l.pe ? PRE : '') + l.u) + '"><span class="date">' + esc(prettyDate(l.d, true)) + '</span>' +
               '<span class="title"><span class="series-name">' + esc(l.s) + '</span><strong>' + esc(l.p) + '</strong>' +
               (l.h && l.h !== l.p ? ' <span>— ' + esc(l.h) + '</span>' : '') + '</span><span class="arrow" aria-hidden="true">→</span></a></li>';
           }).join('') + '</ul>'

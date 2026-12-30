@@ -79,7 +79,7 @@ self.addEventListener('fetch', (event) => {
     if (/^\/study\/[a-z0-9]+\/[1-3]?[A-Z][a-z]{1,2}\.json$/.test(p)) { event.respondWith(staleWhileRevalidate(req, DATA, true)); return; }
     if (p.startsWith('/study/fonts/')) { event.respondWith(cacheFirst(req, FONTS)); return; }
     if (p.startsWith('/study/audio/')) { event.respondWith(audio(req)); return; }
-    if (/^\/(lessons|series|resources|l)\//.test(p) || p === '/search.json' || p === '/series.json') {
+    if (/^(\/[a-z]{2}(-[a-z]{2})?)?\/(lessons|series|resources|l)\//.test(p) || /^(\/[a-z]{2}(-[a-z]{2})?)?\/(search|series)\.json$/.test(p)) {
       event.respondWith(networkFirst(req, LESSONS, 5000)); return;
     }
     // the outline site's hashed assets never change under the same URL; the Study Tools' ?v= stamps aren't hashes
