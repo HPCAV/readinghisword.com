@@ -1,0 +1,41 @@
+=== LEAF 336 ===
+@@ new | ? | ? | טָבְאַל
+<p><b>טָבְאַל</b> in pause <b>טָבְאֵל</b> (“the <span class="sp">goodness of God</span>,” or, “<span class="sp">God is good</span>.” Syriac form for טוֹבְאֵל comp. טָבְרִמּוֹן, טוֹבִיָּה), [<i>Tabeal</i>, <i>Tabeel</i>], pr. n. Syriac—(1) of an unknown person, whose son the Syrians and Ephraimites intended to place on the throne of Jerusalem, Isa. 7:6. See my Commentary on this place.—(2) of a Persian governor in Samaria, Ezr. 4:7.</p>
+@@ new | ? | ? | טָבַב
+<p><b>טָבַב</b> an unused root. Syriac ܛܰܒ Aph. i. q. Hebr. דָּבַב No. 2, also, in a good sense, to spread a good report. Hence טָבַת.</p>
+@@ new | ? | ? | טְבוּלִים
+<p><b>טְבוּלִים</b> m. plur. <i><span class="sp">head-bands, tiaras, turbans</span></i>, Eze. 23:15. Commonly derived from טָבַל to dip, to which corresponds Arab. طمل to die. I prefer taking it from Æthiop. ጠብለለ ፡ to twist round, to twist round with bands.</p>
+@@ new | ? | ? | טַבּוּר
+<p><b>טַבּוּר</b> m. <i><span class="sp">lofty place, summit</span></i>, from the root טָבַר i. q. צָבַר. Jud. 9:37, יוֹרְדִים מֵעִם טַבּוּר הָאָרֶץ (verse 36, רָאשֵׁי הֶהָרִים) “they come down from the <span class="sp">height of</span> the land.” Eze. 38:12, יֹשְׁבֵי עַל־טַבּוּר הָאָרֶץ “who dwell in the <span class="sp">height of the earth</span>,” i. e. the holy land; which the Hebrews considered to be more lofty than other countries; comp. הָרֵי יִשְׂרָאֵל Eze. 6:2; 33:28; 35:12; 38:8. To this correspond Sam. ࠈࠁࠓ Æth. ደብር ፡ a mountain. LXX., Vulg., translate טַבּוּר <i>umbilicus</i>, as though it were the summit of the belly. Compare Talmud טִיבּוּר the navel.</p>
+@@ new | ? | ? | טָבַח
+<p><b>טָבַח</b> —(1) <span class="sc">to kill</span> (cattle), Ex. 21:37; specially for food, 1 Sa. 25:11; Prov. 9:2. As to killing in sacrifice, the cognate verb זָבַח is used, which see. (Æth. ጠብሐ ፡ to kill, to cut the throat. Arab. طَبَخَ to cook, to roast, compare אֲבַטִּיחִים.)</p>
+<p>(2) <i>to <span class="sp">kill</span>, to <span class="sp">slay men</span></i>, Ps. 37:14; Lam. 2:21; Eze. 21:15.</p>
+<p>Derivatives, מִטְבֵּחַ and the following words—</p>
+@@ new | ? | ? | טַבָּח
+<p><b>טַבָּח</b> m. <i>a <span class="sp">slayer</span></i>, hence—</p>
+<p>(1) <i><span class="sp">a cook</span></i>, 1 Sa. 9:23, 24. Arab. طَبَّاخٌ id.</p>
+<p>(2) <i><span class="sp">an executioner</span></i>, hence <i>one of the king's guard</i>, whose business it was in the East to inflict capital punishments. רַב־טַבָּחִים 2 Ki. 25:8, seq.; Jer. 39:9, seq.; and שַׂר־הַטַּבָּחִים Gen. 37:36; 39:1; 40:3, 4; 41:10, 12, “the <span class="sp">captain of the executioners</span>,” i. e. of the body guard; pretty much the same as the <i>Kapijji-Pasha</i> of the modern Turkish court. [“In Egypt he had a public prison in his house, Genesis 40:3; in Babylon, Nebuzaradan who held this office, commanded also a part of the royal army, Jer. 39:13; 52:15.” Ges. add.]</p>
+@@ new | ? | ? | טַבָּח
+<p><b>טַבָּח</b> Chald. i. q. Hebr. No. 2, <i><span class="sp">an executioner</span></i>, hence <i>one of the king's guard</i>, Dan. 2:14.</p>
+@@ new | ? | ? | טֶבַח
+<p><b>טֶבַח</b> m. suff. טִבְחִי.—</p>
+<p>(1) <i>a <span class="sp">slaying</span> of cattle</i>, Prov. 7:22; Isa. 53:7; also <i><span class="sp">slaughter</span> of men</i>, Isa. 34:2, 6; Jer. 48:15; 50:27.</p>
+<p>(2) <i><span class="sp">slain beasts</span>, <span class="sp">banquets</span> so prepared</i>, Prov. 9:2; Gen. 43:16; compare זֶבַח No. 1.</p>
+<p>(3) [<i>Tebah</i>], pr. n. of a son of Nahor, Genesis 22:24.</p>
+@@ new | ? | ? | טַבָּחָה
+<p><b>טַבָּחָה</b> f. <i><span class="sp">a cook</span></i>, 1 Sa. 8:13.</p>
+@@ new | ? | ? | טִבְחָה
+<p><b>טִבְחָה</b> f. i. q. masc. טֶבַח—(1) <i>a <span class="sp">slaying</span> of cattle, <span class="sp">slaughter-house</span></i>, Ps. 44:23; Jer. 12:3.</p>
+<p>(2) <i><span class="sp">slain beasts</span>, and <span class="sp">banquets</span> prepared from their flesh</i>, 1 Sa. 25:11.</p>
+@@ new | ? | ? | טִבְחַת
+<p><b>טִבְחַת</b> [<i>Tibhath</i>], pr. n. of a town in Syria, 1 Ch. 18:8, which in the parallel passage, 2 Sa. 8:8, is written בֶּטַח; see this latter word.</p>
+@@ new | ? | ? | טָבַל
+<p><b>טָבַל</b> fut. יִטְבֹּל <span class="sc">to dip, to dip in, to immerse</span>, followed by an acc. of the thing, and בְּ before the liquid, Genesis 37:31; Lev. 9:9; Deu. 33:24; Job 9:31; Ruth 2:14; also without an acc. Exod. 12:22; 2 Ki. 8:15. Intrans. <i>to <span class="sp">immerse oneself</span></i>. 2 Ki. 5:14, “he went down וַיִּטְבֹּל בַּיַּרְדֵּן שֶׁבַע פְּעָמִים and <span class="sp">dipped himself</span> in the Jordan seven times.” (Chald. טְבַל, Arab. طمل id.)</p>
+<p><span class="sc">Niphal</span>, pass. Josh. 3:15.</p>
+<p>Hence טְבוּלִים and—</p>
+@@ new | ? | ? | טְבַלְיָהוּ
+<p><b>טְבַלְיָהוּ</b> (“whom <span class="sp">Jehovah has immersed</span>,” i. e. “purified”), [<i>Tebaliah</i>], pr. n. masc., 1 Chr. 26:11.</p>
+@@ new | ? | ? | טָבַע
+<p><b>טָבַע</b> —(1) properly <span class="sc">to sink, to press in</span> to any soft material such as clay, hence <i>to <span class="sp">impress</span> a seal, to <span class="sp">seal</span></i>. (Arab. طَبَعَ), whence טַבַּעַת a seal. (Kindred is צָבַע, صَبَغَ to dip into, to immerse, Æth. ጠምዐ ፡ id., also טָבַל. The primary syllable is טב, which has also in the languages connected with the German, the signification of <i>depth</i> and <i>dipping</i>; compare Goth. <i>diup</i>, Germ. deep, tief; also doufan, taufen, stippen, Ital. <i>tuffare</i>. In Gr. δύπτω, and by a softening of the labial, δεύω, besides, with the letters transposed, βαθύς, βυθός. Compare Adelung, iv. 544.)</p>
+<p>(2) intrans. <i>to <span class="sp">sink</span>, to be <span class="sp">dipped, plunged</span></i>, as in clay, a ditch, followed by בְּ. Psa. 9:16; 69:3, 15; Jer. 38:6; Lam. 2:9, טָבְעוּ בָאָרֶץ שְׁעָרֶיהָ “her gates are <span class="sp">sunk into</span> the earth.” Figuratively, 1 Sa. 17:49,</p>
+=== END LEAF 336 ===

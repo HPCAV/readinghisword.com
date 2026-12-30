@@ -1,0 +1,40 @@
+=== LEAF 337 ===
+@@ cont | ? | ? | טָבַע
+<p>וַתִּטְבַּע הָאֶבֶן בְּמִצְחוֹ “and the stone <span class="sp">sank</span> (i. e. was infixed) in his forehead.”</p>
+<p><span class="sc">Pual</span> i. q. <span class="sc">Kal</span> No. 2, Ex. 15:4.</p>
+<p><span class="sc">Hophal</span> id., Jer. 38:22; used of foundations of the earth, the mountains, Job 38:6, Prov. 8:25.</p>
+@@ new | ? | ? | טַבַּעַת
+<p><b>טַבַּעַת</b> plur. טַבָּעוֹת constr. טַבְּעוֹת f.</p>
+<p>(1) <i>a <span class="sp">seal</span>, a <span class="sp">seal-ring</span></i>, Gen. 41:42; Est. 3:10; see the root טָבַע No. 1.</p>
+<p>(2) <i>a <span class="sp">ring</span></i> of any sort, although without a seal, e. g. the rings with which the curtains of the holy tabernacle were joined together, Exod. 35:22, seq.; 37:3, seq.</p>
+@@ new | ? | ? | טַבָּעוֹת
+<p><b>טַבָּעוֹת</b> (“<span class="sp">rings</span>”), [<i>Tabaoth</i>], pr. n. m., Ezra 2:43.</p>
+@@ new | ? | ? | טָבַר
+<p><b>טָבַר</b> an unused root, prob. i. q. צָבַר <i>to <span class="sp">heap up</span></i>, hence טַבּוּר which see.</p>
+@@ new | ? | ? | טַבְרִמּוֹן
+<p><b>טַבְרִמּוֹן</b> (for טֹב לְרִמּוֹן, “who pleases Rimmon” [“for טָב רִמּוֹן Rimmon is good”], as to רִמּוֹן the Syrian Idol, see that word), [<i>Tabrimmon</i>], pr. n. of the father of Benhadad, king of Syria, 1 Ki. 15:18.</p>
+@@ new | ? | ? | טַבַּת
+<p><b>טַבַּת</b> (perhaps i. q. Syriac ܛܒܝܐ “renowned”), [<i>Tabbath</i>], pr. n. of a town situated near Abel-Meholah, in the tribe of Ephraim, Jud. 7:22.</p>
+@@ new | ? | ? | טֵבֵת
+<p><b>טֵבֵת</b> the tenth Hebrew month; from the new moon in January to that in February, Est. 2:16. “The tenth month which is called by the Hebrews Tebeth, and by the Egyptians Τύβι (in la Croze Τώβι; in Cod. Vienn. Τήβι. Arabic طوبة), by the Romans January.” Jerome, on Eze. 39:1. But the Egyptian month now mentioned, extended from the 20th of December, to the 20th of January.</p>
+@@ new | ? | ? | טָהוֹר
+<p><b>טָהוֹר</b> adj., constr. טְהָר sometimes טְהָר־ Job 17:9; Prov. 22:11 [separated in Thes., see טֹהַר], <i><span class="sp">pure</span></i>, specially—(<i>a</i>) <i><span class="sp">clear</span></i>, opp. to filthy (as to a garment), Zech. 3:5.—(<i>b</i>) <i><span class="sp">unmixed, unalloyed</span></i>, e. g. as of gold, Exod. 25:11, seq.; 28:36.—(<i>c</i>) in a Levitical sense, as opposed to unclean, polluted, Levit. 13:17; hence applied to animals used in food, Gen. 7:2; 8:20.—(<i>d</i>) in a moral sense, Ps. 12:7; 19:10; 51:12, לֵב טָהוֹר “a <span class="sp">pure</span> heart;” Job 14:4.</p>
+<p>Subst. <i><span class="sp">purity</span></i>, Pro. 22:11.</p>
+@@ new | ? | ? | טָהֵר
+<p><b>טָהֵר</b> fut. יִטְהַר—(1) <span class="sc">to shine, to be bright</span>, like the kindred roots צָהַר, זָהַר. [“Syr. ܛܗܪ noon, Ch. טִיהֲרָא id.”] Hence טֹהַר No. 1, טָהֳרָה.</p>
+<p>(2) <i>to <span class="sp">be</span>, or to become <span class="sp">clean</span></i>, or <i><span class="sp">pure</span></i>—(<i>a</i>) in a physical sense (as opposed to the filth of leprosy), 2 Ki. 5:12, 14.—(<i>b</i>) in a Levitical sense, opp. to טָמֵא Lev. 11:32; 12:8; 13:6, 34, 58.—(<i>c</i>) in a moral sense, Job 4:17; Pro. 20:9. (Arab. طَهُرَ to be pure, clean, specially from the catamenia; cogn. ظَهَرَ to be manifest, to be conspicuous. Æthiop. አጥሀረ: to purify, to wash one's self in water.)</p>
+<p><span class="sc">Piel</span> טִהַר, fut. יְטַהֵר—(1) <i>to <span class="sp">purify</span>, to <span class="sp">cleanse</span></i>, [whether physically or Levitically, or spiritually,] as a land from dead bodies, Ezek. 39:12, 16; from the pollution of idols, Eze. 37:23; the temple from filth, 2 Ch. 29:15, 16; 34:8; the sky from clouds, Job 37:21; men from sins, like metal from dross, Mal. 3:3.</p>
+<p>(2) <i>to declare some one or something <span class="sp">clean</span></i>—(<i>a</i>) in a Levitical sense, Levit. 13:6, seq.; 14:7; 16:19.—(<i>b</i>) in a moral sense, Ps. 51:4.</p>
+<p><span class="sc">Pual</span>, <i>to be <span class="sp">cleansed</span></i> [“part. fem.”], Eze. 22:24.</p>
+<p><span class="sc">Hithpael</span> הִטַּהֵר and הִטָּהֵר <i>to <span class="sp">cleanse one's self</span></i>, Gen. 35:2; Lev. 14:4, seq.; Num. 8:7; Ezr. 6:20; Neh. 12:30; 13:22.</p>
+<p>The derivatives follow, except טָהוֹר.</p>
+@@ new | ? | ? | טֹהַר
+<p><b>טֹהַר</b> m.—(1) <i><span class="sp">brightness, purity</span></i> of the air, or heaven, Ex. 24:10.</p>
+<p>(2) <i><span class="sp">purification</span></i>, Lev. 12:4, 6.</p>
+<p>[“<b>טֹהַר</b> (with Cholem pure) const. טְהָר־ i. q. טֹהַר m. <i><span class="sp">purity</span></i>, Job 17:9; Pro. 22:11, ק׳.”]</p>
+@@ new | ? | ? | טָהָר
+<p><b>טָהָר</b> m. <i><span class="sp">splendour, brightness, majesty</span></i>; compare the root No. 1. Ps. 89:45, הִשְׁבַּתָּ מִטְּהָרוֹ “thou hast made his <span class="sp">brightness</span> (or majesty) to cease.” The verb הִשְׁבִּית with מִן following, is to be found Eze. 34:10; and in the same manner this passage may properly be rendered, “thou hast made to cease, that his brightness should be no more;” or, as I should prefer to take it, it is a pregnant construction for, “thou hast made to cease (and takest away) from his brightness.” But as nouns of the form טָהָר are of uncertain authority, the learned may enquire whether the Sh'va should not be transposed, and thus we should have מִטְהָרוֹ, from the common word טֹהַר. This appears to me now more suitable than that which I formerly supposed (Lehrg. page 87), following Aben Ezra and Kimchi, regarding Dagesh in this word to be euphonic, and מ to be formative; so that מִטְּהָרוֹ or מִטָּהֳרוֹ (as it is found in some copies) would be for מִטְהָרוֹ, from the noun מִטְהָר. [The pointing of this word varies in different copies. See De Rossi.]</p>
+@@ new | ? | ? | טָהֳרָה
+<p><b>טָהֳרָה</b> fem.—(1) <i><span class="sp">purity of heart</span></i>, 2 Ch. 30:19.</p>
+<p>(2) <i><span class="sp">purification, cleansing</span></i>, Lev. 13:35; 14:2. דְּמֵי טָהֳרָה “blood of <span class="sp">purification</span>”—from which a woman who had been delivered of a child is to be cleansed, Lev. 12:4, 5.</p>
+=== END LEAF 337 ===

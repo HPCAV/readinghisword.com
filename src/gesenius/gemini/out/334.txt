@@ -1,0 +1,35 @@
+=== LEAF 334 ===
+@@ cont | ? | ? | חָתַם
+<p>(2) <i>to <span class="sp">complete</span></i> (like Arab. ختم to mark with a sign of conclusion, <i>finis</i>, to finish). Daniel 9:24, לַחְתֹּם חָזוֹן וְנָבִיא “until the predictions of the prophets be fulfilled,” [too loose a rendering of the Hebrew].</p>
+<p><span class="sc">Niphal</span> pass. of No. 1, <i>to be <span class="sp">sealed</span></i>, Est. 3:12; 8:8.</p>
+<p><span class="sc">Piel</span>, <i>to <span class="sp">shut</span></i> (see under Kal No. 1), followed by לְ as though it were, to put a barrier, to set a lock on something. Job 24:16, יוֹמָם חִתְּמוּ־לָמוֹ “in the day they hide themselves,” properly “they shut up an enclosure around themselves.”</p>
+<p><span class="sc">Hiphil</span>, i. q. Piel, once occurs, Lev. 15:3, אוֹ הֶחְתִּים בְּשָׂרוֹ מִזּוֹבוֹ “whether he stop his flesh from flowing,” i. e. the passage be so stopped that the issue cannot run freely.</p>
+<p>Derivatives חוֹתָם, חֹתֶמֶת.</p>
+@@ new | ? | ? | חֲתַם
+<p><b>חֲתַם</b> Ch. i. q. Heb. <i>to <span class="sp">seal</span></i>, Dan. 6:18.</p>
+@@ new | ? | ? | חֹתָם
+<p><b>חֹתָם</b> see חוֹתָם a <i>seal</i>.</p>
+@@ new | ? | ? | חֹתֶמֶת
+<p><b>חֹתֶמֶת</b> f. id. Gen. 38:25.</p>
+@@ new | ? | ? | חָתַן
+<p><b>חָתַן</b> (1) <span class="sc">to give one's daughter in marriage</span> (verheyrathen). Hence part. Kal חֹתֵן <i>a <span class="sp">father-in-law</span></i>, <i>the <span class="sp">wife's father</span></i> (a husband's father is called חָם), who gives his daughter in marriage. חֹתֵן מֹשֶׁה the father-in-law of Moses, Ex. 18:1; Jud. 19:4, seq. Fem. חֹתֶנֶת <i>a <span class="sp">mother-in-law, wife's mother</span></i>. Deu. 27:23.</p>
+<p>(2) to take in marriage, heyrathen. Hence חָתָן, חֲתֻנָּה.</p>
+<p><span class="sc">Hithpael</span>, <i>to give daughters in marriage to one another</i>, [“to give or receive a daughter in marriage”]; <i>to <span class="sp">join affinity</span></i>, followed by אֵת, with any one, Gen. 34:9; 1 Ki. 3:1; בְּ Deut. 7:3; Josh. 23:12; 1 Sam. 18:22, 23, 26, 27; Ezr. 9:14; לְ 2 Ch. 18:1. (Arab. ختن Conj. III. id., خَتَنٌ a son-in-law, connection by marriage [“father-in-law”].) [“Further this root signifies, Conj. I. to circumcise an infant; خِتَانٌ circumcision, place of circumcision مَخْتُونٌ ,خَتِينٌ a circumcised infant. These significations are shown to be joined together by a common bond, not only by Ex. 4:25 (see below in חָתָן) but also by ختن Conj. I. to provide a nuptial feast, or a feast at the circumcision of an infant, خِتَانٌ ,خَتْنٌ a feast at a circumcision. The primary and genuine meaning may be <i>to cut off, to circumcise</i>, another trace of which is in ختن to diminish, خَتْنٌ a cutting off (comp. the roots קָטַן, חָתַךְ, and others which begin with the syllable <i>kat</i>); and then the word used for the festival of circumcision was applied to that of a marriage.” Thes.]</p>
+@@ new | ? | ? | חָתָן
+<p><b>חָתָן</b> m. he who takes any one's daughter in marriage, Gr. γαμβρός, hence with regard to the bride—</p>
+<p>(1) <i>a <span class="sp">bridegroom</span></i>, Ps. 19:6; Isaiah 62:5. It is not easy to explain now in what sense the new-born child, Ex. 4:25, should, when circumcised, have been called by its mother חֲתַן דָּמִים <i><span class="sp">bridegroom of blood</span></i> [see note above]. It seems to me that in this metaphorical appellation is contained a comparison of circumcision, as the sign of the covenant between God and the new-born child (Gen. 17:10, 13), with marriage; and for the same reason the Arabic verb ختن <i>to contract affinity</i>, has also the signification of circumcising, no doubt a secondary sense, derived from the former. [But see above]. Aben Ezra says, “It is customary for women to call a son when he is circumcised, bridegroom.” Those who apply these words to Moses and not to the child, seem to have made a great mistake; see the observations of Pococke in Not. Miscell. ad portam Mosis, p. 52 Rosenm. on Ex. loc. cit.</p>
+<p>(2) with regard to parents, <i>a <span class="sp">son-in-law</span></i>, Gen. 19:12; Jud. 15:6.</p>
+<p>(3) <i>a <span class="sp">connection by marriage</span></i>, 2 Ki. 8:27.</p>
+@@ new | ? | ? | חֲתֻנָּה
+<p><b>חֲתֻנָּה</b> f. <i><span class="sp">marriage, nuptials</span></i>, Cant. 3:11.</p>
+@@ new | ? | ? | חָתַף
+<p><b>חָתַף</b> i. q. חָטַף <span class="sc">to seize, to ravin</span>, as a lion, Job 9:12. Hence—</p>
+@@ new | ? | ? | חֶתֶף
+<p><b>חֶתֶף</b> m. <i>prey</i>, used poet. for אִישׁ חֶתֶף <i><span class="sp">a robber</span></i> (like הֵלֶךְ for אִישׁ הֵלֶךְ 2 Sa. 12:4), Pro. 23:28.</p>
+@@ new | ? | ? | חָתַר
+<p><b>חָתַר</b> fut. יַחְתֹּר <span class="sc">to break</span> or <span class="sc">dig through</span> a wall, followed by בְּ Eze. 8:8; 12:5, 7; with an acc. חָתַר בָּתִּים (the thief) breaks through houses, breaks into them, Job 24:16; <i>to <span class="sp">break through into</span></i>, Am. 9:2, אִם־יַחְתְּרוּ בִשְׁאוֹל “if they break through into Hades.” Metaph. <i>to <span class="sp">break through</span></i> the waves in rowing, <i>to row</i>. Absol. Jon. 1:13.</p>
+<p>Derivative, מַחְתֶּרֶת.</p>
+@@ new | ? | ? | חָתַת
+<p><b>חָתַת</b>—(1) prop. <span class="sc">to break</span> (kindred to other onomatopoetic roots, כָּתַת, פָּתַת; כָּתַשׁ, פָּתַשׁ, هَدَّ), see Niphal, Piel, Hiphil. In Kal only—</p>
+<p>(2) intrans. <i>to be <span class="sp">broken</span></i>, specially <i>to be <span class="sp">broken down with fear</span>, to be <span class="sp">confounded</span></i>. (Many verbs which signify breaking are applied to fear, as שָׁבַר Job 41:16; Arab. فَرَقَ, כَسَرَ, هَدَّ Schult. Opp. Min. p. 93. As those who are seized with great terror or fear</p>
+=== END LEAF 334 ===

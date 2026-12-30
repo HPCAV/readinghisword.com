@@ -1,0 +1,46 @@
+=== LEAF 333 ===
+@@ new | ? | ? | חִשֻּׁקִים
+<p><b>חִשֻּׁקִים</b> m. pl. <i>the <span class="sp">spokes</span> of a wheel, by which the nave and the rim are joined</i>, 1 Ki. 7:33.</p>
+@@ new | ? | ? | חָשַׁר
+<p><b>חָשַׁר</b> an unused root. Arabic حشر to gather together. Hence—</p>
+@@ new | ? | ? | חַשְׁרָה
+<p><b>חַשְׁרָה</b> or <b>חֲשְׁרָה</b> constr. חַשְׁרַת f. <i>the <span class="sp">gathering together, collection</span></i> of waters, poet. used of the clouds, 2 Sam. 22:12. In the parallel passage, Psa. 18:12, there is חֶשְׁכַת.</p>
+@@ new | ? | ? | חִשֻׁרִים
+<p><b>חִשֻׁרִים</b> masc. plur. <i><span class="sp">nave</span></i> of a wheel (Nabe des Rades), at which the spokes are <i><span class="sp">gathered together</span></i>, 1 Ki. 7:33.</p>
+@@ new | ? | ? | חָשַׁשׁ
+<p><b>חָשַׁשׁ</b> an unused root. Arab. حَشَّ is <i>to give hay for fodder</i>, but this is a denominative from حَشِيشٌ hay, dry grass; the primary signification is in Conj. IV. to be dried up, to be dry, perhaps properly, to be wrinkled (comp. קָשַׁשׁ, قَمَّ?). Hence—</p>
+@@ new | ? | ? | חֲשַׁשׁ
+<p><b>חֲשַׁשׁ</b> m. <i><span class="sp">dry grass, hay</span></i>. Isa. 5:24, חֲשַׁשׁ לֶהָבָה “<span class="sp">dry grass of flame</span>,” i. e. burning Isa. 33:11.</p>
+@@ new | ? | ? | חַת
+<p><b>חַת</b> (from חָתַת) with suff. חִתְּכֶם (Gen. 9:2).</p>
+<p>(1) adj. <i><span class="sp">broken</span></i> (as a bow), 1 Sam. 2:4; <i><span class="sp">confounded, fearful</span></i>, Jer. 46:5.</p>
+<p>(2) Subst. <i><span class="sp">fear, alarm</span></i>, Gen. 9:2; Job 41:25.</p>
+@@ new | ? | ? | חֵת
+<p><b>חֵת</b> (“<span class="sp">fear</span>,” “<span class="sp">terror</span>”) [<i>Heth</i>], pr. n. of a Canaanite, Gen. 10:15, progenitor of the Canaanitish nation bearing the same name [<i>Hittites</i>], sometimes called בְּנֵי חֵת Gen. 23:3, seq.; 25:10 (בְּנוֹת חֵת 27:46); sometimes חִתִּי plur. חִתִּים, inhabiting the neighbourhood of Hebron (Gen. 23:7); Gen. 15:20; Deu. 7:1; Josh. 1:4. מַלְכֵי הַחִתִּים 2 Kings 7:6, a name given to all the Canaanitish kings [?].</p>
+<p>[“Fem. חִתִּית Eze. 16:3, plur. חִתִּיּוֹת 1 Ki. 11:1, also בְּנוֹת חֵת Gen. 27:46.”]</p>
+@@ new | ? | ? | חָתָה
+<p><b>חָתָה</b> fut. יֶחְתֶּה <span class="sc">to take, to take hold of, to seize</span> (perhaps cogn. to חָתַף, whence by softening the third radical might be formed חָתַב and חָתוּ). It is once applied to a man, Ps. 52:7; elsewhere always, to fire or burning coals. Isaiah 30:14, לַחְתּוֹת אֵשׁ מִיָּקוּד “to <span class="sp">take away</span> fire from a hearth.” Prov. 6:27; 25:22, pregn. const. כִּי גֶחָלִים אַתָּה חֹתֶה עַל־רֹאשׁוֹ “for thou wilt <span class="sp">take</span> coals of fire (and heap them) on his head.” See under the word גֶּחָל.—Hence מַחְתָּה fire-pan, censer [and מִחְתָּה].</p>
+@@ new | ? | ? | חִתָּה
+<p><b>חִתָּה</b> (from חָתַת) f. <i><span class="sp">terror, fear</span></i>, Gen. 35:5.</p>
+@@ new | ? | ? | חִתּוּל
+<p><b>חִתּוּל</b> (from חָתַל) m. <i>a <span class="sp">bandage</span></i> for binding up a wound, Eze. 30:21.</p>
+@@ new | ? | ? | חַתְחַת
+<p><b>חַתְחַת</b> plur. חַתְחַתִּים adj. <i><span class="sp">timid, fearful</span></i>, Ecc. 12:5. Root חָתַת.</p>
+@@ new | ? | ? | חִתִּי
+<p><b>חִתִּי</b> see חֵת.</p>
+@@ new | ? | ? | חִתִּית
+<p><b>חִתִּית</b> (from חָתַת) f. <i><span class="sp">terror, alarm</span></i>, Eze. 32:23, 26. With suff. חִתִּיתָם <i>their <span class="sp">alarm</span></i>, i. e. that which they cause. Eze. 26:17.</p>
+@@ new | ? | ? | חָתַךְ
+<p><b>חָתַךְ</b> properly <span class="sc">to cut, to divide</span>, as in Ch. and Rabb. (cogn. to the roots which begin with קץ, קט, קש), hence <i>to <span class="sp">decree</span>, to <span class="sp">determine</span></i>.</p>
+<p><span class="sc">Niphal</span> pass. Dan. 9:24, “seventy weeks נֶחְתַּךְ עַל עַמְּךָ are <span class="sp">determined</span> (and shall come) upon thy people.” Theodor. and Gr. Venet. συνετμήθησαν τέτμηνται. LXX. ἐκρίθησαν.</p>
+@@ new | ? | ? | חָתַל
+<p><b>חָתַל</b> <span class="sc">to wrap up with bandages, to swaddle</span> a new-born child, Arab. ختل, properly, to cover, hence, to hide, to deceive.</p>
+<p><span class="sc">Pual</span> and <span class="sc">Hophal</span>, pass. Eze. 16:4.</p>
+<p>Derived nouns, חִתּוּל [and the following words]—</p>
+@@ new | ? | ? | חֲתֻלָּה
+<p><b>חֲתֻלָּה</b> f. <i>a <span class="sp">bandage</span>, a swaddling band</i>, Job 38:9.</p>
+@@ new | ? | ? | חֶתְלֹן
+<p><b>חֶתְלֹן</b> (“<span class="sp">a hiding-place</span>,” “<span class="sp">a place wrapped up</span>”), [<i>Hethlon</i>], pr. n. of a town situated in Syria of Damascus, Eze. 47:15; 48:1.</p>
+@@ new | ? | ? | חָתַם
+<p><b>חָתַם</b> fut. יַחְתֹּם—(1) <span class="sc">to seal, to seal up, to set a seal upon</span>. A kindred root to other verbs of shutting, as עָצַם, אָטַם, חָטַם. Arab. خَتَمَ id. Conj. IV. to lock up. The general sense of shutting is also found in some forms of the Æthiopic root ኀተመ: see Ludolph, p. 282. Construed absol. Jer. 32:10, 44; followed by בְּ of the signet ring, 1 Ki. 21:8; Est. 8:8; with an accus. Isa. 8:16, חֲתוֹם תּוֹרָה “<span class="sp">seal up</span> the oracle” [rather, the law]; also בְּעַד Job 9:7 (compare בְּעַד No. 3), and בְּ Job 37:7, בְּיַד כָּל־אָדָם יַחְתּוֹם “he <span class="sp">seals up</span> the hand of every man,” i. e. restrains them from labour, hinders them from using their hands. Job 33:16, בְּמֹסָרָם יַחְתֹּם properly “he <span class="sp">seals up</span> their instruction,” i. e. instructs them privately. (In this sense it answers to the Arab. خَتَمَ followed by بِ to reveal to some one; see Schult. ad h. l.) Part. pass. חָתוּם <i><span class="sp">sealed up</span></i>, Cant. 4:12; Job 14:17. The ancients were accustomed to put a seal on many things for which we use a lock (Lips. ad Tac. Annal. ii. 2; Salmas. Exercitatt. cap. 45), Cant. loc. cit.; compare Daniel 6:18; Matt. 27:66. From a roll or letter when completed receiving a seal, the signification arises—</p>
+=== END LEAF 333 ===

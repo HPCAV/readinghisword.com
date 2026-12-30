@@ -1,0 +1,26 @@
+=== LEAF 335 ===
+@@ cont | ? | ? | חָתַת
+<p>strike their knees together as if they were <i>broken</i>, sie brechen zusammen.) Job 32:15; Isa. 20:5; 37:27; Jer. 8:9; 14:4; 48:1, 20, 39; 50:2, 36. Often connected with the verb בּוֹשׁ.</p>
+<p><span class="sc">Niphal</span> נַחַת (which is identical in form with Piel and Niphal of the verb נָחַת), fut. יֵחַת, pl. יֵחַתּוּ—(1) pass. of Kal No. 1, <i>to be <span class="sp">broken</span></i>, of a dominion, Isa. 7:8; of justice, or the salvation of God, Isa. 51:6.</p>
+<p>(2) i. q. Kal No. 2, <i>to be <span class="sp">broken down with fear</span>, to be <span class="sp">confounded</span></i>. Often with the synonym יָרֵא, as Deut. 31:8, לֹא תִירָא, לֹא תֵחָת “fear not, neither be <span class="sp">confounded</span>;” Deu. 1:21; Josh. 1:9; 8:1; 10:25. Followed by מִפְּנֵי before the person, Jer. 1:17; Eze. 2:6; 3:9; מִן before the thing, for fear of which one flies (compare מִן No. 2, <i>a</i>), Isa. 30:31; 31:4; Jer. 10:2. To the former, as to sense, belongs Mal. 2:5, מִפְּנֵי שְׁמִי נִחַת הוּא “and he feared my name,” stood in awe of it.</p>
+<p><span class="sc">Piel</span>—(1) intrans. (but with an intensive power) <i>to be <span class="sp">broken</span></i> (as a bow), Jer. 51:56.</p>
+<p>(2) causat. of Kal No. 2, <i>to <span class="sp">frighten</span></i>, Job 7:14.</p>
+<p><span class="sc">Hiphil</span> הֵחַת, fut. יַחֵת, with suff. יְחִתַּנִי, once יְחִיתַן Hab. 2:17, for יְחִתַּן (see Lehrg. p. 369), rarely like regular verbs הִחְתַּתִּי Jer. 49:37.—(1) <i>to <span class="sp">break</span>, to <span class="sp">break to pieces</span></i>, Isa. 9:3.</p>
+<p>(2) <i>to <span class="sp">frighten</span>, to <span class="sp">put to shame</span></i>, Jer. 1:17; 49:37; Job 31:34. (Arab. اخْتَّ to be terrified, put to shame.)</p>
+<p>Derivatives, חַת, חִתָּה, חִתִּית, חַתְחַתִּים, מְחִתָּה, pr. n. חַת, and—</p>
+@@ new | ? | ? | חֲתַת
+<p><b>חֲתַת</b> m.—(1) <i><span class="sp">terror</span></i>, Job 6:21.</p>
+<p>(2) [<i>Hathath</i>], pr. n. of a man, 1 Ch. 4:13.</p>
+@@ new | ? | ? | ט
+<p><b>ט</b> <i>Tet</i>, [<i>Teth</i>, LXX. in Lam. τὴθ, טֵית], the ninth letter of the alphabet; as a numeral, <i>nine</i>; whence טו 9+6 is written instead of יה 15. The name of this letter [“is uncertain. It is commonly explained to mean”] <i>a serpent</i> (Arab. طَيْطٌ a serpent), to which it has a resemblance in figure in several Phœnicio-Shemitic alphabets (see Kopp, Bilder und Schriften der Vorzeit, ii. § 336). [“Others make it <i>something rolled or twisted together</i>, טִית from the root טָוָה, Arab. طَيَّةٌ, so Lee; or perhaps it is Egypt. <i>tôt</i>, hand; all these views accord well enough with the figure of this letter in the Phœnician alphabet; see Monum. Phœn. p. 30.” Ges. add.]</p>
+<p>As to the <i>pronunciation</i> of this letter, ט is <i>t</i> uttered with a certain roughness of the throat (appropriately written <i>t'</i>); different from ת whether aspirated (th, θ) or smooth (t, τ): in the same manner as ק, <i>k'</i> uttered at the back part of the palate towards the throat, differs in sound from כ, whether aspirated (ch, χ) or smooth (k, κ). The new opinion of Ewald, who holds ט to be really an aspirated letter (in Heb. Gramm. page 26), has been well commented on by Hupfeld in his review of Ewald’s grammar (Hermes, vol. xxxi. p. 9, 10). He had brought forward—(1) the Greek θ, which both in name (טֵית, θῆτα) and its place in the alphabet agrees with ט, and is undoubtedly aspirated. But however much the Greek letters may answer to the Phœnicio-Shemitic, yet we cannot learn from their pronunciation the more minute particulars of Hebrew pronunciation; some of the letters in Greek having so clearly changed both their power and nature (ה=<i>E</i>; ח=<i>H</i>; ע=<i>O</i>; א=<i>A</i>).</p>
+<p>(2) Ewald refers to the ط, which has also a semi-guttural sound; this reference is quite correct, but this sound is not to be confounded with an aspiration.—The common opinion is fortified by the authority of the LXX. translators, who, with very few exceptions (I find a solitary one, 2 Sa. 5:6, cited by Hartmann, Ling. Einleitung, p. 63, and by Ewald, loc. cit.), constantly render ט by τ: שָׂטָן Σατανᾶς, טוֹבִיָּה Τωβίας, טַרְפְּלָיֵא Ταρφαλαῖοι; and likewise it is supported by the converse usage in the Syriac versions, where for the Greek τ is always found ܛ, and for θ, ܬ, as Τιμόθεος ܛܝܡܬܐܘܣ, Τίτος ܛܝܛܘܣ.</p>
+<p>To this letter there correspond in the Arabic alphabet ط and ظ, but more often the former; the latter, which is almost a sibilant, commonly answering to the Hebrew צ. Compare the roots טָלַל, טָהַר, טָעַן.</p>
+<p>It is changed—(<i>a</i>) with צ, see that letter.—(<i>b</i>) ת, as חָטַף, חָתַף to seize, קָטַל, قتل to kill, טָעָה, תָּעָה, ܛܥܐ to err.—(<i>c</i>) with ד, which see, page <span class="sc">clxxx</span>, A.</p>
+@@ new | ? | ? | טְאֵב
+<p><b>טְאֵב</b> Ch. <span class="sc">to be glad</span>, followed by עַל Dan. 6:24. Syr. ܛܐܒ id. See טוֹב No. 3.</p>
+@@ new | ? | ? | טַאֲטֵא
+<p>[<b>טַאֲטֵא</b> see טוּא and also מוּט.]</p>
+@@ new | ? | ? | טָב
+<p><b>טָב</b> Chald. <i><span class="sp">good</span></i>, i. q. Hebr. טוֹב. Dan. 2:32; Ezr. 5:17, הֵן עַל־מַלְכָּא טָב “if it seem <span class="sp">good</span> to the king,” i. e. if pleasing. Compare טוֹב Est. 1:19; 3:9.</p>
+=== END LEAF 335 ===

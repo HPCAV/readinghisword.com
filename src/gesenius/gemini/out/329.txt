@@ -1,0 +1,40 @@
+=== LEAF 329 ===
+@@ cont | ? | ? | חָרָשׁ
+<p>verse 13; 2 Sa. 5:11; 1 Ch. 14:1; 22:15. Metaph. חָרָשֵׁי מַשְׁחִית artificer of destruction, Eze. 21:36.</p>
+@@ new | ? | ? | חֵרֵשׁ
+<p><b>חֵרֵשׁ</b> (of the form קִטֵּל) adj. pl. חֵרְשִׁים <i><span class="sp">deaf</span></i> (see the root No. 4), Ex. 4:11; Lev. 19:14; Psa. 38:14. Metaphorically used of men who will not hear the prophets and obey the law, Isa. 29:18. [But see if this comment is required by the passage.]</p>
+@@ new | ? | ? | חֶרֶשׁ
+<p><b>חֶרֶשׁ</b> m.—(1) <i><span class="sp">work of an artificer</span></i>. Hence גֵּי׳ חֲרָשִׁים the valley of craftsmen near Jerusalem, 1 Ch. 4:14; Neh. 11:35.</p>
+<p>(2) <i><span class="sp">an artifice</span></i>, used in a bad sense of magic arts, like the Syr. ܚܰܪ̈ܫܶܐ, ܚܰܪ̈ܫܳܐ, compare ܚܰܪܳܫܳܐ Chaldee חָרָשׁ a magician, an enchanter. Isa. 3:3, חֲכַם חֲרָשִׁים “one skilled in <span class="sp">artifices</span>,” i. e. in magic: there follows נְבוֹן לָחַשׁ a skilful enchanter. So Ch.; on the other hand LXX., Vulg., Syr., Saad. understand, <i>a skilful workman</i>.</p>
+<p>(3) <i><span class="sp">silence</span></i> (root No. 4), and adv. <i><span class="sp">silently</span></i>, Josh. 2:1.</p>
+<p>(4) [<i>Heresh</i>], pr. n. of a man, 1 Ch. 9:15.</p>
+@@ new | ? | ? | חֹרֵשׁ
+<p><b>חֹרֵשׁ</b> m. pr. part. <span class="sc">Kal</span> of the verb חָרַשׁ No. 1, 2, <i><span class="sp">cutting</span>, <span class="sp">fabricating</span></i>, hence <i>a <span class="sp">cutting instrument</span>, <span class="sp">edged tool</span></i>. Gen. 4:22, כָּל־חֹרֵשׁ נְחֹשֶׁת “all kinds of <span class="sp">tools</span> of brass.” [Eng. Vers. takes this word simply as a participle, and there does not appear any sufficient reason for making this occurrence of the word into a new substantive. E. V. gives decidedly the better sense.]</p>
+@@ new | ? | ? | חֹרֶשׁ
+<p><b>חֹרֶשׁ</b> m. <i>a <span class="sp">thick wood</span></i>, [“either as being cut, or”] from the Chaldee verb חֲרַשׁ to be entangled, חוּרְשָׁא a wood, חֲרִישׁוּתָא a thicket of trees, compare Sam. ࠀࠓࠔࠄ a wood, Isaiah 17:9; Eze. 31:3. With ה parag. חֹרְשָׁה 1 Sa. 23:16, which is also retained with a preposition. בַּחֹרְשָׁה verses 15, 18; pl. חֳרָשִׁים 2 Ch. 27:4.</p>
+@@ new | ? | ? | חַרְשָׁא
+<p><b>חַרְשָׁא</b> (Chaldee “<span class="sp">enchanter</span>,” “<span class="sp">magician</span>”), [<i>Harsha</i>], pr. n. m.—(1) Ezra 2:52.—(2) Neh. 7:54.</p>
+@@ new | ? | ? | חֲרֹשֶׁת
+<p><b>חֲרֹשֶׁת</b> f.—(1) <i><span class="sp">the working</span></i> of wood, or stones, Ex. 31:5; 35:33.</p>
+<p>(2) ח׳ הַגּוֹיִם [<i>Harosheth of the Gentiles</i>], pr. n. of a town in the north of Palestine, Jud. 4:2, 13, 16.</p>
+@@ new | ? | ? | חָרַת
+<p><b>חָרַת</b> i. q. חָרַשׁ No. 1, <span class="sc">to engrave</span>, compare χαράσσω, χαράττω. It occurs once, Exod. 32:16. (Chald. חֲרַת id.). [Hence in Thes.]—</p>
+@@ new | ? | ? | חֶרֶת
+<p><b>חֶרֶת</b> (prob. i. q. חֹרֶשׁ “<span class="sp">wood</span>” [“a cutting, hence i. q. חֹרֶשׁ”]), [<i>Hereth</i>], pr. name of a wood in the mountains of Judah, 1 Sa. 22:5.</p>
+@@ new | ? | ? | חֲשׂוּפָא
+<p><b>חֲשׂוּפָא</b> (“<span class="sp">made naked</span>”), [<i>Hasupha, Hashupha</i>], pr. n. m., Ezr. 2:43; Neh. 7:46.</p>
+@@ new | ? | ? | חָשִׂיף
+<p><b>חָשִׂיף</b> m. properly <i><span class="sp">separated</span></i> [<i>as if peeled off</i> ], used of a little flock separated from others. 1 Kings 20:27, שְׁנֵי חֲשִׂפֵי עִזִּים LXX. δύο ποίμνια αἰγῶν. Vulg. <i>duo parvi greges caprarum</i>. Abulwalid MS. gives it well قطيعان, an Arabic word which corresponds both in etymology and signification. [“But perhaps it may be from the idea of driving a flock; compare حَسَفَ to drive a flock.” This word is only found defectively חָשִׂף.]</p>
+@@ new | ? | ? | חָשַׂךְ
+<p><b>חָשַׂךְ</b> fut. יַחְשׂךְ—(1) <span class="sc">to restrain, to hold in</span>. (Syr. and Chald. חֲסַךְ, ܚܣܰܟ id. A kindred root is חָזַק.) 2 Sa. 18:16, “Joab <span class="sp">restrained</span> the people” from pursuing. Prov. 10:19, חֹשֵׂךְ שְׂפָתָיו “he who <span class="sp">restrains</span> his lips.” Job 7:11; 16:5; Isa. 58:1, “cry aloud (with the throat), אַל־תַּחְשׂךְ <span class="sp">keep not back</span> (thy throat or mouth).” Followed by מִן to restrain from something, Gen. 20:6; 1 Sam. 25:39; 2 Sa. 18:16.</p>
+<p>Hence—(2) <i>to <span class="sp">preserve</span>, to keep safely</i> from something, Prov. 24:11; Ps.78:50; Job 33:18; and—</p>
+<p>(3) <i>to <span class="sp">withhold</span></i> something from any one, i. e. to deny it to him; followed by מִן of the person, and acc. of the thing, Gen. 39:9, 22:12; but verse 16 without מִן of person.</p>
+<p>(4) <i>to <span class="sp">spare</span>, to be sparing of</i>—(<i>a</i>) things (Germ. sparen). Pro. 13:24, “he who <span class="sp">spares</span> the rod hates his son;” 11:24; 21:26.—(<i>b</i>) men (Germ. schonen). Isa. 14:6; 2 Ki. 5:20. Followed by לְ to reserve for something (für etwas aufsparen), Job 38:23.</p>
+<p><span class="sc">Niphal</span>—(1) <i>to be <span class="sp">restrained</span></i>, pass. of No. 1, Job 16:6.</p>
+<p>(2) pass. of No. 4, <i>to be <span class="sp">reserved</span> for any thing</i>, Job 21:30.</p>
+@@ new | ? | ? | חָשַׂף
+<p><b>חָשַׂף</b> fut. יַחְשׂף a kindred root to חָסַף (which see)—</p>
+<p>(1) <span class="sc">to strip off the bark</span>, as of a tree. (Arab. حسف and ساحف). Joel 1:7.</p>
+<p>(2) <i>to <span class="sp">strip off a covering</span></i>, followed by an acc. of the covering. Isa. 47:2, חֶשְׂפִּי שֹׁבֶל “<span class="sp">strip off</span> the train.” Jer. 13:26, with acc. of person, <i>to make <span class="sp">bare</span></i> or <i><span class="sp">naked</span></i>, the covering being stripped off. Jer. 49:10; Isa. 52:10, “the Lord has <span class="sp">made bare</span> his holy arm.” Eze. 4:7; Isa. 20:4, חֲשׂוּפַי שֵׁת “with the buttocks <span class="sp">uncovered</span>.” <i>To make a tree <span class="sp">bare</span></i>, i. q. to strip off its leaves, Ps. 29:9.</p>
+<p>(3) <i>to <span class="sp">draw</span></i> (as water), properly from the sur</p>
+=== END LEAF 329 ===
