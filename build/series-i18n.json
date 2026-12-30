@@ -1,0 +1,16 @@
+{
+  "_note": "Names of the lesson series by site language and series slug. A language left out shows the English names.",
+  "sw": {
+    "in-the-beginning": "Hapo Mwanzo",
+    "israel-before-kings": "Israeli Kabla ya Wafalme",
+    "the-kingdoms-of-israel": "Falme za Israeli",
+    "minor-prophets": "Manabii Wadogo",
+    "sermon-on-the-mount": "Mahubiri ya Mlimani",
+    "john-s-gospel": "Injili ya Yohana",
+    "dear-romans": "Wapendwa Warumi",
+    "epistle-to-the-hebrews": "Waraka kwa Waebrania",
+    "general-epistles": "Nyaraka kwa Watu Wote",
+    "living-with-faith-1-john": "Kuishi kwa Imani: 1 Yohana",
+    "other-lessons": "Masomo Mengine"
+  }
+}

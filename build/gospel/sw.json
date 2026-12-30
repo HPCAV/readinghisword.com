@@ -1,6 +1,6 @@
 {
  "title": "Jinsi ya kuwa na amani na Mungu",
- "desc": "Mungu anakupenda na anakupa msamaha na uzima wa milele kupitia Yesu Kristo. Biblia inavyosema kwa hatua nne, na jinsi ya kumpokea Kristo leo.",
+ "desc": "Mungu anakupenda na anakupa msamaha na uzima wa milele kupitia Yesu Kristo. Kile Biblia inachosema, kwa hatua nne, na jinsi ya kumpokea Kristo leo.",
  "eyebrow": "Habari Njema",
  "h1": "Jinsi ya kuwa na amani na Mungu",
  "lede": "Ujumbe wa Biblia unaweza kuelezwa kwa hatua nne. Tumia dakika chache kwa kila hatua, na usome mistari hii wewe mwenyewe.",
@@ -17,7 +17,7 @@
    "h": "Mungu anakupenda na alikuumba uishi pamoja naye",
    "blocks": [
     {
-     "p": "Mungu hayuko mbali, wala hajali. Yeye alikuumba, anakujua, na anakupenda wewe, si wanadamu kwa ujumla tu. Anataka umjue, uwe na amani naye sasa, na uishi pamoja naye milele."
+     "p": "Mungu hayuko mbali, wala si kwamba hajali. Yeye alikuumba, anakujua, na anakupenda wewe, si wanadamu kwa ujumla tu. Anataka umjue, uwe na amani naye sasa, na uishi pamoja naye milele."
     },
     {
      "v": "Jhn 3:16"
@@ -139,7 +139,7 @@
    },
    {
     "list": [
-     "<strong>Soma Biblia kila siku.</strong> Anza na Injili ya Yohana. Unaweza <a href=\"{study:Jhn 1}\">kuisoma katika Zana za Kujifunza</a>, au upokee mfululizo wa masomo kwenye barua pepe yako kupitia <a href=\"{P}/subscribe/\">mpango wa kusoma</a>.",
+     "<strong>Soma Biblia kila siku.</strong> Anza na Injili ya Yohana. Unaweza <a href=\"{study:Jhn 1}\">kuisoma katika Zana za Kujifunza Biblia</a>, au upokee mfululizo wa masomo kwenye barua pepe yako kupitia <a href=\"{P}/subscribe/\">mpango wa kusoma</a>.",
      "<strong>Omba.</strong> Zungumza na Mungu kuhusu kila kitu: shukrani, mahitaji, wasiwasi, na dhambi za kuungama.",
      "<strong>Tafuta kanisa.</strong> Jiunge na kanisa linaloamini na kufundisha Biblia, ambapo unaweza kuabudu, kujifunza na kutumika pamoja na waamini wengine.",
      "<strong>Batizwa.</strong> Mfuate Kristo katika ubatizo wa waamini kama ushuhuda wa hadharani wa imani yako ({{Mat 28:19-20}}; {{Rom 6:4}}).",

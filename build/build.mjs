@@ -298,7 +298,7 @@ const TR = {
   ug: { share: 'ھەمبەھىرلەش', note: 'ئىنگلىزچىدىن سۈنئىي ئەقىل (AI) ئارقىلىق تەرجىمە قىلىندى؛ ئەسلى نۇسخىسى ئىنگلىزچە تېزىستۇر.', english: 'ئىنگلىزچە ئوقۇش', inSeries: 'بۇ يۈرۈشلۈكتە', prev: '→ ئالدىنقى', next: 'كېيىنكى ←', use: 'بۇ دەرسنى ئىشلىتىش', study: 'ئۆگىنىش: {ref}', print: 'تېزىسنى بېسىپ چىقىرىش', series: '{n}-يۈرۈشلۈك', enOnly: 'پەقەت ئىنگلىزچە', seriesNote: 'تەرجىمە قىلىنغان دەرسلەر ئۇيغۇرچە ئېچىلىدۇ، قالغانلىرى ئىنگلىزچە.', plan: 'ئوقۇش پىلانى', planP: 'بۇ يۈرۈشلۈكنىڭ قالغان دەرسلىرىنى مۇشۇ يەردىن باشلاپ ئېلخەت ئارقىلىق تاپشۇرۇۋېلىڭ.', planBtn: 'مۇشۇ دەرستىن باشلاش',
     bible: 'مۇقەددەس كالام نەقىللىرى: <cite>مۇقەددەس كالام</cite> © 2010 Mukeddes Kalam – Uyghur Bible Translation Committee، <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.' },
   vi: { share: 'Chia sẻ', note: 'Được dịch từ tiếng Anh bằng AI; dàn ý tiếng Anh là bản gốc.', english: 'Đọc bằng tiếng Anh', inSeries: 'Trong loạt bài này', prev: '← Bài trước', next: 'Bài sau →', use: 'Dùng bài học này', study: 'Nghiên cứu {ref}', print: 'In dàn ý', series: 'Loạt bài {n}', enOnly: 'chỉ có tiếng Anh', seriesNote: 'Các bài đã dịch mở bằng tiếng Việt; các bài khác bằng tiếng Anh.', plan: 'Kế hoạch đọc', planP: 'Nhận phần còn lại của loạt bài này qua email, bắt đầu từ đây.', planBtn: 'Bắt đầu từ bài này' },
-  sw: { share: 'Shiriki', note: 'Imetafsiriwa kutoka Kiingereza kwa AI; muhtasari wa Kiingereza ndio asili.', english: 'Soma kwa Kiingereza', inSeries: 'Katika mfululizo huu', prev: '← Iliyotangulia', next: 'Inayofuata →', use: 'Tumia somo hili', study: 'Jifunze {ref}', print: 'Chapisha muhtasari', series: 'Mfululizo {n}', enOnly: 'kwa Kiingereza tu', seriesNote: 'Masomo yaliyotafsiriwa yanafunguka kwa Kiswahili; mengine kwa Kiingereza.', plan: 'Mpango wa kusoma', planP: 'Pokea masomo yaliyobaki ya mfululizo huu kwa barua pepe, kuanzia hapa.', planBtn: 'Anza kwa somo hili',
+  sw: { share: 'Shiriki', note: 'Imetafsiriwa kutoka Kiingereza kwa AI; muhtasari wa Kiingereza ndio asili.', english: 'Soma kwa Kiingereza', inSeries: 'Katika mfululizo huu', prev: '← Lililotangulia', next: 'Linalofuata →', use: 'Tumia somo hili', study: 'Jifunze {ref}', print: 'Chapisha muhtasari', series: 'Mfululizo {n}', enOnly: 'kwa Kiingereza tu', seriesNote: 'Masomo yaliyotafsiriwa yanafunguka kwa Kiswahili; mengine kwa Kiingereza.', plan: 'Mpango wa kusoma', planP: 'Pokea masomo yaliyobaki ya mfululizo huu kwa barua pepe, kuanzia hapa.', planBtn: 'Anza kwa somo hili',
     bible: 'Nukuu za Biblia: <cite>Neno: Biblia Takatifu</cite> © Biblica, Inc., <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.' },
   ht: { share: 'Pataje', note: 'Tradui soti nan angle avèk IA; plan an angle a se orijinal la.', english: 'Li l an angle', inSeries: 'Nan seri sa a', prev: '← Anvan', next: 'Apre →', use: 'Sèvi ak leson sa a', study: 'Etidye {ref}', print: 'Enprime plan an', series: 'Seri {n}', enOnly: 'an angle sèlman', seriesNote: 'Leson ki tradui yo louvri an kreyòl; lòt yo an angle.', plan: 'Plan lekti', planP: 'Resevwa rès seri sa a pa imèl, kòmanse isit la.', planBtn: 'Kòmanse ak leson sa a' },
   tl: { share: 'Ibahagi', note: 'Isinalin mula sa Ingles gamit ang AI; ang balangkas sa Ingles ang orihinal.', english: 'Basahin sa Ingles', inSeries: 'Sa seryeng ito', prev: '← Nakaraan', next: 'Susunod →', use: 'Gamitin ang araling ito', study: 'Pag-aralan ang {ref}', print: 'I-print ang balangkas', series: 'Serye {n}', enOnly: 'sa Ingles lamang', seriesNote: 'Bumubukas sa Tagalog ang mga araling naisalin na; ang iba ay sa Ingles.', plan: 'Plano sa pagbabasa', planP: 'Tanggapin sa email ang mga natitirang aralin ng seryeng ito, simula rito.', planBtn: 'Magsimula sa araling ito',
@@ -353,6 +353,10 @@ function trMain(l, lang) {
   const m = h && h.match(/<strong>([^<]{2,120})<\/strong>/);
   return m ? m[1].trim() : p;
 }
+/** Series names in the reader's language (build/series-i18n.json); the English name, marked as English, until a language has them. */
+const SERIES_TR = JSON.parse(await readFile(join(ROOT, 'build', 'series-i18n.json'), 'utf8'));
+const serName = (lang, slug, title) => (SERIES_TR[lang] || {})[slug] || title;
+const serLang = (lang, slug) => (lang === 'en' || (SERIES_TR[lang] || {})[slug] ? '' : ' lang="en"');
 function trPassage(lang, passage) {
   const B = TR_BOOKS[lang];
   if (!B) return passage;
@@ -475,7 +479,7 @@ function lessonRow(l, showSeries, lang = 'en') {
   const href = trHref(l.url, lang);
   return `<li><a class="lesson-row" href="${href}"${lang !== 'en' && href === l.url ? ' hreflang="en"' : ''}>` +
     `<span class="date">${esc(dateIn(lang, l.date, true))}</span>` +
-    `<span class="title"${lang !== 'en' ? ' lang="en"' : ''}>${showSeries ? `<span class="series-name">${esc(l.series)}</span>` : ''}` +
+    `<span class="title"${lang !== 'en' ? ' lang="en"' : ''}>${showSeries ? `<span class="series-name"${lang !== 'en' && !serLang(lang, l.seriesSlug) ? ` lang="${htmlLang(lang)}"` : ''}>${esc(serName(lang, l.seriesSlug, l.series))}</span>` : ''}` +
     (href !== l.url ? `<strong lang="${htmlLang(lang)}">${esc(trMain(l, lang))}</strong>${trHeading(l, lang) ? ` <span lang="${htmlLang(lang)}">— ${esc(trHeading(l, lang))}</span>` : ''}` :
       `<strong>${esc(l.passage)}</strong>${l.heading && l.heading !== l.passageRaw && l.heading !== l.passage ? ` <span>— ${esc(l.heading)}</span>` : ''}`) + '</span>' +
     '<span class="arrow" aria-hidden="true">→</span></a></li>';
@@ -485,7 +489,7 @@ function subscribeBlock(lib, selectedSlug, lang = 'en') {
   const S = strings(lang);
   const opts = lib.series.filter((s) => s.order < 1000).map((s, i) => {
     const sel = selectedSlug ? s.slug === selectedSlug : i === 0;
-    return `<option value="${esc(s.slug)}"${sel ? ' selected' : ''}>${s.order < 900 ? esc(s.order) + '. ' : ''}${esc(s.title)} (${esc(countLessons(lang, s.lessons.length))})</option>`;
+    return `<option value="${esc(s.slug)}"${sel ? ' selected' : ''}>${s.order < 900 ? esc(s.order) + '. ' : ''}${esc(serName(lang, s.slug, s.title))} (${esc(countLessons(lang, s.lessons.length))})</option>`;
   }).join('');
   return '<section class="card subscribe" id="subscribe">' +
     `<div><span class="eyebrow">${esc(S.subEyebrow)}</span><h2>${esc(S.subH)}</h2>` +
@@ -558,13 +562,14 @@ function lessonsPage(lib, all, lang = 'en') {
     `<h1>${S.lessonsH1}</h1>` +
     `<p>${esc(S.lessonsLede)}</p>` +
     `<p class="author-link"><a href="/study/commentators/${lang === 'en' ? '' : lang.toLowerCase() + '/'}dick-clark.html">${esc(AUTHOR_LINK[lang] || AUTHOR_LINK.en)}</a></p>` +
-    (S.enNote ? `<p class="muted small">${esc(S.enNote)}</p>` : '') +
+    (S.enNote && !allTranslated(all, lang) ? `<p class="muted small">${esc(S.enNote)}</p>` : '') +
     `<a class="btn" href="${P}/subscribe/">${esc(S.emailCta)}</a></div>`;
   if (latest) {
     body += `<a class="card feature" href="${trHref(latest.url, lang)}">` +
-      `<div><span class="badge">${esc(S.latest)}</span><h2${en}>${esc(latest.heading || latest.passage)}</h2>` +
-      `<div class="passage"${en}>${esc(latest.passage)}</div>` +
-      `<div class="muted" style="margin-top:6px;font-size:14px"><span${en}>${esc(latest.series)}</span> · ${esc(dateIn(lang, latest.date))}</div></div>` +
+      `<div><span class="badge">${esc(S.latest)}</span>${latest.tr && latest.tr[lang]
+        ? `<h2>${esc(trHeading(latest, lang) || trMain(latest, lang))}</h2>` + `<div class="passage">${esc(trMain(latest, lang))}</div>`
+        : `<h2${en}>${esc(latest.heading || latest.passage)}</h2>` + `<div class="passage"${en}>${esc(latest.passage)}</div>`}` +
+      `<div class="muted" style="margin-top:6px;font-size:14px"><span${serLang(lang, latest.seriesSlug)}>${esc(serName(lang, latest.seriesSlug, latest.series))}</span> · ${esc(dateIn(lang, latest.date))}</div></div>` +
       `<div class="go">${esc(S.readOutline)}</div></a>`;
   }
   body += '</section>';
@@ -579,12 +584,12 @@ function lessonsPage(lib, all, lang = 'en') {
     return `<a class="card series-card" href="${trHref(`/series/${esc(s.slug)}/`, lang)}">` +
       (s === current ? `<span class="badge">${esc(S.current)}</span>` : '') +
       `<div class="num">${esc(s.order)}</div>` +
-      `<h3${en}>${esc(s.title)}</h3>` +
+      `<h3${serLang(lang, s.slug)}>${esc(serName(lang, s.slug, s.title))}</h3>` +
       `<div class="meta">${esc(countLessons(lang, s.lessons.length))}${range ? ' · ' + range : ''}</div></a>`;
   }).join('') + '</div>' +
     // Unnumbered groups (e.g. "Other Lessons") sit below the series as a slim strip.
     extras.map((s) => `<a class="card series-strip" href="${trHref(`/series/${esc(s.slug)}/`, lang)}">` +
-      `<span><strong${en}>${esc(s.title)}</strong><span class="meta">${esc(S.standalone)}</span></span>` +
+      `<span><strong${serLang(lang, s.slug)}>${esc(serName(lang, s.slug, s.title))}</strong><span class="meta">${esc(S.standalone)}</span></span>` +
       `<span class="meta">${esc(countLessons(lang, s.lessons.length))}${yearRange(s) ? ' · ' + yearRange(s) : ''} <span aria-hidden="true">→</span></span></a>`).join('') +
     '</div>';
   body += subscribeBlock(lib, null, lang);
@@ -654,9 +659,17 @@ async function loadHomeFacts() {
     if (existsSync(metaFile)) comms = JSON.parse(await readFile(metaFile, 'utf8'));
     else console.log('Home notice: commentary list unavailable (' + e.message + ')');
   }
-  HOME_FACTS = { words, bibles, emails, comms };
+  // Matthew Henry in translation: the finished books (study/data/mh/index.json); commentaries first written in a language (NATC in app.js)
+  const henryFile = join(ROOT, '.cache', 'study-henry.json');
+  let henry = {};
+  try { henry = await getJson(SITE + '/study/data/mh/index.json', 2); await writeFile(henryFile, JSON.stringify(henry)); }
+  catch (e) { if (existsSync(henryFile)) henry = JSON.parse(await readFile(henryFile, 'utf8')); else console.log('Home notice: translated Henry unavailable (' + e.message + ')'); }
+  const natc = app.slice(app.indexOf('var NATC = ['), app.indexOf('\n  ];', app.indexOf('var NATC = [')));
+  for (const m of natc.matchAll(/name: "([^"]+)"[^\n]*?lang: "([^"]+)"/g)) comms.push({ lang: m[2], name: m[1] });
+  HOME_FACTS = { words, bibles, emails, comms, henry };
 }
 
+const allTranslated = (all, lang) => all.length > 0 && all.every((l) => l.tr && l.tr[lang]);
 function homeNotice(lang, all) {
   if (lang === 'en' || !HOME_FACTS) return '';
   const N = HOME_FACTS.words[lang];
@@ -675,11 +688,14 @@ function homeNotice(lang, all) {
   if (native) here.push(fmt(N.sermonsHere, num(native)));
   if (translated) here.push(fmt(N.sermonsTr, num(translated)));
   const own = HOME_FACTS.comms.filter((c) => c.lang === base);
-  if (own.length) here.push(fmt(N.comm, own.map((c) => c.name).join(', ')));
+  const HB = { genesis: ['Genesis', 50], matthew: ['Matthew', 28], romans: ['Romans', 16], john: ['John', 21] }, mh = HOME_FACTS.henry[lang] || HOME_FACTS.henry[base] || {};
+  const books = Object.keys(HB).filter((b) => (mh[b] || []).length >= HB[b][1]).map((b) => trPassage(lang, HB[b][0]));
+  const names = own.map((c) => c.name).concat(books.length ? [`Matthew Henry (${books.join(', ')})`] : []);
+  if (names.length) here.push(fmt(N.comm, names.join('; ')));
   // glosses under the interlinear and the Strong's dictionary, both in the language (Dec 25, 2026)
   const wordHelps = /^(am|ar|bn|de|es|fr|ha|hi|ht|it|ko|ln|my|nl|pl|pt|ru|sw|ta|te|tl|ug|uk|vi|yo|zh)$/.test(base);
   if (wordHelps) here.push(N.wordsEn);
-  en.push(own.length ? N.commOtherEn : N.commEn, ...(wordHelps ? [] : [N.wordsEn]), native || translated ? N.sermonsMostEn : N.sermonsEn);
+  en.push(names.length ? N.commOtherEn : N.commEn, ...(wordHelps ? [] : [N.wordsEn]), native || translated ? N.sermonsMostEn : N.sermonsEn);
   const card = (h, items) => `<div class="card other-lang"><h3>${esc(h)}</h3><ul>${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>`;
   return `<section class="other-langs home-langs">${card(N.inH, here)}${card(N.enH, en)}</section>`;
 }
@@ -710,8 +726,8 @@ function homePage(lib, all, lang = 'en') {
     `<p>${S.cStudyP}</p><span class="go">${esc(S.cStudyGo)}</span></a>` +
     `<a class="card home-card" href="${P}/lessons/"><span class="eyebrow">${esc(S.lessons)}</span><h2>${esc(S.cLessonsH)}</h2>` +
     `<p>${esc(fmt(S.cLessonsP, new Intl.NumberFormat(locale(lang)).format(all.length), String(lib.series.length)))}` +
-    (current ? ` ${fmt(esc(S.nowTeaching), `<strong${lang !== 'en' ? ' lang="en"' : ''}>${esc(current.title)}</strong>`)}` : '') +
-    (S.enNote ? ` ${esc(S.enNote)}` : '') + `</p><span class="go">${esc(S.cLessonsGo)}</span></a>` +
+    (current ? ` ${fmt(esc(S.nowTeaching), `<strong${serLang(lang, current.slug)}>${esc(serName(lang, current.slug, current.title))}</strong>`)}` : '') +
+    (S.enNote && !allTranslated(all, lang) ? ` ${esc(S.enNote)}` : '') + `</p><span class="go">${esc(S.cLessonsGo)}</span></a>` +
     `<a class="card home-card" href="${P}/subscribe/"><span class="eyebrow">${esc(S.readingPlan)}</span><h2>${esc(S.cPlansH)}</h2>` +
     `<p>${esc(S.cPlansP)}</p><span class="go">${esc(S.cPlansGo)}</span></a>` +
     '</div>';
@@ -834,7 +850,7 @@ function trLessonPage(l, lang, prev, next) {
   if (next) pn += `<a href="${url(next)}"><small>${esc(T.next)}</small>${esc(trMain(next, lang))}</a>`;
   const ref = l.passage.split(/\s*[,&;]\s*/)[0];
   const title = trMain(l, lang);
-  const body = `<div class="page-head"><div class="crumbs"><a href="${P}/lessons/">${esc(S.lessons)}</a> › <a href="${P}/series/${esc(l.seriesSlug)}/" lang="en">${esc(l.series)}</a></div>` +
+  const body = `<div class="page-head"><div class="crumbs"><a href="${P}/lessons/">${esc(S.lessons)}</a> › <a href="${P}/series/${esc(l.seriesSlug)}/"${serLang(lang, l.seriesSlug)}>${esc(serName(lang, l.seriesSlug, l.series))}</a></div>` +
     `<h1>${esc(title)}</h1><p><time datetime="${esc(l.date)}">${esc(dateIn(lang, l.date))}</time></p>` +
     `<p class="muted small tr-note"><a href="${TRANS_NOTE[lang] ? P : ''}/translations/">${esc(T.note)}</a> <a href="${l.url}" hreflang="en">${esc(T.english)} ${RTL.has(lang) ? '←' : '→'}</a></p></div>` +
     `<div class="reader">${l.tr[lang]}` +
@@ -866,9 +882,9 @@ function trSeriesPage(s, lang) {
       '<span class="arrow" aria-hidden="true">→</span></a></li>';
   };
   const body = `<div class="page-head"><div class="crumbs"><a href="${P}/lessons/">${esc(S.lessons)}</a>${s.order < 900 ? ' › ' + esc(T.series.replace('{n}', s.order)) : ''}</div>` +
-    `<h1 lang="en">${esc(s.title)}</h1><p>${esc(countLessons(lang, s.lessons.length))}</p><p class="muted small">${esc(T.seriesNote)}</p></div>` +
+    `<h1${serLang(lang, s.slug)}>${esc(serName(lang, s.slug, s.title))}</h1><p>${esc(countLessons(lang, s.lessons.length))}</p>${allTranslated(s.lessons, lang) ? '' : `<p class="muted small">${esc(T.seriesNote)}</p>`}</div>` +
     '<ul class="card lesson-list">' + s.lessons.map(row).join('') + '</ul>';
-  return layout({ path: `${P}/series/${s.slug}/`, title: s.title, body, nav: 'lessons', lang, og: 'series-' + s.slug, description: `${s.title}: ${countLessons(lang, s.lessons.length)}` });
+  return layout({ path: `${P}/series/${s.slug}/`, title: serName(lang, s.slug, s.title), body, nav: 'lessons', lang, og: 'series-' + s.slug, description: `${serName(lang, s.slug, s.title)}: ${countLessons(lang, s.lessons.length)}` });
 }
 
 /** The outline as plain text, with a short header and footer. */
