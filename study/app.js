@@ -471,11 +471,14 @@
   function loadLessons() {
     var j = function (u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); };
     return Promise.all([
-      j(OUTLINE_SITE + "/search.json").catch(function () { return []; }),
+      (function () {   // the reader's language: /es/search.json …, with the English passage in pe
+        var l = String(I18N.lang || "en").toLowerCase(), en = function () { return j(OUTLINE_SITE + "/search.json"); };
+        return (l === "en" ? en() : j(OUTLINE_SITE + "/" + l + "/search.json").catch(en)).catch(function () { return []; });
+      })(),
       getJSON("data/dick-index.json").catch(function () { return {}; }),
       getJSON("data/dick-figures.json").catch(function () { return {}; })
     ]).then(function (r) {
-      lessons = (r[0] || []).map(function (l) { l.ranges = parsePassage(l.p); lessonByUrl[l.u] = l; return l; });
+      lessons = (r[0] || []).map(function (l) { l.ranges = parsePassage(l.pe || l.p); lessonByUrl[l.u] = l; return l; });
       dickIndex = r[1] || {}; dickFigures = r[2] || {};
     });
   }
@@ -2977,7 +2980,15 @@
   });
 
   /* ---------- start ---------- */
-  getJSON("data/meta.json").then(function (m) {
+  // [WHO] the commentators' names in the reader's language, as on their bio pages (build/commentators-i18n.json)
+  var whoP = String(I18N.lang || "en") === "en" ? Promise.resolve(null) : getJSON("data/pages/who/" + I18N.lang + ".json").catch(function () { return null; });
+  Promise.all([getJSON("data/meta.json"), whoP]).then(function (two) {
+    var who = two[1], m = two[0];
+    if (who && m) (m.commentaries || []).forEach(function (c) {
+      if (who[c.id]) c.name = c.author = who[c.id];
+      if (c.license === "Public domain" && who._pd) c.license = who._pd;
+    });
+    if (who && who["dick-clark"]) DICK.name = DICK.author = who["dick-clark"];
     meta = m || {};
     meta.translations = meta.translations || [];
     initBooks();

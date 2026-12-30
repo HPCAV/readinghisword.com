@@ -103,10 +103,14 @@
   }
 
   /* ---------- the lesson library (readinghisword.com/search.json, series.json) ---------- */
-  var libP = null;
+  /* Each language has its own two lists (/es/search.json …): passage, heading and series as that reader sees them, with the
+     English passage (pe) and heading (he) for working out verse ranges and for searches typed in English. */
+  var libP = null, libLang = "";
+  function lists(p) { return Promise.all([fetchJSON(OUTLINE + p + "/search.json"), fetchJSON(OUTLINE + p + "/series.json").catch(function () { return null; })]); }
   function library() {
+    if (libLang !== LP()) { libP = null; libLang = LP(); }
     if (!libP) {
-      libP = Promise.all([fetchJSON(OUTLINE + "/search.json"), fetchJSON(OUTLINE + "/series.json").catch(function () { return null; })])
+      libP = (LP() ? lists(LP()).catch(function () { return lists(""); }) : lists(""))
         .then(function (r) { return buildLibrary(r[0] || [], r[1]); });
       libP.catch(function () { libP = null; });
     }
@@ -138,7 +142,7 @@
   }
   function lessonTitle(l) { return l.p + (l.h ? " — " + l.h : ""); }
   function rangesOf(l) {
-    if (!l.ranges) { var s = study(); l.ranges = s && s.meta() ? s.parsePassage(l.p) : []; }
+    if (!l.ranges) { var s = study(); if (!s || !s.meta()) return []; l.ranges = s.parsePassage(l.pe || l.p); }
     return l.ranges;
   }
   function studyHashFor(l) {
@@ -314,7 +318,10 @@
   /* Lesson reader */
   VIEWS.lesson = function (box, r) {
     loading(box, T("loadLesson"));
-    library().then(function (lib) {
+    // the "Study …" button needs the list of books too: wait for it, but not for long
+    var sr = study() ? Promise.race([study().ready, new Promise(function (ok) { setTimeout(ok, 4000); })]) : null;
+    Promise.all([library(), sr]).then(function (two) {
+      var lib = two[0];
       var l = lib.byId[r.arg];
       if (!l) { box.innerHTML = head(T("lessonNotFound"), "", '<a href="' + OUTLINE + LP() + '/lessons/">' + esc(T("lessons")) + "</a>"); return; }
       setTitle(l.p);
@@ -793,7 +800,7 @@
         if (!lib) { out.innerHTML = html + '<p class="note">' + esc(T(navigator.onLine ? "lessonListErr" : "lessonListErrOff")) + "</p>"; return; }
         var lw = term.toLowerCase();
         var hits = lib.lessons.filter(function (l) {
-          if ((l.p + " " + l.h + " " + l.s).toLowerCase().indexOf(lw) >= 0) return true;
+          if ((l.p + " " + l.h + " " + l.s + " " + (l.pe || "") + " " + (l.he || "")).toLowerCase().indexOf(lw) >= 0) return true;
           if (!refs.length) return false;
           return rangesOf(l).some(function (a) {
             return refs.some(function (b) {
@@ -989,10 +996,11 @@
       });
     });
   }
+  function listURLs() { return [OUTLINE + LP() + "/search.json", OUTLINE + LP() + "/series.json"]; }
   function saveSeries(s, prog) {
     if (!hasCaches()) { toast(T("noOfflineBrowser")); return Promise.resolve(); }
     askPersist();
-    var urls = s.lessons.map(function (l) { return OUTLINE + l.u; }).concat([OUTLINE + "/search.json", OUTLINE + "/series.json"]);
+    var urls = s.lessons.map(function (l) { return OUTLINE + LP() + l.u; }).concat(listURLs());
     prog.hidden = false;
     return caches.open(LESSON_CACHE).then(function (cache) {
       return pool(urls, 4, function (u) { return addIfMissing(cache, u, true); }, function (d, n) { prog.textContent = T("savingN", s.title, d, n); });
@@ -1006,8 +1014,8 @@
   function saveAllSeries(lib, prog) {
     if (!hasCaches()) { toast(T("noOfflineBrowser")); return Promise.resolve(); }
     askPersist();
-    var urls = [OUTLINE + "/search.json", OUTLINE + "/series.json"];
-    lib.series.forEach(function (x) { x.lessons.forEach(function (l) { urls.push(OUTLINE + l.u); }); });
+    var urls = listURLs();
+    lib.series.forEach(function (x) { x.lessons.forEach(function (l) { urls.push(OUTLINE + LP() + l.u); }); });
     prog.hidden = false;
     return caches.open(LESSON_CACHE).then(function (cache) {
       return pool(urls, 4, function (u) { return addIfMissing(cache, u, true); }, function (d, n) { prog.textContent = T("savingN", T("allLessons"), d, n); });
@@ -1022,7 +1030,7 @@
   function removeSeries(s) {
     var sv = savedMap(); delete sv.series[s.slug]; db.set("saved", sv);
     if (!hasCaches()) return Promise.resolve();
-    return caches.open(LESSON_CACHE).then(function (cache) { return Promise.all(s.lessons.map(function (l) { return cache.delete(OUTLINE + l.u); })); });
+    return caches.open(LESSON_CACHE).then(function (cache) { return Promise.all(s.lessons.map(function (l) { return Promise.all([cache.delete(OUTLINE + l.u), LP() ? cache.delete(OUTLINE + LP() + l.u) : null]); })); });
   }
   function saveWords(prog) {
     return sizes().then(function (sz) {
@@ -1061,7 +1069,7 @@
     var sv = savedMap();
     return Promise.all([library().catch(function () { return null; }), caches.open(DATA_CACHE), caches.open(LESSON_CACHE)]).then(function (r) {
       var lib = r[0], keepLessons = {};
-      if (lib) Object.keys(sv.series).forEach(function (slug) { var s = lib.bySlug[slug]; if (s) s.lessons.forEach(function (l) { keepLessons[OUTLINE + l.u] = 1; }); });
+      if (lib) Object.keys(sv.series).forEach(function (slug) { var s = lib.bySlug[slug]; if (s) s.lessons.forEach(function (l) { keepLessons[OUTLINE + l.u] = keepLessons[OUTLINE + LP() + l.u] = 1; }); });
       return Promise.all([r[1].keys().then(function (keys) {
         return Promise.all(keys.filter(function (k) {
           var p = new URL(k.url).pathname, m = /\/data\/([a-z0-9-]+)\/\d+\.json$/.exec(p);
@@ -1284,7 +1292,7 @@
       var u = e.name;
       if (/\/api\.php/.test(u)) return;                                    // licensed text: never
       if ((u.indexOf(location.origin + location.pathname.replace(/[^/]*$/, "") + "data/") === 0) ||
-          u.indexOf(OUTLINE + "/lessons/") === 0 || u === OUTLINE + "/search.json" || u === OUTLINE + "/series.json") fetch(u).catch(function () {});
+          u.indexOf(OUTLINE + LP() + "/lessons/") === 0 || u === OUTLINE + LP() + "/search.json" || u === OUTLINE + LP() + "/series.json") fetch(u).catch(function () {});
     });
   }
 

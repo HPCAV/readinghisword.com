@@ -410,13 +410,13 @@ function doGet(e) {
       case 'library': res = libraryPayload_(); break;
       case 'lesson': res = getLesson_(String(p.id || '')) || { ok: false, error: 'Lesson not found.' }; if (res.id) res.ok = true; break;
       case 'subscribe': res = subscribe_(p); break;
-      case 'confirm': res = confirm_(String(p.token || '')); break;
-      case 'unsubscribe': res = unsubscribe_(String(p.token || '')); break;
+      case 'confirm': res = confirm_(String(p.token || ''), p.lang); break;
+      case 'unsubscribe': res = unsubscribe_(String(p.token || ''), p.lang); break;
       default: res = { ok: true, name: CONFIG.SITE_NAME };
     }
   } catch (err) {
     console.error(err);
-    res = { ok: false, error: 'Something went wrong. Please try again later.' };
+    res = { ok: false, error: mail_(p && p.lang).t('oops') };
   }
   return ContentService.createTextOutput(JSON.stringify(res)).setMimeType(ContentService.MimeType.JSON);
 }
@@ -430,15 +430,82 @@ function doGet(e) {
 
 const SUB_HEADERS_ = ['email', 'frequency', 'status', 'token', 'created', 'confirmed', 'pendingFrequency', 'pendingStart', 'lastConfirmSent', 'startLessonId', 'lastLessonId', 'nextDue', 'sentCount', 'lang'];
 
+/* The confirmation and "series finished" emails, and the short messages on the sign-up pages, in the reader's language
+   (Dick, Dec 30, 2026). The wording comes from the site: /email/words/<code>.json, written by the build from
+   build/islands/<code>.json (group "mail") with the series names; English below when it can't be read. */
+const MAIL_EN_ = {
+ "checkInbox": "Almost done — check your inbox for a confirmation link.",
+ "justSent": "We just sent you a confirmation email. Please check your inbox (and spam folder).",
+ "badEmail": "Please enter a valid email address.",
+ "libDown": "The library isn’t available right now. Please try again later.",
+ "paused": "Sign-ups are temporarily paused. Please try again tomorrow.",
+ "oops": "Something went wrong. Please try again later.",
+ "badConfirm": "That confirmation link isn’t valid.",
+ "badLink": "That link isn’t valid.",
+ "already": "Your reading plan is already active.",
+ "unsubbed": "You’ve been unsubscribed. You won’t receive any more emails.",
+ "cSubject": "Confirm your reading plan",
+ "cDaily": "Please confirm your Reading His Word reading plan: one outline a day through <strong>{0}</strong>, starting with {1}.",
+ "cWeekly": "Please confirm your Reading His Word reading plan: one outline a week through <strong>{0}</strong>, starting with {1}.",
+ "cBtn": "Confirm and send my first lesson",
+ "cIgnore": "If you didn’t ask for this, just ignore this email and nothing will be sent.",
+ "okDaily": "You’re subscribed: one outline a day through {0}, starting with {1}.",
+ "okWeekly": "You’re subscribed: one outline a week through {0}, starting with {1}.",
+ "firstNow": "Your first lesson is on its way now.",
+ "firstTomorrow": "Your first lesson will arrive tomorrow morning.",
+ "fSubject": "You finished {0}. Choose your next reading plan",
+ "fEyebrow": "Reading plan complete",
+ "fHead": "You’ve finished {0}.",
+ "fBody": "Well done. Every lesson in the series has come your way, all {0}. Would you like to keep going with another series?",
+ "fStart": "Start {0}",
+ "fOr": "Or choose any series:",
+ "fCount": "({0} lessons)",
+ "fStop": "If you’d rather stop here, there’s nothing to do. No more emails will come unless you start a new plan.",
+ "fWhy": "You received this because you finished a Reading His Word reading plan."
+};
+const mailCache_ = {};
+function mail_(lang) {
+  const c = normLang_(lang);
+  if (mailCache_[c]) return mailCache_[c];
+  let d = null;
+  if (c !== 'en') {
+    try {
+      const store = CacheService.getScriptCache(), hit = store.get('mail_' + c);
+      if (hit) d = JSON.parse(hit);
+      else {
+        const res = UrlFetchApp.fetch(CONFIG.SITE_URL + '/email/words/' + c + '.json', { muteHttpExceptions: true });
+        if (res.getResponseCode() === 200) { d = JSON.parse(res.getContentText()); store.put('mail_' + c, JSON.stringify(d), 21600); }
+      }
+    } catch (e) { console.error('Email words ' + c + ': ' + (e && e.message || e)); }
+  }
+  const w = (d && d.w) || {}, names = (d && d.series) || {};
+  return (mailCache_[c] = {
+    lang: d ? c : 'en', prefix: d ? '/' + c.toLowerCase() : '', rtl: !!d && (c === 'ar' || c === 'ug'),
+    t: function (k) { const a = Array.prototype.slice.call(arguments, 1); return String(w[k] || MAIL_EN_[k]).replace(/\{(\d)\}/g, function (m, i) { return a[Number(i)]; }); },
+    series: function (title) { return names[slug_(title)] || title; },
+  });
+}
+/** A lesson's passage as that language's pages show it (/es/search.json …), or the English. */
+function passageIn_(lang, lesson) {
+  const M = mail_(lang);
+  if (!M.prefix) return lesson.passage;
+  try {
+    const x = JSON.parse(UrlFetchApp.fetch(CONFIG.SITE_URL + M.prefix + '/search.json').getContentText()).find(function (l) { return l.id === lesson.id; });
+    if (x && x.p) return x.p;
+  } catch (e) { console.error('Passage in ' + M.lang + ': ' + (e && e.message || e)); }
+  return lesson.passage;
+}
+
 function subscribe_(p) {
-  if (p.website) return { ok: true, message: 'Thanks! Check your inbox to confirm.' }; // honeypot
+  const M = mail_(p.lang);
+  if (p.website) return { ok: true, message: M.t('checkInbox') }; // honeypot
   const email = String(p.email || '').trim().toLowerCase();
   const freq = p.frequency === 'daily' ? 'daily' : 'weekly';
   if (!/^[^\s@<>,;]+@[^\s@<>,;]+\.[a-z]{2,}$/i.test(email) || email.length > 254) {
-    return { ok: false, error: 'Please enter a valid email address.' };
+    return { ok: false, error: M.t('badEmail') };
   }
   const start = resolveStart_(String(p.start || ''));
-  if (!start) return { ok: false, error: 'The library isn’t available right now. Please try again later.' };
+  if (!start) return { ok: false, error: M.t('libDown') };
 
   const lock = LockService.getScriptLock();
   lock.waitLock(20000);
@@ -449,10 +516,10 @@ function subscribe_(p) {
     let row = rows.find(function (r) { return r.email === email; });
 
     if (row && row.lastConfirmSent && now - new Date(row.lastConfirmSent) < 10 * 60 * 1000) {
-      return { ok: true, message: 'We just sent you a confirmation email. Please check your inbox (and spam folder).' };
+      return { ok: true, message: M.t('justSent') };
     }
     if (!takeConfirmationSlot_()) {
-      return { ok: false, error: 'Sign-ups are temporarily paused. Please try again tomorrow.' };
+      return { ok: false, error: M.t('paused') };
     }
 
     if (!row) {
@@ -467,14 +534,14 @@ function subscribe_(p) {
     row.lastConfirmSent = now.toISOString();
     writeRow_(sh, row);
 
-    const link = CONFIG.SITE_URL + '/confirm/?t=' + row.token;
-    const what = (freq === 'daily' ? 'one outline a day' : 'one outline a week') + ' through <strong>' + escapeHtml_(start.series) + '</strong>, starting with ' + escapeHtml_(start.passage);
-    const html = emailShell_(
-      '<p style="margin:0 0 16px">Please confirm your ' + CONFIG.SITE_NAME + ' reading plan: ' + what + '.</p>' +
-      '<p style="margin:0 0 24px"><a href="' + link + '" style="background:#1f3a5f;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;display:inline-block">Confirm and send my first lesson</a></p>' +
-      '<p style="margin:0;color:#6b6358;font-size:13px">If you didn’t ask for this, just ignore this email and nothing will be sent.</p>', null, row.lang);
-    sendMail_({ to: email, subject: SUBJECT_PREFIX_ + 'Confirm your reading plan', htmlBody: html, body: 'Confirm your reading plan: ' + link });
-    return { ok: true, message: 'Almost done — check your inbox for a confirmation link.' };
+    const link = CONFIG.SITE_URL + M.prefix + '/confirm/?t=' + row.token;
+    const what = M.t(freq === 'daily' ? 'cDaily' : 'cWeekly', escapeHtml_(M.series(start.series)), escapeHtml_(passageIn_(row.lang, start)));
+    const html = emailShell_((M.rtl ? '<div dir="rtl" style="text-align:right">' : '') +
+      '<p style="margin:0 0 16px">' + what + '</p>' +
+      '<p style="margin:0 0 24px"><a href="' + link + '" style="background:#1f3a5f;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;display:inline-block">' + escapeHtml_(M.t('cBtn')) + '</a></p>' +
+      '<p style="margin:0;color:#6b6358;font-size:13px">' + escapeHtml_(M.t('cIgnore')) + '</p>' + (M.rtl ? '</div>' : ''), null, row.lang);
+    sendMail_({ to: email, subject: SUBJECT_PREFIX_ + M.t('cSubject'), htmlBody: html, body: M.t('cSubject') + ': ' + link });
+    return { ok: true, message: M.t('checkInbox') };
   } finally {
     lock.releaseLock();
   }
@@ -489,16 +556,18 @@ function resolveStart_(start) {
   return hit || rows[0];
 }
 
-function confirm_(token) {
-  if (!/^[a-f0-9]{32}$/.test(token)) return { ok: false, error: 'That confirmation link isn’t valid.' };
+function confirm_(token, lang) {
+  let M = mail_(lang);   // the page's language until the subscriber's own is known
+  if (!/^[a-f0-9]{32}$/.test(token)) return { ok: false, error: M.t('badConfirm') };
   const lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {
     const sh = subscribersSheet_();
     const row = readRows_(sh).find(function (r) { return r.token === token; });
-    if (!row) return { ok: false, error: 'That confirmation link isn’t valid.' };
+    if (!row) return { ok: false, error: M.t('badConfirm') };
+    if (row.lang) M = mail_(row.lang);
     if (!row.pendingStart && row.status !== 'pending') {
-      return { ok: true, message: 'Your reading plan is already active.' };
+      return { ok: true, message: M.t('already') };
     }
     row.status = 'active';
     if (row.pendingFrequency) row.frequency = row.pendingFrequency;
@@ -515,23 +584,24 @@ function confirm_(token) {
     const start = getIndex_().find(function (r) { return r.id === row.startLessonId; });
     return {
       ok: true, frequency: row.frequency,
-      message: 'You’re subscribed: one outline ' + (row.frequency === 'daily' ? 'a day' : 'a week') +
-        (start ? ' through ' + start.series + ', starting with ' + start.passage : '') + '. ' +
-        (sentNow ? 'Your first lesson is on its way now.' : 'Your first lesson will arrive tomorrow morning.'),
+      message: (start ? M.t(row.frequency === 'daily' ? 'okDaily' : 'okWeekly', M.series(start.series), passageIn_(row.lang, start)) + ' ' : '') +
+        M.t(sentNow ? 'firstNow' : 'firstTomorrow'),
     };
   } finally {
     lock.releaseLock();
   }
 }
 
-function unsubscribe_(token) {
-  if (!/^[a-f0-9]{32}$/.test(token)) return { ok: false, error: 'That link isn’t valid.' };
+function unsubscribe_(token, lang) {
+  let M = mail_(lang);
+  if (!/^[a-f0-9]{32}$/.test(token)) return { ok: false, error: M.t('badLink') };
   const sh = subscribersSheet_();
   const row = readRows_(sh).find(function (r) { return r.token === token; });
-  if (!row) return { ok: false, error: 'That link isn’t valid.' };
+  if (!row) return { ok: false, error: M.t('badLink') };
+  if (row.lang) M = mail_(row.lang);
   row.status = 'unsubscribed';
   writeRow_(sh, row);
-  return { ok: true, message: 'You’ve been unsubscribed. You won’t receive any more emails.' };
+  return { ok: true, message: M.t('unsubbed') };
 }
 
 function takeConfirmationSlot_() {
@@ -707,7 +777,7 @@ function sendNext_(sh, row, renderedCache) {
       '<p style="margin:24px 0 0;color:#6b6358;font-size:14px">' + outro + '</p></div>';
     const footer = '<span' + (rtl ? ' dir="rtl"' : '') + '>' + escapeHtml_(row.frequency === 'daily' ? L.daily : L.weekly) + '. ' +
       '<a href="' + CONFIG.SITE_URL + tr.prefix + '/subscribe/" style="color:#6b6358">' + escapeHtml_(L.change) + '</a> · ' +
-      '<a href="' + CONFIG.SITE_URL + '/unsubscribe/?t=' + row.token + '" style="color:#6b6358">' + escapeHtml_(L.unsub) + '</a></span>';
+      '<a href="' + CONFIG.SITE_URL + tr.prefix + '/unsubscribe/?t=' + row.token + '" style="color:#6b6358">' + escapeHtml_(L.unsub) + '</a></span>';
     sendMail_({ to: row.email, subject: SUBJECT_PREFIX_ + tr.passage + (tr.heading && tr.heading !== tr.passage ? ' — ' + tr.heading : ''),
       htmlBody: emailShell_(body, footer, row.lang) });
   } else {
@@ -748,20 +818,20 @@ function sendCompletion_(row, finishedSeries, rows) {
   const suggestion = others.find(function (x) { return done && x.order > done.order; }) || others[0];
 
   const btn = function (href, label) { return '<a href="' + href + '" style="background:#1f3a5f;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;display:inline-block">' + label + '</a>'; };
-  let html = '<p style="margin:0 0 6px;color:#8a6d3b;font-size:13px;letter-spacing:.08em;text-transform:uppercase">Reading plan complete</p>' +
-    '<p style="margin:0 0 14px;font-size:22px;color:#1f3a5f">You’ve finished ' + escapeHtml_(finishedSeries) + '.</p>' +
-    '<p style="margin:0 0 20px">Well done. Every lesson in the series has come your way' + (done ? ', all ' + done.count : '') + '. Would you like to keep going with another series?</p>';
-  if (suggestion) {
-    html += '<p style="margin:0 0 24px">' + btn(CONFIG.SITE_URL + '/subscribe/?start=' + slug_(suggestion.title), 'Start ' + escapeHtml_(suggestion.title)) + '</p>';
-  }
-  html += '<p style="margin:0 0 8px">Or choose any series:</p><ul style="margin:0 0 20px;padding-left:20px">' +
+  const M = mail_(row.lang), N = function (t) { return escapeHtml_(M.series(t)); }, sub = CONFIG.SITE_URL + M.prefix + '/subscribe/?start=';
+  let html = (M.rtl ? '<div dir="rtl" style="text-align:right">' : '') +
+    '<p style="margin:0 0 6px;color:#8a6d3b;font-size:13px;letter-spacing:' + (M.lang === 'en' ? '.08em' : 'normal') + ';text-transform:uppercase">' + escapeHtml_(M.t('fEyebrow')) + '</p>' +
+    '<p style="margin:0 0 14px;font-size:22px;color:#1f3a5f">' + escapeHtml_(M.t('fHead', M.series(finishedSeries))) + '</p>' +
+    '<p style="margin:0 0 20px">' + escapeHtml_(M.t('fBody', done ? done.count : '')) + '</p>';
+  if (suggestion) html += '<p style="margin:0 0 24px">' + btn(sub + slug_(suggestion.title), escapeHtml_(M.t('fStart', M.series(suggestion.title)))) + '</p>';
+  html += '<p style="margin:0 0 8px">' + escapeHtml_(M.t('fOr')) + '</p><ul style="margin:0 0 20px;padding-' + (M.rtl ? 'right' : 'left') + ':20px">' +
     others.map(function (x) {
-      return '<li style="margin:4px 0"><a href="' + CONFIG.SITE_URL + '/subscribe/?start=' + slug_(x.title) + '" style="color:#1f3a5f">' + escapeHtml_(x.title) + '</a> <span style="color:#6b6358">(' + x.count + ' lessons)</span></li>';
+      return '<li style="margin:4px 0"><a href="' + sub + slug_(x.title) + '" style="color:#1f3a5f">' + N(x.title) + '</a> <span style="color:#6b6358">' + escapeHtml_(M.t('fCount', x.count)) + '</span></li>';
     }).join('') + '</ul>' +
-    '<p style="margin:0;color:#6b6358;font-size:14px">If you’d rather stop here, there’s nothing to do. No more emails will come unless you start a new plan.</p>';
+    '<p style="margin:0;color:#6b6358;font-size:14px">' + escapeHtml_(M.t('fStop')) + '</p>' + (M.rtl ? '</div>' : '');
 
-  sendMail_({ to: row.email, subject: SUBJECT_PREFIX_ + 'You finished ' + finishedSeries + '. Choose your next reading plan',
-    htmlBody: emailShell_(html, 'You received this because you finished a ' + CONFIG.SITE_NAME + ' reading plan.', row.lang) });
+  sendMail_({ to: row.email, subject: SUBJECT_PREFIX_ + M.t('fSubject', M.series(finishedSeries)),
+    htmlBody: emailShell_(html, escapeHtml_(M.t('fWhy')), row.lang) });
 }
 
 function planFooter_(row) {

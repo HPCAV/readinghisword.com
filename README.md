@@ -33,3 +33,7 @@ Build locally: `node build/build.mjs`, then serve `_site/` (for example, `python
 | Study resources | `/resources/<id>/` |
 
 Old `/#/…` links redirect automatically.
+
+### Small wording in every language (Dec 30, 2026)
+
+`build/islands/en.json` holds the site's remaining small wording (confirmation and unsubscribe pages, privacy, the Android page, the Rulers of Israel chart, the confirmation and "series finished" emails, and the Study Tools' search, harmony, M'Cheyne and single-commentator pages); `build/islands/<code>.json` holds each translation with the same keys. The build uses them directly; `scripts/pages_data.mjs` turns them into `study/data/pages/<code>.json` for `study/pages.js`, and the build writes `/email/words/<code>.json` for the backend. Commentators' names: `build/commentators-i18n.json`. Series names: `build/series-i18n.json`. The search index for every language: `scripts/search_index.mjs langs`.

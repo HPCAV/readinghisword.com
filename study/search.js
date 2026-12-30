@@ -59,7 +59,8 @@
      NFKD, lower case, then drop accents and points: Latin/Greek/Cyrillic diacritics, Hebrew points and accents,
      Arabic harakat and tatweel, the Devanagari nukta. A few letters are folded (ß→ss, final forms, Arabic alef maqsura
      and ta marbuta). Words are runs of letters, marks and digits; apostrophes and hyphens split words. Chinese and
-     Japanese characters are indexed as overlapping pairs (bigrams); a lone character is indexed on its own. */
+     Japanese characters are indexed as overlapping pairs (bigrams); a lone character is indexed on its own. Burmese, also
+     written without spaces between words, is treated the same way, syllable by syllable (Dec 30, 2026). */
   var MARKS = /[̀-ͯ҃-҉֑-ׇֽֿׁׂׅׄؐ-ؚـً-ٰٟۖ-ۜ۟-۪ۨ-़ۭ­​-‏⁠﻿]/g;
   var FOLD = { "ß": "ss", "æ": "ae", "œ": "oe", "ø": "o", "đ": "d", "ł": "l", "ı": "i", "ς": "σ", "ך": "כ", "ם": "מ", "ן": "נ", "ף": "פ", "ץ": "צ",
                "ى": "ي", "ة": "ه", "ی": "ي", "ک": "ك" };
@@ -67,6 +68,18 @@
   var WORD = /[\p{L}\p{M}\p{N}]+/gu;
   var CJK1 = /^(?:[々぀-ヿ㐀-䶿一-鿿豈-﫿]|[\ud840-\ud87e][\udc00-\udfff])$/;
   var CJKANY = /[々぀-ヿ㐀-䶿一-鿿豈-﫿]|[\ud840-\ud87e][\udc00-\udfff]/;
+  var MYA = /[\u1000-\u109f]/;
+  function mySyllables(w) {   // a new syllable starts at a consonant or independent vowel that isn't stacked or a final
+    var out = [], cur = "";
+    for (var i = 0; i < w.length; i++) {
+      var c = w[i], base = /[\u1000-\u102a\u103f\u104e]/.test(c), nx = w[i + 1] || "", nn = w[i + 2] || "";
+      var fin = nx === "\u103a" || nx === "\u1039" || (nx === "\u1037" && nn === "\u103a");
+      if (cur && ((base && w[i - 1] !== "\u1039" && !fin) || !MYA.test(c) !== !MYA.test(w[i - 1]))) { out.push(cur); cur = ""; }
+      cur += c;
+    }
+    if (cur) out.push(cur);
+    return out;
+  }
   // English words too common to index; a query word in this list is skipped (phrases still check them in the text)
   var STOP = ("a an and are as at be but by for from had has have he her him his i in is it its me my not of on or our s shall she so " +
               "that the thee their them then there they thou thy to unto upon us was we were which with ye you your").split(" ");
@@ -82,6 +95,10 @@
     WORD.lastIndex = 0;
     while ((m = WORD.exec(text))) {
       var w = m[0], s = m.index;
+      if (MYA.test(w)) {
+        mySyllables(w).forEach(function (y) { var t = normWord(y); if (t) out.push(MYA.test(y) ? { s: s, e: s + y.length, t: t, k: 1 } : { s: s, e: s + y.length, t: t }); s += y.length; });
+        continue;
+      }
       if (!CJKANY.test(w)) { var t = normWord(w); if (t) out.push({ s: s, e: s + w.length, t: t }); continue; }
       var buf = "", bs = s, i = 0;
       for (var ch of w) {
@@ -117,7 +134,7 @@
     return { units: u, terms: terms, canon: canon.join(" ") };
   }
   function indexable(t) { return !STOPSET[t] && !/^[a-z]$/.test(t); }
-  function isCJK(t) { return CJKANY.test(t); }
+  function isCJK(t) { return CJKANY.test(t) || MYA.test(t); }
   function strongs(w) { var m = /^([GgHh])0*(\d{1,5})[a-zA-Z]?$/.exec(w); return m ? m[1].toLowerCase() + m[2] : null; }
 
   /* ---------- posting lists: base-64 varints (5 data bits a character, bit 6 = more) ---------- */
@@ -143,6 +160,24 @@
   /* ---------- the page ---------- */
   var $ = function (id) { return document.getElementById(id); };
   var BASE = "data/search/";
+  var PG = root.RHWPages || { lang: "en", d: null, prefix: "", ready: Promise.resolve(null), book: function (id, n) { return n; } };
+  PG.keepTitle = 1;
+  var UI = PG.lang === "pt-PT" ? "pt" : PG.lang;   // Portugal reads the Brazilian lessons and sermons
+  function who(id, n) { return (PG.d && PG.d.who && PG.d.who[id]) || n; }
+  function bname(b) { return PG.book(b[0], b[2]); }
+  function langName(l) {
+    var a = document.querySelector('.lang-pop a[data-setlang="' + (l === "pt" && PG.lang === "pt-PT" ? "pt-PT" : l) + '"] span:last-child');   // its own name, from the menu
+    return (a && a.textContent) || S.lang[l] || l;
+  }
+  // Languages that add endings to words: each word also matches longer forms of itself
+  var ENDINGS = { ko: 1, ta: 1, te: 1, uz: 1, kk: 1, ky: 1, tk: 1, tg: 1, ug: 1, ar: 1, am: 1, uk: 1, ru: 1, pl: 1, hi: 1, bn: 1 };
+  function forLang(groups, l) {
+    if (!ENDINGS[l]) return groups;
+    return groups.map(function (g) {
+      if (g.phrase || g.strong || g.prefix || g.canon.length < (l === "ko" ? 2 : 3)) return g;
+      return { prefix: true, terms: g.terms, canon: g.canon, raw: g.raw };
+    });
+  }
   var bytes = 0, cache = {};
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function fmt(s) { var a = arguments; return String(s).replace(/\{(\d)\}/g, function (_, i) { return a[+i + 1]; }); }
@@ -180,7 +215,7 @@
   }
   function verseKey(b, c, v) { return b * 65536 + c * 256 + v; }
   function unKey(k) { return { b: Math.floor(k / 65536), c: Math.floor(k / 256) % 256, v: k % 256 }; }
-  function refLabel(k) { var r = unKey(k), b = M.books[r.b]; return b[2] + " " + r.c + (r.v ? ":" + r.v : ""); }
+  function refLabel(k) { var r = unKey(k), b = M.books[r.b]; return bname(b) + " " + r.c + (r.v ? ":" + r.v : ""); }
   function refHash(k) { var r = unKey(k), b = M.books[r.b]; return "./#/" + b[1] + "/" + r.c + (r.v ? "/" + r.v : ""); }
   function parseRef(r) {   // "Gen.14.18-20" → hash
     var m = /^([1-3]?[A-Za-z]{2,3})\.(\d+)(?:\.(\d+))?/.exec(r || ""); var b = m && BK[m[1]];
@@ -189,7 +224,7 @@
   function refText(r) {
     var m = /^([1-3]?[A-Za-z]{2,3})\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?/.exec(r || ""); var b = m && BK[m[1]];
     if (!b) return r;
-    return b[2] + " " + m[2] + (m[3] ? ":" + m[3] : "") + (m[4] ? (m[5] ? "–" + m[4] + ":" + m[5] : "–" + m[4]) : "");
+    return bname(b) + " " + m[2] + (m[3] ? ":" + m[3] : "") + (m[4] ? (m[5] ? "–" + m[4] + ":" + m[5] : "–" + m[4]) : "");
   }
 
   /* ---------- query parsing ---------- */
@@ -229,8 +264,9 @@
     });
     if (mt.cjk.length) {   // runs of CJK units
       var cj = []; a.units.forEach(function (u, i) { if (u.k) cj.push(i); });
-      var str = cj.map(function (i) { return a.units[i].t; }).join("");
-      mt.cjk.forEach(function (p) { var at = 0, f; while ((f = str.indexOf(p, at)) >= 0) { for (var j = 0; j < p.length; j++) on[cj[f + j]] = 1; at = f + 1; } });
+      var str = "", own = [];   // own[n]: the unit that character n of str belongs to
+      cj.forEach(function (i) { for (var j = 0; j < a.units[i].t.length; j++) own.push(i); str += a.units[i].t; });
+      mt.cjk.forEach(function (p) { var at = 0, f; while ((f = str.indexOf(p, at)) >= 0) { for (var j = 0; j < p.length; j++) on[own[f + j]] = 1; at = f + 1; } });
     }
     var out = "", pos = 0;
     a.units.forEach(function (u, i) {
@@ -460,7 +496,7 @@
       li.appendChild(b); chips.appendChild(li);
     }
     chip(-1, S.allComm, res.d.length);
-    Object.keys(counts).map(Number).sort(function (a, b) { return counts[b] - counts[a]; }).forEach(function (i) { chip(i, comms[i][1], counts[i]); });
+    Object.keys(counts).map(Number).sort(function (a, b) { return counts[b] - counts[a]; }).forEach(function (i) { chip(i, who(comms[i][0], comms[i][1]), counts[i]); });
     if (Object.keys(counts).length > 1) s.insertBefore(chips, list);
     // commentary on the verses that matched in the Bible comes first, then the rest in Bible order
     if (firstKeys && firstKeys.size) {
@@ -474,7 +510,7 @@
       items.slice(pos, pos + n).forEach(function (x) {
         var slot = x % 64, ci = slot % 32, intro = slot >= 32, k = Math.floor(x / 64), r = unKey(k), b = M.books[r.b], c = comms[ci];
         var li = document.createElement("li");
-        li.innerHTML = "<a class=\"sr-ref\" href=\"" + refHash(k) + "\" data-comm=\"" + esc(c[0]) + "\">" + esc(c[1] + " · " + refLabel(k) + (intro ? " (intro)" : "")) + "</a>" +
+        li.innerHTML = "<a class=\"sr-ref\" href=\"" + refHash(k) + "\" data-comm=\"" + esc(c[0]) + "\">" + esc(who(c[0], c[1]) + " · " + refLabel(k) + (intro ? " (intro)" : "")) + "</a>" +
           " <span class=\"sr-links\"><a href=\"commentary.html#" + esc(c[0]) + "/" + b[1] + "/" + r.c + "\">" + esc(S.readAlone) + "</a> · " +
           "<button type=\"button\" class=\"linkish sr-ex\">" + esc(S.showExcerpt) + "</button></span><div class=\"sr-text\" hidden></div>";
         li.querySelector(".sr-ex").addEventListener("click", function () {
@@ -517,6 +553,40 @@
     return page(n0 || 8);
   }
 
+  function day(d) {   // a lesson's date as that language writes it
+    if (PG.lang === "en" || !/^\d{4}-\d\d-\d\d$/.test(d || "") || (PG.d && PG.d.months)) return d;
+    try { return new Intl.DateTimeFormat(/^(ar|bn|my)$/.test(PG.lang) ? PG.lang + "-u-nu-latn" : PG.lang, { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(d)); } catch (e) { return d; }
+  }
+  // Translated lessons: the words around the match, from the outline the Study Tools show
+  function trExcerpt(li, x, mt, lang) {
+    var box = li.querySelector(".sr-text");
+    fetch("data/outlines/" + lang + "/" + x[4].replace(/^\/|\/$/g, "").replace(/\//g, "~") + ".html").then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) {
+      bytes += t.length;
+      box.setAttribute("dir", "auto"); box.innerHTML = excerpt(plain(t.replace(/<\/(p|li|h\d)>/g, " ")), mt, 300); box.hidden = false;
+    }).catch(function () {});
+  }
+  // Matthew Henry in the reader's language: one entry for each section of his notes
+  function renderHenry(s, res, groups, mt, token, lang) {
+    var list = s.querySelector(".sr-list"), pos = 0;
+    setCount(s, res.d.length);
+    s.querySelector(".sr-note").textContent = groups.some(function (g) { return g.phrase; }) ? S.commPhrase : "";
+    function page(n) {
+      var part = res.d.slice(pos, pos + n); pos += n;
+      return Promise.all(part.map(function (d) { return docMeta("henry-" + lang, res.man, d); })).then(function (metas) {
+        if (token !== cur) return;
+        metas.forEach(function (x) {   // [book index, chapter, section key]
+          var b = M.books[x[0]], li = document.createElement("li"), k = x[2], v = /^\d+:(\d+)/.exec(k);
+          li.innerHTML = "<a class=\"sr-ref\" data-comm=\"henry\" href=\"./#/" + b[1] + "/" + x[1] + (v ? "/" + v[1] : "") + "\">" + esc(bname(b) + " " + (v ? k.replace("-", "–") : x[1])) + "</a>" +
+            " <span class=\"sr-links\"><a href=\"commentary.html#henry/" + b[1] + "/" + x[1] + "\">" + esc(S.readAlone) + "</a></span><div class=\"sr-text\" dir=\"auto\"></div>";
+          list.appendChild(li);
+          getJSON("data/mh/" + lang + "/" + b[1] + "/" + x[1] + ".json").then(function (ch) { li.querySelector(".sr-text").innerHTML = excerpt(plain((ch[k] || []).join(" ")), mt, 320); }).catch(function () {});
+        });
+        moreButton(s, pos < res.d.length ? function () { page(20); } : null);
+      });
+    }
+    return page(8);
+  }
+
   function lessonExcerpt(li, x, mt) {
     var box = li.querySelector(".sr-text");
     fetch(x[4] + "outline.txt").then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) {
@@ -530,11 +600,18 @@
   function langSection() {
     var sel = $("sr-lang"); return sel && sel.value ? sel.value : "";
   }
+  var SCRIPT = { "zh-TW": "zh", ug: "ar", uk: "ru", kk: "ru", ky: "ru", tg: "ru" };   // the script's other languages keep the reader's choice
   function autoLang(q) {
     if (/[㐀-鿿豈-﫿]/.test(q)) return "zh";
     if (/[؀-ۿ]/.test(q)) return "ar";
     if (/[ऀ-ॿ]/.test(q)) return "hi";
-    if (/[Ѐ-ӿ]/.test(q)) return "uk";
+    if (/[\u1000-\u109f]/.test(q)) return "my";
+    if (/[\uac00-\ud7af]/.test(q)) return "ko";
+    if (/[\u0b80-\u0bff]/.test(q)) return "ta";
+    if (/[\u0c00-\u0c7f]/.test(q)) return "te";
+    if (/[\u0980-\u09ff]/.test(q)) return "bn";
+    if (/[\u1200-\u137f]/.test(q)) return "am";
+    if (/[Ѐ-ӿ]/.test(q)) return "ru";
     return null;
   }
   function search(q) {
@@ -543,27 +620,38 @@
     out.innerHTML = ""; statEl.textContent = S.searching;
     var groups = parseQuery(q);
     if (!groups.length) { statEl.textContent = ""; return Promise.resolve(); }
-    var al = autoLang(q); if (al && M.langs[al]) $("sr-lang").value = al;
-    var lang = langSection(), mt = matcher(groups);
-    var secs = [
-      { id: "en", title: S.secBible, run: "bible" },
-      lang ? { id: "l-" + lang, title: fmt(S.secBibleL, S.lang[lang] || lang), run: "bible-" + lang } : null,
-      { id: "easton", title: S.secDict, run: "easton" },
-      { id: "nave", title: S.secTopics, run: "nave" },
-      { id: "lessons", title: S.secLessons, run: "lessons" },
-      { id: "sermons", title: S.secSermons, run: "sermons" },
-      { id: "comm", title: S.secComm, run: "comm" }
-    ].filter(Boolean);
-    // a query only in Chinese characters can't match the English sections, so don't download their indexes
+    var al = autoLang(q);
+    if (al && (SCRIPT[langSection()] || langSection()) === al) al = langSection();
+    if (al && M.langs[al]) $("sr-lang").value = al;
+    var lang = langSection(), mt0 = matcher(groups);
+    var L = lang && M.langs[lang], has = (L && L.sec) || [], own = [];
+    if (L) {   // everything in the chosen language first, then the English
+      var nm = langName(lang), t2 = function (t) { return t + " · " + nm; };
+      own.push({ id: "l-" + lang, title: fmt(S.secBibleL, nm), run: "bible-" + lang, l: 1 });
+      if (has.indexOf("lessons") >= 0) own.push({ id: "ls-" + lang, title: t2(S.secLessons), run: "lessons-" + lang, l: 1 });
+      if (has.indexOf("henry") >= 0) own.push({ id: "mh-" + lang, title: t2(who("henry", "Matthew Henry")), run: "henry-" + lang, l: 1 });
+      if (has.indexOf("sermons") >= 0) own.push({ id: "sm-" + lang, title: t2(S.secSermons), run: "sermons-" + lang, l: 1 });
+      if (has.indexOf("nave") >= 0) own.push({ id: "nv-" + lang, title: t2(S.secTopics), run: "nave-" + lang, l: 1 });
+    }
+    var eng = L && UI !== "en" ? function (t) { return t + " · " + langName("en"); } : function (t) { return t; };
+    var secs = own.concat([
+      { id: "en", title: eng(S.secBible), run: "bible" },
+      { id: "easton", title: eng(S.secDict), run: "easton" },
+      { id: "nave", title: eng(S.secTopics), run: "nave" },
+      { id: "lessons", title: eng(S.secLessons), run: "lessons" },
+      { id: "sermons", title: eng(S.secSermons), run: "sermons" },
+      { id: "comm", title: eng(S.secComm), run: "comm" }
+    ]);
+    // a query only in Chinese or Burmese can't match the English sections, so don't download their indexes
     var cjkOnly = groups.every(function (g) { return !g.strong && g.terms.every(isCJK); });
-    if (cjkOnly) secs = secs.filter(function (x) { return x.run === "bible-zh"; });
-    // the reader's own language first when the query is in its script
-    if (al && lang && secs.length > 1) secs.unshift(secs.splice(1, 1)[0]);
+    if (cjkOnly) secs = own;
+    var gl = forLang(groups, lang), ml = matcher(gl);
     var els = {}; secs.forEach(function (x) { els[x.id] = section(x.id, x.title); els[x.id].hidden = true; });
     var found = 0, allStop = true, errs = [], bibleRun = null;
     return Promise.all(secs.map(function (x) {
       var s = els[x.id];
-      var run = runSection(x.run, groups);
+      var gs = x.l ? gl : groups, mt = x.l ? ml : mt0;
+      var run = runSection(x.run, gs);
       if (x.run === "bible") bibleRun = run;
       if (x.run === "comm") run = Promise.all([run, (bibleRun || Promise.resolve(null)).catch(function () { return null; })]).then(function (r) {
         r[0].firstKeys = r[1] && r[1].d.length < 2000 ? new Set(r[1].d) : null; return r[0];
@@ -574,7 +662,19 @@
         if (!res.d.length) return;
         s.hidden = false; found += res.d.length;
         if (x.run === "bible") return renderBible(s, res, groups, M.en, mt, token);
-        if (x.run.indexOf("bible-") === 0) return renderBible(s, res, groups, [M.langs[lang].tr], mt, token);
+        if (x.run.indexOf("bible-") === 0) return renderBible(s, res, gs, [L.tr], mt, token);
+        if (x.run.indexOf("henry-") === 0) return renderHenry(s, res, gs, mt, token, lang);
+        if (x.run.indexOf("lessons-") === 0) return renderDocs(x.run, s, res, mt, token, function (e) {
+          var u = "/" + (PG.lang === "pt-PT" && lang === "pt" ? "pt-pt" : lang.toLowerCase()) + e[4];
+          return "<a class=\"sr-ref\" href=\"" + esc(u) + "\">" + highlight(e[0] || e[1], mt).html + "</a>" +
+            "<div class=\"sr-meta\">" + esc([e[1], e[2], day(e[3])].filter(Boolean).join(" · ")) + "</div><div class=\"sr-text\" hidden></div>";
+        }, 6, function (li, e) { trExcerpt(li, e, mt, lang); });
+        if (x.run.indexOf("sermons-") === 0) return renderDocs(x.run, s, res, mt, token, function (e) {
+          return "<a class=\"sr-ref\" href=\"" + esc(e[1]) + "\">" + highlight(e[0], mt).html + "</a><div class=\"sr-meta\">" + esc(e[2]) + "</div>";
+        });
+        if (x.run.indexOf("nave-") === 0) return renderDocs(x.run, s, res, mt, token, function (e) {
+          return "<a class=\"sr-ref\" href=\"?t=nave:" + esc(e[0]) + "\">" + highlight(e[1], mt).html + "</a>" + (e[2] ? "<div class=\"sr-text\">" + excerpt(e[2], mt, 200) + "</div>" : "");
+        });
         if (x.run === "comm") return renderComm(s, res, groups, mt, token, res.firstKeys);
         if (x.run === "easton") return renderDocs("easton", s, res, mt, token, function (e) {
           return "<a class=\"sr-ref\" href=\"?d=easton:" + esc(e[0]) + "\">" + highlight(e[1], mt).html + "</a><div class=\"sr-text\">" + excerpt(e[2], mt, 200) + "</div>";
@@ -589,7 +689,7 @@
         });
         if (x.run === "lessons") return renderDocs("lessons", s, res, mt, token, function (e) {
           return "<a class=\"sr-ref\" href=\"" + esc(e[4]) + "\">" + highlight(e[0], mt).html + "</a>" +
-            "<div class=\"sr-meta\">" + esc([e[1], e[2], e[3]].filter(Boolean).join(" · ")) + "</div><div class=\"sr-text\" hidden></div>";
+            "<div class=\"sr-meta\">" + esc([e[1], e[2], day(e[3])].filter(Boolean).join(" · ")) + "</div><div class=\"sr-text\" hidden></div>";
         }, 6, function (li, e) { lessonExcerpt(li, e, mt); });
       }).catch(function (e) { errs.push(e.message); });
     })).then(function () {
@@ -612,8 +712,9 @@
     $("sr-search").hidden = true; main.hidden = false; main.innerHTML = back + "<p class=\"loading\">…</p>";
     var letter = slug.charAt(0).toLowerCase();
     var file = kind === "d" ? "data/dict/easton/" + letter + ".json" : "data/topics/nave/" + letter + ".json";
-    getJSON(file).then(function (all) {
-      var e = all[slug];
+    var trFile = kind === "t" && M.langs[UI] && (M.langs[UI].sec || []).indexOf("nave") >= 0 ? getJSON("data/topics/nave/" + UI + "/" + letter + ".json").catch(function () { return null; }) : Promise.resolve(null);
+    Promise.all([getJSON(file), trFile]).then(function (two) {
+      var all = two[0], tr = two[1], e = all[slug];
       if (!e) { main.innerHTML = back + "<p>" + esc(S.notFound) + "</p>"; return; }
       document.title = e.h + " — Reading His Word";
       var html = back + "<h1>" + esc(e.h) + "</h1>";
@@ -622,7 +723,10 @@
         var d = document.createElement("div"); d.appendChild(t.content);
         html += "<div class=\"dict-body\">" + d.innerHTML + "</div><p class=\"note\">" + esc(S.dictCredit) + "</p>";
       } else {
-        html += "<div class=\"sr-topic\">" + (e.items || []).map(function (it) {
+        var tl = tr && tr[slug];
+        if (tl) { html = back + "<h1>" + esc(tl.h || e.h) + "</h1><p class=\"note\" lang=\"en\">" + esc(e.h) + "</p>"; document.title = (tl.h || e.h) + " — " + ((PG.d && PG.d.nav.brand) || "Reading His Word"); }
+        html += "<div class=\"sr-topic\">" + (e.items || []).map(function (it, i) {
+          if (tl && tl.l && tl.l[i]) it = [tl.l[i], it[1], it[2]];
           var refs = (it[1] || []).map(function (r) { var h = parseRef(r); return h ? "<a href=\"" + h + "\">" + esc(refText(r)) + "</a>" : esc(r); }).join("; ");
           return "<div class=\"topic-item" + (it[2] ? " sub" : "") + "\">" + esc(it[0]) + (refs ? " " + refs : "") + "</div>";
         }).join("") + "</div>";
@@ -637,7 +741,9 @@
   function start() {
     out = $("sr-results"); statEl = $("sr-stat");
     var qs = new URLSearchParams(location.search);
-    getJSON(BASE + "manifest.json").then(function (m) {
+    Promise.all([getJSON(BASE + "manifest.json"), PG.ready]).then(function (r) {
+      var m = r[0]; if (PG.d && PG.d.search) Object.keys(PG.d.search).forEach(function (k) { if (typeof S[k] === "string") S[k] = PG.d.search[k]; });
+      if (PG.d) document.title = S.title + " — " + PG.d.nav.brand;
       M = m; M.books.forEach(function (b) { BK[b[0]] = b; });
       var dv = qs.get("d"), tv = qs.get("t");
       if (dv && /^easton:/.test(dv)) return viewer("d", dv.slice(7));
@@ -647,8 +753,8 @@
       $("sr-lead").textContent = S.lead; $("sr-tips").textContent = S.tips;
       var inp = $("sr-q"); inp.placeholder = S.placeholder; $("sr-go").textContent = S.go; $("sr-lang-l").textContent = S.alsoBible;
       var sel = $("sr-lang"); sel.innerHTML = "<option value=\"\">" + esc(S.englishOnly) + "</option>" +
-        Object.keys(M.langs).map(function (l) { return "<option value=\"" + l + "\">" + esc((S.lang[l] || l) + " (" + M.trs[M.langs[l].tr].name + ")") + "</option>"; }).join("");
-      var saved = qs.get("lang") || store("lang"); if (saved === "pt-PT") saved = "pt";
+        Object.keys(M.langs).map(function (l) { return "<option value=\"" + l + "\">" + esc(langName(l) + " (" + M.trs[M.langs[l].tr].name + ")") + "</option>"; }).join("");
+      var saved = qs.get("lang") || UI; if (saved === "pt-PT") saved = "pt";
       if (saved && M.langs[saved]) sel.value = saved;
       var q = qs.get("q") || "";
       inp.value = q;

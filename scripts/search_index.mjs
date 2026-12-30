@@ -6,14 +6,14 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 
-const DEMO = "/home/claude/rhw/demo";
+const DEMO = process.env.DEMO || "/home/claude/rhw/demo";   // a folder holding the live study/ files
 const DATA = DEMO + "/data";
-const OUT = DATA + "/search";
+const OUT = process.env.OUTDIR || DATA + "/search";
 const LESSONS = process.env.LESSONS || "/home/claude/repochk/_site";
 const SHARD = +(process.env.SHARD || 16000);     // target shard size, characters
 const CHUNK = 32;                               // doc metadata entries per file
 
-vm.runInThisContext(fs.readFileSync(DEMO + "/search.js", "utf8"));
+vm.runInThisContext(fs.readFileSync(process.env.SEARCHJS || DEMO + "/search.js", "utf8"));
 const N = globalThis.RHWSearchNorm;
 const { analyze, indexable, encVar } = N;
 
@@ -167,6 +167,7 @@ const i18n = fs.readFileSync(DEMO + "/i18n.js", "utf8");
 const packs = (() => { const i = i18n.indexOf("/*PACKS*/") + 9; let depth = 0, j = i; for (; j < i18n.length; j++) { if (i18n[j] === "{") depth++; else if (i18n[j] === "}" && !--depth) break; } return JSON.parse(i18n.slice(i, j + 1)); })();
 const app = fs.readFileSync(DEMO + "/app.js", "utf8");
 const LOCALDIR = {}; for (const m of app.slice(app.indexOf("var LOCALDIR"), app.indexOf("var BUILTINDIR")).matchAll(/"([A-Za-z0-9]+)": "([a-z0-9]+)"/g)) LOCALDIR[m[1]] = m[2];
+const SEC = {};      // lang → the other sections it has: lessons, sermons, henry, nave
 const LANGS = {};   // lang → translation id (first default that covers both Testaments)
 const fullBible = id => LOCALDIR[id] && fs.existsSync(`${DEMO}/${LOCALDIR[id]}/Gen.json`) && fs.existsSync(`${DEMO}/${LOCALDIR[id]}/Rev.json`);
 for (const [code, p] of Object.entries(packs)) { if (code === "pt-PT") continue; const t = (p.defaultTr || []).find(fullBible); if (t) LANGS[code] = t; }
@@ -175,6 +176,59 @@ const TRNAMES = {};
 for (const m of app.matchAll(/\{\s*id: "([A-Za-z0-9]+)", name: "([^"]+)"/g)) TRNAMES[m[1]] = m[2];
 meta.translations.forEach(t => { TRNAMES[t.id] = TRNAMES[t.id] || t.name; });
 
+const CJK = new Set(["zh", "zh-TW", "my"]);   // written without spaces: indexed by pairs (see search.js)
+/* Lessons, sermons, Matthew Henry and Nave's topics in one language (Dec 30, 2026). LESSONS holds the built site, with
+   <lang>/search.json; the outlines are data/outlines/<lang>/, the sermon lists data/sermons/t/<lang>.json. */
+// "Charles Spurgeon · No. 1" in that language, as in the Study Tools' sermon box (app.js, serTr)
+function sermonBy(j, id) {
+  const k = id.split("-")[0], n = +(/-(\d+)$/.exec(id) || [])[1];
+  return [(j.p || {})[k], (j.n || {})[id] || (k === "spurgeon" && n && j.no ? j.no.replace("{0}", n) : "")].filter(Boolean).join(" · ");
+}
+function langSections(code) {
+  const low = code.toLowerCase(), sec = SEC[code] = [], opt = { chunk: CHUNK, cjk: CJK.has(code) ? 1 : 0 };
+  const finish = (name, p, docs) => { p.docs = docs.length; sizes[name] = p.write(name, opt, 0.5); sizes[name].bytes += writeDocs(name, docs); sec.push(name.slice(0, name.indexOf("-"))); };
+  const add = (p, i, tt, bt) => { for (const t of new Set([...tt, ...bt])) p.add(t, i * 2 + (tt.has(t) ? 1 : 0)); };
+  let f = `${LESSONS}/${low}/search.json`;
+  if (fs.existsSync(f)) {
+    const p = new Postings("d"), docs = [];
+    readJ(f).sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0)).forEach((l, i) => {
+      const o = `${DATA}/outlines/${code}/${l.u.replace(/^\/|\/$/g, "").replace(/\//g, "~")}.html`;
+      add(p, i, termSet([l.h, l.s, l.p].join(" ")), fs.existsSync(o) ? termSet(plain(fs.readFileSync(o, "utf8"))) : new Set());
+      docs.push([l.h, l.p, l.s, l.d, l.u]);
+    });
+    finish("lessons-" + code, p, docs);
+  }
+  f = `${DATA}/sermons/t/${low}.json`;
+  if (fs.existsSync(f)) {
+    const p = new Postings("d"), docs = [], j = readJ(f);
+    Object.entries(j.t || {}).forEach(([id, t], i) => {
+      const title = Array.isArray(t) ? t[0] : t, by = sermonBy(j, id);
+      add(p, i, termSet(title), termSet(by)); docs.push([title, `sermons/${low}/${id}.html`, by]);
+    });
+    finish("sermons-" + code, p, docs);
+  }
+  f = DATA + "/mh/index.json";
+  const mh = fs.existsSync(f) ? readJ(f)[code] : null;
+  if (mh) {
+    const p = new Postings("d"), docs = [];
+    BOOKS.forEach((b, bi) => (mh[b.slug] || []).slice().sort((x, y) => x - y).forEach((c) => {
+      Object.entries(readJ(`${DATA}/mh/${code}/${b.slug}/${c}.json`)).forEach(([k, ps]) => {
+        add(p, docs.length, new Set(), termSet(plain([].concat(ps).join(" ")))); docs.push([bi, c, k]);
+      });
+    }));
+    finish("henry-" + code, p, docs);
+  }
+  f = `${DATA}/topics/nave/${code}/index.json`;
+  if (fs.existsSync(f)) {
+    const p = new Postings("d"), docs = [], files = {}, idx = readJ(f);
+    (Array.isArray(idx) ? idx : Object.entries(idx)).forEach(([slug, title], i) => {
+      const L = slug[0]; if (!files[L]) files[L] = fs.existsSync(`${DATA}/topics/nave/${code}/${L}.json`) ? readJ(`${DATA}/topics/nave/${code}/${L}.json`) : {};
+      const subs = Object.values((files[L][slug] || {}).l || []).filter(Boolean).join(" · ");
+      add(p, i, termSet(String(title)), termSet(subs)); docs.push([slug, String(title), subs.length > 160 ? subs.slice(0, 160).replace(/\s+\S*$/, "") + " …" : subs]);
+    });
+    finish("nave-" + code, p, docs);
+  }
+}
 if (on("langs")) {
   for (const [code, tr] of Object.entries(LANGS)) {
     const p = new Postings("b"), dir = `${DEMO}/${LOCALDIR[tr]}`; let nv = 0;
@@ -188,7 +242,8 @@ if (on("langs")) {
       });
     });
     p.docs = nv;
-    sizes["bible-" + code] = p.write("bible-" + code, { tr, cjk: code === "zh" ? 1 : 0 }, 0.4);
+    sizes["bible-" + code] = p.write("bible-" + code, { tr, cjk: CJK.has(code) ? 1 : 0 }, 0.4);
+    langSections(code);
   }
 }
 
@@ -264,7 +319,7 @@ const trs = {};
 EN.forEach(t => { trs[t] = { name: TRNAMES[t] || t, dir: ENDIR[t] }; });
 trs.KJV.chap = "kjv"; trs.BSB.chap = "bsb";
 const langs = {};
-for (const [code, tr] of Object.entries(LANGS)) { trs[tr] = { name: TRNAMES[tr] || tr, dir: LOCALDIR[tr] }; langs[code] = { tr }; }
+for (const [code, tr] of Object.entries(LANGS)) { trs[tr] = { name: TRNAMES[tr] || tr, dir: LOCALDIR[tr] }; langs[code] = SEC[code] && SEC[code].length ? { tr, sec: SEC[code] } : { tr }; }
 writeJ(OUT + "/manifest.json", {
   v: new Date().toISOString().slice(0, 10),
   books: BOOKS.map(b => [b.id, b.slug, b.name, b.chapters]),

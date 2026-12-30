@@ -111,7 +111,7 @@
       var el = document.querySelector(b.getAttribute('data-copy'));
       if (!el) return;
       var done = function (ok) {
-        b.textContent = ok ? 'Copied ✓' : 'Select the outline and copy it';
+        b.textContent = ok ? tr('copied', 'Copied ✓') : tr('copyFail', 'Select the outline and copy it');
         setTimeout(function () { b.textContent = label; }, 2500);
       };
       var html = el.innerHTML, text = el.innerText;
@@ -235,15 +235,16 @@
     var action = tokenCard.getAttribute('data-token-action');
     var h1 = tokenCard.querySelector('h1');
     var out = tokenCard.querySelector('.token-msg');
+    var W = {}; try { W = JSON.parse(tokenCard.getAttribute('data-words') || '{}'); } catch (e) { /* the English below */ }
     var token = param('t');
-    if (!token) { h1.textContent = 'Hmm, that didn’t work'; out.textContent = 'That link is incomplete. Please use the link from your email.'; }
+    if (!token) { h1.textContent = W.fail || 'Hmm, that didn’t work'; out.textContent = W.incomplete || 'That link is incomplete. Please use the link from your email.'; }
     else {
-      api({ action: action, token: token }).then(function (d) {
-        h1.textContent = d.ok ? (action === 'confirm' ? 'You’re subscribed' : 'Unsubscribed') : 'Hmm, that didn’t work';
+      api({ action: action, token: token, lang: document.documentElement.lang || 'en' }).then(function (d) {
+        h1.textContent = d.ok ? (W.ok || (action === 'confirm' ? 'You’re subscribed' : 'Unsubscribed')) : (W.fail || 'Hmm, that didn’t work');
         out.textContent = d.ok ? d.message : d.error;
       }).catch(function () {
-        h1.textContent = 'Hmm, that didn’t work';
-        out.textContent = 'Couldn’t reach the server. Please try the link again in a moment.';
+        h1.textContent = W.fail || 'Hmm, that didn’t work';
+        out.textContent = W.net || 'Couldn’t reach the server. Please try the link again in a moment.';
       });
     }
   }
@@ -251,16 +252,18 @@
   /* ---------- Scripture references in lesson outlines: the verses in a pop-up (refpop.js, lesson pages only) ---------- */
   document.addEventListener('DOMContentLoaded', function () {
     if (!window.RHWPop || !document.querySelector('a.xref[data-r]')) return;
+    // RHW_POP (translated lessons): that language's book names, its Bibles, and the pop-up's words
+    var X = window.RHW_POP || {}, sep = X.sep || ':', names = X.names || {};
     window.RHWPop.init({
       sel: 'a.xref[data-r]', base: '/study/',
-      bible: function () { return { dir: 'kjv', label: 'KJV' }; },
+      bible: function () { var b = X.bible; return b ? { dir: b[0].dir, label: b[0].label, next: b.slice(1) } : { dir: 'kjv', label: 'KJV' }; },
       label: function (g) {
-        var n = window.RHWPop.en[g.id] || g.id, a = g.c1 + (g.v1 ? ':' + g.v1 : '');
-        if (g.id === 'Psa') n = 'Psalm';
+        var n = names[g.id] || window.RHWPop.en[g.id] || g.id, a = g.c1 + (g.v1 ? sep + g.v1 : '');
+        if (g.id === 'Psa' && !X.names) n = 'Psalm';
         if (g.c2 === g.c1 && g.v2 === g.v1) return n + ' ' + a;
-        return n + ' ' + a + '–' + (g.c2 !== g.c1 ? g.c2 + (g.v2 ? ':' + g.v2 : '') : g.v2);
+        return n + ' ' + a + '–' + (g.c2 !== g.c1 ? g.c2 + (g.v2 ? sep + g.v2 : '') : g.v2);
       },
-      text: { open: 'Open in Study Tools', more: '…', err: 'The verses couldn’t be loaded just now.' }
+      text: { open: X.open || 'Open in Study Tools', more: '…', err: X.err || 'The verses couldn’t be loaded just now.' }
     });
   });
 

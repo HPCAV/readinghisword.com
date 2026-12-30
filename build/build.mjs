@@ -325,7 +325,7 @@ const TR = {
   ar: { share: 'مشاركة', note: 'تُرجم من الإنجليزية بالذكاء الاصطناعي؛ المخطط الإنجليزي هو الأصل.', english: 'اقرأ بالإنجليزية', inSeries: 'في هذه السلسلة', prev: '→ السابق', next: 'التالي ←', use: 'استخدم هذا الدرس', study: 'ادرس {ref}', print: 'اطبع المخطط', series: 'السلسلة {n}', enOnly: 'بالإنجليزية فقط', seriesNote: 'الدروس المترجمة تُفتح بالعربية، والباقي بالإنجليزية.', plan: 'خطة القراءة', planP: 'استلم بقية هذه السلسلة بالبريد الإلكتروني بدءًا من هنا.', planBtn: 'ابدأ من هذا الدرس' },
 };
 // Book names in each language, from the Study Tools' language packs (study/i18n.js), for headings like "रोमियों 1".
-const TR_BOOKS = {};
+const TR_BOOKS = {}, POP_BIBLE = {};
 {
   const I = await readFile(join(ROOT, 'study', 'i18n.js'), 'utf8');
   const i = I.indexOf('/*PACKS*/') + 9;
@@ -333,6 +333,14 @@ const TR_BOOKS = {};
   for (; j < I.length; j++) { if (I[j] === '{') d++; else if (I[j] === '}' && --d === 0) break; }
   const PK = JSON.parse(I.slice(i, j + 1));
   for (const code of TR_LANGS) if (PK[code] && PK[code].books) TR_BOOKS[code] = PK[code].books;
+  // The reader's own Bibles for the reference pop-ups (their folders under /study/, in the order the Study Tools try them)
+  const A = await readFile(join(ROOT, 'study', 'app.js'), 'utf8');
+  const DIR = {}; for (const x of A.slice(A.indexOf('var LOCALDIR'), A.indexOf('var BUILTINDIR')).matchAll(/"([A-Za-z0-9]+)": "([a-z0-9]+)"/g)) DIR[x[1]] = x[2];
+  const SHORT = {}; for (const x of (A.match(/var TR_SHORT = \{[^\n]*/) || [''])[0].matchAll(/"([A-Za-z0-9]+)": "([^"]+)"/g)) SHORT[x[1]] = x[2];
+  for (const code of TR_LANGS) {
+    const ids = (code === 'es' ? ['RVR1909'] : (PK[code] || {}).defaultTr || []).filter((id) => DIR[id]);
+    if (ids.length) POP_BIBLE[code] = ids.slice(0, 5).map((id) => ({ dir: DIR[id], label: SHORT[id] || id }));
+  }
   const es = I.slice(I.indexOf('var BOOKS = {'), I.indexOf('var PACKS'));
   const m = es.match(/es:\s*\{([\s\S]*?)\}/);
   if (m) TR_BOOKS.es = Object.fromEntries([...m[1].matchAll(/"?([0-9A-Za-z]{3})"?:\s*"([^"]+)"/g)].map((x) => [x[1], x[2]]));
@@ -353,6 +361,18 @@ function trMain(l, lang) {
   const m = h && h.match(/<strong>([^<]{2,120})<\/strong>/);
   return m ? m[1].trim() : p;
 }
+/** The site's remaining small wording in every language (build/islands/<code>.json: confirmation pages, privacy, the Android
+    page, the Rulers chart, and what the Study Tools' pages and the emails take from it). A missing string shows the English. */
+const ISL_EN = JSON.parse(await readFile(join(ROOT, 'build', 'islands', 'en.json'), 'utf8'));
+const ISL = { en: ISL_EN };
+for (const { code } of LANGS) {
+  const f = join(ROOT, 'build', 'islands', code + '.json');
+  if (code !== 'en' && existsSync(f)) ISL[code] = JSON.parse(await readFile(f, 'utf8'));
+}
+const isl = (lang, group) => ({ ...ISL_EN[group], ...((ISL[lang] || {})[group] || {}) });
+const islAlts = (path) => Object.fromEntries(LANGS.filter((l) => l.code === 'en' || ISL[l.code]).map((l) => [l.code, prefix(l.code) + path]));
+/** A page's address in the reader's language, for pages every language has once build/islands/<code>.json is there. */
+const islUrl = (lang, path) => (ISL[lang] ? prefix(lang) : '') + path;
 /** Series names in the reader's language (build/series-i18n.json); the English name, marked as English, until a language has them. */
 const SERIES_TR = JSON.parse(await readFile(join(ROOT, 'build', 'series-i18n.json'), 'utf8'));
 const serName = (lang, slug, title) => (SERIES_TR[lang] || {})[slug] || title;
@@ -363,7 +383,7 @@ function trPassage(lang, passage) {
   const names = Object.entries(RHWPop.en).concat([['Psa', 'Psalm'], ['Sng', 'Song of Solomon']]).sort((a, b) => b[1].length - a[1].length);
   let out = passage;
   for (const [id, name] of names) if (B[id]) out = out.replace(new RegExp('\\b' + name.replace(/ /g, '\\s+') + '\\b', 'g'), B[id]);
-  return out;
+  return out.replace(/ etc\.$/, ' …');
 }
 
 /** First visit: follow the reader's saved language (shared with the Study Tools as rhw.lang), or on an
@@ -402,6 +422,7 @@ function layout({ path, title, description, nav = '', body, type = 'website', no
     `\n  <link rel="alternate" hreflang="x-default" href="${SITE}${alts.en}">` : '';
   const tr = lang === 'en' ? '' : `<script>window.RHW_T=${JSON.stringify({
     invalid: S.msgInvalid, sending: S.msgSending, net: S.msgNet, btn: S.subBtn, from: S.fromLesson, noMatch: S.noMatch, searchDown: S.searchDown,
+    copied: isl(lang, 'web').copied, copyFail: isl(lang, 'web').copyFail,
   }).replace(/</g, '\\u003c')}</script>\n  `;
   return `<!DOCTYPE html>
 <html lang="${htmlLang(lang)}"${RTL.has(lang) ? ' dir="rtl"' : ''}>
@@ -457,7 +478,7 @@ ${body}
     <div class="wrap">
       <p>${esc(S.psalm)} — ${esc(S.psalmCite)}</p>
       <p class="muted">${fmt(S.cc0Footer.replace('{cc0}', CC0))}</p>
-      <p class="muted">${fmt(S.appFooter, esc(S.brand))} · <a href="${P}/subscribe/">${esc(S.byEmail)}</a> · <a href="/privacy/"${lang === 'en' ? '' : ' hreflang="en"'}>${esc(PRIVACY_LABEL[lang] || 'Privacy')}</a> · ${TRANS_NOTE[lang] ? `<a href="${P}/translations/">${esc(TRANS_NOTE[lang].label)}</a> · ` : ''}<a href="/app/"${lang === 'en' ? '' : ' hreflang="en"'}>Android app (beta)</a></p>
+      <p class="muted">${fmt(S.appFooter, esc(S.brand))} · <a href="${P}/subscribe/">${esc(S.byEmail)}</a> · <a href="${islUrl(lang, '/privacy/')}"${ISL[lang] ? '' : ' hreflang="en"'}>${esc(ISL[lang] ? isl(lang, 'privacy').x00 : PRIVACY_LABEL[lang] || 'Privacy')}</a> · ${TRANS_NOTE[lang] ? `<a href="${P}/translations/">${esc(TRANS_NOTE[lang].label)}</a> · ` : ''}<a href="${islUrl(lang, '/app/')}"${ISL[lang] ? '' : ' hreflang="en"'}>${esc(isl(lang, 'web').androidLink)}</a></p>
     </div>
   </footer>
 
@@ -508,11 +529,11 @@ function subscribeBlock(lib, selectedSlug, lang = 'en') {
     '</form></section>';
 }
 
-function resourceLinks(seriesSlug, heading) {
+function resourceLinks(seriesSlug, heading, lang = 'en') {
   const rs = resourcesFor(seriesSlug);
   if (!rs.length) return '';
   return `<div class="card resources-card"><h4>${esc(heading)}</h4>` + rs.map((r) =>
-    `<a class="resource-link" href="/resources/${esc(r.id)}/"><strong>${esc(r.title)}</strong><span>${esc(r.blurb)}</span></a>`).join('') + '</div>';
+    `<a class="resource-link" href="${islUrl(lang, '/resources/' + r.id + '/')}"><strong>${esc(isl(lang, r.group).title)}</strong><span>${esc(isl(lang, r.group).blurb)}</span></a>`).join('') + '</div>';
 }
 
 const yearRange = (s) => {
@@ -776,11 +797,22 @@ const textName = (l) => `${(l.date || '').replace(/-/g, '')} ${l.passage}${l.hea
 /* Dick, Dec 9, 2026: references to other passages in an outline ("See 1 John 3:20") link to the Study Tools, and site.js
    shows the verses in a pop-up (refpop.js). Only references that name the book; never "(v. 5)" or the lesson's own passage. */
 const scanAll = RHWPop.scanner();
-function linkRefs(html, l) {
+const LANG_POP = {};   // per language: its book names for the scanner, and what site.js needs to show the verses
+function langPop(lang) {
+  if (LANG_POP[lang] !== undefined) return LANG_POP[lang];
+  const B = TR_BOOKS[lang], bible = POP_BIBLE[lang];
+  if (!B || !bible) return (LANG_POP[lang] = null);
+  const S = strings(lang), sep = lang === 'de' ? ',' : ':';
+  const base = { names: RHWPop.names(lang, B, S.psalmWord || ''), lang, sep, cjk: /^zh/.test(lang) };
+  return (LANG_POP[lang] = { base, client: { names: { ...B, ...(S.psalmWord ? { Psa: S.psalmWord } : {}) }, sep, bible, open: isl(lang, 'comm').open, err: isl(lang, 'web').verseErr } });
+}
+function linkRefs(html, l, lang = 'en') {
+  const L = lang === 'en' ? null : langPop(lang);
+  if (lang !== 'en' && !L) return html;
   const own = scanAll(l.passage || '').map((h) => RHWPop.parse(h.r)).filter(Boolean)
     .map((g) => ({ id: g.id, c1: g.c1, v1: g.v1, c2: g.c2, v2: g.v2 === g.v1 && !g.v1 ? 0 : g.v2 }));
   for (const b of RHWPop.books) if (b.ch === 1 && new RegExp(`^${b.name}\\b`).test(l.passage || '')) own.push({ id: b.id, c1: 1, v1: 0, c2: 1, v2: 0 });
-  const scan = RHWPop.scanner({ exclude: own });
+  const scan = RHWPop.scanner(L ? { ...L.base, exclude: own } : { exclude: own });
   let inA = 0;
   return html.split(/(<[^>]+>)/).map((part) => {
     if (part.startsWith('<')) { if (/^<a[\s>]/i.test(part)) inA++; else if (/^<\/a>/i.test(part)) inA = Math.max(0, inA - 1); return part; }
@@ -853,19 +885,23 @@ function trLessonPage(l, lang, prev, next) {
   const body = `<div class="page-head"><div class="crumbs"><a href="${P}/lessons/">${esc(S.lessons)}</a> › <a href="${P}/series/${esc(l.seriesSlug)}/"${serLang(lang, l.seriesSlug)}>${esc(serName(lang, l.seriesSlug, l.series))}</a></div>` +
     `<h1>${esc(title)}</h1><p><time datetime="${esc(l.date)}">${esc(dateIn(lang, l.date))}</time></p>` +
     `<p class="muted small tr-note"><a href="${TRANS_NOTE[lang] ? P : ''}/translations/">${esc(T.note)}</a> <a href="${l.url}" hreflang="en">${esc(T.english)} ${RTL.has(lang) ? '←' : '→'}</a></p></div>` +
-    `<div class="reader">${l.tr[lang]}` +
+    `<div class="reader">${linkRefs(l.tr[lang], l, lang).replace('<article ', '<article id="outline" ')}` +
     '<aside class="side">' +
     (pn ? `<div class="card pn"><h4>${esc(T.inSeries)}</h4>${pn}</div>` : '') +
+    (ISL[lang] ? resourceLinks(l.seriesSlug, isl(lang, 'web').studyResource, lang) : '') +
     `<div class="card use"><h4>${esc(T.use)}</h4>` +
     `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(ref)}&amp;comm=dick">${esc(T.study.replace('{ref}', trPassage(lang, ref)))}</a>` +
     `<a class="btn ghost block" href="${l.url}" hreflang="en">${esc(T.english)}</a>` +
     `<button class="btn ghost block js-only" type="button" data-print>${esc(T.print)}</button>` +
+    (ISL[lang] ? `<button class="btn ghost block js-only" type="button" data-copy="#outline">${esc(isl(lang, 'web').copyOutline)}</button>` : '') +
     shareLinks(title, P + l.url, T.share || 'Share', lang) +
     (T.bible ? `<p class="muted small use-note">${T.bible}</p>` : '') + '</div>' +
     `<div class="card"><h4>${esc(T.plan)}</h4><p style="margin:0 0 12px;font-size:14px" class="muted">${esc(T.planP)}</p>` +
     `<a class="btn block" href="${P}/subscribe/?start=${esc(l.id)}">${esc(T.planBtn)}</a></div>` +
     '</aside></div>';
-  return layout({ path: P + l.url, title, type: 'article', body, nav: 'lessons', lang,
+  const pop = langPop(lang);
+  const head = pop ? `<script src="/refpop.js?v=${ASSET_V}" defer></script><script>window.RHW_POP=${JSON.stringify(pop.client).replace(/</g, '\\u003c')}</script>` : '';
+  return layout({ path: P + l.url, title, type: 'article', body, head, nav: 'lessons', lang,
     description: `${title}: ${T.note}`, og: 'lesson-' + l.slug, ogAlt: title });
 }
 
@@ -883,6 +919,7 @@ function trSeriesPage(s, lang) {
   };
   const body = `<div class="page-head"><div class="crumbs"><a href="${P}/lessons/">${esc(S.lessons)}</a>${s.order < 900 ? ' › ' + esc(T.series.replace('{n}', s.order)) : ''}</div>` +
     `<h1${serLang(lang, s.slug)}>${esc(serName(lang, s.slug, s.title))}</h1><p>${esc(countLessons(lang, s.lessons.length))}</p>${allTranslated(s.lessons, lang) ? '' : `<p class="muted small">${esc(T.seriesNote)}</p>`}</div>` +
+    (ISL[lang] ? resourceLinks(s.slug, isl(lang, 'web').resourcesH, lang) : '') +
     '<ul class="card lesson-list">' + s.lessons.map(row).join('') + '</ul>';
   return layout({ path: `${P}/series/${s.slug}/`, title: serName(lang, s.slug, s.title), body, nav: 'lessons', lang, og: 'series-' + s.slug, description: `${serName(lang, s.slug, s.title)}: ${countLessons(lang, s.lessons.length)}` });
 }
@@ -905,13 +942,15 @@ function subscribePage(lib, lang = 'en') {
   return layout({ path: P + '/subscribe/', title: S.subTitle, nav: 'lessons', body, lang, og: 'site', description: S.subDesc });
 }
 
-function tokenPage(action) {
-  const title = action === 'confirm' ? 'Confirm subscription' : 'Unsubscribe';
-  const body = `<div class="card notice" data-token-action="${action}"><h1>${esc(title)}</h1>` +
-    `<p class="token-msg">${action === 'confirm' ? 'Confirming your reading plan…' : 'Processing your request…'}</p>` +
-    '<noscript><p>This page needs JavaScript to finish. Please enable it and reload.</p></noscript>' +
-    '<p style="margin-top:22px"><a class="btn" href="/lessons/">Browse the lessons</a></p></div>';
-  return layout({ path: `/${action}/`, title, body, noindex: true });
+function tokenPage(action, lang = 'en') {
+  const W = isl(lang, 'web');
+  const title = action === 'confirm' ? W.confirmTitle : W.unsubTitle;
+  const words = { ok: action === 'confirm' ? W.okConfirm : W.okUnsub, fail: W.fail, incomplete: W.linkIncomplete, net: W.tokenNet };
+  const body = `<div class="card notice" data-token-action="${action}" data-words="${esc(JSON.stringify(words))}"><h1>${esc(title)}</h1>` +
+    `<p class="token-msg">${esc(action === 'confirm' ? W.confirming : W.processing)}</p>` +
+    `<noscript><p>${esc(W.needJs)}</p></noscript>` +
+    `<p style="margin-top:22px"><a class="btn" href="${prefix(lang)}/lessons/">${esc(W.browse)}</a></p></div>`;
+  return layout({ path: `${prefix(lang)}/${action}/`, title, body, noindex: true, lang });
 }
 
 /** Which translated preacher bios exist. They are built and uploaded with the Study Tools (not in this repo), so the
@@ -1035,42 +1074,23 @@ function aboutPage(lang = 'en') {
   return layout({ path: P + '/about/', title: S.aboutTitle, nav: 'about', body, lang, og: 'site', description: S.aboutDesc });
 }
 
-function resourcePage(id, r, lib) {
-  const s = lib.series.find((x) => r.series.includes(x.slug));
-  const crumbs = '<a href="/lessons/">Lessons</a>' + (s ? ` › <a href="/series/${esc(s.slug)}/">${esc(s.title)}</a>` : '') + ' › Study resource';
-  const body = `<div class="page-head"><div class="crumbs">${crumbs}</div><h1>${esc(r.title)}</h1><p>${esc(r.blurb)}</p></div>` +
-    `<article class="card resource">${r.render()}` +
-    '<p class="no-print js-only" style="margin-top:28px"><button class="btn ghost" type="button" data-print>Print chart</button></p></article>';
-  return layout({ path: `/resources/${id}/`, title: r.title, body, description: r.blurb, og: 'resource-' + id });
+function resourcePage(id, r, lib, lang = 'en') {
+  const s = lib.series.find((x) => r.series.includes(x.slug)), S = strings(lang), P = prefix(lang), W = isl(lang, 'web'), X = r.words(isl(lang, r.group));
+  const crumbs = `<a href="${P}/lessons/">${esc(lang === 'en' ? 'Lessons' : S.lessons)}</a>` + (s ? ` › <a href="${P}/series/${esc(s.slug)}/">${esc(serName(lang, s.slug, s.title))}</a>` : '') + ` › ${esc(W.studyResource)}`;
+  const body = `<div class="page-head"><div class="crumbs">${crumbs}</div><h1>${esc(X.title)}</h1><p>${esc(X.blurb)}</p></div>` +
+    `<article class="card resource">${r.render(X)}` +
+    `<p class="no-print js-only" style="margin-top:28px"><button class="btn ghost" type="button" data-print>${esc(W.printChart)}</button></p></article>`;
+  return layout({ path: `${P}/resources/${id}/`, title: X.title, body, lang, alts: islAlts(`/resources/${id}/`), description: X.blurb, og: 'resource-' + id });
 }
 
 /** Privacy (Dec 19, 2026): required for the Google Play listing; covers the website, the email plans and the Android app. English only. */
 const PRIVACY_LABEL = { tk: "Gizlinlik", tg: "Махфият", ky: "Купуялуулук", kk: "Құпиялық", uz: "Maxfiylik", en: 'Privacy', es: 'Privacidad', 'pt-PT': 'Privacidade', pt: 'Privacidade', fr: 'Confidentialité', it: 'Privacy', de: 'Datenschutz', nl: 'Privacy', pl: 'Prywatność', uk: 'Конфіденційність', ru: 'Конфиденциальность', ht: 'Konfidansyalite', sw: 'Faragha', am: 'ግላዊነት', yo: 'Àṣírí', ar: 'الخصوصية', ug: 'شەخسىيەت', hi: 'गोपनीयता', ta: 'தனியுரிமை', te: 'గోప్యత', zh: '隐私', 'zh-TW': '隱私', ko: '개인정보', vi: 'Quyền riêng tư', tl: 'Privacy', bn: 'গোপনীয়তা', ha: 'Sirri', my: 'ကိုယ်ရေးအချက်အလက်' };
-function privacyPage() {
-  const sec = (h, ...ps) => `<h2 class="about-h">${h}</h2>` + ps.map((x) => (x.startsWith('<ul') ? x : `<p>${x}</p>`)).join('');
-  const body = '<article class="card prose"><h1>Privacy</h1>' +
-    '<p class="muted">Effective December 19, 2026. This policy covers readinghisword.com (including the Study Tools), the reading-plan emails, and the Reading His Word app for Android.</p>' +
-    '<p>Reading His Word is a free ministry of Dick Clark. It has no ads, sells nothing, and never sells, rents or shares personal information. It collects as little as it can: most of the site and the app work without telling us anything about you.</p>' +
-    sec('Reading the website',
-      'The pages contain no advertising, analytics or tracking scripts, and the fonts are served from this site. Like every website, our host (Namecheap, in the United States) keeps standard server logs of requests: the IP address, the page asked for, the time, and the browser\u2019s description of itself. They are used only to keep the site running and to see which pages are read, and they are deleted by the host on its normal schedule.',
-      'Your settings, saved books, notes, highlights and reading history in the Study Tools are stored in your own browser on your own device. They are not sent to us. Clearing your browser\u2019s data removes them; the Study Tools let you export them first.')
-    + sec('Licensed Bible translations',
-      'Some translations (such as the NIV, NASB, CSB, NKJV and ESV) are licensed. When you choose one, our server requests the text from API.Bible or Crossway; your device does not contact them for the text, and we don\u2019t store the text.',
-      'API.Bible requires its Fair Use Management System (FUMS). When a licensed API.Bible translation is shown, your browser sends API.Bible a usage report: which passage was shown, with a random device identifier and a random session identifier. It contains no name, email address or other identifying details. See <a href="https://docs.api.bible/resources/fair-use">API.Bible\u2019s explanation</a>. Free and public-domain Bibles send no such report.')
-    + sec('Reading-plan emails',
-      'If you sign up for a reading plan, we keep your email address, the plan and pace you chose, the language of the page you signed up on, and the dates and lessons sent, so we can send your lessons. This is stored in a Google Sheet in Dick Clark\u2019s Google account, and the emails are sent through Gmail from lessons@readinghisword.com.',
-      'Every email has an unsubscribe link, which stops the emails at once. To have your address deleted entirely, write to <a href="mailto:info@readinghisword.com">info@readinghisword.com</a>. Your address is never used for anything else.')
-    + sec('The Android app',
-      'The app collects no personal information. It has no accounts, ads, analytics or crash-reporting services. It downloads Bibles, outlines and other content from readinghisword.com, so those requests appear in the server logs described above, like any visit to the site.',
-      'Your notes, highlights, bookmarks and reading history stay on your device. They leave it only when you choose to export them or to sync them through storage you choose (such as your own Google Drive, Dropbox or Nextcloud), and then that service\u2019s own privacy policy applies. If you use licensed translations in the app, the FUMS report described above applies to them.')
-    + sec('Social media',
-      'Reading His Word posts on X and Facebook. If you follow or interact with those pages, those companies\u2019 own policies apply; we don\u2019t receive more than they show publicly.')
-    + sec('Children',
-      'The site and app are suitable for all ages. We don\u2019t knowingly collect personal information from children under 13; a parent who believes a child has signed up for emails can write to us and we will delete the address.')
-    + sec('Changes and contact',
-      'If this policy changes, the new version will be posted here with a new date. Questions: <a href="mailto:info@readinghisword.com">info@readinghisword.com</a>.')
-    + '</article>';
-  return layout({ path: '/privacy/', title: 'Privacy', body, description: 'What Reading His Word collects (very little) and how it is used: the website, the reading-plan emails and the Android app.' });
+function privacyPage(lang = 'en') {
+  const X = isl(lang, 'privacy'), x = (n) => X['x' + String(n).padStart(2, '0')];
+  const sec = (h, ...ps) => `<h2 class="about-h">${x(h)}</h2>` + ps.map((n) => `<p>${x(n)}</p>`).join('');
+  const body = `<article class="card prose"><h1>${x(0)}</h1><p class="muted">${x(1)}</p><p>${x(2)}</p>` +
+    sec(3, 4, 5) + sec(6, 7, 8) + sec(9, 10, 11) + sec(12, 13, 14) + sec(15, 16) + sec(17, 18) + sec(19, 20) + '</article>';
+  return layout({ path: prefix(lang) + '/privacy/', title: x(0), body, lang, alts: islAlts('/privacy/'), description: String(x(2)).replace(/<[^>]+>/g, '').slice(0, 200) });
 }
 
 /** How the AI translations were made, and that they are public domain (Dick, Dec 22, 2026). Text: build/translations-note.json, one entry per language. */
@@ -1083,9 +1103,14 @@ function translationsPage(lang = 'en') {
 }
 
 function notFoundPage() {
-  const body = '<div class="card notice"><h1>Page not found</h1><p>That page isn’t here. It may have moved when the site was reorganized.</p>' +
-    '<p style="margin-top:22px"><a class="btn" href="/lessons/">Browse the lessons</a></p></div>';
-  return layout({ path: '/404.html', title: 'Page not found', body, noindex: true });
+  const W = isl('en', 'web');
+  const all = Object.fromEntries(Object.keys(ISL).filter((c) => c !== 'en').map((c) => [c, [isl(c, 'web').nfTitle, isl(c, 'web').nfText, isl(c, 'web').browse, prefix(c), htmlLang(c), RTL.has(c) ? 1 : 0]]));
+  const body = `<div class="card notice" id="nf"><h1>${esc(W.nfTitle)}</h1><p>${esc(W.nfText)}</p>` +
+    `<p style="margin-top:22px"><a class="btn" href="/lessons/">${esc(W.browse)}</a></p></div>` +
+    `<script>(function(){try{var A=${JSON.stringify(all).replace(/</g, '\\u003c')},m=/^\\/([a-z]{2}(?:-[a-z]{2})?)\\//.exec(location.pathname),c=m?m[1]:JSON.parse(localStorage.getItem('rhw.lang')||'""');` +
+    `var k=Object.keys(A).filter(function(x){return x.toLowerCase()===String(c).toLowerCase()})[0],x=A[k];if(!x)return;var d=document.getElementById('nf');d.lang=x[4];if(x[5])d.dir='rtl';` +
+    `d.querySelector('h1').textContent=x[0];d.querySelector('p').textContent=x[1];var a=d.querySelector('a');a.textContent=x[2];a.href=x[3]+'/lessons/'}catch(e){}})();</script>`;
+  return layout({ path: '/404.html', title: W.nfTitle, body, noindex: true });
 }
 
 /** Stable link for emails and old bookmarks: /l/<docId>/ → the lesson's page. */
@@ -1158,13 +1183,19 @@ async function main() {
     await write(P + '/subscribe/', subscribePage(lib, code));
   }
   for (const { code } of LANGS) await write(prefix(code) + '/good-news/', goodNewsPage(code));
-  await write('/confirm/', tokenPage('confirm'));
-  await write('/unsubscribe/', tokenPage('unsubscribe'));
+  // What the backend's confirmation and "series finished" emails say (backend/Code.gs, mail_)
+  for (const l of Object.keys(ISL)) if (l !== 'en') await write(`/email/words/${l}.json`, JSON.stringify({ w: ISL[l].mail, series: SERIES_TR[l] || {} }));
+  for (const l of Object.keys(ISL)) {
+    await write(prefix(l) + '/confirm/', tokenPage('confirm', l));
+    await write(prefix(l) + '/unsubscribe/', tokenPage('unsubscribe', l));
+    if (l !== 'en') await write(prefix(l) + '/privacy/', privacyPage(l));
+  }
   await write('/404.html', notFoundPage());
-  await write('/privacy/', privacyPage());
+  await write('/privacy/', privacyPage('en'));
   for (const l of Object.keys(TRANS_NOTE)) await write(prefix(l) + '/translations/', translationsPage(l));
   // The Android beta download: /app/ and /app/beta/ (build/app-beta.mjs).
-  await writeAppBeta({ out: OUT, cacheDir: join(ROOT, '.cache'), layout, esc });
+  await writeAppBeta({ out: OUT, cacheDir: join(ROOT, '.cache'), layout, esc,
+    langs: Object.keys(ISL).map((l) => ({ lang: l, prefix: prefix(l), words: isl(l, 'app'), date: (iso) => dateIn(l, new Date(iso).toLocaleDateString('en-CA', { timeZone: 'America/Chicago' })), alts: islAlts('/app/') })) });
 
   // Bible chapter data (see build/bible.mjs), loaded before the lesson pages so they can link to their chapters.
   const bible = process.env.SKIP_BIBLE === '1' ? null : await loadBible(join(ROOT, '.cache'));
@@ -1195,7 +1226,7 @@ async function main() {
       if (l.tr && l.tr[lang]) await write(prefix(lang) + l.url, trLessonPage(l, lang, s.lessons[i - 1], s.lessons[i + 1]));
     }
   }
-  for (const [id, r] of Object.entries(RESOURCES)) await write(`/resources/${id}/`, resourcePage(id, r, lib));
+  for (const [id, r] of Object.entries(RESOURCES)) for (const l of Object.keys(ISL)) await write(`${prefix(l)}/resources/${id}/`, resourcePage(id, r, lib, l));
 
   // Bible chapter pages (/bible/…), plain HTML for readers without JavaScript and for search engines.
   const bibleUrls = [];
@@ -1247,11 +1278,11 @@ async function main() {
   const lastmod = (l) => (l.modified ? new Date(Number(l.modified)).toISOString().slice(0, 10) : l.date);
   const newest = all.map(lastmod).filter(Boolean).sort().pop();
   const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/sermons/'], [prefix(code) + '/subscribe/'], [prefix(code) + '/good-news/']])
-    .concat([['/study/'], ['/privacy/'], ...Object.keys(TRANS_NOTE).map((l) => [prefix(l) + '/translations/']), ['/app/']])
+    .concat([['/study/'], ...Object.keys(ISL).map((l) => [prefix(l) + '/privacy/']), ...Object.keys(TRANS_NOTE).map((l) => [prefix(l) + '/translations/']), ...Object.keys(ISL).map((l) => [prefix(l) + '/app/'])])
     .concat(lib.series.map((s) => [`/series/${s.slug}/`, s.lessons.map(lastmod).filter(Boolean).sort().pop()]))
     .concat(all.map((l) => [l.url, lastmod(l)]))
     .concat([...TR_PAGES.values()].flatMap((m) => Object.values(m)).map((u) => [u]))
-    .concat(Object.keys(RESOURCES).map((id) => [`/resources/${id}/`]))
+    .concat(Object.keys(RESOURCES).flatMap((id) => Object.keys(ISL).map((l) => [`${prefix(l)}/resources/${id}/`])))
     .concat(bibleUrls.map((u) => [u]))
     .concat((await sermonUrls()).map((u) => [u]))
     .concat((await studyUrls()).map((u) => [u]))

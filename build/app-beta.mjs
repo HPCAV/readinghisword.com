@@ -89,7 +89,7 @@ AddType application/vnd.android.package-archive .apk
 `;
 
 /** Writes /app/ and /app/beta/ into the build output. `layout` and `esc` are the site's own (build.mjs). */
-export async function writeAppBeta({ out, cacheDir, layout, esc }) {
+export async function writeAppBeta({ out, cacheDir, layout, esc, langs }) {
   const beta = await newestBeta(join(cacheDir, 'appbeta'));
   const dir = join(out, 'app', 'beta');
   await mkdir(dir, { recursive: true });
@@ -103,39 +103,25 @@ export async function writeAppBeta({ out, cacheDir, layout, esc }) {
     await writeFile(join(dir, m.file + '.sha256'), `${m.sha256}  ${m.file}\n`);
     await writeFile(join(dir, 'latest.json'), JSON.stringify(pub, null, 2) + '\n');
   }
-  await mkdir(join(out, 'app'), { recursive: true });
-  await writeFile(join(out, 'app', 'index.html'), page(m, layout, esc));
+  for (const x of langs) {   // one page per language: { lang, prefix, words, date, alts } from build.mjs
+    await mkdir(join(out, x.prefix.slice(1), 'app'), { recursive: true });
+    await writeFile(join(out, x.prefix.slice(1), 'app', 'index.html'), page(m, layout, esc, x.words, x.lang, x.prefix, x.date, x.alts));
+  }
   return m;
 }
 
-function page(m, layout, esc) {
-  const date = (iso) => new Date(iso).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'America/Chicago' });
-  const h2 = (t) => `<h2 class="about-h">${t}</h2>`;
+function page(m, layout, esc, W, lang, prefix, date, alts) {
+  const h2 = (t) => `<h2 class="about-h">${esc(t)}</h2>`, f = (t, ...a) => t.replace(/\{(\d)\}/g, (_, i) => a[+i]);
   const download = m
-    ? `<p style="margin:26px 0 8px"><a class="btn" href="/app/beta/readinghisword-beta.apk" download>Download the beta for Android</a></p>` +
-      `<p class="muted">Version ${esc(m.versionName)} · ${esc(date(m.published))} · ${(m.size / 1e6).toFixed(1)} MB · Android 7.0 or newer</p>` +
-      (m.notes ? `<p><b>What’s new:</b> ${esc(m.notes)}</p>` : '') +
-      h2('How to install') +
-      '<ol><li>Tap <b>Download the beta for Android</b>. If your browser warns that this type of file can be harmful, tap <b>Download anyway</b>.</li>' +
-      '<li>Open the downloaded file (from the notification, or from the <b>Downloads</b> app).</li>' +
-      '<li>If Android says your browser isn’t allowed to install apps, tap <b>Settings</b>, turn on <b>Allow from this source</b>, and go back.</li>' +
-      '<li>Tap <b>Install</b>, then <b>Open</b>.</li></ol>' +
-      '<p>To update, download the newest beta here and install it over the old one. Your notes and downloads stay. (The app will also tell you when a newer beta is available.)</p>'
-    : '<div class="card notice" style="margin:22px 0"><p><b>The Android beta is coming soon.</b> Check back here, or use readinghisword.com in your phone’s browser in the meantime.</p></div>';
-  const body = '<article class="card prose"><h1>Reading His Word for Android (beta)</h1>' +
-    '<p>Read the Bible, the outlines and your notes on your Android phone or tablet, even without internet. This is an early test version, before the app comes to Google Play.</p>' +
-    download +
-    h2('This is a beta') +
-    '<p>Some things are still missing or may not work. If something goes wrong, write to <a href="mailto:play@readinghisword.com">play@readinghisword.com</a> and tell us what phone you have and what happened.</p>' +
-    h2('Your data stays on your phone') +
-    '<p>The app has no accounts and sends nothing about you anywhere. See our <a href="/privacy/">privacy page</a>.</p>' +
-    h2('Coming to Google Play') +
-    '<p>The app will also be on Google Play. You won’t need to uninstall the beta: the Play version updates it and keeps your notes.</p>' +
-    h2('iPhone and iPad') +
-    '<p>There is no iPhone app yet. Open readinghisword.com in Safari, tap <b>Share</b>, then <b>Add to Home Screen</b>, and it works like an app, offline too.</p>' +
-    (m ? h2('Check the download (optional)') +
-      `<p class="muted" style="overflow-wrap:anywhere">SHA-256: <code>${esc(m.sha256)}</code><br>Signing certificate SHA-256: <code>${CERT}</code></p>` : '') +
-    '</article>';
-  return layout({ path: '/app/', title: 'Android app (beta)', body,
-    description: 'Download the beta of the Reading His Word app for Android: the Bible, the Sunday School outlines and your notes, even without internet.' });
+    ? `<p style="margin:26px 0 8px"><a class="btn" href="/app/beta/readinghisword-beta.apk" download>${esc(W.dl)}</a></p>` +
+      `<p class="muted">${esc(f(W.ver, m.versionName, date(m.published), (m.size / 1e6).toFixed(1)))}</p>` +
+      (m.notes && lang === 'en' ? `<p><b>What’s new:</b> ${esc(m.notes)}</p>` : '') +
+      h2(W.howH) + `<ol><li>${W.how1}</li><li>${W.how2}</li><li>${W.how3}</li><li>${W.how4}</li></ol><p>${esc(W.upd)}</p>`
+    : `<div class="card notice" style="margin:22px 0"><p>${W.soon}</p></div>`;
+  const body = `<article class="card prose"><h1>${esc(W.h1)}</h1><p>${esc(W.lead)}</p>` + download +
+    h2(W.betaH) + `<p>${f(esc(W.beta), '<a href="mailto:play@readinghisword.com">play@readinghisword.com</a>')}</p>` +
+    h2(W.dataH) + `<p>${f(W.data, prefix + '/privacy/')}</p>` +
+    h2(W.playH) + `<p>${esc(W.play)}</p>` + h2(W.iosH) + `<p>${W.ios}</p>` +
+    (m ? h2(W.chkH) + `<p class="muted" style="overflow-wrap:anywhere" dir="ltr">SHA-256: <code>${esc(m.sha256)}</code><br>${esc(W.cert)} <code>${CERT}</code></p>` : '') + '</article>';
+  return layout({ path: prefix + '/app/', title: W.title, body, lang, alts, description: W.desc });
 }
