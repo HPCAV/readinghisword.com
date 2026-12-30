@@ -1,6 +1,6 @@
 # titles, preachers' names and numbers for the Study Tools' Sermons box, from the published index pages
 import re,json,html,subprocess,os,sys
-D='/home/claude/rhw/demo/';L=sys.argv[1:] or 'hi te ko ta es ar ug de fr it nl pl pt ht ln ha am bn ru uk zh zh-tw'.split()
+D='/home/claude/rhw/demo/';L=sys.argv[1:] or 'hi te ko ta es ar ug de fr it nl pl pt ht ln ha am bn ru uk zh zh-tw sw vi tl yo my'.split()
 os.makedirs(D+'data/sermons/t',exist_ok=True);un=lambda x:html.unescape(re.sub('<[^>]+>','',x)).strip()
 for l in L:
     f=D+f'sermons/{l}/index.html'

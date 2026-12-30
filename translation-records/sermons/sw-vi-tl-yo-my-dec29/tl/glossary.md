@@ -1,0 +1,62 @@
+# Glossary: classic sermons, pack 1, Tagalog (tl)
+Everyone follows this file. Add only a truly missing term, one line, at the end.
+
+## Spelling, quotation marks, capitals, numbers
+- Quotes “…”; a quote inside a quote ‘…’. Full stop and comma go inside the closing mark. Long dash — without spaces.
+- Contractions use the ASD's own mark ʼ (U+02BC): akoʼy, itoʼy, isaʼt isa, nʼyo. Never a straight ' or a curly ’ for these. Use contractions sparingly.
+- "ng" and "nang": ng = possession/object; nang = when / so that / adverb (nang malakas) / repeated verb (sigaw nang sigaw). din/rin, daw/raw, doon/roon: r- after a vowel or w/y.
+- Hyphens: mag-aral, pag-ibig, araw-araw, ika-4 (digits), ikaapat (words). Spell siya, niya, kanya (not kaniya), kanyang, roon, buháy (= alive; ASD writes the accent) but buhay (= life).
+- Scripture is copied from the ASD character for character. A part of a verse may be quoted; its first letter may change to fit the sentence, and a quotation mark that belongs to a longer speech in the ASD may be dropped at the edges.
+- God's pronouns are small, as in the ASD: siya, niya, kanya, ikaw, inyo. Capital: Diyos, Panginoon, Ama, Anak (of God), Espiritu, Tagapagligtas, Manunubos, Tagapamagitan, Kordero, Pastol (Christ), Salita (Christ; Salita ng Diyos), Kasulatan, Bibliya, Trinidad, Maykapal.
+- Small: langit, impiyerno, krus, biyaya, ebanghelyo, iglesya, tipan, apostol, propeta (unless a title before a name: Propeta Isaias, Apostol Pablo), diyablo (Satanas capital). Kautusan capital for the Law of Moses / of God; Lumang Tipan, Bagong Tipan.
+- WORDS IN CAPITALS in the English stay in capitals. Heads stay as printed: I., II., 1., 2. First / Secondly / Thirdly / Lastly = Una / Ikalawa / Ikatlo / Panghuli (Una sa lahat = first of all).
+- Years and dates: Enero 7, 1855. Digits stay digits.
+
+## Who is addressed
+- The congregation (ye, my hearers, sirs) = kayo, inyo, ninyo. One hearer singled out ("thou", "sinner!", "young man", "Christian!") = ikaw, iyo, mo. Do not switch inside one appeal.
+- God in prayer: kayo + po (as Filipino Christians pray and as the ASD does: "Panginoon, alalahanin po ninyo"). Hymns to God/Christ: Ikaw / Mo is allowed when the metre asks for it.
+- we: tayo when the hearers are included (nearly always); kami only when they are left out (we ministers; we to God).
+- An imagined objector to the preacher may use po; the preacher to him: ginoo / kaibigan.
+- my hearers = mga nakikinig sa akin / mga tagapakinig ko; my dear hearers = mga minamahal kong tagapakinig; beloved = mga minamahal; dearly beloved = mga pinakamamahal; brethren = mga kapatid; dear friends = mga minamahal na kaibigan; sirs = mga ginoo (sharp) / mga kaibigan; sinner = makasalanan, O makasalanan!; poor soul = kawawang kaluluwa; my friend = kaibigan ko; young man = binata; ye saints = kayong mga banal
+- Mark you = pakatandaan ninyo / pansinin ninyo; methinks = sa wari ko / parang nakikita ko; Oh! / Ah! = O! / Ah!; Alas! = Sayang! / Ay!; Nay = Hindi; Hark! = Makinig!; Behold = Narito / Masdan ninyo; O that… = O, kung … lamang sana! / Nawaʼy…; I beseech you = nakikiusap ako sa inyo; Yea = Oo, at higit pa / oo nga
+
+## Names
+- Jesus = Hesus; Christ = Kristo; Jesus Christ = Hesu-Kristo; Christ Jesus = Kristo Hesus (everywhere, own words too). NOT Jesus, Cristo, Jesu-Cristo.
+- God = Diyos; Lord / LORD = Panginoon; Jehovah said by the preacher himself = Jehova (inside an ASD verse Panginoon stays); I AM = “Ako ay Ako”, the great I AM = ang dakilang AKO AY AKO; Lord of hosts = Panginoon ng mga Hukbo; Almighty = Makapangyarihan sa lahat; Most High = Kataas-taasan; Godhead / Deity = pagka-Diyos; divine = maka-Diyos / ng Diyos; Trinity = Trinidad; three Persons = tatlong Persona; personality = pagkapersona; Holy Ghost / Spirit = Banal na Espiritu; Comforter = Mang-aaliw (ASD verses: Patnubay); Saviour = Tagapagligtas; Redeemer = Manunubos; Son of Man = Anak ng Tao; Lamb of God = Kordero ng Diyos; Man of Sorrows = Taong Puno ng Kalungkutan; Surety = Tagapanagot; Advocate = Tagapamagitan / Tagapagtanggol; Providence = ang kalooban at pag-aaruga ng Diyos / probidensiya
+- People and places as in the ASD: Noe, Abraham, Isaac, Jacob, Esau, Laban, Lea, Raquel, Jose, Ruben, Simeon, Juda, Benjamin, Dina, Moises, Aaron, Josue, Samuel, Saul, David, Solomon, Elias, Eliseo, Ahab, Jezebel, Naaman, Ezequias (Hezekiah), Manases, Josias, Nebucadnezar, Isaias, Jeremias, Jonas, Job, Ester, Mordecai, Ruth; Maria, Marta, Lazaro, Pedro, Pablo, Saulo, Juan, Juan na Tagapagbautismo (own words also Juan Bautista), Santiago (James), Zaqueo, Nicodemo, Pilato, Caifas, Barabas, Herodes, Agripa; Bethlehem, Getsemani, Golgota, Calvary = Kalbaryo, Sinai, Zion, Betel, Peniel, Mahanaim, Jerico, Nineve, Babilonia, Babel, Edom, Moab, Ehipto, Faraon, Filistia, Sodoma, Gomora, Samaria, Siria (ASD in the OT: Aram). Others: look up in bible/asd.
+- Jew = Hudyo; Gentile = Hentil; Greek = Griyego; Roman = Romano; Pharisee = Pariseo; Sadducee = Saduceo; heathen = pagano; Papist / Romish = Katoliko Romano / papista, as harsh as he is; Arminian = Arminiano; Calvinist = Calvinista; Puritan = Puritano; Baptist = Baptist / Bautista (as an adjective: Baptist); Methodist = Metodista
+- Preachers in running text (as on the site): Charles Haddon Spurgeon, Alexander Maclaren, George Whitefield, John Wesley, D. L. Moody, Robert Murray M’Cheyne, J. C. Ryle, Juan Crisostomo, Agustin ng Hipona (Augustine = Agustin). Other English people keep their names: John Newton, John Bunyan, Martin Luther, John Calvin. @preacher and @series stay unchanged in English.
+
+## Books in a reference (Juan 3:16; Roma 8:29-30; 1 Corinto 15:9)
+Genesis, Exodus, Leviticus, Bilang, Deuteronomio, Josue, Hukom, Ruth, 1 Samuel, 2 Samuel, 1 Hari, 2 Hari, 1 Cronica, 2 Cronica, Ezra, Nehemias, Ester, Job, Salmo, Kawikaan, Mangangaral, Awit ni Solomon, Isaias, Jeremias, Panaghoy, Ezekiel, Daniel, Hoseas, Joel, Amos, Obadias, Jonas, Mikas, Nahum, Habakuk, Zefanias, Hagai, Zacarias, Malakias; Mateo, Marcos, Lucas, Juan, Gawa, Roma, 1 Corinto, 2 Corinto, Galacia, Efeso, Filipos, Colosas, 1 Tesalonica, 2 Tesalonica, 1 Timoteo, 2 Timoteo, Tito, Filemon, Hebreo, Santiago, 1 Pedro, 2 Pedro, 1 Juan, 2 Juan, 3 Juan, Judas, Pahayag
+- "the 4th chapter of Ephesians, v. 30" = sa ika-4 kabanata ng Efeso, talatang 30. Epistle to the Romans = Sulat sa mga taga-Roma. If the English prints a reference as 4:30, keep it as 4:30.
+
+## Delivery line (@delivered)
+- Pattern: Ipinangaral noong Linggo ng umaga, Enero 7, 1855, ni REV. C. H. SPURGEON sa New Park Street Chapel, Southwark.
+- Without a date: Ipinangaral isang Linggo ng umaga, ni REV. C. H. SPURGEON sa …
+- Sabbath / Lord's Day / Sunday Morning = Linggo ng umaga; Evening = Linggo ng gabi; Thursday Evening = Huwebes ng gabi; Tuesday Evening = Martes ng gabi; Monday Afternoon = Lunes ng hapon; Good Friday Morning = umaga ng Biyernes Santo
+- Places stay in English: New Park Street Chapel, Southwark; Exeter Hall, Strand; Music Hall, Royal Surrey Gardens; Metropolitan Tabernacle, Newington. (No. 7-8) = (Blg. 7-8). Sermon intended for reading on = Sermong inilaan upang basahin noong. Sermon I / Homily II / Paper I = Sermon I / Homiliya II / Sanaysay I; Works, vol. 1 stays as printed.
+- @text: “verse in the ASD.”—Malakias 3:6
+- In the sermon body: the Sabbath (= Sunday) = araw ng Panginoon / Linggo; the Jewish Sabbath = Araw ng Pamamahinga; chapel = kapilya; pulpit = pulpito; minister = ministro / mangangaral; pastor = pastor; deacon = diakono; pew = upuan
+
+## Doctrine
+- grace = biyaya; free grace = biyayang walang bayad (freely given; never "malaya"); sovereign grace = biyaya ng Diyos na ganap na naghahari / makapangyarihang biyaya; mercy = awa; lovingkindness = tapat na pag-ibig
+- election = paghirang; the elect = mga hinirang; to elect = hirangin; predestinate / foreordain = itinalaga na noon pa; foreknow = kinilala na noon pa; sovereignty = ganap na paghahari / kapangyarihang maghari; decree = pasya / utos na itinakda; reprobation = pagtatakwil; effectual calling = mabisang pagtawag
+- justification = pag-aaring-ganap; justify = ariing-ganap (ASD: ituring na matuwid); righteousness = katuwiran; imputed righteousness = katuwirang ibinilang sa atin; sanctification = pagpapabanal; glorification = pagluluwalhati; adoption = pagkupkop bilang mga anak; perseverance = pagtitiyaga hanggang wakas / pananatili hanggang wakas; assurance = katiyakan ng kaligtasan
+- atonement = pagtubos / pagbabayad-sala; to atone = magbayad-sala; redemption = katubusan; ransom = pantubos; substitute = kahalili; satisfaction = kabayaran; propitiation = handog na pampalubag-poot; pardon / forgiveness = kapatawaran; merit(s) of Christ = mga karapat-dapat na gawa ni Kristo; blood = dugo
+- regeneration = muling kapanganakan; born again = ipinanganak na muli; regenerate = isilang na muli; conversion = pagbabagong-loob; converted = nagbalik-loob sa Diyos / nagbagong-loob; the unconverted = mga hindi pa nagbabalik-loob; repentance = pagsisisi; faith = pananampalataya; believer = mananampalataya; unbelief = kawalan ng pananampalataya / di-pagsampalataya; unbeliever = di-mananampalataya; infidel = taong walang Diyos / di-naniniwala; communion with Christ = pakikipag-isa kay Kristo; means of grace = mga daluyan ng biyaya; experience = karanasan
+- saints = mga banal (never santo); God's people = bayan ng Diyos / mga anak ng Diyos; professor = nagpapahayag ng pananampalataya / nagsasabing Kristiyano; backslider = nanlalamig at tumalikod; self-righteous = nagmamatuwid sa sarili; moralist = ang umaasa sa sariling kabutihan; hypocrite = ipokrito
+- sin = kasalanan; iniquity = kasamaan; transgression = pagsuway; guilt = pagkakasala; depravity = kasamaan ng kalikasan; the flesh / carnal = laman / makalaman; lusts = masasamang pita; conscience = konsensiya; temptation = tukso; trial = pagsubok; affliction = paghihirap / dalamhati
+- damned: Mark 16:16 in the ASD is “parurusahan”; in his own words damnation = walang hanggang kaparusahan / kapahamakan, damned = mapapahamak sa impiyerno / isinumpa. Never soften it. wrath = poot; hell = impiyerno (ASD often “lugar ng mga patay” / “mundo ng mga patay”: leave it in quotes); judgment = paghuhukom; torment = pahirap
+- gospel = ebanghelyo (ASD: Magandang Balita); covenant = tipan (ASD: kasunduan); covenant of works / of grace = tipan ng mga gawa / ng biyaya; type = larawan / anino; antitype = katuparan; Mercy-seat = Luklukan ng Awa (ASD: takip ng Kahon ng Kasunduan); ark of the covenant = Kaban ng Tipan (ASD: Kahon ng Kasunduan); Tabernacle = Tabernakulo; Temple = Templo; high priest = punong pari; passover = Paskuwa (ASD: Pista ng Paglampas ng Anghel); sacrifice = handog; altar = altar
+- baptism = bautismo; to baptize = bautismuhan; immersion = paglulubog; Lord's Supper = Banal na Hapunan; ordinance = ordenansa; church = iglesya; Sunday School = Sunday School; prayer meeting = pulong-panalangin; revival = muling pagkabuhay ng iglesya / rebaybal; missionary = misyonero
+- the text = ang ating teksto / ang aking teksto (the preacher's Bible text; not "talata"); a verse = talata; passage = bahagi ng Kasulatan; doctrine = doktrina / aral; attribute = katangian; essence = kalikasan / diwa; immutability = di-pagbabago; condescension = pagpapakababa; glory = kaluwalhatian; eternity = kawalang-hanggan; soul = kaluluwa; heart = puso; consolation = kaaliwan
+- king, prince = hari, pinuno; publican = maniningil ng buwis; harlot = babaeng bayaran; ale-house / tavern = bahay-inuman; drunkard = lasenggo; swearer = palamura / lapastangan; penny, pound, shilling = pera, pound, shilling (or plain "kaunting barya")
+
+## Voice
+- Spoken, warm, grave. Verb first by default; the "ay" order for weight. Short sentences may stay short; split a very long English period with a full stop, never by dropping anything.
+- No Taglish, but known loans are fine (Bibliya, ministro, doktrina). No slang. Avoid stacked "ng … ng … ng" and chains of "na".
+- Hymns: natural lines, rhyme where it comes easily, sense first.
+- "text" ≠ talata; "last words", "threadbare" and other idioms by sense; make plain which "siya" is meant by repeating the name.
+- chief of sinners = pinakamasama sa mga makasalanan (never "pinuno ng mga makasalanan" = their leader)
+- free-will = malayang kalooban (personified: Malayang Kalooban); woe is unto me = nakakaawa ako (ASD, 1 Corinto 9:16) / sa aba ko; Socinian = Sociniano
