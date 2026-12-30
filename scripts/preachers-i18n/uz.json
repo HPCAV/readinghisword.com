@@ -1,0 +1,164 @@
+{
+"ui": {
+"study": "Muqaddas Kitobni oʻrganish",
+"sermons": "Vaʼzlar",
+"commons": "Wikimedia Commons saytidagi tasvir",
+"trad": "Yoʻnalishi",
+"onsite": "Saytdagi vaʼzlari",
+"read": "Oʻqish",
+"readLink": "{0}: vaʼzlari (ingliz tilida), Muqaddas Kitob parchalari boʻyicha",
+"lic": "Litsenziya",
+"pd": "Jamoat mulki",
+"back": "← Vaʼzlarga qaytish"
+},
+"p": {
+"spurgeon": {
+"name": "Charles Haddon Spurgeon",
+"years": "1834–1892",
+"blurb": "«Voizlar shahzodasi», Londondagi Metropolitan Tabernacle jamoatining pastori. Uning <cite>The New Park Street Pulpit</cite> va <cite>The Metropolitan Tabernacle Pulpit</cite> toʻplamlaridagi vaʼzlari; 1257 tasi bu yerda ilk nashridagi matnda berilgan, qolganlari Christian Classics Ethereal Library saytida ochiladi.",
+"lede": "«Voizlar shahzodasi»; uning vaʼzlari oltmish yildan koʻproq vaqt davomida har hafta chop etilgan.",
+"alt": "Charles Haddon Spurgeonning moyboʻyoqda ishlangan portreti",
+"cap": "Charles Haddon Spurgeon, Alexander Melville ishlagan portret, 1885-yil.",
+"body": [
+"Charles Spurgeon Angliyaning Esseks grafligidagi Kelvedon qishlogʻida tugʻilgan va bolaligining bir qismini kongregatsionalist xizmatchi boʻlgan bobosining uyida oʻtkazgan. 1850-yil yanvarda qor boʻronidan qochib, Kolchesterdagi primitiv metodistlar ibodatxonasiga kirdi. U yerda oddiy bir voiz Ishayo 45:22 dagi «Ey yerning barcha chekkalari, Menga burilib, najot topinglar!» degan soʻzlarni qatʼiy uqtirayotganini eshitib, Masihga ishondi. Oʻsha bahorda imon keltirgan kishi sifatida suvga choʻmdirilib, baptist boʻldi.",
+"Oʻn yetti yoshida u Kembrij yaqinidagi Waterbeach qishlogʻi ibodatxonasining pastori edi. 1854-yilda, oʻn toʻqqiz yoshida, uni Londonning Sautuork mavzesidagi New Park Street ibodatxonasiga chaqirishdi; bu jamoatda bir asr oldin John Gill xizmat qilgan edi. Tez orada odamlar hech bir zalga sigʻmay qoldi va 1861-yilda jamoat olti mingga yaqin oʻrinli Metropolitan Tabernacle binosiga koʻchdi. U umrining oxirigacha shu jamoatning pastori boʻldi.",
+"Vaʼz qilishdan tashqari, u xizmatchilar tayyorlaydigan Pastorlar kolleji va Stokvell yetimxonasiga asos soldi, Zabur haqida <cite>The Treasury of David</cite> asarini yozdi. 1887-yilgi «Downgrade» bahsi (Downgrade Controversy) paytida u Baptistlar ittifoqini tark etdi, chunki ittifoq Muqaddas Yozuvning nufuzidan uzoqlashib bormoqda deb hisoblardi. 1892-yilda Fransiya janubidagi Menton shahrida vafot etdi.",
+"1855-yildan boshlab har hafta bitta vaʼzi chop etildi: avval <cite>The New Park Street Pulpit</cite>, keyin <cite>The Metropolitan Tabernacle Pulpit</cite> nomi bilan. Bu turkum oltmish uch jildga yetdi va uning vafotidan keyin ham uzoq vaqt davom etdi."
+],
+"trad": "Partikulyar (reformatlik) baptist",
+"onsite": "<cite>The New Park Street Pulpit</cite> va <cite>The Metropolitan Tabernacle Pulpit</cite>"
+},
+"maclaren": {
+"name": "Alexander Maclaren",
+"years": "1826–1910",
+"blurb": "Manchesterlik baptist voiz. Uning butun Muqaddas Kitobni qamrab olgan <cite>Expositions of Holy Scripture</cite> asaridagi vaʼzlar va sharhlar.",
+"lede": "Qirq besh yil davomida Manchesterdagi Union Chapel jamoatining voizi, oʻn toʻqqizinchi asrning Muqaddas Kitobni izohlab vaʼz qilgan buyuk voizlaridan biri.",
+"alt": "Alexander Maclarenning portreti",
+"cap": "Alexander Maclaren, Sir George Reid ishlagan rasm asosida (Manchester shahar sanʼat galereyasi); E. T. McLarenning <cite>Dr. McLaren of Manchester: A Sketch</cite> kitobining bosh sahifasidagi rasm (London: Hodder and Stoughton, 1911).",
+"body": [
+"Alexander Maclaren Glazgoda, ruhoniy boʻlmagan baptist voiz oilasida tugʻilgan. U xizmatga Londondagi baptistlar oʻquv yurti Stepney kollejida tayyorlandi va yigirma yoshida Sautgemptondagi Portland Chapel ibodatxonasining kichik jamoatini qabul qilib, u yerda oʻn ikki yil xizmat qildi.",
+"1858-yilda Manchesterdagi Union Chapel jamoatining xizmatchisi boʻldi va 1903-yilgacha shu yerda xizmat qildi. U har bir vaʼzni ibroniycha va yunoncha matn ustida ishlab, katta eʼtibor bilan tayyorlar, qogʻozga qaramay vaʼz qilardi. U ikki marta Baptistlar ittifoqining prezidenti boʻldi va 1905-yilda Londonda oʻtgan birinchi Butunjahon baptistlar kongressiga raislik qildi; Butunjahon baptistlar alyansi ana shu kongressda tuzilgan.",
+"Uning vaʼzlari hayotligidayoq koʻp jildlarda nashr etildi. Umrining soʻnggi yillarida u vaʼzlarini Muqaddas Kitobni kitobma-kitob izohlaydigan <cite>Expositions of Holy Scripture</cite> toʻplamiga jamladi. 1910-yilda Edinburgda vafot etdi."
+],
+"trad": "Baptist",
+"onsite": "<cite>Expositions of Holy Scripture</cite>"
+},
+"whitefield": {
+"name": "George Whitefield",
+"years": "1714–1770",
+"blurb": "Buyuk uygʻonish davrining xushxabarchisi. Uning <cite>Works</cite> (1772) toʻplamining 5- va 6-jildlaridagi vaʼzlar, asl matnida.",
+"lede": "Atlantika okeanining har ikki tomonida ochiq havoda vaʼz qilgan, oʻn sakkizinchi asrning buyuk xushxabarchisi.",
+"alt": "George Whitefieldning portreti",
+"cap": "George Whitefield, John Russell ishlagan portret, taxminan 1770-yil.",
+"body": [
+"George Whitefield Gloster shahridagi Bell mehmonxonasida tugʻilgan; uning onasi shu yerda taverna yuritardi. Oksforddagi Pembroke kollejining kambagʻal talabasi boʻlgan paytida u John va Charles Wesleylarning «Muqaddas klubi»ga (Holy Club) qoʻshildi va 1735-yilda, uzoq kurashdan soʻng, Masihga imon orqali yangidan tugʻilib, orom topdi. 1736-yilda Angliya cherkovida ruhoniy etib tayinlandi.",
+"Cherkovlar unga minbarlarini yopib qoʻygach, 1739-yilda u ochiq havoda, dastlab Bristol yaqinidagi Kingsvud koʻmir konchilariga vaʼz qila boshladi va John Wesleyni ham shunday qilishga koʻndirdi. Uning ovozi minglab odamlardan iborat olomonga yetib borardi.",
+"U Atlantika okeanini yetti marta kesib oʻtdi va Amerika mustamlakalaridagi Buyuk uygʻonishning yetakchi voizi boʻldi. U yerda imonini hech qachon eʼtirof etmagan Benjamin Franklin uning noshiri va doʻstiga aylandi. U Jorjiyadagi Savanna yaqinida Bethesda yetimxonasiga asos soldi. Wesleydan farqli ravishda, u kalvinistik qarashlarga amal qilardi; ikkovi shu sababli ajralishdi, ammo doʻst boʻlib qolishdi. U 1770-yilda Massachusets shtatining Nyuberiport shahrida, vaʼz qilganining ertasi kuni ertalab vafot etdi va oʻsha yerdagi Old South presviterian cherkovining minbari ostiga dafn etildi."
+],
+"trad": "Angliya cherkovi; kalvinist metodist",
+"onsite": "<cite>Works</cite> (1772) toʻplamining 5- va 6-jildlaridagi vaʼzlar"
+},
+"wesley": {
+"name": "John Wesley",
+"years": "1703–1791",
+"blurb": "Uning <cite>Works</cite> (1771) toʻplamining 1–3-jildlaridagi <cite>Sermons on Several Occasions</cite>; bu nashrni Wesleyning oʻzi tayyorlagan.",
+"lede": "Metodizm asoschisi, ellik yildan koʻproq vaqt davomida shaharma-shahar yurib vaʼz qilgan voiz.",
+"alt": "John Wesleyning moyboʻyoqda ishlangan portreti",
+"cap": "Keksaygan John Wesley, George Romney ishlagan portret, taxminan 1788–1789-yillar.",
+"body": [
+"John Wesley Linkolnshir grafligidagi Epvort shaharchasida, mahalliy cherkov ruhoniysi Samuel Wesley va uning rafiqasi Susanna oilasida oʻn beshinchi farzand boʻlib tugʻilgan. Besh yoshida u yonayotgan ruhoniy uyidan qutqarib olingan va keyinchalik oʻzini «olovdan tortib olingan choʻgʻ» deb atagan. U Oksforddagi Christ Church kollejida oʻqidi, Lincoln kollejining ilmiy aʼzosi (fellow) boʻldi va ukasi Charles bilan birga «Muqaddas klub»ga yetakchilik qildi.",
+"Jorjiyadagi omadsiz missiyadan (1735–1737) soʻng, 1738-yil 24-mayda, Londonning Oldersgeyt koʻchasidagi yigʻilishda, Lyuterning Rimliklarga maktubga yozgan soʻzboshisi oʻqilayotganda, u yuragi «gʻalati bir tarzda iliganini» his qildi va Masih uning gunohlarini olib tashlaganiga ishonch hosil qildi. Keyingi yili George Whitefieldning undovi bilan ochiq havoda vaʼz qila boshladi.",
+"Umrining qolgan qismida u ot minib Britaniya orollarini kezdi, koʻpincha kuniga bir necha marta vaʼz qildi va imonga kelganlarni jamiyatlar, sinflar va kichik guruhlarga uyushtirdi. U Angliya cherkovining ruhoniysi boʻlib qoldi; metodizm faqat uning vafotidan keyin alohida cherkovga aylandi. Uning ilohiyoti arminian yoʻnalishida boʻlib, najotga ishonch hosil qilishga hamda yurak va hayotning muqaddasligiga katta urgʻu berardi. U 1791-yilda Londonda vafot etdi.",
+"Uning oʻzi tayyorlagan va tartibga solgan <cite>Sermons on Several Occasions</cite> toʻplami metodist cherkovlari uchun taʼlimot meʼyoriga aylandi."
+],
+"trad": "Angliya cherkovi; metodist",
+"onsite": "<cite>Works</cite> (1771) toʻplamining 1–3-jildlaridagi <cite>Sermons on Several Occasions</cite>"
+},
+"moody": {
+"name": "D. L. Moody",
+"years": "1837–1899",
+"blurb": "Chikagoda xizmat qilgan amerikalik xushxabarchi. Uning sakkizta kitobidagi vaʼzlar va nutqlar; ular orasida <cite>Wondrous Love</cite>, <cite>The Way to God</cite> va <cite>Weighed and Wanting</cite> bor.",
+"lede": "Oʻn toʻqqizinchi asr oxirlarining yetakchi amerikalik xushxabarchisi; u hech qachon ruhoniy etib tayinlanmagan, ammo millionlab odamlarga vaʼz qilgan.",
+"alt": "D. L. Moodyning fotosurati",
+"cap": "D. L. Moody, Barron Fredricks olgan fotosurat, Nyu-York, taxminan 1900-yilda chop etilgan (AQSH Kongressi kutubxonasi).",
+"body": [
+"Dwight Lyman Moody Massachusets shtatining Nortfild shaharchasida tugʻilgan. U toʻrt yoshda boʻlganida otasi vafot etdi va u maktabni erta tashlab ketdi. Bostonda togʻasining poyabzal doʻkonida ishlab yurgan paytida, 1855-yilda, uni yakshanba maktabi oʻqituvchisi Edward Kimball Masihga yetakladi: u Moody bilan gaplashish uchun doʻkonga kelgan edi.",
+"Chikagoda u avval poyabzal sotdi, soʻng oʻzini butunlay kambagʻal bolalar uchun ochilgan, keyinchalik jamoatga aylangan missionerlik yakshanba maktabiga hamda Yosh masihiylar uyushmasiga (YMCA) bagʻishladi. Fuqarolar urushi yillarida AQSH Masihiy komissiyasi bilan askarlar orasida xizmat qildi. 1871-yilgi Chikago yongʻini uning cherkovi va uyini vayron qilgach, u xushxabarchilikka oʻtdi.",
+"1873–1875-yillarda Britaniyada xonanda Ira Sankey bilan oʻtkazgan yigʻilishlari ulkan olomonni jalb qildi va uni mashhur qildi; keyingi yigʻilishlarida butun Amerika boʻylab zallar toʻldi. U qizlar uchun Nortfild seminariyasiga (1879), oʻgʻil bolalar uchun Mount Hermon maktabiga (1881) va Chikagoda keyinchalik Moody Bible Institute nomini olgan oʻquv yurtiga asos soldi. 1899-yilda Nortfildda vafot etdi."
+],
+"trad": "Injiliy (kongregatsionalist)",
+"onsite": "Sakkizta kitobidagi vaʼzlar va nutqlar"
+},
+"mcheyne": {
+"name": "Robert Murray M’Cheyne",
+"years": "1813–1843",
+"blurb": "Shotlandiya cherkovining Dandi shahridagi St Peter’s jamoati xizmatchisi. Uning <cite>Memoir and Remains</cite> (1848) va <cite>Additional Remains</cite> (1849) kitoblaridagi vaʼzlar va maʼruzalar, oʻsha nashrlarning skan nusxalaridan olingan.",
+"lede": "Yigirma toʻqqiz yoshida vafot etgan shotland xizmatchisi; u hayotining muqaddasligi va Muqaddas Kitobni oʻqish rejasi bilan yodda qolgan.",
+"alt": "Robert Murray M’Cheynening gravyura portreti",
+"cap": "Robert Murray M’Cheyne, Andrew A. Bonarning <cite>Memoir and Remains of the Rev. Robert Murray M’Cheyne</cite> kitobining bosh sahifasidagi gravyura (Filadelfiya, 1844).",
+"body": [
+"Robert Murray M’Cheyne Edinburgda tugʻilgan, shu shahar universitetida va ilohiyot fakultetida Thomas Chalmers qoʻlida oʻqigan. 1831-yilda akasi Davidning oʻlimi uni tirik imonga olib keldi.",
+"Larbert va Danipeysda bir yil yordamchi boʻlib ishlagach, 1836-yilda Dandi shahrida fabrika ishchilari orasida ochilgan yangi qavm — St Peter’s cherkovining birinchi xizmatchisi boʻldi. 1839-yilda Andrew Bonar va boshqalar bilan birga yahudiy xalqi haqida maʼlumot toʻplash missiyasi bilan Falastin va Yevropaga bordi; u yoʻqligida St Peter’s jamoatida William Chalmers Burnsning xizmati ostida ruhiy uygʻonish boshlandi.",
+"U 1843-yil mart oyida, yigirma toʻqqiz yoshida, qavmidagi bemorlarni koʻrgani borganidan soʻng toshmali tifdan vafot etdi. Keyingi yili doʻsti Andrew Bonar uning <cite>Memoir and Remains</cite> kitobini chop etdi; bu kitob oʻshandan beri deyarli uzluksiz nashr etib kelinadi. Uning oʻz jamoati uchun tuzgan, butun Muqaddas Kitobni bir yilda oʻqib chiqish taqvimi hozir ham keng qoʻllanadi; ushbu Oʻrganish vositalaridagi oʻqish rejasi ham ana shu."
+],
+"trad": "Shotlandiya cherkovi (injiliy)",
+"onsite": "<cite>Memoir and Remains</cite> (1848) va <cite>Additional Remains</cite> (1849) kitoblaridagi vaʼzlar va maʼruzalar"
+},
+"ryle": {
+"name": "J. C. Ryle",
+"years": "1816–1900",
+"blurb": "Liverpulning injiliy yepiskopi. Uning 1867–1900-yillarda chiqqan oltita kitobidagi vaʼzlar va maqolalar; ular orasida <cite>Holiness</cite>, <cite>Old Paths</cite> va <cite>Practical Religion</cite> bor.",
+"lede": "Injiliy yozuvchi va Liverpulning birinchi yepiskopi; sodda va aniq uslubi bilan tanilgan.",
+"alt": "J. C. Rylening fotosurati",
+"cap": "J. C. Ryle, Herbert Rose Barraud olgan fotosurat, 1888-yilda chop etilgan.",
+"body": [
+"John Charles Ryle Cheshir grafligidagi Maklsfild shahrida bankir oilasida tugʻilgan. Iton maktabida va Oksforddagi Christ Church kollejida u aʼlochi oʻquvchi va yetakchi sportchi boʻldi, mumtoz tillar boʻyicha birinchi darajali diplom oldi. Taxminan 1838-yilda u Masihga imon keltirdi. 1841-yilda otasining banki sindi va oila bor budidan ayrildi; tijorat va siyosatda ishlashni moʻljallagan Ryle 1842-yilda Angliya cherkovida ruhoniy etib tayinlandi.",
+"U qirq yilga yaqin Hempshir va Saffolk grafliklaridagi qishloq qavmlarida, Helmingemda va keyin Stradbrokda xizmat qildi. Millionlab nusxada sotilgan risolalari va <cite>Expository Thoughts on the Gospels</cite>, <cite>Knots Untied</cite>, <cite>Holiness</cite> kabi kitoblari bilan u injiliy yoʻnalishning yetakchi yozuvchisiga aylandi.",
+"1880-yilda u Liverpulning birinchi yepiskopi etib tayinlandi va shahar kambagʻallarini ruhoniylar va cherkovlar bilan taʼminlash uchun mehnat qildi. 1900-yilda isteʼfoga chiqdi va oʻsha yili Louestoftda vafot etdi."
+],
+"trad": "Angliya cherkovi (injiliy)",
+"onsite": "1867–1900-yillarda chiqqan oltita kitobidagi vaʼzlar va maqolalar"
+},
+"chrysostom": {
+"name": "John Chrysostom",
+"years": "taxm. 347–407",
+"blurb": "Konstantinopol arxiyepiskopi. Matto, Yahyo, Havoriylar, Rimliklarga va Ibroniylarga kitoblari boʻyicha oyatma-oyat vaʼzlar, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1888–1890).",
+"lede": "Ilk yunon cherkovining eng buyuk voizi; «Zlatoust» (Chrysostom), yaʼni «Oltin ogʻizli» deb atalgan.",
+"alt": "John Chrysostom tasvirlangan mozaika",
+"cap": "John Chrysostom, Istanbuldagi Ayo Sofiyaning shimoliy timpanidagi mozaika, IX asr oxiri.",
+"body": [
+"Ioann Suriyaning Antioxiya shahrida tugʻilgan va mashhur ustoz Libaniydan notiqlik sanʼatini oʻrgangan. Huquqshunoslik yoʻlidan voz kechib, bir necha yil shahar tashqarisidagi togʻlarda rohib va zohid boʻlib yashadi, soʻng sogʻligi yomonlashgani uchun shaharga qaytdi.",
+"381-yilda diakon, 386-yilda presviter etib tayinlangach, u Antioxiyada oʻn ikki yil vaʼz qildi. Muqaddas Kitobning butun-butun kitoblari boʻyicha vaʼzlarining koʻpi shu davrga tegishli. U Antioxiya maktabi uslubida matnning oddiy, soʻzma-soʻz maʼnosini tushuntirar va tinglovchilariga uning axloqiy maʼnosini, koʻpincha keskin tarzda, uqtirardi. «Oltin ogʻizli» maʼnosidagi Zlatoust (Chrysostom) nomi unga vafotidan keyin berilgan.",
+"398-yilda u Konstantinopol arxiyepiskopi boʻldi. Hashamatga qarshi vaʼzlari va islohotlari tufayli u kuchli dushmanlar orttirdi; ular orasida imperatritsa Yevdoksiya va Iskandariya yepiskopi Feofil ham bor edi. U ikki marta lavozimidan tushirilib, surgun qilindi va yanada uzoqroq surgun joyiga majburan yayov haydab borilayotganda holdan toyib, 407-yilda Pontdagi Komana shahrida vafot etdi."
+],
+"trad": "Ilk yunon cherkovi (pravoslav, katolik va protestant masihiylar hurmat qiladi)",
+"onsite": "Matto, Yahyo, Havoriylar, Rimliklarga va Ibroniylarga kitoblari boʻyicha vaʼzlar, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1888–1890)"
+},
+"augustine": {
+"name": "Augustine of Hippo",
+"years": "354–430",
+"blurb": "Gippon yepiskopi. Xushxabar kitoblaridan olingan oʻqishlar boʻyicha toʻqson yettita vaʼz, yaʼni uning <cite>Sermons on Selected Lessons of the New Testament</cite> toʻplami, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1888).",
+"lede": "Shimoliy Afrikadagi Gippon yepiskopi, lotin cherkovining eng taʼsirli ilohiyotchisi.",
+"alt": "Aziz Avgustinning moyboʻyoqda ishlangan portreti",
+"cap": "Aziz Avgustin, Philippe de Champaigne ishlagan rasm, taxminan 1645–1650-yillar (Los-Anjeles okrugi sanʼat muzeyi).",
+"body": [
+"Avgustin Shimoliy Afrikadagi Tagasta shahrida (hozirgi Suk-Ahras, Jazoir) butparast ota va masihiy ona Monika oilasida tugʻilgan. U Karfagenda oʻqidi, shu yerda va Rimda notiqlik sanʼatidan dars berdi, toʻqqiz yil davomida moniylarga ergashdi. Milanga notiqlik sanʼati professori etib tayinlangach, shahar yepiskopi Amvrosiyning vaʼzlarini tinglay boshladi.",
+"386-yilda Milandagi bir bogʻda u bolaning «Ol va oʻqi» degan ovozini eshitdi, Pavlusning maktublarini ochib, Rimliklarga 13:13–14 ni oʻqidi va oʻzini Masihga topshirdi. 387-yil Pasxa bayramida Amvrosiy uni suvga choʻmdirdi. Afrikaga qaytgach, 391-yilda Gippon Regiy shahrida presviter etib tayinlandi, taxminan 395-yilda shu yerning yepiskopi boʻldi va 430-yilda, vandallar shaharni qamal qilib turgan paytda vafot etguniga qadar xizmat qildi.",
+"Uning <cite>Confessions</cite>, <cite>The City of God</cite> asarlari va inoyat haqidagi yozuvlari Gʻarb cherkovi hamda reformatorlar ilohiyotini shakllantirdi. U oddiy odamlardan iborat jamoatga haftasiga bir necha marta vaʼz qilar, stenografchilar uning vaʼzlarini soʻzlayotgan paytining oʻzida yozib olishardi."
+],
+"trad": "Ilk lotin cherkovi (katolik va protestant masihiylar hurmat qiladi)",
+"onsite": "<cite>Sermons on Selected Lessons of the New Testament</cite>, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida"
+}
+},
+"idx": {
+"title": "{0}: vaʼzlari (ingliz tilida)",
+"chapter": "{0}-bob",
+"psalm": "Zabur",
+"no": "{0}-son",
+"sermon": "{0}-vaʼz",
+"top": "↑ Kitoblar",
+"other": "Boshqa vaʼzlar",
+"note": "Vaʼzlar ingliz tilida, asl nashrdagi sarlavhalari bilan berilgan. Ular qaysi Muqaddas Kitob parchasi asosida aytilganiga qarab tartiblangan; bir nechta parchaga oid vaʼz har birining ostida koʻrsatilgan.",
+"freeGrace": "Shuningdek, uning <cite>Free Grace</cite> vaʼzi birinchi nashridagidek berilgan (Bristol, 1739)."
+}
+}

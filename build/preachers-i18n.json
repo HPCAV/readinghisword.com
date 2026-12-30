@@ -3208,5 +3208,326 @@
    "years": "takm. 540–604",
    "blurb": "Iňlislere hoş habarçylary iberen Rim ýepiskopy (Beýik Grigoriý). «Registr» toplumyndan saýlanan hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895–1898)."
   }
+ },
+ "ha": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "years": "1834–1892",
+   "blurb": "“Yariman masu wa’azi”, faston Metropolitan Tabernacle a London. Wa’azozinsa daga <cite>The New Park Street Pulpit</cite> da <cite>The Metropolitan Tabernacle Pulpit</cite>; 1,257 suna nan da kalmomin bugu na asali, sauran kuma suna buɗewa a Christian Classics Ethereal Library."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "years": "1826–1910",
+   "blurb": "Mai wa’azin Baptist na Manchester. Wa’azozi da bayanan Nassi daga <cite>Expositions of Holy Scripture</cite> nasa, waɗanda suka shafi dukan Littafi Mai Tsarki."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "years": "1714–1770",
+   "blurb": "Mai bishara na Babbar Farkawa. Wa’azozi daga juzu’i na 5 da na 6 na <cite>Works</cite> nasa (1772), da kalmominsu na asali."
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "years": "1703–1791",
+   "blurb": "<cite>Sermons on Several Occasions</cite> daga juzu’i na 1–3 na <cite>Works</cite> nasa (1771), bugun da Wesley da kansa ya shirya."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "years": "1837–1899",
+   "blurb": "Mai bishara Ba’amurke na Chicago. Wa’azozi da jawabai daga littattafansa takwas, cikinsu har da <cite>Wondrous Love</cite>, <cite>The Way to God</cite> da <cite>Weighed and Wanting</cite>."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "years": "1813–1843",
+   "blurb": "Fasto na Church of Scotland a ikkilisiyar St Peter’s, Dundee. Wa’azozi da laccoci daga <cite>Memoir and Remains</cite> (1848) da <cite>Additional Remains</cite> (1849) nasa, waɗanda aka karanta daga hotunan shafukan waɗannan bugu."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "years": "1816–1900",
+   "blurb": "Bishop na Liverpool, ɗan ɓangaren Evangelical. Wa’azozi da maƙaloli daga littattafansa shida, 1867–1900, cikinsu har da <cite>Holiness</cite>, <cite>Old Paths</cite> da <cite>Practical Religion</cite>."
+  },
+  "chrysostom": {
+   "name": "John Chrysostom",
+   "years": "wajen 347–407",
+   "blurb": "Archbishop na Konstantinoful. Wa’azozi aya bayan aya a kan Mattiyu, Yohanna, Ayyukan Manzanni, Romawa da Ibraniyawa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1888–1890)."
+  },
+  "augustine": {
+   "name": "Augustine of Hippo",
+   "years": "354–430",
+   "blurb": "Bishop na Hippo. Wa’azozi casa’in da bakwai a kan karatun da aka ɗauko daga Linjiloli, wato <cite>Sermons on Selected Lessons of the New Testament</cite> nasa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Clement na Roma",
+   "years": "ya rasu wajen 100",
+   "blurb": "Shugaba a ikkilisiyar Roma a ƙarshen ƙarni na farko. Wasiƙar ikkilisiyar Roma zuwa ga ikkilisiyar Korint wadda take ɗauke da sunansa (wajen A.D. 96), da tsohon wa’azin da aka daɗe ana kira “Wasiƙarsa ta Biyu”, a fassarar <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignatius na Antiyok",
+   "years": "ya rasu wajen 110",
+   "blurb": "Bishop na Antiyok ta Suriya. Wasiƙu bakwai da ya rubuta yayin da ake kai shi Roma don ya mutu saboda bangaskiyarsa, a gajeren rubutunsu na Girkanci, a fassarar <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Polycarp na Simirna",
+   "years": "wajen 69–155",
+   "blurb": "Bishop na Simirna, wanda manzanni suka koya wa. Wasiƙarsa zuwa ga Filibbiyawa, da wasiƙar ikkilisiyar Simirna game da yadda aka kashe shi saboda bangaskiya, a fassarar <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "Wasiƙar Barnabas",
+   "years": "wajen 70–135",
+   "blurb": "Tsohuwar wasiƙar Kirista ta marubuci da ba a san shi ba, wadda aka daɗe ana cewa ta Barnabas abokin tafiyar Bulus ce, kuma tana karanta Tsohon Alkawari a matsayin littafi game da Kiristi. A fassarar <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "Wasiƙa zuwa ga Diognetus",
+   "years": "ƙarni na 2",
+   "blurb": "Tsohuwar kāriyar bangaskiyar Kirista daga marubuci da ba a san sunansa ba, wadda aka rubuta wa wani mai tambaya mai suna Diognetus. A fassarar <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cyprian na Carthage",
+   "years": "wajen 200–258",
+   "blurb": "Bishop na Carthage a Arewacin Afirka, wanda aka kashe saboda bangaskiya. Wasiƙunsa na lokacin tsanantawar Decius da na gardandamin da suka biyo baya, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Athanasius na Alekzandariya",
+   "years": "wajen 296–373",
+   "blurb": "Bishop na Alekzandariya, mai kāre bangaskiyar Nicaea. Wasiƙunsa na Idi (na Ista) zuwa ga ikkilisiyoyin Masar da wasiƙunsa na kansa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basil na Kaisariya",
+   "years": "wajen 330–379",
+   "blurb": "Bishop na Kaisariya ta Kaffadokiya, wanda ake kira Basil Mai Girma. Wasiƙunsa, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrose na Milan",
+   "years": "wajen 339–397",
+   "blurb": "Bishop na Milan, wanda ya yi wa Augustine baftisma. Zaɓaɓɓun wasiƙunsa, a kan Bagaden Nasara, manyan ikkilisiyoyin (basilica) Milan da sarki Theodosius, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Jerome",
+   "years": "wajen 347–420",
+   "blurb": "Masani kuma mai fassara Littafi Mai Tsarki zuwa Latin, wanda ya zauna a Betlehem. Wasiƙunsa, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leo Mai Girma",
+   "years": "ya rasu 461",
+   "blurb": "Bishop na Roma, wanda Majalisar Chalcedon ta karɓi wasiƙarsa a kan zatin Kiristi, wato Tome nasa. Zaɓaɓɓun wasiƙunsa, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregory Mai Girma",
+   "years": "wajen 540–604",
+   "blurb": "Bishop na Roma, wanda ya aika masu bishara zuwa ga Turawan Ingila. Zaɓaɓɓun wasiƙunsa daga Rajistar, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
+  }
+ },
+ "ln": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "years": "1834–1892",
+   "blurb": "« Mwana-mokonzi ya bateyi », pasitele ya Metropolitan Tabernacle na Londres. Masakoli na ye oyo euti na <cite>The New Park Street Pulpit</cite> mpe <cite>The Metropolitan Tabernacle Pulpit</cite>; 1 257 ezali awa na maloba ya ebimeli ya ebandeli, mpe mosusu efungwamaka na Christian Classics Ethereal Library."
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "years": "1826–1910",
+   "blurb": "Moteyi ya Batiste na Manchester. Masakoli mpe bandimbola oyo euti na <cite>Expositions of Holy Scripture</cite> na ye, oyo etali Biblia mobimba."
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "years": "1714–1770",
+   "blurb": "Mopalanganisi ya Nsango Malamu ya Bolamuki Monene. Masakoli oyo euti na volume 5 mpe 6 ya <cite>Works</cite> na ye (1772), na maloba na yango ya ebandeli."
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "years": "1703–1791",
+   "blurb": "<cite>Sermons on Several Occasions</cite> oyo euti na volume 1–3 ya <cite>Works</cite> na ye (1771), ebimeli oyo Wesley ye moko abongisaki."
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "years": "1837–1899",
+   "blurb": "Mopalanganisi ya Nsango Malamu, moto ya Amerika, na Chicago. Masakoli mpe maloba oyo euti na babuku na ye mwambe, kati na yango <cite>Wondrous Love</cite>, <cite>The Way to God</cite> mpe <cite>Weighed and Wanting</cite>."
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "years": "1813–1843",
+   "blurb": "Pasitele ya Church of Scotland na ndako-nzambe St Peter’s, na Dundee. Masakoli mpe mateya oyo euti na <cite>Memoir and Remains</cite> (1848) mpe <cite>Additional Remains</cite> (1849) na ye, etangami na bafoto ya nkasa ya bibimeli wana."
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "years": "1816–1900",
+   "blurb": "Episkopo ya Evangelike ya Liverpool. Masakoli mpe makomi oyo euti na babuku na ye motoba, 1867–1900, kati na yango <cite>Holiness</cite>, <cite>Old Paths</cite> mpe <cite>Practical Religion</cite>."
+  },
+  "chrysostom": {
+   "name": "John Chrysostom",
+   "years": "pene na 347–407",
+   "blurb": "Arsiepiskopo ya Constantinople. Masakoli molongo na molongo likolo ya Matayo, Yoane, Misala ya Bantoma, Barome mpe Ba-Ebre, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1888–1890)."
+  },
+  "augustine": {
+   "name": "Augustine of Hippo",
+   "years": "354–430",
+   "blurb": "Episkopo ya Hippo. Masakoli ntuku libwa na sambo likolo ya biteni oyo etangamaki na Bansango Malamu, elingi koloba <cite>Sermons on Selected Lessons of the New Testament</cite> na ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+  },
+  "clement": {
+   "name": "Clement ya Rome",
+   "years": "akufaki pene na 100",
+   "blurb": "Mokambi ya Lingomba ya Rome na nsuka ya ekeke ya liboso. Mokanda ya Lingomba ya Rome epai ya Lingomba ya Kolinto oyo ezali na nkombo na ye (pene na A.D. 96), mpe lisakoli ya kala oyo na boumeli ya ntango molai babengaki « Mokanda na ye ya mibale », na libongoli ya <cite>Ante-Nicene Fathers</cite>."
+  },
+  "ignatius-antioch": {
+   "name": "Ignatius ya Antioshe",
+   "years": "akufaki pene na 110",
+   "blurb": "Episkopo ya Antioshe na Siri. Mikanda sambo oyo akomaki ntango bazalaki komema ye na Rome mpo akufa mpo na kondima na ye, na makomi na yango ya mokuse ya Greke, na libongoli ya <cite>Ante-Nicene Fathers</cite>."
+  },
+  "polycarp": {
+   "name": "Polycarp ya Simirne",
+   "years": "pene na 69–155",
+   "blurb": "Episkopo ya Simirne, oyo bantoma bateyaki ye. Mokanda na ye epai ya Bafilipi, mpe mokanda ya Lingomba ya Simirne likolo ya ndenge abomamaki mpo na kondima, na libongoli ya <cite>Ante-Nicene Fathers</cite>."
+  },
+  "barnabas": {
+   "name": "Mokanda ya Barnabasi",
+   "years": "pene na 70–135",
+   "blurb": "Mokanda ya kala ya Boklisto, ya mokomi oyo ayebani te; na boumeli ya ntango molai balobaki ete euti na Barnabasi, moninga ya Polo. Etangi Boyokani ya Kala lokola buku oyo elobeli Klisto. Na libongoli ya <cite>Ante-Nicene Fathers</cite>."
+  },
+  "diognetus": {
+   "name": "Mokanda epai ya Diognetus",
+   "years": "ekeke ya 2",
+   "blurb": "Ekomeli ya kala oyo ekoteli kondima ya Boklisto, ya mokomi oyo nkombo na ye eyebani te, ekomami epai ya motuni moko na nkombo Diognetus. Na libongoli ya <cite>Ante-Nicene Fathers</cite>."
+  },
+  "cyprian": {
+   "name": "Cyprian ya Carthage",
+   "years": "pene na 200–258",
+   "blurb": "Episkopo ya Carthage na nordi ya Afrika, oyo abomamaki mpo na kondima. Mikanda na ye ya ntango ya minyoko ya Decius mpe ya bantembe oyo elandaki, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Ante-Nicene Fathers</cite> (1886)."
+  },
+  "athanasius": {
+   "name": "Athanasius ya Alekizandri",
+   "years": "pene na 296–373",
+   "blurb": "Episkopo ya Alekizandri mpe mokoteli ya kondima ya Nicée. Mikanda na ye ya Feti (ya Pasika) epai ya mangomba ya Ejipito mpe mikanda na ye moko epai ya bato, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1892)."
+  },
+  "basil": {
+   "name": "Basil ya Sezarea",
+   "years": "pene na 330–379",
+   "blurb": "Episkopo ya Sezarea na Kapadose, oyo babengi Basil Monene. Mikanda na ye, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "ambrose": {
+   "name": "Ambrose ya Milan",
+   "years": "pene na 339–397",
+   "blurb": "Episkopo ya Milan, oyo abatisaki Augustine. Ndambo ya mikanda na ye, likolo ya Etumbelo ya Elonga, bandako-nzambe minene (basilique) ya Milan mpe empereur Theodosius, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1896)."
+  },
+  "jerome": {
+   "name": "Jerome",
+   "years": "pene na 347–420",
+   "blurb": "Moto ya mayele mpe mobongoli ya Biblia na Latin, oyo afandaki na Beteleemi. Mikanda na ye, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1893)."
+  },
+  "leo": {
+   "name": "Leo Monene",
+   "years": "akufaki 461",
+   "blurb": "Episkopo ya Rome, oyo mokanda na ye likolo ya bomoto ya Klisto, Tome na ye, endimamaki na Likita ya Chalcédoine. Ndambo ya mikanda na ye, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1895)."
+  },
+  "gregory": {
+   "name": "Gregory Monene",
+   "years": "pene na 540–604",
+   "blurb": "Episkopo ya Rome, oyo atindaki misioni epai ya bato ya Angleterre. Ndambo ya mikanda na ye oyo euti na Rejistre, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)."
+  }
+ },
+ "my": {
+  "spurgeon": {
+   "name": "Charles Haddon Spurgeon",
+   "years": "1834–1892",
+   "blurb": "“တရားဟောဆရာတို့၏ မင်းသား” ဟု ခေါ်တွင်သူ၊ လန်ဒန်မြို့ မက်ထရိုပိုလီတန် တဲဗာနကယ်လ်၏ သင်းအုပ်ဆရာ။ <cite>The New Park Street Pulpit</cite> နှင့် <cite>The Metropolitan Tabernacle Pulpit</cite> တို့မှ သူ၏ တရားဒေသနာများ ဖြစ်ပြီး 1,257 ပုဒ်ကို မူလပုံနှိပ်စဉ်က စကားအသုံးအနှုန်းအတိုင်း ဤနေရာတွင် ဖတ်ရှုနိုင်ပါသည်။ ကျန်ဒေသနာများမှာ Christian Classics Ethereal Library တွင် ပွင့်ပါမည်။"
+  },
+  "maclaren": {
+   "name": "Alexander Maclaren",
+   "years": "1826–1910",
+   "blurb": "မန်ချက်စတာမြို့၏ နှစ်ခြင်းတရားဟောဆရာ။ သမ္မာကျမ်းစာတစ်အုပ်လုံးကို ခြုံငုံသော သူ၏ <cite>Expositions of Holy Scripture</cite> မှ တရားဒေသနာများနှင့် ကျမ်းအဖွင့်များ။"
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "years": "1714–1770",
+   "blurb": "မဟာနိုးထမှုကာလ၏ ဧဝံဂေလိဆရာ။ သူ၏ <cite>Works</cite> (1772) အတွဲ 5 နှင့် 6 မှ တရားဒေသနာများ၊ မူလစကားအသုံးအနှုန်းအတိုင်း။"
+  },
+  "wesley": {
+   "name": "John Wesley",
+   "years": "1703–1791",
+   "blurb": "သူ၏ <cite>Works</cite> (1771) အတွဲ 1–3 မှ <cite>Sermons on Several Occasions</cite>၊ ဝက်စလေကိုယ်တိုင် ပြင်ဆင်ခဲ့သော မူ။"
+  },
+  "moody": {
+   "name": "D. L. Moody",
+   "years": "1837–1899",
+   "blurb": "ချီကာဂိုမြို့မှ အမေရိကန် ဧဝံဂေလိဆရာ။ <cite>Wondrous Love</cite>၊ <cite>The Way to God</cite> နှင့် <cite>Weighed and Wanting</cite> တို့ ပါဝင်သော သူ၏ စာအုပ်ရှစ်အုပ်မှ တရားဒေသနာများနှင့် ဟောပြောချက်များ။"
+  },
+  "mcheyne": {
+   "name": "Robert Murray M’Cheyne",
+   "years": "1813–1843",
+   "blurb": "ဒန်ဒီမြို့၊ စိန့်ပီတာ ဘုရားကျောင်းရှိ စကော့တလန်အသင်းတော်၏ ဓမ္မဆရာ။ သူ၏ <cite>Memoir and Remains</cite> (1848) နှင့် <cite>Additional Remains</cite> (1849) မှ တရားဒေသနာများနှင့် ပို့ချချက်များ၊ ထိုပုံနှိပ်မူများ၏ စကင်ဖတ်ပုံများမှ ရယူထားပါသည်။"
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "years": "1816–1900",
+   "blurb": "လီဗာပူးလ်မြို့၏ ဧဝံဂေလိကယ် ဘိရှော့။ <cite>Holiness</cite>၊ <cite>Old Paths</cite> နှင့် <cite>Practical Religion</cite> တို့ ပါဝင်သော 1867–1900 ခုနှစ်များအတွင်း ထွက်ရှိသည့် သူ၏ စာအုပ်ခြောက်အုပ်မှ တရားဒေသနာများနှင့် ဆောင်းပါးများ။"
+  },
+  "chrysostom": {
+   "name": "John Chrysostom",
+   "years": "347 ခန့်–407",
+   "blurb": "ကွန်စတန်တီနိုပယ်မြို့၏ ဂိုဏ်းချုပ်ဘိရှော့။ ရှင်မဿဲခရစ်ဝင်၊ ရှင်ယောဟန်ခရစ်ဝင်၊ တမန်တော်ဝတ္တု၊ ရောမဩဝါဒစာနှင့် ဟေဗြဲဩဝါဒစာတို့ကို အခန်းငယ်အလိုက် ဖွင့်ဆိုသော တရားဒေသနာများ၊ <cite>Nicene and Post-Nicene Fathers</cite> ဘာသာပြန်မူ (1888–1890)။"
+  },
+  "augustine": {
+   "name": "Augustine of Hippo",
+   "years": "354–430",
+   "blurb": "ဟစ်ပိုမြို့၏ ဘိရှော့။ ခရစ်ဝင်ကျမ်းများမှ ဖတ်ကြားချက်များကို ဖွင့်ဆိုသော တရားဒေသနာ 97 ပုဒ်၊ သူ၏ <cite>Sermons on Selected Lessons of the New Testament</cite>၊ <cite>Nicene and Post-Nicene Fathers</cite> ဘာသာပြန်မူ (1888)။"
+  },
+  "clement": {
+   "name": "Clement of Rome",
+   "years": "100 ခန့်တွင် ကွယ်လွန်",
+   "blurb": "ပထမရာစု နှောင်းပိုင်း ရောမမြို့ အသင်းတော်၏ ခေါင်းဆောင်တစ်ဦး။ သူ၏ အမည်ဖြင့် ထင်ရှားသော ရောမအသင်းတော်မှ ကောရိန္သုမြို့ အသင်းတော်ထံ ပေးစာ (အေဒီ 96 ခန့်) နှင့် သူ၏ “ဒုတိယဩဝါဒစာ” ဟု ကာလကြာမြင့်စွာ ခေါ်ခဲ့ကြသော ရှေးဦးတရားဒေသနာ၊ <cite>Ante-Nicene Fathers</cite> ဘာသာပြန်မူ။"
+  },
+  "ignatius-antioch": {
+   "name": "Ignatius of Antioch",
+   "years": "110 ခန့်တွင် ကွယ်လွန်",
+   "blurb": "ရှုရိပြည်၊ အန္တိအုတ်မြို့၏ ဘိရှော့။ ယုံကြည်ခြင်းအတွက် အသေခံရန် ရောမမြို့သို့ ခေါ်ဆောင်ခံရစဉ် သူ ရေးသားခဲ့သော စာခုနစ်စောင်၊ ပိုတိုသော ဂရိမူအတိုင်း၊ <cite>Ante-Nicene Fathers</cite> ဘာသာပြန်မူ။"
+  },
+  "polycarp": {
+   "name": "Polycarp of Smyrna",
+   "years": "69 ခန့်–155",
+   "blurb": "တမန်တော်များထံမှ သွန်သင်ခြင်းခံခဲ့ရသော စမုရနမြို့၏ ဘိရှော့။ ဖိလိပ္ပိမြို့သားတို့ထံ သူ ရေးသားသော စာနှင့် ယုံကြည်ခြင်းအတွက် သူ အသေခံခဲ့ပုံကို ဖော်ပြသော စမုရနမြို့ အသင်းတော်၏ စာ၊ <cite>Ante-Nicene Fathers</cite> ဘာသာပြန်မူ။"
+  },
+  "barnabas": {
+   "name": "ဗာနဗ၏ ဩဝါဒစာ",
+   "years": "70 ခန့်–135",
+   "blurb": "ပေါလု၏ လုပ်ဖော်ကိုင်ဖက် ဗာနဗ ရေးသားသည်ဟု ကာလကြာမြင့်စွာ ယူဆခဲ့ကြသော၊ ရေးသားသူ အမည်မသိသည့် ရှေးဦးခရစ်ယာန်စာတစ်စောင်။ ဓမ္မဟောင်းကျမ်းကို ခရစ်တော်အကြောင်း ရေးထားသော ကျမ်းအဖြစ် ဖတ်ရှုဖွင့်ဆိုထားသည်။ <cite>Ante-Nicene Fathers</cite> ဘာသာပြန်မူ။"
+  },
+  "diognetus": {
+   "name": "ဒိုင်အော့ဂနီးတပ်စ်ထံ ဩဝါဒစာ",
+   "years": "ဒုတိယရာစု",
+   "blurb": "စုံစမ်းမေးမြန်းသူ ဒိုင်အော့ဂနီးတပ်စ် (Diognetus) ထံ ရေးသားထားသော၊ ခရစ်ယာန်ယုံကြည်ခြင်းကို ခုခံကာကွယ်သည့် ရေးသားသူ အမည်မသိ ရှေးဦးစာ။ <cite>Ante-Nicene Fathers</cite> ဘာသာပြန်မူ။"
+  },
+  "cyprian": {
+   "name": "Cyprian of Carthage",
+   "years": "200 ခန့်–258",
+   "blurb": "အာဖရိကမြောက်ပိုင်း၊ ကာသေ့ဂျ်မြို့၏ ဘိရှော့၊ ယုံကြည်ခြင်းအတွက် အသေခံခဲ့သူ။ ဧကရာဇ် ဒီးရှပ်စ် လက်ထက် ညှဉ်းပန်းနှိပ်စက်မှုနှင့် ယင်းနောက် ပေါ်ပေါက်ခဲ့သော အငြင်းပွားမှုများကာလမှ သူ၏ စာများ၊ သူ့ထံ ရေးသားသော စာများနှင့်အတူ၊ <cite>Ante-Nicene Fathers</cite> ဘာသာပြန်မူ (1886)။"
+  },
+  "athanasius": {
+   "name": "Athanasius of Alexandria",
+   "years": "296 ခန့်–373",
+   "blurb": "အလက်ဇန္ဒြိမြို့၏ ဘိရှော့၊ နိုင်ဆီးယား ယုံကြည်ချက်ကို ခုခံကာကွယ်သူ။ အဲဂုတ္တုပြည်ရှိ အသင်းတော်များထံ ရေးသားသော သူ၏ ပွဲတော် (အီစတာ) စာများနှင့် ကိုယ်ရေးကိုယ်တာ စာများ၊ <cite>Nicene and Post-Nicene Fathers</cite> ဘာသာပြန်မူ (1892)။"
+  },
+  "basil": {
+   "name": "Basil of Caesarea",
+   "years": "330 ခန့်–379",
+   "blurb": "ကပ္ပဒေါကိပြည်၊ ကဲသရိမြို့၏ ဘိရှော့၊ “မဟာဘေဇယ်လ်” ဟု ခေါ်တွင်သူ။ သူ၏ စာများ၊ သူ့ထံ ရေးသားသော စာများနှင့်အတူ၊ <cite>Nicene and Post-Nicene Fathers</cite> ဘာသာပြန်မူ (1895)။"
+  },
+  "ambrose": {
+   "name": "Ambrose of Milan",
+   "years": "339 ခန့်–397",
+   "blurb": "ဩဂတ်စတင်းကို ဗတ္တိဇံပေးခဲ့သော မီလန်မြို့၏ ဘိရှော့။ အောင်ပွဲယဇ်ပလ္လင်၊ မီလန်မြို့၏ ဘုရားကျောင်းကြီးများနှင့် ဧကရာဇ် သီအိုဒိုးရှပ်စ်တို့အကြောင်း ရေးသားသော သူ၏ စာများမှ ရွေးချယ်ချက်၊ <cite>Nicene and Post-Nicene Fathers</cite> ဘာသာပြန်မူ (1896)။"
+  },
+  "jerome": {
+   "name": "Jerome",
+   "years": "347 ခန့်–420",
+   "blurb": "ဗက်လင်မြို့တွင် နေထိုင်ခဲ့သော ပညာရှင်၊ သမ္မာကျမ်းစာကို လက်တင်ဘာသာသို့ ပြန်ဆိုသူ။ သူ၏ စာများ၊ သူ့ထံ ရေးသားသော စာများနှင့်အတူ၊ <cite>Nicene and Post-Nicene Fathers</cite> ဘာသာပြန်မူ (1893)။"
+  },
+  "leo": {
+   "name": "Leo the Great",
+   "years": "461 တွင် ကွယ်လွန်",
+   "blurb": "ရောမမြို့၏ ဘိရှော့။ ခရစ်တော်၏ ပုဂ္ဂိုလ်တော်အကြောင်း ရေးသားသော “Tome” ဟု ခေါ်သည့် သူ၏ စာကို ခယ်လ်ဆီဒုန် ကောင်စီက လက်ခံခဲ့သည်။ သူ၏ စာများမှ ရွေးချယ်ချက်၊ သူ့ထံ ရေးသားသော စာများနှင့်အတူ၊ <cite>Nicene and Post-Nicene Fathers</cite> ဘာသာပြန်မူ (1895)။"
+  },
+  "gregory": {
+   "name": "Gregory the Great",
+   "years": "540 ခန့်–604",
+   "blurb": "အင်္ဂလိပ်လူမျိုးတို့ထံ သာသနာပြုအဖွဲ့ကို စေလွှတ်ခဲ့သော ရောမမြို့၏ ဘိရှော့။ သူ၏ စာမှတ်တမ်း (Register) မှ ရွေးချယ်ထားသော စာများ၊ <cite>Nicene and Post-Nicene Fathers</cite> ဘာသာပြန်မူ (1895–1898)။"
+  }
  }
 }

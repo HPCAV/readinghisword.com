@@ -797,6 +797,8 @@ const textName = (l) => `${(l.date || '').replace(/-/g, '')} ${l.passage}${l.hea
 /* Dick, Dec 9, 2026: references to other passages in an outline ("See 1 John 3:20") link to the Study Tools, and site.js
    shows the verses in a pop-up (refpop.js). Only references that name the book; never "(v. 5)" or the lesson's own passage. */
 const scanAll = RHWPop.scanner();
+/** Whether a lesson's "passage" is one (not the title of a topical note): the Study button needs a place to go. */
+const isPassage = (t) => scanAll(t || '').length > 0 || RHWPop.books.some((b) => b.name === t);
 const LANG_POP = {};   // per language: its book names for the scanner, and what site.js needs to show the verses
 function langPop(lang) {
   if (LANG_POP[lang] !== undefined) return LANG_POP[lang];
@@ -850,7 +852,7 @@ function lessonPage(l, prev, next, chapters = []) {
     (pn ? `<div class="card pn"><h4>In this series</h4>${pn}</div>` : '') +
     resourceLinks(l.seriesSlug, 'Study resource') +
     '<div class="card use"><h4>Use this lesson</h4>' +
-    `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(ref)}&amp;comm=dick">Study ${esc(ref)}</a>` +
+    (isPassage(ref) ? `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(ref)}&amp;comm=dick">Study ${esc(ref)}</a>` : '') +
     chapters.slice(0, 4).map((x) => `<a class="btn ghost block" href="${x.url}">Read ${esc(x.name)}</a>`).join('') +
     '<button class="btn ghost block js-only" type="button" data-print>Print outline</button>' +
     '<button class="btn ghost block js-only" type="button" data-copy="#outline">Copy outline</button>' +
@@ -890,7 +892,7 @@ function trLessonPage(l, lang, prev, next) {
     (pn ? `<div class="card pn"><h4>${esc(T.inSeries)}</h4>${pn}</div>` : '') +
     (ISL[lang] ? resourceLinks(l.seriesSlug, isl(lang, 'web').studyResource, lang) : '') +
     `<div class="card use"><h4>${esc(T.use)}</h4>` +
-    `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(ref)}&amp;comm=dick">${esc(T.study.replace('{ref}', trPassage(lang, ref)))}</a>` +
+    (isPassage(ref) ? `<a class="btn ghost block" href="/study/?ref=${encodeURIComponent(ref)}&amp;comm=dick">${esc(T.study.replace('{ref}', trPassage(lang, ref)))}</a>` : '') +
     `<a class="btn ghost block" href="${l.url}" hreflang="en">${esc(T.english)}</a>` +
     `<button class="btn ghost block js-only" type="button" data-print>${esc(T.print)}</button>` +
     (ISL[lang] ? `<button class="btn ghost block js-only" type="button" data-copy="#outline">${esc(isl(lang, 'web').copyOutline)}</button>` : '') +

@@ -308,5 +308,35 @@
   "fathersP": "Mesihiligiň ilkinji asyrlaryndan galan hatlar we beýleki eserler, <cite>Ante-Nicene Fathers</cite> we <cite>Nicene and Post-Nicene Fathers</cite> toplumlaryndaky iňlisçe terjimelerde.",
   "lettersGo": "Onuň hatlary →",
   "aboutAuthor": "Awtor hakda"
+ },
+ "ha": {
+  "lettersCount": "Wasiƙu {0}",
+  "lettersCountOne": "Wasiƙa {0}",
+  "writingsCount": "Rubuce-rubuce {0}",
+  "writingsCountOne": "Rubutu {0}",
+  "fathersH": "Wasiƙu da rubuce-rubucen ikkilisiya ta farko",
+  "fathersP": "Wasiƙu da sauran rubuce-rubuce daga ƙarnuka na farko na Kiristanci, a fassarorin Turanci na <cite>Ante-Nicene Fathers</cite> da <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Wasiƙunsa →",
+  "aboutAuthor": "Game da marubucin"
+ },
+ "ln": {
+  "lettersCount": "Mikanda {0}",
+  "lettersCountOne": "Mokanda {0}",
+  "writingsCount": "Makomi {0}",
+  "writingsCountOne": "Ekomeli {0}",
+  "fathersH": "Mikanda mpe makomi ya Lingomba ya kala",
+  "fathersP": "Mikanda mpe makomi mosusu ya bikeke ya liboso ya Boklisto, na mabongoli ya Lingelesi ya <cite>Ante-Nicene Fathers</cite> mpe ya <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Mikanda na ye →",
+  "aboutAuthor": "Mpo na mokomi"
+ },
+ "my": {
+  "lettersCount": "စာ {0} စောင်",
+  "lettersCountOne": "စာ {0} စောင်",
+  "writingsCount": "ရေးသားချက် {0} ခု",
+  "writingsCountOne": "ရေးသားချက် {0} ခု",
+  "fathersH": "ရှေးဦးအသင်းတော်၏ စာများနှင့် ရေးသားချက်များ",
+  "fathersP": "ပထမဆုံး ခရစ်ယာန်ရာစုများမှ စာများနှင့် အခြားရေးသားချက်များ၊ <cite>Ante-Nicene Fathers</cite> နှင့် <cite>Nicene and Post-Nicene Fathers</cite> အင်္ဂလိပ်ဘာသာပြန်မူများဖြင့်။",
+  "lettersGo": "သူ၏ စာများ →",
+  "aboutAuthor": "ရေးသားသူအကြောင်း"
  }
 }

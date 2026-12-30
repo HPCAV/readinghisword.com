@@ -67,5 +67,10 @@ for code in LANGS:
     for pid, b in D['p'].items():
         open(os.path.join(OUT, 'preachers', d(code), pid + '.html'), 'w', encoding='utf-8').write(render(code, pid, b, D['ui']))
         n += 1
+# keep what this script doesn't write: the early-church authors, and languages whose bios were built another way (bn, ha, ln)
+J = os.path.join(ROOT, 'build', 'preachers-i18n.json')
+old = json.load(open(J, encoding='utf-8')) if os.path.exists(J) else {}
+for c, v in hub.items(): old.setdefault(c, {}).update(v)
+hub = old
 json.dump(hub, open(os.path.join(ROOT, 'build', 'preachers-i18n.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(n, 'bios;', len(hub), 'languages in build/preachers-i18n.json')

@@ -1,0 +1,62 @@
+{
+"p": {
+"spurgeon": {
+"name": "Charles Haddon Spurgeon",
+"years": "1834–1892",
+"blurb": "« Mwana-mokonzi ya bateyi », pasitele ya Metropolitan Tabernacle na Londres. Masakoli na ye oyo euti na <cite>The New Park Street Pulpit</cite> mpe <cite>The Metropolitan Tabernacle Pulpit</cite>; 1 257 ezali awa na maloba ya ebimeli ya ebandeli, mpe mosusu efungwamaka na Christian Classics Ethereal Library."
+},
+"maclaren": {
+"name": "Alexander Maclaren",
+"years": "1826–1910",
+"blurb": "Moteyi ya Batiste na Manchester. Masakoli mpe bandimbola oyo euti na <cite>Expositions of Holy Scripture</cite> na ye, oyo etali Biblia mobimba."
+},
+"whitefield": {
+"name": "George Whitefield",
+"years": "1714–1770",
+"blurb": "Mopalanganisi ya Nsango Malamu ya Bolamuki Monene. Masakoli oyo euti na volume 5 mpe 6 ya <cite>Works</cite> na ye (1772), na maloba na yango ya ebandeli."
+},
+"wesley": {
+"name": "John Wesley",
+"years": "1703–1791",
+"blurb": "<cite>Sermons on Several Occasions</cite> oyo euti na volume 1–3 ya <cite>Works</cite> na ye (1771), ebimeli oyo Wesley ye moko abongisaki."
+},
+"moody": {
+"name": "D. L. Moody",
+"years": "1837–1899",
+"blurb": "Mopalanganisi ya Nsango Malamu, moto ya Amerika, na Chicago. Masakoli mpe maloba oyo euti na babuku na ye mwambe, kati na yango <cite>Wondrous Love</cite>, <cite>The Way to God</cite> mpe <cite>Weighed and Wanting</cite>."
+},
+"mcheyne": {
+"name": "Robert Murray M’Cheyne",
+"years": "1813–1843",
+"blurb": "Pasitele ya Church of Scotland na ndako-nzambe St Peter’s, na Dundee. Masakoli mpe mateya oyo euti na <cite>Memoir and Remains</cite> (1848) mpe <cite>Additional Remains</cite> (1849) na ye, etangami na bafoto ya nkasa ya bibimeli wana."
+},
+"ryle": {
+"name": "J. C. Ryle",
+"years": "1816–1900",
+"blurb": "Episkopo ya Evangelike ya Liverpool. Masakoli mpe makomi oyo euti na babuku na ye motoba, 1867–1900, kati na yango <cite>Holiness</cite>, <cite>Old Paths</cite> mpe <cite>Practical Religion</cite>."
+},
+"chrysostom": {
+"name": "John Chrysostom",
+"years": "pene na 347–407",
+"blurb": "Arsiepiskopo ya Constantinople. Masakoli molongo na molongo likolo ya Matayo, Yoane, Misala ya Bantoma, Barome mpe Ba-Ebre, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1888–1890)."
+},
+"augustine": {
+"name": "Augustine of Hippo",
+"years": "354–430",
+"blurb": "Episkopo ya Hippo. Masakoli ntuku libwa na sambo likolo ya biteni oyo etangamaki na Bansango Malamu, elingi koloba <cite>Sermons on Selected Lessons of the New Testament</cite> na ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+}
+},
+"idx": {
+"title": "Masakoli ya {0} (na Lingelesi)",
+"chapter": "Mokapo {0}",
+"psalm": "Nzembo",
+"no": "Nimero {0}",
+"sermon": "Lisakoli {0}",
+"top": "↑ Mikanda",
+"other": "Masakoli mosusu",
+"note": "Masakoli oyo ezali na Lingelesi, na mitó na yango ndenge enyatamaki. Ebongisami na kolanda eteni ya Biblia oyo lisakoli elimbolaki; lisakoli oyo etali biteni ebele emonanaka na nse ya moko na moko.",
+"freeGrace": "Lisakoli na ye <cite>Free Grace</cite> mpe ezali, ndenge enyatamaki mbala ya liboso (Bristol, 1739).",
+"study": "Boyekoli Biblia",
+"sermons": "Masakoli"
+}
+}

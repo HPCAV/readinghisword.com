@@ -1,0 +1,62 @@
+{
+"p": {
+"spurgeon": {
+"name": "Charles Haddon Spurgeon",
+"years": "1834–1892",
+"blurb": "“Yariman masu wa’azi”, faston Metropolitan Tabernacle a London. Wa’azozinsa daga <cite>The New Park Street Pulpit</cite> da <cite>The Metropolitan Tabernacle Pulpit</cite>; 1,257 suna nan da kalmomin bugu na asali, sauran kuma suna buɗewa a Christian Classics Ethereal Library."
+},
+"maclaren": {
+"name": "Alexander Maclaren",
+"years": "1826–1910",
+"blurb": "Mai wa’azin Baptist na Manchester. Wa’azozi da bayanan Nassi daga <cite>Expositions of Holy Scripture</cite> nasa, waɗanda suka shafi dukan Littafi Mai Tsarki."
+},
+"whitefield": {
+"name": "George Whitefield",
+"years": "1714–1770",
+"blurb": "Mai bishara na Babbar Farkawa. Wa’azozi daga juzu’i na 5 da na 6 na <cite>Works</cite> nasa (1772), da kalmominsu na asali."
+},
+"wesley": {
+"name": "John Wesley",
+"years": "1703–1791",
+"blurb": "<cite>Sermons on Several Occasions</cite> daga juzu’i na 1–3 na <cite>Works</cite> nasa (1771), bugun da Wesley da kansa ya shirya."
+},
+"moody": {
+"name": "D. L. Moody",
+"years": "1837–1899",
+"blurb": "Mai bishara Ba’amurke na Chicago. Wa’azozi da jawabai daga littattafansa takwas, cikinsu har da <cite>Wondrous Love</cite>, <cite>The Way to God</cite> da <cite>Weighed and Wanting</cite>."
+},
+"mcheyne": {
+"name": "Robert Murray M’Cheyne",
+"years": "1813–1843",
+"blurb": "Fasto na Church of Scotland a ikkilisiyar St Peter’s, Dundee. Wa’azozi da laccoci daga <cite>Memoir and Remains</cite> (1848) da <cite>Additional Remains</cite> (1849) nasa, waɗanda aka karanta daga hotunan shafukan waɗannan bugu."
+},
+"ryle": {
+"name": "J. C. Ryle",
+"years": "1816–1900",
+"blurb": "Bishop na Liverpool, ɗan ɓangaren Evangelical. Wa’azozi da maƙaloli daga littattafansa shida, 1867–1900, cikinsu har da <cite>Holiness</cite>, <cite>Old Paths</cite> da <cite>Practical Religion</cite>."
+},
+"chrysostom": {
+"name": "John Chrysostom",
+"years": "wajen 347–407",
+"blurb": "Archbishop na Konstantinoful. Wa’azozi aya bayan aya a kan Mattiyu, Yohanna, Ayyukan Manzanni, Romawa da Ibraniyawa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1888–1890)."
+},
+"augustine": {
+"name": "Augustine of Hippo",
+"years": "354–430",
+"blurb": "Bishop na Hippo. Wa’azozi casa’in da bakwai a kan karatun da aka ɗauko daga Linjiloli, wato <cite>Sermons on Selected Lessons of the New Testament</cite> nasa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1888)."
+}
+},
+"idx": {
+"title": "Wa’azozin {0} (da Turanci)",
+"chapter": "Sura {0}",
+"psalm": "Zabura",
+"no": "Lamba {0}",
+"sermon": "Wa’azi {0}",
+"top": "↑ Littattafai",
+"other": "Sauran wa’azozi",
+"note": "Wa’azozin suna cikin Turanci, da taken su kamar yadda aka buga su. An jera su bisa ga nassin da aka yi wa’azi a kai; wa’azin da ya shafi nassi fiye da ɗaya yana ƙarƙashin kowannensu.",
+"freeGrace": "Akwai kuma wa’azinsa <cite>Free Grace</cite>, kamar yadda aka fara buga shi (Bristol, 1739).",
+"study": "Nazarin Littafi Mai Tsarki",
+"sermons": "Wa’azozi"
+}
+}
