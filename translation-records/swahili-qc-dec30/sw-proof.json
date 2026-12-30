@@ -1,0 +1,1770 @@
+[
+ {
+  "where": "i18n.mjs",
+  "key": "subEn",
+  "old": "Masomo yanakuja kwa Kiswahili, yametafsiriwa kutoka Kiingereza kwa AI (kwa Kiingereza ikiwa tafsiri bado haipo). Barua pepe ya uthibitisho ni kwa Kiingereza.",
+  "new": "Masomo yanakuja kwa Kiswahili, yametafsiriwa kutoka Kiingereza kwa AI. Barua pepe ya uthibitisho iko kwa Kiingereza.",
+  "why": "All 350 outlines are translated, so the \"in English if there is no translation yet\" caveat is untrue; also \"iko kwa\".",
+  "kind": "a"
+ },
+ {
+  "where": "study-i18n",
+  "key": "enOnly",
+  "old": "Ufafanuzi wote uko kwa Kiingereza.",
+  "new": "Ufafanuzi wa Matthew Henry juu ya Mwanzo, Mathayo na Warumi uko kwa Kiswahili; ufafanuzi mwingine uko kwa Kiingereza.",
+  "why": "Untrue: Matthew Henry on Genesis, Matthew and Romans is in Swahili.",
+  "kind": "a"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "eyebrow",
+  "old": "Bure kusoma · Bure kushiriki · Mali ya umma",
+  "new": "Soma bure · Shiriki bure · Mali ya umma",
+  "why": "\"Bure kusoma\" is a word-for-word calque and can be heard as \"useless to read\"; Swahili puts the verb first.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "sermonsDesc",
+  "old": "Mahubiri ya kale ya Spurgeon, Maclaren, Whitefield na Wesley, bure kusoma na yamepangwa kwa kifungu cha Biblia kinachohubiriwa.",
+  "new": "Mahubiri ya kale ya Spurgeon, Maclaren, Whitefield na Wesley, unaweza kuyasoma bure, na yamepangwa kwa kifungu cha Biblia kinachohubiriwa.",
+  "why": "\"Bure kusoma\" is a word-for-word calque and can be heard as \"useless to read\"; Swahili puts the verb first.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "sermonsLede",
+  "old": "Mahubiri ya baadhi ya wahubiri wakuu wa zamani, kwa maneno ya machapisho yao ya asili, bure kusoma na yamepangwa kwa kifungu cha Biblia kinachohubiriwa.",
+  "new": "Mahubiri ya baadhi ya wahubiri wakuu wa zamani, kwa maneno ya machapisho yao ya asili, unaweza kuyasoma bure, na yamepangwa kwa kifungu cha Biblia kinachohubiriwa.",
+  "why": "\"Bure kusoma\" is a word-for-word calque and can be heard as \"useless to read\"; Swahili puts the verb first.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "sermonsPassP",
+  "old": "Katika Zana za kujifunza, kisanduku cha Mahubiri chini ya ufafanuzi kinaonyesha mahubiri yote juu ya sura au mstari ulio wazi. {study}",
+  "new": "Katika Zana za Kujifunza Biblia, kisanduku cha Mahubiri chini ya ufafanuzi kinaonyesha mahubiri yote juu ya sura au mstari ulio wazi. {study}",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "openPassage",
+  "old": "Fungua kifungu katika Zana za Kujifunza",
+  "new": "Fungua kifungu katika Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "cStudyGo",
+  "old": "Fungua Zana za Kujifunza →",
+  "new": "Fungua Zana za Kujifunza Biblia →",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "pdP",
+  "old": "Kila kitu tulichoandika kwenye tovuti hii, ikiwemo kila muhtasari wa somo na tovuti yenyewe, kimetolewa kuwa mali ya umma. Unaweza kukitumia, kukinakili, kukichapisha, kukirekebisha, kukitafsiri na kukisambaza kwa kusudi lolote, bila kuomba ruhusa wala kutaja chanzo. Mahali ambapo kutoa kazi kuwa mali ya umma hakutambuliwi kisheria, msamaha wa {cc0} unatumika. Tafsiri za Biblia zinazoonyeshwa katika Zana za Kujifunza ni za wachapishaji wake na zina masharti yake.",
+  "new": "Kila kitu tulichoandika kwenye tovuti hii, ikiwemo kila muhtasari wa somo na tovuti yenyewe, kimetolewa kuwa mali ya umma. Unaweza kukitumia, kukinakili, kukichapisha, kukirekebisha, kukitafsiri na kukisambaza kwa kusudi lolote, bila kuomba ruhusa wala kutaja chanzo. Mahali ambapo kutoa kazi kuwa mali ya umma hakutambuliwi kisheria, msamaha wa {cc0} unatumika. Tafsiri za Biblia zinazoonyeshwa katika Zana za Kujifunza Biblia ni za wachapishaji wake na zina masharti yake.",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "cc0Footer",
+  "old": "ReadingHisWord.com na maudhui yake yote yametolewa kuwa mali ya umma ({cc0}). Nakili, shiriki, rekebisha na sambaza kwa uhuru, bila ruhusa wala kutaja chanzo. Tafsiri za Biblia katika Zana za Kujifunza ni mali ya wachapishaji wake.",
+  "new": "ReadingHisWord.com na maudhui yake yote yametolewa kuwa mali ya umma ({cc0}). Nakili, shiriki, rekebisha na sambaza kwa uhuru, bila ruhusa wala kutaja chanzo. Tafsiri za Biblia katika Zana za Kujifunza Biblia ni mali ya wachapishaji wake.",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "gnEn",
+  "old": "Ukurasa huu ni kwa Kiingereza.",
+  "new": "Ukurasa huu uko kwa Kiingereza.",
+  "why": "Idiom: \"uko kwa Kiingereza\", as elsewhere on the site.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "cStudyP",
+  "old": "Hadi tafsiri nne kando kwa kando, Kiebrania au Kigiriki chini ya kila mstari, uchunguzi wa maneno pamoja na kamusi na konkodansi, marejeo mtambuka na maoni ya zamani kutoka kwa Matthew Henry hadi Keil na Delitzsch, pamoja na maelezo ya masomo ya Dick Clark kando.",
+  "new": "Hadi tafsiri nne kando kwa kando, Kiebrania au Kigiriki chini ya kila mstari, uchunguzi wa maneno pamoja na kamusi na itifaki ya maneno, marejeo mtambuka na ufafanuzi wa zamani kuanzia Matthew Henry hadi Keil na Delitzsch, pamoja na maelezo ya masomo ya Dick Clark kando.",
+  "why": "\"Maoni\" means opinions or comments; the site's name for commentary is \"ufafanuzi\". Concordance is \"itifaki ya maneno\" in the Study Tools.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "homeDesc",
+  "old": "Zana za bure za kujifunza Biblia zilizo mali ya umma (tafsiri sambamba, Kiebrania na Kigiriki, maoni, uchunguzi wa maneno) na muhtasari wa masomo ya Shule ya Jumapili mstari kwa mstari, pamoja na mipango ya kusoma na programu ya bure.",
+  "new": "Zana za bure za kujifunza Biblia zilizo mali ya umma (tafsiri sambamba, Kiebrania na Kigiriki, ufafanuzi, uchunguzi wa maneno) na mihtasari ya masomo ya Shule ya Jumapili mstari kwa mstari, pamoja na mipango ya kusoma na programu ya bure.",
+  "why": "\"Maoni\" means opinions or comments; the site's name for commentary is \"ufafanuzi\". \"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "cLessonsH",
+  "old": "Muhtasari wa Shule ya Jumapili",
+  "new": "Mihtasari ya Shule ya Jumapili",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "cLessonsP",
+  "old": "Muhtasari {0} wa masomo, mstari kwa mstari, katika mfululizo {1}, kuanzia Mwanzo hadi Nyaraka.",
+  "new": "Mihtasari {0} ya masomo, mstari kwa mstari, katika mifululizo {1}, kuanzia Mwanzo hadi Nyaraka.",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it. Series plural is \"mifululizo\".",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "lessonsLede",
+  "old": "Maktaba inayokua ya muhtasari wa kujifunza Biblia unaopitia Maandiko mstari kwa mstari, pamoja na maelezo ya lugha asili na marejeo mtambuka yanayotumika darasani.",
+  "new": "Maktaba inayokua ya mihtasari ya kujifunza Biblia inayopitia Maandiko mstari kwa mstari, pamoja na maelezo ya lugha asili na marejeo mtambuka yanayotumika darasani.",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "emailCta",
+  "old": "Pokea muhtasari kwa barua pepe",
+  "new": "Pokea mihtasari kwa barua pepe",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "allSeries",
+  "old": "Mfululizo wote",
+  "new": "Mifululizo yote",
+  "why": "\"All series\" is plural: \"mifululizo yote\".",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "standalone",
+  "old": "Masomo yanayojitegemea, nje ya mfululizo wenye namba",
+  "new": "Masomo yanayojitegemea, nje ya mifululizo yenye namba",
+  "why": "Plural: more than one numbered series.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "lessonsDesc",
+  "old": "Muhtasari wa masomo ya Shule ya Jumapili ya Dick Clark, mstari kwa mstari, kwa mfululizo, bure na mali ya umma, pamoja na barua pepe za hiari kila siku au kila wiki.",
+  "new": "Mihtasari ya masomo ya Shule ya Jumapili ya Dick Clark, mstari kwa mstari, kwa mfululizo, bure na mali ya umma, pamoja na barua pepe za hiari kila siku au kila wiki.",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "subH",
+  "old": "Pitia muhtasari kwa mwendo wako",
+  "new": "Pitia mihtasari kwa mwendo wako",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "subP",
+  "old": "Chagua mfululizo na mara ngapi. Utapokea muhtasari wake mmoja mmoja, kwa mpangilio, mmoja kila siku au mmoja kila wiki. Somo la kwanza linafika mara tu unapothibitisha. Ukimaliza mfululizo, tutakualika kuchagua mwingine.",
+  "new": "Chagua mfululizo na ratiba. Utapokea mihtasari yake mmoja mmoja, kwa mpangilio, mmoja kila siku au mmoja kila wiki. Somo la kwanza linafika mara tu unapothibitisha. Ukimaliza mfululizo, tutakualika kuchagua mwingine.",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it. \"Chagua mfululizo na mara ngapi\" is an unfinished sentence.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "subH1",
+  "old": "Muhtasari kwa barua pepe",
+  "new": "Mihtasari kwa barua pepe",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "subDesc",
+  "old": "Pokea muhtasari wa masomo ya Shule ya Jumapili kwa barua pepe, mmoja kila siku au kila wiki, kuanzia mfululizo au somo unalochagua. Bure.",
+  "new": "Pokea mihtasari ya masomo ya Shule ya Jumapili kwa barua pepe, mmoja kila siku au kila wiki, kuanzia mfululizo au somo unalochagua. Bure.",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "appP",
+  "old": "Sakinisha tovuti kama programu: ifungue kutoka skrini ya mwanzo, soma vitabu na masomo uliyohifadhi hata bila mtandao, fuata mpango wa kusoma, na uhifadhi alamisho, alama za rangi na maelezo kwenye kifaa chako. Hakuna akaunti, hakuna duka la programu, hakuna malipo.",
+  "new": "Sakinisha tovuti kama programu: ifungue kutoka skrini ya nyumbani, soma vitabu na masomo uliyohifadhi hata bila mtandao, fuata mpango wa kusoma, na uhifadhi alamisho, alama za rangi na madokezo kwenye kifaa chako. Hakuna akaunti, hakuna duka la programu, hakuna malipo.",
+  "why": "Three names for the home screen; the app's install page says \"Skrini ya Nyumbani\". Your own notes are \"madokezo\" in the app; \"maelezo\" there means commentary notes.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "appHow",
+  "old": "<strong>iPhone au iPad:</strong> katika Safari, gusa Shiriki, kisha Ongeza kwenye Skrini ya Mwanzo. <strong>Android, Windows, Mac au Chromebook:</strong> tumia Sakinisha katika Chrome au Edge.",
+  "new": "<strong>iPhone au iPad:</strong> katika Safari, gusa Shiriki, kisha Ongeza kwenye Skrini ya Nyumbani. <strong>Android, Windows, Mac au Chromebook:</strong> tumia Sakinisha katika Chrome au Edge.",
+  "why": "Three names for the home screen; the app's install page says \"Skrini ya Nyumbani\".",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "aboutP[0]",
+  "old": "Reading His Word ni maktaba ya muhtasari wa masomo ya Shule ya Jumapili yaliyoandikwa kwa darasa la watu wazima. Kila muhtasari unapitia kifungu mstari kwa mstari, ukitaja marejeo njiani, na wakati mwingine uchunguzi wa maneno ya Kiebrania na Kigiriki na marejeo mtambuka.",
+  "new": "Kusoma Neno Lake ni maktaba ya mihtasari ya masomo ya Shule ya Jumapili iliyoandikwa kwa darasa la watu wazima. Kila muhtasari unapitia kifungu mstari kwa mstari, ukitaja marejeo njiani, na wakati mwingine uchunguzi wa maneno ya Kiebrania na Kigiriki na marejeo mtambuka.",
+  "why": "Site name is \"Kusoma Neno Lake\" everywhere else. \"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "aboutP[1]",
+  "old": "Kando ya masomo, <a href=\"/study/\">Zana za Kujifunza</a> hufungua kifungu chochote katika tafsiri kadhaa kwa wakati mmoja, pamoja na Kiebrania au Kigiriki chini yake, uchunguzi wa maneno, marejeo mtambuka na maoni ya zamani yaliyo mali ya umma.",
+  "new": "Kando ya masomo, <a href=\"/study/\">Zana za Kujifunza Biblia</a> hufungua kifungu chochote katika tafsiri kadhaa kwa wakati mmoja, pamoja na Kiebrania au Kigiriki chini yake, uchunguzi wa maneno, marejeo mtambuka na ufafanuzi wa zamani ulio mali ya umma.",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\". \"Maoni\" means opinions or comments; the site's name for commentary is \"ufafanuzi\".",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "aboutP[2]",
+  "old": "Mfululizo unapitia Mwanzo, historia ya Israeli, Manabii Wadogo, Injili na Nyaraka. Masomo mapya yanaonekana hapa yenyewe yanapoandikwa.",
+  "new": "Mifululizo inapitia Mwanzo, historia ya Israeli, Manabii Wadogo, Injili na Nyaraka. Masomo mapya yanaonekana hapa yenyewe yanapoandikwa.",
+  "why": "Plural: several series.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "aboutP[3]",
+  "old": "Ili kujifunza pamoja, <a href=\"{sub}\">anza mpango wa kusoma</a>: chagua mfululizo, na muhtasari wake utafika kwenye sanduku lako la barua pepe mmoja mmoja, kila siku au kila wiki. Ukimaliza, utaalikwa kuchagua mwingine.",
+  "new": "Ili kujifunza pamoja, <a href=\"{sub}\">anza mpango wa kusoma</a>: chagua mfululizo, na mihtasari yake itafika kwenye kisanduku chako cha barua pepe mmoja mmoja, kila siku au kila wiki. Ukimaliza, utaalikwa kuchagua mwingine.",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "aboutDesc",
+  "old": "Kuhusu Reading His Word, maktaba ya muhtasari wa Shule ya Jumapili ulio mali ya umma, na mwandishi wake, Dick Clark.",
+  "new": "Kuhusu Kusoma Neno Lake, maktaba ya mihtasari ya Shule ya Jumapili iliyo mali ya umma, na mwandishi wake, Dick Clark.",
+  "why": "Site name is \"Kusoma Neno Lake\". \"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "i18n.mjs",
+  "key": "appFooter",
+  "old": "<a href=\"/study/#/app/install\">Pata programu ya bure ya {0}</a>: Zana za Kujifunza na masomo pamoja, na mipango ya kusoma, maelezo na kusoma bila mtandao.",
+  "new": "<a href=\"/study/#/app/install\">Pata programu ya bure ya {0}</a>: Zana za Kujifunza Biblia na masomo pamoja, na mipango ya kusoma, madokezo na kusoma bila mtandao.",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\". Own notes are \"madokezo\".",
+  "kind": "b"
+ },
+ {
+  "where": "home-notice",
+  "key": "lessonsAll",
+  "old": "Muhtasari wa masomo: yote {0}",
+  "new": "Mihtasari ya masomo: yote {0}",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "home-notice",
+  "key": "lessonsSome",
+  "old": "Muhtasari wa masomo: {0} kati ya {1}",
+  "new": "Mihtasari ya masomo: {0} kati ya {1}",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "home-notice",
+  "key": "lessonsEn",
+  "old": "Muhtasari wa masomo",
+  "new": "Mihtasari ya masomo",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "home-notice",
+  "key": "lessonsNotYetEn",
+  "old": "Muhtasari ambao bado haujatafsiriwa",
+  "new": "Mihtasari ambayo bado haijatafsiriwa",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "build.mjs",
+  "key": "sw.prev",
+  "old": "prev: '← Iliyotangulia', next: 'Inayofuata →', use: 'Tumia somo hili'",
+  "new": "prev: '← Lililotangulia', next: 'Linalofuata →', use: 'Tumia somo hili'",
+  "why": "Agrees with \"somo\" (li-), as in the Study Tools; used on every lesson page. (File outside the four listed.)",
+  "kind": "b"
+ },
+ {
+  "where": "gospel",
+  "key": "steps[0].blocks[0].p",
+  "old": "Mungu hayuko mbali, wala hajali.",
+  "new": "Mungu hayuko mbali, wala si kwamba hajali.",
+  "why": "Says \"God is not far off, NOR DOES HE CARE\", the opposite of the English (\"isn't distant or indifferent\").",
+  "kind": "b"
+ },
+ {
+  "where": "gospel",
+  "key": "desc",
+  "old": "Biblia inavyosema kwa hatua nne, na jinsi",
+  "new": "Kile Biblia inachosema, kwa hatua nne, na jinsi",
+  "why": "Sentence had no head (\"as the Bible says in four steps\").",
+  "kind": "b"
+ },
+ {
+  "where": "gospel",
+  "key": "next.blocks[3].list[0]",
+  "old": "kuisoma katika Zana za Kujifunza</a>",
+  "new": "kuisoma katika Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "cc0",
+  "old": "Msimbo na maandishi ya tovuti hii yenyewe yamewekwa katika kikoa cha umma chini ya <a href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\">CC0 1.0</a>. Karibu kunakili, kuchapisha na kushiriki kwa uhuru.",
+  "new": "Msimbo na maandishi ya tovuti hii yenyewe yametolewa kuwa mali ya umma chini ya <a href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\">CC0 1.0</a>. Karibu kunakili, kuchapisha na kushiriki kwa uhuru.",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "pdCC0",
+  "old": "Kikoa cha umma (CC0)",
+  "new": "Mali ya umma (CC0)",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "freePD",
+  "old": "Bure na katika kikoa cha umma (CC0).",
+  "new": "Bure na ni mali ya umma (CC0).",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "helpComm",
+  "old": "Maelezo: maelezo juu ya kifungu hiki ya mfafanuzi aliyechaguliwa kwenye orodha. ✕ huficha sehemu hii; kisanduku cha Maelezo juu huirudisha.",
+  "new": "Ufafanuzi: maelezo juu ya kifungu hiki ya mfafanuzi aliyechaguliwa kwenye orodha. ✕ huficha sehemu hii; kisanduku cha Ufafanuzi hapo juu huirudisha.",
+  "why": "The checkbox and panel are labelled \"Ufafanuzi\", not \"Maelezo\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "plainNote",
+  "old": "Maandiko tu: sura hii haijahifadhiwa kwenye kifaa hiki, kwa hiyo inaonyeshwa kutoka kwa matoleo ya Biblia uliyopakua. Hifadhi kitabu kwenye ukurasa wa Nje ya mtandao ili upate tafsiri ya neno kwa neno na maelezo.",
+  "new": "Maandiko tu: sura hii haijahifadhiwa kwenye kifaa hiki, kwa hiyo inaonyeshwa kutoka kwa matoleo ya Biblia uliyopakua. Hifadhi kitabu kwenye ukurasa wa Nje ya mtandao ili upate tafsiri ya neno kwa neno na ufafanuzi.",
+  "why": "Commentaries are \"ufafanuzi\" in the menu; \"maelezo\" is ambiguous.",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "searchAll",
+  "old": "Tafuta kila mahali: Biblia, maelezo, kamusi, mada, mahubiri na masomo →",
+  "new": "Tafuta kila mahali: Biblia, ufafanuzi, kamusi, mada, mahubiri na masomo →",
+  "why": "Commentaries are \"ufafanuzi\" in the menu; \"maelezo\" is ambiguous.",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "refHitSub",
+  "old": "Tafsiri sambamba, neno kwa neno, maelezo",
+  "new": "Tafsiri sambamba, neno kwa neno, ufafanuzi",
+  "why": "Commentaries are \"ufafanuzi\" in the menu; \"maelezo\" is ambiguous.",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "wholeBibleP",
+  "old": "Kila kitabu pamoja na tafsiri ya neno kwa neno, maelezo na marejeo mtambuka, na uchunguzi wote wa maneno: takriban {0}. Tumia Wi‑Fi ukiweza; upakuaji ukikatizwa, gusa tena ili kuendelea pale ulipoishia.",
+  "new": "Kila kitabu pamoja na tafsiri ya neno kwa neno, ufafanuzi na marejeo mtambuka, na uchunguzi wote wa maneno: takriban {0}. Tumia Wi‑Fi ukiweza; upakuaji ukikatizwa, gusa tena ili kuendelea pale ulipoishia.",
+  "why": "Commentaries are \"ufafanuzi\" in the menu; \"maelezo\" is ambiguous.",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "wholeBibleP2",
+  "old": "Kila kitabu pamoja na tafsiri ya neno kwa neno, maelezo na marejeo mtambuka, {1} yako, na uchunguzi wote wa maneno: takriban {0}. Tumia Wi‑Fi ukiweza; upakuaji ukikatizwa, gusa tena ili kuendelea pale ulipoishia.",
+  "new": "Kila kitabu pamoja na tafsiri ya neno kwa neno, ufafanuzi na marejeo mtambuka, {1} yako, na uchunguzi wote wa maneno: takriban {0}. Tumia Wi‑Fi ukiweza; upakuaji ukikatizwa, gusa tena ili kuendelea pale ulipoishia.",
+  "why": "Commentaries are \"ufafanuzi\" in the menu; \"maelezo\" is ambiguous.",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "versionsP",
+  "old": "Pakua Biblia moja ya bure, vitabu vyote, uisome kama maandishi matupu bila mtandao. Kila moja ni megabaiti chache tu. Vitabu unavyohifadhi hapo juu vinaongeza tafsiri ya neno kwa neno na maelezo.",
+  "new": "Pakua Biblia moja ya bure, vitabu vyote, uisome kama maandishi matupu bila mtandao. Kila moja ni megabaiti chache tu. Vitabu unavyohifadhi hapo juu vinaongeza tafsiri ya neno kwa neno na ufafanuzi.",
+  "why": "Commentaries are \"ufafanuzi\" in the menu; \"maelezo\" is ambiguous.",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "booksP",
+  "old": "Kila kitabu kina tafsiri zake, tafsiri ya neno kwa neno ya Kiebrania au Kigiriki na maelezo.",
+  "new": "Kila kitabu kina tafsiri zake, tafsiri ya neno kwa neno ya Kiebrania au Kigiriki na ufafanuzi.",
+  "why": "Commentaries are \"ufafanuzi\" in the menu; \"maelezo\" is ambiguous.",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "feat1",
+  "old": "<b>Mafunzo:</b> tafsiri sambamba, tafsiri ya neno kwa neno ya Kiebrania na Kigiriki, maelezo na uchunguzi wa maneno.",
+  "new": "<b>Jifunze:</b> tafsiri sambamba, tafsiri ya neno kwa neno ya Kiebrania na Kigiriki, ufafanuzi na uchunguzi wa maneno.",
+  "why": "Commentaries are \"ufafanuzi\" in the menu; \"maelezo\" is ambiguous. The tab is labelled \"Jifunze\"; there is no \"Mafunzo\" to choose.",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "notesHow",
+  "old": "<b>Jinsi ya kuongeza:</b> katika Mafunzo, chagua mstari na utumie vitufe vya <b>Alamisho</b> au <b>Alama ya rangi au dokezo</b> vilivyo chini yake. Katika muhtasari, gusa <b>+</b> kando ya sehemu yoyote.",
+  "new": "<b>Jinsi ya kuongeza:</b> katika Jifunze, chagua mstari na utumie vitufe vya <b>Alamisho</b> au <b>Alama ya rangi au dokezo</b> vilivyo chini yake. Katika muhtasari, gusa <b>+</b> kando ya sehemu yoyote.",
+  "why": "The tab is labelled \"Jifunze\"; there is no \"Mafunzo\" to choose.",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "openInStudy",
+  "old": "Fungua katika Mafunzo",
+  "new": "Fungua katika Jifunze",
+  "why": "The tab is labelled \"Jifunze\"; there is no \"Mafunzo\" to choose.",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "allHisNotes",
+  "old": "Madokezo yake yote juu ya {0}",
+  "new": "Maelezo yake yote juu ya {0}",
+  "why": "\"Madokezo\" is the reader's own notes; Dick Clark's and the commentators' notes are \"maelezo\" (as in \"Nenda kwenye maelezo ya mstari\").",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "dickAll",
+  "old": "Madokezo yote ya Dick Clark juu ya {0}",
+  "new": "Maelezo yote ya Dick Clark juu ya {0}",
+  "why": "\"Madokezo\" is the reader's own notes; Dick Clark's and the commentators' notes are \"maelezo\" (as in \"Nenda kwenye maelezo ya mstari\").",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "dickAllN",
+  "old": "Madokezo yote ya Dick Clark juu ya {0}, kutoka masomo {1}",
+  "new": "Maelezo yote ya Dick Clark juu ya {0}, kutoka masomo {1}",
+  "why": "\"Madokezo\" is the reader's own notes; Dick Clark's and the commentators' notes are \"maelezo\" (as in \"Nenda kwenye maelezo ya mstari\").",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "dickHl",
+  "old": "Madokezo ya mstari wa {0} yameangaziwa.",
+  "new": "Maelezo ya mstari wa {0} yameangaziwa.",
+  "why": "\"Madokezo\" is the reader's own notes; Dick Clark's and the commentators' notes are \"maelezo\" (as in \"Nenda kwenye maelezo ya mstari\").",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "noNotesHere",
+  "old": "Hakuna madokezo juu ya mistari hii.",
+  "new": "Hakuna maelezo juu ya mistari hii.",
+  "why": "\"Madokezo\" is the reader's own notes; Dick Clark's and the commentators' notes are \"maelezo\" (as in \"Nenda kwenye maelezo ya mstari\").",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "brandAria",
+  "old": "Zana za mafunzo za Kusoma Neno Lake: rudi kwenye kifungu chako",
+  "new": "Zana za Kujifunza Biblia za Kusoma Neno Lake: rudi kwenye kifungu chako",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "appSections",
+  "old": "Sehemu za zana za mafunzo",
+  "new": "Sehemu za Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "rhwHome",
+  "old": "Mwanzo wa Kusoma Neno Lake",
+  "new": "Ukurasa wa nyumbani wa Kusoma Neno Lake",
+  "why": "\"Mwanzo wa\" means \"the beginning of\"; the home link is \"Nyumbani\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "installP",
+  "old": "Isakinishe ili uifungue kutoka skrini ya mwanzo au menyu ya Start, usome nje ya mtandao, na utumie njia za mkato kwa somo la leo na utafutaji.",
+  "new": "Isakinishe ili uifungue kutoka skrini ya nyumbani au menyu ya Start, usome nje ya mtandao, na utumie njia za mkato kwa somo la leo na utafutaji.",
+  "why": "Three names for the home screen; the app's install page says \"Skrini ya Nyumbani\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "inst1",
+  "old": "<b>Android (Chrome):</b> gusa menyu ⋮, kisha <b>Sakinisha programu</b> au <b>Ongeza kwenye Skrini ya kwanza</b>.",
+  "new": "<b>Android (Chrome):</b> gusa menyu ⋮, kisha <b>Sakinisha programu</b> au <b>Ongeza kwenye Skrini ya Nyumbani</b>.",
+  "why": "Three names for the home screen; the app's install page says \"Skrini ya Nyumbani\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "inst4",
+  "old": "<b>Firefox na vinginevyo:</b> weka alamisho kwa ukurasa huu; kila kitu hufanya kazi kwenye kivinjari pia.",
+  "new": "<b>Firefox na vivinjari vingine:</b> weka alamisho kwa ukurasa huu; kila kitu hufanya kazi kwenye kivinjari pia.",
+  "why": "\"Vinginevyo\" means \"otherwise\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "paceSelfLong",
+  "old": "Hakuna ratiba; ni somo linalofuata ambalo hujasoma tu",
+  "new": "Hakuna ratiba; ni somo linalofuata ambalo hujalisoma tu",
+  "why": "Object marker missing for \"somo\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "roomQ",
+  "old": "Hii inahitaji takriban {0}, lakini kivinjari kinaonyesha {1} pekee zilizo wazi kwa programu hii. Ujaribu hata hivyo?",
+  "new": "Hii inahitaji takriban {0}, lakini kivinjari kinaonyesha {1} pekee zilizo wazi kwa programu hii. Ungependa kujaribu hata hivyo?",
+  "why": "Unidiomatic question.",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "feat4",
+  "old": "<b>Bila mtandao:</b> hifadhi vitabu vizima pamoja na fafanuzi zake zote, na mfululizo mmoja wa masomo au masomo yote, ili usome bila mtandao.",
+  "new": "<b>Nje ya mtandao:</b> hifadhi vitabu vizima pamoja na fafanuzi zake zote, na mfululizo mmoja wa masomo au masomo yote, ili usome bila mtandao.",
+  "why": "The page is called \"Nje ya mtandao\".",
+  "kind": "b"
+ },
+ {
+  "where": "study-i18n",
+  "key": "remCard",
+  "old": "Programu inaweza kuongeza kikumbusho kinachojirudia kwenye kalenda ya simu yako kutoka ukurasa wa {0}. Ukipendelea kupokea kila somo kwenye kisanduku chako cha barua, {1}jisajili kwa mpango wa barua pepe{2}.",
+  "new": "Programu inaweza kuongeza kikumbusho kinachojirudia kwenye kalenda ya simu yako kutoka ukurasa wa {0}. Ukipendelea kupokea kila somo kwenye kisanduku chako cha barua pepe, {1}jisajili kwa mpango wa barua pepe{2}.",
+  "why": "\"Cha barua\" alone is a letterbox.",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/barnes.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/barnes.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/barnes.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/barnes.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/burkitt.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/burkitt.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/burkitt.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/burkitt.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/calvin.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/calvin.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/calvin.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/calvin.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/catena.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/catena.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/catena.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/catena.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/clarke.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/clarke.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/clarke.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/clarke.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/dick-clark.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/dick-clark.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/dick-clark.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/dick-clark.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/family.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/family.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/family.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/family.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/geneva.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/geneva.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/geneva.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/geneva.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/gill.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/gill.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/gill.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/gill.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/henry.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/henry.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/henry.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/henry.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/index.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/index.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/index.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/jfb.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/jfb.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/jfb.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/jfb.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/kant.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/kant.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/kant.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/kant.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/kd.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/kd.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/kd.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/kd.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/lightfoot.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/lightfoot.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/lightfoot.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/lightfoot.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/luther.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/luther.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/luther.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/luther.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/pnt.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/pnt.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/pnt.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/pnt.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/rashi.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/rashi.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/rashi.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/rieger.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/rieger.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/rieger.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/rieger.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/scofield.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/scofield.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/scofield.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/scofield.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/tfg.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/tfg.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/tfg.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/tfg.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/tod.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/tod.html",
+  "key": "(whole-page pattern)",
+  "old": "Rudi kwenye kujifunza Biblia",
+  "new": "Rudi kwenye Zana za Kujifunza Biblia",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/tod.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/tod.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/augustine.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/augustine.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/augustine.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/chrysostom.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/chrysostom.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/chrysostom.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/maclaren.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/maclaren.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/maclaren.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/mcheyne.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/mcheyne.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/mcheyne.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/moody.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/moody.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/moody.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/ryle.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/ryle.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/ryle.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/spurgeon.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/spurgeon.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/spurgeon.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/wesley.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/wesley.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/wesley.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/whitefield.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/whitefield.html",
+  "key": "(whole-page pattern)",
+  "old": "<dd>Kikoa cha umma",
+  "new": "<dd>Mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/whitefield.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:sermons/sw/index.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:sermons/sw/index.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:sermons/sw/spurgeon.html",
+  "key": "(whole-page pattern)",
+  "old": "<a href=\"/study/\">Kujifunza Biblia</a>",
+  "new": "<a href=\"/study/\">Zana za Kujifunza Biblia</a>",
+  "why": "Name differs from the menu and page title, \"Zana za Kujifunza Biblia\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:sermons/sw/spurgeon.html",
+  "key": "(whole-page pattern)",
+  "old": "yamewekwa katika kikoa cha umma",
+  "new": "yametolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/henry.html",
+  "key": "",
+  "old": "(toleo kamili, bila kufupishwa)",
+  "new": "(toleo kamili, bila kufupishwa); ufafanuzi wa Mwanzo, Mathayo na Warumi upo kwa Kiswahili, mwingine uko kwa Kiingereza",
+  "why": "Page never says that Genesis, Matthew and Romans can be read in Swahili.",
+  "kind": "a"
+ },
+ {
+  "where": "static:commentators/sw/tod.html",
+  "key": "",
+  "old": "watu wapatao elfu tano",
+  "new": "watu wapatao elfu sita",
+  "why": "Preacher page for the same man says about 6,000 seats. The English pages disagree too (5,000 / 6,000): check before applying.",
+  "kind": "a"
+ },
+ {
+  "where": "static:commentators/sw/index.html",
+  "key": "",
+  "old": "ya kujifunza Biblia ya Reading His Word.",
+  "new": "ya Zana za Kujifunza Biblia za Kusoma Neno Lake.",
+  "why": "Site and tool names not in the Swahili form.",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/index.html",
+  "key": "",
+  "old": "1861–1875 (German); English translation by T. &amp; T. Clark",
+  "new": "1861–1875 (Kijerumani); tafsiri ya Kiingereza ya T. &amp; T. Clark",
+  "why": "Untranslated English.",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/kd.html",
+  "key": "",
+  "old": "1861–1875 (German); English translation by T. &amp; T. Clark",
+  "new": "1861–1875 (Kijerumani); tafsiri ya Kiingereza ya T. &amp; T. Clark",
+  "why": "Untranslated English.",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/index.html",
+  "key": "",
+  "old": "c. 1263–1267",
+  "new": "takriban 1263–1267",
+  "why": "English \"c.\"; other pages have \"takriban\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/catena.html",
+  "key": "",
+  "old": "c. 1263–1267",
+  "new": "takriban 1263–1267",
+  "why": "English \"c.\"; other pages have \"takriban\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/index.html",
+  "key": "",
+  "old": "c. 1760–1832",
+  "new": "takriban 1760–1832",
+  "why": "English \"c.\"; other pages have \"takriban\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/clarke.html",
+  "key": "",
+  "old": "c. 1760–1832",
+  "new": "takriban 1760–1832",
+  "why": "English \"c.\"; other pages have \"takriban\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/index.html",
+  "key": "",
+  "old": "ambaye maoni yake ya ufafanuzi yanashughulikia",
+  "new": "ambaye fafanuzi zake zinashughulikia",
+  "why": "\"Maoni\" means opinions or comments; the site's name for commentary is \"ufafanuzi\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/calvin.html",
+  "key": "",
+  "old": "ambaye maoni yake ya ufafanuzi yanashughulikia",
+  "new": "ambaye fafanuzi zake zinashughulikia",
+  "why": "\"Maoni\" means opinions or comments; the site's name for commentary is \"ufafanuzi\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/calvin.html",
+  "key": "",
+  "old": "na maoni yake ya ufafanuzi yalitokana",
+  "new": "na fafanuzi zake zilitokana",
+  "why": "\"Maoni\" means opinions or comments; the site's name for commentary is \"ufafanuzi\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/calvin.html",
+  "key": "",
+  "old": "Maoni ya Ufafanuzi ya Calvin",
+  "new": "Fafanuzi za Calvin",
+  "why": "\"Maoni\" means opinions or comments; the site's name for commentary is \"ufafanuzi\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/calvin.html",
+  "key": "",
+  "old": "zikiwemo vitabu vya Musa",
+  "new": "vikiwemo vitabu vya Musa",
+  "why": "Agreement with \"vitabu\" (vi-).",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/catena.html",
+  "key": "",
+  "old": "teolojia",
+  "new": "theolojia",
+  "why": "Spelt \"theolojia\" on the other pages.",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/catena.html",
+  "key": "",
+  "old": "wakiwemo Chrysostom, Augustino, Jerome, Ambrose, Hilary, Origen, Gregori Mkuu",
+  "new": "wakiwemo Krisostomo, Augustino, Jeromu, Ambrosi, Hilario, Origeni, Gregori Mkuu",
+  "why": "Same men have Swahili names on the Sermons page.",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/catena.html",
+  "key": "",
+  "old": "baba wa kanisa alikotoka",
+  "new": "baba wa kanisa yalikotoka",
+  "why": "The notes (ya-), not the father, come from him.",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/clarke.html",
+  "key": "",
+  "old": "<cite>a Commentary and Critical Notes</cite>",
+  "new": "<cite>Commentary and Critical Notes</cite>",
+  "why": "Stray English article.",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/gill.html",
+  "key": "",
+  "old": "wasomi bora wa Kiingereza wa maandiko",
+  "new": "wasomi bora Waingereza wa maandiko",
+  "why": "\"wa Kiingereza\" means of the English language.",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/henry.html",
+  "key": "",
+  "old": "mafafanuzi yake",
+  "new": "fafanuzi zake",
+  "why": "Plural used on the site is \"fafanuzi\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/dick-clark.html",
+  "key": "",
+  "old": "ambalo muhtasari huu unatoka",
+  "new": "ambalo mihtasari hii inatoka",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/dick-clark.html",
+  "key": "",
+  "old": "Muhtasari wa masomo ya Shule ya Jumapili, unaotolewa",
+  "new": "Mihtasari ya masomo ya Shule ya Jumapili, inayotolewa",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/dick-clark.html",
+  "key": "",
+  "old": "Muhtasari huongezwa wenyewe",
+  "new": "Mihtasari huongezwa yenyewe",
+  "why": "\"Muhtasari\" is singular; the plural is \"mihtasari\" with i-/ya agreement, as the Study Tools already have it.",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/family.html",
+  "key": "",
+  "old": "mchapishaji wa kiinjili asiyefungamana na dhehebu moja, ulioanzishwa",
+  "new": "shirika la uchapishaji la kiinjili lisilofungamana na dhehebu moja, lililoanzishwa",
+  "why": "Agreement: \"ulioanzishwa\" does not match \"mchapishaji\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/tfg.html",
+  "key": "",
+  "old": "lililotumika sana",
+  "new": "kilichotumika sana",
+  "why": "Agreement with \"kitabu\" (ki-).",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/tod.html",
+  "key": "",
+  "old": "Umoja wa Wabaptisti",
+  "new": "Muungano wa Wabaptisti",
+  "why": "Same body is \"Muungano wa Wabaptisti\" on the preacher pages.",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/augustine.html",
+  "key": "",
+  "old": "Kartago",
+  "new": "Karthago",
+  "why": "Spelt \"Karthago\" on the Sermons page.",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/augustine.html",
+  "key": "",
+  "old": "Ambrosio",
+  "new": "Ambrosi",
+  "why": "Named \"Ambrosi wa Milano\" on the Sermons page.",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/whitefield.html",
+  "key": "",
+  "old": "iliwafikia makundi",
+  "new": "iliyafikia makundi",
+  "why": "Object marker for \"makundi\" is -ya-.",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/spurgeon.html",
+  "key": "",
+  "old": "Mbaptisti wa Particular (Mreformed)",
+  "new": "Kibaptisti cha Particular (Kimatengenezo)",
+  "why": "\"Mreformed\" is not Swahili; matches the commentator page.",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/maclaren.html",
+  "key": "",
+  "old": "<dd>Mbaptisti</dd>",
+  "new": "<dd>Kibaptisti</dd>",
+  "why": "Label is a tradition, not a person; other pages have \"Kibaptisti\", \"Kimethodisti\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/wesley.html",
+  "key": "",
+  "old": "<dd>Kanisa la Uingereza; Methodisti</dd>",
+  "new": "<dd>Kanisa la Uingereza; Kimethodisti</dd>",
+  "why": "Label is a tradition, not a person; other pages have \"Kibaptisti\", \"Kimethodisti\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:preachers/sw/whitefield.html",
+  "key": "",
+  "old": "Methodisti wa Kikalvini</dd>",
+  "new": "Kimethodisti cha Kikalvini</dd>",
+  "why": "Label is a tradition, not a person; other pages have \"Kibaptisti\", \"Kimethodisti\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/scofield.html",
+  "key": "",
+  "old": "yako katika kikoa cha umma",
+  "new": "ni mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ },
+ {
+  "where": "static:commentators/sw/rashi.html",
+  "key": "",
+  "old": "yako katika kikoa cha umma; tafsiri ya Kiingereza imetolewa kwa kikoa cha umma",
+  "new": "ni mali ya umma; tafsiri ya Kiingereza imetolewa kuwa mali ya umma",
+  "why": "\"Kikoa\" is an internet domain; the main site says \"mali ya umma\".",
+  "kind": "b"
+ }
+]

@@ -199,7 +199,7 @@
     if (!cid) { al.hidden = true; return; }
     if (cid === "dick") {
       var ls = (typeof lessonsForChapter === "function") ? lessonsForChapter() : [];
-      if (ls.length) { al.href = OUTLINE_SITE + ls[0].u; al.textContent = T(ls.length > 1 ? "readOutlines" : "readOutline"); al.hidden = false; }
+      if (ls.length) { al.href = lessonPage(ls[0].u); al.textContent = T(ls.length > 1 ? "readOutlines" : "readOutline"); al.hidden = false; }
       else al.hidden = true;
       return;
     }
@@ -214,6 +214,8 @@
      its own "(Read Genesis 38:1–11)"-style reference, else the "(v. 6)" notes inside it, else the
      section before it. The title, passage line, Last time, This week and Key verse items are left out. */
   // Same site since the move to readinghisword.com/study/; across sites only from the old subdomain or a preview.
+  // a lesson's page on the main site, in the reader's language (every site language has all the outlines)
+  function lessonPage(u) { var l = String(I18N.lang || "en").toLowerCase(); return OUTLINE_SITE + (l === "en" ? "" : "/" + l) + u; }
   var OUTLINE_SITE = /(^|\.)study\.readinghisword\.com$|claude/.test(location.hostname) || location.protocol === "file:" ? "https://readinghisword.com" : location.origin;
   var DICK = { id: "dick", name: "Dick Clark", author: "Dick Clark", bio: "commentators/dick-clark.html", license: T("pdCC0") };
   /* ---------- Door43 verse notes and study questions in Hindi, Telugu and Tamil ----------
@@ -722,7 +724,7 @@
     text: { open: T("openInStudy"), more: "…", err: T("dataErr") }
   });
   function sectionHtml(s, isCur) {
-    var l = s.lesson, url = OUTLINE_SITE + l.u;
+    var l = s.lesson, url = lessonPage(l.u);
     return '<div class="dick-sec' + (isCur ? " is-cur" : "") + '"><p class="comm-ref">' + esc(refLabel(s.ref)) + "</p>" +
       '<div class="outline-body">' + linkRefs(clean(s.html), l) + "</div>" +
       '<p class="lesson-meta">' + esc(T("fromLesson", fmtDate(l.d), l.p)) + ' · <a href="' + esc(url) + '">' + esc(T("fullOutline")) + "</a></p></div>";
@@ -791,7 +793,7 @@
       var par = parallelHtml(cands, htmls, all);
       if (!all.length && !par) {
         body.innerHTML = '<p class="note">' + esc(T("dickLoadErr")) + " " + cands.map(function (l) {
-          return '<a href="' + esc(OUTLINE_SITE + l.u) + '">' + esc(l.p) + " (" + esc(fmtDate(l.d, true)) + ")</a>"; }).join(", ") + "</p>";
+          return '<a href="' + esc(lessonPage(l.u)) + '">' + esc(l.p) + " (" + esc(fmtDate(l.d, true)) + ")</a>"; }).join(", ") + "</p>";
         return;
       }
       // the whole chapter, in verse order; the notes on the selected verse are highlighted

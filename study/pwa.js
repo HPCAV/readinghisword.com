@@ -26,6 +26,7 @@
   var $ = function (id) { return document.getElementById(id); };
   // Interface text comes from i18n.js (English fallback there); TN picks the singular or plural string.
   function T() { return window.RHWI18N ? RHWI18N.t.apply(RHWI18N, arguments) : String(arguments[0]); }
+  function LP() { var l = String((window.RHWI18N && RHWI18N.lang) || "en").toLowerCase(); return l === "en" ? "" : "/" + l; }   // the main site's folder in the reader's language
   function TN(n, one, many) { return T(n === 1 ? one : many, n); }
   function locale() { var l = (window.RHWI18N && RHWI18N.lang) || "en"; return l === "en" ? "en-US" : /^(ar|bn|my)$/.test(l) ? l + "-u-nu-latn" : l; }   // Latin digits, as elsewhere (Bengali and Burmese too)
 
@@ -227,7 +228,7 @@
 
   /* Library: the Sunday School lessons are real pages on this site now (/lessons/), so the tab goes there.
      (The old in-app list below is kept but no longer routed.) */
-  VIEWS.library = function () { location.href = OUTLINE + "/lessons/"; };
+  VIEWS.library = function () { location.href = OUTLINE + LP() + "/lessons/"; };
   VIEWS.libraryInApp = function (box) {
     setTitle(T("library")); loading(box, T("loading"));
     library().then(function (lib) {
@@ -247,7 +248,7 @@
       html += extras.map(function (s) {
         return '<a class="card series-strip" href="#/app/series/' + esc(s.slug) + '"><strong>' + esc(s.title) + '</strong><span class="meta">' + plural(s.lessons.length, "lesson") + " →</span></a>";
       }).join("");
-      html += '<p class="app-foot"><a href="' + OUTLINE + '/">Open the library on ReadingHisWord.com</a> · <a href="' + OUTLINE + '/subscribe/">Get the outlines by email</a></p>';
+      html += '<p class="app-foot"><a href="' + OUTLINE + '/">Open the library on ReadingHisWord.com</a> · <a href="' + OUTLINE + LP() + '/subscribe/">Get the outlines by email</a></p>';
       box.innerHTML = html;
       box.querySelector(".app-search").addEventListener("submit", function (e) {
         e.preventDefault(); location.hash = "#/app/search?q=" + encodeURIComponent($("libQ").value.trim());
@@ -278,17 +279,17 @@
     loading(box, T("loadSeries"));
     library().then(function (lib) {
       var s = lib.bySlug[r.arg];
-      if (!s) { box.innerHTML = head(T("seriesNotFound"), "", '<a href="' + OUTLINE + '/lessons/">' + esc(T("lessons")) + "</a>"); return; }
+      if (!s) { box.innerHTML = head(T("seriesNotFound"), "", '<a href="' + OUTLINE + LP() + '/lessons/">' + esc(T("lessons")) + "</a>"); return; }
       setTitle(s.title);
       var rd = readMap(), mk = marks(), sv = savedMap().series || {};
       var n = s.lessons.length, done = s.lessons.filter(function (l) { return rd[l.id]; }).length;
       var html = head(s.title, esc(TN(n, "nLesson", "nLessons")) + (done ? " · " + esc(T("nRead", done)) : "") + (s.current ? " · " + esc(T("stillWritten")) : ""),
-        '<a href="' + OUTLINE + '/lessons/">' + esc(T("lessons")) + "</a>" + (s.order < 900 ? " › " + esc(T("seriesN", s.order)) : ""));
+        '<a href="' + OUTLINE + LP() + '/lessons/">' + esc(T("lessons")) + "</a>" + (s.order < 900 ? " › " + esc(T("seriesN", s.order)) : ""));
       html += '<div class="action-row">' +
         '<a class="btn primary" href="#/app/today?series=' + esc(s.slug) + '">' + esc(T("startPlan")) + "</a>" +
         '<button type="button" class="btn" id="saveSeries" aria-pressed="' + (sv[s.slug] ? "true" : "false") + '">' + esc(sv[s.slug] ? "✓ " + T("savedOffline") : T("saveSeriesOffline")) + "</button>" +
         '<button type="button" class="btn" id="shareSeries">' + esc(T("share")) + "</button>" +
-        '<a class="btn" href="' + OUTLINE + "/subscribe/?start=" + esc(s.lessons[0] && s.lessons[0].id) + '">' + esc(T("byEmail")) + "</a></div>";
+        '<a class="btn" href="' + OUTLINE + LP() + "/subscribe/?start=" + esc(s.lessons[0] && s.lessons[0].id) + '">' + esc(T("byEmail")) + "</a></div>";
       html += '<p class="save-progress" id="saveProg" hidden></p>';
       html += '<ul class="card lesson-rows">' + s.lessons.map(function (l) {
         var nm = Object.keys(mk).filter(function (k) { return k.indexOf("o:" + l.id + ":") === 0 || k === "l:" + l.id; }).length;
@@ -305,7 +306,7 @@
         if (savedMap().series[s.slug]) { removeSeries(s).then(function () { route(); }); return; }
         saveSeries(s, $("saveProg")).then(function () { route(); });
       });
-      $("shareSeries").addEventListener("click", function () { share(s.title, T("shareSeries", s.title), OUTLINE + "/series/" + s.slug + "/"); });
+      $("shareSeries").addEventListener("click", function () { share(s.title, T("shareSeries", s.title), OUTLINE + LP() + "/series/" + s.slug + "/"); });
       focusHead(box);
     }, function () { libError(box); });
   };
@@ -315,14 +316,14 @@
     loading(box, T("loadLesson"));
     library().then(function (lib) {
       var l = lib.byId[r.arg];
-      if (!l) { box.innerHTML = head(T("lessonNotFound"), "", '<a href="' + OUTLINE + '/lessons/">' + esc(T("lessons")) + "</a>"); return; }
+      if (!l) { box.innerHTML = head(T("lessonNotFound"), "", '<a href="' + OUTLINE + LP() + '/lessons/">' + esc(T("lessons")) + "</a>"); return; }
       setTitle(l.p);
       db.set("lastLesson", { id: l.id, ts: Date.now() });
       var s = l.series, prev = s.lessons[l.i - 1], next = s.lessons[l.i + 1];
       var isRead = !!readMap()[l.id], bm = !!(marks()["l:" + l.id] || {}).bm;
       var sh = studyHashFor(l);
       var html = '<div class="lesson-head">' + head(l.p, esc(l.h ? l.h + " · " : "") + esc(fmtDate(l.d)),
-        '<a href="' + OUTLINE + '/lessons/">' + esc(T("lessons")) + '</a> › <a href="' + OUTLINE + '/series/' + esc(s.slug) + '/">' + esc(s.title) + "</a>") + "</div>";
+        '<a href="' + OUTLINE + LP() + '/lessons/">' + esc(T("lessons")) + '</a> › <a href="' + OUTLINE + LP() + '/series/' + esc(s.slug) + '/">' + esc(s.title) + "</a>") + "</div>";
       html += '<div class="action-row no-print">' +
         '<button type="button" class="btn" id="lBm" aria-pressed="' + bm + '">' + esc(bm ? "★ " + T("bookmarked") : "☆ " + T("bookmark")) + "</button>" +
         (sh ? '<a class="btn" href="' + esc(sh) + '">' + esc(T("studyX", l.p)) + "</a>" : "") +
@@ -334,13 +335,13 @@
         '<nav class="pn" aria-label="' + esc(T("inSeries")) + '">' +
         (prev ? '<a href="#/app/lesson/' + esc(prev.id) + '"><small>← ' + esc(T("prev")) + "</small>" + esc(prev.p) + "</a>" : "<span></span>") +
         (next ? '<a href="#/app/lesson/' + esc(next.id) + '"><small>' + esc(T("next")) + " →</small>" + esc(next.p) + "</a>" : "<span></span>") + "</nav>" +
-        '<p class="app-foot"><a href="' + OUTLINE + esc(l.u) + '">' + esc(T("openLessonPage")) + '</a> · <a href="' + OUTLINE + "/subscribe/?start=" + esc(l.id) + '">' + esc(T("restByEmail")) + "</a> · " + esc(T("pdCC0")) + "</p></div>";
+        '<p class="app-foot"><a href="' + OUTLINE + LP() + esc(l.u) + '">' + esc(T("openLessonPage")) + '</a> · <a href="' + OUTLINE + LP() + "/subscribe/?start=" + esc(l.id) + '">' + esc(T("restByEmail")) + "</a> · " + esc(T("pdCC0")) + "</p></div>";
       box.innerHTML = html;
       $("lBm").addEventListener("click", function () {
         var on = toggleMark("l:" + l.id, { t: "lesson", lesson: l.id, label: lessonTitle(l), href: "#/app/lesson/" + l.id });
         this.setAttribute("aria-pressed", on); this.textContent = on ? "★ " + T("bookmarked") : "☆ " + T("bookmark");
       });
-      $("lShare").addEventListener("click", function () { share(lessonTitle(l), T("shareLesson", lessonTitle(l)), OUTLINE + l.u); });
+      $("lShare").addEventListener("click", function () { share(lessonTitle(l), T("shareLesson", lessonTitle(l)), OUTLINE + LP() + l.u); });
       $("lPrint").addEventListener("click", function () { window.print(); });
       $("lRead").addEventListener("click", function () {
         var on = !readMap()[l.id]; setRead(l.id, on);
@@ -348,13 +349,13 @@
         if (on && next) toast(T("markedRead"), T("nextX", next.p), function () { location.hash = "#/app/lesson/" + next.id; });
       });
       focusHead(box);
-      fetch(OUTLINE + l.u).then(function (res) { if (!res.ok) throw new Error(res.status); return res.text(); }).then(function (txt) {
+      (LP() ? fetch(OUTLINE + LP() + l.u).then(function (res) { return res.ok ? res : fetch(OUTLINE + l.u); }, function () { return fetch(OUTLINE + l.u); }) : fetch(OUTLINE + l.u)).then(function (res) { if (!res.ok) throw new Error(res.status); return res.text(); }).then(function (txt) {
         if (appRoute() == null || appRoute().arg !== l.id) return;
         renderOutline($("lessonBody"), txt, l, lib);
       }).catch(function () {
         var b = $("lessonBody"); if (!b) return;
         b.innerHTML = '<p class="note">' + esc(T(navigator.onLine ? "outlineErr" : "outlineOff")) +
-          ' <a href="' + OUTLINE + esc(l.u) + '">' + esc(T("openLessonPage")) + "</a></p>";
+          ' <a href="' + OUTLINE + LP() + esc(l.u) + '">' + esc(T("openLessonPage")) + "</a></p>";
       });
     }, function () { libError(box); });
   };
@@ -488,7 +489,7 @@
       }).join("") + "</ol></details>";
       html += '<div class="card"><h2 class="app-h2">' + esc(T("reminders")) + "</h2>" + reminderHtml(plan) + "</div>";
       html += '<div class="action-row"><a class="btn" href="#/app/today?change=1">' + esc(T("changePlan")) + '</a><button type="button" class="btn" id="endPlan">' + esc(T("endPlan")) + "</button>" +
-        '<a class="btn" href="' + OUTLINE + "/subscribe/?start=" + esc((st.nextLesson || st.list[0] || {}).id || "") + '">' + esc(T("emailInstead")) + "</a></div>";
+        '<a class="btn" href="' + OUTLINE + LP() + "/subscribe/?start=" + esc((st.nextLesson || st.list[0] || {}).id || "") + '">' + esc(T("emailInstead")) + "</a></div>";
       html += biblePlansLink();
       html += '<p class="app-foot">' + esc(T("planFoot")).replace("{0}", '<a href="#/app/notes">' + esc(T("myNotes")) + "</a>") + "</p>";
       box.innerHTML = html;
@@ -517,7 +518,7 @@
       '<div class="action-row"><button class="btn primary" type="submit">' + esc(T(plan ? "savePlan" : "startMyPlan")) + "</button>" +
       (plan ? '<a class="btn" href="#/app/today">' + esc(T("cancel")) + "</a>" : "") + "</div></form>" +
       '<div class="card"><h2 class="app-h2">' + esc(T("preferEmail")) + "</h2><p>" + esc(T("emailPlans")) + "</p>" +
-      '<p><a class="btn" id="emailLink" href="' + OUTLINE + '/subscribe/">' + esc(T("signUpSite")) + "</a></p></div>" + biblePlansLink();
+      '<p><a class="btn" id="emailLink" href="' + OUTLINE + LP() + '/subscribe/">' + esc(T("signUpSite")) + "</a></p></div>" + biblePlansLink();
     box.innerHTML = html;
     var f = $("planForm");
     var fill = function () {
@@ -525,11 +526,11 @@
       f.start.innerHTML = s.lessons.map(function (l) { return '<option value="' + esc(l.id) + '">' + esc(fmtDate(l.d, true)) + " · " + esc(l.p) + (l.h ? " — " + esc(l.h) : "") + "</option>"; }).join("");
       var firstUnread = s.lessons.filter(function (l) { return !readMap()[l.id]; })[0];
       if (plan && plan.series === s.slug) f.start.value = plan.start; else if (firstUnread) f.start.value = firstUnread.id;
-      $("emailLink").href = OUTLINE + "/subscribe/?start=" + encodeURIComponent(f.start.value);
+      $("emailLink").href = OUTLINE + LP() + "/subscribe/?start=" + encodeURIComponent(f.start.value);
     };
     if (plan) { var rb = f.querySelector('input[value="' + plan.cadence + '"]'); if (rb) rb.checked = true; }
     f.series.addEventListener("change", fill);
-    f.start.addEventListener("change", function () { $("emailLink").href = OUTLINE + "/subscribe/?start=" + encodeURIComponent(f.start.value); });
+    f.start.addEventListener("change", function () { $("emailLink").href = OUTLINE + LP() + "/subscribe/?start=" + encodeURIComponent(f.start.value); });
     fill();
     f.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -1210,7 +1211,7 @@
     html += '<div class="card"><h2 class="app-h2">' + esc(T("whatsIn")) + '</h2><ul class="feature-list">' +
       "<li>" + T("feat1") + "</li><li>" + T("feat2") + "</li><li>" + T("feat3") + "</li><li>" + T("feat4") + "</li><li>" + T("feat5") + "</li></ul></div>";
     html += '<div class="card"><h2 class="app-h2">' + esc(T("reminders")) + "</h2><p>" + esc(T("remCard")).replace("{0}", '<a href="#/app/today">' + esc(T("readingPlan")) + "</a>")
-      .replace("{1}", '<a href="' + OUTLINE + '/subscribe/">').replace("{2}", "</a>") + "</p></div>";
+      .replace("{1}", '<a href="' + OUTLINE + LP() + '/subscribe/">').replace("{2}", "</a>") + "</p></div>";
     html += '<p class="app-foot">' + esc(T("freePD")) + ' <span id="swVer"></span></p>';
     box.innerHTML = html;
     var ib = $("instBtn"); if (ib) ib.addEventListener("click", promptInstall);
@@ -1223,10 +1224,10 @@
       '<li><a href="#/app/search">' + esc(T("searchLV")) + "</a></li>" +
       '<li><a href="#/app/saved">' + esc(T("savedOffline")) + "</a></li>" +
       '<li><a href="#/app/install">' + esc(T(isStandalone() ? "aboutApp" : "installApp")) + "</a></li>" +
-      '<li><a href="' + OUTLINE + '/subscribe/">' + esc(T("outlinesEmail")) + "</a></li>" +
+      '<li><a href="' + OUTLINE + LP() + '/subscribe/">' + esc(T("outlinesEmail")) + "</a></li>" +
       '<li><a href="commentators/">' + esc(T("aboutComm")) + "</a></li>" +
       '<li><a href="' + OUTLINE + '/about/">' + esc(T("aboutRHW")) + "</a></li>" +
-      '<li><a href="' + OUTLINE + '/lessons/">' + esc(T("ssLessons")) + "</a></li>" +
+      '<li><a href="' + OUTLINE + LP() + '/lessons/">' + esc(T("ssLessons")) + "</a></li>" +
       '<li><a href="' + OUTLINE + '/">' + esc(T("rhwHome")) + "</a></li></ul>" +
       '<p class="app-foot">' + esc(T("allFreePD")) + "</p>";
     focusHead(box);
