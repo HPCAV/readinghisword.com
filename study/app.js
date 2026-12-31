@@ -2163,7 +2163,7 @@
      <lang>/index.json = [[slug, name]]. References stay as they are. Where two English topics share one translated name
      (Hagar/Agar → Agar), they open together and show as one chip. English is shown beside each heading. Add a language
      by building its folder and adding it here. */
-  var NAVEL = { es: { lic: "Nave\u2019s Topical Bible (1896), dominio p\u00fablico \u00b7 Traducido al espa\u00f1ol para ReadingHisWord.com (CC0)" } };
+  var NAVEL = { es: { lic: "Nave\u2019s Topical Bible (1896), dominio p\u00fablico \u00b7 Traducido al espa\u00f1ol para ReadingHisWord.com (CC0)", see: "V\u00e9ase" }, pt: { lic: "Nave\u2019s Topical Bible (1896), dom\u00ednio p\u00fablico \u00b7 Traduzido para o portugu\u00eas para ReadingHisWord.com (CC0)", see: "Veja" } };
   function naveL() { var l = String(I18N.lang || "en").split("-")[0]; return NAVEL[l] ? l : null; }
   function topicName(slug) {
     var lg = naveL();
@@ -2206,7 +2206,7 @@
         parts.forEach(function (p) {
           var e = p[1], tr = p[2];
           var body = (e.items || []).map(function (it, i) {
-            if (parts.length > 1 && !(it[1] || []).length && String(tr.l[i] || "").toUpperCase() === ("Véase " + nm).toUpperCase()) return "";   // points to itself once merged
+            if (parts.length > 1 && !(it[1] || []).length && String(tr.l[i] || "").toUpperCase() === (((NAVEL[lg] && NAVEL[lg].see) || "Véase") + " " + nm).toUpperCase()) return "";   // points to itself once merged
             var lab = tr.l[i] || it[0], eng = tr.l[i] && tr.l[i] !== it[0] ? ' <span class="nave-en" lang="en">(' + esc(it[0]) + ")</span>" : "";
             return '<div class="topic-item' + (it[2] ? " sub" : "") + '">' + (lab ? "<b>" + esc(lab) + "</b>" + eng + " " : "") +
               (it[1] || []).map(function (x) { return rngHtml(x); }).join(", ") + "</div>";

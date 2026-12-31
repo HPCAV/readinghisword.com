@@ -736,7 +736,8 @@ for e in sx.iter('entry'):
         s = html.escape(el.text or '', quote=False)
         for c in el:
             if c.tag == 'strongsref':
-                s += f'<a class="sref" data-s="G{int(c.get("strongs")):04d}">G{int(c.get("strongs"))}</a>'
+                L = 'H' if c.get('language') == 'HEBREW' else 'G'   # "of Hebrew origin (H175)": 313 of these went to Greek words until Dec 31, 2026
+                s += f'<a class="sref" data-s="{L}{int(c.get("strongs")):04d}">{L}{int(c.get("strongs"))}</a>'
             elif c.tag == 'greek':
                 s += f'<b>{c.get("unicode")}</b>'
             else:
