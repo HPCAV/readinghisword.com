@@ -23,7 +23,7 @@ for (const { code } of LANGS) {
   const ids = (code === 'es' ? ['RVR1909'] : P.defaultTr || []).filter((id) => DIR[id]);
   fs.writeFileSync(`${OUT}/${code}.json`, JSON.stringify({
     lang: code, tag: htmlLang(code), rtl: code === 'ar' || code === 'ug' ? 1 : 0,
-    nav: { brand: S.brand, badge: S.badge, tagline: S.tagline, home: S.home, studyTools: S.studyTools, lessons: S.lessons, sermons: S.sermons, about: S.about, psalm: S.psalm, psalmCite: S.psalmCite, cc0: S.cc0Footer.replace('{cc0}', CC0) },
+    nav: { brand: S.brand, badge: S.badge, tagline: S.tagline, home: S.home, studyTools: S.studyTools, lessons: S.lessons, sermons: S.sermons, about: S.about, psalm: S.psalm, psalmCite: S.psalmCite, cc0: S.cc0Footer.replace('{cc0}', CC0).replace('{a}', `<a href="${code === 'en' ? '' : '/' + code.toLowerCase()}/licenses/">`).replace('{/a}', '</a>') },
     books: code === 'es' ? ES : P.books, psalm: S.psalmWord || '', sep: code === 'de' ? ',' : ':', months: CA[code] ? CA[code][1] : undefined,
     bible: ids.slice(0, 5).map((id) => ({ dir: DIR[id], label: SHORT[id] || id })),
     who: WHO[code],

@@ -1,8 +1,8 @@
 # Study Tools (/study/)
 
-The source of the Bible study tool served at https://readinghisword.com/study/. Public domain (CC0),
-except where a file or folder says otherwise (the Bible texts in alm/, kp/ and sv/ are public domain;
-licensed translations are never stored here or on the server).
+The source of the Bible study tool served at https://readinghisword.com/study/. The code and the site's
+own texts are public domain (CC0). Bibles, notes, dictionaries and word data by others keep their own terms:
+see ../LICENSE and https://readinghisword.com/licenses/.
 
 **This folder is not deployed by GitHub Actions.** The outline site's build ignores it, and its FTPS
 deploy never touches /study/ on the server. The Study Tools are uploaded to

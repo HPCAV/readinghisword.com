@@ -729,3 +729,5 @@ html:lang(my) .masthead .brand-text { line-height: 1.7; }   /* as on the main si
 .nave-en { color: #6b6b6b; font-size: .85em; font-weight: normal; }
 p.nave-en { margin: 0 0 .6em; }
 .topic-part { margin: .9em 0 .3em; color: var(--navy, #1f3a5f); }
+/* [PDFIRST] public-domain label in the translation menu (Dick, Dec 30, 2026) */
+.tr-pd { font-style: normal; font-size: .74rem; color: var(--muted); white-space: nowrap; border: 1px solid #d4a94e; border-radius: 3px; padding: 0 4px; }

@@ -1289,7 +1289,7 @@
     { id: "MSB", name: "Majority Standard Bible (2025)", live: true, notice: "Majority Standard Bible (Berean Bible Translation Committee): dedicated to the public domain." },
     { id: "RV1885", name: "Revised Version (1885)", live: true, notice: "Revised Version (1881–1885): public domain." },
     { id: "WBS", name: "Webster Bible (1833)", live: true, notice: "Noah Webster’s revision of the King James Version (1833): public domain." },
-    { id: "BBE", name: "Bible in Basic English (1965)", live: true, notice: "The Bible in Basic English (1949/1965): public domain." },
+    { id: "BBE", name: "Bible in Basic English (1965)", live: true, notice: "The Bible in Basic English (1949/1965): distributed as public domain; check the law in your country before reprinting." },
     { id: "ASVBT", name: "American Standard Version, Byzantine Text (1901)", live: true, notice: "American Standard Version conformed to the Byzantine Text New Testament (eBible.org): public domain." },
     { id: "JPS1917", name: "JPS Tanakh (1917; Old Testament)", live: true, notice: "The Holy Scriptures according to the Masoretic Text (Jewish Publication Society, 1917): public domain. Text from Sefaria." },
     { id: "ROTH", name: "Rotherham’s Emphasized Bible (1902)", live: true, notice: "The Emphasised Bible by J. B. Rotherham (1902): public domain." },
@@ -1317,15 +1317,15 @@
     { id: "ETHERIDGE", name: "Etheridge New Testament, from the Syriac Peshitta (1849)", live: true, notice: "J. W. Etheridge, The Peschito Syriac New Testament (1849): public domain." },
     { id: "DIAGLOTT", name: "Emphatic Diaglott (1864; New Testament)", live: true, notice: "Benjamin Wilson, The Emphatic Diaglott (1864): public domain." },
     { id: "GHT", name: "Garth's Hyper-literal Translation (New Testament)", live: true, notice: "Garth's Hyper-literal Translation: public domain." },
-    { id: "MENGE", name: "Menge-Bibel (1939)", live: true, lang: "de", notice: "Menge-Bibel (1939): public domain." },
-    { id: "ZUR1931", name: "Zürcher Bibel (1931)", live: true, lang: "de", notice: "Zürcher Bibel (1931): public domain." },
+    { id: "MENGE", name: "Menge-Bibel (1939)", live: true, lang: "de", notice: "Menge-Bibel (1939): distributed as public domain; check the law in your country before reprinting." },
+    { id: "ZUR1931", name: "Zürcher Bibel (1931)", live: true, lang: "de", notice: "Zürcher Bibel (1931): distributed as public domain; check the law in your country before reprinting." },
     { id: "ELB1871", name: "Elberfelder Bibel (1871)", live: true, lang: "de", notice: "Elberfelder Bibel (1871): public domain." },
     { id: "TAFEL", name: "Tafelbibel (1911)", live: true, lang: "de", notice: "Tafelbibel (1911): public domain." },
     { id: "ALBRECHT", name: "Albrecht: Neues Testament und Psalmen (1926)", live: true, lang: "de", notice: "Ludwig Albrecht, Das Neue Testament (1926): public domain." },
     { id: "ALLIOLI", name: "Allioli-Bibel (1839)", live: true, lang: "de", notice: "Allioli-Bibel (1839): public domain." },
     { id: "GRUENEWALD", name: "Grünewald-Bibel (1924)", live: true, lang: "de", notice: "Grünewaldbibel (1924): public domain." },
     { id: "TORRESAMAT", name: "Torres Amat (1884)", live: true, lang: "es", notice: "La Sagrada Biblia, Torres Amat (1884): public domain." },
-    { id: "PLATENSE", name: "Biblia Platense (Straubinger, 1951)", live: true, lang: "es", notice: "Biblia Platense, Mons. Juan Straubinger: public domain." },
+    { id: "PLATENSE", name: "Biblia Platense (Straubinger, 1951)", live: true, lang: "es", notice: "Biblia Platense, Mons. Juan Straubinger: distributed as public domain; check the law in your country before reprinting." },
     { id: "SCIO", name: "Scío de San Miguel, Nuevo Testamento (1797)", live: true, lang: "es", notice: "Felipe Scío, Nuevo Testamento (1797): public domain." },
     { id: "RV1858", name: "Reina-Valera, Nuevo Testamento (1858)", live: true, lang: "es", notice: "Reina-Valera Nuevo Testamento (1858): public domain." },
     { id: "CRAMPON", name: "Bible Crampon (1923)", live: true, lang: "fr", notice: "La Sainte Bible, Augustin Crampon (1923): public domain." },
@@ -1390,7 +1390,7 @@
     { id: "NVT", name: "Nova Versão Transformadora (Portuguese)", live: true, lang: "pt",
       notice: "Bíblia Sagrada, Nova Versão Transformadora © 2016 por Editora Mundo Cristão. Copyright atribuído a Tyndale House Foundation, 2021. Todos os direitos reservados." },
     { id: "DB1885", name: "Diodati 1885 (Italian)", live: true, lang: "it", notice: "Bibbia Diodati 1885: pubblico dominio (public domain)." },
-    { id: "PCV1939", name: "Petrus Canisius 1939 (Dutch, Catholic)", live: true, lang: "nl", notice: "Petrus Canisiusvertaling (1939): publiek domein (public domain)." },
+    { id: "PCV1939", name: "Petrus Canisius 1939 (Dutch, Catholic)", live: true, lang: "nl", notice: "Petrus Canisiusvertaling (1939): distributed as public domain; check the law in your country before reprinting." },
     { id: "SV", name: "Statenvertaling (Dutch, 1637)", live: true, lang: "nl", notice: "Statenvertaling (1637, spelling 1917): publiek domein (public domain)." },
     { id: "UBG", name: "Uwspółcześniona Biblia Gdańska (Polish)", live: true, lang: "pl",
       notice: "Uwspółcześniona Biblia Gdańska © 2018 Fundacja Wrota Nadziei, CC BY-ND 4.0 (shown unchanged; an exception to this site's CC0 dedication)." },
@@ -1398,7 +1398,7 @@
     { id: "ALM1911", name: "Almeida 1911 (Portuguese)", live: true, lang: "pt", notice: "Bíblia Sagrada, tradução de João Ferreira de Almeida (reimpressão de 1911): domínio público (public domain)." },
     { id: "KP1905", name: "Біблія Куліша–Пулюя 1905 (Ukrainian)", live: true, lang: "uk", notice: "Біблія в перекладі П. Куліша та І. Пулюя (1905): суспільне надбання (public domain)." },
     { id: "ONPU", name: "Відкритий новий переклад українською 2022 (Ukrainian; New Testament only)", live: true, lang: "uk", notice: "Biblica® Open New Ukrainian Translation 2022, © Biblica, Inc., CC BY-SA 4.0 (an exception to this site's CC0 dedication)." },
-    { id: "VI1934", name: "Kinh Thánh 1934 (Vietnamese)", live: true, lang: "vi", notice: "Kinh Thánh, Bản Truyền Thống 1925/1934: public domain. Garbled letters in nine verses of the source text (such as Matthew 6:10 and Isaiah 55:8) corrected by ReadingHisWord.com, 2026." },
+    { id: "VI1934", name: "Kinh Thánh 1934 (Vietnamese)", live: true, lang: "vi", notice: "Kinh Thánh, Bản Truyền Thống 1925/1934: distributed as public domain; check the law in your country before reprinting. Garbled letters in nine verses of the source text (such as Matthew 6:10 and Isaiah 55:8) corrected by ReadingHisWord.com, 2026." },
     { id: "OVCB", name: "Kinh Thánh Hiện Đại (Vietnamese Contemporary Bible)", live: true, lang: "vi", notice: "Biblica® Open Vietnamese Contemporary Bible™ © 1982, 1987, 1994, 2005, 2015 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." },
     { id: "LSG", name: "Louis Segond 1910 (French)", live: true, lang: "fr", notice: "Bible Louis Segond (1910) : domaine public (public domain)." },
     { id: "OST", name: "Ostervald 1877 (French)", live: true, lang: "fr", notice: "Bible Ostervald (révision de 1877) : domaine public (public domain)." },
@@ -1409,7 +1409,7 @@
     { id: "WCB", name: "世界中文圣经 World Chinese Bible", live: true, lang: "zh", notice: "世界中文圣经 World Chinese Bible (eBible.org): public domain." },
     { id: "FEB", name: "免费的易读圣经 Free Easy-to-read Bible (Chinese; New Testament only)", live: true, lang: "zh", notice: "免费的易读圣经 Free Easy-to-read Bible © 2022 Free Bible Ministry, Inc. (www.freebibleministry.org), developed from the Free Bible Version. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: footnotes omitted; KJV verse numbering." },
     { id: "RIV", name: "Riveduta 1927 (Italian)", live: true, lang: "it", notice: "Bibbia Riveduta (Luzzi, 1927): pubblico dominio (public domain)." },
-    { id: "OGI", name: "Біблія Огієнка (Ukrainian)", live: true, lang: "uk", notice: "Біблія в перекладі Івана Огієнка: суспільне надбання (public domain)." },
+    { id: "OGI", name: "Біблія Огієнка (Ukrainian)", live: true, lang: "uk", notice: "Біблія в перекладі Івана Огієнка: distributed as public domain; check the law in your country before reprinting." },
     { id: "UFB", name: "Біблія свободи (Ukrainian Freedom Bible)", live: true, lang: "uk", notice: "Біблія свободи (eBible.org): суспільне надбання (public domain)." },
     { id: "TKW", name: "Textbibel 1899 (German)", live: true, lang: "de", notice: "Textbibel von Kautzsch und Weizsäcker (1899): gemeinfrei (public domain)." },
     { id: "OV", name: "OpenVertaling (Dutch)", live: true, lang: "nl", notice: "OpenVertaling (eBible.org): publiek domein (public domain)." },
@@ -1439,7 +1439,7 @@
     { id: "FB", name: "Библия свободы (Russian Freedom Bible)", live: true, lang: "ru" },
     { id: "UMK", name: "مۇقەددەس كالام (Uyghur Bible, Arabic script)", live: true, lang: "ug", notice: "مۇقەددەس كالام (Muqeddes Kalam, Arabic script) © 2010 Mukeddes Kalam – Uyghur Bible Translation Committee. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: KJV verse numbering; notes and headings omitted; Psalm 77:10 and 77:20, missing from the eBible edition, supplied from the same translation’s Cyrillic edition." },
     { id: "UMKL", name: "Muqeddes Kalam (Uyghur Bible, Latin script)", live: true, lang: "ug", notice: "Muqeddes Kalam (Latin script) © 2010 Mukeddes Kalam – Uyghur Bible Translation Committee. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication). Changes: KJV verse numbering; notes and headings omitted; Psalm 77:10 and 77:20, missing from the eBible edition, supplied from the same translation’s Cyrillic edition." },
-    { id: "KRV", name: "개역한글판 (Korean Revised Version, 1961)", live: true, lang: "ko", notice: "개역한글판 (Korean Revised Version, 1961), 대한성서공회 (Korean Bible Society). The Korean Bible Society states that its copyright term (저작재산권 보호기간) expired on December 31, 2011." },
+    { id: "KRV", name: "개역한글판 (Korean Revised Version, 1961)", live: true, lang: "ko", notice: "개역한글판 (Korean Revised Version, 1961), 대한성서공회 (Korean Bible Society). The Korean Bible Society states that its copyright term (저작재산권 보호기간) expired on December 31, 2011. Check the law in your country before reprinting." },
     { id: "AVD", name: "ترجمة فاندايك (Smith–Van Dyck, Arabic)", live: true, lang: "ar", notice: "ترجمة سميث وفاندايك (1865): ملك عام (public domain)." },
     { id: "ONAV", name: "كتاب الحياة (Arabic Contemporary Version)", live: true, lang: "ar", notice: "Biblica® Open New Arabic Version (Ketab El Hayat) © 1988, 1997, 2012 Biblica, Inc. Licensed under CC BY-SA 4.0 (an exception to this site’s CC0 dedication)." }
   ];
@@ -1697,9 +1697,15 @@
     var YEAR = { DRC: 1752 }, prefTr = I18N.defaultTr();
     var yr = function (t) { if (YEAR[t.id]) return YEAR[t.id]; var m = /\b(1[0-9]{3})\b/.exec(t.name || ""); return m ? +m[1] : 9999; };
     var fold = function (x) { return String(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[ʻʼ’‘'`]/g, ""); };
+    // [PDFIRST] (Dick, Dec 30, 2026: "I want to promote PD material/content over licensed / by permission stuff") In every
+    // group the public-domain Bibles come first and are labeled, then openly licensed ones, then those shown by permission.
+    // CHK: handed out as public domain, but not confirmed under US law; the same list is in build/app-feed.mjs.
+    var CHK = { MENGE: 1, ZUR1931: 1, PCV1939: 1, PLATENSE: 1, OGI: 1, KRV: 1, BBE: 1, VI1934: 1 }, pdLabel = T("pdCC0").replace(/\s*[(（]CC0[)）]/, "");
+    var licRank = function (t) { return CHK[t.id] ? 1 : /CC BY/.test(t.notice || "") ? 2 : isLive(t.id) && !LOCALDIR[t.id] ? 3 : 0; };
+    var pdFirst = function (ts) { return ts.map(function (t, i) { return [licRank(t), i, t]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; }); };
     var item = function (t, g) {
       var nm = String(t.name).replace(/ \((Spanish|French|German|Portuguese|Italian|Dutch|Polish|Ukrainian|Vietnamese|Swahili|Haitian Creole)\)$/, ""), sh = trShort(t.id);
-      var e = el('<label class="tr-item"><input type="checkbox" value="' + esc(t.id) + '"> <span><b>' + esc(sh) + "</b>" + (nm === sh ? "" : " " + esc(nm)) + "</span></label>");
+      var e = el('<label class="tr-item"><input type="checkbox" value="' + esc(t.id) + '"> <span><b>' + esc(sh) + "</b>" + (nm === sh ? "" : " " + esc(nm)) + (licRank(t) ? "" : ' <i class="tr-pd">' + esc(pdLabel) + "</i>") + "</span></label>");
       e.setAttribute("data-k", fold([t.id, sh, t.name, LN[g] || g, lname(dnMine, g), lname(dnEn, g)].join(" ")));
       return e;
     };
@@ -1707,7 +1713,7 @@
       return el('<details class="' + cls + '"><summary><span class="tr-h">' + head + '</span> <span class="tr-n">' + n + "</span></summary></details>");
     };
     var fill = function (box, g) {
-      var all = groups[g], add = function (to, ts) { var w = el('<div class="tr-items"></div>'); ts.forEach(function (t) { w.appendChild(item(t, g)); }); to.appendChild(w); };
+      var all = groups[g], add = function (to, ts) { var w = el('<div class="tr-items"></div>'); pdFirst(ts).forEach(function (t) { w.appendChild(item(t, g)); }); to.appendChild(w); };
       // big groups: the default Bibles and the modern ones first, the older ones (by date) behind a closed row
       var older = all.filter(function (t) { return yr(t) < 1950 && prefTr.indexOf(t.id) < 0; }).sort(function (a, b) { return yr(a) - yr(b); });
       if (all.length > 8 && older.length > 3 && older.length < all.length) {

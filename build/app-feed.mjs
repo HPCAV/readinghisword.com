@@ -125,6 +125,23 @@ export function licenseOf(notice) {
   return 'public-domain';
 }
 
+
+/** Bibles handed out as public domain whose status we could not confirm under US law: first published abroad after 1930
+    (US copyright may have been restored in 1996), listed apart on /licenses/ and never labeled public domain. */
+export const PD_UNCONFIRMED = ['MENGE', 'ZUR1931', 'PCV1939', 'PLATENSE', 'OGI', 'KRV', 'BBE', 'VI1934'];
+
+/** Every Bible in the Study Tools with its class: pd, chk (unconfirmed), cc (open licence) or perm (by permission). */
+export function bibleLicenses(appSrc) {
+  const LIVE = varLiteral(appSrc, 'LIVE'), LOCALDIR = varLiteral(appSrc, 'LOCALDIR');
+  const out = Object.entries(BUILTIN_NAMES).map(([id, [name]]) => ({ id, name, lang: 'en', cls: 'pd' }));
+  for (const t of LIVE) {
+    const cc = /CC BY(?:-SA|-ND)? 4\.0/.exec(t.notice || '');
+    out.push({ id: t.id, name: t.name.replace(/ \((?:Spanish|French|German|Portuguese|Italian|Dutch|Polish|Ukrainian|Vietnamese|Swahili|Haitian Creole)\)$/, ''), lang: t.lang || 'en',
+      cls: cc ? 'cc' : !LOCALDIR[t.id] ? 'perm' : PD_UNCONFIRMED.includes(t.id) ? 'chk' : 'pd', lic: cc ? cc[0] : '' });
+  }
+  return out;
+}
+
 /** /app/v1/bibles.json: every Bible the server stores as /study/<dir>/<Book>.json. Licensed (API-only) versions
     are left out; the app never stores them. `defaultFor` lists the interface languages whose default it is: the
     first stored version in that language's default list (the Study Tools' own order). English also gets the BSB

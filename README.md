@@ -1,6 +1,6 @@
 # ReadingHisWord.com
 
-A public-domain library of Sunday School lesson outlines, pre-built as static pages.
+A free library of Sunday School lesson outlines (public domain, CC0), pre-built as static pages. Works by others keep their own terms: see LICENSE.
 
 - **Outlines** live in Google Drive (Southview Baptist Church › Sunday School Lessons). The Apps Script backend (`backend/Code.gs`) indexes them and serves them as JSON. It also handles reading-plan emails, sign-up, confirmation and unsubscribe.
 - **The build** (`build/build.mjs`, Node 20+, no dependencies) fetches the library and every outline, then writes the whole site to `_site/`. Outlines are cached in `.cache/` and re-fetched only when the Google Doc has changed.

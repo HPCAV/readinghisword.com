@@ -20,7 +20,7 @@ import { LANGS, strings, prefix, htmlLang, countLessons, fmt, dateIn, exampleRef
 import { outlineText } from './outline-text.mjs';
 import { buildOgImages } from './og.mjs';
 import { loadBible, bibleIndexPage, bibleBookPage, bibleChapterPage } from './bible.mjs';
-import { writeAppFeed } from './app-feed.mjs';
+import { writeAppFeed, bibleLicenses } from './app-feed.mjs';
 import { writeAppBeta } from './app-beta.mjs';
 const RHWPop = createRequire(import.meta.url)('../study/refpop.js');
 
@@ -264,7 +264,7 @@ const CC0 = '<a href="https://creativecommons.org/publicdomain/zero/1.0/" target
 const CC0_FULL = '<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0 Universal</a>';
 
 /** The pages that exist in every interface language (English path → localized path). */
-const LOCALIZED = ['/', '/lessons/', '/sermons/', '/subscribe/', '/about/', '/good-news/'];
+const LOCALIZED = ['/', '/lessons/', '/sermons/', '/subscribe/', '/about/', '/good-news/', '/licenses/'];
 const altsFor = (path) => (LOCALIZED.includes(path)
   ? Object.fromEntries(LANGS.map((l) => [l.code, prefix(l.code) + path]))
   : TR_PAGES.has(path) ? { en: path, ...TR_PAGES.get(path) } : null);
@@ -477,7 +477,7 @@ ${body}
   <footer class="site-footer">
     <div class="wrap">
       <p>${esc(S.psalm)} — ${esc(S.psalmCite)}</p>
-      <p class="muted">${fmt(S.cc0Footer.replace('{cc0}', CC0))}</p>
+      <p class="muted">${licText(fmt(S.cc0Footer.replace('{cc0}', CC0)), P)}</p>
       <p class="muted">${fmt(S.appFooter, esc(S.brand))} · <a href="${P}/subscribe/">${esc(S.byEmail)}</a> · <a href="${islUrl(lang, '/privacy/')}"${ISL[lang] ? '' : ' hreflang="en"'}>${esc(ISL[lang] ? isl(lang, 'privacy').x00 : PRIVACY_LABEL[lang] || 'Privacy')}</a> · ${TRANS_NOTE[lang] ? `<a href="${P}/translations/">${esc(TRANS_NOTE[lang].label)}</a> · ` : ''}<a href="${islUrl(lang, '/app/')}"${ISL[lang] ? '' : ' hreflang="en"'}>${esc(isl(lang, 'web').androidLink)}</a></p>
     </div>
   </footer>
@@ -864,7 +864,7 @@ function lessonPage(l, prev, next, chapters = []) {
     '<button class="btn ghost block js-only" type="button" data-copy="#outline">Copy outline</button>' +
     shareLinks(title, l.url, 'Share') +
     `<a class="btn ghost block" href="${l.url}outline.txt" download="${esc(textName(l))}">Download as text</a>` +
-    '<p class="muted small use-note">Public domain: copy, adapt and hand out freely. Copied outlines paste with their formatting into Word or Google Docs.</p></div>' +
+    `<p class="muted small use-note"><a href="/licenses/">Public domain</a>: copy, adapt and hand out freely. Bible verses keep the terms of the translation quoted.${/\bESV\b/.test(l.html) ? ' ' + ESV_SHORT : ''} Copied outlines paste with their formatting into Word or Google Docs.</p></div>` +
     '<div class="card"><h4>Reading plan</h4><p style="margin:0 0 12px;font-size:14px" class="muted">Read the rest of this series by email, starting here, one a day or one a week.</p>' +
     `<a class="btn block" href="/subscribe/?start=${esc(l.id)}">Start from this lesson</a></div>` +
     '</aside></div>';
@@ -938,7 +938,8 @@ function lessonTextFile(l) {
     [l.series, prettyDate(l.date)].filter(Boolean).join(' · '), SITE + l.url].join('\n');
   return head + '\n\n' + outlineText(l.html) +
     '\n—\nFrom Reading His Word (readinghisword.com), Sunday School lessons by Dick Clark.\n' +
-    'Public domain (CC0): copy, adapt and share freely, no permission or credit needed.\n';
+    'Public domain (CC0): copy, adapt and share freely, no permission or credit needed.\n' +
+    'Bible verses keep the terms of the translation quoted.' + (/\bESV\b/.test(l.html) ? ' ' + ESV_SHORT : '') + '\n';
 }
 
 function subscribePage(lib, lang = 'en') {
@@ -1067,6 +1068,36 @@ function goodNewsPage(lang = 'en') {
   return layout({ path: prefix(lang) + '/good-news/', title: g.title, nav: '', body: g.body, lang, og: 'site', description: g.desc });
 }
 
+/** What is public domain here and what isn't (Dick, Dec 30, 2026: "update license information to be 100 percent accurate ...
+    I want to promote PD material/content over licensed / by permission stuff"). Text: build/licenses-i18n.json. The lists of
+    Bibles come from the Study Tools' own list (study/app.js), so a new Bible shows up here by itself. */
+const LICENSES = JSON.parse(await readFile(new URL('./licenses-i18n.json', import.meta.url), 'utf8'));
+const LIC_BIBLES = bibleLicenses(await readFile(new URL('../study/app.js', import.meta.url), 'utf8'));
+const ESV_SHORT = 'Verses marked ESV: ESV® Bible, © 2001 by Crossway. Used by permission. All rights reserved.';
+const ESV_NOTICE = 'Scripture quotations marked ESV are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved. The ESV text may not be quoted in any publication made available to the public by a Creative Commons license. The ESV may not be translated in whole or in part into any other language.';
+function licText(t, P) { return t.replace('{a}', `<a href="${P}/licenses/">`).replace('{/a}', '</a>'); }
+function licensesPage(lang = 'en') {
+  const X = LICENSES[lang], base = lang.split('-')[0], cc0 = (t) => esc(t).replace('{cc0}', CC0);
+  const list = (cls, tag) => {
+    const bs = LIC_BIBLES.filter((b) => b.cls === cls), mine = (b) => (b.lang.split('-')[0] === base ? 0 : b.lang === 'en' ? 1 : 2);
+    bs.sort((a, b) => mine(a) - mine(b) || (mine(a) === 2 ? a.lang.localeCompare(b.lang) : 0));
+    return '<ul>' + bs.map((b) => `<li lang="${esc(b.lang)}" dir="auto">${esc(b.name)}${tag ? ` <span class="muted" lang="en">(${esc(b.lic)})</span>` : ''}</li>`).join('') + '</ul>';
+  };
+  const n = (cls) => LIC_BIBLES.filter((b) => b.cls === cls).length;
+  const bibles = (cls, tag) => `<details class="lic-list"><summary>${esc(X.bib)} (${n(cls)})</summary>${list(cls, tag)}</details>`;
+  const by = 'https://creativecommons.org/licenses/', L = (k) => `<a href="${by}${k}/4.0/">CC ${k.toUpperCase()} 4.0</a>`;
+  const body = `<article class="card prose"><h1>${esc(X.title)}</h1><p>${esc(X.lead)}</p>` +
+    `<h2 class="about-h">${esc(X.h1)}</h2><p>${esc(X.p1)}</p><ul><li>${cc0(X.a1)}</li><li>${cc0(X.a2)}</li><li>${esc(X.a3)}</li></ul>${bibles('pd')}` +
+    `<p>${esc(X.q)}</p><p>${esc(X.us)}</p><p>${esc(X.chk)}</p>${list('chk')}` +
+    `<h2 class="about-h">${esc(X.h2)}</h2><p>${esc(X.p2)}</p><ul><li>${esc(X.b1)} (${L('by-sa')})</li>` +
+    `<li>${esc(X.b2)} (<span lang="en" dir="ltr">STEPBible, Open Scriptures, SBLGNT, OpenBible.info</span>: ${L('by')})</li>` +
+    `<li>${esc(X.b3)} (<a href="https://openfontlicense.org/" lang="en">SIL Open Font License</a>)</li></ul>${bibles('cc', true)}` +
+    `<h2 class="about-h">${esc(X.h3)}</h2><p>${esc(X.p3)}</p>${bibles('perm')}<p>${esc(X.c1)}</p>` +
+    `<p class="muted small" lang="en" dir="ltr">${ESV_NOTICE}</p>` +
+    `<p>${esc(X.end).replace('{mail}', '<a href="mailto:info@readinghisword.com" dir="ltr">info@readinghisword.com</a>')}</p></article>`;
+  return layout({ path: prefix(lang) + '/licenses/', title: X.title, body, lang, description: X.lead.slice(0, 200), og: 'site' });
+}
+
 function aboutPage(lang = 'en') {
   const S = strings(lang);
   const P = prefix(lang);
@@ -1077,7 +1108,7 @@ function aboutPage(lang = 'en') {
     '<div><p><strong>Dick Clark</strong></p>' +
     `<p><a href="/study/commentators/${lang === 'en' ? '' : lang.toLowerCase() + '/'}dick-clark.html">${esc(S.readBio)}</a></p></div></div>` +
     `<h2 class="about-h">${esc(S.pdH)}</h2>` +
-    `<p>${S.pdP.replace('{cc0}', CC0_FULL)}</p>` +
+    `<p>${licText(S.pdP.replace('{cc0}', CC0_FULL), P)}</p>` +
     '</article>';
   return layout({ path: P + '/about/', title: S.aboutTitle, nav: 'about', body, lang, og: 'site', description: S.aboutDesc });
 }
@@ -1187,6 +1218,7 @@ async function main() {
     await write(P + '/', homePage(lib, all, code));
     await write(P + '/lessons/', lessonsPage(lib, all, code));
     await write(P + '/about/', aboutPage(code));
+    await write(P + '/licenses/', licensesPage(code));
     await write(P + '/sermons/', sermonsPage(code));
     await write(P + '/subscribe/', subscribePage(lib, code));
   }
@@ -1285,7 +1317,7 @@ async function main() {
   // Sitemap and robots.
   const lastmod = (l) => (l.modified ? new Date(Number(l.modified)).toISOString().slice(0, 10) : l.date);
   const newest = all.map(lastmod).filter(Boolean).sort().pop();
-  const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/sermons/'], [prefix(code) + '/subscribe/'], [prefix(code) + '/good-news/']])
+  const urls = LANGS.flatMap(({ code }) => [[prefix(code) + '/', newest], [prefix(code) + '/lessons/', newest], [prefix(code) + '/about/'], [prefix(code) + '/licenses/'], [prefix(code) + '/sermons/'], [prefix(code) + '/subscribe/'], [prefix(code) + '/good-news/']])
     .concat([['/study/'], ...Object.keys(ISL).map((l) => [prefix(l) + '/privacy/']), ...Object.keys(TRANS_NOTE).map((l) => [prefix(l) + '/translations/']), ...Object.keys(ISL).map((l) => [prefix(l) + '/app/'])])
     .concat(lib.series.map((s) => [`/series/${s.slug}/`, s.lessons.map(lastmod).filter(Boolean).sort().pop()]))
     .concat(all.map((l) => [l.url, lastmod(l)]))
