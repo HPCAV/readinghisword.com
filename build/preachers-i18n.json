@@ -2711,27 +2711,27 @@
    "blurb": "Liverpulning injiliy yepiskopi. Uning 1867–1900-yillarda chiqqan oltita kitobidagi vaʼzlar va maqolalar; ular orasida <cite>Holiness</cite>, <cite>Old Paths</cite> va <cite>Practical Religion</cite> bor."
   },
   "chrysostom": {
-   "name": "John Chrysostom",
+   "name": "Ioann Zlatoust",
    "years": "taxm. 347–407",
    "blurb": "Konstantinopol arxiyepiskopi. Matto, Yahyo, Havoriylar, Rimliklarga va Ibroniylarga kitoblari boʻyicha oyatma-oyat vaʼzlar, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1888–1890)."
   },
   "augustine": {
-   "name": "Augustine of Hippo",
+   "name": "Gipponlik Avgustin",
    "years": "354–430",
    "blurb": "Gippon yepiskopi. Xushxabar kitoblaridan olingan oʻqishlar boʻyicha toʻqson yettita vaʼz, yaʼni uning <cite>Sermons on Selected Lessons of the New Testament</cite> toʻplami, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1888)."
   },
   "clement": {
-   "name": "Clement of Rome",
+   "name": "Rimlik Klement",
    "years": "taxm. 100-yilda vafot etgan",
    "blurb": "Birinchi asr oxirida Rim jamoatining yetakchilaridan biri. Rim jamoatining Korinf jamoatiga yozgan, uning nomi bilan ataladigan maktubi (milodiy 96-yil atrofida) va uzoq vaqt uning «Ikkinchi maktubi» deb kelingan qadimgi vaʼz, <cite>Ante-Nicene Fathers</cite> tarjimasida."
   },
   "ignatius-antioch": {
-   "name": "Ignatius of Antioch",
+   "name": "Antioxiyalik Ignatiy",
    "years": "taxm. 110-yilda vafot etgan",
    "blurb": "Suriyadagi Antioxiya yepiskopi. Imoni uchun oʻlimga hukm qilinib, Rimga olib ketilayotganda yozgan yetti maktubi, qisqaroq yunoncha matni boʻyicha, <cite>Ante-Nicene Fathers</cite> tarjimasida."
   },
   "polycarp": {
-   "name": "Polycarp of Smyrna",
+   "name": "Smirnalik Polikarp",
    "years": "taxm. 69–155",
    "blurb": "Havoriylardan taʼlim olgan Smirna yepiskopi. Uning Filippiliklarga maktubi va Smirna jamoatining uning shahid boʻlgani haqidagi maktubi, <cite>Ante-Nicene Fathers</cite> tarjimasida."
   },
@@ -2746,37 +2746,37 @@
    "blurb": "Masihiy imonining muallifi nomaʼlum qadimiy himoyasi; imon haqida soʻragan Diognet ismli kishiga yozilgan. <cite>Ante-Nicene Fathers</cite> tarjimasida."
   },
   "cyprian": {
-   "name": "Cyprian of Carthage",
+   "name": "Karfagenlik Kiprian",
    "years": "taxm. 200–258",
    "blurb": "Shahid boʻlib oʻlgan Shimoliy Afrikadagi Karfagen yepiskopi. Imperator Detsiy davridagi quvgʻin va undan keyingi bahslar paytida yozgan maktublari, unga yozilgan maktublar bilan birga, <cite>Ante-Nicene Fathers</cite> tarjimasida (1886)."
   },
   "athanasius": {
-   "name": "Athanasius of Alexandria",
+   "name": "Iskandariyalik Afanasiy",
    "years": "taxm. 296–373",
    "blurb": "Iskandariya yepiskopi va Nikeya imonining himoyachisi. Uning Misr jamoatlariga yozgan bayram (Pasxa) maktublari va shaxsiy maktublari, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1892)."
   },
   "basil": {
-   "name": "Basil of Caesarea",
+   "name": "Kesariyalik Vasiliy",
    "years": "taxm. 330–379",
    "blurb": "Kappadokiyadagi Kesariya yepiskopi, Buyuk Vasiliy deb ataladi. Uning maktublari, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1895)."
   },
   "ambrose": {
-   "name": "Ambrose of Milan",
+   "name": "Milanlik Amvrosiy",
    "years": "taxm. 339–397",
    "blurb": "Avgustinni suvga choʻmdirgan Milan yepiskopi. Uning Gʻalaba qurbongohi, Milan bazilikalari va imperator Feodosiy haqidagi tanlangan maktublari, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1896)."
   },
   "jerome": {
-   "name": "Jerome",
+   "name": "Iyeronim",
    "years": "taxm. 347–420",
    "blurb": "Baytlahmda yashagan olim, Muqaddas Kitobni lotin tiliga tarjima qilgan. Uning maktublari, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1893)."
   },
   "leo": {
-   "name": "Leo the Great",
+   "name": "Buyuk Lev",
    "years": "461-yilda vafot etgan",
    "blurb": "Rim yepiskopi; uning Masih shaxsi haqidagi maktubi («Tomos») Xalkidon kengashida qabul qilingan. Uning tanlangan maktublari, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1895)."
   },
   "gregory": {
-   "name": "Gregory the Great",
+   "name": "Buyuk Grigoriy",
    "years": "taxm. 540–604",
    "blurb": "Inglizlarga xushxabarchilar yuborgan Rim yepiskopi. Uning «Registr» toʻplamidan tanlangan maktublari, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1895–1898)."
   }
@@ -3139,74 +3139,74 @@
    "blurb": "Liwerpulyň ewangelik ýepiskopy. 1867–1900-nji ýyllarda çykan alty kitabyndan wagyzlar we makalalar, şol sanda <cite>Holiness</cite>, <cite>Old Paths</cite> we <cite>Practical Religion</cite>."
   },
   "chrysostom": {
-   "name": "John Chrysostom",
+   "name": "Ioann Zlatoust",
    "years": "takm. 347–407",
-   "blurb": "Konstantinopolyň arhiýepiskopy (Ioann Zlatoust). Matta, Ýahýa, Resullaryň işleri, Rimliler we Ýewreýler kitaplary boýunça aýatma-aýat wagyzlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1888–1890)."
+   "blurb": "Konstantinopolyň arhiýepiskopy. Matta, Ýahýa, Resullaryň işleri, Rimliler we Ýewreýler kitaplary boýunça aýatma-aýat wagyzlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1888–1890)."
   },
   "augustine": {
-   "name": "Augustine of Hippo",
+   "name": "Gipponly Awgustin",
    "years": "354–430",
-   "blurb": "Gippon şäheriniň ýepiskopy (Awgustin). Hoş Habarlardan okalýan parçalar boýunça togsan ýedi wagyz, ýagny <cite>Sermons on Selected Lessons of the New Testament</cite>, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1888)."
+   "blurb": "Gippon şäheriniň ýepiskopy. Hoş Habarlardan okalýan parçalar boýunça togsan ýedi wagyz, ýagny <cite>Sermons on Selected Lessons of the New Testament</cite>, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1888)."
   },
   "clement": {
-   "name": "Clement of Rome",
+   "name": "Rimli Klement",
    "years": "takm. 100-nji ýylda öldi",
-   "blurb": "Birinji asyryň ahyrynda Rim ýygnagynyň ýolbaşçylarynyň biri (Rimli Klement). Rim ýygnagynyň Korinf ýygnagyna ýazan, onuň adyny göterýän haty (takmynan b.e. 96-njy ýyly) we uzak wagtlap onuň «Ikinji haty» diýlip atlandyrylan irki wagyz, <cite>Ante-Nicene Fathers</cite> terjimesinde."
+   "blurb": "Birinji asyryň ahyrynda Rim ýygnagynyň ýolbaşçylarynyň biri. Rim ýygnagynyň Korinf ýygnagyna ýazan, onuň adyny göterýän haty (takmynan b.e. 96-njy ýyly) we uzak wagtlap onuň «Ikinji haty» diýlip atlandyrylan irki wagyz, <cite>Ante-Nicene Fathers</cite> terjimesinde."
   },
   "ignatius-antioch": {
-   "name": "Ignatius of Antioch",
+   "name": "Antiohiýaly Ignatiý",
    "years": "takm. 110-njy ýylda öldi",
-   "blurb": "Siriýadaky Antiohiýanyň ýepiskopy (Antiohiýaly Ignatiý). Imany üçin ölmäge Rime alnyp barylýarka ýazan ýedi haty, gysga grekçe görnüşinde, <cite>Ante-Nicene Fathers</cite> terjimesinde."
+   "blurb": "Siriýadaky Antiohiýanyň ýepiskopy. Imany üçin ölmäge Rime alnyp barylýarka ýazan ýedi haty, gysga grekçe görnüşinde, <cite>Ante-Nicene Fathers</cite> terjimesinde."
   },
   "polycarp": {
-   "name": "Polycarp of Smyrna",
+   "name": "Smirnaly Polikarp",
    "years": "takm. 69–155",
-   "blurb": "Resullardan tälim alan Smirna ýepiskopy (Smirnaly Polikarp). Filippililere ýazan haty we Smirna ýygnagynyň onuň iman ýolunda ölümi hakdaky haty, <cite>Ante-Nicene Fathers</cite> terjimesinde."
+   "blurb": "Resullardan tälim alan Smirna ýepiskopy. Filippililere ýazan haty we Smirna ýygnagynyň onuň iman ýolunda ölümi hakdaky haty, <cite>Ante-Nicene Fathers</cite> terjimesinde."
   },
   "barnabas": {
-   "name": "The Epistle of Barnabas",
+   "name": "Barnabanyň haty",
    "years": "takm. 70–135",
-   "blurb": "«Barnabanyň haty»: näbelli awtoryň ýazan irki mesihi haty. Ol uzak wagtlap Pawlusyň ýoldaşy Barnaba degişli hasaplandy we Köne Ähti Mesih hakdaky kitap hökmünde okaýar. <cite>Ante-Nicene Fathers</cite> terjimesinde."
+   "blurb": "Näbelli awtoryň ýazan irki mesihi haty. Ol uzak wagtlap Pawlusyň ýoldaşy Barnaba degişli hasaplandy we Köne Ähti Mesih hakdaky kitap hökmünde okaýar. <cite>Ante-Nicene Fathers</cite> terjimesinde."
   },
   "diognetus": {
-   "name": "The Epistle to Diognetus",
+   "name": "Diognete hat",
    "years": "II asyr",
-   "blurb": "«Diognete hat»: mesihi imanyny goraýan, awtory belli bolmadyk irki eser. Ol iman bilen gyzyklanýan Diognet atly adama ýazylypdyr. <cite>Ante-Nicene Fathers</cite> terjimesinde."
+   "blurb": "Mesihi imanyny goraýan, awtory belli bolmadyk irki eser. Ol iman bilen gyzyklanýan Diognet atly adama ýazylypdyr. <cite>Ante-Nicene Fathers</cite> terjimesinde."
   },
   "cyprian": {
-   "name": "Cyprian of Carthage",
+   "name": "Karfagenli Kiprian",
    "years": "takm. 200–258",
-   "blurb": "Demirgazyk Afrikadaky Karfageniň imany üçin öldürilen ýepiskopy (Karfagenli Kiprian). Desiniň döwründäki yzarlamalar we ondan soňky jedeller wagtynda ýazan hatlary, özüne ýazylan hatlar bilen bile, <cite>Ante-Nicene Fathers</cite> terjimesinde (1886)."
+   "blurb": "Demirgazyk Afrikadaky Karfageniň imany üçin öldürilen ýepiskopy. Desiniň döwründäki yzarlamalar we ondan soňky jedeller wagtynda ýazan hatlary, özüne ýazylan hatlar bilen bile, <cite>Ante-Nicene Fathers</cite> terjimesinde (1886)."
   },
   "athanasius": {
-   "name": "Athanasius of Alexandria",
+   "name": "Aleksandriýaly Afanasiý",
    "years": "takm. 296–373",
    "blurb": "Aleksandriýanyň ýepiskopy, Nikeýa ynanjynyň goragçysy (Afanasiý). Müsür ýygnaklaryna ýazan Baýram (Pasha) hatlary we şahsy hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1892)."
   },
   "basil": {
-   "name": "Basil of Caesarea",
+   "name": "Kaýsariýaly Wasiliý",
    "years": "takm. 330–379",
    "blurb": "Kappadokiýadaky Kaýsariýanyň Beýik Wasiliý diýlip atlandyrylýan ýepiskopy. Hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895)."
   },
   "ambrose": {
-   "name": "Ambrose of Milan",
+   "name": "Milanly Amwrosiý",
    "years": "takm. 339–397",
    "blurb": "Awgustini suwa çümdüren Milan ýepiskopy (Amwrosiý). Ýeňiş gurbanlyk sypasy, Milanyň bazilikalary we imperator Feodosiý hakdaky saýlanan hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1896)."
   },
   "jerome": {
-   "name": "Jerome",
+   "name": "Ieronim",
    "years": "takm. 347–420",
-   "blurb": "Beýtlehemde ýaşan alym, Mukaddes Kitaby latyn diline terjime eden (Ieronim). Hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1893)."
+   "blurb": "Beýtlehemde ýaşan alym, Mukaddes Kitaby latyn diline terjime eden. Hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1893)."
   },
   "leo": {
-   "name": "Leo the Great",
+   "name": "Beýik Lew",
    "years": "461-nji ýylda öldi",
-   "blurb": "Rimiň ýepiskopy (Beýik Lew). Onuň Mesihiň şahsyýeti hakdaky haty, «Tomos», Halkidon geňeşi tarapyndan kabul edildi. Saýlanan hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895)."
+   "blurb": "Rimiň ýepiskopy. Onuň Mesihiň şahsyýeti hakdaky haty, «Tomos», Halkidon geňeşi tarapyndan kabul edildi. Saýlanan hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895)."
   },
   "gregory": {
-   "name": "Gregory the Great",
+   "name": "Beýik Grigoriý",
    "years": "takm. 540–604",
-   "blurb": "Iňlislere hoş habarçylary iberen Rim ýepiskopy (Beýik Grigoriý). «Registr» toplumyndan saýlanan hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895–1898)."
+   "blurb": "Iňlislere hoş habarçylary iberen Rim ýepiskopy. «Registr» toplumyndan saýlanan hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895–1898)."
   }
  },
  "ha": {

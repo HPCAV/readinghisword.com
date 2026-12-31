@@ -1,0 +1,237 @@
+{
+ "ui": {
+  "writings": "Saytdagi asarlar",
+  "letters": "Saytdagi maktublar",
+  "archive": "Internet Archive saytidagi skan nusxa"
+ },
+ "hub": {
+  "lettersCount": "{0} ta maktub",
+  "lettersCountOne": "{0} ta maktub",
+  "writingsCount": "{0} ta asar",
+  "writingsCountOne": "{0} ta asar",
+  "fathersH": "Ilk jamoatning maktublari va asarlari",
+  "fathersP": "Masihiylikning ilk asrlariga oid maktublar va boshqa asarlar, <cite>Ante-Nicene Fathers</cite> hamda <cite>Nicene and Post-Nicene Fathers</cite> toʻplamlaridagi inglizcha tarjimada.",
+  "lettersGo": "Uning maktublari →",
+  "aboutAuthor": "Muallif haqida"
+ },
+ "idx": {
+  "lettersTitle": "{0} maktublari",
+  "writingsH": "Asarlar",
+  "lettersH": "Maktublar",
+  "letterH": "Maktub",
+  "byPassage": "Muqaddas Kitob parchalari boʻyicha",
+  "byPassageP": "Muqaddas Yozuvning iqtibos keltirilgan yoki tilga olingan har bir bobi.",
+  "cited": "Iqtibos keltirilgan Muqaddas Yozuv boblari: {0}",
+  "letter": "{0} maktub",
+  "bookLetter": "{0} kitob, {1} maktub",
+  "lettersRange": "{0}–{1} maktublar",
+  "top": "↑ Yuqoriga",
+  "note": "Matnlar ingliz tilida, asl sarlavhalari bilan berilgan. Ularning har biri Oʻrganish vositalarida ham, oʻzida iqtibos keltirilgan Muqaddas Kitob parchalari yonida koʻrsatiladi."
+ },
+ "p": {
+  "augustine": {
+   "lt": "Gipponlik Avgustin maktublari",
+   "lblurb": "Gippon yepiskopi Avgustinning (354–430) tanlangan maktublari, unga Iyeronim, Nolalik Pavlin va boshqalar yozgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> toʻplamining inglizcha tarjimasida.",
+   "letters": "<a href=\"{href}\">Uning tanlangan maktublari (ingliz tilida)</a>, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida"
+  },
+  "clement": {
+   "name": "Rimlik Klement",
+   "years": "taxm. 100-yilda vafot etgan",
+   "blurb": "Birinchi asr oxirida Rim jamoatining yetakchilaridan biri. Rim jamoatining Korinf jamoatiga yozgan, uning nomi bilan ataladigan maktubi (milodiy 96-yil atrofida) va uzoq vaqt uning «Ikkinchi maktubi» deb kelingan qadimgi vaʼz, <cite>Ante-Nicene Fathers</cite> tarjimasida.",
+   "lede": "Birinchi asr oxirida Rim jamoatining yetakchilaridan biri; Rim jamoati Korinf jamoatiga uning nomidan maktub yozgan.",
+   "alt": "Rimlik Klement tasvirlangan mozaika",
+   "cap": "Rimlik Klement, Kiyevdagi Avliyo Sofiya soboridagi mozaika, XI asr.",
+   "body": [
+    "Klementning hayoti haqida deyarli hech narsa maʼlum emas. Rim yepiskoplarining qadimgi roʻyxatlarida (ularning eng eskisini taxminan 180-yilda Iriney keltirgan) u havoriylardan keyin Lin va Anakletdan soʻng uchinchi boʻlib turadi. Irineyning aytishicha, u havoriylarni koʻrgan va ularning vaʼzini eshitgan. Baʼzi qadimgi yozuvchilar uni Pavlus Filippiliklarga 4:3 da hamkorim deb atagan Klement deb bilishgan, ammo buni isbotlab boʻlmaydi. Uning surgun qilingani va shahid boʻlgani haqidagi hikoyalar keyinroq paydo boʻlgan va ishonchli emas.",
+    "Uning shuhrati birgina maktubga asoslanadi. Uni taxminan milodiy 96-yilda «Xudoning Rimda musofir boʻlib yashayotgan jamoati» Korinf jamoatiga yuborgan; u yerda baʼzi yoshroq aʼzolar presviterlarni chetlatib qoʻygan edi. Maktubda muallifning nomi aytilmagan, lekin ikkinchi asrdan boshlab u Klementning maktubi deb tanilgan. Maktub kamtarlik, tartib va tinchlikka chaqiradi, Eski Ahddan ketma-ket misollar keltiradi va Yangi Ahddan tashqarida Butrus bilan Pavlusning oʻlimi haqidagi eng qadimgi xabarni beradi. Taxminan 170-yilda Korinf yepiskopi bu maktub uning jamoatida Rabbiyning kunida hamon ovoz chiqarib oʻqilishini yozgan.",
+    "Asrlar davomida maktub faqat bitta shikastlangan nusxadan maʼlum edi; bu nusxa Iskandariya kodeksida Yangi Ahddan keyin qoʻshib muqovalangan. Philotheos Bryennios Konstantinopolda topgan va 1875-yilda nashr etilgan toʻliq nusxa yetishmayotgan boblarni, jumladan, uzun yakuniy ibodatni toʻldirdi. Oʻsha qoʻlyozmada «Klementning ikkinchi maktubi» deb ataluvchi asar ham toʻliq saqlangan. Aslida u maktub ham emas, Klementniki ham emas: bu ikkinchi asrda yashagan nomaʼlum voizning vaʼzi, Yangi Ahddan tashqarida saqlanib qolgan eng qadimgi masihiy vaʼzidir."
+   ],
+   "trad": "Rimdagi ilk jamoat",
+   "onsite": "Korinfliklarga birinchi maktub (toʻliq) va «Klementning ikkinchi maktubi» deb tanilgan qadimgi vaʼz, <cite>Ante-Nicene Fathers</cite> tarjimasida",
+   "read": "Klementning maktubi va uning ikkinchi maktubi deb atalgan vaʼz (ingliz tilida), ularda iqtibos keltirilgan Muqaddas Kitob parchalari bilan"
+  },
+  "ignatius-antioch": {
+   "name": "Antioxiyalik Ignatiy",
+   "years": "taxm. 110-yilda vafot etgan",
+   "blurb": "Suriyadagi Antioxiya yepiskopi. Imoni uchun oʻlimga hukm qilinib, Rimga olib ketilayotganda yozgan yetti maktubi, qisqaroq yunoncha matni boʻyicha, <cite>Ante-Nicene Fathers</cite> tarjimasida.",
+   "lede": "Suriyadagi Antioxiya yepiskopi; yirtqich hayvonlarga tashlash uchun Rimga olib ketilayotganda yetti maktub yozgan.",
+   "alt": "Antioxiyalik Ignatiy tasvirlangan freska",
+   "cap": "Antioxiyalik Ignatiy, Afon togʻidagi Stavronikita monastirida kritlik Feofan ishlagan freska, 1545-yil.",
+   "body": [
+    "Ignatiy shogirdlar birinchi marta masihiylar deb atalgan Antioxiyadagi jamoatning yepiskopi edi. Evseviy uni Butrusdan keyin, Evodiydan soʻng, bu shaharning ikkinchi yepiskopi deb hisoblaydi. U oʻzini Feofor, yaʼni «Xudoni olib yuruvchi» deb atagan. Uning avvalgi hayoti haqida hech narsa maʼlum emas.",
+    "Imperator Trayan hukmronligi davrida (98–117) u hibsga olinib, soqchilar nazoratida Rimga joʻnatildi: «oʻnta qoplonga, yaʼni bir toʻda askarga bogʻlanganman». Yoʻlda, Smirnada, u oʻzini kutib olish uchun odam yuborgan Efes, Magneziya va Tralla jamoatlariga maktub yozdi. Rim jamoatiga ham yozib, oʻzi bilan shahidlik oʻrtasida toʻsiq boʻlmasliklarini iltimos qildi: «Men Xudoning bugʻdoyiman; Masihning pok noni boʻlib chiqishim uchun yirtqich hayvonlarning tishlarida yanchilay». Troadadan u Filadelfiya va Smirna jamoatlariga hamda Smirna yepiskopi Polikarpga yozdi. U koʻp oʻtmay Rimda oʻlgan deb hisoblanadi.",
+    "Maktublarida u jamoatlarni oʻz yepiskopi, presviterlari va diakonlari atrofida birlikda turishga undaydi. Masihning tanasi borday koʻringan, xolos, deb oʻrgatganlarga qarshi u Masih haqiqatan tugʻilganini, haqiqatan azob chekkanini va haqiqatan tanda tirilganini qatʼiy taʼkidlaydi. Keyingi asrlarda bu maktublarga qoʻshimchalar kiritildi va uning nomidan boshqa soxta maktublar ham toʻqildi. <cite>Ante-Nicene Fathers</cite> toʻplamida yunoncha matnning qisqaroq va uzunroq shakllari yonma-yon bosilgan. 1870- va 1880-yillarda J. B. Lightfoot va Theodor Zahn himoya qilgan qisqaroq shakl (hozir koʻpincha oʻrta tahrir deb ataladi) odatda asl deb tan olinadi; bu saytda ham ana shu shakl berilgan."
+   ],
+   "trad": "Antioxiyadagi ilk jamoat (pravoslav, katolik va protestant masihiylar hurmat qiladi)",
+   "onsite": "Uning yetti maktubi, yunoncha matnning qisqaroq tahriri boʻyicha, <cite>Ante-Nicene Fathers</cite> tarjimasida",
+   "read": "Ignatiyning yetti maktubi (ingliz tilida), ularda iqtibos keltirilgan Muqaddas Kitob parchalari bilan"
+  },
+  "polycarp": {
+   "name": "Smirnalik Polikarp",
+   "years": "taxm. 69–155",
+   "blurb": "Havoriylardan taʼlim olgan Smirna yepiskopi. Uning Filippiliklarga maktubi va Smirna jamoatining uning shahid boʻlgani haqidagi maktubi, <cite>Ante-Nicene Fathers</cite> tarjimasida.",
+   "lede": "Smirna yepiskopi, havoriylar bilan ikkinchi asr oxiridagi jamoat oʻrtasidagi bogʻlovchi halqa; sakson olti yoshida imoni uchun yoqib oʻldirilgan.",
+   "alt": "Polikarp tasvirlangan freska",
+   "cap": "Polikarp, Afon togʻidagi Stavronikita monastiridagi freska, XVI asr.",
+   "body": [
+    "Bolaligida Polikarpning vaʼzini eshitgan Irineyning aytishicha, Polikarp havoriylardan taʼlim olgan, Rabbiyni koʻrgan koʻp kishilar bilan suhbatlashgan va havoriylar tomonidan Smirna yepiskopi etib tayinlangan. Bir maktubida u Polikarp Yahyo bilan qilgan suhbatlarini qanday soʻzlab berganini eslaydi. Ignatiy Rimga ketayotganda Smirnada uning yonida toʻxtagan va keyinroq unga maktub yozgan. Umrining oxirida Polikarp Pasxa sanasi masalasida Rim yepiskopi Anikit bilan maslahatlashish uchun Rimga bordi; ular bir fikrga kelishmadi, ammo tinchlik bilan xayrlashdi.",
+    "Uning saqlanib qolgan yagona asari Filippi jamoatiga yozgan maktubidir; bu jamoat undan Ignatiy maktublarining nusxalarini soʻragan edi. Maktub qisqa va amaliy, Yangi Ahdning, ayniqsa 1 Butrus va Pavlus maktublarining soʻzlariga toʻla. Unda Polikarp Filippidagi pulga muhabbat tufayli yiqilgan presviter Valent uchun qaygʻuradi.",
+    "Smirnada quvgʻin boshlanganda, uni hibsga olib, stadionga olib kelishdi. Prokonsul uni «Qaysarning baxti bilan qasam ichishga» va Masihni haqorat qilishga undadi. U shunday javob berdi: «Men Unga sakson olti yil xizmat qildim va U menga hech qachon yomonlik qilmadi. Shunday ekan, Shohimga va Najotkorimga qanday kufr ayta olaman?» U, ehtimol, 155- yoki 156-yilda tiriklayin yoqib yuborildi. Smirna jamoati bu voqeani Filomeliy jamoatiga yozgan maktubida hikoya qilgan. Bu maktub, <cite>Martyrdom of Polycarp</cite> («Polikarpning shahidligi»), masihiy shahid haqida Yangi Ahddan tashqarida yozilgan eng qadimgi hikoyadir."
+   ],
+   "trad": "Kichik Osiyodagi ilk jamoat",
+   "onsite": "Uning Filippiliklarga maktubi va Smirna jamoatining uning shahid boʻlgani haqidagi maktubi, <cite>Ante-Nicene Fathers</cite> tarjimasida",
+   "read": "Polikarpning maktubi va uning shahidligi haqidagi hikoya (ingliz tilida), ularda iqtibos keltirilgan Muqaddas Kitob parchalari bilan"
+  },
+  "barnabas": {
+   "name": "Barnaboning maktubi",
+   "years": "taxm. 70–135",
+   "blurb": "Nomaʼlum muallif yozgan ilk masihiylik davri maktubi; u uzoq vaqt Pavlusning hamrohi Barnaboga nisbat berilgan va Eski Ahdni Masih haqidagi kitob sifatida talqin qiladi. <cite>Ante-Nicene Fathers</cite> tarjimasida.",
+   "lede": "Ilk masihiylik davriga oid maktub; u uzoq vaqt Pavlusning hamrohi Barnaboga nisbat berilgan va Eski Ahdni Masih haqidagi kitob sifatida talqin qiladi.",
+   "alt": "Havoriy Barnabo tasvirlangan rasm",
+   "cap": "Maktub anʼanaga koʻra nisbat berilgan havoriy Barnabo; nomaʼlum lombardiyalik rassom ishlagan rasm.",
+   "body": [
+    "Maktubda muallifning nomi aytilmagan. Iskandariyalik Klement taxminan 200-yilda undan Pavlusning hamrohi Barnaboning asari sifatida iqtibos keltirgan, ammo bugun uni Barnabo yozgan deb hisoblaydigan olimlar kam. Unda Quddusdagi maʼbad allaqachon vayron qilingan deb aytiladi, demak, maktub milodiy 70-yildan keyin, ehtimol, 132–135-yillardagi qoʻzgʻolondan oldin yozilgan; koʻpchilik uni Iskandariyada yozilgan deb oʻylaydi. Baʼzi jamoatlar uni Muqaddas Yozuvlar bilan birga oʻqigan: toʻrtinchi asrga oid Sinay kodeksida u Vahiy kitobidan keyin koʻchirilgan. Evseviy esa uni Yangi Ahddan tashqaridagi «soxta» asarlar qatoriga qoʻygan.",
+    "Uning birinchi, uzunroq qismida Eski Ahd toʻgʻri tushunilsa, Masih va jamoat haqida soʻzlaydi, degan fikr ilgari suriladi: qurbonliklar, roʻzalar, taom haqidagi qonunlar, Azazelga yuboriladigan taka, qizil gʻunajin va xatna timsol va ramzlar sifatida, koʻpincha dadil majoziy talqin bilan tushuntiriladi. Isroilga nisbatan hukmida maktub Yangi Ahddan ham nariga oʻtadi: unga koʻra, Muso lavhalarni sindirganda ahd Sinaydayoq yoʻqotilgan (4- va 14-boblar) va shu bois hech qachon chinakam yahudiylarga tegishli boʻlmagan.",
+    "Ikkinchi qismda (18–20-boblar) «ikki yoʻl», yorugʻlik yoʻli va zulmat yoʻli bayon etiladi; axloqiy taʼlimning bu namunasi <cite>Didache</cite> asarida ham bor. Maktubdagi koʻp sonli iqtiboslar havoriylardan keyin koʻp oʻtmay jamoatda Eski Ahd, asosan yunoncha Septuaginta tarjimasida, qanday oʻqilgani va oʻrgatilganini koʻrsatadi."
+   ],
+   "trad": "Ilk jamoat; muallifi nomaʼlum",
+   "onsite": "Barnaboning maktubi, <cite>Ante-Nicene Fathers</cite> tarjimasida",
+   "read": "Barnaboning maktubi (ingliz tilida), unda iqtibos keltirilgan Muqaddas Kitob parchalari bilan"
+  },
+  "diognetus": {
+   "name": "Diognetga maktub",
+   "years": "II asr",
+   "blurb": "Masihiy imonining muallifi nomaʼlum qadimiy himoyasi; imon haqida soʻragan Diognet ismli kishiga yozilgan. <cite>Ante-Nicene Fathers</cite> tarjimasida.",
+   "lede": "Masihiy imonining muallifi nomaʼlum qadimiy himoyasi; imon haqida soʻragan Diognet ismli kishiga yozilgan.",
+   "alt": "Diognetga maktubning 1592-yilgi nashrining sarlavha sahifasi",
+   "cap": "Diognetga maktubning 1592-yilda Henri Estienne chop etgan birinchi bosma nashrining sarlavha sahifasi. Bu portret emas: muallif nomaʼlum.",
+   "body": [
+    "Muallif haqida ham, Diognet haqida ham hech narsa maʼlum emas. Nashrga tayyorlovchilar muallifni Mathetes deb atashgan; bu yunoncha soʻz «shogird» degani. Sababi, 11-bobda soʻzlovchi oʻzini «havoriylarning shogirdi» deb ataydi; ammo bu bob boshqa asardan olingan boʻlishi mumkin boʻlgan yakuniy qismga kiradi. Maktub odatda ikkinchi asrga oid deb hisoblanadi. Uni hech bir qadimgi yozuvchi tilga olmagan. U oʻn beshinchi asrda Konstantinopolda topilgan yagona oʻrta asr qoʻlyozmasida saqlanib qolgan va birinchi marta 1592-yilda Henri Estienne tomonidan chop etilgan; oʻsha qoʻlyozma 1870-yilda Strasburgda yongʻinda nobud boʻlgan.",
+    "Diognet nega masihiylar yunonlarning xudolarini ham, yahudiylarning ibodatini ham rad etishini, ular bir-birini qanday sevishini va nega ularning imoni dunyoga shunchalik kech kelganini soʻragan edi. Muallif sayqal topgan yunon tilida javob beradi. Uning masihiylarga bergan taʼrifi koʻp iqtibos qilinadi: ular «oʻz yurtlarida yashaydilar, lekin xuddi musofirlardek» va jon tanada qanday boʻlsa, dunyoda ham shunday boʻladilar.",
+    "Maktubning markazida (9-bob) Masihning gunohkorlar uchun oʻlimi haqidagi eng aniq qadimgi bayonotlardan biri turadi: Xudo «Oʻz Oʻgʻlini biz uchun toʻlov qilib berdi, Muqaddas Zotni qonunbuzarlar uchun… Ey shirin almashinuv!… Toki koʻplarning yovuzligi yagona Solihda yashirinsin va Birning solihligi koʻp qonunbuzarlarni oqlasin!» Oxirgi ikki bob (11 va 12) uslubi bilan farq qiladi va boshqa asardan qoʻshilgan boʻlishi mumkin."
+   ],
+   "trad": "Ilk jamoat; muallifi nomaʼlum",
+   "onsite": "Diognetga maktub, <cite>Ante-Nicene Fathers</cite> tarjimasida",
+   "read": "Diognetga maktub (ingliz tilida), unda iqtibos keltirilgan Muqaddas Kitob parchalari bilan"
+  },
+  "cyprian": {
+   "name": "Karfagenlik Kiprian",
+   "years": "taxm. 200–258",
+   "lt": "Karfagenlik Kiprian maktublari",
+   "blurb": "Shahid boʻlib oʻlgan Shimoliy Afrikadagi Karfagen yepiskopi. Imperator Detsiy davridagi quvgʻin va undan keyingi bahslar paytida yozgan maktublari, unga yozilgan maktublar bilan birga, <cite>Ante-Nicene Fathers</cite> tarjimasida (1886).",
+   "lede": "Imperator Detsiy davridagi quvgʻin paytida Karfagen yepiskopi; jamoatini maktublar orqali boshqargan va shahid boʻlib oʻlgan.",
+   "alt": "Karfagenlik Kiprian tasvirlangan freska",
+   "cap": "Karfagenlik Kiprian, Kiprning Lagudera qishlogʻidagi Panagia tou Arakos cherkovidagi freska, 1192-yil.",
+   "body": [
+    "Tassiy Tsetsiliy Kiprian Shimoliy Afrikadagi Karfagen shahrida badavlat notiqlik ustozi edi. Oʻrta yoshlarida, taxminan 246-yilda imonga kelgach, u mol-mulkining koʻp qismini kambagʻallarga berdi va keyinroq doʻsti Donatga yozgan maktubida imonga kelishi haqida soʻzlab berdi. Ikki-uch yil ichida u Karfagen yepiskopi etib saylandi.",
+    "250-yilda imperator Detsiy barcha fuqarolarga xudolarga qurbonlik keltirishni buyurganda, Kiprian yashirinib, jamoatini maktublar orqali boshqardi; baʼzilar uni buning uchun ayblashdi. Koʻp masihiylar qurbonlik keltirgan yoki qurbonlik keltirganini tasdiqlovchi guvohnoma sotib olgan edi. Maktublardan uning Rim yepiskopi Korneliy va Afrika yepiskoplarining kengashlari bilan birga bunday «yiqilgan» masihiylarni tavba qilganlaridan keyin qanday qaytarib qabul qilish mumkinligini hal etayotgani koʻrinadi. U bunday kishilarni darhol qabul qilmoqchi boʻlganlarga ham, ularni umuman qabul qilmaydigan Novatsianning qattiqqoʻl guruhiga ham qarshi turdi. Uning <cite>On the Unity of the Church</cite> («Jamoatning birligi haqida») risolasi shu kurashga tegishli.",
+    "Keyinroq u Rim yepiskopi Stefan bilan keskin kelishmay qoldi: Kiprian bidʼatchilar jamoatdan tashqarida qilgan suvga choʻmdirish suvga choʻmdirish emas, deb hisoblardi. Valerian davridagi quvgʻinda u Kurubisga surgun qilindi, soʻng 258-yil 14-sentyabrda Karfagen yaqinida boshi kesildi. U shahid boʻlgan birinchi Karfagen yepiskopi edi. Uning hayoti haqida diakoni Pontiy yozib qoldirgan."
+   ],
+   "trad": "Shimoliy Afrikadagi ilk lotin cherkovi (katolik, pravoslav va protestant masihiylar hurmat qiladi)",
+   "onsite": "Uning maktublari, unga yozilgan maktublar bilan birga, <cite>Ante-Nicene Fathers</cite> tarjimasida (1886)",
+   "read": "Kiprianning maktublari (ingliz tilida), ularda iqtibos keltirilgan Muqaddas Kitob parchalari bilan"
+  },
+  "athanasius": {
+   "name": "Iskandariyalik Afanasiy",
+   "years": "taxm. 296–373",
+   "lt": "Iskandariyalik Afanasiy maktublari",
+   "blurb": "Iskandariya yepiskopi va Nikeya imonining himoyachisi. Uning Misr jamoatlariga yozgan bayram (Pasxa) maktublari va shaxsiy maktublari, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1892).",
+   "lede": "Iskandariya yepiskopi; umri davomida Masihning toʻliq ilohiyligini arianlardan himoya qilgan va buning uchun besh marta surgun qilingan.",
+   "alt": "Iskandariyalik Afanasiy ikonasi",
+   "cap": "Iskandariyalik Afanasiy, ikona.",
+   "body": [
+    "Yosh diakon boʻlgan paytida Afanasiy oʻz yepiskopi Aleksandr bilan birga 325-yilgi Nikeya kengashiga bordi. Bu kengash Ariyning «Xudoning Oʻgʻli yaratilgan mavjudotdir» degan taʼlimotini qoraladi. Uch yildan keyin u Aleksandrning oʻrniga Iskandariya yepiskopi boʻldi va keyingi qirq besh yil davomida Nikeya imonini, yaʼni Oʻgʻil «Ota bilan bir mohiyatda» ekanini himoya qildi.",
+    "Bu qatʼiyati tufayli u jamoatda ham, saroyda ham dushman orttirdi. Imperatorlar Konstantin, Konstansiy, Yulian va Valent davrida u oʻz yepiskoplik oʻrnidan besh marta quvildi va qariyb oʻn yetti yilini surgunda oʻtkazdi, bir safar Misr choʻlidagi rohiblar orasida yashirinib yurdi. Arianlarga qarshi asarlaridan tashqari, u <cite>On the Incarnation of the Word</cite> («Kalomning tanaga kirishi haqida») va zohid Antoniy haqidagi <cite>Life of Antony</cite> («Antoniyning hayoti») asarlarini yozgan.",
+    "Iskandariya yepiskopi har yili Misr jamoatlariga Pasxa va undan oldingi Buyuk roʻzaning sanasini eʼlon qiladigan maktub yuborardi. Afanasiyning bayram maktublari qisman saqlanib qolgan. 367-yilda yozilgan oʻttiz toʻqqizinchi maktubda Muqaddas Yozuv kitoblari sanab oʻtilgan: undagi Yangi Ahd aynan bizdagi yigirma yetti kitobdan iborat va bu shunday roʻyxatlarning maʼlum boʻlgan eng qadimgisidir. Undagi Eski Ahdga apokriflar kirmagan; maktub ularni faqat oʻqish uchun tavsiya qiladi."
+   ],
+   "trad": "Ilk yunon cherkovi (pravoslav, katolik va protestant masihiylar hurmat qiladi)",
+   "onsite": "Uning bayram maktublari va shaxsiy maktublari, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1892)",
+   "read": "Afanasiyning bayram maktublari va shaxsiy maktublari (ingliz tilida), ularda iqtibos keltirilgan Muqaddas Kitob parchalari bilan"
+  },
+  "basil": {
+   "name": "Kesariyalik Vasiliy",
+   "years": "taxm. 330–379",
+   "lt": "Kesariyalik Vasiliy maktublari",
+   "blurb": "Kappadokiyadagi Kesariya yepiskopi, Buyuk Vasiliy deb ataladi. Uning maktublari, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1895).",
+   "lede": "Kappadokiyadagi Kesariya yepiskopi, Nikeya imonining himoyachisi va katta xayriya muassasasining asoschisi; Buyuk Vasiliy deb ataladi.",
+   "alt": "Buyuk Vasiliy tasvirlangan mozaika",
+   "cap": "Buyuk Vasiliy, Kiyevdagi Avliyo Sofiya soboridagi mozaika, XI asr.",
+   "body": [
+    "Vasiliy Kappadokiyadagi Kesariya shahrida masihiy oilada tugʻilgan; uning buvisi Makrina, opasi Makrina va ukasi Nissalik Grigoriy — hammasi cherkovda yod etiladi. U Konstantinopolda va Afinada oʻqidi; Afinada uning eng yaqin doʻsti Nazianzlik Grigoriy edi. Taxminan 357-yilda u suvga choʻmdirildi, notiqlik sanʼati ustozi boʻlish yoʻlidan voz kechdi va Misr hamda Suriyadagi rohiblarni ziyorat qilgach, Pontda ibodat va mehnat bilan yashadi. Uning birgalikda yashash haqidagi qoidalari Sharq cherkovi monastirlari hayotini shakllantirdi.",
+    "Kesariyada presviter etib tayinlangan Vasiliy 370-yilda shu shaharning yepiskopi boʻldi. U arianlarni qoʻllagan imperator Valentga qarshi turdi va Nikeya imonini tutgan jamoatlarni birlashtirish uchun mehnat qildi. Uning <cite>On the Holy Spirit</cite> («Muqaddas Ruh haqida») kitobi Ruhning toʻliq ilohiyligini himoya qiladi. Shahar tashqarisida u kasalxona, kambagʻallar uyi va yoʻlovchilar uchun musofirxonadan iborat katta majmua qurdi; odamlar uni Vasiliada deb atashgan.",
+    "U 379-yilda, ellik yoshlar atrofida, holdan toyib vafot etdi; oradan ikki yil oʻtib, Konstantinopol kengashi u himoya qilgan imonni tasdiqladi. Uning uch yuzdan ortiq maktubining mavzulari doʻstlik va jamoat ishlaridan tortib, yosh doʻsti Amfiloxiyga jamoat intizomi haqida yozilgan «kanonik» maktublargacha boradi."
+   ],
+   "trad": "Ilk yunon cherkovi (pravoslav, katolik va protestant masihiylar hurmat qiladi)",
+   "onsite": "Uning maktublari, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1895)",
+   "read": "Vasiliyning maktublari (ingliz tilida), ularda iqtibos keltirilgan Muqaddas Kitob parchalari bilan"
+  },
+  "ambrose": {
+   "name": "Milanlik Amvrosiy",
+   "years": "taxm. 339–397",
+   "lt": "Milanlik Amvrosiy maktublari",
+   "blurb": "Avgustinni suvga choʻmdirgan Milan yepiskopi. Uning Gʻalaba qurbongohi, Milan bazilikalari va imperator Feodosiy haqidagi tanlangan maktublari, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1896).",
+   "lede": "Xalqning talabi bilan Milan yepiskopi qilingan hokim, Avgustinni suvga choʻmdirgan qoʻrqmas voiz.",
+   "alt": "Amvrosiy tasvirlangan mozaika",
+   "cap": "Amvrosiy, Milandagi Sant’Ambrogio cherkovining San Vittore in Ciel d’Oro ibodatxonasidagi soʻnggi antik davr mozaikasi.",
+   "body": [
+    "Amvrosiy Trir shahrida tugʻilgan; otasi bu yerda imperatorning Galliyadagi prefekti edi. U Rimda davlat xizmatiga tayyorlandi. Taxminan 370-yilda poytaxti Milan boʻlgan viloyatning hokimi boʻldi. 374-yilda arian yepiskop Avksentiy vafot etganda, Amvrosiy bahsli saylovda tinchlikni saqlash uchun cherkovga bordi, xalq esa uning oʻzini yepiskop qilishni talab qildi. U hali suvga choʻmdirilishga tayyorlanayotgan kishi edi; bir hafta ichida u suvga choʻmdirildi va yepiskoplikka bagʻishlandi.",
+    "U Muqaddas Yozuvlarni va yunon ilohiyotchilarini oʻrganishga kirishdi va kuchli voiz boʻlib yetishdi. U butparast senator Simmaxning Gʻalaba qurbongohini Senat binosiga qaytarish haqidagi iltimosiga qarshi chiqdi (384), Milandagi bir cherkovni arianlar uchun talab qilgan imperatritsa Yustinaga rad javobini berdi (386) va xalq cherkovni qoʻldan bermay turganda, ularga oʻzi yozgan madhiyalarni kuylatib turdi. 390-yilda u imperator Feodosiyga Salonikadagi qirgʻin uchun xalq oldida tavba qilmaguncha Rabbiyning kechki ovqatida qatnashishga ruxsat bermadi.",
+    "Milanga notiqlik sanʼati oʻqituvchisi boʻlib kelgan Avgustinni uning vaʼzlari imonga tortdi va Amvrosiy uni 387-yil Pasxa bayramida suvga choʻmdirdi. Amvrosiy 397-yilda vafot etdi."
+   ],
+   "trad": "Ilk lotin cherkovi (katolik, pravoslav va protestant masihiylar hurmat qiladi)",
+   "onsite": "Uning tanlangan maktublari, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1896)",
+   "read": "Amvrosiyning maktublari (ingliz tilida), ularda iqtibos keltirilgan Muqaddas Kitob parchalari bilan"
+  },
+  "jerome": {
+   "name": "Iyeronim",
+   "years": "taxm. 347–420",
+   "lt": "Iyeronim maktublari",
+   "blurb": "Baytlahmda yashagan olim, Muqaddas Kitobni lotin tiliga tarjima qilgan. Uning maktublari, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1893).",
+   "lede": "Olim va Muqaddas Kitobning lotin tiliga tarjimoni; uning Vulgatasi ming yil davomida Gʻarb cherkovining Muqaddas Kitobi boʻlgan.",
+   "alt": "Iyeronim tasvirlangan rasm",
+   "cap": "Iyeronim, Francisco de Zurbarán ishlagan rasmdan parcha, taxminan 1640–1645-yillar.",
+   "body": [
+    "Evseviy Iyeronim Dalmatsiya chegarasi yaqinidagi Stridonda tugʻilgan va Rimda oʻqigan, shu yerda suvga choʻmdirilgan. Italiya shimolidagi zohidlar orasida bir necha yil yashagach, u Suriya choʻlida tarki dunyo qilib yashadi va u yerda Masihga imon keltirgan bir yahudiydan ibroniy tilini oʻrgana boshladi. Antioxiyada presviter etib tayinlandi.",
+    "382-yildan 385-yilgacha u Rim yepiskopi Damasning kotibi boʻldi; Damas undan lotincha Xushxabar kitoblarini tahrir qilib chiqishni soʻradi. Rimda u bir guruh taqvodor ayollarga Muqaddas Yozuvdan taʼlim berdi; ular orasida beva Pavla va uning qizi Evstoxiya bor edi. U 385-yilda Rimni tark etganda, ular ham uning ortidan borishdi. Baytlahmda ular monastirlarga asos solishdi va Iyeronim umrining oxirigacha shu yerda yashadi.",
+    "U yerda u Eski Ahdning katta qismini yunoncha Septuagintadan emas, toʻgʻridan-toʻgʻri ibroniychadan tarjima qildi va Muqaddas Kitobning koʻp kitoblariga sharh yozdi; uning mehnati lotincha Vulgataning asosiga aylandi. U «Muqaddas Yozuvlarni bilmaslik Masihni bilmaslikdir» deb yozgan. U bilimdon va fidoyi, lekin qalami oʻtkir va tez jahli chiqadigan kishi edi. Bu ikki jihat uning maktublarida, eski doʻsti Rufin bilan Origen haqidagi janjalida va Avgustin bilan uzoq, baʼzan keskin tus olgan yozishmasida koʻrinadi. U 420-yilda Baytlahmda vafot etdi."
+   ],
+   "trad": "Ilk lotin cherkovi (katolik, pravoslav va protestant masihiylar hurmat qiladi)",
+   "onsite": "Uning maktublari, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1893)",
+   "read": "Iyeronimning maktublari (ingliz tilida), ularda iqtibos keltirilgan Muqaddas Kitob parchalari bilan"
+  },
+  "leo": {
+   "name": "Buyuk Lev",
+   "years": "461-yilda vafot etgan",
+   "lt": "Buyuk Lev maktublari",
+   "blurb": "Rim yepiskopi; uning Masih shaxsi haqidagi maktubi («Tomos») Xalkidon kengashida qabul qilingan. Uning tanlangan maktublari, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1895).",
+   "lede": "440–461-yillarda Rim yepiskopi; uning Masih shaxsi haqidagi maktubi Xalkidon kengashida qabul qilingan.",
+   "alt": "Rim papasi Buyuk Lev tasvirlangan rasm",
+   "cap": "Buyuk Lev, kichik Francisco de Herrera ishlagan rasm, XVII asr (Prado muzeyi, Madrid).",
+   "body": [
+    "Levning yoshligi haqida kam narsa maʼlum. Rim jamoatining diakoni boʻlgan paytidayoq unga muhim ishlar ishonib topshirilardi. 440-yilda, u topshiriq bilan Galliyada boʻlganida, Rim yepiskopi etib saylandi.",
+    "Konstantinopollik Evtixiy Masih tanaga kirganidan keyin faqat bitta tabiatga ega boʻlgan deb oʻrgatganda, Lev Konstantinopol yepiskopi Flavianga <cite>Tome</cite> («Tomos») nomi bilan tanilgan maktubini yozdi (449). Unda Iso Masihning yagona shaxsida toʻliq ilohiy tabiat va toʻliq insoniy tabiat aralashib ketmay va boʻlinmay birlashgani oʻrgatiladi. 451-yilgi Xalkidon kengashi uni haqiqiy imon sifatida qabul qildi va oʻshandan beri Sharq va Gʻarb cherkovlarining koʻpchiligi bu taʼlimotga qoʻshiladi.",
+    "452-yilda u elchilar bilan Italiya shimoliga, xunlar shohi Attilaning oldiga bordi va Attila ortga qaytdi. 455-yilda vandallar Rimni egallaganda, Lev ularning shohi Geyzerixni shaharni yoqmaslik va odamlarni qirmaslikka koʻndirdi. U Rim yepiskopi Butrusning hokimiyati bilan soʻzlaydi, degan fikrni qatʼiy tutgan; bu daʼvo keyingi papalikni shakllantirdi. Vaʼzlari va maktublaridan uning ravshan va puxta voiz boʻlgani koʻrinadi."
+   ],
+   "trad": "Ilk lotin cherkovi (katolik va pravoslav masihiylar hurmat qiladi; uning Masih haqidagi taʼlimotiga protestantlar ham qoʻshiladi)",
+   "onsite": "Uning tanlangan maktublari, unga yozilgan maktublar bilan birga, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1895)",
+   "read": "Levning maktublari (ingliz tilida), ularda iqtibos keltirilgan Muqaddas Kitob parchalari bilan"
+  },
+  "gregory": {
+   "name": "Buyuk Grigoriy",
+   "years": "taxm. 540–604",
+   "lt": "Buyuk Grigoriy maktublari",
+   "blurb": "Inglizlarga xushxabarchilar yuborgan Rim yepiskopi. Uning «Registr» toʻplamidan tanlangan maktublari, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1895–1898).",
+   "lede": "590–604-yillarda Rim yepiskopi; oʻzini «Xudo qullarining quli» deb atagan va inglizlarga xushxabarchilar yuborgan.",
+   "alt": "Buyuk Grigoriy tasvirlangan qoʻlyozma miniaturasi",
+   "cap": "Buyuk Grigoriy, qoʻlyozmadagi miniatura, XII asr (Due shahar kutubxonasi).",
+   "body": [
+    "Grigoriy zodagon rimlik oiladan chiqqan va taxminan 573-yilda shahar prefekti boʻlgan. Koʻp oʻtmay u davlat xizmatini tashlab, Tseliy tepaligidagi oilaviy uyini monastirga aylantirdi va rohib boʻldi. Rim yepiskopi uni oʻz vakili qilib Konstantinopoldagi imperator saroyiga yubordi va u yerda Grigoriy bir necha yil yashadi.",
+    "590-yilda, Rimda oʻlat avj olgan paytda, u yepiskop etib saylandi. Italiya langobardlar bilan urushdan vayron boʻlgan edi. Grigoriyga shaharni oziq-ovqat bilan taʼminlash, jamoatning Sitsiliya va boshqa joylardagi yer-mulkini boshqarish, asirlarni toʻlov evaziga ozod qilish va sulh tuzish toʻgʻri keldi. U oʻzini «Xudo qullarining quli» deb atardi. 596-yilda u rohib Avgustinni bir guruh hamrohlari bilan inglizlarga vaʼz qilish uchun yubordi; maktublarida ularga amaliy maslahatlar beradi.",
+    "Uning pastorning burchlari haqidagi <cite>Pastoral Rule</cite> («Pastorlik qoidasi») kitobini xizmatchilar asrlar davomida oʻqib kelgan. U Ayyub kitobi haqida ham yozgan, Xushxabar kitoblari va Hizqiyil boʻyicha vaʼz qilgan. Uning 850 ga yaqin maktubi «Registr» toʻplamida saqlanib qolgan; ular juda band pastor va boshqaruvchining kundalik mehnatini koʻrsatadi. U 604-yilda vafot etdi."
+   ],
+   "trad": "Lotin cherkovi (katolik va pravoslav masihiylar hurmat qiladi, koʻp protestantlar ham qadrlaydi)",
+   "onsite": "Uning «Registr» toʻplamidan tanlangan maktublari, <cite>Nicene and Post-Nicene Fathers</cite> tarjimasida (1895–1898)",
+   "read": "Grigoriyning maktublari (ingliz tilida), ularda iqtibos keltirilgan Muqaddas Kitob parchalari bilan"
+  }
+ }
+}

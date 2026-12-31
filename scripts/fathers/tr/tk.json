@@ -1,0 +1,237 @@
+{
+ "ui": {
+  "writings": "Bu saýtdaky eserleri",
+  "letters": "Bu saýtdaky hatlary",
+  "archive": "Internet Archive saýtyndaky skan nusgasy"
+ },
+ "hub": {
+  "lettersCount": "{0} hat",
+  "lettersCountOne": "{0} hat",
+  "writingsCount": "{0} eser",
+  "writingsCountOne": "{0} eser",
+  "fathersH": "Irki ýygnagyň hatlary we eserleri",
+  "fathersP": "Mesihiligiň ilkinji asyrlaryndan galan hatlar we beýleki eserler, <cite>Ante-Nicene Fathers</cite> we <cite>Nicene and Post-Nicene Fathers</cite> toplumlaryndaky iňlisçe terjimelerde.",
+  "lettersGo": "Onuň hatlary →",
+  "aboutAuthor": "Awtor hakda"
+ },
+ "idx": {
+  "lettersTitle": "Hatlar: {0}",
+  "writingsH": "Eserler",
+  "lettersH": "Hatlar",
+  "letterH": "Hat",
+  "byPassage": "Mukaddes Kitap parçalary boýunça",
+  "byPassageP": "Mukaddes Ýazgynyň sitata getirilen ýa-da agzalan her bir baby.",
+  "cited": "Mukaddes Ýazgynyň sitata getirilen baplary: {0}",
+  "letter": "Hat {0}",
+  "bookLetter": "Kitap {0}, hat {1}",
+  "lettersRange": "Hatlar {0}–{1}",
+  "top": "↑ Ýokaryk",
+  "note": "Tekstler iňlis dilinde, asyl atlary bilen berilýär. Olaryň her biri «Öwreniş gurallary» bölüminde-de özüniň sitata getirýän Mukaddes Ýazgy parçalarynyň ýanynda görkezilýär."
+ },
+ "p": {
+  "augustine": {
+   "lt": "Gipponly Awgustiniň hatlary",
+   "lblurb": "Gipponyň ýepiskopy Awgustiniň (354–430) saýlanan hatlary, oňa Ieronimiň, Nolaly Pawliniň we başgalaryň ýazan hatlary bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> toplumynyň iňlisçe terjimesinde.",
+   "letters": "<a href=\"{href}\">Saýlanan hatlary (iňlis dilinde)</a>, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde"
+  },
+  "clement": {
+   "name": "Rimli Klement",
+   "years": "takm. 100-nji ýylda öldi",
+   "blurb": "Birinji asyryň ahyrynda Rim ýygnagynyň ýolbaşçylarynyň biri. Rim ýygnagynyň Korinf ýygnagyna ýazan, onuň adyny göterýän haty (takmynan b.e. 96-njy ýyly) we uzak wagtlap onuň «Ikinji haty» diýlip atlandyrylan irki wagyz, <cite>Ante-Nicene Fathers</cite> terjimesinde.",
+   "lede": "Birinji asyryň ahyrynda Rim ýygnagynyň ýolbaşçylarynyň biri; Rim ýygnagy Korinf ýygnagyna onuň adyndan hat ýazdy.",
+   "alt": "Rimli Klementiň mozaikasy",
+   "cap": "Rimli Klement, Kiýewdäki Mukaddes Sofiýa soborynyň mozaikasy, XI asyr.",
+   "body": [
+    "Klementiň ömri hakda hemen hiç zat belli däl. Rim ýepiskoplarynyň irki sanawlarynda (olaryň iň gadymysyny takmynan 180-nji ýylda Irineý berdi) ol resullardan soňky üçünji ýepiskop hökmünde, Lin bilen Anakletden soň agzalýar. Irineý onuň resullary görendigini we olaryň wagzyny eşidendigini aýdýar. Käbir irki ýazyjylar ony Pawlusyň Filippililer 4:3-de işdeşi diýip atlandyran Klementi hasapladylar, emma muny subut edip bolmaýar. Onuň sürgün edilişi we imany üçin öldürilişi hakdaky gürrüňler giç dörän we ynamdar däl.",
+    "Onuň şöhraty bir hata esaslanýar. Ony takmynan b.e. 96-njy ýylynda «Rimde gelmişek bolup ýaşaýan Hudaýyň ýygnagy» Korinf ýygnagyna iberdi; ol ýerde käbir ýaşrak agzalar presbiterleri wezipesinden çetleşdiripdi. Hatda ýazanyň ady agzalmaýar, ýöne ikinji asyrdan başlap ol Klementiň haty hökmünde bellidi. Hat pespällige, tertibe we parahatlyga çagyrýar, Köne Ähtden yzly-yzyna mysal getirýär we Petrus bilen Pawlusyň ölümi hakda Täze Ähtden daşardaky iň irki habary berýär. Takmynan 170-nji ýylda Korinfiň ýepiskopy bu hatyň onuň ýygnagynda Rebbiň gününde entek hem sesli okalýandygyny ýazdy.",
+    "Asyrlar boýy bu hat diňe bir zaýalanan nusgadan bellidi; ol Aleksandriýa kodeksinde Täze Ähtden soň sahaplanypdy. Filofeý Wrienniniň Konstantinopolda tapan we 1875-nji ýylda neşir edilen doly nusgasy ýetmeýän baplaryň, şol sanda ahyryndaky uzyn doganyň üstüni ýetirdi. Şol golýazmada «Klementiň Ikinji haty» diýilýän eser hem doly bar. Emma ol hat hem däl, Klementiňki hem däl: bu ikinji asyryň näbelli bir wagyzçysynyň wagzy, Täze Ähtden daşarda saklanyp galan iň gadymy mesihi wagyzdyr."
+   ],
+   "trad": "Rimdäki irki ýygnak",
+   "onsite": "Korinflilere birinji hat (doly) we Klementiň Ikinji haty diýlip tanalýan irki wagyz, <cite>Ante-Nicene Fathers</cite> terjimesinde",
+   "read": "Klementiň haty we onuň ikinji haty diýlip atlandyrylan irki wagyz (iňlis dilinde), olarda sitata getirilen Mukaddes Ýazgy parçalary bilen"
+  },
+  "ignatius-antioch": {
+   "name": "Antiohiýaly Ignatiý",
+   "years": "takm. 110-njy ýylda öldi",
+   "blurb": "Siriýadaky Antiohiýanyň ýepiskopy. Imany üçin ölmäge Rime alnyp barylýarka ýazan ýedi haty, gysga grekçe görnüşinde, <cite>Ante-Nicene Fathers</cite> terjimesinde.",
+   "lede": "Siriýadaky Antiohiýanyň ýepiskopy; ýyrtyjy haýwanlara taşlanmak üçin Rime alnyp barylýarka ýedi hat ýazdy.",
+   "alt": "Antiohiýaly Ignatiniň freskasy",
+   "cap": "Antiohiýaly Ignatiý, kritli Feofanyň Afon dagyndaky Stawronikita monastyrynda çeken freskasy, 1545.",
+   "body": [
+    "Ignatiý Antiohiýadaky ýygnagyň ýepiskopydy; şägirtler ilkinji gezek şol şäherde mesihiler diýlip atlandyryldy. Ýewsewiý ony Petrusdan soň, Ewodiniň yzyndan gelen ikinji ýepiskop hasaplaýar. Ol özüne Teofor, ýagny «Hudaýy göteriji» diýýärdi. Onuň öňki durmuşy hakda hiç zat belli däl.",
+    "Imperator Traýanyň döwründe (98–117) ol tussag edilip, garawul astynda Rime iberildi: «on sany gaplaňa, ýagny bir topar esgere baglanan» halda. Ýolda, Smirnada, ol özüni garşylamaga adam iberen Efes, Magneziýa we Tralles ýygnaklaryna hat ýazdy. Rim ýygnagyna-da ýazyp, imany üçin ölmegine päsgel bermezligi haýyş etdi: «Men Hudaýyň bugdaýy, goý, Mesihiň arassa çöregi bolup çykar ýaly, meni ýabany haýwanlaryň dişleri üwesin». Troadadan ol Filadelfiýa we Smirna ýygnaklaryna hem-de Smirnanyň ýepiskopy Polikarpa hat ýazdy. Ol şondan köp wagt geçmänkä Rimde öldi diýlip hasaplanýar.",
+    "Onuň hatlary ýygnaklary öz ýepiskopynyň, presbiterleriniň we diýakonlarynyň daşynda agzybir bolmaga çagyrýar. Mesihiň diňe daşyndan göräýmäge bedeni bardy diýýän mugallymlara garşy ol Mesihiň hakykatdan doglandygyny, hakykatdan ejir çekendigini we hakykatdan tende direlendigini nygtaýar. Soňky asyrlarda bu hatlar giňeldildi, onuň adyndan başga galp hatlar hem ýazyldy. <cite>Ante-Nicene Fathers</cite> gysga we uzyn grekçe görnüşleri ýanaşyk çap edýär. 1870-nji we 1880-nji ýyllarda J. B. Lightfoot bilen Theodor Zahn-yň goran gysga görnüşi (häzir köplenç orta redaksiýa diýilýär) umuman hakyky diýlip ykrar edilýär we bu saýtda şol görnüşi berilýär."
+   ],
+   "trad": "Antiohiýadaky irki ýygnak (prawoslaw, katolik we protestant mesihileri hormatlaýar)",
+   "onsite": "Onuň ýedi haty, gysga grekçe görnüşinde, <cite>Ante-Nicene Fathers</cite> terjimesinde",
+   "read": "Ignatiniň ýedi haty (iňlis dilinde), olarda sitata getirilen Mukaddes Ýazgy parçalary bilen"
+  },
+  "polycarp": {
+   "name": "Smirnaly Polikarp",
+   "years": "takm. 69–155",
+   "blurb": "Resullardan tälim alan Smirna ýepiskopy. Filippililere ýazan haty we Smirna ýygnagynyň onuň iman ýolunda ölümi hakdaky haty, <cite>Ante-Nicene Fathers</cite> terjimesinde.",
+   "lede": "Smirnanyň ýepiskopy, resullar bilen ikinji asyryň soňlaryndaky ýygnagy baglanyşdyran adam; segsen alty ýaşynda imany üçin ýakyldy.",
+   "alt": "Polikarpyň freskasy",
+   "cap": "Polikarp, Afon dagyndaky Stawronikita monastyrynyň freskasy, XVI asyr.",
+   "body": [
+    "Oglanka Polikarpyň wagzyny eşiden Irineý şeýle diýýär: Polikarp resullardan tälim alypdy, Rebbi gören köp adamlar bilen gürleşipdi we ony Smirna ýepiskop edip resullar belläpdi. Bir hatynda ol Polikarpyň Ýahýa bilen eden söhbetleri hakda gürrüň berşini ýatlaýar. Ignatiý Rime barýarka Smirnada onuň ýanynda boldy we soňra oňa hat ýazdy. Ömrüniň ahyrlarynda Polikarp Rim ýepiskopy Aniket bilen Pasha baýramynyň senesi barada maslahatlaşmak üçin Rime gitdi; olar ylalaşmadylar, ýöne parahatlykda aýrylyşdylar.",
+    "Ondan saklanyp galan ýeke-täk eser Filippi ýygnagyna ýazan hatydyr; ol ýygnak ondan Ignatiniň hatlarynyň nusgalaryny sorapdy. Hat gysga we durmuşa ýakyn, Täze Ähtiň, aýratyn-da 1 Petrusyň we Pawlusyň hatlarynyň sözlerinden doly. Onda ol pula bolan söýgi zerarly ýykylan şol ýerdäki presbiter Walent üçin gynanýar.",
+    "Smirnada yzarlama başlananda, ony tussag edip, stadiona getirdiler. Prokonsul ony «Kaýsaryň bagtyndan kasam etmäge» we Mesihe dil ýetirmäge yrjak boldy. Ol şeýle jogap berdi: «Segsen alty ýyl Oňa gulluk etdim, Ol maňa hiç haçan ýamanlyk etmedi. Onda men nädip öz Patyşama we Halasgärime dil ýetireýin?» Ony diriligine otda ýakdylar, bu, ähtimal, 155-nji ýa-da 156-njy ýylda boldy. Smirna ýygnagy bu wakany Filomeliý ýygnagyna ýazan hatynda gürrüň berdi. Bu hat <cite>Martyrdom of Polycarp</cite> («Polikarpyň iman ýolunda ölümi») diýlip atlandyrylýar we mesihiniň imany üçin öldürilişi hakda Täze Ähtden daşarda ýazylan iň irki gürrüňdir."
+   ],
+   "trad": "Kiçi Aziýadaky irki ýygnak",
+   "onsite": "Filippililere haty we Smirna ýygnagynyň onuň iman ýolunda ölümi hakdaky haty, <cite>Ante-Nicene Fathers</cite> terjimesinde",
+   "read": "Polikarpyň haty we «Polikarpyň iman ýolunda ölümi» (iňlis dilinde), olarda sitata getirilen Mukaddes Ýazgy parçalary bilen"
+  },
+  "barnabas": {
+   "name": "Barnabanyň haty",
+   "years": "takm. 70–135",
+   "blurb": "Näbelli awtoryň ýazan irki mesihi haty. Ol uzak wagtlap Pawlusyň ýoldaşy Barnaba degişli hasaplandy we Köne Ähti Mesih hakdaky kitap hökmünde okaýar. <cite>Ante-Nicene Fathers</cite> terjimesinde.",
+   "lede": "Uzak wagtlap Pawlusyň ýoldaşy Barnaba degişli hasaplanan irki mesihi haty; ol Köne Ähti Mesih hakdaky kitap hökmünde okaýar.",
+   "alt": "Resul Barnabanyň suraty",
+   "cap": "Resul Barnaba; däp boýunça hat oňa degişli hasaplanýardy. Näbelli lombard suratkeşiniň çeken suraty.",
+   "body": [
+    "Hatda ýazanyň ady agzalmaýar. Aleksandriýaly Klement takmynan 200-nji ýylda ondan Pawlusyň ýoldaşy Barnabanyň eseri hökmünde sitata getirdi, emma häzirki alymlaryň azy ony Barnaba ýazdy diýip hasaplaýar. Hat Iýerusalimdäki ybadathana hakda eýýäm ýumrulan ýaly edip gürleýär, diýmek, ol b.e. 70-nji ýylyndan soň, ähtimal, 132–135-nji ýyllaryň gozgalaňyndan öň ýazyldy; köpler onuň Aleksandriýadan gelip çykandygyny pikir edýär. Käbir ýygnaklar ony Mukaddes Ýazgy bilen bile okaýardylar: dördünji asyra degişli Sinaý kodeksinde ol Aýan kitabyndan soň göçürilipdir. Emma Ýewsewiý ony Täze Ähtden daşardaky «galp» eserleriň hataryna goşdy.",
+    "Onuň birinji, uzynrak bölegi dogry düşünilen Köne Äht Mesih we ýygnak hakda aýdýar diýip delillendirýär: gurbanlyklar, orazalar, iýmit kanunlary, Azazele goýberilýän teke, gyzyl tana we sünnet öňünden berlen nusgalar we keşpler hökmünde, köplenç batyrgaý allegoriýa bilen düşündirilýär. Ysraýyly höküm etmekde ol Täze Ähtden hem aňry gidýär: Musa daş tagtalary döwende, äht Sinaýda ýitirildi (4-nji we 14-nji baplar), şonuň üçin ol hiç haçan hakykatdan ýahudylara degişli bolmady diýip hasaplaýar.",
+    "Ikinji bölegi (18–20-nji baplar) «iki ýoly», ýagny ýagtylyk ýoluny we garaňkylyk ýoluny beýan edýär; ahlak taglymatynyň şeýle nusgasy <cite>Didache</cite> («Didahe») eserinde hem bar. Ondaky köp sanly sitatalar resullardan köp wagt geçmänkä ýygnakda Köne Ähtiň, esasan grekçe Septuaginta boýunça, nähili okalandygyny we öwredilendigini görkezýär."
+   ],
+   "trad": "Irki ýygnak; awtory belli däl",
+   "onsite": "Barnabanyň haty, <cite>Ante-Nicene Fathers</cite> terjimesinde",
+   "read": "Barnabanyň haty (iňlis dilinde), onda sitata getirilen Mukaddes Ýazgy parçalary bilen"
+  },
+  "diognetus": {
+   "name": "Diognete hat",
+   "years": "II asyr",
+   "blurb": "Mesihi imanyny goraýan, awtory belli bolmadyk irki eser. Ol iman bilen gyzyklanýan Diognet atly adama ýazylypdyr. <cite>Ante-Nicene Fathers</cite> terjimesinde.",
+   "lede": "Mesihi imanyny goraýan, awtory belli bolmadyk irki eser; ol iman bilen gyzyklanýan Diognet atly adama ýazylypdyr.",
+   "alt": "Diognete hatyň 1592-nji ýyldaky neşiriniň sözbaşy sahypasy",
+   "cap": "Diognete hatyň Henri Estienne tarapyndan 1592-nji ýylda çykarylan ilkinji çap neşiriniň sözbaşy sahypasy. Bu portret däl: awtory belli däl.",
+   "body": [
+    "Ýazan adam hakda-da, Diognet hakda-da hiç zat belli däl. Neşir edijiler awtora Matet diýipdirler, bu grekçe «şägirt» diýmekdir, çünki 11-nji bapda gürleýän adam özüne «resullaryň şägirdi» diýýär. Emma ol bap jemleýji bölege degişli, ol bölek bolsa başga bir eserden alnan bolmagy mümkin. Hat adatça ikinji asyra degişli hasaplanýar. Gadymy ýazyjylaryň hiç biri ony agzamaýar. Ol orta asyrlara degişli ýeke-täk golýazmada saklanyp galdy; golýazma on bäşinji asyrda Konstantinopolda tapyldy we ony ilkinji gezek Henri Estienne 1592-nji ýylda çap etdi. Şol golýazma 1870-nji ýylda Strasburgdaky ýangynda ýok boldy.",
+    "Diognet mesihileriň näme üçin grekleriň hudaýlaryny-da, ýahudylaryň ybadatyny-da äsgermeýändigini, olaryň biri-birine nähili söýgüsiniň bardygyny we imanynyň dünýä näme üçin beýle giç gelendigini sorapdy. Awtor sünnälenen grek dilinde jogap berýär. Onuň mesihiler hakdaky suratlandyrmasy – olar «öz ýurtlarynda ýaşaýarlar, ýöne gelmişekler ýaly» we dünýäde edil bedendäki jan ýaly – ýygy-ýygydan sitata getirilýär.",
+    "Hatyň özeninde (9-njy bap) Mesihiň günäliler üçin ölümi hakdaky iň aýdyň irki sözleriň biri bar: Hudaý «Öz Ogluny biziň üçin töleg edip, Mukaddes Bolany kanun bozanlar üçin berdi… Eý, süýji çalyşma!… goý, köpleriň erbetligi ýeke-täk Dogruçylda gizlensin, Biriniň dogruçyllygy köp kanun bozanlary aklasyn!» Soňky iki bap (11-nji we 12-nji) ýazuw usuly boýunça tapawutlanýar we başga bir eserden goşulan bolmagy mümkin."
+   ],
+   "trad": "Irki ýygnak; awtory belli däl",
+   "onsite": "Diognete hat, <cite>Ante-Nicene Fathers</cite> terjimesinde",
+   "read": "Diognete hat (iňlis dilinde), onda sitata getirilen Mukaddes Ýazgy parçalary bilen"
+  },
+  "cyprian": {
+   "name": "Karfagenli Kiprian",
+   "years": "takm. 200–258",
+   "lt": "Karfagenli Kiprianyň hatlary",
+   "blurb": "Demirgazyk Afrikadaky Karfageniň imany üçin öldürilen ýepiskopy. Desiniň döwründäki yzarlamalar we ondan soňky jedeller wagtynda ýazan hatlary, özüne ýazylan hatlar bilen bile, <cite>Ante-Nicene Fathers</cite> terjimesinde (1886).",
+   "lede": "Desiniň yzarlamalary döwründe Karfageniň ýepiskopy; ýygnagyna hatlar arkaly ýolbaşçylyk etdi we imany üçin öldürildi.",
+   "alt": "Karfagenli Kiprianyň freskasy",
+   "cap": "Karfagenli Kiprian, Kiprdäki Lagudera obasynyň Panagia tou Arakos ybadathanasynyň freskasy, 1192.",
+   "body": [
+    "Tassiý Sesiliý Kiprian Demirgazyk Afrikadaky Karfagende ritorikadan sapak berýän baý mugallymdy. Orta ýaşlarynda, takmynan 246-njy ýylda, imana gelip, ol mal-mülküniň köp bölegini garyplara paýlady we soňra imana gelşi hakda dosty Donata ýazan hatynda gürrüň berdi. Iki-üç ýylyň içinde ol Karfageniň ýepiskopy saýlandy.",
+    "250-nji ýylda imperator Desiý ähli raýatlara hudaýlara gurban bermegi buýranda, Kiprian gizlendi we ýygnagyny hatlar arkaly dolandyrdy; käbirleri muny oňa günä bildi. Köp mesihiler gurban beripdi ýa-da gurban berdi diýen güwänama satyn alypdy. Hatlaryndan görnüşi ýaly, ol Rim ýepiskopy Korneliý we Afrika ýepiskoplarynyň geňeşleri bilen bile şeýle «ýykylan» mesihileri toba edenlerinden soň nähili yzyna kabul edip boljakdygyny çözdi. Ol olary derrew yzyna kabul etmek isleýänlere-de, olary asla kabul etmejek bolýan Nowasianyň berk toparyna-da garşy durdy. Onuň <cite>On the Unity of the Church</cite> («Ýygnagyň birligi hakda») atly eseri şu göreşe degişlidir.",
+    "Soňra ol Rim ýepiskopy Stefan bilen düýpli oňuşmady: ýygnakdan daşarda azgyn taglymatçylaryň beren suwa çümdürişi suwa çümdüriş däl diýip hasaplady. Walerianyň döwründäki yzarlamada ol Kurubise sürgün edildi, soňra 258-nji ýylyň 14-nji sentýabrynda Karfageniň golaýynda kellesi alyndy. Ol Karfageniň imany üçin öldürilen ilkinji ýepiskopy boldy. Onuň diýakony Pontiý onuň ömri hakda gürrüň ýazdy."
+   ],
+   "trad": "Demirgazyk Afrikadaky irki latyn ýygnagy (katolik, prawoslaw we protestant mesihileri hormatlaýar)",
+   "onsite": "Hatlary, özüne ýazylan hatlar bilen bile, <cite>Ante-Nicene Fathers</cite> terjimesinde (1886)",
+   "read": "Kiprianyň hatlary (iňlis dilinde), olarda sitata getirilen Mukaddes Ýazgy parçalary bilen"
+  },
+  "athanasius": {
+   "name": "Aleksandriýaly Afanasiý",
+   "years": "takm. 296–373",
+   "lt": "Aleksandriýaly Afanasiniň hatlary",
+   "blurb": "Aleksandriýanyň ýepiskopy, Nikeýa ynanjynyň goragçysy (Afanasiý). Müsür ýygnaklaryna ýazan Baýram (Pasha) hatlary we şahsy hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1892).",
+   "lede": "Aleksandriýanyň ýepiskopy; ömrüni Mesihiň doly Hudaýdygyny arianlardan goramaga bagyş etdi we şonuň üçin bäş gezek sürgün edildi.",
+   "alt": "Aleksandriýaly Afanasiniň ikonasy",
+   "cap": "Aleksandriýaly Afanasiý, ikona.",
+   "body": [
+    "Ýaş diýakonka Afanasiý öz ýepiskopy Aleksandr bilen 325-nji ýyldaky Nikeýa geňeşine gitdi; ol geňeş Ariniň Hudaýyň Ogly ýaradylandyr diýen taglymatyny ýazgardy. Üç ýyldan soň ol Aleksandryň ýerine Aleksandriýanyň ýepiskopy boldy we soňky kyrk bäş ýylyň dowamynda Oguluň «Ata bilen bir düýpdendigi» hakdaky Nikeýa ynanjyny gorady.",
+    "Onuň tutanýerliligi oňa ýygnakda-da, köşkde-de duşman döretdi. Ony imperatorlar Konstantiniň, Konstansiniň, Ýulianyň we Walentiň döwründe bäş gezek ýepiskoplyk ornundan kowdular, ol takmynan on ýedi ýyly sürgünde geçirdi, bir gezek Müsür çölüniň monahlarynyň arasynda gizlendi. Arianlara garşy eserlerinden başga-da, ol <cite>On the Incarnation of the Word</cite> («Sözüň ten bolmagy hakda») we terkidünýä Antoniý hakda <cite>Life of Antony</cite> («Antoniniň ömri») atly kitaplary ýazdy.",
+    "Her ýyl Aleksandriýanyň ýepiskopy Müsür ýygnaklaryna Pasha baýramynyň we ondan öňki Uly orazanyň senesini yglan edýän hat iberýärdi. Afanasiniň Baýram hatlary bölekleýin saklanyp galdy. 367-nji ýyldaky otuz dokuzynjy hatynda Mukaddes Ýazgynyň kitaplary sanalýar: onuň Täze Ähti edil bizdäki ýigrimi ýedi kitapdyr, bu şeýle sanaw berýän belli çeşmeleriň iň irkisidir. Köne Ähtine bolsa apokrifler girmeýär, olary ol diňe okamak üçin maslahat berýär."
+   ],
+   "trad": "Irki grek ýygnagy (prawoslaw, katolik we protestant mesihileri hormatlaýar)",
+   "onsite": "Baýram hatlary we şahsy hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1892)",
+   "read": "Afanasiniň Baýram hatlary we şahsy hatlary (iňlis dilinde), olarda sitata getirilen Mukaddes Ýazgy parçalary bilen"
+  },
+  "basil": {
+   "name": "Kaýsariýaly Wasiliý",
+   "years": "takm. 330–379",
+   "lt": "Kaýsariýaly Wasiliniň hatlary",
+   "blurb": "Kappadokiýadaky Kaýsariýanyň Beýik Wasiliý diýlip atlandyrylýan ýepiskopy. Hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895).",
+   "lede": "Kappadokiýadaky Kaýsariýanyň ýepiskopy, Nikeýa ynanjynyň goragçysy we uly haýyr-sahawat edarasyny esaslandyryjy; Beýik Wasiliý diýlip atlandyrylýar.",
+   "alt": "Beýik Wasiliniň mozaikasy",
+   "cap": "Beýik Wasiliý, Kiýewdäki Mukaddes Sofiýa soborynyň mozaikasy, XI asyr.",
+   "body": [
+    "Wasiliý Kappadokiýadaky Kaýsariýada mesihi maşgalada doguldy; onuň enesi Makrina, aýal dogany Makrina we inisi Nissaly Grigoriý – hemmesi ýygnakda ýatlanylýar. Ol Konstantinopolda we Afinada okady; Afinada onuň iň ýakyn dosty Nazianzly Grigoriý boldy. Takmynan 357-nji ýylda ol suwa çümdürildi, ritorika mugallymy kärinden ýüz öwürdi we Müsüriň hem Siriýanyň monahlaryna baryp görenden soň, Pontda doga we zähmet bilen ýaşady. Onuň bilelikde ýaşamak hakdaky düzgünleri Gündogar ýygnagynyň monastyrlaryny kemala getirdi.",
+    "Kaýsariýada presbiter bellenilip, ol 370-nji ýylda şol şäheriň ýepiskopy boldy. Ol arianlary goldaýan imperator Walente garşy durdy we Nikeýa ynanjyny saklaýan ýygnaklary birleşdirmäge çalyşdy. Onuň <cite>On the Holy Spirit</cite> («Mukaddes Ruh hakda») kitaby Ruhuň doly Hudaýdygyny goraýar. Şäheriň daşynda ol hassahanadan, garyplar öýünden we ýolagçylar üçin myhmanhanadan ybarat uly toplum gurdy; halk oňa Wasiliada diýdi.",
+    "Ol 379-njy ýylda, elli ýaş töwereginde, ysgyndan gaçyp aradan çykdy; iki ýyldan soň Konstantinopol geňeşi onuň goran ynanjyny tassyklady. Onuň üç ýüzden gowrak haty dostlukdan we ýygnak işlerinden başlap, ýaş dosty Amfilohiýe ýygnak düzgün-nyzamy hakda ýazan «kanoniki» hatlaryna çenli dürli mowzuklary öz içine alýar."
+   ],
+   "trad": "Irki grek ýygnagy (prawoslaw, katolik we protestant mesihileri hormatlaýar)",
+   "onsite": "Hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895)",
+   "read": "Wasiliniň hatlary (iňlis dilinde), olarda sitata getirilen Mukaddes Ýazgy parçalary bilen"
+  },
+  "ambrose": {
+   "name": "Milanly Amwrosiý",
+   "years": "takm. 339–397",
+   "lt": "Milanly Amwrosiniň hatlary",
+   "blurb": "Awgustini suwa çümdüren Milan ýepiskopy (Amwrosiý). Ýeňiş gurbanlyk sypasy, Milanyň bazilikalary we imperator Feodosiý hakdaky saýlanan hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1896).",
+   "lede": "Halkyň talaby bilen Milanyň ýepiskopy bolan häkim, Awgustini suwa çümdüren gorkusyz wagyzçy.",
+   "alt": "Amwrosiniň mozaikasy",
+   "cap": "Amwrosiý, Milandaky Sant’Ambrogio ybadathanasynyň San Vittore in Ciel d’Oro kapellasyndaky giçki antik döwrüň mozaikasy.",
+   "body": [
+    "Amwrosiý Trirde doguldy; kakasy ol ýerde imperatoryň Galliýadaky prefektidi. Ol Rimde döwlet gullugyna taýýarlandy. Takmynan 370-nji ýylda ol merkezi Milan bolan welaýatyň häkimi boldy. 374-nji ýylda arian ýepiskopy Awksentiý ölende, Amwrosiý jedelli saýlawda asudalygy saklamak üçin ybadathana bardy, halk bolsa onuň ýepiskop bolmagyny talap etdi. Ol entek diňe katehumendi, ýagny suwa çümdürilmäge taýýarlanýardy; bir hepdäniň içinde ol suwa çümdürildi we ýepiskop bellenildi.",
+    "Ol Mukaddes Ýazgyny we grek teologlaryny öwrenmäge girişdi we güýçli wagyzçy boldy. Ol butparaz senator Simmahyň Ýeňiş gurbanlyk sypasyny Senat binasyna gaýtarmak hakdaky haýyşyna garşy çykdy (384), imperatrisa Ýustina Milanda arianlar üçin ybadathana talap edende, oňa ret jogabyny berdi (386) we halk ybadathanany elinde saklap durka, olara özüniň ýazan gimnlerini aýtdyrdy. 390-njy ýylda ol imperator Feodosini Tessalonikadaky gyrgynçylyk üçin halk öňünde toba edýänçä Rebbiň agşam naharyna goýbermedi.",
+    "Milana ritorika mugallymy bolup gelen Awgustini onuň wagyzlary imana çekdi we Amwrosiý ony 387-nji ýylyň Pasha baýramynda suwa çümdürdi. Ol 397-nji ýylda aradan çykdy."
+   ],
+   "trad": "Irki latyn ýygnagy (katolik, prawoslaw we protestant mesihileri hormatlaýar)",
+   "onsite": "Saýlanan hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1896)",
+   "read": "Amwrosiniň hatlary (iňlis dilinde), olarda sitata getirilen Mukaddes Ýazgy parçalary bilen"
+  },
+  "jerome": {
+   "name": "Ieronim",
+   "years": "takm. 347–420",
+   "lt": "Ieronimiň hatlary",
+   "blurb": "Beýtlehemde ýaşan alym, Mukaddes Kitaby latyn diline terjime eden. Hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1893).",
+   "lede": "Alym, Mukaddes Kitaby latyn diline terjime eden; onuň Wulgatasy müň ýyllap Günbatar ýygnagynyň Mukaddes Kitaby boldy.",
+   "alt": "Ieronimiň suraty",
+   "cap": "Ieronim, Francisco de Zurbarán-yň çeken suratynyň bölegi, takmynan 1640–1645.",
+   "body": [
+    "Ýewsewiý Ieronim Dalmatiýanyň serhedine golaý Stridonda doguldy, Rimde okady we şol ýerde suwa çümdürildi. Demirgazyk Italiýadaky asketleriň arasynda birnäçe ýyl bolandan soň, ol Siriýa çölünde terkidünýä bolup ýaşady we ol ýerde mesihi bolan bir ýahudydan ýewreý dilini öwrenip başlady. Ol Antiohiýada presbiter bellenildi.",
+    "382-nji ýyldan 385-nji ýyla çenli ol Rim ýepiskopy Damasyň kätibi boldy; Damas ondan latynça Hoş Habarlary gözden geçirip düzetmegi haýyş etdi. Rimde ol takwa aýallaryň bir toparyna Mukaddes Ýazgyny öwretdi, olaryň arasynda dul aýal Paula we onuň gyzy Ýewstohiýa bardy. Ol 385-nji ýylda Rimden gidende, olar onuň yzyndan gitdiler we Beýtlehemde monastyrlar esaslandyrdylar; Ieronim ömrüniň galan bölegini şol ýerde geçirdi.",
+    "Ol ýerde ol Köne Ähtiň köp bölegini grekçe Septuagintadan däl-de, göni ýewreýçeden terjime etdi we Mukaddes Kitabyň köp kitaplaryna düşündiriş ýazdy; onuň eseri latynça Wulgatanyň özeni boldy. Ol «Mukaddes Ýazgyny bilmezlik Mesihi bilmezlikdir» diýip ýazdy. Ol bilimli we wepaly, galamy ýiti we gahary çalt adamdy. Hatlary munuň ikisini-de görkezýär: köne dosty Rufin bilen Origen hakdaky dawasynda we Awgustin bilen uzaga çeken, kämahal tikenekli hat alşyşynda. Ol 420-nji ýylda Beýtlehemde aradan çykdy."
+   ],
+   "trad": "Irki latyn ýygnagy (katolik, prawoslaw we protestant mesihileri hormatlaýar)",
+   "onsite": "Hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1893)",
+   "read": "Ieronimiň hatlary (iňlis dilinde), olarda sitata getirilen Mukaddes Ýazgy parçalary bilen"
+  },
+  "leo": {
+   "name": "Beýik Lew",
+   "years": "461-nji ýylda öldi",
+   "lt": "Beýik Lewiň hatlary",
+   "blurb": "Rimiň ýepiskopy. Onuň Mesihiň şahsyýeti hakdaky haty, «Tomos», Halkidon geňeşi tarapyndan kabul edildi. Saýlanan hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895).",
+   "lede": "440-njy ýyldan 461-nji ýyla çenli Rimiň ýepiskopy; onuň Mesihiň şahsyýeti hakdaky haty Halkidon geňeşi tarapyndan kabul edildi.",
+   "alt": "Rim papasy Beýik Lewiň suraty",
+   "cap": "Beýik Lew, Kiçi Francisco de Herrera-nyň çeken suraty, XVII asyr (Prado muzeýi, Madrid).",
+   "body": [
+    "Lewiň ýaşlygy hakda az zat belli. Rim ýygnagynyň diýakonyka oňa eýýäm möhüm işler ynanylýardy we 440-njy ýylda, ol tabşyryk bilen Galliýada bolan mahaly, Rimiň ýepiskopy saýlandy.",
+    "Konstantinopolly Ýewtihiý ten bolandan soň Mesihiň diňe bir tebigaty bardy diýip öwredende, Lew Konstantinopolyň ýepiskopy Flawiana <cite>Tome</cite> («Tomos») diýlip tanalýan hatyny ýazdy (449). Ol hat Isa Mesihiň ýeke-täk şahsyýetinde doly hudaýlyk tebigatynyň we doly ynsan tebigatynyň garyşman we bölünmän birleşendigini öwredýär. 451-nji ýylda Halkidon geňeşi ony hakyky iman hökmünde kabul etdi we şondan bäri bu taglymaty Gündogaryň hem Günbataryň ýygnaklarynyň köpüsi saklap gelýär.",
+    "452-nji ýylda ol ilçiler bilen bile Demirgazyk Italiýada hunlaryň patyşasy Attilanyň öňüne bardy we Attila yzyna gaýtdy. 455-nji ýylda wandallar Rimi alanda, Lew olaryň patyşasy Geýzerihi şäheri ýakmazlyga we halky gyrmazlyga yrdy. Ol Rim ýepiskopy Petrusyň ygtyýary bilen gürleýär diýen garaýşy berk saklady; bu talap soňky papalygy kemala getirdi. Wagyzlary we hatlary onuň düşnükli gürleýän, ünsli wagyzçy bolandygyny görkezýär."
+   ],
+   "trad": "Irki latyn ýygnagy (katolik we prawoslaw mesihileri hormatlaýar; onuň Mesih hakdaky taglymatyny protestantlar hem kabul edýär)",
+   "onsite": "Saýlanan hatlary, özüne ýazylan hatlar bilen bile, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895)",
+   "read": "Lewiň hatlary (iňlis dilinde), olarda sitata getirilen Mukaddes Ýazgy parçalary bilen"
+  },
+  "gregory": {
+   "name": "Beýik Grigoriý",
+   "years": "takm. 540–604",
+   "lt": "Beýik Grigoriniň hatlary",
+   "blurb": "Iňlislere hoş habarçylary iberen Rim ýepiskopy. «Registr» toplumyndan saýlanan hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895–1898).",
+   "lede": "590-njy ýyldan 604-nji ýyla çenli Rimiň ýepiskopy; özüne «Hudaýyň gullarynyň guly» diýdi we iňlislere hoş habarçylary iberdi.",
+   "alt": "Golýazmadaky Beýik Grigoriniň miniatýurasy",
+   "cap": "Beýik Grigoriý, golýazmadaky miniatýura, XII asyr (Due şäher kitaphanasy).",
+   "body": [
+    "Grigoriý Rimiň asylzada maşgalasyndandy we takmynan 573-nji ýylda şäheriň prefekti boldy. Köp wagt geçmänkä ol döwlet gullugyny taşlady, Seliý depesindäki maşgala öýüni monastyra öwürdi we monah boldy. Rim ýepiskopy ony öz wekili hökmünde Konstantinopoldaky imperator köşgüne iberdi, ol ýerde ol birnäçe ýyl boldy.",
+    "590-njy ýylda, Rimde mergi ýaýran mahaly, ol ýepiskop saýlandy. Italiýa langobardlar bilen bolan uruşdan weýran bolupdy, şonuň üçin Grigoriýe şäheri iýmit bilen üpjün etmek, ýygnagyň Sisiliýadaky we başga ýerlerdäki mülklerini dolandyrmak, ýesirleri töleg töläp boşatmak we ýaraşyk baglaşmak galdy. Ol özüne «Hudaýyň gullarynyň guly» diýýärdi. 596-njy ýylda ol monah Awgustini ýoldaşlary bilen iňlislere wagyz etmäge iberdi, hatlarynda olara amaly maslahatlar berýär.",
+    "Onuň pastoryň borçlary hakdaky <cite>Pastoral Rule</cite> («Pastorlyk düzgüni») kitabyny ýygnak hyzmatçylary asyrlar boýy okadylar; ol Eýýup kitaby hakda hem ýazdy, Hoş Habarlar we Ezekiýel boýunça wagyz etdi. «Registr» toplumynda onuň 850 töweregi haty saklanyp galdy; olar işi köp pastoryň we dolandyryjynyň gündelik zähmetini görkezýär. Ol 604-nji ýylda aradan çykdy."
+   ],
+   "trad": "Latyn ýygnagy (katolik we prawoslaw mesihileri hormatlaýar, köp protestantlar hem sarpa goýýar)",
+   "onsite": "«Registr» toplumyndan saýlanan hatlary, <cite>Nicene and Post-Nicene Fathers</cite> terjimesinde (1895–1898)",
+   "read": "Grigoriniň hatlary (iňlis dilinde), olarda sitata getirilen Mukaddes Ýazgy parçalary bilen"
+  }
+ }
+}

@@ -687,7 +687,11 @@ async function loadHomeFacts() {
   catch (e) { if (existsSync(henryFile)) henry = JSON.parse(await readFile(henryFile, 'utf8')); else console.log('Home notice: translated Henry unavailable (' + e.message + ')'); }
   const natc = app.slice(app.indexOf('var NATC = ['), app.indexOf('\n  ];', app.indexOf('var NATC = [')));
   for (const m of natc.matchAll(/name: "([^"]+)"[^\n]*?lang: "([^"]+)"/g)) comms.push({ lang: m[2], name: m[1] });
-  HOME_FACTS = { words, bibles, emails, comms, henry };
+  // Open-licensed notes (OPEN_NC in app.js) and Bible dictionaries (DICTL in search.js) in the site's languages
+  const literal = (src, start) => { const i = src.indexOf(start); return i < 0 ? {} : new Function('return ' + src.slice(i + start.length, src.indexOf('};', i) + 1))(); };
+  for (const o of Object.values(literal(app, 'var OPEN_NC = '))) for (const [l, name] of Object.entries(o.n)) comms.push({ lang: l, name, exact: true });
+  const dicts = literal(await readFile(join(ROOT, 'study', 'search.js'), 'utf8'), 'var DICTL = ');
+  HOME_FACTS = { words, bibles, emails, comms, henry, dicts };
 }
 
 const allTranslated = (all, lang) => all.length > 0 && all.every((l) => l.tr && l.tr[lang]);
@@ -708,11 +712,13 @@ function homeNotice(lang, all) {
   const translated = Object.values(TRANSLATED[lang] || {}).reduce((a, n) => a + n, 0);
   if (native) here.push(fmt(N.sermonsHere, num(native)));
   if (translated) here.push(fmt(N.sermonsTr, num(translated)));
-  const own = HOME_FACTS.comms.filter((c) => c.lang === base);
+  const own = HOME_FACTS.comms.filter((c) => c.lang === base ? !(c.exact && lang === 'zh-TW') : c.lang === lang);
   const HB = { genesis: ['Genesis', 50], matthew: ['Matthew', 28], romans: ['Romans', 16], john: ['John', 21] }, mh = HOME_FACTS.henry[lang] || HOME_FACTS.henry[base] || {};
   const books = Object.keys(HB).filter((b) => (mh[b] || []).length >= HB[b][1]).map((b) => trPassage(lang, HB[b][0]));
   const names = own.map((c) => c.name).concat(books.length ? [`Matthew Henry (${books.join(', ')})`] : []);
   if (names.length) here.push(fmt(N.comm, names.join('; ')));
+  const dict = HOME_FACTS.dicts[lang === 'pt-PT' ? 'pt' : lang];
+  if (dict) here.push(dict);
   // glosses under the interlinear and the Strong's dictionary, both in the language (Dec 25, 2026)
   const wordHelps = /^(am|ar|bn|de|es|fr|ha|hi|ht|it|ko|ln|my|nl|pl|pt|ru|sw|ta|te|tl|ug|uk|vi|yo|zh)$/.test(base);
   if (wordHelps) here.push(N.wordsEn);

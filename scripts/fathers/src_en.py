@@ -1,0 +1,28 @@
+# The twelve early-church writers added to the Sermons hubs (English source for every translation).
+F = [
+ dict(id='clement', idx='clement', count=2, kind='writings', name='Clement of Rome', years='died c. 100',
+  blurb='A leader of the church at Rome at the end of the first century. The letter of the Roman church to the church at Corinth that bears his name (about A.D. 96), and the early sermon long called his “Second Epistle”, in the <cite>Ante-Nicene Fathers</cite> translation.'),
+ dict(id='ignatius-antioch', idx='ignatius-antioch', count=7, kind='letters', name='Ignatius of Antioch', years='died c. 110',
+  blurb='Bishop of Antioch in Syria. The seven letters he wrote while being taken to Rome to die for his faith, in the shorter Greek form, in the <cite>Ante-Nicene Fathers</cite> translation.'),
+ dict(id='polycarp', idx='polycarp', count=2, kind='writings', name='Polycarp of Smyrna', years='c. 69–155',
+  blurb='Bishop of Smyrna, who had been taught by apostles. His letter to the Philippians, and the letter of the church at Smyrna on his martyrdom, in the <cite>Ante-Nicene Fathers</cite> translation.'),
+ dict(id='barnabas', idx='barnabas', count=1, kind='letters', name='The Epistle of Barnabas', years='c. 70–135',
+  blurb='An early Christian letter by an unknown writer, long ascribed to Paul’s companion Barnabas, that reads the Old Testament as a book about Christ. In the <cite>Ante-Nicene Fathers</cite> translation.'),
+ dict(id='diognetus', idx='diognetus', count=1, kind='letters', name='The Epistle to Diognetus', years='2nd century',
+  blurb='An anonymous early defense of the Christian faith, written to an inquirer named Diognetus. In the <cite>Ante-Nicene Fathers</cite> translation.'),
+ dict(id='cyprian', idx='cyprian-letters', count=82, kind='letters', name='Cyprian of Carthage', years='c. 200–258',
+  blurb='Bishop of Carthage in North Africa, who died a martyr. His letters from the persecution under Decius and the controversies that followed, with letters written to him, in the <cite>Ante-Nicene Fathers</cite> translation (1886).'),
+ dict(id='athanasius', idx='athanasius-letters', count=48, kind='letters', name='Athanasius of Alexandria', years='c. 296–373',
+  blurb='Bishop of Alexandria and defender of the Nicene faith. His Festal (Easter) Letters to the churches of Egypt and his personal letters, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1892).'),
+ dict(id='basil', idx='basil-letters', count=324, kind='letters', name='Basil of Caesarea', years='c. 330–379',
+  blurb='Bishop of Caesarea in Cappadocia, called Basil the Great. His letters, with letters written to him, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1895).'),
+ dict(id='ambrose', idx='ambrose-letters', count=14, kind='letters', name='Ambrose of Milan', years='c. 339–397',
+  blurb='Bishop of Milan, who baptized Augustine. A selection of his letters, on the Altar of Victory, the basilicas of Milan and the emperor Theodosius, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1896).'),
+ dict(id='jerome', idx='jerome-letters', count=98, kind='letters', name='Jerome', years='c. 347–420',
+  blurb='Scholar and translator of the Bible into Latin, who lived at Bethlehem. His letters, with letters written to him, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1893).'),
+ dict(id='leo', idx='leo-letters', count=73, kind='letters', name='Leo the Great', years='died 461',
+  blurb='Bishop of Rome, whose letter on the person of Christ, his Tome, was received by the Council of Chalcedon. A selection of his letters, with letters written to him, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1895).'),
+ dict(id='gregory', idx='gregory-letters', count=419, kind='letters', name='Gregory the Great', years='c. 540–604',
+  blurb='Bishop of Rome, who sent the mission to the English. A selection of his letters from the Register, in the <cite>Nicene and Post-Nicene Fathers</cite> translation (1895–1898).'),
+]
+AUG_LETTERS = dict(idx='augustine-letters', count=159)

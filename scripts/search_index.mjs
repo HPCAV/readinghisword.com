@@ -184,6 +184,23 @@ function sermonBy(j, id) {
   const k = id.split("-")[0], n = +(/-(\d+)$/.exec(id) || [])[1];
   return [(j.p || {})[k], (j.n || {})[id] || (k === "spurgeon" && n && j.no ? j.no.replace("{0}", n) : "")].filter(Boolean).join(" · ");
 }
+function dictSection(code, low, finish, add) {
+  // Bible dictionaries in that language: data/dict/d-<lang>/ and, in Russian, Nikifor's (nik). Title words count most.
+  {
+    const p = new Postings("d"), docs = [];
+    for (const src of [...(code === "ru" ? ["nik"] : []), "d-" + low]) {
+      const g = `${DATA}/dict/${src}/index.json`, files = {}; if (!fs.existsSync(g)) continue;
+      for (const [id, title] of readJ(g)) {
+        const n = Math.floor(id / 100); files[n] = files[n] || readJ(`${DATA}/dict/${src}/${n}.json`);
+        const e = files[n][id]; if (!e) continue;
+        const body = plain(e.html.replace(/<p class="lic">.*?<\/p>/gs, " ").replace(/<\/(p|li|h\d|td)>/g, " ")).replace(/\s+/g, " ").trim();
+        add(p, docs.length, termSet(String(title)), termSet(body.slice(0, 1500)));
+        docs.push([src + ":" + id, String(title), body.length > 160 ? body.slice(0, 160).replace(/\s+\S*$/, "") + " …" : body]);
+      }
+    }
+    if (docs.length) finish("dict-" + code, p, docs);
+  }
+}
 function langSections(code) {
   const low = code.toLowerCase(), sec = SEC[code] = [], opt = { chunk: CHUNK, cjk: CJK.has(code) ? 1 : 0 };
   const finish = (name, p, docs) => { p.docs = docs.length; sizes[name] = p.write(name, opt, 0.5); sizes[name].bytes += writeDocs(name, docs); sec.push(name.slice(0, name.indexOf("-"))); };
@@ -218,6 +235,7 @@ function langSections(code) {
     }));
     finish("henry-" + code, p, docs);
   }
+  dictSection(code, low, finish, add);
   f = `${DATA}/topics/nave/${code}/index.json`;
   if (fs.existsSync(f)) {
     const p = new Postings("d"), docs = [], files = {}, idx = readJ(f);
@@ -312,6 +330,19 @@ if (on("lessons")) {
   p.docs = list.length;
   console.log(`lessons: ${list.length} listed, ${withText} with outline text`);
   sizes.lessons = p.write("lessons", { chunk: CHUNK }); sizes.lessons.bytes += writeDocs("lessons", docs);
+}
+
+// "dicts": only the dictionaries, added to the manifest that is there (OUTDIR/manifest.json)
+if (want.has("dicts")) {
+  const man = readJ(OUT + "/manifest.json");
+  for (const code of Object.keys(man.langs)) {
+    const opt = { chunk: CHUNK, cjk: CJK.has(code) ? 1 : 0 };
+    dictSection(code, code.toLowerCase(), (name, p, docs) => { p.docs = docs.length; p.write(name, opt, 0.5); writeDocs(name, docs); const L = man.langs[code]; L.sec = [...new Set([...(L.sec || []), "dict"])]; console.log(name, docs.length); },
+      (p, i, tt, bt) => { for (const x of new Set([...tt, ...bt])) p.add(x, i * 2 + (tt.has(x) ? 1 : 0)); });
+  }
+  man.v = new Date().toISOString().slice(0, 10);
+  writeJ(OUT + "/manifest.json", man);
+  process.exit(0);
 }
 
 /* ---------- the top-level manifest ---------- */

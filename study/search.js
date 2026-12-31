@@ -597,6 +597,8 @@
   }
 
   /* ---------- run a search ---------- */
+  // Bible dictionaries in the reader's language (data/dict/d-<lang>/ and, in Russian, nik), Dec 30, 2026
+  var DICTL = { ar: "قاموس الكتاب المقدس", fr: "Dictionnaire biblique", es: "Diccionario bíblico", pt: "Dicionário bíblico", hi: "बाइबल शब्दकोश", sw: "Kamusi ya Biblia", ru: "Библейский словарь", "zh-TW": "聖經詞典", zh: "圣经词典", nl: "Bijbels woordenboek", vi: "Từ điển Kinh Thánh", tl: "Diksiyonaryo ng Biblia", bn: "বাইবেল অভিধান", uk: "Біблійний словник" };
   function langSection() {
     var sel = $("sr-lang"); return sel && sel.value ? sel.value : "";
   }
@@ -631,6 +633,7 @@
       if (has.indexOf("lessons") >= 0) own.push({ id: "ls-" + lang, title: t2(S.secLessons), run: "lessons-" + lang, l: 1 });
       if (has.indexOf("henry") >= 0) own.push({ id: "mh-" + lang, title: t2(who("henry", "Matthew Henry")), run: "henry-" + lang, l: 1 });
       if (has.indexOf("sermons") >= 0) own.push({ id: "sm-" + lang, title: t2(S.secSermons), run: "sermons-" + lang, l: 1 });
+      if (has.indexOf("dict") >= 0) own.push({ id: "dc-" + lang, title: DICTL[lang] || langName(lang), run: "dict-" + lang, l: 1 });
       if (has.indexOf("nave") >= 0) own.push({ id: "nv-" + lang, title: t2(S.secTopics), run: "nave-" + lang, l: 1 });
     }
     var eng = L && UI !== "en" ? function (t) { return t + " · " + langName("en"); } : function (t) { return t; };
@@ -672,6 +675,9 @@
         if (x.run.indexOf("sermons-") === 0) return renderDocs(x.run, s, res, mt, token, function (e) {
           return "<a class=\"sr-ref\" href=\"" + esc(e[1]) + "\">" + highlight(e[0], mt).html + "</a><div class=\"sr-meta\">" + esc(e[2]) + "</div>";
         });
+        if (x.run.indexOf("dict-") === 0) return renderDocs(x.run, s, res, mt, token, function (e) {
+          return "<a class=\"sr-ref\" href=\"?d=" + esc(e[0]) + "\">" + highlight(e[1], mt).html + "</a>" + (e[2] ? "<div class=\"sr-text\" dir=\"auto\">" + excerpt(e[2], mt, 200) + "</div>" : "");
+        });
         if (x.run.indexOf("nave-") === 0) return renderDocs(x.run, s, res, mt, token, function (e) {
           return "<a class=\"sr-ref\" href=\"?t=nave:" + esc(e[0]) + "\">" + highlight(e[1], mt).html + "</a>" + (e[2] ? "<div class=\"sr-text\">" + excerpt(e[2], mt, 200) + "</div>" : "");
         });
@@ -703,25 +709,25 @@
   }
 
   /* ---------- the dictionary and topic viewers (?d=easton:<slug>, ?t=nave:<slug>) ---------- */
-  function linkRefs(frag) {
+  function linkRefs(frag, src) {
     frag.content.querySelectorAll("a.ref[data-r]").forEach(function (a) { var h = parseRef(a.getAttribute("data-r")); if (h) a.setAttribute("href", h); });
-    frag.content.querySelectorAll("a.dict[data-d], a[data-d]").forEach(function (a) { a.setAttribute("href", "?d=easton:" + encodeURIComponent(a.getAttribute("data-d"))); });
+    frag.content.querySelectorAll("a.dict[data-d], a[data-d]").forEach(function (a) { a.setAttribute("href", "?d=" + (a.getAttribute("data-src") || src || "easton") + ":" + encodeURIComponent(a.getAttribute("data-d"))); });
   }
-  function viewer(kind, slug) {
+  function viewer(kind, slug, src) {
     var main = $("sr-view"), back = "<p class=\"crumbs\"><a href=\"search.html\" onclick=\"if(history.length>1&&document.referrer.indexOf('search.html')>=0){history.back();return false}\">" + esc(S.backToSearch) + "</a></p>";
     $("sr-search").hidden = true; main.hidden = false; main.innerHTML = back + "<p class=\"loading\">…</p>";
     var letter = slug.charAt(0).toLowerCase();
-    var file = kind === "d" ? "data/dict/easton/" + letter + ".json" : "data/topics/nave/" + letter + ".json";
+    var file = src ? "data/dict/" + src + "/" + Math.floor(+slug / 100) + ".json" : kind === "d" ? "data/dict/easton/" + letter + ".json" : "data/topics/nave/" + letter + ".json";
     var trFile = kind === "t" && M.langs[UI] && (M.langs[UI].sec || []).indexOf("nave") >= 0 ? getJSON("data/topics/nave/" + UI + "/" + letter + ".json").catch(function () { return null; }) : Promise.resolve(null);
     Promise.all([getJSON(file), trFile]).then(function (two) {
       var all = two[0], tr = two[1], e = all[slug];
       if (!e) { main.innerHTML = back + "<p>" + esc(S.notFound) + "</p>"; return; }
-      document.title = e.h + " — Reading His Word";
+      document.title = e.h + " — " + ((PG.d && PG.d.nav.brand) || "Reading His Word");
       var html = back + "<h1>" + esc(e.h) + "</h1>";
       if (kind === "d") {
-        var t = clean(e.html); linkRefs(t);
+        var t = clean(e.html); linkRefs(t, src);
         var d = document.createElement("div"); d.appendChild(t.content);
-        html += "<div class=\"dict-body\">" + d.innerHTML + "</div><p class=\"note\">" + esc(S.dictCredit) + "</p>";
+        html += "<div class=\"dict-body\">" + d.innerHTML + "</div>" + (/^d-/.test(src || "") ? "" : "<p class=\"note\">" + esc(src === "nik" ? "Библейская энциклопедия архим. Никифора (1891–1892) · Общественное достояние" : S.dictCredit) + "</p>");
       } else {
         var tl = tr && tr[slug];
         if (tl) { html = back + "<h1>" + esc(tl.h || e.h) + "</h1><p class=\"note\" lang=\"en\">" + esc(e.h) + "</p>"; document.title = (tl.h || e.h) + " — " + ((PG.d && PG.d.nav.brand) || "Reading His Word"); }
@@ -746,6 +752,8 @@
       if (PG.d) document.title = S.title + " — " + PG.d.nav.brand;
       M = m; M.books.forEach(function (b) { BK[b[0]] = b; });
       var dv = qs.get("d"), tv = qs.get("t");
+      var nd = /^(nik|d-[a-z-]+):(\d+)$/.exec(dv || "");
+      if (nd) return viewer("d", nd[2], nd[1]);
       if (dv && /^easton:/.test(dv)) return viewer("d", dv.slice(7));
       if (tv && /^nave:/.test(tv)) return viewer("t", tv.slice(5));
       // the form

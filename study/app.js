@@ -294,6 +294,20 @@
     { id: "lop", name: "Лопухин. Толковая Библия", author: "А. П. Лопухин и др.", lang: "ru",
       license: "Общественное достояние (1904–1913)", natc: true }
   ];
+  /* [OPENRES] Open-licensed notes already published in these languages (Dick, Dec 30, 2026), converted by
+     scripts/open_resources.py: Aquifer Open Study Notes (adapted from Tyndale's), Biblica Study Notes, and Door43's notes and
+     questions. All CC BY-SA 4.0. "zh" is the Traditional text in Simplified characters. */
+  var OPEN_NC = {
+    aosn: { by: "Tyndale House Publishers · Mission Mutual", lic: "Aquifer Open Study Notes © 2026 Mission Mutual, adapted from Tyndale Open Study Notes © 2023 Tyndale House Publishers · CC BY-SA 4.0",
+      n: { ar: "ملاحظات دراسية (Aquifer)", fr: "Notes d’étude (Aquifer)", es: "Notas de estudio (Aquifer)", pt: "Notas de estudo (Aquifer)", hi: "अध्ययन टिप्पणियाँ (Aquifer)", sw: "Maelezo ya kujifunza (Aquifer)", ru: "Учебные примечания (Aquifer)", "zh-TW": "研讀註釋（Aquifer）", zh: "研读注释（Aquifer）" } },
+    bib: { by: "Biblica", lic: "Biblica Study Notes © 2023 Biblica, Inc. · CC BY-SA 4.0",
+      n: { ar: "ملاحظات دراسية (Biblica)", fr: "Notes d’étude (Biblica)", es: "Notas de estudio (Biblica)", pt: "Notas de estudo (Biblica)", hi: "अध्ययन टिप्पणियाँ (Biblica)", sw: "Maelezo ya kujifunza (Biblica)", ru: "Учебные примечания (Biblica)", nl: "Studieaantekeningen (Biblica)", "zh-TW": "研讀註釋（Biblica）", zh: "研读注释（Biblica）" } },
+    tn: { by: "Door43", lic: "translationNotes, translationQuestions, Door43 World Missions Community · CC BY-SA 4.0",
+      n: { ru: "Примечания и вопросы (Door43)", sw: "Maelezo na maswali (Door43)", tl: "Mga tala at tanong (Door43)", vi: "Ghi chú và câu hỏi (Door43)", bn: "টীকা ও প্রশ্ন (Door43)" } }
+  };
+  Object.keys(OPEN_NC).forEach(function (k) {
+    var o = OPEN_NC[k]; Object.keys(o.n).forEach(function (l) { NATC.push({ id: k + "-" + l.toLowerCase(), name: o.n[l], author: o.by, lang: l, license: o.lic, natc: true }); });
+  });
   function isNatc(cid) { return NATC.some(function (c) { return c.id === cid; }); }
   var natcIndex = {};
   function natcChapters(id, slug) {
@@ -301,7 +315,7 @@
     return natcIndex[id].then(function (ix) { return ix[slug] || []; });
   }
   function natcWanted() {
-    var ul = String(I18N.lang || "en").split("-")[0];
+    var ul = I18N.lang === "pt-PT" ? "pt" : String(I18N.lang || "en");
     return NATC.filter(function (c) { return c.lang === ul || state.comm === c.id; });
   }
   function natcMergeOne(ch, nc) {
@@ -2021,18 +2035,30 @@
      Nikifor's Bible Encyclopedia (Russian, 1891–1892, public domain), data/dict/nik/<n/100>.json. Its words are linked in
      the Synodal text where the article itself cites the verse (data/dict/nik/links/<book>.json, KJV numbering:
      [[word as printed, article, headword]]), and the "this verse" panel lists them. Only Russian readers load it. */
-  var NDICT = { ru: { src: "nik", tr: "SYN", label: "Словарь", lic: "Общественное достояние" } };
-  function ndict() { return NDICT[String(I18N.lang || "en").split("-")[0]] || null; }
-  function applyNatDictLinks() {
-    var nd = ndict(), bk = curBook(); if (!nd || !bk) return;
-    getX("data/dict/" + nd.src + "/links/" + bk.slug + ".json").then(function (L) {
+  /* [OPENRES] d-<lang>: open-licensed dictionaries in 14 languages (Dick, Dec 30, 2026; scripts/open_resources.py): Aquifer
+     Open Bible Dictionary (adapted from Tyndale's), Biblica key terms, translationWords. An entry with an empty word is an
+     article that cites the verse without a word to link. A language can have several, the first linked first. */
+  var NDICT = { ru: [{ src: "nik", tr: ["SYN"], label: "Словарь" }, { src: "d-ru", label: "Словарь" }] };
+  var NDLABEL = { ar: "قاموس الكتاب", fr: "Dictionnaire", es: "Diccionario", pt: "Dicionário", hi: "शब्दकोश", sw: "Kamusi", "zh-TW": "聖經詞典", zh: "圣经词典", nl: "Woordenboek", vi: "Từ điển", tl: "Diksiyonaryo", bn: "অভিধান", uk: "Словник" };
+  Object.keys(NDLABEL).forEach(function (l) { NDICT[l] = [{ src: "d-" + l.toLowerCase(), label: NDLABEL[l] }]; });
+  function ndicts() { return NDICT[I18N.lang === "pt-PT" ? "pt" : String(I18N.lang || "en")] || []; }
+  function applyNatDictLinks() { ndicts().reduce(function (p, nd) { return p.then(function () { return applyNatDict(nd); }); }, Promise.resolve()); }
+  function ndTrs(nd) {
+    if (nd.tr) return nd.tr;
+    var L = I18N.lang === "pt-PT" ? "pt" : String(I18N.lang || "en").split("-")[0];
+    return ((meta && meta.translations) || []).concat(LIVE).filter(function (t) { return t.lang === L; }).map(function (t) { return t.id; });
+  }
+  function applyNatDict(nd) {
+    var bk = curBook(); if (!bk) return;
+    return getX("data/dict/" + nd.src + "/links/" + bk.slug + ".json").then(function (L) {
       if (!L || curBook().slug !== bk.slug) return;
-      document.querySelectorAll('.prow [data-tr="' + nd.tr + '"], #curTexts [data-tr="' + nd.tr + '"]').forEach(function (el) {
-        if (el.dataset.ndl) return;
-        el.dataset.ndl = "1";
+      document.querySelectorAll(ndTrs(nd).map(function (t) { return '.prow [data-tr="' + t + '"], #curTexts [data-tr="' + t + '"]'; }).join(",") || "nothing").forEach(function (el) {
+        var done = " " + (el.dataset.ndl || "") + " ";
+        if (done.indexOf(" " + nd.src + " ") >= 0) return;
+        el.dataset.ndl = (done + nd.src).trim();
         var row = el.closest(".prow"), c = row ? +(row.dataset.c || state.c) : state.c, v = row ? +row.dataset.v : state.v;
         var list = L[c] && L[c][v];
-        if (list) linkText(el, list.map(function (x) { return [x[0], String(x[1])]; }), nd.src);
+        if (list) linkText(el, list.filter(function (x) { return x[0]; }).map(function (x) { return [x[0], String(x[1])]; }), nd.src);
       });
     });
   }
@@ -2060,7 +2086,7 @@
   }
   var DICTS = { nik: "Библейская энциклопедия архим. Никифора (1891–1892)", easton: "Easton\u2019s Bible Dictionary (1897)", smith: "Smith\u2019s Bible Dictionary (1863)", isbe: "International Standard Bible Encyclopedia (1915)" };
   function dictFile(src, slug) {
-    if (src === "nik") return Promise.resolve("data/dict/nik/" + Math.floor(+slug / 100) + ".json");   // [NATDICT]
+    if (src === "nik" || /^d-/.test(src)) return Promise.resolve("data/dict/" + src + "/" + Math.floor(+slug / 100) + ".json");   // [NATDICT]
     if (src !== "isbe") return Promise.resolve("data/dict/" + src + "/" + bucketOf(slug) + ".json");
     return getX("data/dict/isbe/buckets.json").then(function (b) { return "data/dict/isbe/" + ((b && b[slug.slice(0, 2)]) || bucketOf(slug)) + ".json"; });
   }
@@ -2079,7 +2105,7 @@
         }).join(" \u00b7 ") + "</p>";
       }
       $("dictBody").dataset.src = src; $("dictBody").dataset.base = eb || "";
-      showDictCard(e.h, tabs + '<div class="dict-entry">' + clean(e.html) + "</div>" + '<p class="lic">' + esc(DICTS[src]) + " \u00b7 " + (src === "nik" ? "Общественное достояние" : "Public domain") + "</p>");   // [NATDICT]
+      showDictCard(e.h, tabs + '<div class="dict-entry">' + clean(e.html) + "</div>" + (/^d-/.test(src) ? "" : '<p class="lic">' + esc(DICTS[src]) + " \u00b7 " + (src === "nik" ? "Общественное достояние" : "Public domain") + "</p>"));   // [NATDICT]
     });
   }
   /* [NAVE-L10N] Nave's Topical Bible headings in the reader's language (site-map chat; Dick, Dec 26, 2026).
@@ -2194,12 +2220,16 @@
           return '<a href="images/' + esc(x[0]) + '.html" title="' + esc(x[1]) + '"><img src="' + esc(x[2]) + '" alt="' + esc(x[1]) + '" loading="lazy" width="120" height="84"></a>';
         }).join("") + "</div></div>";
     });
-    var ndc = ndict();   // [NATDICT]
-    var pNDict = ndc ? getX("data/dict/" + ndc.src + "/links/" + bk.slug + ".json").then(function (L) {
-      var list = L && L[c] && L[c][v];
-      if (list && list.length) parts[3] = '<p class="cur-ndict"><span class="xlabel">' + esc(ndc.label) + "</span> " + list.map(function (x) {
-        return '<a href="#" class="dict chip" data-d="' + esc(String(x[1])) + '" data-src="' + esc(ndc.src) + '">' + esc(x[2]) + "</a>";
-      }).join(" ") + "</p>";
+    var nds = ndicts();   // [NATDICT] [OPENRES]
+    var pNDict = nds.length ? Promise.all(nds.map(function (nd) { return getX("data/dict/" + nd.src + "/links/" + bk.slug + ".json").catch(function () { return null; }); })).then(function (Ls) {
+      var seen = {}, chips = [];
+      Ls.forEach(function (L, i) {
+        ((L && L[c] && L[c][v]) || []).forEach(function (x) {
+          var k = nds[i].src + x[1]; if (seen[k]) return; seen[k] = 1;
+          chips.push('<a href="#" class="dict chip" data-d="' + esc(String(x[1])) + '" data-src="' + esc(nds[i].src) + '">' + esc(x[2]) + "</a>");
+        });
+      });
+      if (chips.length) parts[3] = '<p class="cur-ndict"><span class="xlabel">' + esc(nds[0].label) + "</span> " + chips.join(" ") + "</p>";
     }) : null;
     Promise.all([pTopics, pHarm, pImg, pNDict]).then(done);
   }

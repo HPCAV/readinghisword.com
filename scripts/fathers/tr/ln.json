@@ -1,0 +1,239 @@
+{
+ "ui": {
+  "writings": "Makomi na site oyo",
+  "letters": "Mikanda na site oyo",
+  "archive": "Elilingi ya lokasa na Internet Archive",
+  "study": "Boyekoli Biblia",
+  "sermons": "Masakoli"
+ },
+ "hub": {
+  "lettersCount": "Mikanda {0}",
+  "lettersCountOne": "Mokanda {0}",
+  "writingsCount": "Makomi {0}",
+  "writingsCountOne": "Ekomeli {0}",
+  "fathersH": "Mikanda mpe makomi ya Lingomba ya kala",
+  "fathersP": "Mikanda mpe makomi mosusu ya bikeke ya liboso ya Boklisto, na mabongoli ya Lingelesi ya <cite>Ante-Nicene Fathers</cite> mpe ya <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Mikanda na ye →",
+  "aboutAuthor": "Mpo na mokomi"
+ },
+ "idx": {
+  "lettersTitle": "Mikanda ya {0}",
+  "writingsH": "Makomi",
+  "lettersH": "Mikanda",
+  "letterH": "Mokanda",
+  "byPassage": "Na kolanda biteni ya Biblia",
+  "byPassageP": "Mokapo nyonso ya Makomi oyo etangami to elobelami.",
+  "cited": "Mikapo ya Makomi oyo etangami: {0}",
+  "letter": "Mokanda {0}",
+  "bookLetter": "Buku {0}, mokanda {1}",
+  "lettersRange": "Mikanda {0} kino {1}",
+  "top": "↑ Likolo",
+  "note": "Makomi oyo ezali na Lingelesi, na mitó na yango ya ebandeli. Moko na moko ezali mpe na Bisaleli ya Boyekoli, pembeni ya biteni ya Biblia oyo etangi."
+ },
+ "p": {
+  "augustine": {
+   "lt": "Mikanda ya Augustine of Hippo",
+   "lblurb": "Ndambo ya mikanda ya Augustine, episkopo ya Hippo (354–430), elongo na mikanda oyo Jerome, Paulinus ya Nola mpe bato mosusu bakomelaki ye, na libongoli ya Lingelesi ya <cite>Nicene and Post-Nicene Fathers</cite>.",
+   "letters": "<a href=\"{href}\">Ndambo ya mikanda na ye (na Lingelesi)</a>, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite>"
+  },
+  "clement": {
+   "name": "Clement ya Rome",
+   "years": "akufaki pene na 100",
+   "blurb": "Mokambi ya Lingomba ya Rome na nsuka ya ekeke ya liboso. Mokanda ya Lingomba ya Rome epai ya Lingomba ya Kolinto oyo ezali na nkombo na ye (pene na A.D. 96), mpe lisakoli ya kala oyo na boumeli ya ntango molai babengaki « Mokanda na ye ya mibale », na libongoli ya <cite>Ante-Nicene Fathers</cite>.",
+   "lede": "Mokambi ya Lingomba ya Rome na nsuka ya ekeke ya liboso, oyo na nkombo na ye Lingomba ya Rome ekomelaki Lingomba ya Kolinto.",
+   "alt": "Mozaiki ya Clement ya Rome",
+   "cap": "Clement ya Rome, mozaiki na St. Sophia’s Cathedral, Kyiv, ekeke ya 11.",
+   "body": [
+    "Pene na eloko moko te eyebani mpo na bomoi ya Clement. Baliste ya kala ya baepiskopo ya Rome, oyo ya kala koleka Irenaeus apesaki pene na 180, etyi ye na esika ya misato nsima ya bantoma, nsima ya Linus mpe Anacletus. Irenaeus alobi ete Clement amonaki bantoma mpe ayokaki mateya na bango. Bakomi mosusu ya kala bakanisaki ete azali Klema oyo Polo atangi lokola moninga ya mosala na Bafilipi 4:3, kasi yango ekoki kondimisama te. Masolo oyo elobi ete abenganamaki mpe abomamaki mpo na kondima euti na nsima mingi mpe ekoki kotyelama motema te.",
+    "Lokumu na ye etongami likolo ya mokanda moko, oyo “lingomba ya Nzambe oyo ezali mopaya na Rome” etindaki pene na A.D. 96 epai ya Lingomba ya Kolinto, esika bilenge mosusu balongolaki bampaka ya Lingomba. Mokanda yango etangi nkombo ya mokomi te, kasi banda ekeke ya mibale eyebanaki lokola mokanda ya Clement. Esengi komikitisa, molongo malamu mpe kimia, epesi ndakisa na ndakisa oyo euti na Boyokani ya Kala, mpe epesi lisolo ya kala koleka, libanda ya Boyokani ya Sika, ya liwa ya Petelo mpe ya Polo. Pene na 170 episkopo ya Kolinto akomaki ete bazalaki naino kotanga yango na mongongo makasi na lingomba na ye na mokolo ya Nkolo.",
+    "Na boumeli ya bikeke ebele mokanda yango eyebanaki kaka na kopi moko oyo ebebaki, oyo ekangisamaki na Codex Alexandrinus nsima ya Boyokani ya Sika. Philotheos Bryennios amonaki kopi ya mobimba na Constantinople, mpe ebimisamaki na 1875; epesaki mikapo oyo ezangaki, elongo na losambo molai ya nsuka. Mokanda yango moko ya maboko ezali mpe na mobimba ya oyo babengi “Mokanda ya mibale ya Clement”. Yango ezali mokanda te mpe ezali ya ye te: ezali lisakoli ya moteyi moko ayebani te ya ekeke ya mibale, lisakoli ya Boklisto ya kala koleka oyo etikali libanda ya Boyokani ya Sika."
+   ],
+   "trad": "Lingomba ya ebandeli na Rome",
+   "onsite": "Mokanda ya liboso epai ya Bakolinto (mobimba), mpe lisakoli ya kala oyo eyebani lokola Mokanda ya mibale ya Clement, na libongoli ya <cite>Ante-Nicene Fathers</cite>",
+   "read": "Mokanda ya Clement mpe lisakoli ya kala oyo babengi ya ye ya mibale, elongo na biteni ya Makomi oyo etangami (na Lingelesi)"
+  },
+  "ignatius-antioch": {
+   "name": "Ignatius ya Antioshe",
+   "years": "akufaki pene na 110",
+   "blurb": "Episkopo ya Antioshe na Siri. Mikanda sambo oyo akomaki ntango bazalaki komema ye na Rome mpo akufa mpo na kondima na ye, na makomi na yango ya mokuse ya Greke, na libongoli ya <cite>Ante-Nicene Fathers</cite>.",
+   "lede": "Episkopo ya Antioshe na Siri, oyo akomaki mikanda sambo ntango bazalaki komema ye na Rome mpo na kobwaka ye epai ya banyama ya zamba.",
+   "alt": "Elilingi ya Ignatius ya Antioshe na efelo",
+   "cap": "Ignatius ya Antioshe, elilingi oyo Theophanes moto ya Kreti ayemaki na efelo ya monasteri ya Stavronikita, Ngomba Athos, 1545.",
+   "body": [
+    "Ignatius azalaki episkopo ya Lingomba ya Antioshe, esika bayekoli babengamaki Baklisto mpo na mbala ya liboso. Eusebius atangi ye episkopo ya mibale kuna nsima ya Petelo, oyo alandaki Evodius. Azalaki komibenga Theophorus, “momemi ya Nzambe”. Eloko moko te eyebani mpo na bomoi na ye ya liboso.",
+    "Na bokonzi ya empereur Trajan (98–117), akangamaki mpe atindamaki na Rome na bokengeli, “akangami elongo na nkoi zomi, elingi koloba etuluku ya basoda”. Na nzela, na Simirne, akomelaki mangomba ya Efeso, Magnesia mpe Tralles, oyo etindaki bato mpo na kokutana na ye. Akomelaki mpe Lingomba ya Rome, kobondelaka yango ete epekisa ye te na kokufa mpo na kondima: “Nazali ble ya Nzambe; tika ete mino ya banyama ya zamba enika ngai, mpo nazwama limpa ya peto ya Klisto.” Uta na Troasi akomelaki mangomba ya Filadelfi mpe Simirne, mpe Polycarp, episkopo ya Simirne. Bato bandimaka ete akufaki na Rome mwa moke na nsima.",
+    "Mikanda na ye etindiki mangomba na kosangana na nse ya episkopo na bango, bampaka mpe badiakona. Mpo na kotelemela balakisi oyo balobaki ete nzoto ya Klisto emonanaki kaka lokola nzoto, eyebisi makasi ete abotamaki solo, anyokwamaki solo mpe asekwaki solo na nzoto. Na bikeke oyo elandaki, babakisaki makambo na mikanda yango mpe basalaki mosusu ya lokuta na nkombo na ye. <cite>Ante-Nicene Fathers</cite> ebimisi makomi mibale ya Greke, ya mokuse mpe ya molai, pembeni na pembeni. Oyo ya mokuse (lelo babengaka yango mbala mingi ya katikati), oyo J. B. Lightfoot mpe Theodor Zahn bakotelaki na bambula ya 1870 mpe ya 1880, endimami na bato mingi lokola ya solo, mpe yango nde epesami na site oyo."
+   ],
+   "trad": "Lingomba ya ebandeli na Antioshe (Baklisto ya Ortodokse, ya Katoliko mpe ya Protesta bapesaka ye lokumu)",
+   "onsite": "Mikanda na ye sambo, na makomi ya Greke ya mokuse, na libongoli ya <cite>Ante-Nicene Fathers</cite>",
+   "read": "Mikanda sambo ya Ignatius, elongo na biteni ya Makomi oyo etangami (na Lingelesi)"
+  },
+  "polycarp": {
+   "name": "Polycarp ya Simirne",
+   "years": "pene na 69–155",
+   "blurb": "Episkopo ya Simirne, oyo bantoma bateyaki ye. Mokanda na ye epai ya Bafilipi, mpe mokanda ya Lingomba ya Simirne likolo ya ndenge abomamaki mpo na kondima, na libongoli ya <cite>Ante-Nicene Fathers</cite>.",
+   "lede": "Episkopo ya Simirne, ekangisi kati na bantoma mpe Lingomba ya nsuka ya ekeke ya mibale, oyo batumbaki mpo na kondima na ye na mibu ntuku mwambe na motoba.",
+   "alt": "Elilingi ya Polycarp na efelo",
+   "cap": "Polycarp, elilingi na efelo ya monasteri ya Stavronikita, Ngomba Athos, ekeke ya 16.",
+   "body": [
+    "Irenaeus, oyo ayokaki mateya ya Polycarp ntango azalaki mwana, alobi ete bantoma bateyaki Polycarp, ete asololaki na bato ebele oyo bamonaki Nkolo, mpe ete bantoma batyaki ye episkopo ya Simirne. Na mokanda moko akanisi ndenge Polycarp azalaki kobeta lisolo ya masolo na ye elongo na Yoane. Ignatius afandaki epai na ye na Simirne na nzela ya Rome mpe na nsima akomelaki ye mokanda. Na bobange na ye Polycarp akendeki na Rome mpo na kosolola na episkopo ya wana, Anicetus, likolo ya mokolo ya Pasika. Bayokanaki te, kasi bakabwanaki na kimia.",
+    "Ekomeli na ye moko kaka oyo etikali ezali mokanda epai ya Lingomba ya Filipi, oyo esengaki ye bakopi ya mikanda ya Ignatius. Ezali mokuse mpe ya litomba mpo na bomoi, etondi na maloba ya Boyokani ya Sika, mingimingi ya 1 Petelo mpe ya mikanda ya Polo, mpe eyoki mawa mpo na Valens, mpaka moko ya Lingomba kuna oyo akweaki mpo na bolingo ya mbongo.",
+    "Ntango minyoko ebimaki na Simirne, akangamaki mpe amemamaki na libanda ya masano, mpe moyangeli atindikaki ye ete “alapa ndai na nkombo ya libaku malamu ya Sezare” mpe atuka Klisto. Azongisaki: “Nasaleli Ye mibu ntuku mwambe na motoba, mpe asali ngai mabe ata moke te. Ndenge nini nakoki kotuka Mokonzi na ngai mpe Mobikisi na ngai?” Batumbaki ye na bomoi, tango mosusu na 155 to na 156. Lingomba ya Simirne ebetaki lisolo yango na mokanda epai ya Lingomba ya Philomelium. Yango nde <cite>Martyrdom of Polycarp</cite> (Liwa ya Polycarp mpo na kondima), lisolo ya kala koleka ya Moklisto oyo abomamaki mpo na kondima, oyo ekomamaki libanda ya Boyokani ya Sika."
+   ],
+   "trad": "Lingomba ya ebandeli na Azia Moke",
+   "onsite": "Mokanda na ye epai ya Bafilipi, mpe mokanda ya Lingomba ya Simirne likolo ya liwa na ye mpo na kondima, na libongoli ya <cite>Ante-Nicene Fathers</cite>",
+   "read": "Mokanda ya Polycarp mpe lisolo ya liwa na ye mpo na kondima, elongo na biteni ya Makomi oyo etangami (na Lingelesi)"
+  },
+  "barnabas": {
+   "name": "Mokanda ya Barnabasi",
+   "years": "pene na 70–135",
+   "blurb": "Mokanda ya kala ya Boklisto, ya mokomi oyo ayebani te; na boumeli ya ntango molai balobaki ete euti na Barnabasi, moninga ya Polo. Etangi Boyokani ya Kala lokola buku oyo elobeli Klisto. Na libongoli ya <cite>Ante-Nicene Fathers</cite>.",
+   "lede": "Mokanda ya kala ya Boklisto, oyo na boumeli ya ntango molai balobaki ete euti na Barnabasi, moninga ya Polo, mpe oyo etangi Boyokani ya Kala lokola buku oyo elobeli Klisto.",
+   "alt": "Elilingi ya ntoma Barnabasi oyo bayemaki",
+   "cap": "Ntoma Barnabasi, oyo bankoko balobaki ete ye nde akomaki mokanda; elilingi ya moyemi moko ya Lombardia oyo nkombo na ye eyebani te.",
+   "body": [
+    "Mokanda yango etangi nkombo ya mokomi te. Clement ya Alekizandri, pene na 200, atangaki yango lokola mosala ya Barnabasi, moninga ya Polo, kasi lelo bato ya mayele moke kaka bakanisaka ete Barnabasi akomaki yango. Elobeli Tempelo ya Yelusalemi lokola esili kobukama, yango wana ekomamaki nsima ya A.D. 70, mpe tango mosusu liboso ya botomboki ya 132–135; bato mingi bakanisaka ete euti na Alekizandri. Mangomba mosusu ezalaki kotanga yango elongo na Makomi: Codex Sinaiticus, ya ekeke ya minei, ekomi yango nsima ya buku ya Emoniseli. Nzokande Eusebius atyaki yango kati na makomi “ya solo te”, libanda ya Boyokani ya Sika.",
+    "Eteni na yango ya liboso, oyo eleki molai, elobi ete Boyokani ya Kala, soki eyebani malamu, elobeli Klisto mpe Lingomba. Bambeka, kokila bilei, mibeko ya bilei, ntaba ya Azazeli, ngombe ya mwasi ya motane mpe kokatama ngenga etangami lokola bilembo mpe bililingi, mbala mingi na ndimbola ya bilembo ya mpiko. Eleki Boyokani ya Sika na esambiseli na yango likolo ya Isalaele: elobi ete boyokani ebungaki na Sinai ntango Moize abukaki bitando ya mabanga (mikapo 4 mpe 14), yango wana ezalaki solo ya Bayuda ata mokolo moko te.",
+    "Eteni ya mibale (mikapo 18–20) elakisi “banzela mibale”, ya pole mpe ya molili, lolenge ya mateya ya bizaleli oyo ezali mpe na <cite>Didache</cite>. Maloba ebele oyo ezwi na Makomi elakisi ndenge Boyokani ya Kala, mingimingi na Septante ya Greke, ezalaki kotangama mpe koteyama na Lingomba mwa moke nsima ya bantoma."
+   ],
+   "trad": "Lingomba ya ebandeli; mokomi ayebani te",
+   "onsite": "Mokanda ya Barnabasi, na libongoli ya <cite>Ante-Nicene Fathers</cite>",
+   "read": "Mokanda ya Barnabasi, elongo na biteni ya Makomi oyo etangami (na Lingelesi)"
+  },
+  "diognetus": {
+   "name": "Mokanda epai ya Diognetus",
+   "years": "ekeke ya 2",
+   "blurb": "Ekomeli ya kala oyo ekoteli kondima ya Boklisto, ya mokomi oyo nkombo na ye eyebani te, ekomami epai ya motuni moko na nkombo Diognetus. Na libongoli ya <cite>Ante-Nicene Fathers</cite>.",
+   "lede": "Ekomeli ya kala oyo ekoteli kondima ya Boklisto, ya mokomi ayebani te, ekomami epai ya motuni moko na nkombo Diognetus.",
+   "alt": "Lokasa ya motó ya likambo ya Mokanda epai ya Diognetus oyo ebimaki na 1592",
+   "cap": "Lokasa ya motó ya likambo ya Mokanda epai ya Diognetus oyo ebimisamaki mpo na mbala ya liboso; Henri Estienne abimisaki yango na 1592. Ezali elilingi ya moto te: mokomi ayebani te.",
+   "body": [
+    "Eloko moko te eyebani mpo na mokomi to mpo na Diognetus. Babongisi ya mokanda babengi mokomi Mathetes, elingi koloba “moyekoli” na Greke, mpo na mokapo 11 molobi amibengi “moyekoli ya Bantoma”; kasi mokapo wana ezali na eteni ya nsuka, oyo ekoki kozala euti na ekomeli mosusu. Mbala mingi balobaka ete mokanda ekomamaki na ekeke ya mibale. Mokomi moko te ya kala atangi yango. Ebikaki na mokanda moko kaka ya maboko ya Moyen Âge, oyo emonanaki na Constantinople na ekeke ya 15 mpe oyo Henri Estienne abimisaki mpo na mbala ya liboso na 1592. Moto ezikisaki mokanda wana ya maboko na Strasbourg na 1870.",
+    "Diognetus atunaki mpo na nini Baklisto batyolaka banzambe ya Bagreke mpe losambo ya Bayuda, bolingo nini bazali na yango moko epai ya mosusu, mpe mpo na nini kondima na bango eyaki noki te na mokili. Mokomi ayanoli na Greke ya kitoko. Maloba na ye mpo na kolakisa Baklisto etangamaka mbala mingi: “bafandi na bamboka na bango moko, kasi kaka lokola bapaya”, mpe bazali na mokili ndenge molimo ezali na nzoto.",
+    "Na katikati na yango (mokapo 9) ezali na moko ya maloba ya kala oyo elakisi polele koleka liwa ya Klisto mpo na basumuki: Nzambe “apesaki Mwana na Ye moko lokola lisiko mpo na biso, Mosantu mpo na babuki-mibeko … Ee, kotyana esika ya elengi boni! … ete mabe ya bato ebele ebombama na Moyengebene moko, mpe ete boyengebene ya Moko ekomisa babuki-mibeko ebele bayengebene!” Mikapo mibale ya nsuka (11 mpe 12) ekeseni na ndenge ya kokoma mpe ekoki kozala ebakisamaki uta na ekomeli mosusu."
+   ],
+   "trad": "Lingomba ya ebandeli; mokomi ayebani te",
+   "onsite": "Mokanda epai ya Diognetus, na libongoli ya <cite>Ante-Nicene Fathers</cite>",
+   "read": "Mokanda epai ya Diognetus, elongo na biteni ya Makomi oyo etangami (na Lingelesi)"
+  },
+  "cyprian": {
+   "name": "Cyprian ya Carthage",
+   "years": "pene na 200–258",
+   "lt": "Mikanda ya Cyprian ya Carthage",
+   "blurb": "Episkopo ya Carthage na nordi ya Afrika, oyo abomamaki mpo na kondima. Mikanda na ye ya ntango ya minyoko ya Decius mpe ya bantembe oyo elandaki, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Ante-Nicene Fathers</cite> (1886).",
+   "lede": "Episkopo ya Carthage na ntango ya minyoko ya Decius, oyo akambaki Lingomba na ye na nzela ya mikanda mpe abomamaki mpo na kondima.",
+   "alt": "Elilingi ya Cyprian ya Carthage na efelo",
+   "cap": "Cyprian ya Carthage, elilingi na efelo ya ndako-nzambe Panagia tou Arakos, Lagoudera, Shipre, 1192.",
+   "body": [
+    "Thascius Caecilius Cyprianus azalaki molakisi ya mayele ya koloba, moto ya bozwi, na Carthage na nordi ya Afrika. Ayaki na kondima na katikati ya bomoi na ye, pene na 246, apesaki babola eteni monene ya biloko na ye, mpe na nsima akomaki lisolo ya kobongwana na ye na mokanda epai ya moninga na ye Donatus. Nsima ya mibu mibale to misato aponamaki episkopo ya Carthage.",
+    "Ntango empereur Decius apesaki mitindo na 250 ete bana-mboka nyonso bapesa banzambe mbeka, Cyprian abombanaki mpe akambaki Lingomba na ye na nzela ya mikanda; bato mosusu bapamelaki ye mpo na yango. Baklisto ebele bapesaki mbeka, to basombaki mikanda oyo elobi ete bapesaki. Mikanda na ye emonisi ndenge ye, elongo na Cornelius, episkopo ya Rome, mpe makita ya baepiskopo ya Afrika, balukaki ndenge nini Baklisto oyo “bakweaki” bakoki kozongisama nsima ya kobongola motema. Atelemelaki baoyo balingaki kozongisa bango mbala moko, mpe etuluku ya makasi ya Novatian, oyo elingaki kozongisa bango soko moke te. Buku na ye <cite>On the Unity of the Church</cite> (Likolo ya bomoko ya Lingomba) ezali ya etumba oyo.",
+    "Na nsima azwanaki makasi na Stephen, episkopo ya Rome; ye azalaki koloba ete libatisi oyo bato ya mateya ya lokuta bapesi libanda ya Lingomba ezali libatisi te. Na minyoko ya Valerian abenganamaki na Curubis, mpe na mokolo ya 14 septembre 258 bakataki ye motó pene ya Carthage. Azalaki episkopo ya liboso ya Carthage oyo abomamaki mpo na kondima. Diakona na ye Pontius akomaki lisolo ya bomoi na ye."
+   ],
+   "trad": "Lingomba ya kala ya Latin na nordi ya Afrika (Baklisto ya Katoliko, ya Ortodokse mpe ya Protesta bapesaka ye lokumu)",
+   "onsite": "Mikanda na ye, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Ante-Nicene Fathers</cite> (1886)",
+   "read": "Mikanda ya Cyprian, elongo na biteni ya Makomi oyo etangami (na Lingelesi)"
+  },
+  "athanasius": {
+   "name": "Athanasius ya Alekizandri",
+   "years": "pene na 296–373",
+   "lt": "Mikanda ya Athanasius ya Alekizandri",
+   "blurb": "Episkopo ya Alekizandri mpe mokoteli ya kondima ya Nicée. Mikanda na ye ya Feti (ya Pasika) epai ya mangomba ya Ejipito mpe mikanda na ye moko epai ya bato, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1892).",
+   "lede": "Episkopo ya Alekizandri, oyo bomoi na ye mobimba akotelaki bonzambe mobimba ya Klisto liboso ya balandi ya Arius, mpe abenganamaki mbala mitano mpo na yango.",
+   "alt": "Ikone ya Athanasius ya Alekizandri",
+   "cap": "Athanasius ya Alekizandri, ikone.",
+   "body": [
+    "Ntango azalaki naino elenge diakona, Athanasius akendeki elongo na episkopo na ye, Alexander, na Likita ya Nicée na 325, oyo ekweisaki mateya ya Arius ete Mwana ya Nzambe azalaki ekelamu. Nsima ya mibu misato azwaki esika ya Alexander lokola episkopo ya Alekizandri, mpe na boumeli ya mibu ntuku minei na mitano oyo elandaki, akotelaki kondima ya Nicée ete Mwana azali “na bozali moko na Tata”.",
+    "Bopikami na ye ebimiselaki ye banguna na Lingomba mpe na ndako ya mokonzi. Mbala mitano babenganaki ye na esika na ye, na bokonzi ya Constantine, Constantius, Julian mpe Valens, mpe alekisaki mibu pene ya zomi na sambo na mboka ya mopaya; mbala moko abombanaki kati na bamoine ya esobe ya Ejipito. Longola makomi na ye mpo na kotelemela balandi ya Arius, akomaki <cite>On the Incarnation of the Word</cite> (Likolo ya kozwa nzoto ya Liloba) mpe <cite>Life of Antony</cite>, bomoi ya Antony, moto ya esobe.",
+    "Mobu na mobu episkopo ya Alekizandri azalaki kotindela mangomba ya Ejipito mokanda mpo na koyebisa dati ya Pasika mpe ya eleko ya kokila bilei liboso na yango. Ndambo ya Mikanda ya Feti ya Athanasius etikali. Oyo ya ntuku misato na libwa, ya 367, etangi babuku ya Makomi: Boyokani na yango ya Sika ezali mpenza babuku ntuku mibale na sambo oyo tozali na yango, liste ya kala koleka oyo eyebani mpo na kosala bongo; Boyokani na yango ya Kala etiki Apokrife libanda, oyo elendisi kaka mpo na kotanga."
+   ],
+   "trad": "Lingomba ya kala ya Bagreke (Baklisto ya Ortodokse, ya Katoliko mpe ya Protesta bapesaka ye lokumu)",
+   "onsite": "Mikanda na ye ya Feti mpe mikanda na ye ya moto na moto, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1892)",
+   "read": "Mikanda ya Feti mpe ya moto na moto ya Athanasius, elongo na biteni ya Makomi oyo etangami (na Lingelesi)"
+  },
+  "basil": {
+   "name": "Basil ya Sezarea",
+   "years": "pene na 330–379",
+   "lt": "Mikanda ya Basil ya Sezarea",
+   "blurb": "Episkopo ya Sezarea na Kapadose, oyo babengi Basil Monene. Mikanda na ye, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1895).",
+   "lede": "Episkopo ya Sezarea na Kapadose, mokoteli ya kondima ya Nicée mpe mobandisi ya lisanga monene ya kosunga bato, oyo babengi Basil Monene.",
+   "alt": "Mozaiki ya Basil Monene",
+   "cap": "Basil Monene, mozaiki na St. Sophia’s Cathedral, Kyiv, ekeke ya 11.",
+   "body": [
+    "Basil abotamaki na libota ya Baklisto na Sezarea ya Kapadose; nkoko na ye ya mwasi Macrina, ndeko na ye ya mwasi Macrina mpe leki na ye Gregory ya Nyssa, bango nyonso bakanisamaka na Lingomba. Ayekolaki na Constantinople mpe na Ateni, esika moninga na ye ya motema azalaki Gregory ya Nazianzus. Pene na 357 azwaki libatisi, atikaki mosala ya molakisi ya mayele ya koloba, mpe nsima ya kotala bamoine ya Ejipito mpe ya Siri, afandaki na Ponti na bomoi ya losambo mpe ya mosala. Mibeko na ye mpo na bomoi ya lisanga ebongisaki bamonasteri ya Lingomba ya Esti.",
+    "Atyamaki mpaka ya Lingomba na Sezarea, mpe akomaki episkopo na yango na 370. Atelemelaki empereur Valens, oyo azalaki kosunga balandi ya Arius, mpe asalaki mpo na kosangisa mangomba oyo esimbaki kondima ya Nicée. Buku na ye <cite>On the Holy Spirit</cite> (Likolo ya Molimo Mosantu) ekoteli bonzambe mobimba ya Molimo. Libanda ya engumba atongaki esika monene na lopitalo, ndako ya babola mpe ndako ya bato ya mobembo, oyo bato bazalaki kobenga Basileias.",
+    "Akufaki na 379, alembi makasi, na mibu pene ya ntuku mitano, mibu mibale liboso Likita ya Constantinople endimisa kondima oyo ye akotelaki. Mikanda na ye, koleka nkama misato, elobeli makambo ebele, banda boninga mpe misala ya Lingomba kino mikanda “canonique” likolo ya disipline ya Lingomba oyo akomelaki elenge moninga na ye Amphilochius."
+   ],
+   "trad": "Lingomba ya kala ya Bagreke (Baklisto ya Ortodokse, ya Katoliko mpe ya Protesta bapesaka ye lokumu)",
+   "onsite": "Mikanda na ye, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1895)",
+   "read": "Mikanda ya Basil, elongo na biteni ya Makomi oyo etangami (na Lingelesi)"
+  },
+  "ambrose": {
+   "name": "Ambrose ya Milan",
+   "years": "pene na 339–397",
+   "lt": "Mikanda ya Ambrose ya Milan",
+   "blurb": "Episkopo ya Milan, oyo abatisaki Augustine. Ndambo ya mikanda na ye, likolo ya Etumbelo ya Elonga, bandako-nzambe minene (basilique) ya Milan mpe empereur Theodosius, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1896).",
+   "lede": "Moyangeli oyo bato basengaki na makelele ete akoma episkopo ya Milan, moteyi ya mpiko oyo abatisaki Augustine.",
+   "alt": "Mozaiki ya Ambrose",
+   "cap": "Ambrose, mozaiki ya kala na ndako ya losambo San Vittore in Ciel d’Oro, Sant’Ambrogio, Milan.",
+   "body": [
+    "Ambrose abotamaki na Trier, esika tata na ye azalaki mokambi ya Gaule na nkombo ya empereur, mpe babongisaki ye na Rome mpo na mosala ya leta. Pene na 370 akomaki moyangeli ya etuka oyo mboka-mokonzi na yango ezalaki Milan. Ntango episkopo Auxentius, molandi ya Arius, akufaki na 374, Ambrose akendeki na ndako-nzambe mpo na kobatela kimia na maponami oyo ezalaki na ntembe, mpe bato bagangaki ete ye nde akoma episkopo na bango. Azalaki naino moto oyo azali koyekola liboso ya libatisi; na poso moko azwaki libatisi mpe atyamaki episkopo.",
+    "Amipesaki na koyekola Makomi mpe bato ya teoloji ya Bagreke, mpe akomaki moteyi ya nguya. Atelemelaki bosenga ya Symmachus, sénateur ya mopakano, ete Etumbelo ya Elonga ezongisama na ndako ya Senat (384). Aboyelaki mokonzi-mwasi Justina ntango asengaki ndako-nzambe moko na Milan mpo na balandi ya Arius (386), mpe azalaki koyembisa bato banzembo oyo ye moko akomaki ntango bazalaki kobatela ndako-nzambe yango. Na 390 aboyaki kopesa empereur Theodosius Elambo ya Nkolo kino asali kobongola motema liboso ya bato nyonso mpo na koboma bato ebele na Tesalonika.",
+    "Augustine, oyo ayaki na Milan lokola molakisi ya mayele ya koloba, abendamaki na kondima na mateya ya Ambrose, mpe Ambrose abatisaki ye na Pasika ya 387. Ambrose akufaki na 397."
+   ],
+   "trad": "Lingomba ya kala ya Latin (Baklisto ya Katoliko, ya Ortodokse mpe ya Protesta bapesaka ye lokumu)",
+   "onsite": "Ndambo ya mikanda na ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1896)",
+   "read": "Mikanda ya Ambrose, elongo na biteni ya Makomi oyo etangami (na Lingelesi)"
+  },
+  "jerome": {
+   "name": "Jerome",
+   "years": "pene na 347–420",
+   "lt": "Mikanda ya Jerome",
+   "blurb": "Moto ya mayele mpe mobongoli ya Biblia na Latin, oyo afandaki na Beteleemi. Mikanda na ye, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1893).",
+   "lede": "Moto ya mayele mpe mobongoli ya Biblia na Latin, oyo Vulgate na ye ezalaki Biblia ya Lingomba ya Westi na boumeli ya mibu nkoto moko.",
+   "alt": "Elilingi ya Jerome oyo bayemaki",
+   "cap": "Jerome, eteni ya elilingi oyo Francisco de Zurbarán ayemaki, pene na 1640–45.",
+   "body": [
+    "Eusebius Hieronymus abotamaki na Stridon, pene ya ndelo ya Dalmatia, mpe ayekolaki na Rome, esika azwaki libatisi. Nsima ya mwa mibu elongo na bato oyo bazalaki komipimela biloko na nordi ya Italie, afandaki ye moko na esobe ya Siri, esika abandaki koyekola Ebre epai ya Moyuda moko oyo akomaki Moklisto. Atyamaki mpaka ya Lingomba na Antioshe.",
+    "Kobanda 382 kino 385 azalaki sekretere ya Damasus, episkopo ya Rome, oyo asengaki ye kobongisa Bansango Malamu ya Latin. Na Rome azalaki koteya Makomi epai ya etuluku ya basi ya losambo, kati na bango mwasi akufela mobali Paula mpe mwana na ye ya mwasi Eustochium. Ntango alongwaki na Rome na 385 balandaki ye, mpe na Beteleemi babandisaki bamonasteri, esika Jerome afandaki kino nsuka ya bomoi na ye.",
+    "Kuna abongolaki eteni monene ya Boyokani ya Kala mbala moko uta na Ebre, na esika ya Septante ya Greke, mpe akomaki bandimbola ya babuku ebele ya Biblia; mosala na ye ekomaki motema ya Vulgate ya Latin. Akomaki ete “koyeba Makomi te ezali koyeba Klisto te.” Azalaki moto ya mayele mpe ya molende, kasi maloba na ye ezalaki mino mpe azalaki kosilika noki. Mikanda na ye emonisi makambo mibale oyo, na koswana na ye na moninga na ye ya kala Rufinus likolo ya Origen, mpe na mikanda ebele, ntango mosusu ya nkanda, oyo ye na Augustine batindelanaki. Akufaki na Beteleemi na 420."
+   ],
+   "trad": "Lingomba ya kala ya Latin (Baklisto ya Katoliko, ya Ortodokse mpe ya Protesta bapesaka ye lokumu)",
+   "onsite": "Mikanda na ye, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1893)",
+   "read": "Mikanda ya Jerome, elongo na biteni ya Makomi oyo etangami (na Lingelesi)"
+  },
+  "leo": {
+   "name": "Leo Monene",
+   "years": "akufaki 461",
+   "lt": "Mikanda ya Leo Monene",
+   "blurb": "Episkopo ya Rome, oyo mokanda na ye likolo ya bomoto ya Klisto, Tome na ye, endimamaki na Likita ya Chalcédoine. Ndambo ya mikanda na ye, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1895).",
+   "lede": "Episkopo ya Rome kobanda 440 kino 461, oyo mokanda na ye likolo ya bomoto ya Klisto endimamaki na Likita ya Chalcédoine.",
+   "alt": "Elilingi ya Leo Monene oyo bayemaki",
+   "cap": "Leo Monene, elilingi oyo Francisco de Herrera Elenge ayemaki, ekeke ya 17 (Prado, Madrid).",
+   "body": [
+    "Makambo moke kaka eyebani mpo na ebandeli ya bomoi ya Leo. Ntango azalaki naino diakona ya Lingomba ya Rome, bazalaki kopesa ye misala ya ntina, mpe ntango azalaki na mobembo ya mosala na Gaule na 440, aponamaki episkopo ya Rome.",
+    "Ntango Eutyches ya Constantinople ateyaki ete nsima ya kozwa nzoto Klisto azalaki kaka na bozali moko, Leo akomelaki Flavian, episkopo ya Constantinople, mokanda oyo eyebani na nkombo <cite>Tome</cite> (449). Eteyi ete kati na Yesu-Klisto, moto moko, bozali mobimba ya bonzambe mpe bozali mobimba ya bomoto esangani, kozanga ete ebulungana to ekabwana. Likita ya Chalcédoine na 451 endimaki yango lokola kondima ya solo, mpe banda wana mangomba mingi ya Esti mpe ya Westi esimbaka mateya yango.",
+    "Na 452 akendeki elongo na bantoma ya leta kokutana na Attila, mokonzi ya Bahuns, na nordi ya Italie, mpe Attila azongaki nsima. Na 455, ntango Bavandale bakamataki Rome, Leo andimisaki mokonzi na bango Gaiseric ete atumba engumba te mpe aboma bato te. Azalaki kosimba makasi ete episkopo ya Rome alobaka na bokonzi ya Petelo; likanisi yango esalaki bopapa ya nsima. Masakoli na ye mpe mikanda na ye emonisi moteyi ya polele mpe ya bokebi."
+   ],
+   "trad": "Lingomba ya kala ya Latin (Baklisto ya Katoliko mpe ya Ortodokse bapesaka ye lokumu; Baprotesta mpe bandimaka mateya na ye likolo ya Klisto)",
+   "onsite": "Ndambo ya mikanda na ye, elongo na mikanda oyo bakomelaki ye, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1895)",
+   "read": "Mikanda ya Leo, elongo na biteni ya Makomi oyo etangami (na Lingelesi)"
+  },
+  "gregory": {
+   "name": "Gregory Monene",
+   "years": "pene na 540–604",
+   "lt": "Mikanda ya Gregory Monene",
+   "blurb": "Episkopo ya Rome, oyo atindaki misioni epai ya bato ya Angleterre. Ndambo ya mikanda na ye oyo euti na Rejistre, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898).",
+   "lede": "Episkopo ya Rome kobanda 590 kino 604, oyo azalaki komibenga “mosali ya basali ya Nzambe” mpe atindaki misioni epai ya bato ya Angleterre.",
+   "alt": "Elilingi ya Gregory Monene na mokanda ya maboko",
+   "cap": "Gregory Monene, elilingi ya mokanda ya maboko, ekeke ya 12 (biblioteke ya engumba Douai).",
+   "body": [
+    "Gregory abimaki na libota ya lokumu ya Rome mpe azalaki mokambi ya engumba pene na 573. Mwa moke na nsima, atikaki mosala ya leta, akomisaki ndako ya libota na ye na Ngomba Caelius monasteri, mpe akomaki moine. Episkopo ya Rome atindaki ye lokola momonisi na ye na ndako ya empereur na Constantinople, esika alekisaki mwa mibu.",
+    "Na 590, ntango maladi ya mabe ezalaki koboma bato na Rome, aponamaki episkopo. Bitumba na Balombardi ezalaki kobebisa Italie, mpe Gregory amimonaki azali koleisa engumba, kokamba mabele ya Lingomba na Sicile mpe na bisika mosusu, kosikola bakangami mpe koluka kimia. Azalaki komibenga “mosali ya basali ya Nzambe”. Na 596 atindaki moine Augustine elongo na etuluku ya baninga koteya bato ya Angleterre, mpe mikanda na ye epesi bango toli ya mosala.",
+    "<cite>Pastoral Rule</cite> (Mobeko ya mobateli mpate) na ye, likolo ya misala ya pasitele, etangamaki na basali ya Nzambe na boumeli ya bikeke ebele. Akomaki mpe likolo ya buku ya Yobo, mpe ateyaki likolo ya Bansango Malamu mpe ya Ezekieli. Mikanda na ye pene ya 850 etikali na Rejistre na ye; emonisi mosala ya mokolo na mokolo ya pasitele mpe mokambi oyo azalaki na misala mingi. Akufaki na 604."
+   ],
+   "trad": "Lingomba ya Latin (Baklisto ya Katoliko mpe ya Ortodokse bapesaka ye lokumu, mpe Baprotesta ebele batosaka ye)",
+   "onsite": "Ndambo ya mikanda na ye oyo euti na Rejistre, na libongoli ya <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)",
+   "read": "Mikanda ya Gregory, elongo na biteni ya Makomi oyo etangami (na Lingelesi)"
+  }
+ }
+}

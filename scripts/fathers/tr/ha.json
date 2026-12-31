@@ -1,0 +1,239 @@
+{
+ "ui": {
+  "writings": "Rubuce-rubuce a wannan shafi",
+  "letters": "Wasiƙu a wannan shafi",
+  "archive": "Hoton shafi a Internet Archive",
+  "study": "Nazarin Littafi Mai Tsarki",
+  "sermons": "Wa’azozi"
+ },
+ "hub": {
+  "lettersCount": "Wasiƙu {0}",
+  "lettersCountOne": "Wasiƙa {0}",
+  "writingsCount": "Rubuce-rubuce {0}",
+  "writingsCountOne": "Rubutu {0}",
+  "fathersH": "Wasiƙu da rubuce-rubucen ikkilisiya ta farko",
+  "fathersP": "Wasiƙu da sauran rubuce-rubuce daga ƙarnuka na farko na Kiristanci, a fassarorin Turanci na <cite>Ante-Nicene Fathers</cite> da <cite>Nicene and Post-Nicene Fathers</cite>.",
+  "lettersGo": "Wasiƙunsa →",
+  "aboutAuthor": "Game da marubucin"
+ },
+ "idx": {
+  "lettersTitle": "Wasiƙun {0}",
+  "writingsH": "Rubuce-rubucen",
+  "lettersH": "Wasiƙun",
+  "letterH": "Wasiƙar",
+  "byPassage": "Bisa ga nassi",
+  "byPassageP": "Kowace sura ta Nassi da aka ɗauko ko aka ambata.",
+  "cited": "Surorin Nassi da aka ambata: {0}",
+  "letter": "Wasiƙa {0}",
+  "bookLetter": "Littafi {0}, wasiƙa {1}",
+  "lettersRange": "Wasiƙu {0} zuwa {1}",
+  "top": "↑ Sama",
+  "note": "Rubuce-rubucen suna cikin Turanci, da taken su na asali. Kowannensu yana kuma cikin Kayan Nazari, kusa da nassosin da yake ambata."
+ },
+ "p": {
+  "augustine": {
+   "lt": "Wasiƙun Augustine of Hippo",
+   "lblurb": "Zaɓaɓɓun wasiƙun Augustine, bishop na Hippo (354–430), tare da wasiƙun da Jerome, Paulinus na Nola da waɗansu suka rubuta masa, a fassarar Turanci ta <cite>Nicene and Post-Nicene Fathers</cite>.",
+   "letters": "<a href=\"{href}\">Zaɓaɓɓun wasiƙunsa (da Turanci)</a>, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite>"
+  },
+  "clement": {
+   "name": "Clement na Roma",
+   "years": "ya rasu wajen 100",
+   "blurb": "Shugaba a ikkilisiyar Roma a ƙarshen ƙarni na farko. Wasiƙar ikkilisiyar Roma zuwa ga ikkilisiyar Korint wadda take ɗauke da sunansa (wajen A.D. 96), da tsohon wa’azin da aka daɗe ana kira “Wasiƙarsa ta Biyu”, a fassarar <cite>Ante-Nicene Fathers</cite>.",
+   "lede": "Shugaba a ikkilisiyar Roma a ƙarshen ƙarni na farko, wanda da sunansa ikkilisiyar Roma ta rubuta wa ikkilisiyar Korint wasiƙa.",
+   "alt": "Hoton mosaic na Clement na Roma",
+   "cap": "Clement na Roma, hoton mosaic a St. Sophia’s Cathedral, Kyiv, ƙarni na 11.",
+   "body": [
+    "Kusan ba a san kome ba game da rayuwar Clement. Tsofaffin jerin sunayen bishop na Roma, waɗanda Irenaeus ya ba da mafi tsufansu wajen shekara ta 180, sun ambace shi a matsayin na uku bayan manzanni, bayan Linus da Anacletus. Irenaeus ya ce Clement ya ga manzannin ya kuma ji wa’azinsu. Waɗansu marubutan farko sun ɗauka shi ne Kilemen da Bulus ya ambata a matsayin abokin aiki a Filibbiyawa 4:3, amma ba za a iya tabbatar da haka ba. Labarun da suke cewa an kore shi zuwa ƙasar baƙunci aka kuma kashe shi saboda bangaskiya sun fito ne daga baya sosai, ba kuma abin dogara ba ne.",
+    "Sunansa ya dogara ne ga wasiƙa ɗaya, wadda “ikkilisiyar Allah da take baƙunci a Roma” ta aika wajen A.D. 96 zuwa ga ikkilisiyar Korint, inda waɗansu matasa suka kori dattawa. Wasiƙar ba ta ambaci marubucinta ba, amma tun daga ƙarni na biyu aka san ta da sunan Clement. Tana roƙo a yi tawali’u, a bi tsari, a kuma zauna lafiya; tana ɗauko misali bayan misali daga Tsohon Alkawari; tana kuma ba da labari mafi tsufa a wajen Sabon Alkawari game da mutuwar Bitrus da Bulus. Wajen shekara ta 170 bishop na Korint ya rubuta cewa har lokacin ana karanta ta da babbar murya a ikkilisiyarsa a Ranar Ubangiji.",
+    "Ƙarnuka da yawa an san wasiƙar daga kwafi ɗaya ne kawai da ya lalace, wanda aka ɗaura a cikin Codex Alexandrinus bayan Sabon Alkawari. Philotheos Bryennios ya sami cikakken kwafi a Konstantinoful, aka kuma buga shi a 1875; ya cike surorin da suka ɓace, har da doguwar addu’ar ƙarshe. A cikin wannan rubutun hannu kuma akwai dukan abin da ake kira “Wasiƙa ta Biyu ta Clement”. Wannan ba wasiƙa ba ce, ba kuma tasa ba ce: wa’azi ne na wani mai wa’azi da ba a san shi ba na ƙarni na biyu, wa’azin Kirista mafi tsufa da ya rage a wajen Sabon Alkawari."
+   ],
+   "trad": "Ikkilisiyar farko a Roma",
+   "onsite": "Wasiƙa ta Farko zuwa ga Korintiyawa (cikakkiya), da kuma tsohon wa’azin da aka sani da Wasiƙa ta Biyu ta Clement, a fassarar <cite>Ante-Nicene Fathers</cite>",
+   "read": "Wasiƙar Clement da tsohon wa’azin da ake kira ta biyunsa, tare da nassosin da suke ambata (da Turanci)"
+  },
+  "ignatius-antioch": {
+   "name": "Ignatius na Antiyok",
+   "years": "ya rasu wajen 110",
+   "blurb": "Bishop na Antiyok ta Suriya. Wasiƙu bakwai da ya rubuta yayin da ake kai shi Roma don ya mutu saboda bangaskiyarsa, a gajeren rubutunsu na Girkanci, a fassarar <cite>Ante-Nicene Fathers</cite>.",
+   "lede": "Bishop na Antiyok ta Suriya, wanda ya rubuta wasiƙu bakwai yayin da ake kai shi Roma don a jefa wa namomin jeji.",
+   "alt": "Zanen bango na Ignatius na Antiyok",
+   "cap": "Ignatius na Antiyok, zanen bango na Theophanes na Kirit a gidan zuhudu na Stavronikita, Dutsen Athos, 1545.",
+   "body": [
+    "Ignatius bishop ne na ikkilisiyar Antiyok, inda aka fara kiran almajirai da suna Kirista. Eusebius ya lissafa shi a matsayin bishop na biyu a can bayan Bitrus, wanda ya gāji Evodius. Yakan kira kansa Theophorus, wato “mai ɗauke da Allah”. Ba a san kome game da rayuwarsa ta baya ba.",
+    "A zamanin sarki Trajan (98–117) aka kama shi aka aika da shi Roma ana tsaronsa, “a ɗaure da damisoshi goma, wato ƙungiyar sojoji”. A hanya, a Simirna, ya rubuta wa ikkilisiyoyin Afisa, Magnesia da Tralles, waɗanda suka aiki mutane su tarye shi. Ya kuma rubuta wa ikkilisiyar Roma, yana roƙonta kada ta hana shi mutuwa saboda bangaskiya: “Ni alkamar Allah ne; ku bar haƙoran namomin jeji su niƙa ni, domin a same ni tsabtataccen burodin Kiristi.” Daga Toruwas ya rubuta wa ikkilisiyoyin Filadelfiya da Simirna, da kuma Polycarp, bishop na Simirna. An gaskata cewa ya mutu a Roma ba da daɗewa ba bayan haka.",
+    "Wasiƙunsa suna ƙarfafa ikkilisiyoyi su kasance ɗaya a ƙarƙashin bishop ɗinsu, dattawa da masu hidima. A kan malaman da suka ce jikin Kiristi kamar jiki ne kawai a gani, wasiƙun suna nanata cewa an haife shi da gaske, ya sha wahala da gaske, ya kuma tashi da gaske cikin jiki. A ƙarnukan baya an ƙara wa wasiƙun tsawo, aka kuma ƙirƙiri waɗansu na ƙarya da sunansa. <cite>Ante-Nicene Fathers</cite> ya buga gajeren rubutun Girkanci da mai tsawo gefe da gefe. Gajeren (wanda yanzu akan kira na tsakiya), wanda J. B. Lightfoot da Theodor Zahn suka kāre a shekarun 1870 da na 1880, shi ne aka fi yarda cewa na gaskiya ne, shi ne kuma aka ba da a wannan shafi."
+   ],
+   "trad": "Ikkilisiyar farko a Antiyok (Kiristocin Orthodox na Gabas, Katolika da Furotesta suna girmama shi)",
+   "onsite": "Wasiƙunsa bakwai, a gajeren rubutun Girkanci, a fassarar <cite>Ante-Nicene Fathers</cite>",
+   "read": "Wasiƙu bakwai na Ignatius, tare da nassosin da suke ambata (da Turanci)"
+  },
+  "polycarp": {
+   "name": "Polycarp na Simirna",
+   "years": "wajen 69–155",
+   "blurb": "Bishop na Simirna, wanda manzanni suka koya wa. Wasiƙarsa zuwa ga Filibbiyawa, da wasiƙar ikkilisiyar Simirna game da yadda aka kashe shi saboda bangaskiya, a fassarar <cite>Ante-Nicene Fathers</cite>.",
+   "lede": "Bishop na Simirna, mahaɗi tsakanin manzanni da ikkilisiyar ƙarshen ƙarni na biyu, wanda aka ƙone saboda bangaskiyarsa yana da shekara tamanin da shida.",
+   "alt": "Zanen bango na Polycarp",
+   "cap": "Polycarp, zanen bango a gidan zuhudu na Stavronikita, Dutsen Athos, ƙarni na 16.",
+   "body": [
+    "Irenaeus, wanda ya ji wa’azin Polycarp sa’ad da yake yaro, ya ce manzanni ne suka koya wa Polycarp, ya yi magana da mutane da yawa waɗanda suka ga Ubangiji, kuma manzanni ne suka naɗa shi bishop na Simirna. A wata wasiƙa ya tuna yadda Polycarp yakan ba da labarin tattaunawarsa da Yohanna. Ignatius ya zauna tare da shi a Simirna a hanyarsa ta zuwa Roma, daga baya kuma ya rubuta masa wasiƙa. A tsufansa Polycarp ya tafi Roma don ya tattauna da bishop na can, Anicetus, a kan ranar Ista. Ba su yarda da juna ba, amma suka rabu da salama.",
+    "Rubutunsa ɗaya kaɗai ya rage: wasiƙa zuwa ga ikkilisiyar Filibbi, wadda ta roƙe shi kwafin wasiƙun Ignatius. Gajeriya ce mai amfani ga rayuwa, cike da kalmomin Sabon Alkawari, musamman na 1 Bitrus da na wasiƙun Bulus. Tana kuma baƙin ciki a kan Valens, wani dattijo a can wanda ya fāɗi saboda ƙaunar kuɗi.",
+    "Da tsanantawa ta taso a Simirna, aka kama shi aka kawo shi filin wasa, gwamna kuma ya matsa masa ya “rantse da sa’ar Kaisar” ya kuma zagi Kiristi. Ya amsa ya ce, “Shekara tamanin da shida ina bauta masa, bai kuwa taɓa yi mini wani laifi ba; ta yaya zan zagi Sarkina da Mai Cetona?” Aka ƙone shi da rai, mai yiwuwa a 155 ko 156. Ikkilisiyar Simirna ta ba da labarin a wata wasiƙa zuwa ga ikkilisiyar Philomelium, wato <cite>Martyrdom of Polycarp</cite> (Mutuwar Polycarp saboda bangaskiya), labari mafi tsufa na Kiristan da aka kashe saboda bangaskiya da aka rubuta a wajen Sabon Alkawari."
+   ],
+   "trad": "Ikkilisiyar farko a Asiya Ƙarama",
+   "onsite": "Wasiƙarsa zuwa ga Filibbiyawa, da wasiƙar ikkilisiyar Simirna a kan mutuwarsa saboda bangaskiya, a fassarar <cite>Ante-Nicene Fathers</cite>",
+   "read": "Wasiƙar Polycarp da labarin mutuwarsa saboda bangaskiya, tare da nassosin da suke ambata (da Turanci)"
+  },
+  "barnabas": {
+   "name": "Wasiƙar Barnabas",
+   "years": "wajen 70–135",
+   "blurb": "Tsohuwar wasiƙar Kirista ta marubuci da ba a san shi ba, wadda aka daɗe ana cewa ta Barnabas abokin tafiyar Bulus ce, kuma tana karanta Tsohon Alkawari a matsayin littafi game da Kiristi. A fassarar <cite>Ante-Nicene Fathers</cite>.",
+   "lede": "Tsohuwar wasiƙar Kirista, wadda aka daɗe ana cewa ta Barnabas abokin tafiyar Bulus ce, tana karanta Tsohon Alkawari a matsayin littafi game da Kiristi.",
+   "alt": "Zanen manzo Barnabas",
+   "cap": "Manzo Barnabas, wanda bisa ga al’ada aka ce shi ne marubucin wasiƙar; zanen wani mai zane na Lombardy da ba a san sunansa ba.",
+   "body": [
+    "Wasiƙar ba ta ambaci marubucinta ba. Clement na Alekzandariya, wajen shekara ta 200, ya ɗauko maganarta a matsayin aikin Barnabas, abokin tafiyar Bulus, amma yau masana kaɗan ne suke tsammani Barnabas ne ya rubuta ta. Tana magana a kan haikalin Urushalima kamar an riga an rushe shi, saboda haka an rubuta ta bayan A.D. 70, mai yiwuwa kuma kafin tawayen 132–135; mutane da yawa suna tsammani daga Alekzandariya ta fito. Waɗansu ikkilisiyoyi sun karanta ta tare da Nassosi: Codex Sinaiticus na ƙarni na huɗu ya kwafe ta bayan littafin Ru’uya ta Yohanna. Amma Eusebius ya sa ta cikin rubuce-rubucen “marasa inganci”, a wajen Sabon Alkawari.",
+    "Sashenta na farko, wanda ya fi tsawo, yana hujja cewa Tsohon Alkawari, idan aka fahimce shi daidai, yana magana ne a kan Kiristi da ikkilisiya. Ana karanta hadayu, azumi, dokokin abinci, akuyar azazel, jan karsana da kaciya a matsayin alamu da misalai, sau da yawa da fassarar misali mai ƙarfin hali. Ta wuce Sabon Alkawari a hukuncin da ta yi wa Isra’ila: ta ce an rasa alkawarin tun a Sinai sa’ad da Musa ya farfashe allunan (surori na 4 da 14), har ya zama bai taɓa zama na Yahudawa da gaske ba.",
+    "Sashe na biyu (surori 18–20) ya bayyana “hanyoyi biyu”, ta haske da ta duhu, tsarin koyarwar halin kirki wanda yake cikin <cite>Didache</cite> ma. Ayoyi masu yawa da ta ɗauko suna nuna yadda ake karanta Tsohon Alkawari ana kuma koyar da shi a ikkilisiya ba da daɗewa ba bayan manzanni, yawanci daga Septuagint na Girkanci."
+   ],
+   "trad": "Ikkilisiyar farko; ba a san marubucin ba",
+   "onsite": "Wasiƙar Barnabas, a fassarar <cite>Ante-Nicene Fathers</cite>",
+   "read": "Wasiƙar Barnabas, tare da nassosin da take ambata (da Turanci)"
+  },
+  "diognetus": {
+   "name": "Wasiƙa zuwa ga Diognetus",
+   "years": "ƙarni na 2",
+   "blurb": "Tsohuwar kāriyar bangaskiyar Kirista daga marubuci da ba a san sunansa ba, wadda aka rubuta wa wani mai tambaya mai suna Diognetus. A fassarar <cite>Ante-Nicene Fathers</cite>.",
+   "lede": "Tsohuwar kāriyar bangaskiyar Kirista daga marubuci da ba a san shi ba, wadda aka rubuta wa wani mai tambaya mai suna Diognetus.",
+   "alt": "Shafin taken bugun 1592 na Wasiƙa zuwa ga Diognetus",
+   "cap": "Shafin taken bugu na farko na Wasiƙa zuwa ga Diognetus, wanda Henri Estienne ya wallafa a 1592. Ba hoton mutum ba ne: ba a san marubucin ba.",
+   "body": [
+    "Ba a san kome ba game da marubucin ko Diognetus. Masu shirya littafin sun kira marubucin Mathetes, wato “almajiri” a Girkanci, domin a sura ta 11 mai maganar ya kira kansa “almajirin Manzanni”; amma wannan sura tana cikin sashen ƙarshe, wanda mai yiwuwa ya fito ne daga wani rubutu dabam. Akan ce an rubuta wasiƙar a ƙarni na biyu. Babu wani marubuci na dā da ya ambace ta. Ta rage a cikin rubutun hannu guda ɗaya na zamanin tsakiya, wanda aka samu a Konstantinoful a ƙarni na sha biyar, Henri Estienne kuma ya fara buga shi a 1592. Wuta ta hallaka wannan rubutun hannu a Strasbourg a shekara ta 1870.",
+    "Diognetus ya tambayi abin da ya sa Kiristoci suke raina allolin Girkawa da kuma sujadar Yahudawa, da irin ƙaunar da suke yi wa juna, da kuma dalilin da ya sa bangaskiyarsu ta zo duniya a makare haka. Marubucin ya amsa da kyakkyawan Girkanci. Akan ambaci yadda ya kwatanta Kiristoci: suna “zama a ƙasashensu, amma kamar baƙi kawai”, kuma suna cikin duniya kamar yadda rai yake cikin jiki.",
+    "A tsakiyarta (sura ta 9) akwai ɗaya daga cikin furuci mafi haske na farko game da mutuwar Kiristi domin masu zunubi: Allah “ya ba da Ɗansa a matsayin fansa dominmu, Mai Tsarkin nan domin masu laifi … Ina misalin daɗin wannan musaya! … domin a ɓoye muguntar mutane da yawa cikin Mai Adalci guda ɗaya, adalcin Ɗaya kuma ya kuɓutar da masu laifi da yawa!” Surori biyu na ƙarshe (11 da 12) sun bambanta a salo, mai yiwuwa kuma an ƙara su daga wani rubutu dabam."
+   ],
+   "trad": "Ikkilisiyar farko; ba a san marubucin ba",
+   "onsite": "Wasiƙa zuwa ga Diognetus, a fassarar <cite>Ante-Nicene Fathers</cite>",
+   "read": "Wasiƙa zuwa ga Diognetus, tare da nassosin da take ambata (da Turanci)"
+  },
+  "cyprian": {
+   "name": "Cyprian na Carthage",
+   "years": "wajen 200–258",
+   "lt": "Wasiƙun Cyprian na Carthage",
+   "blurb": "Bishop na Carthage a Arewacin Afirka, wanda aka kashe saboda bangaskiya. Wasiƙunsa na lokacin tsanantawar Decius da na gardandamin da suka biyo baya, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Ante-Nicene Fathers</cite> (1886).",
+   "lede": "Bishop na Carthage a lokacin tsanantawar Decius, wanda ya jagoranci ikkilisiyarsa ta wasiƙu, aka kuma kashe shi saboda bangaskiya.",
+   "alt": "Zanen bango na Cyprian na Carthage",
+   "cap": "Cyprian na Carthage, zanen bango a ikkilisiyar Panagia tou Arakos, Lagoudera, Saifurus, 1192.",
+   "body": [
+    "Thascius Caecilius Cyprianus attajirin malamin fasahar magana ne a Carthage ta Arewacin Afirka. Ya zo ga bangaskiya a tsakiyar shekarunsa, wajen 246, ya ba matalauta da yawa daga cikin dukiyarsa, daga baya kuma ya rubuta labarin tubansa a wata wasiƙa zuwa ga abokinsa Donatus. A cikin shekara biyu ko uku aka zaɓe shi bishop na Carthage.",
+    "Da sarki Decius ya umarci dukan ’yan ƙasa su miƙa wa alloli hadaya a shekara ta 250, sai Cyprian ya ɓuya, ya kuma ja ragamar ikkilisiyarsa ta wasiƙu; waɗansu sun ga laifinsa a kan haka. Kiristoci da yawa sun miƙa hadaya, ko kuma sun sayi takardun shaida cewa sun miƙa. Wasiƙun sun nuna yadda shi, tare da Cornelius, bishop na Roma, da majalisun bishop-bishop na Afirka, suka tsara yadda za a sāke karɓar irin waɗannan Kiristoci da suka “fāɗi” bayan sun tuba. Ya yi tsayayya da waɗanda suke so a karɓe su nan da nan, da kuma ƙungiyar Novatian mai tsanani wadda ba ta so a karɓe su sam. Littafinsa <cite>On the Unity of the Church</cite> (A kan Haɗin Kan Ikkilisiya) na wannan gwagwarmaya ne.",
+    "Daga baya ya yi saɓani mai zafi da Stephen, bishop na Roma, yana cewa baftismar da masu koyarwar ƙarya suka yi a wajen ikkilisiya ba baftisma ba ce. A tsanantawar Valerian aka kore shi zuwa Curubis, sa’an nan a ranar 14 ga Satumba 258 aka fille masa kai kusa da Carthage; shi ne bishop na Carthage na farko da aka kashe saboda bangaskiya. Mai hidimar ikkilisiyarsa (deacon) Pontius ya rubuta labarin rayuwarsa."
+   ],
+   "trad": "Ikkilisiyar Latin ta farko a Arewacin Afirka (Kiristocin Katolika, Orthodox da Furotesta suna girmama shi)",
+   "onsite": "Wasiƙunsa, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Ante-Nicene Fathers</cite> (1886)",
+   "read": "Wasiƙun Cyprian, tare da nassosin da suke ambata (da Turanci)"
+  },
+  "athanasius": {
+   "name": "Athanasius na Alekzandariya",
+   "years": "wajen 296–373",
+   "lt": "Wasiƙun Athanasius na Alekzandariya",
+   "blurb": "Bishop na Alekzandariya, mai kāre bangaskiyar Nicaea. Wasiƙunsa na Idi (na Ista) zuwa ga ikkilisiyoyin Masar da wasiƙunsa na kansa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1892).",
+   "lede": "Bishop na Alekzandariya, wanda ya ba da rayuwarsa ga kāre cikakken allahntakar Kiristi a kan mabiyan Arius, aka kuma kore shi zuwa ƙasar baƙunci sau biyar saboda haka.",
+   "alt": "Hoton icon na Athanasius na Alekzandariya",
+   "cap": "Athanasius na Alekzandariya, hoton icon.",
+   "body": [
+    "Sa’ad da yake matashi mai hidimar ikkilisiya (deacon), Athanasius ya tafi tare da bishop ɗinsa, Alexander, zuwa Majalisar Nicaea a shekara ta 325, wadda ta la’anci koyarwar Arius cewa Ɗan Allah halitta ne. Bayan shekara uku ya gāji Alexander ya zama bishop na Alekzandariya, kuma shekara arba’in da biyar da suka biyo baya ya kāre bangaskiyar Nicaea cewa Ɗan “yana da zati ɗaya da Uban”.",
+    "Tsayawarsa ta jawo masa maƙiya a ikkilisiya da a fadar sarki. Sau biyar aka kore shi daga kujerarsa, a ƙarƙashin sarakuna Constantine, Constantius, Julian da Valens, ya kuma yi kusan shekara goma sha bakwai a ƙasar baƙunci, har ma wani lokaci ya ɓuya a cikin masu zuhudu na jejin Masar. Ban da rubuce-rubucensa a kan mabiyan Arius, ya rubuta <cite>On the Incarnation of the Word</cite> (A kan Zaman Kalma Mutum) da <cite>Life of Antony</cite>, tarihin rayuwar Antony mai zaman kaɗaici.",
+    "Kowace shekara bishop na Alekzandariya yakan aika wa ikkilisiyoyin Masar wasiƙa da take sanar da ranar Ista da lokacin azumin da yake gabanta. Waɗansu daga cikin Wasiƙun Idi na Athanasius sun rage. Ta talatin da tara, ta shekara ta 367, ta jera littattafan Nassi: Sabon Alkawarinta daidai littattafai ashirin da bakwai ne waɗanda muke da su, jeri mafi tsufa da aka sani da ya yi haka; Tsohon Alkawarinta kuma ya bar Apocrypha a waje, waɗanda ta yaba da su don karatu kawai."
+   ],
+   "trad": "Ikkilisiyar Girkawa ta farko (Kiristocin Orthodox na Gabas, Katolika da Furotesta suna girmama shi)",
+   "onsite": "Wasiƙunsa na Idi da na kansa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1892)",
+   "read": "Wasiƙun Idi da na kansa na Athanasius, tare da nassosin da suke ambata (da Turanci)"
+  },
+  "basil": {
+   "name": "Basil na Kaisariya",
+   "years": "wajen 330–379",
+   "lt": "Wasiƙun Basil na Kaisariya",
+   "blurb": "Bishop na Kaisariya ta Kaffadokiya, wanda ake kira Basil Mai Girma. Wasiƙunsa, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1895).",
+   "lede": "Bishop na Kaisariya ta Kaffadokiya, mai kāre bangaskiyar Nicaea da wanda ya kafa babbar cibiyar taimakon jama’a, ana kiransa Basil Mai Girma.",
+   "alt": "Hoton mosaic na Basil Mai Girma",
+   "cap": "Basil Mai Girma, hoton mosaic a St. Sophia’s Cathedral, Kyiv, ƙarni na 11.",
+   "body": [
+    "An haifi Basil a wani iyalin Kirista na Kaisariya ta Kaffadokiya; ana tunawa da kakarsa Macrina, da ’yar’uwarsa Macrina, da kuma ƙanensa Gregory na Nyssa a cikin ikkilisiya. Ya yi karatu a Konstantinoful da Atens, inda babban abokinsa shi ne Gregory na Nazianzus. Wajen shekara ta 357 aka yi masa baftisma, ya bar aikin malamin fasahar magana, kuma bayan ya ziyarci masu zuhudu na Masar da Suriya, ya yi rayuwar addu’a da aiki a Fontus. Dokokinsa na zaman tare sun tsara gidajen zuhudu na ikkilisiyar Gabas.",
+    "An naɗa shi dattijo a Kaisariya, ya kuma zama bishop ɗinta a 370. Ya yi tsayayya da sarki Valens, mai goyon bayan mabiyan Arius, ya kuma yi aiki don ya haɗa kan ikkilisiyoyin da suke riƙe da bangaskiyar Nicaea. Littafinsa <cite>On the Holy Spirit</cite> (A kan Ruhu Mai Tsarki) yana kāre cikakken allahntakar Ruhu. A wajen birnin ya gina babbar cibiya mai asibiti, gidan matalauta da masaukin matafiya, wadda mutane suke kira Basileias.",
+    "Ya rasu a 379, a gajiye, yana da shekara kusan hamsin, shekara biyu kafin Majalisar Konstantinoful ta tabbatar da bangaskiyar da ya kāre. Wasiƙunsa, fiye da ɗari uku, sun shafi batutuwa tun daga abokantaka da harkokin ikkilisiya har zuwa wasiƙun “canonical” a kan horon ikkilisiya da ya rubuta wa abokinsa matashi Amphilochius."
+   ],
+   "trad": "Ikkilisiyar Girkawa ta farko (Kiristocin Orthodox na Gabas, Katolika da Furotesta suna girmama shi)",
+   "onsite": "Wasiƙunsa, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1895)",
+   "read": "Wasiƙun Basil, tare da nassosin da suke ambata (da Turanci)"
+  },
+  "ambrose": {
+   "name": "Ambrose na Milan",
+   "years": "wajen 339–397",
+   "lt": "Wasiƙun Ambrose na Milan",
+   "blurb": "Bishop na Milan, wanda ya yi wa Augustine baftisma. Zaɓaɓɓun wasiƙunsa, a kan Bagaden Nasara, manyan ikkilisiyoyin (basilica) Milan da sarki Theodosius, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1896).",
+   "lede": "Gwamnan da jama’a suka nace ya zama bishop na Milan, mai wa’azi marar tsoro wanda ya yi wa Augustine baftisma.",
+   "alt": "Hoton mosaic na Ambrose",
+   "cap": "Ambrose, tsohon hoton mosaic a ɗakin sujada na San Vittore in Ciel d’Oro, Sant’Ambrogio, Milan.",
+   "body": [
+    "An haifi Ambrose a Trier, inda mahaifinsa yake wakilin sarki a Gaul, aka kuma horar da shi don aikin gwamnati a Roma. Wajen shekara ta 370 ya zama gwamnan lardin da babban birninsa Milan ne. Da bishop Auxentius, mabiyin Arius, ya mutu a 374, sai Ambrose ya tafi ikkilisiya don ya kiyaye zaman lafiya a zaɓen da ake gardama a kai, mutane kuwa suka yi kira cewa shi ne za a naɗa bishop. Har lokacin ana koya masa ne kafin baftisma; cikin mako guda aka yi masa baftisma aka kuma naɗa shi.",
+    "Ya mai da hankali ga nazarin Nassosi da masanan tauhidi na Girkawa, ya kuma zama mai wa’azi mai iko. Ya yi tsayayya da roƙon Symmachus, sanata marar bin Kiristi, cewa a mayar da Bagaden Nasara zuwa gidan Majalisar Dattawa (384). Ya ƙi yarda da sarauniya Justina sa’ad da ta nemi a ba mabiyan Arius ikkilisiya a Milan (386), ya kuma sa mutane suna rera waƙoƙin yabo da ya rubuta yayin da suke riƙe da ikkilisiyar. A 390 ya ƙi ba sarki Theodosius Jibin Ubangiji sai da ya nuna tuba a gaban jama’a saboda kisan gillar da aka yi a Tessalonika.",
+    "Wa’azinsa ne ya jawo Augustine, wanda ya zo Milan a matsayin malamin fasahar magana, zuwa ga bangaskiya, Ambrose kuma ya yi masa baftisma a Ista na 387. Ambrose ya rasu a 397."
+   ],
+   "trad": "Ikkilisiyar Latin ta farko (Kiristocin Katolika, Orthodox da Furotesta suna girmama shi)",
+   "onsite": "Zaɓaɓɓun wasiƙunsa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1896)",
+   "read": "Wasiƙun Ambrose, tare da nassosin da suke ambata (da Turanci)"
+  },
+  "jerome": {
+   "name": "Jerome",
+   "years": "wajen 347–420",
+   "lt": "Wasiƙun Jerome",
+   "blurb": "Masani kuma mai fassara Littafi Mai Tsarki zuwa Latin, wanda ya zauna a Betlehem. Wasiƙunsa, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1893).",
+   "lede": "Masani kuma mai fassara Littafi Mai Tsarki zuwa Latin, wanda Vulgate nasa ya zama Littafi Mai Tsarki na ikkilisiyar Yamma har shekara dubu.",
+   "alt": "Zanen Jerome",
+   "cap": "Jerome, wani sashe na zanen Francisco de Zurbarán, wajen 1640–45.",
+   "body": [
+    "An haifi Eusebius Hieronymus a Stridon, kusa da iyakar Dalmatiya, ya kuma yi karatu a Roma, inda aka yi masa baftisma. Bayan waɗansu shekaru tare da masu zuhudu a arewacin Italiya, ya yi zaman kaɗaici a jejin Suriya, inda ya fara koyon Ibraniyanci daga wani Bayahude da ya zama Kirista. An naɗa shi dattijo a Antiyok.",
+    "Daga 382 zuwa 385 shi ne sakataren Damasus, bishop na Roma, wanda ya roƙe shi ya gyara Linjilolin Latin. A Roma ya koya wa wata ƙungiyar mata masu ibada Nassi, cikinsu har da gwauruwa Paula da ’yarta Eustochium. Da ya bar Roma a 385 suka bi shi, a Betlehem kuma suka kafa gidajen zuhudu, inda Jerome ya zauna har ƙarshen rayuwarsa.",
+    "A can ya fassara yawancin Tsohon Alkawari kai tsaye daga Ibraniyanci, maimakon daga Septuagint na Girkanci, ya kuma rubuta sharhi a kan littattafan Littafi Mai Tsarki da yawa; aikinsa ne ya zama ginshiƙin Vulgate na Latin. Ya rubuta cewa “rashin sanin Nassosi rashin sanin Kiristi ne.” Mutum ne mai ilimi da himma, amma alƙalaminsa mai kaifi ne, yana kuma saurin fushi. Wasiƙunsa sun nuna duka biyun, a faɗarsa da tsohon abokinsa Rufinus a kan Origen, da kuma a doguwar musayar wasiƙunsa da Augustine, wadda wani lokaci take da zafi. Ya rasu a Betlehem a shekara ta 420."
+   ],
+   "trad": "Ikkilisiyar Latin ta farko (Kiristocin Katolika, Orthodox da Furotesta suna girmama shi)",
+   "onsite": "Wasiƙunsa, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1893)",
+   "read": "Wasiƙun Jerome, tare da nassosin da suke ambata (da Turanci)"
+  },
+  "leo": {
+   "name": "Leo Mai Girma",
+   "years": "ya rasu 461",
+   "lt": "Wasiƙun Leo Mai Girma",
+   "blurb": "Bishop na Roma, wanda Majalisar Chalcedon ta karɓi wasiƙarsa a kan zatin Kiristi, wato Tome nasa. Zaɓaɓɓun wasiƙunsa, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1895).",
+   "lede": "Bishop na Roma daga 440 zuwa 461, wanda Majalisar Chalcedon ta karɓi wasiƙarsa a kan zatin Kiristi.",
+   "alt": "Zanen Leo Mai Girma",
+   "cap": "Leo Mai Girma, zanen Francisco de Herrera Ƙarami, ƙarni na 17 (Prado, Madrid).",
+   "body": [
+    "Kaɗan ne aka sani game da farkon rayuwar Leo. Tun yana mai hidimar ikkilisiya (deacon) a Roma akan danƙa masa muhimman ayyuka, kuma yayin da yake tafiyar aike a Gaul a shekara ta 440 aka zaɓe shi bishop na Roma.",
+    "Da Eutyches na Konstantinoful ya koyar cewa bayan Kiristi ya zama mutum yana da ɗabi’a ɗaya kaɗai, sai Leo ya rubuta wa Flavian, bishop na Konstantinoful, wasiƙar da aka sani da <cite>Tome</cite> (449). Tana koyar da cewa a cikin Yesu Kiristi guda ɗaya cikakkiyar ɗabi’ar Allah da cikakkiyar ɗabi’ar mutum sun haɗu ba tare da an gauraye su ko an raba su ba. Majalisar Chalcedon ta 451 ta karɓe ta a matsayin bangaskiya ta gaskiya, kuma tun daga lokacin yawancin ikkilisiyoyin Gabas da Yamma suna riƙe da wannan koyarwa.",
+    "A 452 ya tafi tare da jakadu don ya sadu da Attila, sarkin Huns, a arewacin Italiya, Attila kuwa ya juya ya koma. A 455, da Vandalawa suka ci Roma, Leo ya rinjayi sarkinsu Gaiseric ya bar birnin ba tare da ƙonewa da kisa ba. Ya riƙe da ƙarfi cewa bishop na Roma yana magana ne da ikon Bitrus, da’awar da ta tsara matsayin paparoma na baya. Wa’azozinsa da wasiƙunsa suna nuna mai wa’azi mai bayyana magana sarai, mai kuma kula."
+   ],
+   "trad": "Ikkilisiyar Latin ta farko (Kiristocin Katolika da Orthodox suna girmama shi; Furotesta ma suna riƙe da koyarwarsa a kan Kiristi)",
+   "onsite": "Zaɓaɓɓun wasiƙunsa, tare da wasiƙun da aka rubuta masa, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1895)",
+   "read": "Wasiƙun Leo, tare da nassosin da suke ambata (da Turanci)"
+  },
+  "gregory": {
+   "name": "Gregory Mai Girma",
+   "years": "wajen 540–604",
+   "lt": "Wasiƙun Gregory Mai Girma",
+   "blurb": "Bishop na Roma, wanda ya aika masu bishara zuwa ga Turawan Ingila. Zaɓaɓɓun wasiƙunsa daga Rajistar, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898).",
+   "lede": "Bishop na Roma daga 590 zuwa 604, wanda ya kira kansa “bawan bayin Allah” ya kuma aika masu bishara zuwa ga Turawan Ingila.",
+   "alt": "Zanen Gregory Mai Girma a rubutun hannu",
+   "cap": "Gregory Mai Girma, zanen ado a rubutun hannu, ƙarni na 12 (ɗakin karatu na birnin Douai).",
+   "body": [
+    "Gregory ya fito ne daga iyalin manyan mutanen Roma, kuma shi ne shugaban birnin wajen shekara ta 573. Ba da daɗewa ba bayan haka ya bar aikin gwamnati, ya mai da gidan iyalinsa a Tudun Caelian gidan zuhudu, ya kuma zama mai zuhudu. Bishop na Roma ya aike shi wakilinsa zuwa fadar sarki a Konstantinoful, inda ya yi shekaru da dama.",
+    "A 590, yayin da annoba take ta’adi a Roma, aka zaɓe shi bishop. Yaƙi da Lombardawa ya lalatar da Italiya, sai Gregory ya sami kansa yana ciyar da birnin, yana kula da gonakin ikkilisiya a Sisiliya da waɗansu wurare, yana fansar kamammu yana kuma yin sulhu. Ya kira kansa “bawan bayin Allah”. A 596 ya aiki Augustine, wani mai zuhudu, tare da ƙungiyar abokan tafiya su yi wa Turawan Ingila wa’azi, wasiƙunsa kuma suna ba su shawara mai amfani.",
+    "<cite>Pastoral Rule</cite> (Dokar Makiyaya), littafinsa a kan ayyukan fasto, masu hidima sun karanta shi har ƙarnuka da yawa. Ya kuma yi rubutu a kan littafin Ayuba, ya yi wa’azi a kan Linjiloli da Ezekiyel. Wajen wasiƙunsa 850 sun rage a cikin Rajistarsa; suna nuna aikin kowace rana na fasto kuma shugaba mai yawan aiki. Ya rasu a 604."
+   ],
+   "trad": "Ikkilisiyar Latin (Kiristocin Katolika da Orthodox suna girmama shi, Furotesta da yawa ma suna darajanta shi)",
+   "onsite": "Zaɓaɓɓun wasiƙunsa daga Rajistar, a fassarar <cite>Nicene and Post-Nicene Fathers</cite> (1895–1898)",
+   "read": "Wasiƙun Gregory, tare da nassosin da suke ambata (da Turanci)"
+  }
+ }
+}
