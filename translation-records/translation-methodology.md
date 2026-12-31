@@ -308,4 +308,9 @@ Live 12:29 p.m. Eastern.
 The review (claude/liberty-doctrinal-review.md) read 228 proof-texts in each of the seven Bibles and found no heretical rendering. Its group A was applied and is live since 9:47 p.m. Eastern; a fresh reader in each language heard the new wording first.
 - **Kazakh, "greater":** of God, ұлы, not үлкен ("older"): Jhn 10:29, 14:28; 1Jn 3:20, 4:4. Of a servant or messenger, артық: Jhn 13:16, 15:20 (the reader found ұлы too lofty there).
 - **Tajik:** Tit 2:13 "зуҳури ҷалоли Исои Масеҳ, Худои бузург ва Наҷотдиҳандаи мо"; 2Pe 1:1 "адолати Исои Масеҳ, ки Худо ва Наҷотдиҳандаи мост". Both titles belong to Jesus.
-- **Waiting for Dick:** which Old Testament reading all seven follow in eight places, and one wording for Rev 3:14 and Col 1:15 (claude/liberty-review-status.md).
+- **Ruled by Dick, 11:04 p.m. ("follow our rule on the translation questions"), live 11:29 p.m.; 34 verses, old and new text in translation-records/bibles/text-rulings-dec30.json.** The rule: the Hebrew, except where the ESV and the BSB both leave it.
+  - 1Sa 10:1 (sw, uz, tg, am) and 13:15 (sw, tg, am): the shorter Hebrew. 1Sa 13:5 (tg): 30,000 chariots.
+  - Jdg 14:15 (tg): fourth day. Ezk 45:1 (uz, kk, ky, tk): 20,000 wide. 1Ch 18:16 (tk): Ahimelech.
+  - Haggai 1-2, Zechariah 3, 6:11 (uz): Yoshua; Ezra and Nehemiah keep Yeshua. 2Ch 25:23 (uz, sw, am): Jehoahaz.
+  - Rev 3:14 "Beginning": Kyrgyz changed from Башаты (source) to Башталышы. Kazakh keeps Бастауы, the same word it has for "Beginning" in Rev 21:6 and 22:13.
+  - Col 1:15 "firstborn of": uz and tk changed from "over".
