@@ -2041,7 +2041,7 @@
      Open Bible Dictionary (adapted from Tyndale's), Biblica key terms, translationWords. An entry with an empty word is an
      article that cites the verse without a word to link. A language can have several, the first linked first. */
   var NDICT = { ru: [{ src: "nik", tr: ["SYN"], label: "Словарь" }, { src: "d-ru", label: "Словарь" }] };
-  var NDLABEL = { de: "Bibellexikon", ha: "Ƙamus", am: "መዝገበ ቃላት", my: "အဘိဓာန်", tg: "Луғат", ar: "قاموس الكتاب", fr: "Dictionnaire", es: "Diccionario", pt: "Dicionário", hi: "शब्दकोश", sw: "Kamusi", "zh-TW": "聖經詞典", zh: "圣经词典", nl: "Woordenboek", vi: "Từ điển", tl: "Diksiyonaryo", bn: "অভিধান", uk: "Словник" };
+  var NDLABEL = { uz: "Lugʻat", de: "Bibellexikon", ha: "Ƙamus", am: "መዝገበ ቃላት", my: "အဘိဓာန်", tg: "Луғат", ar: "قاموس الكتاب", fr: "Dictionnaire", es: "Diccionario", pt: "Dicionário", hi: "शब्दकोश", sw: "Kamusi", "zh-TW": "聖經詞典", zh: "圣经词典", nl: "Woordenboek", vi: "Từ điển", tl: "Diksiyonaryo", bn: "অভিধান", uk: "Словник" };
   Object.keys(NDLABEL).forEach(function (l) { NDICT[l] = [{ src: "d-" + l.toLowerCase(), label: NDLABEL[l] }]; });
   function ndicts() { return NDICT[I18N.lang === "pt-PT" ? "pt" : String(I18N.lang || "en")] || []; }
   function applyNatDictLinks() { ndicts().reduce(function (p, nd) { return p.then(function () { return applyNatDict(nd); }); }, Promise.resolve()); }

@@ -598,7 +598,7 @@
 
   /* ---------- run a search ---------- */
   // Bible dictionaries in the reader's language (data/dict/d-<lang>/ and, in Russian, nik), Dec 30, 2026
-  var DICTL = { de: "Bibellexikon", ha: "Ƙamus na Littafi Mai Tsarki", am: "የመጽሐፍ ቅዱስ መዝገበ ቃላት", my: "ကျမ်းစာအဘိဓာန်", tg: "Луғати Китоби Муқаддас", ar: "قاموس الكتاب المقدس", fr: "Dictionnaire biblique", es: "Diccionario bíblico", pt: "Dicionário bíblico", hi: "बाइबल शब्दकोश", sw: "Kamusi ya Biblia", ru: "Библейский словарь", "zh-TW": "聖經詞典", zh: "圣经词典", nl: "Bijbels woordenboek", vi: "Từ điển Kinh Thánh", tl: "Diksiyonaryo ng Biblia", bn: "বাইবেল অভিধান", uk: "Біблійний словник" };
+  var DICTL = { uz: "Muqaddas Kitob lugʻati", de: "Bibellexikon", ha: "Ƙamus na Littafi Mai Tsarki", am: "የመጽሐፍ ቅዱስ መዝገበ ቃላት", my: "ကျမ်းစာအဘိဓာန်", tg: "Луғати Китоби Муқаддас", ar: "قاموس الكتاب المقدس", fr: "Dictionnaire biblique", es: "Diccionario bíblico", pt: "Dicionário bíblico", hi: "बाइबल शब्दकोश", sw: "Kamusi ya Biblia", ru: "Библейский словарь", "zh-TW": "聖經詞典", zh: "圣经词典", nl: "Bijbels woordenboek", vi: "Từ điển Kinh Thánh", tl: "Diksiyonaryo ng Biblia", bn: "বাইবেল অভিধান", uk: "Біблійний словник" };
   function langSection() {
     var sel = $("sr-lang"); return sel && sel.value ? sel.value : "";
   }
