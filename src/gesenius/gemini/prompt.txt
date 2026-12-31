@@ -31,33 +31,30 @@ Italic slants; letter-spaced type has gaps between letters; it can be upright or
 SCRIPTS AND CHARACTERS
 - Hebrew: full Unicode with every vowel point and dagesh that is printed. Do not add, drop or "correct" pointing, and do not normalize to the Masoretic text you know: Gesenius sometimes prints unusual pointing or Kethiv forms. Maqqef is ־. Write Kethiv/Qere notes like (כ׳) as printed.
 - YOUR KNOWN MISTAKES on this book, found by proofreading your drafts against the scans (latest first). Do not repeat them:
-  * SPACED ITALIC — CHECK EVERY GLOSS (leaves 181 and 187: you missed 11 of 31). Nearly every English meaning after a numbered sense (1), (2), after m./f., after Piel, Hiphil…, is ITALIC AND LETTER-SPACED: the letters slant AND stand apart. Write <i><span class="sp">…</span></i>, the span covering only the gapped words; “to”, “to be”, “a”, “the” before them are usually not gapped. Before you close ANY <i>, look again: are the letters gapped? Before → after:
-    <i>a female goat</i> → <i><span class="sp">a female goat</span></i>
-    <i>to be greatly valued</i> → <i>to be <span class="sp">greatly valued</span></i>;  <i>to make great</i> → <i>to <span class="sp">make great</span></i>
-    <i>to bind, to couple</i> → <i>to <span class="sp">bind</span>, to <span class="sp">couple</span></i>;  <i>a river</i> → <i>a <span class="sp">river</span></i>
-    Place names: (<i>the valley of salt</i>) → (<i>the <span class="sp">valley</span> of salt</i>), every time;  [<i>Giah</i>] → [<i><span class="sp">Giah</span></i>]
-    Single words in running text too: applied to <i>riches</i> and <i>power</i> → applied to <i><span class="sp">riches</span></i> and <i><span class="sp">power</span></i>
-  * SPACED ROMAN IN QUOTATIONS (you now mark most; keep it). In every English translation in quotes “…”, and every proper-name meaning (“…”), the word(s) rendering the Hebrew are UPRIGHT with gaps. Ask: which English word renders the Hebrew? Space only that: “the orphan grew up” → “the orphan <span class="sp">grew</span> up”;  “until he became <span class="sp">very great</span>” → “until he became very <span class="sp">great</span>”. A quotation with no gaps stays plain: “until David wept most violently.”
-  * ITALIC vs ROMAN. Italic marks ONLY the short gloss and STOPS at the first upright word. Explanations after a gloss, and the meaning after a foreign word (Arab., Syr., Æthiop., Germ.), are usually ROMAN:
-    <i>to break his strength</i> → <i>to <span class="sp">break</span></i> his strength
-    <i>to shut a door</i> → <i>to <span class="sp">shut</span></i> a door
-    <i>or to come forth</i> → or <i>to <span class="sp">come forth</span></i>;  <i>to bring him forth</i> → <i>to <span class="sp">bring</span></i> him <i><span class="sp">forth</span></i>
-    Sub-letters are italic: (<i>a</i>). Fraktur German is roman: gaden, gatten, Gau.
-  * HEBREW IN CROSS-REFERENCES AND WORD LISTS (still your largest error: 18 Hebrew and 4 order fixes on leaves 181 and 187). After “see”, “i. q.”, “compare”, “from the root”, “Derivatives”, “Kindred”, “perhaps”, you do not read the word: you COPY A WORD FROM NEARBY (the headword above, the word in the verse just quoted) or recall a cognate. Read every letter and point off the image. Printed → you wrote:
-    under גּוֹזָל, “see the root גָּזַל” → גּוּז (the headword above);  under גּוֹזָן, “from the root גָּזָה” → גּוּז
-    after the verse with גֹחִי: “גֹּחַ is a rare form” → גֹחִי;  “perhaps אָחַד, אָחַז” → אָחַד, יָחַד;  compare גזז (unpointed) → גָּזַז
-    roots “גָּוָה, גָּיָה & גָּיָא” → … & גָּאָה;  “(גַּו, גַּוַּי; גֵּו for גֵּוָה, גֵּבָה, גְּוִיָּה)” → (גֵּו for גְּוָה, גַּו ; גַּוַּי, גַּבָּה, …)
-    ORDER: write the LEFTMOST word first, each comma straight after its word; this holds for headword pairs too. Printed “<b>גִּיחַ</b> &amp; <b>גּוֹחַ</b>” and “גִּיחַ or גּוֹחַ”: you wrote both reversed. Printed “עָקַד, אָכַד اكد, אָגַד”: you reversed it and dropped אָכַד. A run of Hebrew WITHOUT commas (a quoted verse) still reads right to left.
-  * You "correct" words toward the dictionary or Bible forms you know. Don't. Copy the printed letters and points only. Whole wrong words: גַּז for printed בַּג (ג/נ!); וַחְבוֹר for printed וְחָבוֹר; צְפַתָה for צְפָתָה. Keep a printed segol, shureq or VAV: גּוֹלֶה, מוּת, חוֹף. Look at the FIRST vowel of every word. Unpointed print stays unpointed: רפא, כרך, גדר.
-  * Arabic: write only the vowel signs printed. Leaves 181–186 printed ياجوج, جوى, جحم bare; you added vowels. Arabic and Greek in their own letters only: you wrote قَيْדٌ and τέמνειν with Hebrew letters. Syriac: consonants as printed.
-  * The divine name is printed יְהוָֹה with a holem dot. Keep the holem; never write יְהוָה.
+  * SPACED ITALIC — CHECK EVERY GLOSS (leaves 188–190: you marked about 45 of 51; keep it). The misses were names after pr. n. Nearly every English meaning after a numbered sense (1), (2), after m./f., after Piel, Hiphil…, is ITALIC AND LETTER-SPACED: the letters slant AND stand apart. Write <i><span class="sp">…</span></i>, the span covering only the gapped words; “to”, “to be”, “a”, “the” before them are usually not gapped. Before you close ANY <i>, look again: are the letters gapped? Before → after:
+    <i>to be naked</i> → <i>to be <span class="sp">naked</span></i>;  <i>to reveal itself</i> → <i>to <span class="sp">reveal itself</span></i>
+    Names: <i>Giloh</i>, <i>Gilboa</i>, [<i>Gesham</i>] → <i><span class="sp">Giloh</span></i>, <i><span class="sp">Gilboa</span></i>, [<i><span class="sp">Gesham</span></i>]
+  * SPACED ROMAN IN QUOTATIONS (you now mark most; keep it). In every English translation in quotes “…”, and every proper-name meaning (“…”), the word(s) rendering the Hebrew are UPRIGHT with gaps. Space only that word: “those who <span class="sp">rejoice</span> even to exultation” (you spaced “exultation”); “he <span class="sp">opens</span> their ears”. A quotation with no gaps stays plain: “a rolling away”.
+  * ITALIC vs ROMAN, AND HOW FAR A SPAN REACHES (your largest error: 10 italic and 9 spacing fixes on leaf 190 alone). Two habits:
+    (a) You run <i> and the gap span over upright words. Italic covers ONLY the slanted words; close it at the first upright word, reopen it after. Printed → you wrote:
+    <i>to <span class="sp">make naked</span></i>; hence, <i>to <span class="sp">disclose</span></i> → <i>to make naked; hence, to disclose</i> (“hence,” is upright)
+    <i>to <span class="sp">shave</span></i> a land → <i>to <span class="sp">shave a land</span></i>;  <i>to <span class="sp">shave</span></i>, or <i><span class="sp">cut</span> off from oneself</i> → “or” and “off from oneself” swept in
+    <i>making</i> the body <i>naked</i> → <i>making the body naked</i>;  <i>to <span class="sp">leap</span> for joy</i> → <i>to <span class="sp">leap for joy</span></i>
+    (b) After a quoted Hebrew PHRASE in running text, the English meaning is usually UPRIGHT AND UNSPACED: הָלַךְ אַחֲרֵי הַגִּלּוּלִים to follow idols;  עָבַד הַגִּלּוּלִים to serve idols;  גָּלָה סוֹד to reveal a secret;  גָּלָה עַל פ׳ is i. q. … to uncover a vail. You wrote all of these italic and spaced. Also roman: the meaning after Arab., Syr., Germ.; “collect.”; “exiles” after בְּנֵי גָלוּתָא. Sub-letters are italic: (<i>a</i>). Fraktur German is roman: gähren, Wellen.
+  * HEBREW IN CROSS-REFERENCES AND WORD LISTS. After “see”, “i. q.”, “compare”, “from the root”, “Derivatives”, “Kindred”, “perhaps”, you do not read the word: you COPY A WORD FROM NEARBY (the headword above, the word in the verse just quoted) or recall a cognate. Read every letter and point off the image. Printed → you wrote:
+    “compare חוּל and חָגַג” → חִיל (twice);  “by a softer pronunciation, גָּלַהּ, גָּלָה” → גָּלָה, כָּלָה
+    Ps. 119:18, printed גְּלוּי עֵינַיִם → you copied the Bible's גַּל־עֵינַי;  נִטְמָא בְּגִלּוּלִים → בַּגִּלּוּלִים;  נִאֵף → נָאַף
+    ORDER (4 fixes on leaf 190): write the LEFTMOST word first, each comma straight after its word; this holds for headword pairs and for two Hebrew phrases joined by “is i. q.” too. Printed → you wrote: “the form קִיטוֹר, שִׁילֹה” → שִׁילֹה, קִיטוֹר;  “pr. n. גָּלְיַת, יָגְלִי” → יָגְלִי, גָּלְיָת;  “הִגְלָה and הֶגְלָה” → swapped. A run of Hebrew WITHOUT commas (a quoted verse) still reads right to left.
+  * You "correct" words toward the dictionary or Bible forms you know. Don't. Copy the printed letters and points only. Headwords too: printed <b>גַּיִל</b>, <b>גֵּיר</b> → you wrote גִּיל, גִּיר (the neighbours). Keep a printed VAV and its absence: printed וַיֶּגֶל, you wrote יֶגֶל; printed גִּלְיֹנִים, you wrote גִּלְיוֹנִים. Look at the FIRST vowel of every word. Unpointed print stays unpointed: רפא, גלם.
+  * Arabic: write exactly the vowel signs printed, no more and no fewer. Leaves 188–189 printed جلف, جلا bare; you added vowels. Leaf 190 printed جَلِحَ; you left it bare. Arabic and Greek in their own letters only: you wrote κύלλος and τέמνειν with Hebrew letters. Syriac: consonants as printed.
+  * Keep the holem in יְהוָֹה.
   * Brackets stay where printed. Numbers are not bold: No. 2.
 - Letters easily confused at this size, look twice: ב/כ, ג/נ, ד/ר, ה/ח, ו/ז/ן, ט/מ, ס/ם, and the final forms ך ם ן ף ץ at line ends.
 - Vowels easily confused: patah/qamets (the commonest error), segol/tsere, hireq vs. a speck of dirt, holem on ו vs. shureq, and a dagesh in ב ג ד כ פ ת.
 - Arabic: Arabic script with the vowel signs you can see. Syriac: Syriac script (consonants are enough). Ethiopic: Ethiopic script. Greek: polytonic, as printed.
-- A broken or faint letter is still the normal word: “see the root” (not “rout”); “to prostrate oneself” (not “neself”).
-- References: exactly as printed (Gen. 28:13; 31:42), abbreviations unchanged, including the printer's oddities (Job. 28:2, Deut 15:4), even a wrong book: leaf 172 prints “Jer. 40:10” where the verse is Job 40:10; write Jer. Put a space after i. q., i. e., pr. n., comp.
-- Punctuation: curly quotes “ ” ‘ ’; an em dash — for the printed dash. Keep bracketed editor's additions [ … ] as part of the text.
+- A broken or faint letter is still the normal word: “see the root” (not “rout”).
+- References: exactly as printed (Gen. 28:13; 31:42), abbreviations unchanged, even the printer's oddities (Job. 28:2, Deut 15:4, etc;) and a wrong book. Put a space after i. q., i. e., pr. n., comp.
+- Punctuation: curly quotes “ ” ‘ ’; an em dash — for the printed dash. Keep bracketed editor's additions [ … ] as part of the text. A “—(2)” that starts a line flush left runs on in the same paragraph.
 - Illegible: write [?]. Never guess silently.
 
 EXAMPLE
