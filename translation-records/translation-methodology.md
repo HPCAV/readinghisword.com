@@ -303,3 +303,9 @@ Live 12:29 p.m. Eastern.
 - **"Afflict your souls"** (Leviticus 16 and 23, Numbers 29 and 30, Psalm 35, Isaiah 58) is "humble yourselves": kk өздеріңді кішірейтіңдер, ky өзүңөрдү төмөндөткүлө, tg худро фурӯтан созед, tk özüňizi kiçeldiň. The literal words were heard as torturing oneself.
 - **"Jubilee"** is "year of liberty": kk азаттық жылы, ky эркиндик жылы, tg соли озодӣ, tk azatlyk ýyly. The borrowed word means an anniversary party.
 - **Turkmen names:** Cyrus is Kiros, and a Cushite is efiopiýaly (as in Acts 8), because the old spellings were heard as other words. The country stays Kuş.
+
+## Doctrinal review and corrections, December 30
+The review (claude/liberty-doctrinal-review.md) read 228 proof-texts in each of the seven Bibles and found no heretical rendering. Its group A was applied and is live since 9:47 p.m. Eastern; a fresh reader in each language heard the new wording first.
+- **Kazakh, "greater":** of God, ұлы, not үлкен ("older"): Jhn 10:29, 14:28; 1Jn 3:20, 4:4. Of a servant or messenger, артық: Jhn 13:16, 15:20 (the reader found ұлы too lofty there).
+- **Tajik:** Tit 2:13 "зуҳури ҷалоли Исои Масеҳ, Худои бузург ва Наҷотдиҳандаи мо"; 2Pe 1:1 "адолати Исои Масеҳ, ки Худо ва Наҷотдиҳандаи мост". Both titles belong to Jesus.
+- **Waiting for Dick:** which Old Testament reading all seven follow in eight places, and one wording for Rev 3:14 and Col 1:15 (claude/liberty-review-status.md).
