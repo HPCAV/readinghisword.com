@@ -28,6 +28,8 @@ const KEEP = [SHELL, DATA, LESSONS, PAGES, FONTS];
 
 // Outline site: pages and hashed assets (filled in by the build)
 const OUTLINE_SHELL = __OUTLINE_SHELL__;
+// {lang: [site name, "couldn't reach the server", "Home"]}
+const OFFLINE_WORDS = __OFFLINE_WORDS__;
 // Study Tools (deployed separately to /study/): precached when present; a missing file doesn't stop the install
 const STUDY_SHELL = ['/study/', '/study/app.js', '/study/ref.js', '/study/refpop.js', '/study/i18n.js', '/study/pwa.js', '/study/style.css', '/study/pwa.css',
   '/study/commentary.html', '/study/commentary.js', '/study/icons/favicon.svg', '/study/icons/apple-touch-icon.png', '/study/fonts/fonts.css'];
@@ -162,15 +164,24 @@ async function networkFirst(req, name, timeoutMs, byPath) {
     return (await lookup()) || await net;            // slow network: use the saved copy if there is one
   } catch (e) {
     clearTimeout(timer);
-    return (await lookup()) || offlinePage(req);
+    const saved = await lookup();
+    if (saved) return saved;
+    if (req.mode === 'navigate') {   // a dropped connection is usually over in a moment: try twice more before giving up
+      for (const ms of [500, 1500]) {
+        await new Promise((resolve) => setTimeout(resolve, ms));
+        try { const res = await fetch(req.url, { credentials: 'same-origin' }); if (res.redirected) return Response.redirect(res.url, 302); if (storable(res)) cache.put(key, res.clone()).catch(() => {}); return res; } catch (e2) { /* still no answer */ }
+      }
+    }
+    return offlinePage(req);
   }
 }
 
 async function offlinePage(req) {
   if (req.mode === 'navigate') {
     const p = new URL(req.url).pathname;
-    // the Study Tools page reads any passage it has saved; elsewhere, offer the home page if it's saved
-    const fallback = p.startsWith('/study/') ? await caches.match('/study/', { ignoreSearch: true }) : null;
+    // The Study Tools page reads any passage it has saved, but only at its own address. Given in place of another page
+    // (a commentator, a sermon) it finds neither its styles nor its data (Dick, Dec 31, 2026: a Korean page came up bare).
+    const fallback = p === '/study/' || p === '/study/index.html' ? await caches.match('/study/', { ignoreSearch: true }) : null;
     if (fallback) return fallback;
   }
   return offlineResponse(req);
@@ -178,10 +189,15 @@ async function offlinePage(req) {
 
 function offlineResponse(req) {
   if (req.mode === 'navigate') {
-    return new Response('<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
-      '<title>Offline — Reading His Word</title><body style="font:17px/1.6 Georgia,serif;background:#f6f1e7;color:#23211d;padding:2rem;max-width:40rem;margin:auto">' +
-      '<h1 style="color:#1f3a5f">You’re offline</h1><p>This page hasn’t been saved on this device yet.</p>' +
-      '<p><a href="/study/">Open the Study Tools</a> to read the books and lessons you’ve saved, or <a href="/">go to the home page</a>.</p>',
+    // in the page's own language; the wording comes from build/islands/ (filled in by the build)
+    const m = /^\/(?:study\/(?:commentators|preachers|sermons)\/)?([a-z]{2}(?:-[a-z]{2})?)\//.exec(new URL(req.url).pathname);
+    const lang = m && OFFLINE_WORDS[m[1]] ? m[1] : 'en', [brand, text, home] = OFFLINE_WORDS[lang];
+    return new Response('<!DOCTYPE html><html lang="' + lang + '"' + (lang === 'ar' || lang === 'ug' ? ' dir="rtl"' : '') + '><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+      '<title>' + brand + '</title><body style="font:17px/1.6 Georgia,serif;background:#f6f1e7;color:#23211d;padding:2rem;max-width:40rem;margin:auto">' +
+      '<h1 style="color:#1f3a5f">' + brand + '</h1><p>' + text + '</p>' +
+      '<p><button onclick="location.reload()" aria-label="Reload" style="font-size:1.6rem;line-height:1;padding:.5rem 1rem;border:0;border-radius:6px;background:#1f3a5f;color:#fff">↻</button></p>' +
+      '<p><a style="color:#1f3a5f" href="' + (lang === 'en' ? '' : '/' + lang) + '/">' + home + '</a></p>' +
+      '<script>addEventListener("online",function(){location.reload()})</script></body></html>',
       { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
   }
   return new Response('{"error":"offline"}', { status: 503, headers: { 'Content-Type': 'application/json' } });

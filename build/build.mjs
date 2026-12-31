@@ -1344,7 +1344,8 @@ async function main() {
   const swSrc = await readFile(join(ROOT, 'sw.js'), 'utf8');
   const swVer = createHash('sha256').update(swSrc).update(ASSET_V).update(await readFile(join(ROOT, 'manifest.json')))
     .update(await readFile(join(ROOT, 'server', 'htaccess'))).digest('hex').slice(0, 12);
-  await writeFile(join(OUT, 'sw.js'), swSrc.replace("'__VERSION__'", JSON.stringify(swVer)).replace('__OUTLINE_SHELL__', JSON.stringify(shell)));
+  await writeFile(join(OUT, 'sw.js'), swSrc.replace("'__VERSION__'", JSON.stringify(swVer)).replace('__OUTLINE_SHELL__', JSON.stringify(shell))
+    .replace('__OFFLINE_WORDS__', () => JSON.stringify(Object.fromEntries(LANGS.map(({ code }) => [code.toLowerCase(), [strings(code).brand, isl(code, 'web').tokenNet, strings(code).home].map(esc)])))));
 
   console.log(`Built ${all.length} lessons in ${lib.series.length} series → _site/`);
 }

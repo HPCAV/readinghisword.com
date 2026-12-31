@@ -3,6 +3,9 @@
 <head><meta charset="utf-8">
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>/* This page at another page's address: an older copy of the site's offline helper put it there after a dropped connection. Load the page that was asked for. */
+(function(){var p=location.pathname,k="rhw.retry",n;try{n=+sessionStorage.getItem(k)||0}catch(e){return}if(!/^\/study\/./.test(p)||p==="/study/index.html"){sessionStorage.removeItem(k);return}
+if(n<2){sessionStorage.setItem(k,n+1);setTimeout(function(){location.reload()},700)}else{sessionStorage.removeItem(k);location.replace("/study/")}})();</script>
 <title>Bible Study — Reading His Word</title>
 <meta name="description" content="Free Bible study tools for sermon and lesson preparation: parallel translations, Hebrew and Greek interlinears, commentaries and word studies.">
 <link rel="canonical" href="https://readinghisword.com/study/">
@@ -17,8 +20,8 @@
 <meta name="apple-mobile-web-app-title" content="His Word">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="stylesheet" href="/study/fonts/fonts.css">
-<link rel="stylesheet" href="style.css?v=20261230lc1">
-<link rel="stylesheet" href="pwa.css?v=20261204">
+<link rel="stylesheet" href="/study/style.css?v=20261230lc1">
+<link rel="stylesheet" href="/study/pwa.css?v=20261204">
 </head>
 <body>
 <a class="skip" href="#reader" data-i="skipText">Skip to the text</a>
@@ -164,12 +167,12 @@
   </div>
 </footer>
 
-<script src="ref.js?v=20261220pd4" defer></script>
-<script src="refpop.js?v=20261224fn1" defer></script>
-<script src="i18n.js?v=20261231nm1" defer></script>
-<script src="phon.js?v=20261225ph2" defer></script>
-<script src="pwa.js?v=20261230ln1" defer></script>
-<script src="app.js?v=20261231kp1" defer></script>
+<script src="/study/ref.js?v=20261220pd4" defer></script>
+<script src="/study/refpop.js?v=20261224fn1" defer></script>
+<script src="/study/i18n.js?v=20261231nm1" defer></script>
+<script src="/study/phon.js?v=20261225ph2" defer></script>
+<script src="/study/pwa.js?v=20261230ln1" defer></script>
+<script src="/study/app.js?v=20261231kp1" defer></script>
 <script src="https://cdn.scripture.api.bible/fums/fumsv2.min.js" async></script>
 </body>
 </html>
