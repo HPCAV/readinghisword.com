@@ -1,0 +1,43 @@
+=== LEAF 190 ===
+@@ cont | ? | ? | גָּלָה
+<p>“with open eyes;” said of a prophet, Nu. 24:4, 16. [Part. Paül.]</p>
+<p>(2) metaph. <i>to <span class="sp">reveal</span></i> some hidden thing, Job 20:27; a secret, Pro. 11:13; to deliver up a fugitive, Isa. 16:3; <i>to <span class="sp">make known</span></i> his power and glory, as God, Ps. 98:2; Jer. 33:6. גָּלָה עַל פ׳ is i. q. גָּלָה אֶת־אֲשֶׁר עַל פ׳ to uncover a vail, which vailed over any thing, Lam. 2:14; 4:22 (where nothing needs alteration).</p>
+<p><span class="sc">Pual</span>, <i>to be <span class="sp">uncovered</span></i>; Nah. 2:8, of Nineveh, גֻּלְּתָה “she is <span class="sp">uncovered</span>,” i. e. ignominiously.</p>
+<p><span class="sc">Hiphil</span>, הִגְלָה and הֶגְלָה fut. apoc. וַיֶּגֶל <i>to <span class="sp">carry away</span>, to <span class="sp">lead into exile</span></i>; 2 Ki. 15:29; 17:6, 11; 18:11, etc.</p>
+<p><span class="sc">Hophal</span> pass. Esth. 2:6, etc.</p>
+<p><span class="sc">Hithpael</span>—(1) <i>to <span class="sp">uncover oneself</span></i>, Gen. 9:21. —(2) <i>to <span class="sp">reveal itself</span></i>, said of any one's heart.</p>
+<p>Derivatives, גּוֹלָה, גּוֹלָן, גָּלוּת, גִּלָּיוֹן, and the pr. n. גָּלְיַת, יָגְלִי.</p>
+@@ new | ? | ? | גְּלָה, גְּלָא
+<p><b>גְּלָה</b>, <b>גְּלָא</b> Ch. <i>to <span class="sp">reveal</span></i>; Dan. 2:22, 28, 29.</p>
+<p><span class="sc">Aphel</span> (in the Hebrew manner) הַגְלִי, i. q. Heb. Hiph. <i>to <span class="sp">lead into exile</span></i>, Ezr. 4:10; 5:12.</p>
+@@ new | ? | ? | גֹּלָה
+<p><b>גֹּלָה</b> i. q. גּוֹלָה <i><span class="sp">emigration, exile</span></i>.</p>
+@@ new | ? | ? | גִּלֹה
+<p><b>גִּלֹה</b> (of the form קִיטוֹר, שִׁילֹה, exile, from גָּלָה) <i><span class="sp">Giloh</span></i>, pr. n. of a city in the mountains of Judah, Josh. 15:51; 2 Sa. 15:12. Gent. n. is 2 Sa. loc. cit. from the form גִּילוֹן, like שִׁילֹנִי from שִׁילֹה.</p>
+@@ new | ? | ? | גֻּלָּה
+<p><b>גֻּלָּה</b> f. (from the root גָּלַל see the etym. note.)—</p>
+<p>(1) <i><span class="sp">fountain, spring</span></i>, i. q. גַּל No. 2. Plur. Josh. 15:19; Jud. 1:15.</p>
+<p>(2) <i>a <span class="sp">bowl</span>, <span class="sp">reservoir</span></i>, so called from its roundness; used of the bowl or oil-vessel of the holy candlestick, Zec. 4:3; comp. 2, where there is in masc. גֻּל. Ecc. 12:6, in describing old age and death, עַד־אֲשֶׁר לֹא־יֵרָתֵק חֶבֶל הַכֶּסֶף וְתָרֻץ גֻּלַּת הַזָּהָב “before the silver cord be severed, and the golden <span class="sp">lamp</span> be broken.”</p>
+<p>(3) <i>a <span class="sp">ball</span>, a <span class="sp">small globe</span></i>, on the capital of columns, 1 Ki. 7:41; 2 Ch. 4:12, 13.</p>
+@@ new | ? | ? | גִּלּוּלִים
+<p><b>גִּלּוּלִים</b> m. plur. pr. <i><span class="sp">trunks</span>, <span class="sp">logs</span>, <span class="sp">blocks</span></i>, such as are rolled, whence the name (see גָּלַל), hence in derision <i><span class="sp">idols</span></i>, Levit. 26:30; Deut. 29:16, etc; in various phrases; הָלַךְ אַחֲרֵי הַגִּלּוּלִים to follow idols, 1 Ki. 21:26, עָבַד הַגִּלּוּלִים to serve idols, 2 Ki. 17:12; 21:21; נָשָׂא עֵינַיִם אֶל־הַגִּ׳ to lift up the eyes to idols, Eze. 18:12. It is often joined to other nouns expressing contempt of idols, as שִׁקּוּצִים Deu. 29:16; תּוֹעֵבוֹת Eze. 16:36; אֱלִילִים 30:13, and is mostly used in speeches in which worshippers of idols are rebuked, as נִטְמָא בְּגִלּוּלִים to pollute oneself with idols, Eze. 20:7, זָנָה אַחֲרֵי גִלּוּלִים 6:9; נִאֵף אֶת־הַגִּלּוּלִים 23:37, etc.</p>
+@@ new | ? | ? | גְּלוֹם
+<p><b>גְּלוֹם</b> m. (from the root גָּלַם) <i>a <span class="sp">mantle</span>, <span class="sp">cloak</span></i> with which any one is wrapped up, Eze. 27:24. (Ch. גְּלָם, גְּלִימָא id. Hence Gr. χλαμύς, χλανίς, χλαῖνα.)</p>
+@@ new | ? | ? | גָּלוֹן
+<p><b>גָּלוֹן</b> Josh. 21:27, קרי i. q. גּוֹלָן which see.</p>
+@@ new | ? | ? | גָּלוּת
+<p><b>גָּלוּת</b> once גָּלֻת Obad. 20 (with Kametz impure). f. [root גָּלָה.]</p>
+<p>(1) <i>a <span class="sp">carrying away</span>, <span class="sp">exile</span></i>, 2 Ki. 25:27; Jer. 52:31; Eze. 1:2; 33:21.</p>
+<p>(2) collect. <i><span class="sp">those who are carried away</span>, <span class="sp">exiles</span></i>. גָּלוּת יְהוּדָה “the <span class="sp">exiles</span> of Judah,” Jer. 24:5; 28:4; 29:22; 40:1; גָּלוּת יְהוָֹה used of Israel living in exile, Isa. 45:13.</p>
+@@ new | ? | ? | גָּלוּת
+<p><b>גָּלוּת</b> emph. גָּלוּתָא f., Ch. <i><span class="sp">exile</span></i>, בְּנֵי גָלוּתָא exiles; Dan. 2:25; 5:13; Ezr. 6:16. Syr. ܓܳܠܽܘܬܳܐ.</p>
+@@ new | ? | ? | גָּלַח
+<p><b>גָּלַח</b> unused in Kal, prop. to be smooth; hence <i>to be <span class="sp">naked</span></i> (comp. גָּלָה), specially <i>to be <span class="sp">bald</span></i>. Arab. جَلِحَ to be bald in the head. This root is softened from the harder root קָרַח; transp. it is חָלַק. In the western languages there correspond with this, <i>calvus</i>, Slav. <i>goly, holy</i>, Germ. kahl, also <i>gelu, glacies</i>.</p>
+<p><span class="sc">Piel</span>, <i>to <span class="sp">shave</span></i> the head, Nu. 6:9; Deu. 21:12; a person, 1 Ch. 19:4; <i>to <span class="sp">shave</span> off, <span class="sp">cut</span> off</i> the hair (see <span class="sc">Pual</span>), the beard, 2 Sa. 10:4. Once intrans. <i>to <span class="sp">shave oneself</span></i> (the hair and beard), Gen. 41:14. Metaph. any one is said <i>to <span class="sp">shave</span></i> a land, who devastates it with fire and sword; Isa. 7:20. (Ch. גְּלַח to shave, to shear, גְּלִיחַ bald, used by the Rabbins of the monks, like the Bohem. <i>holy</i>).</p>
+<p><span class="sc">Pual</span>, <i>to be <span class="sp">shorn</span></i>, Jud. 16:17, 22.</p>
+<p><span class="sc">Hithpael</span>—(1) <i>to <span class="sp">shave</span> oneself</i>, Lev. 13:33.</p>
+<p>(2) <i>to <span class="sp">shave</span></i>, or <i><span class="sp">cut</span> off from oneself</i> (compare Lehrg. p. 284, letter <i>d</i>), with an acc., Nu. 6:19.</p>
+@@ new | ? | ? | גִּלָּיוֹן
+<p><b>גִּלָּיוֹן</b> (of the form כִּלָּיוֹן, חִזָּיוֹן, נִקָּיוֹן) m. <i>a <span class="sp">tablet</span></i> made of wood, stone, or metal, on which any thing is inscribed, i. q. לוּחַ so called as being bare, naked, and empty (see the root גָּלָה), Isa. 8:1. With the Talmudists גִּלָּיוֹן is the blank margin of the leaves of books.</p>
+<p>Pl. גִּלְיֹנִים Isa. 3:23, <i><span class="sp">mirrors</span></i>, pr. tablets or <i><span class="sp">thin plates</span></i> made of polished metal, such as were the mirrors which the Hebrew women carried about with them (Ex. 38:8; Job 37:18), as was done also by other ancient nations (see my Comment. on Isa. loc. cit.); these mirrors were mostly of a round form and with a handle. So Chald., Vulg., Kimchi in Comment., Abarbanel, Jarchi. On the other hand LXX. (διαφανῆ Λακωνικά) and Kimchi explain it of <i>transparent garments</i>, as it were <i>making</i> the body <i>naked</i>. Comp. Schrœder, De Vestitu Mull. Heb. p. 311, 312.</p>
+=== END LEAF 190 ===
