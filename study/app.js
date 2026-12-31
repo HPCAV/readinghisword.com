@@ -1792,18 +1792,18 @@
     texts.forEach(function (t) { ed.appendChild(new Option(t.name, t.id)); });
     if (!texts.some(function (t) { return t.id === state.ed; })) state.ed = texts[0].id;
     ed.value = state.ed;
-    ed.addEventListener("change", function () { state.ed = ed.value; store.set("ed", state.ed); renderVerse(false); renderChapter(true); });
+    ed.addEventListener("change", function () { state.ed = ed.value; store.set("ed", state.ed); keepPlace(function () { renderVerse(false); renderChapter(); }); });
 
     var all = $("allIL");
     all.checked = state.allIL;
     var applyMode = function () { $("main").classList.add("reading"); $("main").classList.toggle("no-il", !state.allIL); };
     applyMode();
-    all.addEventListener("change", function () { state.allIL = all.checked; store.set("il", state.allIL); applyMode(); renderChapter(true); });
+    all.addEventListener("change", function () { state.allIL = all.checked; store.set("il", state.allIL); keepPlace(function () { applyMode(); renderChapter(); }); });
 
     var cs = $("commSel");
     cs.addEventListener("change", function () { state.comm = cs.value; store.set("comm", state.comm); updateBioLink(); renderCommentary(); renderPrintComm(); });
     var co = $("commOn");
-    if (co) { co.checked = state.commOn; co.addEventListener("change", function () { state.commOn = co.checked; store.set("commOn", state.commOn); buildCommSelect(); renderCommentary(); renderPrintComm(); }); }
+    if (co) { co.checked = state.commOn; co.addEventListener("change", function () { state.commOn = co.checked; store.set("commOn", state.commOn); keepPlace(function () { buildCommSelect(); renderCommentary(); renderPrintComm(); }); }); }
     wireHelp($("commHelp"), $("commHelpBox"), function () { return T("helpComm"); });
     var cx = $("commClose");
     if (cx && co) cx.addEventListener("click", function () { co.checked = false; co.dispatchEvent(new Event("change")); co.focus(); hiddenNote(T("commHidden"), function () { co.checked = true; co.dispatchEvent(new Event("change")); }); });
@@ -1864,8 +1864,50 @@
     }
   }
 
-  /* ---------- chapter (parallel translations) ---------- */
-  function renderChapter() {
+  /* [KEEPPLACE] (Dick, Dec 31, 2026: "if I turn the interlinear on or off, it throws off my place on the page") Run fn, which
+     changes the height of the verses, and leave the verse being read where it was on the screen. The verse is the selected one
+     if it is in view, else the first one that starts below the toolbar. Switching back without scrolling in between returns
+     to exactly the same spot. */
+  var kept = null, keeping = false;
+  function keepPlace(fn) {
+    if (keeping) return fn();   // one inside another: the outer one does the work
+    keeping = true; try { keepPlaceNow(fn); } finally { keeping = false; }
+  }
+  function keepPlaceNow(fn) {
+    var bar = document.querySelector(".toolbar"), box = $("parallel");
+    var line = function () { var h = box && box.querySelector(".prow.head"); return Math.max(0, bar ? bar.getBoundingClientRect().bottom : 0, h ? h.getBoundingClientRect().bottom : 0); };
+    var top = line(), vh = window.innerHeight, key = null, y = 0, ht = 0, below = false, b = box && box.getBoundingClientRect();
+    if (b && b.height && b.bottom <= top) { below = true; y = b.bottom; }   // reading something under the verses
+    else if (b && b.height && b.top < vh) {
+      var span = null, first = null, cur = null;
+      Array.prototype.some.call(box.querySelectorAll(".prow[data-v]"), function (n) {
+        var q = n.getBoundingClientRect(); if (q.bottom <= top + 4) return false; if (q.top >= vh - 24) return true;
+        if (q.top < top - 2) span = [n, q]; else { first = first || [n, q]; if (n.classList.contains("is-cur")) cur = [n, q]; }
+        return false;
+      });
+      var a = cur || first || span, again = kept && Math.abs(window.pageYOffset - kept.scroll) < 3 && box.querySelector(kept.key);
+      if (again) { key = kept.key; y = kept.y; ht = kept.ht; }
+      else if (a) { key = '.prow[data-c="' + a[0].getAttribute("data-c") + '"][data-v="' + a[0].getAttribute("data-v") + '"]'; y = a[1].top; ht = a[1].height; }
+    }
+    var spot = null;   // one verse alone (no table): hold whatever stands just below the toolbar
+    if (!below && !key && window.pageYOffset > 0) {
+      for (var sy = top + 20; sy < vh - 60 && !spot; sy += 40) { var e0 = document.elementFromPoint(window.innerWidth / 2, sy); if (e0 && e0.closest("#main") && !e0.closest("#interlinear, #parseLine") && e0.getBoundingClientRect().height < vh) spot = e0; }
+      if (spot) y = spot.getBoundingClientRect().top;
+    }
+    fn();
+    var to = null, now = 0;
+    if (spot && spot.isConnected && spot.getClientRects().length) { to = y; now = spot.getBoundingClientRect().top; }
+    if (below) { to = y; now = box.getBoundingClientRect().bottom; }
+    else if (key) {
+      var n2 = box.querySelector(key); if (!n2) { kept = null; return; }
+      var q2 = n2.getBoundingClientRect(); now = q2.top;
+      to = y >= top - 2 || Math.abs(q2.height - ht) < 2 ? y : line();
+    }
+    if (to !== null && Math.abs(now - to) > 1) window.scrollTo({ top: window.pageYOffset + now - to, behavior: "instant" });
+    kept = key ? { key: key, y: y, ht: ht, scroll: window.pageYOffset } : null;
+  }
+  function renderChapter() { keepPlace(drawChapter); }
+  function drawChapter() {
     var ch = state.chapter, ids = trList();
     if (ch && ch.plain) ids = ch.plainIds.slice(0, 4);
     var rg = state.mode === "range" && state.range, cross = rg && rg.c2 !== rg.c1;
