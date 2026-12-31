@@ -1,0 +1,39 @@
+=== LEAF 340 ===
+@@ cont | ? | ? | טוּשׂ
+<p>stoßen, a word appropriated to birds of prey, whence Stößer, Stoßvogel, the English word <i>to toss</i>. Job 9:26, כְּנֶשֶׁר יָטוּשׂ עֲלֵי אֹכֶל (With this corresponds Syr. ܡܰܛ used of the flying of an eagle or vulture, for Hebrew דָּאָה Jer. 48:40; 49:22: Pael, Deut. 32:11; Job 39:13; ܛܰܘܣܳܐ a lofty or vehement flight.)</p>
+@@ new | ? | ? | טְוָת
+<p><b>טְוָת</b> Ch. f. <i>a <span class="sp">fast</span></i>, adv. fasting, not having taken food, Dan. 6:19. Root טְוָא i. q. Heb. טָוָה No. 2, to fast, to abstain from food, which see. [“The form is like כְּנָת from כְּנָה.”]</p>
+@@ new | ? | ? | טָחָה
+<p><b>טָחָה</b> unused in Kal, <span class="sc">to stretch out, to extend</span>. Arab. طحا to spread out.</p>
+<p><span class="sc">Pilel</span> part. מְטַחֲוֵי־קֶשֶׁת those who draw the bow, i. e. <i><span class="sp">archers</span></i>, Gen. 21:16 [i. e. in this passage <i>a <span class="sp">bow-shot</span></i>]. As to the form, comp. שָׁחָה, Hithp. הִשְׁתַּחֲוָה.</p>
+@@ new | ? | ? | טְחוֹן
+<p><b>טְחוֹן</b> masc. <i>a <span class="sp">mill</span></i>, worked by hand, Lam. 5:13; Root טָחַן.</p>
+@@ new | ? | ? | טְחֹרִים
+<p><b>טְחֹרִים</b> m. pl. <i><span class="sp">tumours of the anus</span></i>, hæmorrhoidal <i>mariscæ</i>, protruding from the anus (see טָחַר), protruding through tenesmus in voiding. 1 Sam. 6:11, 17; and Deu. 28:27; 1 Sa. 5:6, 9, in קרי for כתיב עֲפָלִים which seems to have been thought a less decent word. Hence Syriac ܬܚܰܪ to suffer from tenesmus, ܬܶܚܪܳܐ, ܬܽܘܚܳܪܳܐ tenesmus with flow of blood, Arabic زحير.</p>
+@@ new | ? | ? | טֻחוֹת
+<p><b>טֻחוֹת</b> pl f. according to the Hebrew interpreters <i><span class="sp">reins</span></i>, so called because of their being covered over with fat; from the root טוּחַ, طاخ II. to cover over with fat. Compare חֵלֶב No. 2. Used equally with לֵב and כְּלָיוֹת as the seat of the mind and thoughts. Ps. 51:8, “behold thou delightest in truth in the reins (of a man).” Job 38:36, “who taught the reins (this) wisdom,” sc. so that thou knowest and understandest all these things; in the other clause of the verse there is שֶׂכְוִי the mind. Whatever be the meaning ascribed to this passage, the word טֻחוֹת must have the same meaning as in Ps. loc. cit.</p>
+@@ new | ? | ? | טָחַח
+<p><b>טָחַח</b> (טַח Isa. 44:18), see טוּחַ.</p>
+@@ new | ? | ? | טָחַן
+<p><b>טָחַן</b> <span class="sc">to crush small</span>, with an acc., Ex. 32:20; specially <i>to <span class="sp">grind</span> in a hand-mill</i>, Jud. 16:21; Nu. 11:8. (Arab. طحن, Aram. ܛܚܰܢ, טְחַן id.) טָחַן פְּנֵי עָנִי “to grind the face [“<i>person</i> not <i>face</i>.” Thes.] of the poor,” i. e. to oppress him; Isa. 3:15. Compare דָּכָה. Job 31:10, תִּטְחַן לְאַחֵר אִשְׁתִּי “let my wife grind for another,” be his mill-woman, i. e. his most abject slave and concubine (compare Ex. 11:5; Isaiah 47:2). LXX., Vulg., Chald., by comparison with verse 9, take “grind for another,” in a figurative and obscene sense, for “let her be violated by another man,” the Greek μύλλειν, Theocr. iv. 58, Lat. <i>molere, permolere</i>, used of connection with a woman, see Interpp. ad Petron. Sat. 23. Hor. Sat., i. 2, 35. Bochart, Hieroz. i. p. 188; but a word of this sense, is, in all the places, attributed to the man.</p>
+<p>Hence טְחוֹן and the two following words.</p>
+@@ new | ? | ? | טַחֲנָה
+<p><b>טַחֲנָה</b> f. <i>a <span class="sp">mill worked by hand</span></i>, Ecc. 12:4</p>
+@@ new | ? | ? | טַחֲנוֹת
+<p><b>טַחֲנוֹת</b> pl. f. <i><span class="sp">those that grind</span></i>, the <i><span class="sp">grinders</span></i>, or <i><span class="sp">molar teeth</span></i>. Arab. طَاحِنَةٌ, Ecc. 12:3.</p>
+@@ new | ? | ? | טָחַר
+<p><b>טָחַר</b> an unused root, which I suppose to have had the same meaning as צָהַר (ז being changed into the harsher letter ט), ظهر, to be, or become conspicuous, to shine forth, hervor=, zum Vorschein kommen. [In Thes. the idea of groaning under pressure or suffering is that attributed to this root, comparing Syr. ܬܚܰܪ to pant under a load, also used of alvine straining, with derivatives in the same sense. Arab. طحر id.]</p>
+<p>Hence טְחֹרִים which see.</p>
+@@ new | ? | ? | טִיחַ
+<p><b>טִיחַ</b> m. <i><span class="sp">covering over, plaister</span></i>, Tünche, Eze. 13:12. Root טוּחַ.</p>
+@@ new | ? | ? | טִיט
+<p><b>טִיט</b> masc.—(1) <i><span class="sp">clay, loam</span></i>, Isa. 41:25; Nah. 3:14.</p>
+<p>(2) <i><span class="sp">mud, mire</span></i>, Psalm 18:43; 69:15. (Æthiopic ጸዖ : clay, Arab. ضُوَيْطَةٌ clay collected in the bottom of a pond, from ضَوَّطَ to gather.)</p>
+@@ new | ? | ? | טִין
+<p><b>טִין</b> Chald. m. <span class="sc">clay, potters’ clay</span>. Daniel 2:41, 43, חֲסַף טִינָא “earthenware.” (Syriac and Arab. طِين, ܛܺܝܢܳܐ id., whence the denominative verb طَانَ Med. Ye to daub with clay, to form out of clay.)</p>
+@@ new | ? | ? | טִירָה
+<p><b>טִירָה</b> fem.—(1) <i>a <span class="sp">wall</span>, a <span class="sp">fence</span></i>, round about, Ringmauer, i. q. טוּר No. 1, from the root טוּר to <i><span class="sp">surround</span></i>.</p>
+<p>(2) <i><span class="sp">a place fenced off by a wall or hedge</span></i>; hence—(<i>a</i>) <i>a <span class="sp">fortress</span></i>, Cant. 8:9; <i>an <span class="sp">enclosure</span>, a <span class="sp">country village</span>, an <span class="sp">encampment</span></i> of Nomadic tribes, Gen. 25:16; Num. 31:10; 1 Chr. 6:39; Ps. 69:26; Eze. 25:4.</p>
+@@ new | ? | ? | טַל
+<p><b>טַל</b> in pause טָל, suff. טַלִּי m. <i><span class="sp">dew</span></i>, Gen. 27:28, 39; Exod. 16:13, 14; Deut. 32:2; Isaiah 26:19; Zec.</p>
+=== END LEAF 340 ===

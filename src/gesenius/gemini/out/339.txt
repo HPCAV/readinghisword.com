@@ -1,0 +1,46 @@
+=== LEAF 339 ===
+@@ cont | ? | ? | טוּב
+<p><i>the goodness</i>, i. e. <i>the kindness of</i> God, Ps. 25:7; 27:13; 31:20; 145:7; Jer. 31:14.</p>
+<p>(2) concr. <i>that which is <span class="sp">good</span></i>, or <i><span class="sp">best</span> of any thing</i>, i. e. the best part, Gen. 45:18, 20. טוּב הָאָרֶץ the best gifts of the land, Gen. 45:23; Isa. 1:19; Ezr. 9:12.</p>
+<p>(3) <i><span class="sp">goods</span></i>, i. e. <i><span class="sp">wealth</span>, <span class="sp">property</span></i>, Deu. 6:11; <i><span class="sp">precious things</span></i>, Gen. 24:10; comp. verses 22, 30.</p>
+<p>(4) <i><span class="sp">beauty</span></i>. Hos. 10:11; Zec. 9:17. Used of the divine glory, Ex. 33:19, אֲנִי אַעֲבִיר כָּל־טוּבִי. [But is this the sense of the passage? See No. 1.]</p>
+<p>(5) <i><span class="sp">welfare</span>, <span class="sp">happiness</span></i>, Job 20:21; 21:16; Prov. 11:10.</p>
+<p>(6) with the addition of לֵב <i><span class="sp">gladness</span>, <span class="sp">cheerfulness</span></i>. Deu. 28:47; Isa. 65:14.</p>
+@@ new | ? | ? | טוֹבָה
+<p><b>טוֹבָה</b> f.—(1) <i>that which is <span class="sp">good</span></i>. לְטוֹבָה for good, Nehemiah 5:19, “remember me, O my God, לְטוֹבָה for good,” i. e. that thou also wilt do good to me. Neh. 13:31. Similarly used elsewhere for accurately defining medial expressions. Ps. 86:17; Jer. 14:11; 24:6; Ezr. 8:22.</p>
+<p>(2) <i>the <span class="sp">goodness</span>, <span class="sp">kindness</span> of</i> God, Ps. 65:12.</p>
+<p>(3) <i><span class="sp">goods</span>, <span class="sp">wealth</span></i>, Ecc. 5:10.</p>
+<p>(4) <i><span class="sp">welfare</span>, <span class="sp">happiness</span></i>, Ps. 16:2; 106:5.</p>
+@@ new | ? | ? | טוֹבִיָּה
+<p><b>טוֹבִיָּה</b> &amp; <b>טוֹבִיָּהוּ</b> (i. q. טוֹב לַיהוָֹה “pleasing to Jehovah”), pr. n. <i><span class="sp">Tobiah</span></i>, [<i><span class="sp">Tobijah</span></i>].—(1) Neh. 2:10; 4:1.—(2) Ezr. 2:60; Neh. 7:62.—(3) Zec. 6:10, 14.</p>
+@@ new | ? | ? | טָוָה
+<p><b>טָוָה</b>—(1) i. q. Arab. طوى <span class="sc">to roll together, to twist</span>, hence <span class="sc">to spin</span>. Ex. 35:25, 26.</p>
+<p>(2) <i>to <span class="sp">suffer hunger</span>, to <span class="sp">fast</span></i>, i. q. Arab. طَوِىَ, whence طَوًى hunger, طَاوٍ hungry, famished. Properly, <i>to be <span class="sp">twisted</span></i>, i. e. in the bowels. Thus the Arabs ascribe twisted, or entangled, bowels to those who are hungry, e.g. Hariri Cons. iii. p. 142, ed. Schult., طوى الاحشا على الطوى to have the bowels twisted from want of food. Compare Schultens in the book just referred to, p. 4, 136.</p>
+<p>Derivatives, מַטְוֶה, טְוָת.</p>
+@@ new | ? | ? | טוּחַ
+<p><b>טוּחַ</b> <span class="sc">to spread over, to daub</span>, as a wall with plaster, Lev. 14:42; 1 Ch. 29:4; followed by two accus. Eze. 13:10—15; 22:28; as eyes that they may not see, Isa. 44:18. (Arab. طاخ Med. Ye II. to cover over with fat, see Kamûs, p. 328. Compare in the western languages, τέγγω, <i>tingo</i>, tünchen.) Isaiah loc. cit. the pret. is טַח for טָח (as if from טָחַח).</p>
+<p><span class="sc">Niphal</span> pass. Lev. 14:43, 48.</p>
+<p>Derivatives, טִיחַ, טֻחוֹת.</p>
+@@ new | ? | ? | טוּט
+<p><b>טוּט</b> an unused root, see טִיט. [“Arab. نَاطَ to collect.” To this root in Thes. are referred טִיט, טִאטֵא and מַטְאֲטֵא.]</p>
+@@ new | ? | ? | טוֹטָפוֹת
+<p><b>טוֹטָפוֹת</b> pl. f. <i><span class="sp">bands</span>, <span class="sp">fillets</span></i>, especially those worn by the Jews at prayers (תְּפִלִּין, φυλακτήρια, Matt. 23:5), i. e. scrolls of parchment with sentences written on them out of the law of Moses (Ex. 13:1—10, 11—16; Deu. 6:4—9; 11:13—21), which the Jews have been accustomed to wear at prayers bound to the forehead and the left wrist, Ex. 13:16; Deu. 6:8; 11:18. [It requires proof that the Jewish phylacteries are here intended by these fillets or bandages.] (Ch. טוֹטְפָא, טוֹטֶפְתָּא a bracelet, a frontlet. This word is for טַפְטָפָה, like בָּבֶל for בַּלְבֵּל, כּוֹכָב for כַּבְכַּב, גֻּלְגֹּלֶת, Syr. ܛܰܘܛܳܦܬܳܐ, Lehrg. p. 869 Root טוּף, which see; and not טָפַף, to which the signification of binding has been hastily attributed.)</p>
+@@ new | ? | ? | טוּל
+<p><b>טוּל</b> unused in Kal. Arab. طَالَ Med. Waw, <span class="sc">to be long</span>.</p>
+<p><span class="sc">Hiphil</span> הֵטִיל <i>to <span class="sp">throw down at length</span>, to <span class="sp">prostrate</span></i> (der Länge lang hinwerfen, comp. Isai. 22:17); <i>to <span class="sp">throw</span>, to <span class="sp">cast</span></i>, as a spear, 1 Sa. 18:11; 20:33; <i>to <span class="sp">cast out</span></i> as from a country, Jer. 16:13; 22:26; from a ship, Jon. 1:5, 12; <i>to <span class="sp">send forth</span></i> a wind, Jon. 1:4.</p>
+<p><span class="sc">Hophal</span>, <i>to be <span class="sp">prostrated</span></i>, Ps. 37:24; Job 41:1; <i>to be <span class="sp">cast</span></i> as a lot, Prov. 16:33; <i>to be <span class="sp">cast out</span></i>, Jer. 22:28.</p>
+<p><span class="sc">Pilpel</span>, טִלְטֵל i. q. Hiphil, <i>to <span class="sp">prostrate</span>, to <span class="sp">cast forth</span></i>, Isa. 22:17.</p>
+<p>Derivative, טַלְטֵלָה.</p>
+@@ new | ? | ? | טוּף
+<p><b>טוּף</b> an unused root. Arab. طَافَ Med. Waw, <i>to surround</i>.</p>
+<p>Hence טוֹטָפוֹת bands, as if girdles.</p>
+@@ new | ? | ? | טוּר
+<p><b>טוּר</b> an unused root, like the kindred roots דּוּר, תּוּר <i>to surround</i> (see Hartmann's Linguist. Einleit. p. 82). Hence טוּר [יְטוּר, טִירָה].</p>
+@@ new | ? | ? | טוּר
+<p><b>טוּר</b> m.—(1) <i>a <span class="sp">wall around about</span>, a <span class="sp">fence</span>, an <span class="sp">inclosure</span></i>. Eze. 46:23. (طَوْرٌ a boundary, طِوَارٌ a fence.)</p>
+<p>(2) <i>a <span class="sp">row</span></i>, as of precious stones. Ex. 28:17, seq.; 39:10, seq. [“ Or of hewn stone, 1 Ki. 7:12; also applied to a row of other things.”]</p>
+@@ new | ? | ? | טוּר
+<p><b>טוּר</b> Ch. m. <i>a <span class="sp">mountain</span>, a <span class="sp">rock</span></i>. Dan. 2:35, 45; i. q. Heb. צוּר. Syr. ܛܽܘܪܳܐ id. [“ Arab. طُورٌ.”]</p>
+@@ new | ? | ? | טוּשׂ
+<p><b>טוּשׂ</b> <span class="sc">to fly violently, to seek for prey</span>, as an eagle, properly to dash upon, compare German
+=== END LEAF 339 ===

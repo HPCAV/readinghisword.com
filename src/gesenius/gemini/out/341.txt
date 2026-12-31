@@ -1,0 +1,53 @@
+=== LEAF 341 ===
+@@ cont | ? | ? | טַל
+<p>8:12. (Arabic طَلٌّ light rain, Æthiop. ጠል፡ dew.) Root טָלַל No. I.</p>
+@@ new | ? | ? | טַל
+<p><b>טַל</b> Chald. id. Dan. 4:12.</p>
+@@ new | ? | ? | טָלָא
+<p><b>טָלָא</b> <span class="sc">to patch, to sew up</span>. (Chald. טְלָא id.) Joshua 9:5, נְעָלוֹת מְטֻלָּאוֹת “<span class="sp">patched up</span> shoes.” [But this belongs to Pual.]</p>
+<p>[<span class="sc">Kal</span>, pass.] Part. טָלוּא <i><span class="sp">spotted</span>, having large spots like patches on a garment</i> (comp. Germ. Fleck, which signifies both a spot and a patch, i. q. Flicke, whence flicken). Gen. 30:32, seq.; Eze. 16:16.</p>
+<p>[<span class="sc">Pual</span> part. Josh. 9:5; see above.]</p>
+@@ new | ? | ? | טְלָאִים
+<p><b>טְלָאִים</b> see טְלִי and טֶלֶם.</p>
+@@ new | ? | ? | טָלָה
+<p><b>טָלָה</b> an unused root, i. q. طَلَا <i>to be <span class="sp">fresh</span></i>, comp. Gr. θάλλω.</p>
+<p>Hence טְלִי and—</p>
+@@ new | ? | ? | טָלֶה
+<p><b>טָלֶה</b> m. <i>a <span class="sp">young lamb</span></i>, 1 Sam. 7:9; Isa. 65:25. (Arab. طلا a young animal of any sort, especially a new born gazelle. Æth. ጠሊ፡ a kid, Syr. ܛܰܠܝܳܐ a boy, ܛܰܠܺܝܬܳܐ a girl; [ταλιθὰ κουμί. Mark 5:41].</p>
+@@ new | ? | ? | טַלְטֵלָה
+<p><b>טַלְטֵלָה</b> fem. <i>a <span class="sp">casting forth</span></i>, Isa. 22:17. Root טוּל <span class="sc">Pilp</span></p>
+@@ new | ? | ? | טְלִי
+<p><b>טְלִי</b> i. q. טָלֶה, only in plur. masc. טְלָאִים for טְלָיִים (compare Lehrg. 575) <i><span class="sp">young lambs</span></i>, Isa. 40:11.</p>
+@@ new | ? | ? | טָלַל
+<p>I. <b>טָלַל</b>, Arab. طَلَّ, Æth. አጥለለ፡ <i>to <span class="sp">moisten</span> gently, as the earth with dew or showers</i>.</p>
+<p>Hence טַל dew.</p>
+@@ new | ? | ? | טָלַל
+<p>II. <b>טָלַל</b> i. q. צָלַל No. III. Arab. ظَلَّ II. <span class="sc">to overshadow</span>, hence <i>to <span class="sp">cover over</span></i>.</p>
+<p><span class="sc">Piel</span> טִלֵּל <i>to <span class="sp">cover</span>, especially with beams or planks</i> (elsewhere קֵרָה), Neh. 3:15. Compare Gen. 19:8, צֵל קֹרָתִי.</p>
+<p><span class="sc">Pilpel</span> טִלְטֵל is from טוּל, which see.</p>
+@@ new | ? | ? | טְלַל
+<p><b>טְלַל</b> Chald. i. q. Hebr. No. II.</p>
+<p><span class="sc">Aphel</span> אַטְלֵל <i>to <span class="sp">take shelter</span></i>, Dan. 4:9.</p>
+@@ new | ? | ? | טָלַם
+<p><b>טָלַם</b> an unused root. Aram. טְלַם, Arab. ظلم, Æth. ጠለመ፡ to oppress, <i>to <span class="sp">do wrong to</span></i>. Hence—</p>
+@@ new | ? | ? | טֶלֶם
+<p><b>טֶלֶם</b> (“<span class="sp">oppression</span>”), [<i>Telem</i>], pr. n. of a town in the tribe of Judah, Josh. 15:24; in the opinion of Kimchi and others, the same as is called in 1 Sa. 15:4, טְלָאִים (young lambs). [(2) pr. n. m. Eze. 10:24.]</p>
+@@ new | ? | ? | טַלְמוֹן
+<p><b>טַלְמוֹן</b> (“<span class="sp">oppressed</span>”), [<i>Talmon</i>], pr. n. m Ezr. 2:42; Neh. 7:45.</p>
+@@ new | ? | ? | טָמֵא
+<p><b>טָמֵא</b> inf. טֻמְאָה (Lev. 15:32)—(1) <span class="sc">to be or to become unclean, to be polluted</span> (Syr. ܛܡܰܐ, which follows the analogy of guttural verbs, to pollute, ܛܡܶܐ polluted, comp. Lat. <i>contamino, attamino, intamino</i>). Especially used of uncleanness in a Levitical sense both of persons and of animals (whose flesh was not to be eaten, see Lev. 11:1—31); also of things, as of buildings, vessels. Opp. to טָהֵר. Lev. 11:24, seq. Followed by בְּ to be unclean by any thing. Levit. 15:32; 18:20, 23. [“ Also <i>to defile oneself</i>, followed by בְּ <i>with any thing</i>, Ps. 106:39; Eze. 22:4.”]</p>
+<p><span class="sc">Niphal</span> נִטְמָא part. plur. נִטְמְאִים Eze. 20:30, 31, pass. of Piel, <i>to <span class="sp">pollute one's self</span></i>, as a woman by adultery, Nu. 5:13, 14, 20, 27, 28; a people by whoredom or idolatry, Hos. 5:3; 6:10. Followed by בְּ of the thing with which any one is defiled, as with idols, Eze. 20:43; 23:7, 30.</p>
+<p><span class="sc">Piel</span> טִמֵּא—(1) <i>to <span class="sp">pollute</span>, to <span class="sp">defile</span></i>, Lev. 15:31, hence—(<i>a</i>) <i>to <span class="sp">profane</span></i> a land with wickedness Lev. 18:28; 20:3; the temple, Ps. 79:1; the high places (בָּמוֹת) i. e. to destroy them, to take them away, 2 Ki. 23:8, 10, 13.—(<i>b</i>) <i>to <span class="sp">violate</span></i> a woman, or virgin, Gen. 34:5, 13, 27; Eze. 18:6, 15.</p>
+<p>(2) <i>to <span class="sp">declare any one unclean</span></i>, as was done by the priest, Lev. 13:3, 8, 11, seq.</p>
+<p>(3) <i>to <span class="sp">make be polluted</span>, to <span class="sp">cause to pollute one's self</span></i>, Eze. 20:26.</p>
+<p><span class="sc">Pual</span> part. <i><span class="sp">polluted</span></i>, Eze. 4:14.</p>
+<p><span class="sc">Hithpael</span> fut. יִטַּמָּא i. q. Niph. <i>to <span class="sp">pollute one's self</span></i>, followed by בְּ (Lev. 11:43; 18:30) and לְ (Lev. 11:24; 21:11) of the thing with which any one is polluted.</p>
+<p><span class="sc">Hothpael</span> הֻטַּמָּא id. Deu. 24:4.</p>
+<p>[Derivatives the following words.]</p>
+@@ new | ? | ? | טָמֵא
+<p><b>טָמֵא</b> f. טְמֵאָה adj. <i><span class="sp">impure</span>, <span class="sp">unclean</span></i>—(<i>a</i>) in a Levitical sense as to persons, animals, and things, Lev. 5:2; Deu. 14:19.—(<i>b</i>) in a moral sense, Job 14:4. טְמֵאַת הַשֵּׁם polluted of name, infamous, Eze. 22:5.</p>
+@@ new | ? | ? | טָמְאָה
+<p><b>טָמְאָה</b> f. Mic. 2:10 [sometimes taken as inf. of verb], and—</p>
+@@ new | ? | ? | טֻמְאָה
+<p><b>טֻמְאָה</b> f. <i><span class="sp">uncleanness</span>, <span class="sp">pollution</span></i>, Lev. 5:3; 7:21; also <i>an <span class="sp">unclean thing</span></i>, Jud. 13:7, 14; 2 Ch. 29:16. Plur. const. טֻמְאֹת Lev. 16:19. [Used in Levitical and moral senses like the verb].</p>
+=== END LEAF 341 ===

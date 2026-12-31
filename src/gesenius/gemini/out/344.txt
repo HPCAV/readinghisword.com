@@ -1,0 +1,35 @@
+=== LEAF 344 ===
+@@ new | ? | ? | טָרַח
+<p><b>טָרַח</b> unused in Kal. Arab. طرح Conj. I. IV. VIII. <span class="sc">to cast down, to throw</span>.</p>
+<p><span class="sc">Hiphil</span>, Job 37:11, אַף־בְּרִי יַטְרִיחַ עָב “also upon the showers (God) casts down a thick cloud;” words exhibiting the image of the clouds themselves being cast down (or seeming to be cast down) by the weight of the rain in them (Wolkenbruch). But the Arab. طرح followed by على signifies also, <i>to cast upon, to place upon</i> something (compare טֹרַח a load); so that it may be translated, “he loads the cloud with a shower.” Symm. ἐπιβρίσει.</p>
+@@ new | ? | ? | טֹרַח
+<p><b>טֹרַח</b> m. <i><span class="sp">burthen</span>, <span class="sp">trouble</span></i>, Deu. 1:12; Isa. 1:14. (Chald. טֻרְחָא labour, weariness, טְרַח to be wearied; Æth. ሠርሐ: id.)</p>
+@@ new | ? | ? | טָרִי
+<p><b>טָרִי</b> adj. f. טְרִיָּה <i><span class="sp">fresh</span></i>, used of a wound, Isa. 1:6; of a jaw-bone of an ass, Jud. 15:15. Root טָרָה.</p>
+@@ new | ? | ? | טָרַם
+<p><b>טָרַם</b> an unused root, prob. i. q. טָרַף to pluck off; compare صرم to cut off. Hence—</p>
+@@ new | ? | ? | טֶרֶם
+<p><b>טֶרֶם</b> pr. a cutting off, a part cut off (der Abschnitt, die Stelle, wo ein Zweig vom Baume frisch abgeschnitten ist); hence <i><span class="sp">beginning</span></i> [“although I do not lay this derivation down as certain”]. Always used as an adverb.</p>
+<p>(1) בְּטֶרֶם prop. in the beginning, before the beginning, i. e. <i><span class="sp">before that</span>, <span class="sp">previously</span></i>, followed by a preterite, Ps. 90:2; Pro. 8:25; also, sometimes followed by a future in a future signification, Isa. 66:7. Job 10:21, בְּטֶרֶם אֵלֵךְ “before I shall go;” but more often in a past sense, Jer. 1:5, “I sanctified thee בְּטֶרֶם תֵּצֵא before thou camest forth.” Ru. 3:14; 2 Ki. 2:9; followed by an inf. Zeph. 2:2, בְּטֶרֶם לָדֶת. Ibid. twice pleonast. בְּטֶרֶם לֹא יָבוֹא, comp. the Germ. ehe er nicht kommt. (The usage is similar of the particles טֶרֶם and لَمَّا not yet, and אָז then: a future seems to be placed with them for a preterite, because after these particles the action is contemplated as future.)</p>
+<p>(2) מִטֶּרֶם i. q. בְּטֶרֶם properly from the beginning, for before the beginning, Hag. 2:15. Compare מִן in the phrase מֵרֵאשִׁית, מִקֶּדֶם Isa. 46:10.</p>
+<p>(3) טֶרֶם (in acc.)—(<i>a</i>) <i><span class="sp">not yet</span></i>, followed by a pret. 1 Sa. 3:7; but more often followed by a fut. applied to a past action, Gen. 2:5; Ex. 10:7; Josh. 2:8; 1 Sam. 3:3.—(<i>b</i>) i. q. בְּטֶרֶם <i><span class="sp">before that</span></i>, followed by a future, of a past action, Josh. 3:1; Ex. 12:34; of something future, Isa. 65:24.</p>
+@@ new | ? | ? | טָרַף
+<p><b>טָרַף</b> fut. יִטְרֹף, once יִטְרַף Gen. 49:27.—(1) <span class="sc">to pluck off</span> (kindred to טָרָה, טָרַם, comp. Gr. θρύπτω), hence Arab. طَرِفَ <i><span class="sp">to be fresh</span></i> (frisch abgebrochen), Heb. טָרָף, טֶרֶף No. 3.</p>
+<p>(2) <i>to <span class="sp">pull, tear, in pieces</span></i> as a wild beast, Gen. 37:33; 44:28; Deut. 33:20; Psal. 22:14; Nah. 2:13. Metaph. used of anger, Job 16:9; 18:4; and thus even of God, Psal. 50:22, פֶּן־אֶטְרֹף “lest I <span class="sp">tear</span>” like wild beasts. Hos. 6:1.</p>
+<p><span class="sc">Niphal</span> pass. of No. 2. Ex. 22:12; Jer. 5:6.</p>
+<p><span class="sc">Pual</span> id. Gen. 37:33; 44:28.</p>
+<p><span class="sc">Hiphil</span>, <i>to <span class="sp">tear up</span> food</i>, i. e. to make some one eat, <i>to <span class="sp">feed</span></i>, Prov. 30:8. Hence the following words—</p>
+@@ new | ? | ? | טָרָף
+<p><b>טָרָף</b> adj. <i><span class="sp">fresh, newly plucked</span></i>, of a leaf. Gen 8:11; see the root No. 1.</p>
+@@ new | ? | ? | טֶרֶף
+<p><b>טֶרֶף</b> m.—(1) <i>a <span class="sp">green leaf</span>, a <span class="sp">leaf newly plucked</span></i>, so called from tearing off (compare Gen. 8:11). Eze. 17:9. (Ch. טְרַף, Syr. ܛܰܪܦܳܐ id.)</p>
+<p>(2) <i>an <span class="sp">animal torn in pieces</span>, the <span class="sp">prey of a wild beast</span></i>. Job 4:11; 29:17; 38:39. הַרְרֵי טֶרֶף “mountains of prey,” i. e. of depredators, thieves, whence they come forth for booty, Ps. 76:5.</p>
+<p>(3) <i><span class="sp">food</span></i>, Prov. 31:15; Mal. 3:10; Psal. 111:5; comp. the verb in Hiphil.</p>
+@@ new | ? | ? | טְרֵפָה
+<p><b>טְרֵפָה</b> f. coll. <i><span class="sp">that which is torn in pieces</span>, <span class="sp">cattle torn</span></i> (by wild beasts), Gen. 31:39; Ex. 22: 12; Lev. 7:24.</p>
+@@ new | ? | ? | טַרְפְּלָיֵא
+<p><b>טַרְפְּלָיֵא</b> Ch. [<i><span class="sp">Tarpelites</span></i>], Ezr. 4:9; the name of a nation, from which the Assyrian kings brought a colony into Samaria. LXX. Ταρφαλαῖοι.</p>
+@@ new | ? | ? | י
+<p><i>Yod</i>, the tenth letter of the alphabet; when used as a numeral denoting ten. There can be no doubt that the name of this letter יוֹד as well as the Heb. יָד signifies <i><span class="sp">hand</span></i> (comp. יוֹם pl. יָמִים from the unused יָם); and in Phœnician and Samaritan writing, as well as on the coins of the Maccabees, this letter presents the figure of a hand rudely drawn. In Æthiopic also it may be added that this letter has the name of <i><span class="sp">Yaman</span></i> (i. e. right hand).</p>
+<p>A large portion of the roots whose first radical is Yod (‘י’), are in Arab. and Æth. ‘ו’, as grammarians have shown (see Lehrg. § 105, A), as יָלַד, ولد, ወለደ:</p>
+=== END LEAF 344 ===

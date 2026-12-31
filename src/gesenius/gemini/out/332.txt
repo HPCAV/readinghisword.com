@@ -1,0 +1,35 @@
+=== LEAF 332 ===
+@@ new | ? | ? | חָשַׁל
+<p><b>חָשַׁל</b> unused in Kal i. q. חָלַשׁ <i>to <span class="sp">prostrate</span>, to <span class="sp">weaken</span></i>.</p>
+<p><span class="sc">Niphal</span>, part. נֶחֱשָׁלִים <i>the <span class="sp">weakened</span>, the <span class="sp">wearied</span></i>, Deu. 25:18.</p>
+@@ new | ? | ? | חֲשַׁל
+<p><b>חֲשַׁל</b> Chald. <i>to <span class="sp">make thin</span></i>, hence <i>to <span class="sp">crush</span>, to <span class="sp">beat fine</span></i>, i. q. דְּקַק, Dan. 2:40. (Chald. and Talmud Jerus. to hammer out, to beat out thin, חוּשְׁלָא crushed barley. Syr. ܚܫܠ to hammer out.)</p>
+@@ new | ? | ? | חָשַׁם
+<p><b>חָשַׁם</b> an unused root. Arab. حشم—(1) <i>to be <span class="sp">fat</span></i>, transposed שָׁמֵן.—(2) <i>to <span class="sp">have many servants</span></i> (prop. to be rich, wealthy). Hence חֶשְׁמוֹן, חַשְׁמוֹנָה [חַשְׁמַנִּים], and —</p>
+@@ new | ? | ? | חָשֻׁם
+<p><b>חָשֻׁם</b> (“<span class="sp">rich</span>,” “<span class="sp">wealthy</span>.” Arab. حشيم having many servants), [<i>Hashum</i>], pr. n. of a man, Ezra 2:19; 10:33; Neh. 7:22; 8:4; 10:19.</p>
+@@ new | ? | ? | חֻשָׁם
+<p><b>חֻשָׁם</b> see חוּשָׁם.</p>
+@@ new | ? | ? | חֶשְׁמוֹן
+<p><b>חֶשְׁמוֹן</b> (“<span class="sp">fatness</span>,” “<span class="sp">fat soil</span>”), [<i>Heshmon</i>], pr. n. of a town in the tribe of Judah, Josh. 15:27.</p>
+@@ new | ? | ? | חַשְׁמוֹנָה
+<p><b>חַשְׁמוֹנָה</b> (id.) [<i>Hashmonah</i>], pr. n. of a station of the Israelites, in the desert, Nu. 33:29.</p>
+@@ new | ? | ? | חַשְׁמַל
+<p><b>חַשְׁמַל</b> m. <i>brass made smooth</i>, i. e. <i>polished</i>, Eze. 1:4, 27; 8:2; supposed by Bochart (Hieroz. ii. page 877, seq.) to be compounded of נְחָשׁ for נְחֹשֶׁת brass, and Chald. מְלַלָּא gold, so that it would answer to <i>aurichalcum</i>; [if this word had been (as is sometimes supposed) from <i>aurum</i>, but it is in Greek ὀρείχαλκος, see Thes.], but the word מְלַלָּא seems to be of very uncertain authority. As in chap. 1:7, there occurs in the same connection נְחֹשֶׁת קָלָל <i>smooth brass</i>, חַשְׁמַל must, I think, be explained as having the same sense; and be taken as from נְחָשׁ (נ being rejected by aphæresis), and מַל, a syllable which is shewn to have not only the signification of softness, but also that of smoothness and brightness, by many roots which commence with it, as מָלַט, מָלַץ, ملس, ملق, μαλάσσω, <i>mulceo, mollis</i>, and with a guttural prefixed חָמַל (see מָלַץ). LXX. translate it ἤλεκτρον. Vulg. <i>electrum</i>, which words are not to be understood as used for <i>amber</i>, but for a kind of metal of remarkable brightness compounded of gold and silver; see Pausan. v. 12; Plin. xxxiii. 4, s. 23. Buttmann über das Electron, in dessen Mythol. ii. 337, seq. Rev. 1:15, in a similar connection, occurs χαλκολίβανον, which I would explain χαλκὸν λιπαρόν = חַשְׁמַל.</p>
+@@ new | ? | ? | חַשְׁמַנִּים
+<p><b>חַשְׁמַנִּים</b> m. pl. ἅπαξ λεγόμ. Ps. 68:32, “those who are fat,” i. e. rich, nobles; compare Arabic حَشِيمٌ, a great man with a large retinue. Well explained by the Hebrew interpreters, אֲנָשִׁים גְּדוֹלִים וּנְגִידִים. More far-fetched and improbable is the opinion of Ewald (Hebrew Gram. p. 520) that this word comes from the Arabic خَشْم the nose, which may be applied to a <i>prince</i>, like أَنْف a nose, a prince. Indeed, the Arabic Lexicons do not acknowledge such a noun as خَشْم signifying <i>nose</i>, although خُשَامٌ is a large-nosed man, خَשَمَ to break the cartilages of the nose. Compare under חַרְטֹם.</p>
+@@ new | ? | ? | חָשַׁן
+<p><b>חָשַׁן</b> an unused root, i. q. Arab. حَسُنَ to be fair, Conj. II. IV. to adorn. (In the western languages, perhaps, there accord with this Goth. <i>sceinan</i>, Germ. scheinen, whence schon, schön). Hence—</p>
+@@ new | ? | ? | חֹשֶׁן
+<p><b>חֹשֶׁן</b> m. <i><span class="sp">ornament</span></i>, used of the breastplate of the high priest, on the outside adorned with twelve precious stones, within hollow [?]; called more fully חֹשֶׁן הַמִּשְׁפָּט Exod. 28:15, seq.; 39:8, seq.; Levit. 8:8. Comp. אוּרִים. LXX. λογεῖον, Philo λόγιον, λογεῖον κρίσεως, Sir. 45:10.</p>
+@@ new | ? | ? | חָשַׁק
+<p><b>חָשַׁק</b>—(1) properly <span class="sc">to join together</span> (comp. חָוַק No. 1, 2), and intrans. (for חָשֵׁק) <i>to be <span class="sp">joined together</span>, to <span class="sp">adhere</span></i>, see <span class="sc">Piel</span>. In <span class="sc">Kal</span> always metaphorically in the sense—</p>
+<p>(2) <i>to <span class="sp">cleave</span> to any one</i>, i. e. <i>to be attached with very great love</i>, as though it were <i>to be joined to any one</i>, as Cic. ad Q. fratrem, iii. 1. Followed by בְּ Genesis 34:8; Deu. 7:7, 10, 15; 21:11. (It corresponds to عَشِقَ to cleave to a girl, to burn with love for her.) There is a pregnant construction in the passage Isa. 38:17, חָשַׁקְתָּ נַפְשִׁי מִשַּׁחַת בְּלִי “and thou hast loved my life (and hast drawn it up) from the pit of destruction.”</p>
+<p>(3) Followed by a gerund, <i>to like to do something</i>, 1 Ki. 9:19; 2 Ch. 8:6.</p>
+<p><span class="sc">Piel</span> trans. of Kal No. 1, <i>to <span class="sp">join together</span></i>, Exod. 38:28.</p>
+<p><span class="sc">Pual</span> pass. of Piel ibid., 27:17. Hence—</p>
+@@ new | ? | ? | חֵשֶׁק
+<p><b>חֵשֶׁק</b> suff. חִשְׁקִי m. <i><span class="sp">desire, delight</span></i>, 1 Ki. 9:1, 19. Isa. 21:4, נֶשֶׁף חִשְׁקִי “the night of my pleasure.”</p>
+@@ new | ? | ? | חֲשֻׁקִים, חֲשׁוּקִים
+<p><b>חֲשֻׁקִים</b>, <b>חֲשׁוּקִים</b> m. plur. <i><span class="sp">joinings</span></i>, i. e. poles or rods, which were used to join together the tops of the columns of the court of the holy tabernacle, and from which the curtains or hangings were suspended, Ex. 27:10, 11; 38:10, seq.</p>
+=== END LEAF 332 ===

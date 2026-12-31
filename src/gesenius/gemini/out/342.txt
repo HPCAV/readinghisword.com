@@ -1,0 +1,45 @@
+=== LEAF 342 ===
+@@ new | ? | ? | טָמָה
+<p><b>טָמָה</b> i. q. טָמֵא; at least some of the forms of this verb follow the analogy of verbs ל״ה. So—</p>
+<p><span class="sc">Niphal</span> נִטְמֵתֶם Lev. 11:43, and Job 18:3, נִטְמִינוּ בְּעֵינֵיכֶם “we are unclean in your eyes,” i. e. impious, compare Job 14:4. Some, however, of the Hebrew interpreters, without violence to the parallelism, take טָמָה to be the same as אָטַם, טָמַם to be stopped up, i. e. to be stupid. Vulg. <i>sorduimus</i>.</p>
+@@ new | ? | ? | טָמַן
+<p><b>טָמַן</b> (cogn. to צָפַן) <span class="sc">to hide</span>, Josh. 2:6; Job 31:33; specially under the earth, <i>to <span class="sp">bury</span></i>, Gen. 35:4; Ex. 2:12; Josh. 7:21, 22; Jer. 43:10. טָמַן פַּח לְ Psalm 140:6; 142:4; ט׳ רֶשֶׁת לְ Ps. 9:16; 31:5, to hide a snare or a net for any one, i. e. to plot against him, comp. Ps. 64:6; Job 18:10. נֵפֶל טָמוּן a hidden abortion, Job 3:16. Followed by לְ to hide for some one, to reserve for him. Job 20:26, כָּל־חֹשֶׁךְ טָמוּן לִצְפּוּנָיו “all darkness (or calamity) is hid (reserved) in his treasuries.” A play of words is here to be observed in the use of the cognate words טָמַן and צָפַן. Similar is Deut. 33:19, שְׂפֻנֵי טְמוּנֵי חוֹל “the most secret of the hidden things of sand” (to be understood of glass [???]). Facetiously used, Proverbs 19:24, טָמַן עָצֵל יָדוֹ בַּצַּלָּחַת “the slothful man hides his hand in the dish.” The hand of a lazy man is well described as being dipped slowly and deeply in the dish.</p>
+<p><span class="sc">Niphal</span>, <i>to <span class="sp">hide one's self underground</span></i>, Isa. 2:10.</p>
+<p><span class="sc">Hiphil</span> i. q. Kal, 2 Ki. 7:8.</p>
+<p>[In Thes. the primary meaning is said to be that of <i>immersing</i>, as found in many roots beginning with the syllables טב, טם.]</p>
+<p>Derivative מַטְמוֹן.</p>
+@@ new | ? | ? | טָנָא
+<p><b>טָנָא</b> an unused root, perhaps i. q. Arab. وضن to twine, to weave, as a basket, whence מِيضَنَةٌ a basket. Hence טֶנֶא. [In Thes. this root is rejected, and the noun stands as a primitive.]</p>
+@@ new | ? | ? | טֶנֶא
+<p><b>טֶנֶא</b> [const. טַנְאֲךָ] m. <i>a <span class="sp">basket</span></i>. Deut. 26:2, 4. (Ch. טַנָּא id.)</p>
+@@ new | ? | ? | טָנַף
+<p><b>טָנַף</b> unused in Kal. Aram. ܛܢܶܦ to be soiled, to be dirtied.</p>
+<p><span class="sc">Piel</span>, <i>to <span class="sp">dirty</span>, to <span class="sp">soil</span></i>, Cant. 5:3.</p>
+@@ new | ? | ? | טָעָה
+<p><b>טָעָה</b> i. q. תָּעָה <span class="sc">to go astray</span>, Aram. טְעָה, ܛܥܳܐ and Arab. طَغَى, طَغَا.</p>
+<p><span class="sc">Hiphil</span>, <i>to <span class="sp">lead astray</span></i>, Eze. 13:10.</p>
+@@ new | ? | ? | טָעַם
+<p><b>טָעַם</b>—(1) <span class="sc">to taste</span> (as in all the cognate languages)—(<i>a</i>) <i>to <span class="sp">try the flavour</span></i>, Job 12:11.—(<i>b</i>) <i>to <span class="sp">taste</span>, to <span class="sp">eat a little</span></i>, 1 Sa. 14:24, 29, 43; Jon. 3:7.—(<i>c</i>) <i>to <span class="sp">perceive by the taste</span> or <span class="sp">flavour</span></i>, 2 Sa. 19:36. Metaph.</p>
+<p>(2) <i>to <span class="sp">perceive mentally</span></i> [or <i>spiritually</i>], Prov. 31:18. Psalm 34:9, טַעֲמוּ וּרְאוּ כִּי־טוֹב יְהוָֹה “taste (perceive) and see that Jehovah is good.”</p>
+<p>Hence the words immediately following, and מַטְעַמִּים.</p>
+@@ new | ? | ? | טְעַם
+<p><b>טְעַם</b> Ch. id.</p>
+<p><span class="sc">Pael</span>, <i>to <span class="sp">give to taste</span></i>, i. e. <i>to <span class="sp">eat</span></i>, Daniel 4:22; 5:21.</p>
+@@ new | ? | ? | טַעַם
+<p><b>טַעַם</b> m.—(1) <i><span class="sp">taste, flavour</span> of food</i>, Nu. 11:8; Jer. 48:11; Job 6:6.</p>
+<p>(2) metaph. <i>taste</i> for <i><span class="sp">judgment, discernment, reason</span></i> (as in Lat. <i>sapere, sapiens, sapientia</i>, and on the other hand <i>insipidus</i>), 1 Sa. 25:33; Ps. 119:66; Job 12:20. אִשָּׁה סָרַת טָעַם “a woman without discernment,” Prov. 11:22. שִׁנָּה טַעְמוֹ <i>to change one's reason</i>, i. e. to feign one's self mad, Psalm 34:1. מְשִׁיבֵי טַעַם who give an answer intelligently. Prov. 26:16.</p>
+<p>(3) <i>the <span class="sp">sentence of a king</span></i>; hence <i>a <span class="sp">royal decree</span></i>, Jon. 3:7. See Chald.</p>
+@@ new | ? | ? | טְעֵם
+<p><b>טְעֵם</b> m. Ch. i. q. Heb. No. 3, <i>a <span class="sp">decree, mandate</span></i>, Ezr. 6:14. More frequently used is—</p>
+@@ new | ? | ? | טְעֵם
+<p><b>טְעֵם</b> m. Chald.—(1) <i><span class="sp">taste, flavour</span></i>; specially, pleasant. Dan. 5:2, בִּטְעֵם חַמְרָא “in the taste of wine,” i. e. in his cups, whilst drinking.</p>
+<p>(2) <i><span class="sp">intelligence, reason</span></i>, Dan. 2:14. יְהַב טַעְמָא to give account, Dan. 6:3. שִׂים טְעֵם עַל to regard any thing, make account of it, Dan. 3:12.</p>
+<p>(3) <i><span class="sp">sentence, royal edict</span></i>, Dan. 3:10, 12, 29. שׂוּם טְעֵם to give forth a mandate, Ezr. 4:19, 21; 5:3, 9, 13; 6:1; 7:13. Used of a cause to be judged, Ezr. 5:3. בְּעֵל טְעֵם holder of judicial authority, or rule, a royal prefect, Ezr. 4:8, 9, 17.</p>
+@@ new | ? | ? | טָעַן
+<p>I. <b>טָעַן</b> <span class="sc">to pierce through</span> with a sword. (Arab. طَعَنَ id., طَعِينٌ pierced through, طَعْنَةٌ stroke. Chald. Pael, id.)</p>
+<p><span class="sc">Pual</span> pass. Isa. 14:19.</p>
+@@ new | ? | ? | טָעַן
+<p>II. <b>טָעַן</b> <span class="sc">to load</span> beasts of burden, Gen. 45:17. (Aram. טְעַן, ܛܥܰܢ to be laden. Arab. ظَعَنَ <span class="sc">viii</span>. to sit on a camel, ظَعُونٌ a loaded camel, ظَعِينَةٌ a camel's saddle. Compare צָעַן.)</p>
+@@ new | ? | ? | טַף
+<p><b>טַף</b> m. with suffix טַפִּי collect. <i><span class="sp">little children, boys and girls</span></i>, so called from their brisk and trip-</p>
+=== END LEAF 342 ===

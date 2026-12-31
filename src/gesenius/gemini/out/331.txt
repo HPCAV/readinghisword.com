@@ -1,0 +1,51 @@
+=== LEAF 331 ===
+@@ cont | ? | ? | חֶשְׁבּוֹן
+<p>of Moab (Isaiah 15:4; Jer. 48:2). The <i>Esbonite</i> Arabs are mentioned by Pliny H. N. 5:11. Abulfeda (Tab. Syriæ, p. 11). It is now called حُسْبَان as mentioned by Seetzen and Burckhardt (vol. ii. p. 623, seq.).</p>
+@@ new | ? | ? | חִשָּׁבוֹן
+<p><b>חִשָּׁבוֹן</b> plur. <b>חִשְּׁבֹנוֹת</b> m. (Ecc. loc. cit.) [“prop. <i>inventions</i>”].</p>
+<p>(1) <i><span class="sp">warlike engines</span></i>, specially for casting darts or stones (compare חָשַׁב No. 1, comp. <i>ingenium</i>, which in mediæval Latin was used for a <i>ballista</i>, properly signifying a machine ingeniously constructed—hence the French <i>ingénieur</i> [and the English <i>engineer</i>]). 2 Ch. 26:15.</p>
+<p>(2) <i><span class="sp">arts</span>, <span class="sp">devices</span></i>. Ecc. 7:29.</p>
+@@ new | ? | ? | חֲשַׁבְיָה, חֲשַׁבְיָהוּ
+<p><b>חֲשַׁבְיָה</b>, <b>חֲשַׁבְיָהוּ</b> (“whom <span class="sp">Jehovah esteems</span>”), [<i><span class="sp">Hashabiah</span></i>], pr. n. of several Levites—(1) 1 Ch. 6:30.—(2) 1 Ch. 9:14; Neh. 11:15.—(3) 1 Ch. 25:3, 19; Ezr. 8:19.—(4) 1 Ch. 26:30; 27:17.—(5) Ezr. 8:24; Neh. 12:24.—(6) Neh. 3:17; 10:12; 11:22.</p>
+@@ new | ? | ? | חֲשַׁבְנָה
+<p><b>חֲשַׁבְנָה</b> (i. q. the preceding, from which this seems to have originated, י being changed into נ), [<i><span class="sp">Hashabnah</span></i>], pr. n. m. Neh. 10:26.</p>
+@@ new | ? | ? | חֲשַׁבְנְיָה
+<p><b>חֲשַׁבְנְיָה</b> (id.) [<i><span class="sp">Hashabniah</span></i>], pr. n. m.—(1) Neh. 3:10—(2) Neh. 9:5.</p>
+@@ new | ? | ? | חָשָׁה
+<p><b>חָשָׁה</b> fut. יֶחֱשֶׁה—(1) <span class="sc">to keep silence, to be still</span>, (an onomatop. root; comp. under הָסָה). Ecc. 3:7; Ps. 107:29.</p>
+<p>(2) <i>to be <span class="sp">still</span>, <span class="sp">quiet</span>, to <span class="sp">rest</span></i>, often used of God refusing the looked for aid, Isa. 62:1, 6; 64:11; 65:6. Followed by מִן to turn oneself silently away from any one, Ps. 28:1. Compare חָרַשׁ No. 4.</p>
+<p><span class="sc">Hiphil</span> הֶחֱשָׁה—(1) trans. <i>to <span class="sp">make still</span>, to <span class="sp">quiet</span></i>, Neh. 8:11.</p>
+<p>(2) intrans. <i>to be <span class="sp">silent</span></i>, like Kal, (properly, to act silently, compare הֶחֱרִישׁ, הִשְׁקִיט), Jud. 18:9; 2 Ki. 2:3, 5; 7:9; Ps. 39:3.</p>
+<p>(3) <i>to be <span class="sp">quiet</span></i>, i. q. Kal No. 2, Isa. 57:11; 1 Ki. 22:3. As to the form וַתַּחַשׁ [from חוּשׁ] Job 31:5, see Analyt. Ind.</p>
+@@ new | ? | ? | חַשּׁוּב
+<p><b>חַשּׁוּב</b> (“<span class="sp">understanding</span>” [“<span class="sp">considerate</span>”]), [<i><span class="sp">Hashub</span>, <span class="sp">Hasshub</span></i>], pr. n. m.—(1) 1 Chr. 9:14; Neh. 3:23; 11:15.—(2) Neh. 3:11; 10:24.</p>
+@@ new | ? | ? | חֲשׁוֹךְ
+<p><b>חֲשׁוֹךְ</b> Chald. <i><span class="sp">darkness</span></i>, Dan. 2:22. Root חֲשַׁךְ.</p>
+@@ new | ? | ? | חֲשׁוּקִים
+<p><b>חֲשׁוּקִים</b> see חֲשֻׁקִים.</p>
+@@ new | ? | ? | חֲשַׁח
+<p><b>חֲשַׁח</b> Chald.—(1) <i>to be <span class="sp">needful</span></i>. (Syr. ܚܫܚ to be fit, useful.) Ezra 6:9, מָה־חַשְׁחָן “what things <span class="sp">are needful</span>.”</p>
+<p>(2) <i>to <span class="sp">reckon needful</span></i>, followed by a gerund, Dan. 3:16. Hence—</p>
+@@ new | ? | ? | חַשְׁחוּת
+<p><b>חַשְׁחוּת</b> f. <i><span class="sp">need</span>, what is needful</i>, Ezr. 7:20.</p>
+@@ new | ? | ? | חֲשִׁיכָה
+<p><b>חֲשִׁיכָה</b> see חֲשֵׁכָה.</p>
+@@ new | ? | ? | חֲשִׁים
+<p><b>חֲשִׁים</b> see חוּשִׁים.</p>
+@@ new | ? | ? | חָשַׁךְ
+<p><b>חָשַׁךְ</b> fut. יַחְשֹׁךְ <span class="sc">to be dark, to be darkened, to be surrounded with darkness</span>. (Syr. ܚܫܟ id.), used of the light of the sun, Job 18:6; Isaiah 5:30; 13:10; of the earth, Exod. 10:15; of eyes becoming dim, Lam. 5:17; Ps. 69:24; of men, Ecc. 12:3.</p>
+<p><span class="sc">Hiphil</span>—(1) <i>to <span class="sp">darken</span>, to <span class="sp">make dark</span></i>. Amos 5:8, יוֹם לַיְלָה הֶחֱשִׁיךְ “he makes the day <span class="sp">dark</span> (even unto) night;” followed by לְ 8:9. Metaphorically Job 38:2, מִי זֶה מַחְשִׁיךְ עֵצָה וגו׳ “who is this, who <span class="sp">darkens</span> (my) counsel with unwise words;” i. e. strives to hinder it.</p>
+<p>(2) intrans. <i>to be <span class="sp">dark</span></i> (properly to make darkness), Ps. 139:12; Jer. 13:16.</p>
+<p>[Derivatives, חֲשׁוֹךְ and the following words.]</p>
+@@ new | ? | ? | חָשֹׁךְ
+<p><b>חָשֹׁךְ</b> pl. <b>חֲשֻׁכִּים</b> adj. [“<i>dark</i>, metaph.”] <i><span class="sp">obscure</span>, <span class="sp">mean</span>, <span class="sp">ignoble</span></i>, Prov. 22:29. Chaldee חֲשׁוֹכָא, חֲשִׁיכָא id.</p>
+@@ new | ? | ? | חֹשֶׁךְ
+<p><b>חֹשֶׁךְ</b> m.—(1) <i><span class="sp">darkness</span></i>, Gen. 1:2, seq.; Exod. 10:21, 22, etc.; hence spoken of a dark place, as of Hades, Ps. 88:13; compare Job 10:21; of an underground prison, Isa. 42:7; 47:5; 49:9. אוֹצְרוֹת חֹשֶׁךְ treasures of darkness; i. e. hid in darkness, in underground cells, Isa. 45:3.</p>
+<p>(2) metaph.—(<i>a</i>) <i><span class="sp">misery</span>, <span class="sp">adversity</span></i>. Isa. 9:1; Job 15:22, לֹא יַאֲמִין שׁוּב מִנִּי חֹשֶׁךְ “he does not hope to return out of <span class="sp">darkness</span> (or destruction);” 23, 30; 20:26; 23:17; Mic. 7:8; Am. 5:18, 20; Ps. 18:29. Also used of <i>death</i>, Ecc. 11:8; compare אוֹר used of life, verse 7.—(<i>b</i>) <i><span class="sp">ignorance</span></i>, Job 37:19 (comp. 12:15, and there verse 24).—(<i>c</i>) <i><span class="sp">sadness</span></i>, Eccles. 5:16.—[“(<i>d</i>) <i>wickedness</i>, Prov. 2:13; comp. τὸ σκότος, John 3:19; also Rom. 13:12.”]</p>
+@@ new | ? | ? | חֲשֵׁכָה
+<p><b>חֲשֵׁכָה</b> fem. id. Gen. 15:12; Isa. 8:22; Ps. 82:5, also חֲשִׁיכָה Ps. 139:12. Plur. חֲשֵׁכִים Isa. 50:10.</p>
+@@ new | ? | ? | חֲשָׁכָה, חֲשֵׁכָה
+<p><b>חֲשָׁכָה</b> or <b>חֲשֵׁכָה</b> (with Tzere pure), constr. חֶשְׁכַת (without dagesh lene), Ps. 18:12.</p>
+@@ new | ? | ? | חֲשֵׁכָה
+<p><b>חֲשֵׁכָה</b> f. id. <i><span class="sp">darkness</span></i>. Mic. 3:6, וְחָשְׁכָה לָכֶם מִקְסֹם “and darkness shall surround you, so that ye shall not divine.” Some copies have חָשְׁכָה, 3 pret. f. impers., “it shall be dark to you,” but the former is shewn to be preferable by לַיְלָה in the other clause</p>
+=== END LEAF 331 ===

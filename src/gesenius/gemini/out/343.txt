@@ -1,0 +1,40 @@
+=== LEAF 343 ===
+@@ cont | ? | ? | טַף
+<p>ping gait (from the root טָפַף, compare עוֹלֵל), Gen. 34:29; 43:8; 45:19; 46:5; opposed to young men and virgins, Eze. 9:6; to men above twenty years of age, Exod. 12:37. Sometimes it extends to the <i>whole family</i>, and is opposed only to the head of the house. 2 Chron. 20:13, גַּם־טַפָּם נְשֵׁיהֶם וּבְנֵיהֶם “also their families, (to wit) their wives and children.” 2 Chr. 31:18. Gen. 47:12, לְפִי הַטַּף “according to their family.” Ex. 10:10; Nu. 32:16, 24, 26.</p>
+@@ new | ? | ? | טָפַח
+<p><b>טָפַח</b> unused in Kal. Syr. ܛܦܰܚ to spread out. Cogn. צָפַח.</p>
+<p><span class="sc">Piel</span> טִפַּח—(1) <span class="sc">to spread out, to expand</span>, as the heaven, Isa. 48:13.</p>
+<p>(2) <i>to <span class="sp">carry little children on the palms</span></i> (in Latin it is expressed <i>in ulnis</i> [Engl. <i>to <span class="sp">carry in the arms</span></i>]); denom. from טֶפַח No. 1, Lam. 2:22.</p>
+<p>Derivatives מִטְפַּחַת, and the words immediately following.</p>
+@@ new | ? | ? | טֶפַח
+<p><b>טֶפַח</b> m.—(1) properly, <i>the <span class="sp">open hand</span></i>, <i>the <span class="sp">palm</span></i>, in all its occurrences used as the measure of four fingers [a hand-breadth], 1 Ki. 7:26; 2 Chron. 4:5; comp. Jer. 52:21. Ps. 39:6, הִנֵּה טְפָחוֹת נָתַתָּה יָמַי “behold, thou hast made my days as <span class="sp">handbreadths</span>,” i. e. very short.</p>
+<p>(2) in architecture, <i>mutuli</i>; i. e. projecting stones, on the tops of which beams rest (Kragsteine), 1 Ki. 7:9. LXX. τὰ γείσεα.</p>
+@@ new | ? | ? | טֹפַח
+<p><b>טֹפַח</b> m. i. q. טֶפַח No. 1, <i>a <span class="sp">palm</span>, a <span class="sp">handbreadth</span></i>, Ex. 25:25; 37:12; Eze. 40:5, 43.</p>
+@@ new | ? | ? | טִפֻּחִים
+<p><b>טִפֻּחִים</b> m. plur. a verbal noun, from טָפַח No. 2, <i><span class="sp">bearing in the arms</span>, <span class="sp">carrying children</span></i>, Lam. 2:20.</p>
+@@ new | ? | ? | טָפַל
+<p><b>טָפַל</b> prop. (as in Talmudic) <span class="sc">to patch, to sew together</span>; figuratively, <i>to <span class="sp">frame lies</span></i>, comp. δόλον ῥάπτειν, <i>suere dolos</i>, Ps. 119:69; Job 13:4. Elliptically, Job 14:17, וַתִּטְפֹּל עַל־עֲוֹנִי “and thou devisest (false things) upon my iniquity,” i. e. thou increasest my sins with false charges. Compare a very similar passage, Deu. 1:1 [Targ.] Jon. טְפַלְתּוּן עֲלוֹי מִלֵּי שִׁקְרָא “ye devise (and would add) upon him words of falsehood.” (Arabic طَفَّلَ to frame speech artfully, compare Gr. ῥάπτειν ἔπη, whence ῥαψῳδός.)</p>
+@@ new | ? | ? | טִפְסַר
+<p><b>טִפְסַר</b> m. Jer. 51:27, plur. טַפְסְרִים Nah. 3:17, a foreign word, <i>a <span class="sp">satrap</span>, a <span class="sp">governor</span></i> of provinces and soldiers amongst the Assyrians and Medes. If a conjecture is to be made respecting this word from the modern Persic, we should compare with Lorsbach and Bohlen (Symb. p. 20), تاوسر a military leader, and this is better than what Ewald supposes (Heb. Gram page 520), تابسر prince of height, from تاب and سر [“Bohlen, in his posthumous sheets, compares Sanscr. <i>adhipac'ara</i>, king’s legate.”] In Targ. Jonath. Deut. 28:12, it is the name of a certain superior angel.</p>
+@@ new | ? | ? | טָפַף
+<p><b>טָפַף</b>, Arabic طَفَّ and دَفَّ <span class="sc">to be brisk or nimble</span> in walking, <span class="sc">to trip along</span> (trippeln), to walk with short steps, used of the walking of children (hence טַף), also of women loving display. It once occurs Isa. 3:16, הָלוֹךְ וְטָפֹף תֵּלַכְנָה, where Luther follows the sense happily enough: sie treten einher und schwänzen, i. e. <i>to wag, to waddle</i>, like Saad. تَخَطَّרْنَ. Ch. בְּפָתְהָן מְקַפָּן. (Arab. طَفَّ and دَفَّ to be quick, as a horse, to amble; see Schrœder, De Vest. Mulier. page 127. Kindred words are tappen, trappen, and its diminutive trippeln.)</p>
+<p>[Derivative, טַף.]</p>
+@@ new | ? | ? | טְפַר
+<p><b>טְפַר</b> Ch. pl. טִפְרִין m. i. q. Hebr. צִפֹּרֶן—(1) <span class="sc">the nail</span> of a man, Dan. 4:30.</p>
+<p>(2) <i>the <span class="sp">claw</span> or <span class="sp">hoof of beasts</span></i>, Dan. 7:19.</p>
+@@ new | ? | ? | טָפַשׁ
+<p><b>טָפַשׁ</b> <span class="sc">to be fat</span>; metaph. <i>to be <span class="sp">inert, stupid</span></i>; compare παχύς, Lat. <i>pinguis</i>. Psa 119:70. (More frequently used in Chaldee.)</p>
+@@ new | ? | ? | טָפַת
+<p><b>טָפַת</b> (“a drop” = נָטְפָה, root נָטַף), [<i>Taphath</i>], pr. n. of a daughter of Solomon, 1 Ki. 4:11.</p>
+@@ new | ? | ? | טָרַד
+<p><b>טָרַד</b> <span class="sc">to thrust</span>; Lat. <i>trudo</i> (which verb has the same radicals); hence <i>to <span class="sp">follow on continually</span> one after another</i>, Pro. 19:13; 27:15, דֶּלֶף טֹרֵד “a <span class="sp">thrusting</span> dropping,” i. e. dropping continually, drop coming close upon drop. (Arab. طَرَدَ to thrust, to push forward, IV. one thing to follow another, see Schult. ad Prov. loc. cit.; Taur. ad Ham. page 516. Syr. and Chald. טְרַד i. q. Conj. I.)</p>
+<p>Hence pr. n. מִטְרֵד.</p>
+@@ new | ? | ? | טְרַד
+<p><b>טְרַד</b> Ch. <i>to <span class="sp">thrust out</span>, to <span class="sp">drive out</span>, to <span class="sp">cast out</span></i>. Dan. 4:22, 29, 30.</p>
+@@ new | ? | ? | טָרָה
+<p><b>טָרָה</b> an unused root, i. q. טָלָה <i>to be <span class="sp">fresh</span></i>. Arab. طَرِيَ and طَرُوَ id.; Æth. ጥረይ፡ raw, undrest. The primary idea is perhaps that of plucking off, so that טָרָה (טָרוּ, טָרַב), may be i. q. טָרַף, which see, No. 1, 2.</p>
+<p>Hence טְרִי,</p>
+@@ new | ? | ? | טרום
+<p><b>טרום</b> (טְרוֹם) i. q. טֶרֶם <i><span class="sp">not yet</span></i>, Ru. 3:14 כתיב.</p>
+=== END LEAF 343 ===
