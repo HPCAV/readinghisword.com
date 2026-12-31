@@ -57,10 +57,20 @@
     return t.innerHTML;
   }
   var cache = {};
+  /* [RETRY] (Dick, Dec 31, 2026: "father", H0001, came up as a dead entry) A dropped connection, or the offline helper's 503,
+     is tried twice more before it counts as a failure. */
+  function fetchRetry(url) {
+    var wait = [600, 1800], again = function (x) {
+      if (!wait.length || navigator.onLine === false) { if (x instanceof Error) throw x; return x; }
+      return new Promise(function (ok) { setTimeout(ok, wait.shift()); }).then(one);
+    };
+    var one = function () { return fetch(url).then(function (r) { return r.status >= 500 ? again(r) : r; }, again); };
+    return one();
+  }
   function getJSON(url) {
     if (!cache[url]) {
-      cache[url] = fetch(url).then(function (r) {
-        if (!r.ok) throw new Error(r.status + " " + url);
+      cache[url] = fetchRetry(url).then(function (r) {
+        if (!r.ok) { var e = new Error(r.status + " " + url); e.status = r.status; throw e; }
         return r.json();
       });
       cache[url].catch(function () { delete cache[url]; });
@@ -2050,7 +2060,7 @@
   /* ---------- Bible dictionary (Easton 1897), Nave's topics, KJV counts, Harmony (Dick, Dec 5, 2026) ---------- */
   var xcache = {};
   function getX(url) {
-    if (!xcache[url]) xcache[url] = fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    if (!xcache[url]) xcache[url] = fetchRetry(url).then(function (r) { if (r.status >= 500) delete xcache[url]; return r.ok ? r.json() : null; }).catch(function () { delete xcache[url]; return null; });
     return xcache[url];
   }
   function rngLabel(x) {
@@ -2522,6 +2532,7 @@
     for (var i = 0; i < ws.length; i++) if (normS(ws[i].s) === s) return ws[i];
     return null;
   }
+  var wordFail = false;   // the entry could not be fetched (not the same as having no entry)
   function openWord(s) {
     var panel = $("wordPanel");
     wordToken = findToken(s);
@@ -2530,7 +2541,8 @@
     if (isSheet()) { document.body.classList.add("sheet-open"); }
     resetSidebar();
     highlightWord();
-    return getJSON(bucket(s)).then(function (b) { return b && b[s]; }, function () { return null; }).then(function (d) {
+    wordFail = false;
+    return getJSON(bucket(s)).then(function (b) { return b && b[s]; }, function (e) { if (state.word === s) wordFail = !(e && e.status === 404); return null; }).then(function (d) {
       if (state.word !== s) return;
       wordData = d || null;
       renderWord(s);
@@ -2642,7 +2654,8 @@
     }).join("") + "</div>";
     html += '<div class="tabpanel" id="tp" role="tabpanel" translate="no" aria-labelledby="tab-' + state.wordTab + '"></div>';
     panel.innerHTML = html;
-    if (!wordData) panel.querySelector(".wp-sub").insertAdjacentHTML("afterend", '<p class="note">' + esc(T("wordNA", s)) + "</p>");
+    if (!wordData) panel.querySelector(".wp-sub").insertAdjacentHTML("afterend", wordFail ? '<p class="note">' + esc(T("dataErr")) + ' <button type="button" class="btn small" id="wpRetry">' + esc(T("tryAgain")) + "</button></p>" : '<p class="note">' + esc(T("wordNA", s)) + "</p>");
+    if ($("wpRetry")) $("wpRetry").addEventListener("click", function () { openWord(s); });
     $("wpClose").addEventListener("click", function () { closeWord(false); });
     wireHelp($("wpHelp"), $("wpHelpBox"), wordHelpText);
     var tabs = panel.querySelector(".tabs");
@@ -2704,7 +2717,7 @@
     });
     Object.keys(lex).forEach(function (k) { if (order.indexOf(k) < 0) order.push(k); });
     var ids = order.filter(function (k) { return lex[k]; });
-    if (!ids.length) { tp.innerHTML = '<p class="note">' + esc(T("noLex")) + "</p>"; return; }
+    if (!ids.length) { tp.innerHTML = wordFail ? "" : '<p class="note">' + esc(T("noLex")) + "</p>"; return; }
     tp.innerHTML = ids.map(function (k, i) {
       var l = lexName(k);
       return '<details class="lex"' + (i === 0 ? " open" : "") + "><summary>" + esc(l.name) + (l.license ? " <small>· " + esc(l.license) + "</small>" : "") + "</summary>" +
