@@ -292,7 +292,9 @@
      reader who picked the work), so nobody else loads anything. To add one: build its folder and add it here. */
   var NATC = [
     { id: "lop", name: "Лопухин. Толковая Библия", author: "А. П. Лопухин и др.", lang: "ru",
-      license: "Общественное достояние (1904–1913)", natc: true }
+      license: "Общественное достояние (1904–1913)", natc: true },
+    { id: "calvin-de", name: "Calvin: Auslegung der Heiligen Schrift", author: "Johannes Calvin", lang: "de",
+      license: "Gemeinfrei · lesekammer.de", bio: "commentators/calvin.html", natc: true }
   ];
   /* [OPENRES] Open-licensed notes already published in these languages (Dick, Dec 30, 2026), converted by
      scripts/open_resources.py: Aquifer Open Study Notes (adapted from Tyndale's), Biblica Study Notes, and Door43's notes and
@@ -303,7 +305,7 @@
     bib: { by: "Biblica", lic: "Biblica Study Notes © 2023 Biblica, Inc. · CC BY-SA 4.0",
       n: { ar: "ملاحظات دراسية (Biblica)", fr: "Notes d’étude (Biblica)", es: "Notas de estudio (Biblica)", pt: "Notas de estudo (Biblica)", hi: "अध्ययन टिप्पणियाँ (Biblica)", sw: "Maelezo ya kujifunza (Biblica)", ru: "Учебные примечания (Biblica)", nl: "Studieaantekeningen (Biblica)", "zh-TW": "研讀註釋（Biblica）", zh: "研读注释（Biblica）" } },
     tn: { by: "Door43", lic: "translationNotes, translationQuestions, Door43 World Missions Community · CC BY-SA 4.0",
-      n: { ru: "Примечания и вопросы (Door43)", sw: "Maelezo na maswali (Door43)", tl: "Mga tala at tanong (Door43)", vi: "Ghi chú và câu hỏi (Door43)", bn: "টীকা ও প্রশ্ন (Door43)" } }
+      n: { ru: "Примечания и вопросы (Door43)", sw: "Maelezo na maswali (Door43)", tl: "Mga tala at tanong (Door43)", vi: "Ghi chú và câu hỏi (Door43)", bn: "টীকা ও প্রশ্ন (Door43)", ha: "Bayani da tambayoyi (Door43)", my: "မှတ်စုများနှင့် မေးခွန်းများ (Door43)", am: "ጥያቄዎች (Door43)" } }
   };
   Object.keys(OPEN_NC).forEach(function (k) {
     var o = OPEN_NC[k]; Object.keys(o.n).forEach(function (l) { NATC.push({ id: k + "-" + l.toLowerCase(), name: o.n[l], author: o.by, lang: l, license: o.lic, natc: true }); });
@@ -2035,11 +2037,11 @@
      Nikifor's Bible Encyclopedia (Russian, 1891–1892, public domain), data/dict/nik/<n/100>.json. Its words are linked in
      the Synodal text where the article itself cites the verse (data/dict/nik/links/<book>.json, KJV numbering:
      [[word as printed, article, headword]]), and the "this verse" panel lists them. Only Russian readers load it. */
-  /* [OPENRES] d-<lang>: open-licensed dictionaries in 14 languages (Dick, Dec 30, 2026; scripts/open_resources.py): Aquifer
+  /* [OPENRES] d-<lang>: free dictionaries in 19 languages (German: Calwer Bibellexikon, 1912, public domain) (Dick, Dec 30, 2026; scripts/open_resources.py): Aquifer
      Open Bible Dictionary (adapted from Tyndale's), Biblica key terms, translationWords. An entry with an empty word is an
      article that cites the verse without a word to link. A language can have several, the first linked first. */
   var NDICT = { ru: [{ src: "nik", tr: ["SYN"], label: "Словарь" }, { src: "d-ru", label: "Словарь" }] };
-  var NDLABEL = { ar: "قاموس الكتاب", fr: "Dictionnaire", es: "Diccionario", pt: "Dicionário", hi: "शब्दकोश", sw: "Kamusi", "zh-TW": "聖經詞典", zh: "圣经词典", nl: "Woordenboek", vi: "Từ điển", tl: "Diksiyonaryo", bn: "অভিধান", uk: "Словник" };
+  var NDLABEL = { de: "Bibellexikon", ha: "Ƙamus", am: "መዝገበ ቃላት", my: "အဘိဓာန်", tg: "Луғат", ar: "قاموس الكتاب", fr: "Dictionnaire", es: "Diccionario", pt: "Dicionário", hi: "शब्दकोश", sw: "Kamusi", "zh-TW": "聖經詞典", zh: "圣经词典", nl: "Woordenboek", vi: "Từ điển", tl: "Diksiyonaryo", bn: "অভিধান", uk: "Словник" };
   Object.keys(NDLABEL).forEach(function (l) { NDICT[l] = [{ src: "d-" + l.toLowerCase(), label: NDLABEL[l] }]; });
   function ndicts() { return NDICT[I18N.lang === "pt-PT" ? "pt" : String(I18N.lang || "en")] || []; }
   function applyNatDictLinks() { ndicts().reduce(function (p, nd) { return p.then(function () { return applyNatDict(nd); }); }, Promise.resolve()); }

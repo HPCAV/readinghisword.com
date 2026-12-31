@@ -140,14 +140,14 @@ def md(text, twmap, refs):
 
 # ---------- dictionaries ----------
 norm = lambda t: re.sub(r'\s+', ' ', unicodedata.normalize('NFKC', t)).strip().casefold()
-BIBLES = {'ar': ['avd'], 'fr': ['lsg', 'ost', 'jnd'], 'es': ['rv1909', 'spaonbv'], 'pt': ['alm', 'poronbv', 'bpm'], 'hi': ['irv', 'hcv'], 'sw': ['onen', 'swlv'], 'zh': ['cuvs', 'occb'], 'zh-TW': ['cuvt', 'occbt'], 'ru': ['syn', 'rusfb'], 'nl': ['sv', 'ov'], 'vi': ['vi1934', 'ovcb'], 'tl': ['asd', 'adb'], 'bn': ['benirv', 'benobcv'], 'uk': ['ogi', 'ufb', 'kp']}
-SUFFIX = {'uk': 4, 'ru': 4, 'bn': 4, 'hi': 0, 'ar': 0, 'tl': 0, 'es': 1, 'pt': 1, 'fr': 1, 'nl': 1, 'sw': 0, 'vi': 0}
+BIBLES = {'ar': ['avd'], 'fr': ['lsg', 'ost', 'jnd'], 'es': ['rv1909', 'spaonbv'], 'pt': ['alm', 'poronbv', 'bpm'], 'hi': ['irv', 'hcv'], 'sw': ['onen', 'swlv'], 'zh': ['cuvs', 'occb'], 'zh-TW': ['cuvt', 'occbt'], 'ru': ['syn', 'rusfb'], 'nl': ['sv', 'ov'], 'vi': ['vi1934', 'ovcb'], 'tl': ['asd', 'adb'], 'bn': ['benirv', 'benobcv'], 'uk': ['ogi', 'ufb', 'kp'], 'de': ['lut1912', 'elb1905'], 'ha': ['hausa'], 'am': ['oab', 'amlv'], 'my': ['judson'], 'tg': ['tglv']}
+SUFFIX = {'de': 2, 'ha': 1, 'am': 3, 'my': 0, 'tg': 3, 'uk': 4, 'ru': 4, 'bn': 4, 'hi': 0, 'ar': 0, 'tl': 0, 'es': 1, 'pt': 1, 'fr': 1, 'nl': 1, 'sw': 0, 'vi': 0}
 MARKS = re.compile(r'[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]')
 def surfaces(title, l):
     out = []
-    for ch in re.split(r'[,;/（(）)،、，;]| - | – ', re.sub(r'<[^>]+>', '', title)):
+    for ch in re.split(r'[,;/（(）)،、，;፣၊]| - | – ', re.sub(r'<[^>]+>', '', title)):
         ch = ch.strip(' .*"“”«»')
-        if len(ch) >= (2 if l in ('zh', 'zh-TW') else 3): out.append(ch)
+        if len(ch) >= (2 if l in ('zh', 'zh-TW', 'my', 'am') else 3): out.append(ch)
     return out[:6]
 def finder(l):
     cache = {}
@@ -159,11 +159,11 @@ def finder(l):
             core = re.sub(r'^ال', '', core) if len(core) > 4 else core
             p = ''.join((r'[اأإآٱ]' if c in 'اأإآ' else re.escape(c)) + r'[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]*' for c in core)
             r = re.compile(r'(?<![\u0620-\u06ff])((?:[وفبلك][\u064b-\u065f]*)?(?:[اٱ][\u064b-\u065f]*ل[\u064b-\u065f]*)?' + p + r')(?![\u0620-\u06ff])')
-        elif l in ('zh', 'zh-TW'): r = re.compile('(' + re.escape(s) + ')')
+        elif l in ('zh', 'zh-TW', 'my'): r = re.compile('(' + re.escape(s) + ')')
         else:
             stem, n = s, SUFFIX.get(l, 0)
             if l in ('uk', 'ru') and len(s) > 4: stem = s[:-1] if s[-1] in 'аеиіїоуяюьйыє' else s
-            W = r'\w\u0900-\u097f\u0980-\u09ff'
+            W = r'\w\u0900-\u097f\u0980-\u09ff\u1200-\u137f'
             r = re.compile(rf'(?<![{W}])(' + re.escape(stem) + (rf'[{W}]{{0,{n}}}' if n else '') + rf')(?![{W}])', re.I)
         cache[k] = r; return r
     return rx
@@ -311,7 +311,7 @@ def aq_comm(cid, code, intro, l):
             if re.fullmatch(r'\d{8}', ix.strip()) and not english(c, l): D[(IDS[int(ix[:2]) - 1], 1)]['bi'] += tidy(c, drop)
     if skipped: print('  ', code, l, 'left out, still in English:', skipped)
     write_nc(cid, D)
-QH = {'sw': 'Maswali', 'tl': 'Mga tanong', 'vi': 'Câu hỏi', 'bn': 'প্রশ্ন', 'ru': 'Вопросы'}
+QH = {'ha': 'Tambayoyi', 'am': 'ጥያቄዎች', 'my': 'မေးခွန်းများ', 'sw': 'Maswali', 'tl': 'Mga tanong', 'vi': 'Câu hỏi', 'bn': 'প্রশ্ন', 'ru': 'Вопросы'}
 # One Vietnamese note says the opposite of its English source ("the world" in John 3:16 as believers only); left out.
 SKIP = {('vi', 'Jhn', 3, 16): '“thế gian” ở đây nói đến tất cả những người tin'}
 def d43_comm(cid, l):
@@ -362,6 +362,201 @@ def d43_comm(cid, l):
     if sk: print('   d43', l, 'left out, still in English:', sk)
     write_nc(cid, D)
 
+# ---------- German: Calwer Bibellexikon (3rd ed. 1912; CC0 edition by CrossLoad, TEI file from github.com/GermanSwordModules) ----------
+OSIS = dict(zip('Gen Exod Lev Num Deut Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Ezra Neh Esth Job Ps Prov Eccl Song Isa Jer Lam Ezek Dan Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal Matt Mark Luke John Acts Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2Thess 1Tim 2Tim Titus Phlm Heb Jas 1Pet 2Pet 1John 2John 3John Jude Rev'.split(), IDS))
+CREDIT['calwer'] = 'Calwer Bibellexikon, 3. Auflage (1912), hrsg. von Paul Zeller, mit Ergänzungen von <a href="https://crossload.org/bibellexikon">CrossLoad</a> · gemeinfrei (CC0)'
+PS1 = set(map(int, '3 4 5 6 7 8 9 12 13 18 19 20 21 22 30 31 34 36 38 39 40 41 42 44 45 46 47 48 49 53 55 56 57 58 59 61 62 63 64 65 67 68 69 70 75 76 77 80 81 83 84 85 88 89 92 102 108 140 142'.split())); PS2 = {51, 52, 54, 60}
+def luther_map():
+    '''Luther's verse numbers -> the KJV's: psalm titles count as verses; elsewhere lut1912/ marks them, "[3:23] ..." '''
+    M = {}
+    for b in IDS[:39]:
+        for c, vs in json.load(open(f'{BIB}/lut1912/{b}.json', encoding='utf-8')).items():
+            for v, x in vs.items():
+                m = re.match(r'\s*\[(\d+):(\d+)\]', re.sub('<[^>]+>', '', str(x)))
+                if m: M[(b, int(m[1]), int(m[2]))] = (int(c), int(v))
+    return M
+DE = {'Luk': 'Luk', 'Lk': 'Luk', '1Sa': '1Sa', '1Sam': '1Sa', '2Sa': '2Sa', '2Sam': '2Sa', '1Kö': '1Ki', '1Kön': '1Ki', '2Kö': '2Ki', '2Kön': '2Ki', '1Pe': '1Pe', '1Petr': '1Pe', '1Pt': '1Pe', '2Pe': '2Pe', '2Petr': '2Pe', '1Th': '1Th', '1Thess': '1Th', '2Th': '2Th', '2Thess': '2Th', 'Hebr': 'Heb', 'Hbr': 'Heb', 'Phil': 'Php', 'Pred': 'Ecc', 'Klagl': 'Lam', 'Ruth': 'Rut', 'Nah': 'Nam', 'Zeph': 'Zep', 'Jona': 'Jon', 'Ebr': 'Heb'}
+DERX = re.compile(r'(?<![\w])(?:([12])\.? ?)?(' + '|'.join(sorted({re.sub(r'^[12]', '', k) for k in DE}, key=len, reverse=True)) + r')\.? (\d{1,3}),(\d{1,3})(?:-(\d{1,3}))?(?![\d,])')
+def calvin_de(path):
+    '''Calvin's commentaries in German (public domain; lesekammer.de), OSIS file from GermanSwordModules.'''
+    M = luther_map(); D = collections.defaultdict(lambda: {'bi': '', 'ci': '', 'v': {}, 'r': {}}); t = open(path, encoding='utf-8').read(); bad = 0
+    def conv(b, c, v):
+        if b == 'Psa' and v: return c, max(1, v - (2 if c in PS2 else 1 if c in PS1 else 0))
+        return M.get((b, c, v), (c, v))
+    for a, body in re.findall(r'<div[^>]*annotateRef="([^"]+)"[^>]*>(.*?)</div>', t, re.S):
+        z = [x.split('.') for x in re.split(r'[-\s]+', a.strip())]; b = OSIS.get(z[0][0])
+        if not b: bad += 1; continue
+        c, v = int(z[0][1]) if len(z[0]) > 1 else 1, int(z[0][2]) if len(z[0]) > 2 else 0
+        c2, v2 = (int(z[-1][1]), int(z[-1][2])) if len(z[-1]) > 2 else (c, v)
+        body = re.sub(r'<note.*?</note>|<reference[^>]*>|</reference>', '', body, flags=re.S)
+        h = ''.join(f'<p>{x}</p>' for x in (re.sub(r'\s+', ' ', re.sub(r'<(?!/?(?:b|i)>)[^>]+>', '', y)).strip() for y in re.findall(r'<p[^>]*>(.*?)</p>', body, re.S)) if x)
+        if not h: continue
+        c, v = conv(b, c, v); c2, v2 = conv(b, c2, v2)
+        if v == 0: D[(b, max(c, 1))]['bi' if len(z[0]) < 3 and c <= 1 else 'ci'] += h; continue
+        if c not in KJV[b] or v > KJV[b][c]: bad += 1; continue
+        e = D[(b, c)]; e['v'][str(v)] = e['v'].get(str(v), '') + h
+        if (c2, v2) > (c, v): e['r'][str(v)] = f'{c}:{v}–{v2 if c2 == c else KJV[b][c]}'
+    print('   calvin, not placed:', bad); write_nc('calvin-de', D)
+def calwer(path):
+    M = luther_map(); out = []; t = open(path, encoding='utf-8').read(); bad = collections.Counter()
+    def conv(b, c, v):
+        if b == 'Psa' and v: return c, max(1, v - (2 if c in PS2 else 1 if c in PS1 else 0))
+        return M.get((b, c, v), (c, v))
+    names = {html.unescape(n).strip() for n in re.findall(r'<entryFree n="([^"]*)">', t)}
+    for n, body in re.findall(r'<entryFree n="([^"]*)">(.*?)</entryFree>', t, re.S):
+        n = html.unescape(n).strip(); refs = []
+        body = re.sub(r'<form.*?</form>', '', body, flags=re.S).replace('&amp;nbsp;', ' ').replace('&nbsp;', ' ').replace('\xa0', ' ')
+        body = re.sub(r'<graphic[^>]*?(?:/>|>.*?</graphic>)', '', body, flags=re.S)
+        def ref(m):
+            z = [x.replace('KJV:', '').split('.') for x in m[1].split('-')]
+            try:
+                b = OSIS[z[0][0]]; c, v = int(z[0][1]), int(z[0][2]) if len(z[0]) > 2 else 0
+                c2, v2 = (int(z[-1][1]), int(z[-1][2]) if len(z[-1]) > 2 else 0) if len(z) > 1 else (c, v)
+            except (KeyError, IndexError, ValueError): bad[m[1]] += 1; return m[2]
+            (c, v), (c2, v2) = conv(b, c, v), conv(b, c2, v2)
+            if c not in KJV[b] or v > KJV[b][c]: bad[m[1]] += 1; return m[2]
+            if v2 > KJV[b].get(c2, 0): c2, v2 = c, KJV[b][c]
+            refs.append((b, c, v, c2, v2)); lab = m[2]; pre = re.match(r'^[(\[ ]*', lab)[0]; post = re.search(r'[)\]. ;,]*$', lab)[0]
+            return pre + ref_a(b, c, v, c2, v2, lab[len(pre):len(lab) - len(post)]) + post
+        body = re.sub(r'<ref osisRef="([^"]+)">(.*?)</ref>', ref, body, flags=re.S)
+        body = re.sub(r'<ref target="self:([^"]+)">(.*?)</ref>', lambda m: f'<a href="#" class="dict" data-u="calwer|{m[1]}">{m[2]}</a>' if html.unescape(m[1]) in names else m[2], body, flags=re.S)
+        body = re.sub(r'<hi[^>]*rend="(?:bold|b)"[^>]*>(.*?)</hi>', r'<b>\1</b>', body, flags=re.S)
+        body = re.sub(r'<hi[^>]*>(.*?)</hi>', r'<i>\1</i>', body, flags=re.S)
+        body = re.sub(r'</?(?:xr|ref|gap|note|p|div)[^>]*>', '', body).replace('→<a', '<a')
+        body = re.sub(r'((?:^|</?lb\s*/?>)(?:\s|&nbsp;)*)<a class="ref"[^>]*>(\d{1,2})</a>\)', r'\1\2)', body)      # "2)" of a list, not a verse
+        def more(m):      # references the edition left unlinked: "1 Sa. 8,2", "Luk. 4,7"
+            b = DE.get((m[1] or '') + m[2])
+            if not b: return m[0]
+            c, v = conv(b, int(m[3]), int(m[4])); e = int(m[5] or m[4]); c2, v2 = conv(b, int(m[3]), e)
+            if c not in KJV[b] or not v or v > KJV[b][c]: return m[0]
+            if c2 != c or v2 < v or v2 > KJV[b][c]: v2 = v
+            refs.append((b, c, v, c, v2)); return ref_a(b, c, v, c, v2, m[0])
+        body = ''.join(q if q.startswith('<a ') else re.sub(DERX, more, q) for q in re.split(r'(<a .*?</a>)', body, flags=re.S))
+        ps = [re.sub(r'\s+', ' ', x).strip() for x in re.split(r'</?lb\s*/?>', body)]
+        h = ''.join(f'<p>{x}</p>' for x in ps if x)
+        plain = re.sub(r'<[^>]+>', '', h).strip(' .')
+        if plain and plain != n: out.append((n, n, h, refs))      # "Scherflein." alone: a headword whose article was left empty
+    print('   calwer', len(out), 'articles; references left unlinked:', sum(bad.values()), bad.most_common(6))
+    return out
+
+# ---------- Door43, translationStudio files (JSON lists of {title, body}); the most-checked copy of each book ----------
+from importlib import util as _u
+def ts_read(f):
+    try: j = json.loads(open(f, encoding='utf-8-sig').read())
+    except ValueError: return []
+    return [((x.get('title') or '').strip(), (x.get('body') or '').strip()) for x in (j if isinstance(j, list) else [j])]
+JARGON = re.compile(r'\s*[(（][^()（）]*(?:figs|translate|writing|guidelines|grammar|UDB|ULB)[_\s-]?[^()（）]*[)）]')
+def ts_clean(s, l):
+    s = JARGON.sub('', s); s = re.sub(r'\s*[(（]?\s*\b[Dd]ub[ai]\s*:\s*[a-z]+_[\w ]*[)）.]*', '', s); s = re.sub(r'\s*[(（][^()（）]*(?:\.md|\bbayanai_|rquestion)[^()（）]*[)）]|\s*[(（]\s*(?:Du[bk][ai])\s*:[^()（）\d]*[)）]', '', s); s = re.sub(r'\bAT\s*:\s*-?\s*', {'ha': 'Wata fassara: ', 'my': 'တစ်နည်းအားဖြင့် ', 'am': 'ወይም፦ '}[l], s); s = re.sub(r'\[\d+:\d+(?:-\d+)?\]', '', s); s = re.sub(r'(?m)^\s*[•·●]\s*', '* ', s)
+    return s
+LATIN_JUNK = re.compile(r'[A-Za-z]{3,}')
+def not_in(l, s):
+    if l == 'ha': return english(s, 'ha')
+    return len(re.findall({'am': r'[\u1200-\u137f]', 'my': r'[\u1000-\u109f]'}[l], s)) < 2 * len(re.findall('[A-Za-z]', s))
+def ts_pick(base, l, kind):
+    B = collections.defaultdict(list)
+    for d in glob.glob(f'{base}/{l}/{kind}/*'):
+        fs = [f for f in glob.glob(d + '/*/*/*.txt') if re.search(r'/\d+/\d+\.txt$', f)]
+        n = sum(1 for f in fs for a, b in ts_read(f) if a + b and not not_in(l, a + ' ' + b))
+        lev = json.load(open(d + '/src.json'))[0]; B[os.path.basename(d)[:3]].append((n * (1 + .03 * lev), fs))
+    return {b: max(v, key=lambda x: x[0])[1] for b, v in B.items()}
+def ts_comm(cid, base, l, kinds=('tn', 'tq')):
+    D = collections.defaultdict(lambda: {'bi': '', 'ci': '', 'v': {}, 'r': {}}); sk = 0; P = {k: ts_pick(base, l, k) for k in kinds}
+    for b0 in sorted({b for p in P.values() for b in p}):
+        b = UP.get(b0.upper())
+        if not b: continue
+        N, Q = {}, {}
+        for k, st in (('tn', N), ('tq', Q)):
+            for f in P.get(k, {}).get(b0, []):
+                m = re.search(r'/(\d+)/(\d+)\.txt$', f); c, v = int(m[1]), int(m[2])
+                if c in KJV[b] and 1 <= v <= KJV[b][c]: st.setdefault((c, v), []).extend(ts_read(f))
+        for c, v in sorted(set(N) | set(Q)):
+            out = ''; seen = set()
+            for h, body in N.get((c, v), []):
+                if not body or (h, body) in seen: continue
+                seen.add((h, body))
+                if not_in(l, h + ' ' + body): sk += 1; continue
+                x = md(ts_clean(body, l), {}, [])
+                if re.sub('<[^>]+>', '', x).strip(): out += (f'<p class="nc-l"><b>{html.escape(ts_clean(h, l), quote=False)}</b></p>' if h else '') + x
+            qs = ''
+            for h, body in Q.get((c, v), []):
+                if not h or not body or h in seen: continue
+                seen.add(h)
+                if not_in(l, h + ' ' + body): sk += 1; continue
+                qs += f'<details><summary>{html.escape(ts_clean(h, l), quote=False)}</summary>{md(ts_clean(body, l), {}, [])}</details>'
+            if qs: out += f'<div class="hin-tq"><p class="hin-tq-h">{QH[l]}</p>{qs}</div>'
+            if out: D[(b, c)]['v'][str(v)] = out
+            nx = min([y for x, y in N if x == c and y > v] or [KJV[b][c] + 1]) - 1
+            if out and (c, v) in N and nx > v: D[(b, c)]['r'][str(v)] = f'{c}:{v}–{nx}'
+    print('  ', cid, 'left out, not in the language:', sk); write_nc(cid, D)
+def ts_tw(base, l, folder):
+    fs = {os.path.basename(f)[:-4]: f for f in glob.glob(f'{base}/{l}/tw/{folder}/*/01/*.txt')}
+    drop = re.compile({'ha': 'fass?ara', 'am': 'ትርጉም ምክር|ትርጕም ምክር|የትርጉም ሐሳ|የትርጉም ሃሳ|የትርጕም ሐሳ', 'my': 'ဘာသာပြန်'}[l], re.I)
+    raw = {k: ts_read(f)[0] for k, f in fs.items() if ts_read(f)}
+    def their_refs(k):
+        rs = []
+        for o in ('ru', 'uk'):
+            g = glob.glob(f'{D43}/{o}-tw/*/bible/*/{k}.md')
+            if g and not rs: md(open(g[0], encoding='utf-8').read(), {}, rs)
+        return rs
+    R = {k: their_refs(k) for k in raw}
+    LINE = re.compile(r'^\*\s*(.+?)\s+0*(\d+)\s*[:፡፥]\s*0*(\d+)(?:\s*[-–]\s*0*(\d+))?\s*$')
+    votes = collections.defaultdict(collections.Counter)      # the language's book names, learned from the parallel lists
+    for k, (h, body) in raw.items():
+        for s in body.split('\n'):
+            m = LINE.match(s.strip())
+            if m:
+                for x in R[k]:
+                    if (x[1], x[2]) == (int(m[2]), int(m[3])): votes[m[1].strip()][x[0]] += 1
+    name = {n: c.most_common(1)[0][0] for n, c in votes.items()}
+    title = {norm(p): k for k, (h, _) in raw.items() for p in [h] + re.split(r'[,،፣၊]', h) if p.strip()}
+    out = []; sk = 0
+    for k, (h, body) in sorted(raw.items()):
+        if not body or not_in(l, h + ' ' + body): sk += 1; continue
+        secs, cur = [], ['', []]
+        for s in ts_clean(body, l).split('\n'):
+            s = s.strip()
+            if s and not s.startswith('*') and len(s) < 70 and re.search(r'[:፡፦：]\s*-?$', s): secs.append(cur); cur = [s, []]
+            elif re.match(r'^[(（]', s) and cur[0]: secs.append(cur); cur = ['', [s]]
+            else: cur[1].append(s)
+        secs.append(cur); refs = []; x = ''
+        for hd, ls in secs:
+            if hd and drop.search(hd): continue
+            lk = []
+            for s in ls:
+                m = LINE.match(s)
+                if m and m[1].strip() in name:
+                    b, c, v = name[m[1].strip()], int(m[2]), int(m[3]); e = int(m[4] or v)
+                    if c in KJV[b] and v <= KJV[b][c]:
+                        refs.append((b, c, v, c, max(v, e))); lk.append('<li>' + ref_a(b, c, v, c, max(v, e), f'{html.escape(m[1].strip())} {c}:{v}' + (f'–{e}' if e > v else '')) + '</li>'); continue
+                if lk: x += '<ul>' + ''.join(lk) + '</ul>'; lk = []
+                m = re.match(r'^[(（]\s*([^:፡፦]*[:፡፦]-?)\s*(.*?)[)）]?$', s)
+                if m and not s.startswith('*'):
+                    its = [y.strip() for y in re.split(r'[,،፣၊]', m[2]) if y.strip()]
+                    x += '<p>(' + html.escape(m[1]) + ' ' + ', '.join(f'<a href="#" class="dict" data-u="tw|{title[norm(y)]}">{html.escape(y)}</a>' if norm(y) in title else html.escape(y) for y in its) + ')</p>'; continue
+                if s: x += '\n' + s
+            if hd: x = x if not (ls or lk) else x
+            blk = ('<h5>' + html.escape(hd) + '</h5>' if hd else '')
+            if lk: x += '<ul>' + ''.join(lk) + '</ul>'
+            if x.strip(): secs_html = blk + ''.join(p if p.startswith('<') else '' for p in [])
+            # plain lines are Markdown; the lists above are HTML already
+            parts = re.split(r'(<ul>.*?</ul>|<p>\(.*?\)</p>)', x, flags=re.S)
+            got = ''.join(q if q.startswith('<') else md(q, {}, []) for q in parts)
+            if got: out_h = blk + got; refs_h = out_h
+            else: out_h = ''
+            ls[:] = [out_h]; x = ''
+        full = ''.join(ls[0] for hd, ls in secs if ls and not (hd and drop.search(hd)) and ls[0].startswith('<'))
+        if full: out.append((k, h.strip(' ,፣၊'), full, refs or R[k]))
+    if sk: print('   tw', l, 'left out:', sk)
+    return out
+def tg_tw():
+    ru = re.compile(r'\b(это|или|который|которые|которая|что|был|была|также|его|они|чтобы|если|при|для)\b', re.I)
+    keep = []
+    for x in d43_tw('tg'):
+        s = re.sub('<[^>]+>', ' ', x[2])
+        if len(ru.findall(s)) == 0 and len(re.findall('[ғӣқӯҳҷ]', s.lower())) >= 4 and re.search(r'\b(ва|аст|буд|ки|дар)\b', s): keep.append(x)
+    return keep
+
 if __name__ == '__main__':
     only = set(sys.argv[6:])
     A = ['AquiferOpenBibleDictionary', 'BiblicaStudyNotesKeyTerms', 'AquiferOpenStudyNotesProfiles', 'UWTranslationWords', 'AquiferOpenStudyNotesThemes']
@@ -373,4 +568,13 @@ if __name__ == '__main__':
         x = l.lower()
         if l in ('ar', 'fr', 'es', 'pt', 'hi', 'sw', 'zh-TW', 'zh', 'ru'): aq_comm('aosn-' + x, 'AquiferOpenStudyNotes', 'AquiferOpenStudyNotesBookIntros', l)
         if l in ('ar', 'fr', 'es', 'pt', 'hi', 'sw', 'zh-TW', 'zh', 'ru', 'nl'): aq_comm('bib-' + x, 'BiblicaStudyNotes', 'BiblicaStudyNotesBookIntros', l)
-        if l in QH: d43_comm('tn-' + x, l)
+        if l in ('sw', 'tl', 'vi', 'bn', 'ru'): d43_comm('tn-' + x, l)
+    # Dec 30, 2026, second round (Dick: "Look harder ... same for all the others")
+    U = D43 + '/../u'
+    if not only or 'de' in only: build_dict('de', [('calwer', calwer(D43 + '/../../ger/gsm/alpha/lexdict/deuCalwerBibellexikon1912/deuCalwerBibellexikon1912.xml'))])
+    if not only or 'de' in only: calvin_de(D43 + '/../../ger/gsm/alpha/comments/deuCalvinKommentare/deuCalvinKommentare.xml')
+    for l, folder in (('ha', 'rachelua_final.0'), ('am', 'burje_duroble_tw.0'), ('my', 'HpungSunble_tw.0')):
+        if only and l not in only: continue
+        build_dict(l, [('tw', ts_tw(U, l, folder))])
+        ts_comm('tn-' + l, U, l, ('tq',) if l == 'am' else ('tn', 'tq'))      # Amharic notes: sentences garbled by a machine
+    if not only or 'tg' in only: build_dict('tg', [('tw', tg_tw())])
