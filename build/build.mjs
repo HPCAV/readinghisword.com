@@ -560,15 +560,15 @@ const AUTHOR_LINK = {
   tl: 'Tungkol sa may-akda, si Dick Clark →',
   ru: 'Об авторе: Дик Кларк →',
   ar: 'عن الكاتب، ديك كلارك ←',
-  ug: 'ئاپتور ھەققىدە: Dick Clark ←',
-  bn: 'লেখক সম্পর্কে: Dick Clark →',
+  ug: 'ئاپتور ھەققىدە: دىك كلارك ←',
+  bn: 'লেখক সম্পর্কে: ডিক ক্লার্ক →',
   ha: 'Game da marubucin, Dick Clark →',
   ln: 'Mpo na mokomi, Dick Clark →',
-  my: 'စာရေးသူအကြောင်း: Dick Clark →',
+  my: 'စာရေးသူအကြောင်း: ဒစ် ကလာ့ခ် →',
   tk: "Awtor hakda: Dick Clark →",
-  tg: "Дар бораи муаллиф: Dick Clark →",
-  ky: "Автор жөнүндө: Dick Clark →",
-  kk: "Автор туралы: Dick Clark →",
+  tg: "Дар бораи муаллиф: Дик Кларк →",
+  ky: "Автор жөнүндө: Дик Кларк →",
+  kk: "Автор туралы: Дик Кларк →",
   uz: "Muallif haqida: Dick Clark →",
 };
 function lessonsPage(lib, all, lang = 'en') {
@@ -1098,14 +1098,17 @@ function licensesPage(lang = 'en') {
   return layout({ path: prefix(lang) + '/licenses/', title: X.title, body, lang, description: X.lead.slice(0, 200), og: 'site' });
 }
 
+/** Dick's name as the reader's language writes it (Dick, Dec 31, 2026: "whatever is the most phonetic and would be most conventional"). */
+const WHO_NAMES = JSON.parse(await readFile(new URL('./commentators-i18n.json', import.meta.url), 'utf8'));
+const MY_NAME = (lang) => (WHO_NAMES[lang] || {})['dick-clark'] || 'Dick Clark';
 function aboutPage(lang = 'en') {
   const S = strings(lang);
   const P = prefix(lang);
   const body = `<article class="card prose"><h1>${esc(S.aboutTitle)}</h1>` +
     S.aboutP.map((p) => `<p>${p.replace('{sub}', P + '/subscribe/')}</p>`).join('') +
     `<h2 class="about-h">${esc(S.aboutAuthor)}</h2>` +
-    '<div class="author"><img src="/dick-clark.jpg" alt="Dick Clark" width="220" height="220">' +
-    '<div><p><strong>Dick Clark</strong></p>' +
+    `<div class="author"><img src="/dick-clark.jpg" alt="${esc(MY_NAME(lang))}" width="220" height="220">` +
+    `<div><p><strong>${esc(MY_NAME(lang))}</strong></p>` +
     `<p><a href="/study/commentators/${lang === 'en' ? '' : lang.toLowerCase() + '/'}dick-clark.html">${esc(S.readBio)}</a></p></div></div>` +
     `<h2 class="about-h">${esc(S.pdH)}</h2>` +
     `<p>${licText(S.pdP.replace('{cc0}', CC0_FULL), P)}</p>` +
