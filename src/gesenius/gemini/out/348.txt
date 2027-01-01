@@ -1,0 +1,49 @@
+=== LEAF 348 ===
+@@ cont | ? | ? | יָגָה
+<p><i><span class="sp">sad</span></i>, Lam. 1:4. Zeph. 3:18, נוּגֵי מִמּוֹעֵד “<span class="sp">grieved</span> (and excluded) from the holy convocation.”</p>
+<p>Derivatives, יָגוֹן, תּוּגָה.</p>
+@@ new | ? | ? | יָגָה
+<p>II. <b>יָגָה</b> i. q. יָנָה No. II. <i>to be <span class="sp">removed</span></i>.</p>
+<p><span class="sc">Hiphil</span> הוֹגָה <i>to <span class="sp">remove</span></i>, 2 Sa. 20:13. Arab. وجى Conj. IV. id. [“Syr. ܐܰܘܓ݁ܺܝ to expel”]. [“This passage should be construed, “when he had removed (him);” see Thes.]</p>
+@@ new | ? | ? | יָגוֹן
+<p><b>יָגוֹן</b> m. <i><span class="sp">grief, sorrow</span></i>, Gen. 42:38; 44:31; Ps. 13:3. Root יָגָה No. I.</p>
+@@ new | ? | ? | יָגוּר
+<p><b>יָגוּר</b> (“<span class="sp">lodging</span>,” deriv. of the fut. from גּוּר), [<i><span class="sp">Jagur</span></i>], pr. n. of a town of the tribe of Judah, Josh. 15:21.</p>
+@@ new | ? | ? | יָגִיעַ
+<p><b>יָגִיעַ</b> m. adj. <i><span class="sp">wearied, exhausted</span></i>, Job 3:17. Root יָגַע.</p>
+@@ new | ? | ? | יָגִיעַ
+<p><b>יָגִיעַ</b> (from the root יָגַע) m.—(1) <i><span class="sp">labour, toil</span></i>, especially that which is wearisome, and thus grief (Job 39:11). Gen. 31:42, יְגִיעַ כַּפַּי “the <span class="sp">labour</span> of my hands.”</p>
+<p>(2) <i><span class="sp">product of labour</span></i>, hence <i><span class="sp">work done</span></i>, Job 10:3; more often <i><span class="sp">riches, wealth</span></i>. Isa. 45:14; 55:2; Jer. 3:24; 20:5; Eze. 23:29; Psalm 109:11; Neh. 5:13; especially that which arises from agriculture, Ps 78:46; 128:2. יְגִיעַ כַּפַּיִם Hag. 1:11, id.</p>
+@@ new | ? | ? | יְגִיעָה
+<p><b>יְגִיעָה</b> [def. יְגִעָה], f. <i><span class="sp">labour, weariness</span></i>. Ecc. 12:12.</p>
+@@ new | ? | ? | יָגְלִי
+<p><b>יָגְלִי</b> (“<span class="sp">led into exile</span>”), [<i><span class="sp">Jogli</span></i>], pr. n. m. Nu. 34:22.</p>
+@@ new | ? | ? | יָגַן
+<p><b>יָגַן</b> an unused root. Arab. وجن to beat abroad, to pound, to press.</p>
+<p>Hence גַּת (for יֶגֶנֶת, גֶּנֶת) a wine-press, like <i>prelum</i> (qs. <i>premulum</i>) <i>a premendo</i>. [This derivative is in Thes. referred to גָּנַן, a preferable arrangement.]</p>
+@@ new | ? | ? | יָגַע
+<p><b>יָגַע</b> fut. יִיגַע.—(1) <span class="sc">to labour</span>, especially with effort and toil, and so as to become weary (Arab. وجع to be pained, compare יָנָה). Const.—(<i>a</i>) absol. Job 9:29, לָמָּה־זֶּה הֶבֶל אִיגָע “why then do I <span class="sp">labour</span> in vain?” Prov. 23:4; Isa. 49:4; 65:23.—(<i>b</i>) followed by בְּ of the thing in which one labours, Josh. 24:13; Isa. 47:12; 62:8; once in the same sense followed by an acc. verse 15.</p>
+<p>(2) <i>to be <span class="sp">fatigued, wearied out</span></i>, 2 Sa 23:10; Isa. 40:31. Followed by בְּ of the thing, Psa. 6:7, יָגַעְתִּי בְאַנְחָתִי “I am <span class="sp">weary</span> with groaning;” Jer. 45:3; Ps. 69:4; also with בְּ of the person, Isa. 43:22, כִּי יָגַעְתָּ בִּי יִשְׂרָאֵל “for thou art <span class="sp">wearied</span> of me, O Israel.”</p>
+<p><span class="sc">Piel</span>, <i>to <span class="sp">weary</span></i>. Josh. 7:3; Ecc. 10:15.</p>
+<p><span class="sc">Hiphil</span>, הוֹגִיעַ <i>to <span class="sp">weary</span> some one, to be <span class="sp">wearisome to some one</span></i>, followed by an accus. of the person and בְּ of the thing. Isai. 43:23, לֹא הוֹגַעְתִּיךָ בִּלְבוֹנָה “I have not <span class="sp">wearied</span> thee with incense” (which I might have demanded). Verse 24, הוֹגַעְתַּנִי בַּעֲוֹנֹתֶיךָ “thou hast <span class="sp">wearied</span> me with thy sins.” Mal. 2 17.</p>
+<p>Derivatives, יָגִיעַ, יְגִיעָה, and the words which immediately follow.</p>
+@@ new | ? | ? | יָגָע
+<p><b>יָגָע</b> m. <i><span class="sp">fruit of labour, what is earned by labour</span></i>. Job 20:18.</p>
+@@ new | ? | ? | יָגֵעַ
+<p><b>יָגֵעַ</b> verbal adj. <i><span class="sp">one who is wearied, tired, exhausted</span></i>. Deut. 25:18; 2 Sa. 17:2; Ecc. 1:8, כָּל־הַדְּבָרִים יְגֵעִים “all words are <span class="sp">wearied</span>,” are become weary (not as Winer renders it, tire, make weary), [“i. e. he is wearied who would declare all these things in words”].</p>
+@@ new | ? | ? | יְגִעָה
+<p>[<b>יְגִעָה</b> (the form actually occurring) see יְגִיעָה.]</p>
+@@ new | ? | ? | יָגַר
+<p><b>יָגַר</b> an unused root. [Omitted in Thes. and the deriv. placed under יְגַר.] Æth. ወገረ፡ to cast, to throw, to stone; ወግር፡ a hill, a heap of stones. Kindred to which is the Heb. אָגַר. Hence—</p>
+@@ new | ? | ? | יְגַר
+<p><b>יְגַר</b> m. Ch. <i><span class="sp">a hill, a heap of stones</span></i>. Gen. 31:47. (Syr. ܝܰܓܪܳܐ id.)</p>
+@@ new | ? | ? | יָגֹר
+<p><b>יָגֹר</b> 2 pers. יָגֹרְתָּ i. q. גּוּר No. 2, <i>to <span class="sp">fear</span>, to be <span class="sp">afraid of</span></i>, followed by an acc. Job 3:25; 9:28; Ps. 119:39; and מִפְּנֵי Deu. 9:19; 28:60. (Arab. وجر id.)</p>
+@@ new | ? | ? | יָגֹר
+<p><b>יָגֹר</b> part. or verbal adj. <i><span class="sp">fearing</span></i>, with the addition of the personal pronouns it forms a circumlocution for the finite verb, Jer. 22:25; 39:17.</p>
+@@ new | ? | ? | יָד
+<p><b>יָד</b> const. יַד with suff. יָדִי, but יֶדְכֶם, יֶדְכֶן (for יַדְכֶם, יַדְכֶן), dual יָדַיִם const. יְדֵי. Plur. יָדוֹת; fem. (see however Eze. 2:9). [In Thes. this word is referred to the root יָדָה.]</p>
+<p>(1) <span class="sc">the human hand</span>, once used of the feet of a lizard, as being like a human hand, Prov. 30:28. (Syr. ܐܺܝܕܳܐ, Arab. يَدٌ id., Æth. እድ፡). The principal phrases in which the proper signification of <i>hand</i> is retained are the following:—</p>
+<p>(<i>a</i>) יָדִי עִם, אֶת־פ׳ “my hand (is) with some one;” i. e. I help him, I take his part. 1 Sa. 22:17; 2 Sa. 3:12; 2 Ki. 15:19.</p>
+<p>(<i>b</i>) יָדִי הָיְתָה בְּפ׳ “my hand is upon some one,” i. e. against him (Gen. 16:12). I do violence and</p>
+=== END LEAF 348 ===

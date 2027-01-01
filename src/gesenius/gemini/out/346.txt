@@ -1,0 +1,48 @@
+=== LEAF 346 ===
+@@ cont | ? | ? | יָבַב
+<p>trumpet, ܝܳܒܽܘܒܳܐ the sound of a trumpet. Arabic أَبَّ id.; especially of a battle-cry or shout; comp. יוֹבֵל).</p>
+<p>Hence יוֹבָב pr. n.</p>
+@@ new | ? | ? | יְבוּל
+<p><b>יְבוּל</b> m. <i><span class="sp">produce</span></i> of the earth, from the root יָבַל, like תְּבוּאָה produce, from בּוֹא. Lev. 26:4, 20; Deu. 11:17; 32:22; Jud. 6:4; Psa. 67:7; 85:13; Hab. 3:17; Job 20:28, יִגֶל יְבוּל בֵּיתוֹ “the produce of his house shall rejoice,” i. e. riches laid up in his house.</p>
+@@ new | ? | ? | יְבוּס
+<p><b>יְבוּס</b> (a place trodden down, as a threshing floor, from the root בּוּס), pr. n. <i>Jebus</i>, an ancient name of Jerusalem, used in the time of the Canaanites, Jud. 19:10, 11; 1 Ch. 11:4, 5. The Gent. noun is יְבוּסִי <i>Jebusite</i>, collect. <i>Jebusites</i>, a Canaanitish nation, who inhabited that city with the neighbouring mountains, conquered by David, still in existence in the time of Ezra, Gen. 10:16; 15:21; Nu. 13:29; Josh. 15:63; 2 Sa. 5:6; Ezra 9:1. This Gentile noun is sometimes put for the city itself (for עִיר הַיְבוּסִי Jud. 19:11); Joshua 15:8; 18:16; and poetically for Jerusalem, Zec. 9:7; like כַּשְׂדִּים for Chaldæa.</p>
+@@ new | ? | ? | יִבְחָר
+<p><b>יִבְחָר</b> (“whom He (sc. God) chooses”), [<i>Ibhar</i>], pr. n. of a son of David, 2 Sa. 5:15; 1 Ch. 14:5.</p>
+@@ new | ? | ? | יָבִין
+<p><b>יָבִין</b> (“whom He (sc. God) considered”), [<i>Jabin</i>], pr. n. of two kings of the land of Hazor—(1) Josh. 11:1.—(2) Jud. 4:2; Ps. 83:10.</p>
+@@ new | ? | ? | יָבִישׁ
+<p><b>יָבִישׁ</b> see יָבֵשׁ.</p>
+@@ new | ? | ? | יָבַל
+<p><b>יָבַל</b> [unused in Kal]—(1) <span class="sc">to flow</span>, especially copiously, and with some violence. (Arabic وَبَلَ to flow copiously, to rain, whence وَبْلٌ, وَابِلٌ a shower. Answering to this, is German wallen, whence Welle.) Hence יָבָל, יוּבַל, אוּבָל a river, בּוּל for יְבוּל shower, מַבּוּל a flood, deluge (in which Yod, like Nun elsewhere, is inserted in the next letter) [its omission being compensated by Dagesh].</p>
+<p>(2) <i>to <span class="sp">run as a sore</span></i>, whence יַבֶּלֶת having a running sore.</p>
+<p>(3) poetically <i>to <span class="sp">go</span>, to <span class="sp">walk</span></i>, like the Germ. wallen, poet for to walk, a metaphor derived from water, comp. the French <i>aller</i>, which belongs to the same stock as wallen, as has been well observed by Adelung (iv. p. 1366); see <span class="sc">Hiphil</span>.</p>
+<p><span class="sc">Hiphil</span> הוֹבִיל (Syriac ܐܰܘܒ݁ܶܠ), causat. of No. 3, poetically for הֵבִיא—</p>
+<p>(1) <i>to <span class="sp">lead</span>, to <span class="sp">bring</span></i>, e.g. persons, Psa 60. 11; 108:11.</p>
+<p>(2) <i>to <span class="sp">bear</span>, to <span class="sp">carry</span></i>, as gifts, Ps. 68:30; 76. 12, Zeph. 3:10.</p>
+<p>(3) <i>to <span class="sp">produce</span>, to <span class="sp">bring forth</span></i>, as the earth. Hence יְבוּל, בּוּל produce, תֵּבֵל fertile or inhabited earth.</p>
+<p><span class="sc">Hophal</span> הוּבַל—(1) <i>to be <span class="sp">brought, led</span></i>, Psa. 45:15, 16; Isa. 53:7; 55:12; Jer. 11:19.</p>
+<p>(2) <i>to be <span class="sp">brought, carried</span></i>, Isa. 18:7; Hos. 10:6; 12:2; <i>to be <span class="sp">borne</span></i>, as to the grave, Job 10:19; 21:30, 32.</p>
+<p>Derivatives, see Kal No. 1, and <span class="sc">Hiphil</span> No. 3.</p>
+@@ new | ? | ? | יָבַל
+<p>[“<b>יָבַל</b> <i>to <span class="sp">rejoice</span></i>, an onomatopoetic root, unused; hence יוּבָל, יוֹבֵל II.”]</p>
+@@ new | ? | ? | יְבַל
+<p><b>יְבַל</b> Chald. i. q. Hebr.</p>
+<p><span class="sc">Aphel</span> הֵיבַל <i>to <span class="sp">carry</span></i>, Ezr. 5:14; 6:5.</p>
+@@ new | ? | ? | יָבָל
+<p><b>יָבָל</b> m.—(1) <i><span class="sp">river, stream</span></i>. יִבְלֵי־מַיִם Isa. 30:25; 44:4. Root יָבַל No. 1.</p>
+<p>(2) pr. n. <i>Jabal</i>, the son of Lamech, the introducer of pastoral life, Gen. 4:20.</p>
+@@ new | ? | ? | יַבָּל
+<p><b>יַבָּל</b> fem. יַבֶּלֶת adj. <i><span class="sp">flowing out</span></i>, sc. with matter, suffering from ulcers; used of cattle, Levit. 22:22. Vulg. <i>papulas habens</i>; and so in the phraseology of the Talmud, see Mishnah, Eruvin, x. § 13. Arabic وَابِلَةٌ defluxus pilorum.</p>
+@@ new | ? | ? | יִבְלְעָם
+<p><b>יִבְלְעָם</b> (from יָבְלָה and עָם, “devouring the people”), [<i>Ibleam</i>], pr. n. of a town in the tribe of Manasseh, Josh. 17:11; Jud. 1:27; 2 Kings 9:27; written 1 Ch. 6:55, בִּלְעָם.</p>
+@@ new | ? | ? | יָבָם
+<p><b>יָבָם</b> m. <span class="sc">levir</span>, a husband's brother, who, by the law of Moses, was required to marry the wife of his brother who had died without children, Deut. 25:5—9. Hence the denominative—</p>
+@@ new | ? | ? | יִבֵּם
+<p><b>יִבֵּם</b> <span class="sc">Piel</span> <i>to <span class="sp">act as the levir</span>, to perform his duty, to marry the wife of a deceased brother</i>, Deut. loc. cit.; Gen. 38:8.</p>
+@@ new | ? | ? | יְבֵמֶת
+<p><b>יְבֵמֶת</b> with suff. יְבִמְתּוֹ, יְבֶמְתֵּךְ f. <i>a <span class="sp">sister-in-law</span></i>, <i>a <span class="sp">brother's wife</span></i>, Deut. 25:7, 9; also, <i>the wife of a brother-in-law</i>, Ruth 1:15.</p>
+@@ new | ? | ? | יַבְנְאֵל
+<p><b>יַבְנְאֵל</b> (“which God caused to be built”), [<i>Jabneel</i>], pr. n.—(1) of a town of the tribe of Judah, Josh. 15:11.—(2) of a town of the tribe of Naphtali, Josh. 19:33.</p>
+@@ new | ? | ? | יַבְנֶה
+<p><b>יַבְנֶה</b> (“which God caused to be built”), [<i>Jabneh</i>], pr. n. of a town situated on the Mediterranean</p>
+=== END LEAF 346 ===

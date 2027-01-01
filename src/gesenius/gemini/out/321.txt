@@ -1,0 +1,41 @@
+=== LEAF 321 ===
+@@ cont | ? | ? | חָרֵב
+<p>(2) <i>to be <span class="sp">desolate</span>, to be <span class="sp">laid waste</span></i>, spoken of countries or cities, (dry places being desert, devoid of water, Isai. 42:15; 48:21); Isai. 34:10; Jer. 26:9; of sanctuaries, Am. 7:9; also <i>to be <span class="sp">destroyed</span>, wasted</i>, spoken of a people, Isa. 60:12; and trans. <i>to <span class="sp">lay waste</span>, to <span class="sp">destroy</span></i>, Jer. 50:21. (Imp. חֲרֹב.)</p>
+<p>(3) <i>to be <span class="sp">amazed, astonished</span></i>, Jer. 2:12; compare the synonymous words שָׁמֵם and שָׁעַר.</p>
+<p>(Arab. خَرِبَ to be laid waste, Conj. II. to lay waste, to destroy; cognate to which is حَرَبَ I. II. IV. to wage war.)</p>
+<p><span class="sc">Niphal</span>—(1) pass. of Kal No. 2, <i>to be <span class="sp">laid waste</span>, desolated</i>, Eze. 26:19; 30:7.</p>
+<p>(2) recipr. <i>to <span class="sp">destroy one another</span></i>, hence <i>to fight</i>, 2 Ki. 3:23.</p>
+<p><span class="sc">Pual</span> pass. of No. 1, <i>to be <span class="sp">dried</span></i>, Jud. 16:7, 8.</p>
+<p><span class="sc">Hiphil</span>—(1) <i>to <span class="sp">dry up</span></i> [“as water”], Isa. 50:2.</p>
+<p>(2) <i>to <span class="sp">lay waste</span></i>, towns, countries, Ezekiel 19:7; Jud. 16:24; <i>to <span class="sp">destroy</span></i> a people, 2 Ki. 19:17.</p>
+<p><span class="sc">Hophal</span> pass. of Hiphil No. 2, Eze. 26:2; 29:12.</p>
+<p>The derivative nouns all follow.</p>
+@@ new | ? | ? | חֲרַב
+<p><b>חֲרַב</b> Ch. i. q. Heb.</p>
+<p><span class="sc">Hophal</span>, <i>to be <span class="sp">destroyed</span>, laid waste</i>, Ezr. 4:15.</p>
+@@ new | ? | ? | חָרֵב
+<p><b>חָרֵב</b> adj. fem. חֲרֵבָה—(1) <i><span class="sp">dry</span></i>, Lev. 7:10; Prov. 17:1.</p>
+<p>(2) <i><span class="sp">laid waste</span>, destroyed</i>, Jer. 33:10, 12; Neh. 2:3, 17; Eze. 36:35.</p>
+@@ new | ? | ? | חֶרֶב
+<p><b>חֶרֶב</b> [in pause חָרֶב, with suffix חַרְבִּי, pl. חֲרָבוֹת, const. חַרְבוֹת], f.—(1) <i>a <span class="sp">sword</span></i> [“as laying waste; others, as having the signification <i>edge</i>, comp. حَرَفَ, حَرُفَ, to be sharp, acrid, whence حَرْفٌ edge of a sword”]. (Arab. حَرْبٌ, Syr. ܚܰܪܒܳܐ, whence Greek ἅρπη, see Bochart, Hieroz. ii. p. 760.) הִכָּה לְפִי חֶרֶב to smite with the edge of the sword; to kill with the sword, Deut. 13:16; 20:13; Joshua 6:21; 8:24; 10:28.</p>
+<p>(2) It is applied to <i>other cutting instruments</i>; e. g. a circumcising knife, Josh. 5:2, 3; a knife, or razor, Eze. 5:1; a graving tool, Ex. 20:25; an axe, Ezek. 26:9. Poetically used of the curved tusks of the hippopotamus, Job 40:19.</p>
+<p>(3) <i><span class="sp">drought</span></i>, Deu. 28:22. [This meaning is not needed in this passage; so Thes.]</p>
+@@ new | ? | ? | חֹרֵב
+<p><b>חֹרֵב</b> &amp; <b>חוֹרֵב</b> (“<span class="sp">dry</span>,” “<span class="sp">desert</span>”), pr. n. <i>Horeb</i>, a lower summit of Mount Sinai, from which one ascends Mount Sinai properly so called (جبل موسى <i>Jebel Mûsa</i>). Ex. 3:1; 17:6; Deut. 1:2, 6; 4:10, 15; 5:2; 18:16; 1 Ki. 8:9; 19:8; Mal. 3:22; compare Burckhardt's Travels, p. 873, seq.; 1077, seq. Germ. edit. [“But Horeb seems to have been a general name for a whole mountain, of which Sinai was a particular summit. See Hengstenberg, Auth des Pentat. ii. p. 896.” Robinson.]</p>
+@@ new | ? | ? | חֹרֶב
+<p><b>חֹרֶב</b> m.—(1) <i><span class="sp">dryness, drought</span></i>, Jud. 6:37-39; hence, <i><span class="sp">heat</span></i>, Gen. 31:40; Job 30:30.</p>
+<p>(2) <i>a <span class="sp">desolating</span>, laying waste</i>. עָרֵי חֹרֶב towns laid waste, desolated, Isa. 61:4; Eze. 29:10.</p>
+@@ new | ? | ? | חָרְבָּה
+<p><b>חָרְבָּה</b> plur. חֳרָבוֹת, with art. הֶחֳרָבוֹת const. חָרְבוֹת f. [“(1) <i>dryness</i>, pl. <i>dry places</i>, Isa. 48:21.”]</p>
+<p>(2) <i>a <span class="sp">desolation</span>, a place laid waste, ruins</i>. Lev. 26:31, נָתַתִּי אֶת־עָרֵיכֶם חָרְבָּה “I will lay your cities <span class="sp">waste</span>.” בָּנָה חֳרָבוֹת to build up ruins or places laid waste. Eze. 36:10, 33; 38:12; Mal. 1:4; Isa. 58:12; 61:4. Job 3:14, “kings and counsellors of the earth הַבֹּנִים חֳרָבוֹת לָמוֹ who have built ruins for themselves,” i. e. splendid edifices, presently however to fall into ruins, q. d. die große Steinhaufen aufbauen. Synonymous with this is הֵקִים חָרְבוֹת Isaiah 44:26. חָרְבוֹת מֵחִים the ruins, i. e. the ruined houses of the rich, Isa. 5:17.</p>
+@@ new | ? | ? | חָרָבָה
+<p><b>חָרָבָה</b> (for חֲרָבָה) <i>that which is dry, <span class="sp">dry land</span></i>, Gen. 7:22; Ex. 14:21; 2 Ki. 2:8.</p>
+@@ new | ? | ? | חֲרָבוֹן
+<p><b>חֲרָבוֹן</b> plur. constr. חַרְבוֹנֵי m. <i><span class="sp">drought</span>, heat</i> [of summer], Ps. 32:4.</p>
+@@ new | ? | ? | חַרְבוֹנָא
+<p><b>חַרְבוֹנָא</b> (probably Pers. خربان an ass driver), [<i>Harbonah</i>], pr. n. of a eunuch of Xerxes, Est. 1:10, spelled חַרְבוֹנָה 7:9.</p>
+@@ new | ? | ? | חָרַג
+<p><b>חָרַג</b> ἅπαξ λεγόμ. Psalm 18:46, <span class="sc">to shake, to tremble</span>. Ch. חֲרַג fear, trembling. (The primary syllable is רג, which equally with רע denotes tremulous movements, see רָגַז, רָגַע). Loc. cit. וְיַחְרְגוּ מִמִּסְגְּרוֹתֵיהֶם “and they shall tremble out of their hiding places, i. e. (they shall go out from their fortified places with trembling) and shall deliver them up to me;” comp. Mic. 7:17; Hos. 11:11. Others, from a comparison with Arab. خَرَجَ to go out, translate <i>shall go out from their hiding places</i>, but it is weaker. In the parallel passage, 2 Sa. 22:46, there is וְיַחְגְּרוּ.</p>
+@@ new | ? | ? | חַרְגֹּל
+<p><b>חַרְגֹּל</b> an unused quadril. i. q. Arab. حَرْجَلَ to leap, to gallop as a horse, to spring as a locust. It is formed from the triliteral חָרַג to tremble, which is applied to leaping (see גִּיל). By the omission of ר from this root another triliteral is formed, חָגַל. Hence—</p>
+=== END LEAF 321 ===

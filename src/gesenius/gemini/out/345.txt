@@ -1,0 +1,38 @@
+=== LEAF 345 ===
+@@ cont | ? | ? | י
+<p>etc. As to the relation of verbs פ״י with other roots, especially verbs ע״י and ע״ע, see Lehrg. § 112, 2.</p>
+@@ new | ? | ? | יָאַב
+<p><b>יָאַב</b> <span class="sc">to desire, to long</span>, followed by לְ. Ps. 119:131. [“LXX. ἐπεπόθουν.”] (Syr. ܐܶܐܰܒ and the quadriliteral ܐܰܐܶܒ id. Kindred roots are אָבָה, אָוָה).</p>
+@@ new | ? | ? | יָאָה
+<p><b>יָאָה</b> <span class="sc">to be seemly, becoming</span>, i. q. נָאָה, נָאוָה (Ps. 33:1; Prov. 17:7). Impers. followed by לְ <i>to <span class="sp">become</span></i> some one. Jer. 10:7, כִּי לְךָ יָאָתָה “for it <span class="sp">becometh</span> thee.” LXX. ed. Compl. σοὶ γὰρ πρέπει. (Syr. ܝܳܐܶܐ, suitable, seemly, followed by ܠ becoming, πρέπον.)</p>
+@@ new | ? | ? | יְאוֹר
+<p><b>יְאוֹר</b> see יְאֹר a river.</p>
+@@ new | ? | ? | יַאֲזַנְיָה
+<p><b>יַאֲזַנְיָה</b> (“whom <span class="sp">Jehovah hears</span>”), [<i>Jaazaniah</i>], pr. n. m.—(1) Jer. 35:3.—(2) Eze. 11:1.</p>
+@@ new | ? | ? | יַאֲזַנְיָהוּ
+<p><b>יַאֲזַנְיָהוּ</b> (id.)—(1) 2 Ki. 25:23; contr. יְזַנְיָהוּ Jer. 40:8; יְזַנְיָה Jer. 42:1.—(2) Eze. 8:11.</p>
+@@ new | ? | ? | יָאִיר
+<p><b>יָאִיר</b> (“whom <span class="sp">he</span> (sc. God) <span class="sp">enlightens</span>” from אוֹר), [<i>Jair</i>], pr. n. (Gr. Ἰάειρος, Mark 5:22)—(1) of a son of Manasseh, Nu. 32:41.—(2) of a judge of the Israelites, Jud. 10:3.—(3) Est. 2:5. Patron. יָאִירִי 2 Sa. 20:26; from No. 2.</p>
+@@ new | ? | ? | I. יָאַל
+<p>I. <b>יָאַל</b> prop. וָאַל unused in Kal, <span class="sc">to be foolish</span>, i. q. אֱוִיל which see. [“The primary idea appears to be that of perverseness, i. q. עָוַל.”]</p>
+<p><span class="sc">Niphal</span> נוֹאַל <i>to be <span class="sp">foolish</span></i>, Nu. 12:11; Jer. 5:4; <i>to act as a <span class="sp">fool</span></i>, Isa. 19:13. Jer. 50:36, חֶרֶב אֶל־הַבַּדִּים וְנֹאָלוּ “the sword (is) upon the lying (prophets), and they shall <span class="sp">act as fools</span>” (comp. הוֹלֵל Job 12:17; Isa. 44:25).</p>
+@@ new | ? | ? | II. יָאַל
+<p>II. <b>יָאַל</b> unused in Kal, kindred to אִיל, אוּל, Arab. أَوَّلَ <span class="sc">to go before, to be first</span>. [In Thes. the meaning of this root is given “properly <i>to will, to wish</i>.”]</p>
+<p><span class="sc">Hiphil</span> הוֹאִיל <i>to <span class="sp">begin</span></i> [“<i>to wish, to will</i>,” Thes.], Deut. 1:5; Hos. 5:11; Josh. 17:12, וַיּוֹאֶל הַכְּנַעֲנִי לָשֶׁבֶת בָּאָרֶץ “and the Canaanites <span class="sp">began</span> to dwell together (to set their feet) in the land.” Jud. 1:27, 35. Sometimes it is used with a more emphatic sense, <i>to <span class="sp">undertake</span>, to <span class="sp">endeavour</span></i>, Gen. 18:27, 31; also of him who yields to the prayers of others, and does something, <i>to be <span class="sp">willing</span>, to be <span class="sp">pleased</span></i> to do something, Jud. 17:11; 19:6, הוֹאֶל־נָא וְלִין “be <span class="sp">content</span> now, and lodge.” Ex. 2:21; 2 Sa. 7:29; 2 Ki. 5:23; Job 6:9, 28. Construed with a gerund after it, Josh. 17:12; Jud. 1:35; or with a finite verb sometimes joined by a conjunction (Jud. 19:6), sometimes without one, ἀσυνδετῶς (Deu. 1:5; Hos. 5:11). [Note in Ges. add all these passages are referred to the idea of <i>to will, to wish</i>, either in the sense of undertaking what is wished, as Gen. 18:27, 31; Josh. 17:12; Jud. 1:27, 35; 1 Sa. 17:39; or in the sense of being willing to yield to another, as Job 6:28; 2 Ki. 6:3.]</p>
+@@ new | ? | ? | יְאֹר & יְאוֹר
+<p><b>יְאֹר</b> &amp; <b>יְאוֹר</b> masc. <span class="sc">a river</span>, an Egyptian word, in the Memphitic dialect ⲓⲁⲣⲟ, in the Sahidic ⲓⲉⲣⲟ (see Jablonskii Opuscc. ed. te Water, tom. i. page 93, 444; Champollion, l’Egypte, i. p. 137, 138; ii. 238); on the Rosetta stone [“as read by Dr. Young”] is found, lines 14, 15, <span class="sc">ior</span> (see Kosegarten, De Scriptura Vett. Ægyptiorum, p. 14). It is used almost exclusively <i>of the Nile</i>. Gen. 41:1, seq.; Exod. 1:22; 2:3; 7:15, seq.; in one passage, of another river Dan. 12:5, 6, 7.</p>
+<p>Plural יְאֹרִים <i><span class="sp">rivers, channels</span></i>, Job 28:10; Isa. 33:21; specially the arms and channels of the Nile, Eze. 29:3, seq.; 30:12; Ps. 78:44; hence יְאֹרֵי מִצְרַיִם יְאֹרֵי מָצוֹר Isa. 7:18; 19:6; 37:25.</p>
+@@ new | ? | ? | יָאַשׁ
+<p><b>יָאַשׁ</b> unused in Kal. Arabic يَأَسَ and transp. أَيِسَ <i>to despair, to be cast down in spirit</i>.</p>
+<p><span class="sc">Niphal</span> id., followed by מִן <i>to <span class="sp">desist</span> from any person or thing</i>. 1 Sa. 27:1, וְנוֹאָשׁ מִמֶּנִּי שָׁאוּל לְבַקְשֵׁנִי עוֹד “Saul will <span class="sp">desist</span> from me to seek me any more.” Part. נוֹאָשׁ <i><span class="sp">void of hope</span></i>, Job 6:26. Neutr. <i>to be without hope, to be in vain</i>, Isa. 57:10; Jer. 2:25; 18:12.</p>
+<p><span class="sc">Piel</span> inf. יַאֵשׁ, followed by לִבּוֹ <i>to give over to despair</i> Ecc. 2:20.</p>
+@@ new | ? | ? | יֹאשִׁיָּה
+<p><b>יֹאשִׁיָּה</b> (see the following word), [<i>Josiah</i>], pr. n. m., Zec. 6:10.</p>
+@@ new | ? | ? | יֹאשִׁיָּהוּ
+<p><b>יֹאשִׁיָּהוּ</b> pr. n. (“whom <span class="sp">Jehovah heals</span>,” from the root אָשָׁה = اسی to heal, and יָהוּ), <i>Josiah</i>, king of Judah, 642—611 B.C., restorer of the observance of the law of Moses: slain in battle at Megiddo, by Necho, king of Egypt, 2 Ki. 23:23; 2 Chr. 34:33. Greek Ἰωσίας.</p>
+@@ new | ? | ? | יְאַתְרַי
+<p><b>יְאַתְרַי</b> [<i>Jeaterai</i>] pr. n. m., 1 Ch. 6:6; for which there is in verse 26, אֶתְנִי.</p>
+@@ new | ? | ? | יָבַב
+<p><b>יָבַב</b> unused in Kal.</p>
+<p><span class="sc">Piel</span>, <i>to <span class="sp">exclaim</span>, to <span class="sp">cry out</span></i>, Jud 5:28. (Aram. id.; specially used of joyful exclamations; found in the Targums for Hebr. הֵרִיעַ, רִנֵּן, Syr. also to blow a
+=== END LEAF 345 ===

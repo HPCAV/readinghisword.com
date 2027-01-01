@@ -1,0 +1,47 @@
+=== LEAF 347 ===
+@@ cont | ? | ? | יַבְנֶה
+<p>sea, taken from the Philistines by Uzziah, 2 Ch. 26:6; comp. Josh. 15:46, LXX. Ἰαμνία, 1 Macc. 4:15, and Ἰάμνεια, 5:58; 2 Macc. 12:8. Strab. xvi. 2; Arab. يبنا <i>Yebna</i>, which name is now given to a village situated in the ruins of the ancient town.</p>
+@@ new | ? | ? | יִבְנְיָה
+<p><b>יִבְנְיָה</b> (“whom <span class="sp">Jehovah will build up</span>,” i. e. cause to prosper), [<i><span class="sp">Ibneiah</span></i>], pr. n. m. 1 Ch. 9:8.</p>
+@@ new | ? | ? | יִבְנִיָּה
+<p><b>יִבְנִיָּה</b> (id.), [<i><span class="sp">Ibnijah</span></i>], ibid.</p>
+@@ new | ? | ? | יָבַץ
+<p><b>יָבַץ</b> an unused root; Arab. وبص to shine. Hence pr. n. יִבְצָן.</p>
+@@ new | ? | ? | יַבֹּק
+<p><b>יַבֹּק</b> <i><span class="sp">Jabbok</span></i>, pr. n. of a stream near Mount Gilead, on the northern border of the Ammonites, flowing into Jordan on the east, now called وادى زرقا <i>Wady Zŭrka</i>, i. e. blue river, Nu. 21:24; Gen. 32:23; Deu. 2:37; 3:16; Josh. 12:2; Jud. 11:13. See Burckhardt's Travels in Syria, p. 598; Germ. trans.; and my note on the place, in which I have rejected the error of Pococke and others, who confounded this stream with the Hieromiax (Arab. يرموك). As to the etymology, Jo. Simonis, in Onomast. page 315, is not amiss in deriving יַבֹּק from בָּקַק to empty, by a Chaldaism, for יִבֹּק; hence <i>pouring out, emptying</i>; Gen. 32:25, this name is however so alluded to as if it were for יְאָבֹק from the root אָבַק.</p>
+@@ new | ? | ? | יְבֶרֶכְיָהוּ
+<p><b>יְבֶרֶכְיָהוּ</b> (“whom <span class="sp">Jehovah blesses</span>”), [<i><span class="sp">Jeberechiah</span></i>], pr. n. m. Isa. 8:2.</p>
+@@ new | ? | ? | יִבְשָׂם
+<p><b>יִבְשָׂם</b> (“<span class="sp">pleasant</span>”), [<i><span class="sp">Jibsam</span></i>], pr. n. m. 1 Ch. 7:2.</p>
+@@ new | ? | ? | יָבֵשׁ
+<p>I. <b>יָבֵשׁ</b> fut. יִיבַשׁ, pl. יִיבְשׁוּ inf. constr. יְבֹשׁ, יְבֶשֶׁת Gen. 8:7, <span class="sc">to be dried up, to be or become dry</span>; used of plants, trees, grass, Isaiah 15:6; 19:7; 40:7, 8; Joel 1:12; of tilled fields, Jer. 23:10; Isa. 27:11; Ezek. 17:9; of the earth, Gen. 8:14; of bones void of marrow, Ezek. 37:11; of a withered hand, 1 Ki. 13:4 (comp. Mark 3:1); hence, of vital strength, Ps. 22:16, יָבֵשׁ כַּחֶרֶשׂ כֹּחִי “my strength is <span class="sp">dried up</span> like a potsherd.” Moisture itself is said also to dry up; hence it is used of rivers and the sea, Job 14:11; Gen. 8:14; Joel 1:20. (Arab. يَبِسَ id.) As to its difference from חָרֵב to be dry, see under that word.</p>
+<p><span class="sc">Piel</span> יִבֵּשׁ <i>to <span class="sp">dry</span>, to <span class="sp">make dry</span></i>, Job 15:30; Prov. 17:22; Nah. 1:4 (where וַיַּבְּשֵׁהוּ is for וַיְיַבְּשֵׁהוּ).</p>
+<p><span class="sc">Hiphil</span> הוֹבִישׁ—(1) <i>to <span class="sp">dry</span>, to <span class="sp">make dry</span></i>, Josh. 2:10; 4:23.</p>
+<p>(2) <i>intransit. to <span class="sp">become dry</span></i>, used of plants, fruits, the harvest, Joel 1:10, 12, 17; and metaph. ver. 12 “joy is <span class="sp">dried up</span> (i. e. has perished) from the childrer of men.”</p>
+@@ new | ? | ? | יָבֵשׁ
+<p>II. <b>יָבֵשׁ</b> <span class="sc">Hiphil</span> הוֹבִישׁ, with a signification taken from that of בּוֹשׁ—(1) <i>to <span class="sp">put to shame</span></i>, 2 Sa. 19:6.</p>
+<p>(2) <i>intrans.</i> i. q. בּוֹשׁ in <span class="sc">Kal</span>, <i>to be <span class="sp">ashamed</span>, to be <span class="sp">put to shame</span>, made to blush</i>, Jer. 2:26; 6:15; 8:12; especially used of a person whose hope has failed, Joel 1:11; Jer. 10:14; Zech. 9:5; poet. of cities overthrown (compare the Germ. zu Schanden werden), Jer. 48:1, 20; 50:2.</p>
+<p>(3) <i>to <span class="sp">do shameful things</span>, to <span class="sp">act basely</span></i>, Hos. 2:7.</p>
+@@ new | ? | ? | יָבֵשׁ
+<p><b>יָבֵשׁ</b> adj. fem. יְבֵשָׁה—(1) <i><span class="sp">dry</span>, <span class="sp">dried up</span></i>, Job 13:25; Eze. 17:24; 21:3.</p>
+<p>(2) [<i><span class="sp">Jabesh</span></i>], pr. n.—(<i>a</i>) of a town in Gilead, which also is written יָבִישׁ 1 Sa. 11:1, 3, 5; Jud. 21:8.—(<i>b</i>) of a man, 2 Ki. 15:10, 13, 14.</p>
+@@ new | ? | ? | יַבָּשָׁה
+<p><b>יַבָּשָׁה</b> (an intensive form) i. q. יָבֵשׁ, only in fem. יַבָּשָׁה <i>that which is dry</i>, das Trockene. בַּיַּבָּשָׁה <i>on the dry, dry footed</i>, Ex. 14:16, 22, 29; Josh. 4:22. Hence used for <i>dry land</i>, as opposed to sea, Gen. 1:9; Ex. 4:9; Jon. 1:9, 13; 2:11; Psa. 66:6. So in Gr. ἡ ξηρά and τὸ ξηρόν, Matt. 23:15 (opp. ἡ θάλασσα), Sir. 37:3; Vorstius, De Hebraismis N. Test. ed. Fischer, cap. 2, § 2.</p>
+@@ new | ? | ? | יַבֶּשֶׁת
+<p><b>יַבֶּשֶׁת</b> f. id. Ex. 4:9; Ps. 95:5; Chald. emphat. st. יַבֶּשְׁתָּא Dan. 2:10.</p>
+@@ new | ? | ? | יִגְאַל
+<p><b>יִגְאַל</b> (“whom <span class="sp">God will avenge</span>”), [<i><span class="sp">Igeal</span></i>], pr. n. m.—(1) Num. 13:7.—(2) 1 Ch. 3:22.—(3) 2 Sam. 23:36.</p>
+@@ new | ? | ? | יָגַב
+<p><b>יָגַב</b> i. q. גּוּב <span class="sc">to cut</span> [“spec.”], <span class="sc">to plow</span>. Part. pl. יֹגְבִים <i><span class="sp">plowmen, husbandmen</span></i>, 2 Ki. 25:12 קרי; Jer. 52:16. Hence—</p>
+@@ new | ? | ? | יֶגֶב
+<p><b>יֶגֶב</b> m. pl. יְגֵבִים <i>a <span class="sp">field</span></i>, Jer. 39:10.</p>
+@@ new | ? | ? | יָגְבָּה
+<p><b>יָגְבָּה</b> with ה parag. יָגְבֳּהָה (“<span class="sp">lofty</span>”), [<i><span class="sp">Jogbehah</span></i>], pr. n. of a town of the tribe of Gad, Nu. 32. 35; Jud. 8:11.</p>
+@@ new | ? | ? | יִגְדַּלְיָהוּ
+<p><b>יִגְדַּלְיָהוּ</b> (“whom <span class="sp">Jehovah shall make great</span>”), [<i><span class="sp">Igdaliah</span></i>], pr. n. m. Jer. 35:4.</p>
+@@ new | ? | ? | יָגָה
+<p>I. <b>יָגָה</b> unused in <span class="sc">Kal</span>, <span class="sc">to be pained in mind, to be sad</span>. A kindred root is יָגַע.</p>
+<p><span class="sc">Piel</span> יִגָּה <i>to <span class="sp">grieve</span>, to <span class="sp">make sad</span></i>. Fut. וַיַּגֶּה for וַיְיַגֶּה Lam. 3:33. Compare יָבֵשׁ <span class="sc">Piel</span>.</p>
+<p><span class="sc">Hiphil</span> הוֹגָה <i>to <span class="sp">grieve</span>, to <span class="sp">make sad</span>, to <span class="sp">afflict</span></i>, Job 19:2; Lam. 1:5, 12; 3:32; Isa. 51:23.</p>
+<p><span class="sc">Niphal</span> נוּגָה (for נְוֹגָה), part. <i><span class="sp">afflicted, grieved</span></i>,</p>
+=== END LEAF 347 ===
