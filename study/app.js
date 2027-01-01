@@ -85,17 +85,24 @@
   }
   function bookName(code) { return BOOKS[code] || code; }
   // "Jhn.3.16" / "John.3.16" / "Rom.5.8" -> {book, c, v, label, john}
-  function parseRef(r) {
+  // Dotted references from the data (Gen.43.32). Not parseRef(), which reads what people type: while both had that name
+  // (Dec 17, 2026 to Jan 1, 2027) no cross-reference, concordance or topic verse was a link.
+  function dotRef(r) {
     var p = String(r || "").split(".");
     var b = p[0], c = parseInt(p[1], 10), v = parseInt(p[2], 10);
     var bk = bookById(b);
     return { book: b, c: c, v: v, bk: c > 0 ? bk : null, label: bookName(b) + (c ? " " + c + (v ? ":" + v : "") : "") };
   }
   function refHtml(r, label) {
-    var p = parseRef(r);
+    var p = dotRef(r);
     var text = esc(label || p.label);
     if (p.bk) return '<a href="#/' + p.bk.slug + "/" + p.c + "/" + (p.v || 1) + '">' + text + "</a>";
     return "<span>" + text + "</span>";
+  }
+  // A cross-reference's label comes from the data in English ("Genesis 41:54\u201357"); other readers get their own book name.
+  function xrLabel(x) {
+    var m = /^en\b/.test(I18N.lang || "en") ? null : / (\d[\d:\u2013-]*)$/.exec(x.t || "");
+    return m && !/\d.*[A-Za-z]/.test(x.t.slice(2)) ? bookName(String(x.r).split(".")[0]) + " " + m[1] : x.t;
   }
   function el(html) { var t = document.createElement("template"); t.innerHTML = html.trim(); return t.content.firstChild; }
 
@@ -2025,7 +2032,7 @@
     var xr = ((vo && vo.xref) || []).slice().sort(function (a, b) { return (b.votes || 0) - (a.votes || 0); });
     box.hidden = false;
     box.innerHTML = '<h3 class="xr-h">' + esc(T("tabXref")) + "</h3>" + (xr.length ? '<ul class="chips">' + xr.slice(0, 30).map(function (x) {
-      return "<li>" + refHtml(x.r, x.t) + "</li>"; }).join("") + "</ul>" +
+      return "<li>" + refHtml(x.r, xrLabel(x)) + "</li>"; }).join("") + "</ul>" +
       (xr.length > 30 ? '<p class="note">' + esc(T("moreXref", xr.length - 30)) + "</p>" : "")
       : '<p class="note">' + esc(T("noXref")) + "</p>");
   }
@@ -2173,8 +2180,8 @@
      <lang>/index.json = [[slug, name]]. References stay as they are. Where two English topics share one translated name
      (Hagar/Agar → Agar), they open together and show as one chip. English is shown beside each heading. Add a language
      by building its folder and adding it here. */
-  var NAVEL = { es: { lic: "Nave\u2019s Topical Bible (1896), dominio p\u00fablico \u00b7 Traducido al espa\u00f1ol para ReadingHisWord.com (CC0)", see: "V\u00e9ase" }, pt: { lic: "Nave\u2019s Topical Bible (1896), dom\u00ednio p\u00fablico \u00b7 Traduzido para o portugu\u00eas para ReadingHisWord.com (CC0)", see: "Veja" } };
-  function naveL() { var l = String(I18N.lang || "en").split("-")[0]; return NAVEL[l] ? l : null; }
+  var NAVEL = { es: { lic: "Nave\u2019s Topical Bible (1896), dominio p\u00fablico \u00b7 Traducido al espa\u00f1ol para ReadingHisWord.com (CC0)", see: "V\u00e9ase" }, pt: { lic: "Nave\u2019s Topical Bible (1896), dom\u00ednio p\u00fablico \u00b7 Traduzido para o portugu\u00eas para ReadingHisWord.com (CC0)", see: "Veja" }, zh: { lic: "Nave\u2019s Topical Bible\uff081896\uff09\uff0c\u516c\u6709\u9886\u57df \u00b7 ReadingHisWord.com \u8bd1\u4e3a\u4e2d\u6587\uff08CC0\uff09", see: "\u89c1" }, "zh-tw": { lic: "Nave\u2019s Topical Bible\uff081896\uff09\uff0c\u516c\u6709\u9818\u57df \u00b7 ReadingHisWord.com \u8b6f\u70ba\u4e2d\u6587\uff08CC0\uff09", see: "\u898b" }, ko: { lic: "Nave\u2019s Topical Bible(1896), \ud37c\ube14\ub9ad \ub3c4\uba54\uc778 \u00b7 ReadingHisWord.com \ud55c\uad6d\uc5b4 \ubc88\uc5ed(CC0)", see: "\ucc38\uc870:" }, fr: { lic: "Nave\u2019s Topical Bible (1896), domaine public \u00b7 Traduit en fran\u00e7ais pour ReadingHisWord.com (CC0)", see: "Voir" }, hi: { lic: "Nave\u2019s Topical Bible (1896), \u0938\u093e\u0930\u094d\u0935\u091c\u0928\u093f\u0915 \u0921\u094b\u092e\u0947\u0928 \u00b7 ReadingHisWord.com \u0915\u0947 \u0932\u093f\u090f \u0939\u093f\u0928\u094d\u0926\u0940 \u0905\u0928\u0941\u0935\u093e\u0926 (CC0)", see: "\u0926\u0947\u0916\u0947\u0902" }, sw: { lic: "Nave\u2019s Topical Bible (1896), kikoa cha umma \u00b7 Imetafsiriwa kwa Kiswahili kwa ajili ya ReadingHisWord.com (CC0)", see: "Tazama" }, ta: { lic: "Nave\u2019s Topical Bible (1896), \u0baa\u0bca\u0ba4\u0bc1 \u0b89\u0bb0\u0bbf\u0bae\u0bc8\u0b95\u0bcd \u0b95\u0bb3\u0bae\u0bcd \u00b7 ReadingHisWord.com-\u0b95\u0bcd\u0b95\u0bbe\u0b95\u0ba4\u0bcd \u0ba4\u0bae\u0bbf\u0bb4\u0bbf\u0bb2\u0bcd \u0bae\u0bca\u0bb4\u0bbf\u0baa\u0bc6\u0baf\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0ba4\u0bc1 (CC0)", see: "\u0b95\u0bbe\u0ba3\u0bcd\u0b95" }, te: { lic: "Nave\u2019s Topical Bible (1896), \u0c2a\u0c2c\u0c4d\u0c32\u0c3f\u0c15\u0c4d \u0c21\u0c4a\u0c2e\u0c48\u0c28\u0c4d \u00b7 ReadingHisWord.com \u0c15\u0c4b\u0c38\u0c02 \u0c24\u0c46\u0c32\u0c41\u0c17\u0c41\u0c32\u0c4b\u0c15\u0c3f \u0c05\u0c28\u0c41\u0c35\u0c26\u0c3f\u0c02\u0c1a\u0c2c\u0c21\u0c3f\u0c02\u0c26\u0c3f (CC0)", see: "\u0c1a\u0c42\u0c21\u0c41\u0c2e\u0c41" } };
+  function naveL() { var l = I18N.lang === "zh-TW" ? "zh-tw" : String(I18N.lang || "en").split("-")[0]; return NAVEL[l] ? l : null; }
   function topicName(slug) {
     var lg = naveL();
     return getX("data/topics/nave/" + (lg ? lg + "/" : "") + "index.json").then(function (ix) {
@@ -2216,7 +2223,7 @@
         parts.forEach(function (p) {
           var e = p[1], tr = p[2];
           var body = (e.items || []).map(function (it, i) {
-            if (parts.length > 1 && !(it[1] || []).length && String(tr.l[i] || "").toUpperCase() === (((NAVEL[lg] && NAVEL[lg].see) || "Véase") + " " + nm).toUpperCase()) return "";   // points to itself once merged
+            if (parts.length > 1 && !(it[1] || []).length && String(tr.l[i] || "").replace(/\s+/g, "").toUpperCase() === (((NAVEL[lg] && NAVEL[lg].see) || "Véase") + nm).replace(/\s+/g, "").toUpperCase()) return "";   // points to itself once merged
             var lab = tr.l[i] || it[0], eng = tr.l[i] && tr.l[i] !== it[0] ? ' <span class="nave-en" lang="en">(' + esc(it[0]) + ")</span>" : "";
             return '<div class="topic-item' + (it[2] ? " sub" : "") + '">' + (lab ? "<b>" + esc(lab) + "</b>" + eng + " " : "") +
               (it[1] || []).map(function (x) { return rngHtml(x); }).join(", ") + "</div>";
@@ -2912,7 +2919,7 @@
         var list = groups[k].slice().sort(function (a, b) { return (b.votes || 0) - (a.votes || 0); });
         out.push('<p class="stat-line"><b>' + esc(k === "TSK" ? "Treasury of Scripture Knowledge" : k) + "</b></p>");
         out.push('<ul class="ref-list">' + list.map(function (x) {
-          return "<li>" + refHtml(x.r, x.t) + (x.votes ? '<span class="src">' + esc(T("nVotes", x.votes)) + "</span>" : "") + "</li>";
+          return "<li>" + refHtml(x.r, xrLabel(x)) + (x.votes ? '<span class="src">' + esc(T("nVotes", x.votes)) + "</span>" : "") + "</li>";
         }).join("") + "</ul>");
       });
     } else out.push('<p class="note">' + esc(T("noXref")) + "</p>");
@@ -2944,7 +2951,7 @@
     if (sr) { e.preventDefault(); go(state.c, state.v, normS(sr.dataset.s)); return; }
     var rf = e.target.closest("a.ref[data-r]");
     if (rf) {
-      var pr = parseRef(rf.dataset.r.split("-")[0]);
+      var pr = dotRef(rf.dataset.r.split("-")[0]);
       if (pr.bk) { e.preventDefault(); go(pr.c, pr.v || 1, "", pr.bk.slug, state.mode === "chapter" ? "chapter" : "verse"); }
       return;
     }
