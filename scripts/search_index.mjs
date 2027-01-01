@@ -184,6 +184,19 @@ function sermonBy(j, id) {
   const k = id.split("-")[0], n = +(/-(\d+)$/.exec(id) || [])[1];
   return [(j.p || {})[k], (j.n || {})[id] || (k === "spurgeon" && n && j.no ? j.no.replace("{0}", n) : "")].filter(Boolean).join(" · ");
 }
+// Dick's lessons in one language. Alone: "lessonlangs" (after new or changed outline translations).
+function lessonSection(code, low, finish, add) {
+  const f = `${LESSONS}/${low}/search.json`;
+  if (fs.existsSync(f)) {
+    const p = new Postings("d"), docs = [];
+    readJ(f).sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0)).forEach((l, i) => {
+      const o = `${DATA}/outlines/${code === "pt-PT" ? "pt" : code}/${l.u.replace(/^\/|\/$/g, "").replace(/\//g, "~")}.html`;
+      add(p, i, termSet([l.h, l.s, l.p].join(" ")), fs.existsSync(o) ? termSet(plain(fs.readFileSync(o, "utf8"))) : new Set());
+      docs.push([l.h, l.p, l.s, l.d, l.u]);
+    });
+    finish("lessons-" + code, p, docs);
+  }
+}
 function dictSection(code, low, finish, add) {
   // Bible dictionaries in that language: data/dict/d-<lang>/ and, in Russian, Nikifor's (nik). Title words count most.
   {
@@ -205,16 +218,8 @@ function langSections(code) {
   const low = code.toLowerCase(), sec = SEC[code] = [], opt = { chunk: CHUNK, cjk: CJK.has(code) ? 1 : 0 };
   const finish = (name, p, docs) => { p.docs = docs.length; sizes[name] = p.write(name, opt, 0.5); sizes[name].bytes += writeDocs(name, docs); sec.push(name.slice(0, name.indexOf("-"))); };
   const add = (p, i, tt, bt) => { for (const t of new Set([...tt, ...bt])) p.add(t, i * 2 + (tt.has(t) ? 1 : 0)); };
-  let f = `${LESSONS}/${low}/search.json`;
-  if (fs.existsSync(f)) {
-    const p = new Postings("d"), docs = [];
-    readJ(f).sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0)).forEach((l, i) => {
-      const o = `${DATA}/outlines/${code}/${l.u.replace(/^\/|\/$/g, "").replace(/\//g, "~")}.html`;
-      add(p, i, termSet([l.h, l.s, l.p].join(" ")), fs.existsSync(o) ? termSet(plain(fs.readFileSync(o, "utf8"))) : new Set());
-      docs.push([l.h, l.p, l.s, l.d, l.u]);
-    });
-    finish("lessons-" + code, p, docs);
-  }
+  lessonSection(code, low, finish, add);
+  let f;
   f = `${DATA}/sermons/t/${low}.json`;
   if (fs.existsSync(f)) {
     const p = new Postings("d"), docs = [], j = readJ(f);
@@ -332,6 +337,19 @@ if (on("lessons")) {
   sizes.lessons = p.write("lessons", { chunk: CHUNK }); sizes.lessons.bytes += writeDocs("lessons", docs);
 }
 
+// "lessonlangs": only the translated lessons, added to the manifest that is there (OUTDIR/manifest.json)
+if (want.has("lessonlangs")) {
+  const man = readJ(OUT + "/manifest.json");
+  for (const code of Object.keys(man.langs)) {
+    const opt = { chunk: CHUNK, cjk: CJK.has(code) ? 1 : 0 };
+    lessonSection(code, code.toLowerCase(), (name, p, docs) => { p.docs = docs.length; p.write(name, opt, 0.5); writeDocs(name, docs); const L = man.langs[code]; L.sec = [...new Set(["lessons", ...(L.sec || [])])]; console.log(name, docs.length); },
+      (p, i, tt, bt) => { for (const x of new Set([...tt, ...bt])) p.add(x, i * 2 + (tt.has(x) ? 1 : 0)); });
+  }
+  man.v = new Date().toISOString().slice(0, 10);
+  writeJ(OUT + "/manifest.json", man);
+  if (!want.has("lessons")) process.exit(0);
+}
+
 // "dicts": only the dictionaries, added to the manifest that is there (OUTDIR/manifest.json)
 if (want.has("dicts")) {
   const man = readJ(OUT + "/manifest.json");
@@ -345,6 +363,7 @@ if (want.has("dicts")) {
   process.exit(0);
 }
 
+if (want.has("lessonlangs")) process.exit(0);
 /* ---------- the top-level manifest ---------- */
 const trs = {};
 EN.forEach(t => { trs[t] = { name: TRNAMES[t] || t, dir: ENDIR[t] }; });
