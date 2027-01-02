@@ -578,6 +578,28 @@
     return '<p class="lic">' + esc(DICK.name) + " · " + esc(DICK.license) + (tr ? " · " + esc(T("dickTrNote")) : "") + "</p>";
   }
   var BLOCKS = "p,li,ol,ul,div,table,figure,blockquote,h1,h2,h3,h4,h5,h6";
+  /* Figures waiting for a lesson that isn't written yet: "passage:gen-49" in dick-figures.json, with {verse, word} in place
+     of "near". Same rule as waitingFigures() in build/build.mjs. */
+  function waitingFigures(art, url) {
+    var u = /^\/lessons\/\d{4}-\d\d-\d\d-([a-z0-9]*[a-z]+)-(\d+)(?:-(\d+))?/.exec(url || ""), out = [];
+    if (!u) return out;
+    Object.keys(dickFigures).forEach(function (key) {
+      var k = /^passage:(.+)-(\d+)$/.exec(key);
+      if (!k || k[1] !== u[1] || !(+k[2] === +u[2] || (+u[3] > +u[2] && +k[2] > +u[2] && +k[2] <= +u[3]))) return;
+      var items = Array.prototype.map.call(art.querySelectorAll("li, p"), function (el) { return (el.tagName === "LI" ? ownText(el) : el.textContent).replace(/\s+/g, " ").trim(); });
+      dickFigures[key].forEach(function (f) {
+        var on = items.filter(function (t) {
+          var re = /\bvv?\.\s*(\d+)[a-z]?(?:\s*[–—-]\s*(\d+))?/g, m;
+          while ((m = re.exec(t))) { var b = +(m[2] || m[1]); if (+m[1] <= f.verse && f.verse <= b && b - m[1] < 5) return true; }
+          return false;
+        });
+        var named = function (t) { return t.indexOf(f.word) >= 0; };
+        var near = on.filter(named)[0] || on[on.length - 1] || items.filter(named).pop();
+        if (near) out.push({ near: near, html: f.html });
+      });
+    });
+    return out;
+  }
   function segmentOutline(html, l, trHtml) {
     var doc = new DOMParser().parseFromString(html, "text/html");
     var art = doc.querySelector("article.outline");
@@ -586,11 +608,16 @@
     var tmap = null;   // English block -> translated block
     if (trHtml) {
       var tart = new DOMParser().parseFromString(trHtml, "text/html").querySelector("article");
+      // a translation made without the pictures: take them out of the English, so the two still match; they go into both below
+      if (tart && !tart.querySelector("figure, .lex, .cite-note")) art.querySelectorAll("figure, .lex, .cite-note").forEach(function (x) { x.remove(); });
       var eb = art.querySelectorAll(BLOCKS), tb = tart ? tart.querySelectorAll(BLOCKS) : [];
       if (eb.length && eb.length === tb.length) { tmap = new Map(); for (var q = 0; q < eb.length; q++) tmap.set(eb[q], tb[q]); secs.tr = true; }
     }
     var r0 = l.ranges[0], book = r0 ? bookBySlug(r0.b) : null, c = r0 ? r0.c1 : 1, prev = null, idx = 0;
-    var figs = dickFigures[l.u] || [];
+    var figs = (dickFigures[l.u] || []).concat(waitingFigures(art, l.u));
+    // the lesson page already carries its figures (since Dec 5): don't add them a second time
+    var figKey = function (x) { var im = x.querySelector("img"); return im ? im.getAttribute("src").split("/").pop() : x.textContent.replace(/\s+/g, ""); }, have = {};
+    art.querySelectorAll("figure, .lex, .cite-note").forEach(function (x) { have[figKey(x)] = 1; });
     figs.forEach(function (f) {   // place maps, charts and images where they stood in the original outline
       var best = null;
       var near = f.near.replace(/\s+/g, " ").trim();
@@ -601,7 +628,7 @@
       });
       if (!best) return;
       var holder = document.createElement("div"); holder.innerHTML = f.html;
-      var fig = holder.firstElementChild; if (!fig) return;
+      var fig = holder.firstElementChild; if (!fig || have[figKey(fig)]) return;
       var tbest = tmap && tmap.get(best), tfig = tbest ? fig.cloneNode(true) : null;
       if (best.tagName === "LI") { var sub = best.querySelector(":scope > ol, :scope > ul"); best.insertBefore(fig, sub || null); }
       else best.parentNode.insertBefore(fig, best.nextSibling);
@@ -2180,7 +2207,7 @@
      <lang>/index.json = [[slug, name]]. References stay as they are. Where two English topics share one translated name
      (Hagar/Agar → Agar), they open together and show as one chip. English is shown beside each heading. Add a language
      by building its folder and adding it here. */
-  var NAVEL = { es: { lic: "Nave\u2019s Topical Bible (1896), dominio p\u00fablico \u00b7 Traducido al espa\u00f1ol para ReadingHisWord.com (CC0)", see: "V\u00e9ase" }, pt: { lic: "Nave\u2019s Topical Bible (1896), dom\u00ednio p\u00fablico \u00b7 Traduzido para o portugu\u00eas para ReadingHisWord.com (CC0)", see: "Veja" }, zh: { lic: "Nave\u2019s Topical Bible\uff081896\uff09\uff0c\u516c\u6709\u9886\u57df \u00b7 ReadingHisWord.com \u8bd1\u4e3a\u4e2d\u6587\uff08CC0\uff09", see: "\u89c1" }, "zh-tw": { lic: "Nave\u2019s Topical Bible\uff081896\uff09\uff0c\u516c\u6709\u9818\u57df \u00b7 ReadingHisWord.com \u8b6f\u70ba\u4e2d\u6587\uff08CC0\uff09", see: "\u898b" }, ko: { lic: "Nave\u2019s Topical Bible(1896), \ud37c\ube14\ub9ad \ub3c4\uba54\uc778 \u00b7 ReadingHisWord.com \ud55c\uad6d\uc5b4 \ubc88\uc5ed(CC0)", see: "\ucc38\uc870:" }, fr: { lic: "Nave\u2019s Topical Bible (1896), domaine public \u00b7 Traduit en fran\u00e7ais pour ReadingHisWord.com (CC0)", see: "Voir" }, hi: { lic: "Nave\u2019s Topical Bible (1896), \u0938\u093e\u0930\u094d\u0935\u091c\u0928\u093f\u0915 \u0921\u094b\u092e\u0947\u0928 \u00b7 ReadingHisWord.com \u0915\u0947 \u0932\u093f\u090f \u0939\u093f\u0928\u094d\u0926\u0940 \u0905\u0928\u0941\u0935\u093e\u0926 (CC0)", see: "\u0926\u0947\u0916\u0947\u0902" }, sw: { lic: "Nave\u2019s Topical Bible (1896), kikoa cha umma \u00b7 Imetafsiriwa kwa Kiswahili kwa ajili ya ReadingHisWord.com (CC0)", see: "Tazama" }, ta: { lic: "Nave\u2019s Topical Bible (1896), \u0baa\u0bca\u0ba4\u0bc1 \u0b89\u0bb0\u0bbf\u0bae\u0bc8\u0b95\u0bcd \u0b95\u0bb3\u0bae\u0bcd \u00b7 ReadingHisWord.com-\u0b95\u0bcd\u0b95\u0bbe\u0b95\u0ba4\u0bcd \u0ba4\u0bae\u0bbf\u0bb4\u0bbf\u0bb2\u0bcd \u0bae\u0bca\u0bb4\u0bbf\u0baa\u0bc6\u0baf\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0ba4\u0bc1 (CC0)", see: "\u0b95\u0bbe\u0ba3\u0bcd\u0b95" }, te: { lic: "Nave\u2019s Topical Bible (1896), \u0c2a\u0c2c\u0c4d\u0c32\u0c3f\u0c15\u0c4d \u0c21\u0c4a\u0c2e\u0c48\u0c28\u0c4d \u00b7 ReadingHisWord.com \u0c15\u0c4b\u0c38\u0c02 \u0c24\u0c46\u0c32\u0c41\u0c17\u0c41\u0c32\u0c4b\u0c15\u0c3f \u0c05\u0c28\u0c41\u0c35\u0c26\u0c3f\u0c02\u0c1a\u0c2c\u0c21\u0c3f\u0c02\u0c26\u0c3f (CC0)", see: "\u0c1a\u0c42\u0c21\u0c41\u0c2e\u0c41" } };
+  var NAVEL = { es: { lic: "Nave\u2019s Topical Bible (1896), dominio p\u00fablico \u00b7 Traducido al espa\u00f1ol para ReadingHisWord.com (CC0)", see: "V\u00e9ase" }, pt: { lic: "Nave\u2019s Topical Bible (1896), dom\u00ednio p\u00fablico \u00b7 Traduzido para o portugu\u00eas para ReadingHisWord.com (CC0)", see: "Veja" }, zh: { lic: "Nave\u2019s Topical Bible\uff081896\uff09\uff0c\u516c\u6709\u9886\u57df \u00b7 ReadingHisWord.com \u8bd1\u4e3a\u4e2d\u6587\uff08CC0\uff09", see: "\u89c1" }, "zh-tw": { lic: "Nave\u2019s Topical Bible\uff081896\uff09\uff0c\u516c\u6709\u9818\u57df \u00b7 ReadingHisWord.com \u8b6f\u70ba\u4e2d\u6587\uff08CC0\uff09", see: "\u898b" }, ko: { lic: "Nave\u2019s Topical Bible(1896), \ud37c\ube14\ub9ad \ub3c4\uba54\uc778 \u00b7 ReadingHisWord.com \ud55c\uad6d\uc5b4 \ubc88\uc5ed(CC0)", see: "\ucc38\uc870:" }, fr: { lic: "Nave\u2019s Topical Bible (1896), domaine public \u00b7 Traduit en fran\u00e7ais pour ReadingHisWord.com (CC0)", see: "Voir" }, hi: { lic: "Nave\u2019s Topical Bible (1896), \u0938\u093e\u0930\u094d\u0935\u091c\u0928\u093f\u0915 \u0921\u094b\u092e\u0947\u0928 \u00b7 ReadingHisWord.com \u0915\u0947 \u0932\u093f\u090f \u0939\u093f\u0928\u094d\u0926\u0940 \u0905\u0928\u0941\u0935\u093e\u0926 (CC0)", see: "\u0926\u0947\u0916\u0947\u0902" }, sw: { lic: "Nave\u2019s Topical Bible (1896), kikoa cha umma \u00b7 Imetafsiriwa kwa Kiswahili kwa ajili ya ReadingHisWord.com (CC0)", see: "Tazama" }, ta: { lic: "Nave\u2019s Topical Bible (1896), \u0baa\u0bca\u0ba4\u0bc1 \u0b89\u0bb0\u0bbf\u0bae\u0bc8\u0b95\u0bcd \u0b95\u0bb3\u0bae\u0bcd \u00b7 ReadingHisWord.com-\u0b95\u0bcd\u0b95\u0bbe\u0b95\u0ba4\u0bcd \u0ba4\u0bae\u0bbf\u0bb4\u0bbf\u0bb2\u0bcd \u0bae\u0bca\u0bb4\u0bbf\u0baa\u0bc6\u0baf\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0ba4\u0bc1 (CC0)", see: "\u0b95\u0bbe\u0ba3\u0bcd\u0b95" }, te: { lic: "Nave\u2019s Topical Bible (1896), \u0c2a\u0c2c\u0c4d\u0c32\u0c3f\u0c15\u0c4d \u0c21\u0c4a\u0c2e\u0c48\u0c28\u0c4d \u00b7 ReadingHisWord.com \u0c15\u0c4b\u0c38\u0c02 \u0c24\u0c46\u0c32\u0c41\u0c17\u0c41\u0c32\u0c4b\u0c15\u0c3f \u0c05\u0c28\u0c41\u0c35\u0c26\u0c3f\u0c02\u0c1a\u0c2c\u0c21\u0c3f\u0c02\u0c26\u0c3f (CC0)", see: "\u0c1a\u0c42\u0c21\u0c41\u0c2e\u0c41" }, bn: { lic: "Nave\u2019s Topical Bible (1896), \u09aa\u09be\u09ac\u09b2\u09bf\u0995 \u09a1\u09cb\u09ae\u09c7\u0987\u09a8 \u00b7 ReadingHisWord.com-\u098f\u09b0 \u099c\u09a8\u09cd\u09af \u09ac\u09be\u0982\u09b2\u09be\u09af\u09bc \u0985\u09a8\u09c2\u09a6\u09bf\u09a4 (CC0)", see: "\u09a6\u09c7\u0996\u09c1\u09a8" }, ru: { lic: "Nave\u2019s Topical Bible (1896), \u043e\u0431\u0449\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0435 \u0434\u043e\u0441\u0442\u043e\u044f\u043d\u0438\u0435 \u00b7 \u043f\u0435\u0440\u0435\u0432\u0435\u0434\u0435\u043d\u043e \u043d\u0430 \u0440\u0443\u0441\u0441\u043a\u0438\u0439 \u044f\u0437\u044b\u043a \u0434\u043b\u044f ReadingHisWord.com (CC0)", see: "\u0421\u043c." }, ar: { lic: "Nave\u2019s Topical Bible (1896)\u060c \u0645\u0644\u0643 \u0639\u0627\u0645 \u00b7 \u062a\u064f\u0631\u062c\u0645 \u0625\u0644\u0649 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0644\u0645\u0648\u0642\u0639 ReadingHisWord.com (CC0)", see: "\u0627\u0646\u0638\u0631" } };
   function naveL() { var l = I18N.lang === "zh-TW" ? "zh-tw" : String(I18N.lang || "en").split("-")[0]; return NAVEL[l] ? l : null; }
   function topicName(slug) {
     var lg = naveL();

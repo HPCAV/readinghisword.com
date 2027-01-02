@@ -230,9 +230,31 @@ async function loadFigures() {
 const decodeText = (h) => h.replace(/<[^>]+>/g, '').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
   .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(+n))
   .replace(/&#x([0-9a-f]+);/gi, (m, n) => String.fromCodePoint(parseInt(n, 16))).replace(/\s+/g, ' ');
+/** Figures waiting for a lesson that isn't written yet are keyed by passage ("passage:gen-49") and carry {verse, word} in
+    place of "near": they go to the item on that verse in whatever lesson covers the chapter. The Study Tools have the same
+    rule (waitingFigures in study/app.js). */
+function waitingFigures(html, url) {
+  const u = /^\/lessons\/\d{4}-\d\d-\d\d-([a-z0-9]*[a-z]+)-(\d+)(?:-(\d+))?/.exec(url), out = [];
+  if (!u) return out;
+  for (const key of Object.keys(FIGURES)) {
+    const k = /^passage:(.+)-(\d+)$/.exec(key);
+    if (!k || k[1] !== u[1] || !(+k[2] === +u[2] || (+u[3] > +u[2] && +k[2] > +u[2] && +k[2] <= +u[3]))) continue;
+    for (const f of FIGURES[key]) {
+      const items = [...html.matchAll(/<(?:li|p)\b[^>]*>([\s\S]*?)(?=<(?:ol|ul)\b|<\/li>|<\/p>)/gi)].map((m) => decodeText(m[1]).trim()).filter(Boolean);
+      const near = figureItem(items, f);
+      if (near) out.push({ near, html: f.html });
+    }
+  }
+  return out;
+}
+function figureItem(items, f) {
+  const cites = (t) => [...t.matchAll(/\bvv?\.\s*(\d+)[a-z]?(?:\s*[–—-]\s*(\d+))?/g)].some((m) => +m[1] <= f.verse && f.verse <= +(m[2] || m[1]) && +(m[2] || m[1]) - m[1] < 5);
+  const on = items.filter(cites), named = (t) => t.includes(f.word);
+  return on.find(named) || on[on.length - 1] || items.filter(named).pop() || '';
+}
 function withFigures(html, url) {
-  const figs = FIGURES[url];
-  if (!figs || !figs.length) return html;
+  const figs = (FIGURES[url] || []).concat(waitingFigures(html, url));
+  if (!figs.length) return html;
   for (const f of figs) {
     const near = f.near.replace(/\s+/g, ' ').trim();
     const fig = f.html.replace(/src="figures\//g, 'src="/study/figures/');
